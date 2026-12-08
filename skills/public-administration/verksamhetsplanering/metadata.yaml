@@ -1,0 +1,48 @@
+id: verksamhetsplanering
+version: 0.1.0
+name:
+  sv: Verksamhetsplanering
+  en: Operational planning
+summary:
+  sv: Bryta ned politiska mål eller regleringsbrev till en verksamhetsplan med få prioriteringar, aktiviteter, ansvar, resurser, indikatorer, risker och delaktighet för medarbetare.
+  en: Translate political goals or the government's appropriation directions into an operational plan with few priorities, activities, responsibilities, resources, indicators, risks and staff participation.
+category: public-administration
+tags: [verksamhetsplan, nämndplan, enhetsplan, mål och budget, regleringsbrev, aktiviteter, indikatorer, intern kontroll, tillitsbaserad styrning, årshjul]
+audiences: [chefer, verksamhetsutvecklare, ekonomer, handlaggare, projektledare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig skriva verksamhetsplanen för 2027 utifrån nämndens mål.
+  - Hur bryter vi ned regleringsbrevets uppdrag till avdelningarnas planer?
+  - Granska vår enhetsplan – är den för spretig?
+  - Hur kan medarbetarna vara delaktiga i verksamhetsplaneringen?
+inputs:
+  - Politiska mål, reglemente eller instruktion och regleringsbrev
+  - Senaste uppföljning och budget
+  - Organisationens styrmodell och mallar
+outputs:
+  - Verksamhetsplan med prioriteringar, aktiviteter och resurser
+  - Indikatorer och uppföljningsplan
+  - Risker och plan för delaktighet
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [document_reading, spreadsheet]
+risk:
+  class: lag
+  notes: Planeringsstöd utan personuppgifter eller myndighetsutövning. Risken att påhittade mål eller resurser skrivs in hanteras med krav på spårbarhet till beslut och avstämning mot budget.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [kommunallagen-2017-725, lag-2018-597-kommunal-bokforing-redovisning, budgetlagen-2011-203, myndighetsforordningen-2007-515, forordning-2000-605-arsredovisning, forordning-2007-603-isk, statskontoret-intern-styrning-kontroll, skr-intern-kontroll, sou-2018-47-tillitsdelegationen, mbl-1976-580, jamstalldhetsmyndigheten-vagledning]
+upstream: []
+related: [verksamhetsuppfoljning, strategisk-planering, indikatorutveckling, budgetanalys, riskanalys, intern-kontroll, projektplanering, prioriteringsmatris, resursplanering, workshopdesign, politisk-implementering, omvarldsanalys, arbetsmiljoanalys, lagstiftningsprocess]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

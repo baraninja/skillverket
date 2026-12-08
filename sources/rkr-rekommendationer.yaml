@@ -11,6 +11,8 @@ last_checked: '2026-12-08'
 next_check: '2027-06-08'
 supports_skills:
 - investeringsbedomning
+- budgetanalys
+- kostnadsanalys
 supports_claims:
 - RKR ger ut rekommendationer om god redovisningssed för kommuner och regioner enligt lag (2018:597), bl.a. R4 Materiella anläggningstillgångar, R6 Nedskrivningar och R14 Drift- och investeringsredovisning
 limitations: Innehållet i enskilda rekommendationer (t.ex. komponentavskrivning i R4) har inte lästs i fulltext vid kontrollen; läs rekommendationstexten innan detaljer citeras.

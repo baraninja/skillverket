@@ -1,0 +1,49 @@
+id: budgetanalys
+version: 0.1.0
+name:
+  sv: Budgetanalys och ekonomisk uppföljning
+  en: Budget analysis and financial monitoring
+summary:
+  sv: Analysera budget mot utfall, förklara avvikelser med volym, pris och kostnadsdrivare, göra helårsprognoser och koppla till balanskrav, resultatreserv och finansiella mål eller till statens anslags- och avgiftsregler.
+  en: Analyse budget versus outcome, explain variances by volume, price and cost drivers, produce full-year forecasts and link them to the Swedish local government balanced-budget rules or to central government appropriation and fee rules.
+category: finance-procurement
+tags: [budget, budgetuppföljning, avvikelseanalys, prognos, balanskrav, resultatreserv, god ekonomisk hushållning, skatteunderlag, statsbidrag, anslag, avgifter]
+audiences: [ekonomer, chefer, analytiker, politiker, verksamhetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig förklara socialnämndens budgetavvikelse efter augusti och göra en helårsprognos.
+  - Hur delar jag upp kostnadsökningen i hemtjänsten i volym och pris?
+  - Skriv ekonomiavsnittet till delårsrapporten för nämnden.
+  - Vi riskerar att överskrida förvaltningsanslaget – vad gäller för anslagskredit och vad måste vi göra?
+inputs:
+  - Budget och utfall per period och verksamhet
+  - Volymuppgifter och kända förändringar
+  - Regler för budget och uppföljning (lokala) eller regleringsbrev (stat)
+outputs:
+  - Avvikelsetabell med förklaringar märkta som belagda eller hypoteser
+  - Helårsprognos med antaganden och intervall
+  - Koppling till balanskrav eller anslagsregler
+  - Åtgärdsförslag och text till nämnd eller ledning
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [spreadsheet, code_execution, mcp]
+risk:
+  class: medel
+  notes: Prognoser och åtgärdsförslag påverkar beslut om resurser och kan indirekt påverka brukare och personal. Risk för felräkning och inaktuella regler hanteras med krav på verktyg eller visade beräkningar, verifierade lagrum och avstämning av controller.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [kommunallagen-2017-725, lag-2018-597-kommunal-bokforing-redovisning, rkr-rekommendationer, skr-skatteunderlagsprognoser, lag-2004-773-kommunalekonomisk-utjamning, finansieringsprincipen, budgetlagen-2011-203, anslagsforordningen-2011-223, avgiftsforordningen-1992-191, forordning-2000-605-arsredovisning, statskontoret, scb-rakenskapssammandrag, kolada-rka]
+upstream: []
+related: [kostnadsanalys, investeringsbedomning, kostnadsnyttoanalys, kommunanalys, kostnadsjamforelse, prognosmetodik, demografisk-analys, verksamhetsuppfoljning, verksamhetsplanering, konsekvensanalys, statistikvisualisering, beslutsunderlag, barnkonsekvensanalys]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

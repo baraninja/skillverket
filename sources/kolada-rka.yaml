@@ -23,6 +23,9 @@ supports_skills:
 - aiv-public-sector-adapter
 - kompetensforsorjningsanalys
 - sjukfranvaroanalys
+- jamstalldhetsanalys
+- budgetanalys
+- kostnadsanalys
 supports_claims:
 - Kolada innehåller jämförbara nyckeltal för Sveriges kommuner och regioner
 - Saknade värden i Kolada betyder inte noll – de kan bero på sekretess eller bortfall

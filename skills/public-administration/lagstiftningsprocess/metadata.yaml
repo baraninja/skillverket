@@ -1,0 +1,47 @@
+id: lagstiftningsprocess
+version: 0.1.0
+name:
+  sv: Lagstiftningskedjor och SOU-analys
+  en: Legislative process and inquiry report analysis
+summary:
+  sv: Förklara var ett lagförslag befinner sig i kedjan från kommittédirektiv till SFS och ikraftträdande, analysera SOU:er och propositioner och bedöma vad förslagen betyder för kommuner, regioner och myndigheter – utan att förväxla förslag med gällande rätt.
+  en: Explain where a legislative proposal is in the Swedish chain from committee terms of reference to statute and entry into force, analyse inquiry reports and bills, and assess their impact on municipalities, regions and agencies without confusing proposals with law in force.
+category: public-administration
+tags: [lagstiftning, SOU, Ds, proposition, remiss, lagrådsremiss, utskott, SFS, ikraftträdande, EU-direktiv, finansieringsprincipen, kommunal självstyrelse]
+audiences: [utredare, jurister, handlaggare, chefer, analytiker, politiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Sammanfatta den här SOU:n och vad den betyder för oss som kommun.
+  - Var i processen är förslaget om ny socialtjänstlag och när kan det börja gälla?
+  - Vad är skillnaden mellan en lagrådsremiss och en proposition?
+  - Hur genomförs det nya EU-direktivet i svensk rätt och vilka steg återstår?
+inputs:
+  - Dokumentet (SOU, Ds, promemoria, lagrådsremiss, proposition) eller dess beteckning
+  - Organisationen och verksamheten som ska bedöma påverkan
+outputs:
+  - Statusbeskrivning med nästa steg
+  - Strukturerad sammanfattning av förslag och bedömningar
+  - Påverkansanalys och tidplansintervall
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [web_search, mcp, document_reading]
+risk:
+  class: medel
+  notes: Felaktig status (förslag beskrivna som gällande rätt) kan leda till felaktiga planeringsbeslut. Hanteras med krav på statusformuleringar, kontroll i primärkällor och juristgranskning av tolkningar. Ger inte rättsliga avgöranden.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [regeringen-lagstiftningskedjan, riksdagen-beslutar-om-lagar, riksdagen-oppna-data, regeringen-remisser, kommitteforordningen-1998-1474, forordning-2024-183-konsekvensutredningar, regeringsformen-1974-152, finansieringsprincipen, kommittehandboken-ds-2000-1, sb-pm-2021-1-svara-pa-remiss-rev-2026]
+upstream: []
+related: [remissvar, remissammanstallning, konsekvensanalys, rattsutredning, omvarldsanalys, styrdokumentsanalys, politisk-implementering, verksamhetsplanering, faktapromemoria, utredningsmetodik, kostnadsanalys]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

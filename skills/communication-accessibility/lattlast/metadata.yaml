@@ -1,0 +1,47 @@
+id: lattlast
+version: 0.1.0
+name:
+  sv: Lättläst svenska
+  en: Easy-to-read Swedish
+summary:
+  sv: Skriva och granska lättläst svenska enligt MTM:s råd – innehåll, ord, meningar, struktur, layout och bilder – med trohetskontroll som säkrar rättigheter och skyldigheter och med test hos läsare.
+  en: Write and review easy-to-read Swedish following the Swedish Agency for Accessible Media's advice, with a fidelity check that preserves rights and obligations and testing with readers.
+category: communication-accessibility
+tags: [lättläst, MTM, tillgänglighet, lässvårigheter, klarspråk, samhällsinformation, trohetskontroll]
+audiences: [kommunikatorer, handlaggare, verksamhetsutvecklare, medarbetare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör en lättläst version av vår webbsida om ansökan om bostadsanpassning.
+  - Granska om den här texten verkligen är lättläst.
+  - Skriv en lättläst förklaring till beslutet om avgift för hemtjänst.
+inputs:
+  - Originaltext
+  - Målgrupp och syfte
+  - Eventuella egna riktlinjer för lättläst
+outputs:
+  - Lättläst text (utkast)
+  - Trohetskontroll mot originalet
+  - Förslag på bilder, test med läsare och granskning
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [document_reading]
+risk:
+  class: lag
+  notes: Allmänt skrivstöd. Risken att rättsligt viktigt innehåll försvinner vid förenkling hanteras med obligatorisk trohetskontroll, hänvisning till originalet och granskning av lättlästskribent och vid behov jurist.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [mtm-att-skriva-lattlast, mtm-lattlast, spraklagen-2009-600, klarsprak-isof, forvaltningslagen-2017-900, dos-lagen-2018-1937, digg-digital-tillganglighet, wcag-2-2]
+upstream: []
+related: [klarsprak, malgruppsanpassning, tillganglighetsgranskning, kommunikationsplanering, visuell-kommunikation]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

@@ -12,6 +12,7 @@ next_check: '2027-06-08'
 supports_skills:
 - remissvar
 - remissammanstallning
+- lagstiftningsprocess
 supports_claims:
 - Regeringskansliet publicerar remissunderlag, remisslistor och inkomna remissvar på regeringen.se
 limitations: Äldre material omdirigeras till arkiv.regeringen.se. Att ett remissvar saknas på webbplatsen betyder inte att instansen inte svarade.

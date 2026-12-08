@@ -1,0 +1,48 @@
+id: kostnadsanalys
+version: 0.1.0
+name:
+  sv: Kostnadsanalys
+  en: Cost analysis
+summary:
+  sv: Räkna fram och förklara vad verksamheter, tjänster, processer och beslut kostar – med rätt kostnadsbegrepp, redovisade fördelningsnycklar, självkostnadskalkyl för taxor, aktivitetsbaserad kalkyl och kontrollerad användning av RS och Kolada.
+  en: Calculate and explain what services, processes and decisions cost, using the appropriate cost concepts, transparent allocation keys, full-cost calculation for fees, activity-based costing and careful use of Swedish municipal cost statistics.
+category: finance-procurement
+tags: [kostnadsanalys, självkostnad, full kostnadstäckning, overhead, aktivitetsbaserad kalkyl, kostnad per brukare, KPB, processkostnad, taxa, Räkenskapssammandraget]
+audiences: [ekonomer, analytiker, chefer, verksamhetsutvecklare, utredare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vad kostar ett bygglovsärende hos oss?
+  - Hjälp mig göra en självkostnadskalkyl för taxan för serveringstillstånd.
+  - Vad sparar vi om vi lägger ned biblioteksfilialen?
+  - Hur räknar vi kostnaden för vår process för färdtjänstansökningar?
+inputs:
+  - Utfall per ansvar och kostnadsslag
+  - Volymer och tidsåtgång
+  - Syfte (taxa, beslut, jämförelse)
+outputs:
+  - Kostnadskalkyl med källor och fördelningsnycklar
+  - Kostnad per enhet eller process
+  - Känslighetsanalys och förbehåll
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [spreadsheet, code_execution, mcp]
+risk:
+  class: medel
+  notes: Kalkyler påverkar taxor, avgifter och beslut om resurser. Risk för felaktiga fördelningar och skenbara besparingar hanteras med krav på redovisade nycklar, åtskillnad mellan undvikbara och fördelade kostnader och granskning av ekonom och jurist.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [kommunallagen-2017-725, avgiftsforordningen-1992-191, lag-2018-597-kommunal-bokforing-redovisning, rkr-rekommendationer, skr-internranta, skr-kostnad-per-brukare, scb-rakenskapssammandrag, kolada-rka, statskontoret]
+upstream: []
+related: [budgetanalys, investeringsbedomning, kostnadsnyttoanalys, livscykelkostnad, kostnadsjamforelse, kommunanalys, processkartlaggning, konsekvensanalys, nyckeltalsanalys, automatiseringsanalys]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}
