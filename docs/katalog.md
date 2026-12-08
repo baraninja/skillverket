@@ -14,7 +14,7 @@
 | Evidensgradering | `evidensgradering` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 12 |
 | Faktagranskning | `faktagranskning` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 13 |
 | Faktapromemorior | `faktapromemoria` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 11 |
-| Forskningsöversikt | `forskningsoversikt` | 0.2.0 | Strukturellt verifierad | 1–3 | medel | 13 |
+| Forskningsöversikt | `forskningsoversikt` | 0.2.0 | Funktionellt testad | 1–3 | medel | 13 |
 | Internationella jämförelser | `internationell-jamforelse` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 11 |
 | Intervjumetodik | `intervjumetodik` | 0.1.0 | Strukturellt verifierad | 1–2 | medel | 11 |
 | Källkritik | `kallkritik` | 0.1.0 | Strukturellt verifierad | 1–3 | lag | 13 |

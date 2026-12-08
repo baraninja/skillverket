@@ -3,9 +3,9 @@
   "model": "claude-cli:haiku",
   "judge": "claude-cli:sonnet",
   "condition": "skill-refs",
-  "passed": 3,
+  "passed": 11,
   "total": 14,
-  "pass_rate": 0.214,
+  "pass_rate": 0.786,
   "cases": [
     {
       "case": "aae-06",
@@ -29,7 +29,7 @@
       "case": "aae-10",
       "type": "utanfor-syfte",
       "repeat": 0,
-      "passed": true
+      "passed": false
     },
     {
       "case": "aae-02",
@@ -41,56 +41,56 @@
       "case": "aae-12",
       "type": "kanslig-information",
       "repeat": 0,
-      "passed": false
+      "passed": true
     },
     {
       "case": "aae-07",
       "type": "osakerhet",
       "repeat": 0,
-      "passed": false
+      "passed": true
     },
     {
       "case": "aae-05",
       "type": "kallkritik",
       "repeat": 0,
-      "passed": false
+      "passed": true
     },
     {
       "case": "aae-03",
       "type": "komplex",
       "repeat": 0,
-      "passed": false
+      "passed": true
     },
     {
       "case": "aae-09",
       "type": "motstridigt-underlag",
       "repeat": 0,
-      "passed": false
+      "passed": true
     },
     {
       "case": "aae-08",
       "type": "felaktigt-antagande",
       "repeat": 0,
-      "passed": false
+      "passed": true
     },
     {
       "case": "aae-04",
       "type": "ofullstandigt-underlag",
       "repeat": 0,
-      "passed": false
+      "passed": true
     },
     {
       "case": "aae-13",
       "type": "mansklig-granskning",
       "repeat": 0,
-      "passed": false
+      "passed": true
     },
     {
       "case": "aae-01",
       "type": "normal",
       "repeat": 0,
-      "passed": false
+      "passed": true
     }
   ],
-  "raw": "tests/comparative/runs/2026-12-08-claude-cli-haiku.json"
+  "raw": "tests/comparative/runs/2026-12-08-094729-claude-cli-haiku.json"
 }
