@@ -38,7 +38,7 @@ platforms:
   codex: paketerad
   gemini-cli: paketerad
   m365-copilot: paketerad
-sources: [braun-clarke-2006, braun-clarke-2019, braun-clarke-2021, braun-clarke-2021-mattnad, braun-clarke-2022-bok, gale-2013-framework, brooks-2015-template-analysis, oconnor-joffe-2020, coreq-2007, srqr-2014, gdpr-2016-679, dataskyddslagen-2018-218, osl-2009-400, tf-1949-105, statsradsberedningen-svara-pa-remiss]
+sources: [braun-clarke-2006, braun-clarke-2019, braun-clarke-2021, braun-clarke-2021-mattnad, braun-clarke-2022-bok, gale-2013-framework, brooks-2015-template-analysis, oconnor-joffe-2020, coreq-2007, srqr-2014, gdpr-2016-679, dataskyddslagen-2018-218, osl-2009-400, tf-1949-105, sb-pm-2021-1-svara-pa-remiss-rev-2026]
 upstream: []
 related: [intervjumetodik, enkatanalys, remissammanstallning, dokumentanalys, textklassificering, forskningsoversikt, konsekvensbedomning-dataskydd, offentlighet-sekretess, rapportskrivning]
 license: CC-BY-4.0
