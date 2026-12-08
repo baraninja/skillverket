@@ -1,0 +1,47 @@
+id: utredningsmetodik
+version: 0.1.0
+name:
+  sv: Utredningsmetodik
+  en: Inquiry and policy investigation methodology
+summary:
+  sv: Planera och genomföra en utredning i offentlig sektor – uppdragstolkning, problemträd, utredningsfrågor, metodval, förankring, analys, förslag och rapportdisposition.
+  en: Plan and run a public-sector inquiry – interpreting the remit, problem tree, research questions, methods, anchoring, analysis, recommendations and report structure.
+category: research-analysis
+tags: [utredning, direktiv, kommittéförordningen, SOU, utredningsfrågor, problemträd, triangulering, utredningsplan]
+audiences: [utredare, analytiker, handlaggare, verksamhetsutvecklare, chefer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig tolka det här utredningsdirektivet och göra en utredningsplan.
+  - Formulera utredningsfrågor för en översyn av vår hemtjänst.
+  - Hur ska betänkandet disponeras?
+inputs:
+  - Direktiv, uppdragsbeslut eller uppdragsbeskrivning
+  - Ramar (tid, resurser) och eventuellt insamlat underlag
+outputs:
+  - Uppdragstolkning
+  - Utredningsplan med frågematris, tidsplan och förankringsplan
+  - Analysstruktur, slutsatser och förslag
+  - Rapportdisposition
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [web_search]
+risk:
+  class: medel
+  notes: Utredningar ligger till grund för beslut. Hanteras genom krav på spårbara slutsatser, alternativ och konsekvenser, avstämning av uppdragstolkning och juristgranskning av författningsförslag.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [kommitteforordningen-1998-1474, kommittehandboken-ds-2000-1, forordning-2024-183-konsekvensutredningar, kommunallagen-2017-725, myndighetsforordningen-2007-515, tf-1949-105, regeringsformen-1974-152, myndigheternas-skrivregler, statskontoret]
+upstream: []
+related: [forskningsoversikt, konsekvensanalys, beslutsunderlag, tjansteskrivelse, intervjumetodik, enkatkonstruktion, tematisk-analys, internationell-jamforelse, dokumentanalys, intressentanalys, rattsutredning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

@@ -1,0 +1,26 @@
+id: hm-treasury-green-book-2026
+title: The Green Book (Central Government Guidance on Appraisal)
+author_org: HM Treasury
+url: https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2026-02-05'
+version: 2026 års utgåva (efter Green Book Review 2025), uppdaterad 2026-10-28 (diskontering)
+license_or_reuse: Open Government Licence v3.0 (Crown copyright) – fri återanvändning med attribution
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- beslutsunderlag
+- effektutvardering
+- konsekvensanalys
+- nyttorealisering
+- prioriteringsmatris
+- ai-anvandningsfall
+- investeringsbedomning
+- kostnadsnyttoanalys
+supports_claims:
+- 'Green Book reviderades i februari 2026: kortare, ändrad syn på kostnads-nyttokvoter och värde för pengarna; ''evaluation'' togs bort ur undertiteln'
+- Beslutsunderlag bör jämföra alternativ inklusive ett nollalternativ (business as usual)
+- Diskonteringsmetoden uppdaterades i oktober 2026 efter Green Book Discount Rate Review 2026
+limitations: Brittiska parametrar (diskonteringsränta, värderingar) gäller inte svenska förhållanden – använd metodlogiken, inte talen. 2022-utgåvan är ersatt.
+verification_status: verified

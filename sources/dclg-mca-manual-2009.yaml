@@ -1,0 +1,19 @@
+id: dclg-mca-manual-2009
+title: 'Multi-criteria analysis: a manual'
+author_org: Department for Communities and Local Government (Dodgson, Spackman, Pearman, Phillips); sidan förvaltas nu av MHCLG
+url: https://www.gov.uk/government/publications/multi-criteria-analysis-manual-for-making-government-policy
+type: metodhandbok
+normative_status: officiell-rekommendation
+published: '2009-01-28'
+version: 'Utgåva 2000, uppdaterad januari 2009'
+license_or_reuse: Open Government Licence v3.0
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- prioriteringsmatris
+- kostnadsnyttoanalys
+supports_claims:
+- MCA-processen omfattar mål, alternativ, kriterier, poängsättning, viktning, sammanvägning, känslighetsanalys och återkoppling
+- Vikter i en linjär additiv modell ska spegla avvägningen mellan skalornas spännvidd (swing weighting), inte kriteriernas allmänna betydelse
+limitations: Delvis äldre (programvaruavsnitt). Ingen återkallelse noterad på sidan 2026-12-08.
+verification_status: verified

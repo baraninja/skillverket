@@ -1,0 +1,27 @@
+id: eu-ai-omnibus-2026-1744
+title: Förordning (EU) 2026/1744 om ändring av AI-förordningen (Digital Omnibus on AI)
+author_org: Europaparlamentet och rådet
+url: https://eur-lex.europa.eu/eli/reg/2026/1744/oj
+type: eu-rattsakt
+normative_status: rattsligt-krav
+published: '2026-07-24'
+version: Offentliggjord i EUT 2026-07-24, i kraft 2026-07-27
+license_or_reuse: EU-rättsakt – fri återanvändning med källangivelse (kommissionens beslut 2011/833/EU)
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- ai-agentutvardering
+- kravspecifikation
+- konsekvensbedomning-dataskydd
+- aiv-public-sector-adapter
+- aiv-source-maintainer
+- ai-riskbedomning
+- ai-anvandningsfall
+- automatiseringsanalys
+- promptdesign
+- rekryteringsprofil
+supports_claims:
+- AI-omnibusen sköt upp tillämpningen av högriskkraven i AI-förordningen till december 2027 respektive augusti 2028
+- Omnibusen justerade också kravet på AI-kunnighet och införde nya förbud mot vissa skadliga generativa AI-praktiker
+limitations: Innehåll bekräftat via sekundärkällor (advokatbyråer); läs EUT-texten innan detaljer citeras.
+verification_status: partially-verified

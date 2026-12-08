@@ -1,0 +1,19 @@
+id: scb-kvalitet-handbok
+title: Kvalitet för den officiella statistiken – en handbok
+author_org: SCB – Statistiska centralbyrån (för Rådet för den officiella statistiken)
+url: https://www.scb.se/hitta-statistik/statistik-efter-amne/ovrigt/ovrigt/ovriga-publikationer-ej-statistik/pong/publikationer/kvalitet-for-den-officiella-statistiken---en-handbok/
+type: metodhandbok
+normative_status: officiell-rekommendation
+published: '2018'
+version: Senaste utgåva enligt SCB (årtal ej kontrollerat)
+license_or_reuse: Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- datakvalitetsgranskning
+- statistisk-analys
+- faktagranskning
+supports_claims:
+- Kvalitetsbegreppet för officiell statistik beskriver kvalitetskomponenter och felkällor (t.ex. täckning, mätning, bortfall, bearbetning, modellantaganden)
+limitations: Utgåvans årtal kunde inte bekräftas – kontrollera på sidan.
+verification_status: partially-verified

@@ -1,0 +1,48 @@
+id: tillganglighetsgranskning
+version: 0.1.0
+name:
+  sv: Tillgänglighetsgranskning
+  en: Accessibility review
+summary:
+  sv: Granska dokument, webbinnehåll och presentationer mot WCAG 2.2 A/AA, EN 301 549 och DOS-lagen och leverera en fyndtabell med kriterium, allvarlighet, plats och åtgärd – med tydlig redovisning av vad som kräver verktyg och test med hjälpmedel.
+  en: Review documents, web content and presentations against WCAG 2.2 A/AA, EN 301 549 and the Swedish digital public service accessibility act, delivering a findings table with criterion, severity, location and fix – and stating clearly what requires tools and assistive technology testing.
+category: communication-accessibility
+tags: [tillgänglighet, WCAG, EN 301 549, DOS-lagen, tillgänglighetsredogörelse, PDF/UA, alternativtext, kontrast, webb]
+audiences: [kommunikatorer, digitaliseringsstrateger, administratorer, upphandlare, verksamhetsutvecklare, medarbetare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Är den här PDF:en tillgänglig innan vi publicerar den?
+  - Granska källkoden för vår sida om färdtjänst mot WCAG 2.2.
+  - Vad ska stå i vår tillgänglighetsredogörelse?
+  - Skriv alternativtexter till diagrammen i årsredovisningen.
+inputs:
+  - Dokument, text, källkod, skärmdump eller URL
+  - Uppgift om avsändare och regelverk
+  - Eventuella resultat från automatiska verktyg
+outputs:
+  - Fyndtabell med kriterium, allvarlighet, plats, beskrivning, åtgärd och status
+  - Lista över vad som inte har kontrollerats och hur det kan kontrolleras
+  - Underlag till tillgänglighetsredogörelse
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, web_browser, axe-core, pdf_checker, contrast_checker]
+risk:
+  class: lag
+  notes: Granskningsstöd utan personuppgifter. Huvudrisken är falsk trygghet – hanteras genom att allt som kräver mätning eller test med hjälpmedel markeras som ej kontrollerat och att efterlevnad enligt DOS-lagen bedöms av aktören.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [wcag-2-2, wcag-2-1, en-301-549, dos-lagen-2018-1937, mdffs-2019-2, webbtillganglighetsdirektivet-2016-2102, lag-2023-254-tillganglighet, tillganglighetsdirektivet-2019-882, digg-digital-tillganglighet, regeringen-pm-digitaliseringsmyndigheten-2026, pdf-ua-iso-14289, w3c-wcag-em-2, gds-automatiska-verktyg-2017, axe-core, spraklagen-2009-600, diskrimineringslagen-2008-567]
+upstream: []
+related: [klarsprak, lattlast, malgruppsanpassning, presentationsdesign, kravspecifikation, statistikvisualisering, visuell-kommunikation]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

@@ -1,0 +1,70 @@
+id: riskanalys
+version: 0.1.1
+name:
+  sv: Riskanalys
+  en: Risk analysis
+summary:
+  sv: Identifiera, analysera, värdera och hantera risker i offentlig verksamhet med definierade verbala skalor, orsaks- och konsekvensanalys, kontroller, riskägare och uppföljning – utan falsk numerisk precision.
+  en: Identify, analyse, evaluate and treat risks in public sector organisations using defined verbal scales, cause and consequence analysis, controls, risk owners and follow-up – without false numerical precision.
+category: management-operations
+tags: [riskanalys, riskhantering, intern kontroll, internkontrollplan, riskmatris, bow-tie, riskregister, kvarstående risk]
+audiences: [verksamhetsutvecklare, chefer, projektledare, utredare, kvalitetsutvecklare, ekonomer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig göra riskanalysen inför nämndens internkontrollplan.
+  - Vilka risker finns med att byta verksamhetssystem i hemtjänsten?
+  - Granska vår riskanalys – vi multiplicerar sannolikhet och konsekvens.
+  - Gör en bow-tie för risken att utbetalningar blir fel.
+inputs:
+  - Verksamhet, mål, process eller beslut som analysen gäller
+  - Organisationens riktlinjer och skalor för intern kontroll (om sådana finns)
+  - Tidigare analyser, avvikelser, incidenter och revisionsrapporter
+outputs:
+  - Skalor och värderingsgrunder
+  - Riskregister med orsak–händelse–konsekvens, kontroller, bedömning, åtgärder, riskägare och kvarstående risk
+  - Bow-tie för de allvarligaste riskerna
+  - Sammanfattning med beslut som krävs av ledning eller nämnd
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [spreadsheet, document_analysis]
+risk:
+  class: medel
+  notes: Riskanalyser styr prioriteringar och resurser och kan innehålla uppgifter om sårbarheter. Risker för falsk precision, generiska analyser och inaktuella regelhänvisningar hanteras med verbala skalor, krav på lokalt underlag och hänvisningar med kontrolldatum. Lagstadgade särskilda analyser (RSA, arbetsmiljö, dataskydd, säkerhetsskydd) lämnas till respektive skill eller funktion.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources:
+  - prop-2026-27-5-lkrb
+  - iso-31000-2018
+  - hm-treasury-orange-book
+  - cox-2008-risk-matrices
+  - coso-internal-control-2013
+  - forordning-2007-603-isk
+  - statskontoret-intern-styrning-kontroll
+  - statskontoret
+  - kommunallagen-2017-725
+  - mcf-risk-och-sarbarhetsanalyser
+  - leh-2006-544
+  - mcffs-2026-9-upphavande-rsa-kommuner
+  - forordning-2022-524-beredskap
+  - msbfs-2024-5
+  - regeringen-pm-msb-blir-mcf-2025
+  - arbetsmiljolagen-1977-1160
+  - afs-2023-1-sam
+  - afs-2023-2-osa
+  - osl-2009-400
+  - skr
+upstream: []
+related: [risk-och-sarbarhetsanalys, intern-kontroll, informationsklassning, sakerhetsgranskning, arbetsmiljoanalys, konsekvensbedomning-dataskydd, ai-riskbedomning, rotorsaksanalys, scenarioanalys, workshopdesign, projektplanering, beslutsunderlag, upphandlingsforberedelse]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.1, date: 2026-12-08, change: Uppdaterat läget för ny beredskapslag (prop. 2026/27:5 antagen; ersätter LEH från 2027-01-01).}
+  - {version: 0.1.0, date: 2026-12-08, change: Första version. Myndighetsnamn och föreskrifter kontrollerade 2026-12-08 (MCF, MCFFS 2026:9, AFS-strukturen från 2025, Statskontoret efter sammanslagningen med ESV).}

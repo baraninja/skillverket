@@ -1,0 +1,46 @@
+id: kommunikationsplanering
+version: 0.1.0
+name:
+  sv: Kommunikationsplanering
+  en: Communication planning
+summary:
+  sv: Ta fram kommunikationsplaner med mål, målgrupper, budskap, kanaler, tidsplan, ansvar och uppföljning, med saklighet, tillgänglighet och offentlighet i fokus.
+  en: Develop communication plans with objectives, audiences, messages, channels, timeline, responsibilities and evaluation, grounded in impartiality, accessibility and public access.
+category: communication-accessibility
+tags: [kommunikationsplan, målgrupper, budskap, kanaler, sociala medier, kriskommunikation, intern kommunikation, saklighet]
+audiences: [kommunikatorer, projektledare, chefer, verksamhetsutvecklare, handlaggare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör en kommunikationsplan för vår nya e-tjänst.
+  - Hur kommunicerar vi omorganisationen till medarbetarna?
+  - Vad gäller för kommentarer på vår Facebooksida?
+inputs:
+  - Vad som ska kommuniceras och varför
+  - Beslut, tidplan och berörda
+  - Organisationens kommunikationspolicy och kanaler
+outputs:
+  - Kommunikationsplan med aktivitetsplan
+  - Budskapsplattform och frågor och svar
+  - Uppföljningsplan
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: Allmänt metodstöd. Saklighet och opartiskhet, MBL-ordning och hantering av allmänna handlingar i sociala medier lyfts uttryckligen. Operativ kriskommunikation hänvisas till krisledning.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [regeringsformen-1974-152, spraklagen-2009-600, klarsprak-isof, myndigheternas-skrivregler, dos-lagen-2018-1937, tf-1949-105, arkivlagen-1990-782, gdpr-2016-679, mbl-1976-580, mcf-kriskommunikation-i-samverkan, mcf-risk-och-sarbarhetsanalyser, leh-2006-544]
+upstream: []
+related: [internkommunikation, klarsprak, malgruppsanpassning, lattlast, risk-och-sarbarhetsanalys, intressentanalys, forandringsledning, presentationsdesign, visuell-kommunikation, projektplanering, tillganglighetsgranskning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

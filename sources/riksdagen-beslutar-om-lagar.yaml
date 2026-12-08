@@ -1,0 +1,19 @@
+id: riksdagen-beslutar-om-lagar
+title: Beslutar om lagar
+author_org: Sveriges riksdag
+url: https://www.riksdagen.se/sv/sa-fungerar-riksdagen/riksdagens-uppgifter/beslutar-om-lagar/
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2026'
+version: Löpande webbsida
+license_or_reuse: Citera kortare avsnitt med källhänvisning
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- lagstiftningsprocess
+supports_claims:
+- Följdmotioner kan väckas inom 15 dagar efter att en proposition kommit till riksdagen
+- Ett utskott bereder förslaget och lämnar ett betänkande med förslag till beslut; ledamöter som inte instämmer kan reservera sig
+- Kammaren fattar beslut, riksdagen meddelar regeringen genom en riksdagsskrivelse och regeringen ser till att lagen publiceras i SFS
+limitations: Populärbeskrivning. Riksdagsordningen (2014:801) och regeringsformen är de rättsliga källorna.
+verification_status: verified

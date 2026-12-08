@@ -1,0 +1,67 @@
+id: effektutvardering
+version: 0.1.0
+name:
+  sv: Effektutvärdering
+  en: Impact evaluation
+summary:
+  sv: Planera, granska och tolka effektutvärderingar av offentliga insatser med förändringsteori, rätt utvärderingsdesign, prövade antaganden och slutsatser som inte är starkare än designen tillåter.
+  en: Plan, review and interpret impact evaluations of public interventions using theory of change, appropriate evaluation designs, tested assumptions and conclusions no stronger than the design allows.
+category: data-statistics
+tags: [effektutvärdering, utvärdering, förändringsteori, programlogik, kvasiexperiment, difference-in-differences, RCT, matchning, Magenta Book]
+audiences: [utredare, analytiker, statistiker, verksamhetsutvecklare, forskare, projektledare]
+sectors: [kommun, region, stat]
+domains: [arbetsmarknad, socialtjänst, skola, folkhälsa, regional utveckling]
+example_prompts:
+  - Hur utvärderar vi om vårt nya föräldrastödsprogram har effekt?
+  - Projektrapporten säger att sjukfrånvaron minskade med 25 % tack vare projektet – stämmer det?
+  - Vilken design passar när kommunerna införde reformen vid olika tidpunkter?
+  - Hjälp mig skriva en utvärderingsplan med förändringsteori.
+inputs:
+  - Beskrivning av insatsen, hur deltagarna valdes ut och när den infördes
+  - Beslutet som utvärderingen ska stödja
+  - Tillgängliga data eller befintlig utvärdering att granska
+outputs:
+  - Förändringsteori och utvärderingsfrågor
+  - Motiverat designval med antaganden och prövning
+  - Utvärderingsplan med data-, analys- och etikplan
+  - Granskning eller tolkning av effektresultat
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [code_execution, statsmodels, dowhy, linearmodels]
+risk:
+  class: medel
+  notes: Utvärderingar påverkar beslut om insatser och resurser. Risken att före–efter-förändringar tolkas som effekter och att resultat hittas på hanteras med krav på uttalad jämförelse, redovisade antaganden och slutsatser efter designens styrka. Registerdata om enskilda kräver rättslig bedömning, som lämnas till jurist och dataskyddsombud.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources:
+  - hm-treasury-magenta-book-2020
+  - oecd-dac-criteria-2019
+  - wwc-standards-handbook
+  - callaway-santanna-2021
+  - goodman-bacon-2021
+  - roth-2023-did
+  - abadie-2021-synthetic-control
+  - vedung-utvardering
+  - ifau
+  - statskontoret
+  - statskontoret-instruktion-2025-681
+  - tillvaxtverket-utvardering
+  - riksrevisionen
+  - sbu-metodbok
+  - gdpr-2016-679
+  - osl-2009-400
+  - etikprovningslagen-2003-460
+upstream: []
+related: [statistisk-analys, forskningsoversikt, kostnadsnyttoanalys, verksamhetsuppfoljning, nyckeltalsanalys, projektutvardering, nyttorealisering, enkatkonstruktion, rojanderiskbedomning, konsekvensbedomning-dataskydd, beslutsunderlag, forskningsdesign]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

@@ -1,0 +1,49 @@
+id: datakvalitetsgranskning
+version: 0.1.0
+name:
+  sv: Datakvalitetsgranskning
+  en: Data quality review
+summary:
+  sv: Granska om data och statistik duger för en analysfråga – fullständighet, korrekthet, jämförbarhet, bortfall, klassificeringsbyten och röjanderisk – med kvalitetslogg och uttrycklig lämplighetsbedömning.
+  en: Assess whether data and statistics are fit for an analysis question – completeness, accuracy, comparability, non-response, classification changes and disclosure risk – with a quality log and explicit fitness-for-purpose judgement.
+category: data-statistics
+tags: [datakvalitet, statistikkvalitet, saknade värden, bortfall, dubbletter, jämförbarhet, Kolada, SCB, röjanderisk, kvalitetslogg, profilering]
+audiences: [analytiker, statistiker, utredare, ekonomer, verksamhetsutvecklare, kvalitetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Kan vi lita på de här siffrorna från verksamhetssystemet?
+  - Granska den här CSV-filen innan jag gör en jämförelse mellan kommunerna.
+  - Går Koladas nyckeltal för kostnad per elev att jämföra över tid?
+  - Hjälp mig ta fram en kvalitetslogg för vårt dataset.
+inputs:
+  - Analysfrågan och hur data ska användas
+  - Data (kalkylblad, CSV eller utdrag) och tillgänglig metadata eller kvalitetsdeklaration
+  - Uppgifter om källa, uttag och definitioner
+outputs:
+  - Granskning per kvalitetsdimension med markering av vad som inte kunnat kontrolleras
+  - Profileringsrapport (om skriptet körts)
+  - Kvalitetslogg
+  - Lämplighetsbedömning med förbehåll och förslag på åtgärder
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: medel
+  notes: Felaktig bedömning kan leda till missvisande jämförelser och beslut. Skillen kräver uttrycklig lämplighetsbedömning och redovisning av vad som faktiskt kontrollerats. Små tal kan röja uppgifter om enskilda; skillen flaggar risken men gör inte den formella röjandekontrollen. Skriptet läser endast en lokal fil och gör inga nätverksanrop.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [scb-fs-2016-17, scb-kvalitet-handbok, scb-kvalitetsdeklaration, lag-2001-99-officiell-statistik, forordning-2001-100-officiell-statistik, ess-code-of-practice, ess-qaf, uk-government-data-quality-framework, dama-dmbok, iso-8000, iso-iec-25012, van-buuren-2018-fimd, scb-rojandekontroll-handbok, kolada-rka, skr-kommungruppsindelning-2023, scb-sni-2025, scb-ssyk-2012, osl-2009-400, pandas]
+upstream: []
+related: [statistisk-analys, svenska-datakallor, rojanderiskbedomning, metadatadokumentation, databearbetning, nyckeltalsanalys, kommunanalys, enkatanalys, beslutsunderlag]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med profileringsskript.}

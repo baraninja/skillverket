@@ -1,0 +1,16 @@
+{
+  "name": "informationsforvaltarens-verktygslada",
+  "version": "0.1.0",
+  "description": "Dataskydd, informationsklassning, offentlighet och sekretess samt intern kontroll.",
+  "author": {
+    "name": "AI-verkstaden"
+  },
+  "license": "CC-BY-4.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AI-verkstaden: Informationsförvaltarens verktygslåda",
+    "shortDescription": "Dataskydd, informationsklassning, offentlighet och sekretess samt intern kontroll.",
+    "developerName": "AI-verkstaden",
+    "category": "Productivity"
+  }
+}

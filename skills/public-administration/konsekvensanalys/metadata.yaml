@@ -1,0 +1,49 @@
+id: konsekvensanalys
+version: 0.1.0
+name:
+  sv: Konsekvensanalys
+  en: Impact analysis
+summary:
+  sv: Analysera ekonomiska, organisatoriska, rättsliga och fördelningsmässiga konsekvenser av förslag mot ett nollalternativ, och avgöra när formella konsekvensutredningar enligt förordningen (2024:183) eller andra lagkrav gäller.
+  en: Analyse economic, organisational, legal and distributional impacts of proposals against a baseline, and determine when formal impact assessments under Swedish Ordinance 2024:183 or other legal requirements apply.
+category: public-administration
+tags: [konsekvensanalys, konsekvensutredning, nollalternativ, fördelningsanalys, barnets bästa, jämställdhet, kommunal självstyrelse, finansieringsprincipen, Regelrådet]
+audiences: [utredare, analytiker, handlaggare, chefer, jurister, ekonomer, verksamhetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vilka konsekvenser får det om vi slår ihop två hemtjänstområden?
+  - Skriv konsekvensavsnittet till tjänsteskrivelsen om nya taxor för färdtjänst.
+  - Vad måste konsekvensutredningen till våra nya föreskrifter innehålla?
+  - Hur påverkar utredningens förslag om skärpt tillsyn den kommunala självstyrelsen och kommunens ekonomi?
+inputs:
+  - Förslaget och dess syfte
+  - Underlag om berörda, volymer och kostnader
+  - Eventuella alternativ och krav från styrdokument eller regelverk
+outputs:
+  - Bedömning av vilken typ av konsekvensanalys som krävs
+  - Konsekvenstabell mot nollalternativ med underlag och säkerhet
+  - Fördelningsanalys inklusive barnets bästa
+  - Känslighetsanalys, åtgärder och uppföljningsförslag
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [spreadsheet, code_execution, web_search, mcp]
+risk:
+  class: medel
+  notes: Konsekvensanalyser påverkar beslut om resurser och kan indirekt påverka enskildas förhållanden. Risk för inaktuella regelhänvisningar hanteras med verifierade källor och tydlig åtskillnad mellan allmän analys och formella krav. Ersätter inte miljöbedömning, DPIA eller rättslig prövning.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [forordning-2024-183-konsekvensutredningar, forordning-2007-1244-upphavd, kommitteforordningen-1998-1474, statskontoret-konsekvensutredning, statskontoret, regelradet, regeringsformen-1974-152, finansieringsprincipen, lag-2004-773-kommunalekonomisk-utjamning, barnkonventionen-lag-2018-1197, barnombudsmannen-verktyg, jamstalldhetsintegrering, miljobalken-1998-808, gdpr-2016-679, imy-konsekvensbedomning, eu-ai-act-2024-1689, afs-2023-1-sam, hm-treasury-green-book-2026, kommunallagen-2017-725]
+upstream: []
+related: [beslutsunderlag, barnkonsekvensanalys, jamstalldhetsanalys, konsekvensbedomning-dataskydd, ai-konsekvensbedomning, kostnadsnyttoanalys, riskanalys, risk-och-sarbarhetsanalys, arbetsmiljoanalys, intressentanalys, kompetensforsorjningsanalys, kommunanalys, remissvar, lagstiftningsprocess, effektutvardering, klimatanalys, tillganglighetsgranskning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

@@ -1,0 +1,19 @@
+id: art29-wp216-anonymisering
+title: Opinion 05/2014 on Anonymisation Techniques (WP216)
+author_org: Artikel 29-arbetsgruppen för dataskydd
+url: https://ec.europa.eu/justice/article-29/documentation/opinion-recommendation/files/2014/wp216_en.pdf
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2014-04-10'
+version: 0829/14/EN WP216
+license_or_reuse: EU-dokument – fri återanvändning med källangivelse
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- rojanderiskbedomning
+supports_claims:
+- Anonymiseringstekniker delas in i randomisering och generalisering, och varje teknik har kvarstående risker för återidentifiering
+- Risker för återidentifiering bedöms utifrån utpekande (singling out), länkbarhet och slutledning (inference)
+- Pseudonymisering är inte en anonymiseringsmetod
+limitations: Antagen under dataskyddsdirektivet (före GDPR). Fortfarande allmänt citerad, men EDPB omprövar området efter C-413/23 P.
+verification_status: verified

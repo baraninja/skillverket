@@ -1,0 +1,48 @@
+id: motessammanfattning
+version: 0.1.0
+name:
+  sv: Mötessammanfattning och beslutslogg
+  en: Meeting summary and decision log
+summary:
+  sv: Gör anteckningar och transkript till trogna mötessammanfattningar med beslut, åtgärder, öppna frågor och beslutslogg – och skiljer minnesanteckningar från formella protokoll.
+  en: Turn notes and transcripts into faithful meeting summaries with decisions, action items, open questions and a decision log – distinguishing informal notes from formal minutes.
+category: collaboration-productivity
+tags: [mötesanteckningar, minnesanteckningar, protokoll, beslutslogg, åtgärdslista, transkript, Teams]
+audiences: [medarbetare, chefer, projektledare, administratorer, handlaggare, utredare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör minnesanteckningar av det här Teams-transkriptet med beslut och åtgärder.
+  - Renskriv mina stödord från ledningsgruppen.
+  - Kontrollera mitt protokollsutkast från nämnden – saknas något?
+  - Uppdatera beslutsloggen efter dagens styrgrupp.
+inputs:
+  - Anteckningar, stödord eller transkript
+  - Dagordning, förra mötets åtgärdslista eller befintlig beslutslogg (om sådana finns)
+  - Uppgift om mötestyp och mottagare
+outputs:
+  - Minnesanteckningar med huvudpunkter, beslut, åtgärder och öppna frågor
+  - Beslutslogg och åtgärdsuppföljning
+  - Protokollsutkast med kontroll mot innehållskrav och lista över osäkerheter
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [document_analysis]
+risk:
+  class: lag
+  notes: Allmänt mötesstöd. Felrisker (påhittade beslut, felaktiga tillskrivningar, personuppgifter i transkript) hanteras med trohetsregler, osäkerhetsmarkering och uppgiftsminimering. Formella protokoll justeras alltid av människor.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [kommunallagen-2017-725, tf-1949-105, forvaltningslagen-2017-900, arkivlagen-1990-782, osl-2009-400, gdpr-2016-679, klarsprak-isof]
+upstream: []
+related: [motesforberedelse, tjansteskrivelse, beslutsunderlag, workshopdesign, offentlighet-sekretess, informationshantering, klarsprak, projektplanering]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version. Protokollsregler kontrollerade mot kommunallagen (t.o.m. SFS 2026:1991), TF 2 kap. och förvaltningslagen 27 och 31 §§ 2026-12-08.}

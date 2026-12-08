@@ -1,0 +1,48 @@
+id: arbetsmiljoanalys
+version: 0.1.0
+name:
+  sv: Arbetsmiljöanalys och riskbedömning vid förändring
+  en: Work environment analysis and risk assessment for change
+summary:
+  sv: Undersöka arbetsmiljön och göra riskbedömning och handlingsplan enligt AFS 2023:1 och AFS 2023:2 – särskilt inför förändringar – i samverkan med skyddsombud.
+  en: Examine the work environment and produce risk assessments and action plans under AFS 2023:1 and AFS 2023:2 – especially before organisational change – together with safety representatives.
+category: hr-workforce
+tags: [arbetsmiljö, SAM, OSA, riskbedömning, förändring, omorganisation, skyddsombud, handlingsplan, arbetsbelastning]
+audiences: [chefer, hr-specialister, medarbetare, verksamhetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig göra en riskbedömning inför omorganisationen av hemtjänsten.
+  - Vilka risker ska vi bedöma när vi inför nytt ärendesystem?
+  - Analysera medarbetarenkäten på gruppnivå och föreslå åtgärder.
+inputs:
+  - Beskrivning av förändringen eller arbetsmiljöfrågan
+  - Underlag på gruppnivå (medarbetarenkät, sjukfrånvaro, tillbud, skyddsronder)
+  - Vilka som medverkar och tidplan för beslut
+outputs:
+  - Riskbedömning med motiverade bedömningar
+  - Handlingsplan med ansvar, datum och kontroll
+  - Samverkans- och förhandlingsplan
+  - Uppföljningsplan
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [web_search]
+risk:
+  class: medel
+  notes: Underlag för arbetsgivarens beslut som påverkar anställdas arbetsförhållanden. Arbetar på gruppnivå; utreder inte enskilda ärenden och bedömer inte enskilda medarbetare.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [afs-2023-1-sam, afs-2023-2-osa, av-vagledning-osa, arbetsmiljolagen-1977-1160, mbl-1976-580, suntarbetsliv, prevent, eu-ai-act-2024-1689, gdpr-2016-679]
+upstream: []
+related: [forandringsledning, organisationsforandring-hr, medarbetarundersokning, sjukfranvaroanalys, riskanalys, enkatkonstruktion, bemanningsanalys, workshopdesign]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

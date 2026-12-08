@@ -1,0 +1,48 @@
+id: enkatanalys
+version: 0.1.0
+name:
+  sv: Analys av enkätsvar
+  en: Survey data analysis
+summary:
+  sv: Analysera enkätsvar med datatvätt, bortfallsanalys, viktning, korrekt redovisning av Likertfrågor och andelar med osäkerhet samt skydd för små grupper.
+  en: Analyse survey responses with data cleaning, non-response analysis, weighting, sound reporting of Likert items and proportions with uncertainty, and protection of small groups.
+category: research-analysis
+tags: [enkät, brukarundersökning, svarsfrekvens, bortfall, viktning, Likert, konfidensintervall, korstabell, röjandekontroll]
+audiences: [utredare, analytiker, statistiker, verksamhetsutvecklare, kvalitetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vi har fått in svaren på brukarenkäten – hur ska vi redovisa dem för nämnden?
+  - Kan vi lita på resultatet när bara 30 procent svarade?
+  - Är skillnaden mellan våra hemtjänstgrupper verklig?
+inputs:
+  - Enkätens frågor, urval, utskick och svar (rådata eller sammanställda tabeller)
+  - Kända uppgifter om populationen för bortfallsanalys
+  - Syfte och mottagare
+outputs:
+  - Tvättlogg och svarsfrekvens med definition
+  - Bortfallsanalys och viktningsbedömning
+  - Resultattabeller med n och osäkerhet
+  - Enkätrapport med metodruta och tolkningsråd
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution]
+risk:
+  class: medel
+  notes: Resultat kan påverka beslut om verksamheter. Svar kan innehålla personuppgifter och små grupper kan röjas; skillen undertrycker små celler och kräver röjandegranskning. Ingen sekretessprövning.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [aapor-standard-definitions-2023, brown-cai-dasgupta-2001, norman-2010-likert, haziza-beaumont-2017-weights, asa-p-values-2016, benjamini-hochberg-1995, van-buuren-2018-fimd, hundepool-sdc-handbook-2, scb-rojandekontroll-handbok, scb-fragor-och-svar-2016, gdpr-2016-679, dataskyddslagen-2018-218, osl-2009-400, etikprovningslagen-2003-460]
+upstream: []
+related: [enkatkonstruktion, tematisk-analys, statistisk-analys, statistikvisualisering, rojanderiskbedomning, medarbetarundersokning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

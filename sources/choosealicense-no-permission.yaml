@@ -1,0 +1,20 @@
+id: choosealicense-no-permission
+title: No License – Choose a License
+author_org: GitHub, Inc. (choosealicense.com)
+url: https://choosealicense.com/no-permission/
+type: officiell-vagledning
+normative_status: etablerad-praxis
+published: null
+version: Webbsida kontrollerad 2026-12-08
+license_or_reuse: CC BY 3.0
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- aiv-license-reviewer
+- aiv-skill-importer
+- aiv-upstream-scout
+supports_claims:
+- Verk utan licens omfattas av upphovsrätt; att koden är publik eller kan forkas på GitHub ger ingen rätt att kopiera, sprida eller bearbeta den
+- Rimliga vägar är att be upphovspersonen lägga till en licens, avstå eller förhandla fram tillstånd
+limitations: Amerikansk utgångspunkt men samma huvudregel gäller enligt svensk upphovsrättslag (1960:729). Inte juridisk rådgivning.
+verification_status: verified

@@ -1,0 +1,16 @@
+{
+  "name": "digital-ai",
+  "version": "0.1.0",
+  "description": "AI-strategi, AI-risker, agentutveckling, AI-utvärdering, digitalisering och automatisering.",
+  "author": {
+    "name": "AI-verkstaden"
+  },
+  "license": "CC-BY-4.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AI-verkstaden: Digitalisering och AI",
+    "shortDescription": "AI-strategi, AI-risker, agentutveckling, AI-utvärdering, digitalisering och automatisering.",
+    "developerName": "AI-verkstaden",
+    "category": "Productivity"
+  }
+}

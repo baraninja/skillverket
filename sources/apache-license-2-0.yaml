@@ -1,0 +1,20 @@
+id: apache-license-2-0
+title: Apache License, Version 2.0
+author_org: The Apache Software Foundation
+url: https://www.apache.org/licenses/LICENSE-2.0
+type: etablerad-praxis
+normative_status: etablerad-praxis
+published: '2004'
+version: '2.0'
+license_or_reuse: Licenstexten får återges oförändrad.
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- aiv-license-reviewer
+- aiv-skill-importer
+- aiv-marketplace-publisher
+supports_claims:
+- Vid vidarespridning ska mottagaren få en kopia av licensen, ändrade filer märkas, befintliga notiser behållas och innehållet i en NOTICE-fil följa med (avsnitt 4(a)–(d))
+- Licensen innehåller ett patentvillkor som upphör vid patentprocess (avsnitt 3)
+limitations: Tolkning i enskilda fall kräver juridisk bedömning.
+verification_status: verified

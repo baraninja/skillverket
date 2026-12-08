@@ -1,0 +1,19 @@
+{
+  "name": "informationsforvaltarens-verktygslada",
+  "version": "0.1.0",
+  "displayName": "AI-verkstaden: Informationsförvaltarens verktygslåda",
+  "description": "Dataskydd, informationsklassning, offentlighet och sekretess samt intern kontroll.",
+  "author": {
+    "name": "AI-verkstaden"
+  },
+  "homepage": "https://github.com/baraninja/ai-verkstaden",
+  "repository": "https://github.com/baraninja/ai-verkstaden",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "offentlig-sektor",
+    "verktygslada",
+    "jurister",
+    "informationssakerhetsspecialister",
+    "registratorer"
+  ]
+}

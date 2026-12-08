@@ -1,0 +1,60 @@
+id: ai-anvandningsfall
+version: 0.1.0
+name:
+  sv: Analys av AI-användningsfall
+  en: AI use case analysis
+summary:
+  sv: Analysera och prioritera AI-användningsfall med problemet först – nyttohypotes, data, genomförbarhet, risktriage, rättsliga frågor, kostnader, alternativ utan AI och pilotdesign.
+  en: Analyse and prioritise AI use cases problem-first – value hypothesis, data, feasibility, risk triage, legal questions, costs, non-AI alternatives and pilot design.
+category: digital-ai
+tags: [AI-användningsfall, AI-pilot, nyttohypotes, prioritering, portfölj, generativ AI, registratur, klarspråk, kundtjänst, automatiserade beslut]
+audiences: [digitaliseringsstrateger, verksamhetsutvecklare, chefer, projektledare, utredare, ai-utvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Kan vi använda AI för att sammanfatta remissvar?
+  - Prioritera de här tio AI-idéerna från vår workshop.
+  - Hjälp mig ta fram ett underlag för en AI-pilot i kontaktcentret.
+  - Löser leverantörens AI-förslag rätt problem?
+inputs:
+  - Beskrivning av problemet eller idén, gärna med volymer och nuläge
+  - Eventuell lista med idéer eller leverantörsförslag
+  - Kända förutsättningar (plattformar, avtal, data, resurser)
+outputs:
+  - Analys per användningsfall med nyttohypotes, genomförbarhet, risktriage, rättsliga frågor, kostnader och alternativ
+  - Portföljöversikt med grupper (börja här, förbered, pröva senare, avstå)
+  - Pilotplan med baslinje, framgångs- och stoppkriterier
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [code_execution, web_search]
+risk:
+  class: medel
+  notes: Underlag för beslut om att satsa resurser på AI. Risker – överskattad nytta, missade rättsliga hinder och användningsfall som berör myndighetsutövning – hanteras med problem-först-metod, alternativjämförelse, risktriage med hänvisning till ai-riskbedomning och röda flaggor för automatiserade beslut. Fattar inte beslut om införande.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources:
+  - digg-imy-riktlinjer-generativ-ai
+  - digg-vagledning-nyttorealisering
+  - uk-ai-playbook-2025
+  - hm-treasury-green-book-2026
+  - eu-ai-act-2024-1689
+  - eu-ai-omnibus-2026-1744
+  - forvaltningslagen-2017-900
+  - kommunallagen-2017-725
+  - gdpr-2016-679
+  - osl-2009-400
+  - imy-gdpr-generativ-ai
+  - regeringen-pm-digitaliseringsmyndigheten-2026
+upstream: []
+related: [ai-riskbedomning, ai-agentutvardering, automatiseringsanalys, promptdesign, ai-strategi, ai-mognadsbedomning, nyttorealisering, kostnadsnyttoanalys, prioriteringsmatris, remissammanstallning, kravspecifikation, upphandlingsforberedelse]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

@@ -1,0 +1,19 @@
+id: gelman-hill-vehtari-2020
+title: Regression and Other Stories
+author_org: Gelman A, Hill J, Vehtari A; Cambridge University Press
+url: https://avehtari.github.io/ROS-Examples/
+type: metodhandbok
+normative_status: forskningsbaserad-metodik
+published: '2020'
+version: 1:a upplagan
+license_or_reuse: Copyright Cambridge University Press (PDF fritt tillgänglig från författarna för personligt bruk) – hänvisa
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- statistisk-analys
+- effektutvardering
+supports_claims:
+- Regressionsanalys kräver att antaganden, osäkerhet och kausala tolkningar redovisas explicit
+- Kausala slutsatser från observationsdata kräver explicita identifieringsantaganden
+limitations: Standardtext bland flera; välj lärobok efter målgrupp.
+verification_status: partially-verified

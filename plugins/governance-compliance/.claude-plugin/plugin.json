@@ -1,0 +1,19 @@
+{
+  "name": "governance-compliance",
+  "version": "0.1.0",
+  "displayName": "AI-verkstaden: Juridik, informationshantering och regelefterlevnad",
+  "description": "Informationshantering, dataskydd, rättslig analys, intern kontroll, informationssäkerhet och regelefterlevnad.",
+  "author": {
+    "name": "AI-verkstaden"
+  },
+  "homepage": "https://github.com/baraninja/ai-verkstaden",
+  "repository": "https://github.com/baraninja/ai-verkstaden",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "offentlig-sektor",
+    "kommun",
+    "region",
+    "myndighet",
+    "governance-compliance"
+  ]
+}

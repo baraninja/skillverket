@@ -1,0 +1,45 @@
+id: kallkritik
+version: 0.1.0
+name:
+  sv: Källkritik
+  en: Source criticism
+summary:
+  sv: Bedöm en källas trovärdighet och användbarhet för ett syfte med klassiska kriterier (äkthet, tid, beroende, tendens), lateral läsning och SIFT.
+  en: Assess a source's credibility and fitness for purpose using classical criteria (authenticity, time, dependence, bias), lateral reading and SIFT.
+category: research-analysis
+tags: [källkritik, källvärdering, lateral läsning, SIFT, desinformation, deepfake, tankesmedja, preprint]
+audiences: [utredare, analytiker, kommunikatorer, handlaggare, medarbetare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Kan jag lita på den här rapporten från en tankesmedja?
+  - Är bilden som sprids i sociala medier äkta?
+  - Vilka av de här källorna kan vi använda i utredningen?
+inputs:
+  - Källan eller källorna
+  - Vad källan ska användas till
+outputs:
+  - Källbedömning med användbarhet för syftet
+  - Kontrollista för det som inte kunde kontrolleras
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [web_search]
+risk:
+  class: lag
+  notes: Allmänt metodstöd. Bedömer källor och påståenden, inte personer. Äkthet i bild och video avgörs inte utan tekniska kontroller.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [thuren-kallkritik, wineburg-mcgrew-lateral-lasning, caulfield-sift-2019, mpf-bli-inte-lurad, tf-1949-105, regeringsformen-1974-152]
+upstream: []
+related: [faktagranskning, forskningsoversikt, evidensgradering, referensgranskning, dokumentanalys]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

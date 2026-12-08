@@ -1,0 +1,47 @@
+id: evidensgradering
+version: 0.1.0
+name:
+  sv: Evidensgradering
+  en: Grading the evidence
+summary:
+  sv: Bedöm och redovisa den samlade evidensens tillförlitlighet med GRADE, GRADE-CERQual och alternativ som Oxford CEBM, Maryland SMS och What Works-standarder, och för in den korrekt i beslutsunderlag.
+  en: Assess and report the certainty of a body of evidence using GRADE, GRADE-CERQual and alternatives such as Oxford CEBM, the Maryland SMS and What Works standards, and translate it correctly into decision documents.
+category: research-analysis
+tags: [GRADE, CERQual, evidensstyrka, tillförlitlighet, Summary of Findings, Maryland SMS, What Works, evidensnivå]
+audiences: [utredare, analytiker, forskare, verksamhetsutvecklare, chefer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hur stark är evidensen för förebyggande hembesök?
+  - Gör en GRADE-tabell för de här utfallen från översikten.
+  - Vad betyder måttlig tillförlitlighet och hur skriver jag det i tjänsteskrivelsen?
+inputs:
+  - Fråga och viktiga utfall
+  - Studier eller systematisk översikt med data per studie
+  - Beslutssammanhang
+outputs:
+  - Val av graderingssystem med motivering
+  - Summary of Findings-tabell med motiverade graderingar
+  - Klarspråkssammanfattning med standardformuleringar
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [web_search, literature_databases]
+risk:
+  class: medel
+  notes: Graderingar kan påverka beslut om insatser. Risk för påhittade studiedata hanteras genom krav på underlag per studie och mänsklig dubbelbedömning. Inga individuella medicinska råd.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [grade-handbook, grade-cerqual-2018, ocebm-levels-2011, whatworksgrowth-sms-scoring-guide, eef-toolkit-guide-2025, wwc-standards-handbook, sbu-metodbok, cochrane-handbook, rob2, robins-i, jbi-manual-evidence-synthesis, prop-1996-97-60-prioriteringar]
+upstream: []
+related: [forskningsoversikt, effektutvardering, beslutsunderlag, tjansteskrivelse, faktagranskning, kallkritik, statistisk-analys]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

@@ -1,0 +1,49 @@
+id: statistisk-analys
+version: 0.1.0
+name:
+  sv: Statistisk analys
+  en: Statistical analysis
+summary:
+  sv: Välja, genomföra och tolka statistiska analyser – beskrivning, gruppjämförelser, tidsserier, samband och regression – med effektstorlekar, osäkerhet och korrekt hantering av totalundersökningar, små tal och åldersstandardisering.
+  en: Choose, run and interpret statistical analyses – description, group comparisons, time series, association and regression – with effect sizes, uncertainty and correct handling of total population data, small numbers and age standardisation.
+category: data-statistics
+tags: [statistik, statistisk analys, regression, konfidensintervall, p-värden, effektstorlek, signifikans, kommunjämförelse, åldersstandardisering, små tal]
+audiences: [analytiker, statistiker, utredare, ekonomer, verksamhetsutvecklare, forskare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Är skillnaden mellan våra två hemtjänstområden statistiskt säkerställd?
+  - Hjälp mig tolka den här regressionstabellen.
+  - Vilken metod ska jag använda för att jämföra sjukfrånvaron mellan förvaltningarna?
+  - Skriv resultatet begripligt för nämnden.
+inputs:
+  - Analysfrågan och beslutet den ska stödja
+  - Data eller tabeller (helst granskade) med beskrivning av population, period och variabler
+  - Eventuella resultat att tolka
+outputs:
+  - Metodval med motivering och analysplan
+  - Kod och utdata (när kodexekvering finns) eller körbar kod med tydlig märkning
+  - Resultat med effektstorlek och osäkerhet, tabeller och diagramförslag
+  - Tolkning i klarspråk med förbehåll
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: medel
+  notes: Felaktiga eller övertolkade resultat kan påverka beslut och resursfördelning. Skillen kräver att alla beräknade siffror kommer från underlaget eller från kod som körts, redovisning av osäkerhet och försiktighet med orsakssamband och små tal.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [asa-p-values-2016, wasserstein-2019-beyond-p005, benjamini-hochberg-1995, gelman-hill-vehtari-2020, eurostat-esp-2013, scb-kvalitet-handbok, scb-rojandekontroll-handbok, lag-2001-99-officiell-statistik, forordning-2001-100-officiell-statistik, kolada-rka, van-buuren-2018-fimd, statsmodels, scipy-stats, pandas]
+upstream: []
+related: [datakvalitetsgranskning, effektutvardering, prognosmetodik, demografisk-analys, statistikvisualisering, nyckeltalsanalys, rojanderiskbedomning, enkatanalys, kommunanalys, skolresultatanalys, beslutsunderlag]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

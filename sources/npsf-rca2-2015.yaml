@@ -1,0 +1,19 @@
+id: npsf-rca2-2015
+title: 'RCA2: Improving Root Cause Analyses and Actions to Prevent Harm'
+author_org: National Patient Safety Foundation (NPSF); i dag tillhandahållen av Institute for Healthcare Improvement (IHI)
+url: https://www.ihi.org/library/tools/rca2-improving-root-cause-analyses-and-actions-prevent-harm
+type: officiell-vagledning
+normative_status: etablerad-praxis
+published: '2015'
+version: '2015 (Action Hierarchy-verktyget 2019)'
+license_or_reuse: Upphovsrättsskyddad; hänvisa och beskriv med egna ord, återge inte åtgärdshierarkin ordagrant
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- rotorsaksanalys
+supports_claims:
+- Rotorsaksanalys ska rikta in sig på systemsvagheter, inte på individuell prestation; individens handlande ses som symptom på systemfaktorer
+- En åtgärdshierarki (från VA National Center for Patient Safety) skiljer starkare åtgärder (fysiska och systemmässiga förändringar) från svagare (utbildning, nya rutiner, varningar)
+- Varje åtgärd bör ha process- och utfallsmått
+limitations: Amerikansk vårdkontext. Åtgärdshierarkins nivåer har kontrollerats via sekundärkällor (Joint Commission, Minnesota Department of Health), inte i originaldokumentet.
+verification_status: verified

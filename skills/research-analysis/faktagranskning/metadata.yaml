@@ -1,0 +1,47 @@
+id: faktagranskning
+version: 0.1.0
+name:
+  sv: Faktagranskning
+  en: Fact-checking
+summary:
+  sv: Granska påståenden i rapporter, pressmeddelanden, tal och AI-text mot förstahandskällor med en fast utlåtandeskala och dokumentation per påstående.
+  en: Check claims in reports, press releases, speeches and AI output against primary sources, with a fixed verdict scale and per-claim documentation.
+category: research-analysis
+tags: [faktagranskning, faktakoll, verifiering, statistik, citat, AI-genererad text, förstahandskälla]
+audiences: [utredare, analytiker, kommunikatorer, handlaggare, medarbetare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Faktagranska pressmeddelandet innan vi publicerar det.
+  - Stämmer siffrorna i det här nämndunderlaget?
+  - Kolla källorna i texten som AI-tjänsten skrev.
+inputs:
+  - Texten som ska granskas
+  - Eventuella underliggande källor och data
+  - Syfte och tidsram
+outputs:
+  - Granskningsprotokoll med utlåtande och motivering per påstående
+  - Förslag till rättelser
+  - Kontrollplan för det som inte kunde kontrolleras
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [web_search, mcp, code_execution]
+risk:
+  class: medel
+  notes: Felaktiga utlåtanden kan leda till felaktiga publiceringar eller beslut. Hanteras genom att utlåtanden kräver genomförd kontroll, tydlig skillnad mellan kontrollerat och ej kontrollerat, och mänsklig kontroll före publicering.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [ifcn-code-of-principles, wineburg-mcgrew-lateral-lasning, caulfield-sift-2019, mpf-bli-inte-lurad, scb-kvalitet-handbok, lag-2001-99-officiell-statistik, tf-1949-105]
+upstream: []
+related: [kallkritik, forskningsoversikt, referensgranskning, datakvalitetsgranskning, statistisk-analys, klarsprak, rattsutredning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

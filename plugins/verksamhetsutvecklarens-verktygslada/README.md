@@ -1,0 +1,39 @@
+# AI-verkstaden: Verksamhetsutvecklarens verktygslåda
+
+Processer, rotorsaker, workshops, intressenter, projekt och nyttorealisering.
+
+Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+
+## Skills
+
+- `processkartlaggning` – Kartlägger och analyserar verksamhetsprocesser i offentlig sektor – avgränsning med start, slut, kund och värde, SIPOC, nuläge och önskat läge, aktiviteter, bes…
+- `rotorsaksanalys` – Leder en rotorsaksanalys i offentlig verksamhet – från problemformulering och händelseförlopp till orsaksanalys med fiskbensdiagram, 5 varför och felträd, prövn…
+- `workshopdesign` – Planerar och designar workshoppar för offentlig sektor – syfte, förväntade resultat, deltagare, arbetsmetoder, agenda minut för minut, facilitering, idégenereri…
+- `intressentanalys` – Genomför intressentanalyser för offentlig sektor – identifierar intressenter inklusive grupper som sällan hörs (barn, framtida generationer, nationella minorite…
+- `projektplanering` – Tar fram projektdirektiv och projektplan för offentlig verksamhet – syfte, effektmål och projektmål, avgränsning, leveranser, arbetsnedbrytning (WBS), tidplan o…
+- `nyttorealisering` – Stödjer nyttorealisering i offentlig verksamhet – identifierar nyttor och negativa effekter med nyttokedjor, tar fram nyttoprofiler med indikatorer, nollmätning…
+- `forandringsledning` – Planerar och stödjer förändringar i offentlig verksamhet – förändringsbehov, nulägesanalys, målbild, förändringsberedskap, intressenter, förankring och delaktig…
+- `motessammanfattning` – Gör mötesanteckningar, transkript och stödord till en mötessammanfattning med beslut, åtgärdspunkter (vem gör vad till när), öppna frågor och en beslutslogg som…
+
+## Installation
+
+Claude Code:
+
+```
+/plugin install verksamhetsutvecklarens-verktygslada --marketplace baraninja/ai-verkstaden
+```
+
+Codex:
+
+```
+codex plugin marketplace add baraninja/ai-verkstaden
+codex plugin add verksamhetsutvecklarens-verktygslada@ai-verkstaden
+```
+
+Gemini CLI:
+
+```
+gemini skills install https://github.com/baraninja/ai-verkstaden.git --path plugins/verksamhetsutvecklarens-verktygslada/skills
+```
+
+Övriga plattformar och detaljer: `docs/installation.md`.

@@ -1,0 +1,48 @@
+id: jamstalldhetsanalys
+version: 0.1.0
+name:
+  sv: Jämställdhetsanalys
+  en: Gender equality analysis
+summary:
+  sv: Analysera om verksamhet, förslag och resursfördelning ger kvinnor och män samma möjligheter, med könsuppdelad statistik, 3R-frågor, intersektionellt perspektiv, jämställdhetsbudgetering och förslag till åtgärder och uppföljning.
+  en: Analyse whether services, proposals and resource allocation give women and men equal opportunities, using sex-disaggregated statistics, 3R questions, an intersectional perspective, gender budgeting and proposed actions and follow-up.
+category: public-administration
+tags: [jämställdhet, jämställdhetsintegrering, könsuppdelad statistik, jämställdhetsbudgetering, 3R, CEMR, intersektionalitet, resursfördelning]
+audiences: [utredare, analytiker, handlaggare, verksamhetsutvecklare, chefer, politiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör en jämställdhetsanalys av hur vi fördelar föreningsbidrag.
+  - Hur jämställdhetssäkrar vi förslaget om nya regler för färdtjänst?
+  - Vi har undertecknat CEMR-deklarationen – hur gör vi en analys av hemtjänsten?
+  - Vilken könsuppdelad statistik behöver vi för att följa upp försörjningsstödet?
+inputs:
+  - Verksamhet, förslag eller resursfördelning som ska analyseras
+  - Könsuppdelade data (gärna med antal) eller uppgift om vilka data som finns
+  - Mål och styrdokument
+outputs:
+  - Kartläggning med könsuppdelad statistik
+  - Analys av skillnader och möjliga förklaringar
+  - Åtgärdsförslag och könsuppdelade uppföljningsindikatorer
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [spreadsheet, code_execution, web_search, mcp]
+risk:
+  class: medel
+  notes: Underlag som kan påverka resursfördelning och beslut. Risk för stereotypa förklaringar och överdrivna slutsatser av små tal hanteras med krav på åtskillnad mellan utfall och orsak, källor och röjandekontroll. Avgör inte om diskriminering föreligger.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [jamstalldhetsintegrering, jamstalldhetsmyndigheten-vagledning, forordning-2001-100-officiell-statistik, jamstod-sou-2007-15, cemr-deklarationen, diskrimineringslagen-2008-567, regeringsformen-1974-152, kolada-rka]
+upstream: []
+related: [konsekvensanalys, beslutsunderlag, barnkonsekvensanalys, verksamhetsuppfoljning, kostnadsanalys, budgetanalys, rojanderiskbedomning, statistisk-analys, nyckeltalsanalys, rattsutredning, verksamhetsplanering]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

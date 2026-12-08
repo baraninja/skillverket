@@ -1,0 +1,19 @@
+id: nordic-statistics-database
+title: Nordic Statistics database
+author_org: Nordregio för Nordiska ministerrådet
+url: https://nordicstatistics.org/about
+type: statistik
+normative_status: officiell-rekommendation
+published: null
+version: null
+license_or_reuse: Öppna data med villkor; databasen får enligt sidan inte anges som källa för egen bearbetning – kontrollera
+  villkoren
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- internationell-jamforelse
+supports_claims:
+- Nordisk jämförande statistikdatabas (befolkning, arbetsmarknad, ekonomi, utbildning, miljö m.m.) som bygger på nationella
+  statistikbyråer och internationella källor.
+limitations: Harmonisering varierar mellan tabeller; läs definitioner per tabell.
+verification_status: verified

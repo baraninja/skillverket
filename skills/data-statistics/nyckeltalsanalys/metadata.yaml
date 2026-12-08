@@ -1,0 +1,48 @@
+id: nyckeltalsanalys
+version: 0.1.0
+name:
+  sv: Nyckeltalsanalys och benchmarking
+  en: KPI analysis and benchmarking
+summary:
+  sv: Använda nyckeltal och jämförelser för lärande – granska definitioner, välja jämförelsegrupp, normalisera, läsa kostnad, kvalitet och resultat tillsammans och undvika förhastade slutsatser av rankningar.
+  en: Use KPIs and comparisons for learning – review definitions, choose comparators, normalise, read cost, quality and outcomes together and avoid hasty conclusions from rankings.
+category: data-statistics
+tags: [nyckeltal, benchmarking, Kolada, jämförelser, liknande kommuner, åldersstandardisering, kostnad per invånare, RKA]
+audiences: [analytiker, ekonomer, verksamhetsutvecklare, utredare, chefer, politiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hur ligger vår äldreomsorg till jämfört med liknande kommuner?
+  - Varför är vår kostnad per elev högre än grannkommunens?
+  - Hjälp oss starta ett jämförelsenätverk för individ- och familjeomsorgen.
+inputs:
+  - Fråga och beslut
+  - Nyckeltal och värden (från Kolada eller annan källa)
+  - Kunskap om lokal organisation och regi
+outputs:
+  - Granskning av nyckeltalsdefinitioner
+  - Jämförelse med motiverad jämförelsegrupp och normalisering
+  - Triangulerad tolkning med alternativa förklaringar
+  - Förslag för lärande och uppföljning
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [mcp, code_execution]
+risk:
+  class: medel
+  notes: Jämförelser påverkar resursfördelning och bilden av verksamheter. Risk för feltolkade rankningar och definitionsskillnader hanteras med definitionsgranskning, triangulering och granskning av verksamhetsföreträdare.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [kolada-rka, kolada-api-v3, rka, skr-kommungruppsindelning-2023, goldstein-spiegelhalter-1996, kommunalekonomisk-utjamning, lag-2004-773-kommunalekonomisk-utjamning, socialstyrelsen-oppna-jamforelser, vardenisiffror, kommunallagen-2017-725]
+upstream: []
+related: [kommunanalys, statistisk-analys, kostnadsjamforelse, indikatorutveckling, svenska-datakallor, statistikvisualisering, verksamhetsuppfoljning, budgetanalys, aldreomsorgsanalys, skolresultatanalys]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

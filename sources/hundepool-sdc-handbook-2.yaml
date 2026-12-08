@@ -1,0 +1,19 @@
+id: hundepool-sdc-handbook-2
+title: Handbook on Statistical Disclosure Control (2nd edition)
+author_org: Hundepool, Domingo-Ferrer, Franconi, Giessing, Lenz, Naylor, Schulte Nordholt, Seri, De Wolf, Tent, Młodak, Gussenbauer, Wilak (ESSnet/STACE-projektet, samfinansierat av EU)
+url: https://sdctools.github.io/HandbookSDC
+type: metodhandbok
+normative_status: forskningsbaserad-metodik
+published: '2024'
+version: 2:a upplagan (onlineutgåva, sidan daterad juni 2026; upphovsrätt 2024)
+license_or_reuse: CC BY-SA 4.0 – citera och hänvisa; kopiera inte text in i AI-verkstadens CC-BY-material (dela-lika-villkoret).
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- enkatanalys
+- rojanderiskbedomning
+supports_claims:
+- Europeisk standardhandbok för statistisk röjandekontroll med kapitel om mikrodata, magnitudtabeller, frekvenstabeller och fjärråtkomst
+- Skyddsmetoder för tabeller omfattar bland annat primär och sekundär cellundertryckning samt Cell Key Method och riktad record swapping
+limitations: Metodhandbok, inte rättsligt bindande i Sverige. Exakta tröskelvärden för känslighetsregler är parametrar som varje statistikproducent själv fastställer.
+verification_status: verified

@@ -1,0 +1,18 @@
+id: uk-government-data-quality-framework
+title: The Government Data Quality Framework
+author_org: Government Data Quality Hub (UK Cabinet Office/ONS)
+url: https://www.gov.uk/government/publications/the-government-data-quality-framework
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2020-12-03'
+version: 2020 (med fallstudier 2021)
+license_or_reuse: Open Government Licence v3.0 (Crown copyright) – fri återanvändning med attribution
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- datakvalitetsgranskning
+supports_claims:
+- 'Datakvalitet bör bedömas utifrån sex dimensioner: fullständighet, unikhet, konsistens, aktualitet, giltighet och korrekthet'
+- Datakvalitet är 'fit for purpose' – samma data kan ha god kvalitet för ett syfte och dålig för ett annat
+limitations: Brittisk förvaltningskontext; publiceringsdatum bör dubbelkollas på sidan.
+verification_status: verified

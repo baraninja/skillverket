@@ -1,0 +1,48 @@
+id: intervjumetodik
+version: 0.1.0
+name:
+  sv: Intervjumetodik
+  en: Interview methodology
+summary:
+  sv: Planera och genomföra kvalitativa intervjuer och fokusgrupper med genomtänkt urval, intervjuguide, informationsbrev, dataskydd och etik, även med barn och personer i utsatt läge.
+  en: Plan and conduct qualitative interviews and focus groups with purposeful sampling, interview guides, information letters, data protection and ethics, including with children and vulnerable groups.
+category: research-analysis
+tags: [intervju, fokusgrupp, intervjuguide, informationsbrev, samtycke, GDPR, etikprövning, barn, transkribering]
+audiences: [utredare, analytiker, forskare, verksamhetsutvecklare, kvalitetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig skriva en intervjuguide för intervjuer med skolkuratorer.
+  - Behöver vi etikprövning för att intervjua brukare?
+  - Hur många fokusgrupper behöver vi och hur ska de sättas samman?
+inputs:
+  - Syfte och utredningsfrågor
+  - Målgrupper och tänkbara intervjupersoner
+  - Organisationens regler för dataskydd och informationshantering
+outputs:
+  - Intervjuplan med urval och form
+  - Intervjuguide
+  - Informationsbrev
+  - Underlag för bedömning av dataskydd och etikprövning
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [file_reading]
+risk:
+  class: medel
+  notes: Intervjuer kan beröra känsliga personuppgifter, barn och personer i utsatt läge. Skillen ger underlag men gör inga slutliga bedömningar av rättslig grund eller etikprövningsplikt.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [kvale-brinkmann-2014, krueger-casey-focus-groups, coreq-2007, etikprovningslagen-2003-460, gdpr-2016-679, dataskyddslagen-2018-218, osl-2009-400, tf-1949-105, barnkonventionen-lag-2018-1197, socialtjanstlagen-2025-400]
+upstream: []
+related: [tematisk-analys, enkatkonstruktion, workshopdesign, konsekvensbedomning-dataskydd, utredningsmetodik, rekryteringsprofil, barnkonsekvensanalys]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

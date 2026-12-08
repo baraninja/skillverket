@@ -1,0 +1,19 @@
+id: owasp-agentic-top10-2026
+title: OWASP Top 10 for Agentic Applications for 2026
+author_org: OWASP GenAI Security Project (Agentic Security Initiative)
+url: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
+type: etablerad-praxis
+normative_status: etablerad-praxis
+published: '2025-12-09'
+version: 2026 (ASI01–ASI10)
+license_or_reuse: CC BY-SA 4.0
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- ai-agentutvardering
+- aiv-security-reviewer
+- aiv-upstream-scout
+supports_claims:
+- De främsta riskerna för AI-agenter inkluderar kapning av agentens mål (ASI01), missbruk av verktyg (ASI02) och identitets- och behörighetsmissbruk (ASI03)
+limitations: Fullständig lista ska läsas på källan; ny version kan komma 2027.
+verification_status: verified

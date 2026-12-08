@@ -1,0 +1,50 @@
+id: remissammanstallning
+version: 0.1.0
+name:
+  sv: Remissammanställning och remissanalys
+  en: Consultation response analysis
+summary:
+  sv: Sammanställa många remissvar med remissregister, kodning per förslag, tematisk analys av argument, ordagranna citat och full spårbarhet – utan att förväxla antal med vikt.
+  en: Compile many consultation responses with a response register, coding per proposal, thematic analysis of arguments, verbatim quotes and full traceability – without confusing count with weight.
+category: public-administration
+tags: [remissammanställning, remissutfall, remissvar, kodning, tematisk analys, spårbarhet, konsultation, medborgardialog]
+audiences: [utredare, analytiker, handlaggare, chefer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Sammanställ de 45 remissvaren på vår översiktsplan per förslag.
+  - Vilka remissinstanser var kritiska till finansieringen och varför?
+  - Granska vår remissammanställning – stämmer kodningen?
+inputs:
+  - Remissvaren (text eller filer) och remisslistan
+  - Remissunderlagets förslag och disposition
+  - Syfte och mottagare för sammanställningen
+outputs:
+  - Remissregister med svarsfrekvens
+  - Kodningstabell instans × förslag med belägg
+  - Tematisk redovisning med citat
+  - Sammanfattning av remissutfallet och spårbarhetstabell
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [document_reading, code_execution, mcp]
+risk:
+  class: medel
+  notes: Felkodning eller felattribuering kan ge en missvisande bild av remissutfallet inför beslut. Hanteras med belägg per kodning, stickprov, spårbarhet och förbud mot egen viktning. Svar från enskilda kan innehålla personuppgifter.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [sb-pm-2021-1-svara-pa-remiss-rev-2026, regeringen-remisser, i-dot-ai-themefinder, braun-clarke-2006, tf-1949-105, osl-2009-400, gdpr-2016-679]
+upstream:
+  - {repo: i-dot-ai/themefinder, path: README.md, commit: 09918eb213e022677fbfe04cbb3d6443f8607d2c, relation: technical-reference, license: MIT, notes: Stegvis pipeline för temaanalys av konsultationssvar. Endast beskriven med egna ord.}
+  - {repo: i-dot-ai/consult, path: README.md, commit: e3e9e00ffcf08184661ccec21bd6d5ba81da50df, relation: method-reference, license: MIT, notes: Människor fastställer teman innan AI kopplar dem till svar. Endast beskriven med egna ord.}
+related: [remissvar, tematisk-analys, textklassificering, enkatanalys, beslutsunderlag, tjansteskrivelse, lagstiftningsprocess]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

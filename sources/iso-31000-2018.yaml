@@ -1,0 +1,18 @@
+id: iso-31000-2018
+title: ISO 31000:2018 – Risk management – Guidelines
+author_org: ISO/TC 262
+url: https://www.iso.org/standard/65694.html
+type: standard
+normative_status: etablerad-praxis
+published: '2018'
+version: ISO 31000:2018
+license_or_reuse: Copyright ISO/IEC – hänvisa endast till namn och nummer; återge inte text, tabeller eller definitioner
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- riskanalys
+- intern-kontroll
+supports_claims:
+- 'Riskhantering beskrivs som en iterativ process: kontext, riskidentifiering, riskanalys, riskvärdering och riskbehandling, med kommunikation och uppföljning'
+limitations: Hänvisa endast till namn och nummer. ISO:s sida blockerar automatisk kontroll. ISO/TC 262 arbetar med revision – kontrollera status.
+verification_status: partially-verified

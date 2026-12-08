@@ -1,0 +1,16 @@
+{
+  "name": "kommunikatorens-verktygslada",
+  "version": "0.1.0",
+  "description": "Klarspråk, målgruppsanpassning, tillgänglighet, kommunikationsplanering och rapporter.",
+  "author": {
+    "name": "AI-verkstaden"
+  },
+  "license": "CC-BY-4.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AI-verkstaden: Kommunikatörens verktygslåda",
+    "shortDescription": "Klarspråk, målgruppsanpassning, tillgänglighet, kommunikationsplanering och rapporter.",
+    "developerName": "AI-verkstaden",
+    "category": "Productivity"
+  }
+}

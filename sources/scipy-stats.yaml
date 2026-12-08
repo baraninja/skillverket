@@ -1,0 +1,17 @@
+id: scipy-stats
+title: SciPy – Statistical functions (scipy.stats)
+author_org: SciPy-utvecklarna (öppen källkod, BSD-licens)
+url: https://docs.scipy.org/doc/scipy/reference/stats.html
+type: verktyg
+normative_status: etablerad-praxis
+published: null
+version: stable (aktuell dokumentation)
+license_or_reuse: BSD 3-Clause.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- statistisk-analys
+supports_claims:
+- scipy.stats innehåller vanliga test (t-test, Mann–Whitney, chi-två, Fishers exakta test, korrelationer) och sannolikhetsfördelningar.
+limitations: Programvarudokumentation; säger inget om när en metod är lämplig.
+verification_status: verified

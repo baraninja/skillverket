@@ -1,0 +1,46 @@
+id: projektplanering
+version: 0.1.0
+name:
+  sv: Projektplanering
+  en: Project planning
+summary:
+  sv: Ta fram projektdirektiv och projektplaner med effekt- och projektmål, avgränsning, WBS, tidplan, budget, organisation, risker och överlämning till linjen.
+  en: Draft project mandates and plans with outcome and output goals, scope, WBS, schedule, budget, governance, risks and handover to operations.
+category: management-operations
+tags: [projektplan, projektdirektiv, effektmål, projektmål, WBS, tidplan, styrgrupp, beställare, överlämning]
+audiences: [projektledare, verksamhetsutvecklare, chefer, digitaliseringsstrateger]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig skriva en projektplan för införandet av en ny e-tjänst.
+  - Vad ska stå i ett projektdirektiv?
+  - Hur bygger jag en realistisk tidplan när vi måste upphandla?
+inputs:
+  - Uppdrag, beslut eller direktiv
+  - Ramar för tid, budget och resurser
+  - Organisationens projektmodell och mallar, om sådana finns
+outputs:
+  - Utkast till projektdirektiv eller projektplan
+  - WBS, tidplan med beslutspunkter, riskregister
+  - Lista med öppna frågor till beställaren
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: Allmänt metodstöd. Budget och tider ska komma från användaren eller märkas som antaganden. Hänvisar till upphandlare, DSO och HR för rättsliga moment.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [kommunallagen-2017-725, myndighetsforordningen-2007-515, lou-2016-1145, upphandlingsmyndigheten, mbl-1976-580, afs-2023-1-sam, gdpr-2016-679, dos-lagen-2018-1937, spraklagen-2009-600, digg-vagledning-nyttorealisering]
+upstream: []
+related: [nyttorealisering, prioriteringsmatris, portfoljstyrning, riskanalys, kommunikationsplanering, upphandlingsforberedelse, kravspecifikation, projektutvardering, forandringsledning, resursplanering, beslutsunderlag]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

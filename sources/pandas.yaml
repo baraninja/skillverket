@@ -1,0 +1,18 @@
+id: pandas
+title: pandas – Python Data Analysis Library
+author_org: pandas-utvecklarna (öppen källkod, BSD-licens, NumFOCUS)
+url: https://pandas.pydata.org/docs/
+type: verktyg
+normative_status: etablerad-praxis
+published: null
+version: 3.x (skriptet testat med 3.1.2)
+license_or_reuse: BSD 3-Clause.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- datakvalitetsgranskning
+- statistisk-analys
+supports_claims:
+- pandas läser CSV- och Excelfiler och kan beräkna saknade värden, dubbletter och deskriptiv statistik per kolumn.
+limitations: Excel-läsning kräver openpyxl. Från version 3 lagras text som datatypen str i stället för object.
+verification_status: verified

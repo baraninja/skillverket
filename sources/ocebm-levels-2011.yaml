@@ -1,0 +1,19 @@
+id: ocebm-levels-2011
+title: The Oxford 2011 Levels of Evidence
+author_org: OCEBM Levels of Evidence Working Group, Oxford Centre for Evidence-Based Medicine
+url: https://www.cebm.ox.ac.uk/resources/levels-of-evidence/ocebm-levels-of-evidence
+type: metodhandbok
+normative_status: etablerad-praxis
+published: '2011'
+version: '2011'
+license_or_reuse: Fritt tillgänglig – hänvisa; återge inte tabellen
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- evidensgradering
+supports_claims:
+- OCEBM-nivåerna rangordnar studietyper per frågetyp (t.ex. diagnostik, prognos, behandlingsnytta, skador) och ger inga rekommendationer
+  i sig.
+limitations: Utvecklad för klinisk medicin. Nivåerna är en snabbheuristik och ersätter inte en bedömning av den samlade evidensen
+  som i GRADE.
+verification_status: partially-verified

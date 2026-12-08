@@ -1,0 +1,62 @@
+id: automatiseringsanalys
+version: 0.1.0
+name:
+  sv: Automatiseringsanalys
+  en: Automation analysis
+summary:
+  sv: Bedöm vilka processer som lämpar sig för automatisering, välj mellan processdesign, integration, RPA, regelmotor och AI, och pröva ramarna för automatiserat beslutsfattande, nytta, medarbetarpåverkan och uppföljning.
+  en: Assess which processes suit automation, choose between process redesign, integration, RPA, rules engines and AI, and check the framework for automated decision-making, benefits, staff impact and monitoring.
+category: digital-ai
+tags: [automatisering, automatiserat beslutsfattande, RPA, regelmotor, förvaltningslagen 28 §, delegationsordning, kommunallagen, nyttokalkyl, MBL, undantagshantering]
+audiences: [verksamhetsutvecklare, digitaliseringsstrateger, handlaggare, jurister, chefer, projektledare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vilka av våra handläggningsprocesser kan automatiseras?
+  - Ska vi använda RPA eller AI för fakturahanteringen?
+  - Vad krävs för att nämnden ska kunna delegera beslut till en automatiserad beslutsfunktion?
+  - Räkna på nyttan av att automatisera kontering av fakturor.
+inputs:
+  - Processbeskrivning eller kandidatlista med volymer och mål
+  - Uppgifter om system, data och regler
+  - Eventuella befintliga beslut om delegation och automatisering
+outputs:
+  - Kandidatbedömning och lösningsval med motivering
+  - Lista över rättsliga frågor för automatiserat beslutsfattande till jurist
+  - Nyttokalkyl med intervall
+  - Plan för medarbetare, övervakning, undantag och regeldokumentation
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [code_execution]
+risk:
+  class: medel
+  notes: Underlag för beslut som kan leda till automatiserade myndighetsbeslut. Risker – automatisering utan rättsligt stöd, dåliga motiveringar, felaktigt hanterade undantag och överskattad nytta – hanteras genom kontrollfrågor som lämnas till jurist, krav på regeldokumentation och undantagshantering samt kalkyl med intervall. Skillen avgör inte om ett beslut lagligen får automatiseras.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources:
+  - forvaltningslagen-2017-900
+  - kommunallagen-2017-725
+  - gdpr-2016-679
+  - eu-ai-act-2024-1689
+  - eu-ai-omnibus-2026-1744
+  - imy-ai-och-gdpr
+  - osl-2009-400
+  - mbl-1976-580
+  - afs-2023-1-sam
+  - afs-2023-2-osa
+  - arbetsmiljolagen-1977-1160
+  - digg-vagledning-nyttorealisering
+  - digg-imy-riktlinjer-generativ-ai
+upstream: []
+related: [processkartlaggning, ai-anvandningsfall, ai-riskbedomning, ai-agentutvardering, nyttorealisering, forandringsledning, konsekvensbedomning-dataskydd, rattsutredning, intern-kontroll, kravspecifikation]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version. Förvaltningslagen 28, 31, 32 §§ och kommunallagen 6 kap. 37–38, 40 §§ kontrollerade mot riksdagen.se.}

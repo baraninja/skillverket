@@ -1,0 +1,17 @@
+id: iso-8000
+title: ISO 8000 – Data quality (standardserie)
+author_org: ISO/TC 184/SC 4
+url: https://www.iso.org/
+type: standard
+normative_status: etablerad-praxis
+published: '2022'
+version: Flerdelad serie (t.ex. ISO 8000-1:2022, ISO 8000-8)
+license_or_reuse: Copyright ISO/IEC – hänvisa endast till namn och nummer; återge inte text, tabeller eller definitioner
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- datakvalitetsgranskning
+supports_claims:
+- Det finns en internationell standardserie för datakvalitet och masterdata (ISO 8000)
+limitations: Hänvisa endast till namn – texten är upphovsrättsskyddad och avgiftsbelagd. ISO:s webbplats blockerar automatisk kontroll.
+verification_status: partially-verified

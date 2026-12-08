@@ -1,0 +1,18 @@
+id: uk-analysis-functional-standard
+title: 'Government Functional Standard GovS 010: Analysis'
+author_org: UK Government Analysis Function
+url: https://www.gov.uk/government/publications/government-analysis-functional-standard--2
+type: standard
+normative_status: officiell-rekommendation
+published: '2024'
+version: Version 2
+license_or_reuse: Open Government Licence v3.0 (Crown copyright) – fri återanvändning med attribution
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- statistisk-analys
+- datakvalitetsgranskning
+supports_claims:
+- Analys i offentlig förvaltning bör följa en dokumenterad standard för planering, kvalitetssäkring och kommunikation av osäkerhet
+limitations: Versionsnummer och datum bör kontrolleras på sidan.
+verification_status: partially-verified

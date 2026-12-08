@@ -1,0 +1,18 @@
+id: scb-sni-2025
+title: Standard för svensk näringsgrensindelning (SNI) – SNI 2025
+author_org: SCB – Statistiska centralbyrån
+url: https://www.scb.se/dokumentation/klassifikationer-och-standarder/standard-for-svensk-naringsgrensindelning-sni/
+type: standard
+normative_status: officiell-rekommendation
+published: '2025'
+version: SNI 2025 (ersätter SNI 2007)
+license_or_reuse: Offentlig publikation – fri att använda med källangivelse.
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- datakvalitetsgranskning
+supports_claims:
+- SNI 2025 bygger på NACE Rev. 2.1, är identisk med NACE på de fyra första nivåerna och ersätter SNI 2007.
+- SCB:s statistik går över till SNI 2025 med start 2026, vilket ger tidsseriebrott för branschfördelad statistik.
+limitations: Exakta övergångsår varierar mellan statistikprodukter; kontrollera respektive produkts dokumentation.
+verification_status: partially-verified

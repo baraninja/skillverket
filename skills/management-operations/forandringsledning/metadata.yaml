@@ -1,0 +1,50 @@
+id: forandringsledning
+version: 0.1.0
+name:
+  sv: Förändringsledning
+  en: Change management
+summary:
+  sv: Planera, genomföra och följa upp förändringar i offentlig verksamhet med stöd av implementeringsforskning och svenska krav på samverkan, MBL-förhandling och riskbedömning av arbetsmiljön.
+  en: Plan, implement and follow up organisational change in the Swedish public sector using implementation science and Swedish requirements on co-determination, union negotiation and work environment risk assessment.
+category: management-operations
+tags: [förändringsledning, implementering, förändringsberedskap, CFIR, NIRN, MBL, samverkan, riskbedömning, AFS 2023:1, organisatorisk och social arbetsmiljö, omorganisation]
+audiences: [chefer, verksamhetsutvecklare, projektledare, hr-specialister, kvalitetsutvecklare, digitaliseringsstrateger]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig göra en förändringsplan för att slå ihop två hemtjänstområden.
+  - I vilken ordning ska riskbedömning, MBL-förhandling och beslut ske vid en omorganisation?
+  - Varför har vårt nya arbetssätt inte fått fäste? Analysera hindren.
+  - Vad vet forskningen om Kotters modell och ADKAR?
+inputs:
+  - Vilken förändring, varför och vem som beslutar
+  - Nuläge, berörda grupper och tidsramar
+  - Eventuella underlag på gruppnivå (medarbetarundersökning, uppföljning)
+outputs:
+  - Förändringsplan med målbild, delaktighet, kommunikation, kompetens och genomförande i faser
+  - Tidslinje med riskbedömning och förhandling före beslut
+  - Analys av hinder och möjliggörare (CFIR 2.0)
+  - Utkast och mall för riskbedömning inför ändring i verksamheten
+  - Plan för uppföljning av genomförande, effekter och arbetsmiljö
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [web_search]
+risk:
+  class: medel
+  notes: Påverkar medarbetares arbetssituation och arbetsmiljö. Skillen bedömer inte enskilda medarbetare, fattar inga arbetsrättsliga beslut och ersätter inte arbetsgivarens riskbedömning eller förhandling. HR och skyddsombud ska medverka före beslut.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [weiner-2009, fixsen-2005-nirn, cfir-2-0, socialstyrelsen-implementering, stouten-2018, kotter-1995, appelbaum-2012-kotter, cummings-2016-lewin, lewin-1947, mbl-1976-580, arbetsmiljolagen-1977-1160, afs-2023-1-sam, afs-2023-2-osa, av-vagledning-osa, skr-avtal-samverkan-arbetsmiljo, arbetsgivarverket-samverkan-for-framtiden, kommunallagen-2017-725]
+upstream: []
+related: [intressentanalys, processkartlaggning, organisationsforandring-hr, arbetsmiljoanalys, kommunikationsplanering, internkommunikation, riskanalys, projektplanering, nyttorealisering, effektutvardering, politisk-implementering, utbildningsbehovsanalys, medarbetarundersokning, barnkonsekvensanalys, samverkansplanering]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

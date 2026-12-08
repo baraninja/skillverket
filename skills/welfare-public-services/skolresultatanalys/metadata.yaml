@@ -1,0 +1,57 @@
+id: skolresultatanalys
+version: 0.1.0
+name:
+  sv: Analys av skolresultat
+  en: School results analysis
+summary:
+  sv: Analysera meritvärde, behörighet, betyg, nationella prov och Salsa på skolenhets- och huvudmannanivå som underlag för systematiskt kvalitetsarbete – med hänsyn till små kohorter, betygsättning och nytt betygssystem.
+  en: Analyse merit values, eligibility, grades, national tests and Salsa at school and provider level for systematic quality work – accounting for small cohorts, grading practice and the new grading system.
+category: welfare-public-services
+tags: [skolresultat, meritvärde, behörighet, nationella prov, Salsa, betyg, likvärdighet, systematiskt kvalitetsarbete, kvalitetsrapport, förskola]
+audiences: [analytiker, kvalitetsutvecklare, chefer, utredare, politiker, statistiker]
+sectors: [kommun, stat]
+example_prompts:
+  - Analysera våra skolresultat inför kvalitetsrapporten.
+  - Varför har behörigheten till gymnasiet sjunkit?
+  - Hur ska vi tolka Salsa-värdena för våra skolor?
+  - Sätter våra skolor högre betyg än provresultaten motiverar?
+inputs:
+  - Syfte och nivå (huvudman, skolenhet)
+  - Resultatdata (hämtade med verktyg eller inklistrade)
+  - Lokal kunskap om organisation och elevsammansättning
+outputs:
+  - Resultattabell med källor och antal elever
+  - Analys av utveckling, skillnader, likvärdighet och Salsa
+  - Möjliga förklaringar och lokala fördjupningsfrågor
+  - Utvecklingsområden för kvalitetsarbetet
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [mcp, web_search, code_execution, spreadsheet]
+risk:
+  class: medel
+  notes: Analyser kan påverka resursfördelning och bilden av enskilda skolor. Endast aggregerade data; uppgifter om enskilda elever avvisas. Felrisker (övertolkning av små kohorter, betygsinflation, Salsa som rangordning, tidsseriebrott) hanteras med krav på antal elever, reservationer och mänsklig granskning.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources:
+  - skollagen-2010-800
+  - prop-2025-26-197-likvardigt-betygssystem
+  - skolverket-statistik
+  - skolverket-salsa
+  - kolada-rka
+  - skr-kommungruppsindelning-2023
+  - osl-2009-400
+  - asa-p-values-2016
+upstream: []
+related: [kommunanalys, statistisk-analys, statistikvisualisering, effektutvardering, rotorsaksanalys, enkatkonstruktion, nyckeltalsanalys, verksamhetsuppfoljning, beslutsunderlag, svenska-datakallor]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version. Skollagen 4 kap., nytt betygssystem (riksdagsbeslut 2026-06-09), status för nationella prov och Salsa kontrollerade 2026-12-08.}

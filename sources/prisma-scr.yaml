@@ -1,0 +1,18 @@
+id: prisma-scr
+title: 'PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation'
+author_org: Tricco AC, Lillie E, Zarin W m.fl.; Annals of Internal Medicine 2018;169(7):467–473
+url: https://www.prisma-statement.org/scoping
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2018-10-02'
+version: PRISMA-ScR (20 + 2 valfria punkter)
+license_or_reuse: Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord (checklistan finns fritt på prisma-statement.org)
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- forskningsoversikt
+supports_claims:
+- En scopingöversikt kartlägger forskningsfältets omfattning och kunskapsluckor snarare än att besvara en effektfråga
+- Kvalitetsgranskning av ingående studier är valfri i en scopingöversikt
+limitations: Rapporteringsriktlinje; metodstegen beskrivs i JBI-manualen och Arksey & O'Malley 2005.
+verification_status: verified

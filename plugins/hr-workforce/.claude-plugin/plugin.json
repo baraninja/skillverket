@@ -1,0 +1,19 @@
+{
+  "name": "hr-workforce",
+  "version": "0.1.0",
+  "displayName": "AI-verkstaden: HR och kompetensförsörjning",
+  "description": "Kompetensförsörjning, personalanalys, rekrytering, arbetsmiljö, bemanning och organisationsutveckling.",
+  "author": {
+    "name": "AI-verkstaden"
+  },
+  "homepage": "https://github.com/baraninja/ai-verkstaden",
+  "repository": "https://github.com/baraninja/ai-verkstaden",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "offentlig-sektor",
+    "kommun",
+    "region",
+    "myndighet",
+    "hr-workforce"
+  ]
+}

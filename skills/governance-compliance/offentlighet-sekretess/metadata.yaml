@@ -1,0 +1,45 @@
+id: offentlighet-sekretess
+version: 0.1.0
+name:
+  sv: Offentlighet och sekretess – stöd för prövning
+  en: Public access and secrecy – support for review of requests
+summary:
+  sv: Strukturerad, preliminär analys inför prövning av begäran om allmän handling – allmän handling enligt TF, sekretess enligt OSL, skaderekvisit, maskering och sekretessbrytande regler – där behörig tjänsteperson eller myndigheten fattar beslut.
+  en: Structured, preliminary analysis before reviewing requests for official documents under the Freedom of the Press Act and the Public Access to Information and Secrecy Act, with the decision made by the competent official or authority.
+category: governance-compliance
+tags: [offentlighetsprincipen, allmän handling, sekretess, OSL, tryckfrihetsförordningen, utlämnande, maskering, menprövning, skaderekvisit]
+audiences: [registratorer, handlaggare, jurister, administratorer, chefer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vi har fått en begäran om alla anbud i en upphandling – hur prövar vi den?
+  - Är ett ej skickat utkast en allmän handling?
+  - Vilka uppgifter i den här utredningen behöver maskeras?
+inputs:
+  - Beskrivning av begäran och handlingarna (utan sekretessbelagda detaljer)
+  - Verksamhet och organisatoriska förhållanden (nämnd, myndighet)
+outputs:
+  - Preliminär analys per uppgift med bestämmelser och rekvisit
+  - Förslag till hantering och maskering
+  - Lista över vad som ska prövas av behörig och jurist
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: hog
+  notes: Myndighetsutövning och grundlagsskyddade rättigheter. Skillen ger endast preliminär analys och formulerar aldrig beslut; prövningen görs av behörig tjänsteperson eller myndigheten och osäkra fall granskas av jurist. Sekretessbelagda uppgifter ska inte föras in i AI-tjänster som inte är godkända för det. Dokumenterad mänsklig granskning krävs före skarp användning.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [tf-1949-105, osl-2009-400, forvaltningslagen-2017-900, arkivlagen-1990-782, gdpr-2016-679]
+upstream: []
+related: [informationshantering, informationsklassning, konsekvensbedomning-dataskydd, rattsutredning, upphandlingsforberedelse]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

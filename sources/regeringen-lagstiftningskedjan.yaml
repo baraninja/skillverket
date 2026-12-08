@@ -1,0 +1,18 @@
+id: regeringen-lagstiftningskedjan
+title: Beskrivning av stegen i lagstiftningskedjan
+author_org: Regeringskansliet
+url: https://regeringen.se/om-webbplatsen/beskrivning-av-stegen-i-lagstiftningskedjan/
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2026'
+version: Löpande webbsida
+license_or_reuse: Citera kortare avsnitt med källhänvisning
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- lagstiftningsprocess
+supports_claims:
+- Lagstiftningskedjan omfattar kommittédirektiv, Ds eller SOU, remiss, lagrådsremiss och proposition
+- Lagar som bygger på EU-beslut börjar ofta med ett kommissionsförslag; regeringen kan lämna en faktapromemoria till riksdagen och samråder med riksdagens utskott och EU-nämnden; ett direktiv ska genomföras i svensk rätt medan en förordning gäller direkt
+limitations: Populärbeskrivning av typfallet; alla lagförslag går inte igenom alla steg (t.ex. Lagrådets yttrande kan undvaras i vissa fall).
+verification_status: verified

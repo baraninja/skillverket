@@ -1,0 +1,47 @@
+id: nyttorealisering
+version: 0.1.0
+name:
+  sv: Nyttorealisering
+  en: Benefits realisation
+summary:
+  sv: Identifiera, specificera och följa upp nyttor och negativa effekter med nyttokedjor, nyttoprofiler, nollmätning och nyttoägare i linjen.
+  en: Identify, specify and track benefits and dis-benefits with benefit chains, profiles, baselines and benefit owners in operations.
+category: management-operations
+tags: [nyttorealisering, nyttoanalys, effekthemtagning, nyttoprofil, nyttoregister, nollmätning, digitalisering, Digg]
+audiences: [projektledare, verksamhetsutvecklare, digitaliseringsstrateger, chefer, ekonomer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vilka nyttor ger vår nya e-tjänst och hur mäter vi dem?
+  - Hjälp mig göra en nyttorealiseringsplan.
+  - Varför uteblev nyttorna av det nya systemet?
+inputs:
+  - Beskrivning av insatsen och dess mål
+  - Volymer, tider och kostnader i nuläget
+  - Organisationens modell för nyttorealisering, om sådan finns
+outputs:
+  - Nyttokedja och nyttoregister
+  - Nyttoprofiler och nyttorealiseringsplan
+  - Uppföljningsrapport
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [code_execution]
+risk:
+  class: lag
+  notes: Allmänt metodstöd. Risk för överdrivna nyttor hanteras genom krav på källor, intervall och åtskillnad mellan frigjord tid och besparing.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [digg-vagledning-nyttorealisering, uk-benefits-management-workbook-2026, hm-treasury-green-book-2026, regeringen-pm-digitaliseringsmyndigheten-2026, kommunallagen-2017-725]
+upstream: []
+related: [projektplanering, kostnadsnyttoanalys, investeringsbedomning, effektutvardering, indikatorutveckling, verksamhetsuppfoljning, portfoljstyrning, prioriteringsmatris, rotorsaksanalys]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

@@ -1,0 +1,19 @@
+id: i-dot-ai-themefinder
+title: ThemeFinder och Consult – LLM-stödd temaanalys av konsultationssvar med mänsklig granskning
+author_org: i.AI (Incubator for Artificial Intelligence), brittiska regeringen
+url: https://github.com/i-dot-ai/themefinder
+type: verktyg
+normative_status: etablerad-praxis
+published: '2026'
+version: themefinder v0.8.2 (commit 09918eb); consult 2.1.0 (commit e3e9e00, https://github.com/i-dot-ai/consult)
+license_or_reuse: MIT
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- remissammanstallning
+supports_claims:
+- ThemeFinder analyserar fråga–svar-data i steg - sentiment och position, temagenerering, kondensering, förfining och kartläggning av svar till teman (flera teman per svar)
+- Consult låter människor granska, redigera och fastställa teman innan AI kopplar dem till enskilda svar
+- Båda projekten anges av utvecklaren som inkubationsprojekt som inte rekommenderas för kritiska användningsfall
+limitations: Tekniskt referensverktyg för engelskspråkiga konsultationer; inte utvärderat för svenska remissvar. Kräver extern språkmodell – bedöm informationssäkerhet före användning.
+verification_status: verified

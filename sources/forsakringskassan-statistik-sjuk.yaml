@@ -1,0 +1,17 @@
+id: forsakringskassan-statistik-sjuk
+title: Statistik om sjukpenning och rehabiliteringspenning (inkl. sjukfrånvaro efter bransch, sektor och yrke)
+author_org: Försäkringskassan
+url: https://www.forsakringskassan.se/statistik-och-analys/sjuk/statistik-inom-omradet-sjuk---sjukpenning-och-rehabiliteringspenning
+type: statistik
+normative_status: officiell-rekommendation
+published: '2026'
+version: Löpande
+license_or_reuse: Öppna data; ange källa
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- sjukfranvaroanalys
+supports_claims:
+- Försäkringskassan publicerar statistik om sjukfall med sjukpenning (från dag 15) efter bl.a. sektor, bransch, yrke och diagnos samt sjukpenningtal
+limitations: Försäkringskassans statistik omfattar sjukfall med sjukpenning, normalt från dag 15; arbetsgivarperioden (dag 1–14) ingår inte. Därför inte direkt jämförbar med arbetsgivarens sjukfrånvaro i procent av ordinarie arbetstid.
+verification_status: verified

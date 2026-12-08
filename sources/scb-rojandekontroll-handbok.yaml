@@ -1,0 +1,25 @@
+id: scb-rojandekontroll-handbok
+title: Handbok i statistisk röjandekontroll
+author_org: SCB – Statistiska centralbyrån (arbetsgrupp under Rådet för den officiella statistiken)
+url: https://www.scb.se/contentassets/0cd92207266d40eb8829244d51d90b94/handbok-i-statistisk-rojandekontroll.pdf
+type: metodhandbok
+normative_status: officiell-rekommendation
+published: '2015'
+version: '2015'
+license_or_reuse: Offentlig publikation – fri att citera med källangivelse.
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- enkatanalys
+- svenska-datakallor
+- rojanderiskbedomning
+- datakvalitetsgranskning
+- statistisk-analys
+- kompetensforsorjningsanalys
+- sjukfranvaroanalys
+supports_claims:
+- Statistik som redovisas i tabeller kan röja uppgifter om enskilda, särskilt vid små celler, dominanta uppgiftslämnare och länkade tabeller.
+- Skyddsmetoder omfattar bland annat undertryckning av celler, sammanslagning av kategorier och störningsmetoder.
+- SCB använder Cell Key Method (CKM) för viss registerbaserad statistik, vilket innebär att små slumpmässiga avvikelser läggs till och att summor inte alltid stämmer med delarna (scb.se/FAQ-CKM, kontrollerad 2026-12-08).
+limitations: Handboken är från 2015; SCB:s arbete med CKM är senare och beskrivs på scb.se. Ger inga fasta gränsvärden som gäller alla statistikområden.
+verification_status: verified

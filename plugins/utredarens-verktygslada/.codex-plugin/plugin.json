@@ -1,0 +1,16 @@
+{
+  "name": "utredarens-verktygslada",
+  "version": "0.1.0",
+  "description": "Från forskningsöversikt och faktagranskning till konsekvensanalys och färdigt beslutsunderlag.",
+  "author": {
+    "name": "AI-verkstaden"
+  },
+  "license": "CC-BY-4.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AI-verkstaden: Utredarens verktygslåda",
+    "shortDescription": "Från forskningsöversikt och faktagranskning till konsekvensanalys och färdigt beslutsunderlag.",
+    "developerName": "AI-verkstaden",
+    "category": "Productivity"
+  }
+}

@@ -1,0 +1,50 @@
+id: processkartlaggning
+version: 0.1.0
+name:
+  sv: Processkartläggning
+  en: Process mapping
+summary:
+  sv: Kartlägga och analysera verksamhetsprocesser med SIPOC, simbanor, RACI och tidsmått, och ta fram önskat läge och en förbättringslogg med hänsyn till rättssäkerhet.
+  en: Map and analyse public sector processes with SIPOC, swimlanes, RACI and time measures, and develop a target state and improvement backlog that respects legal safeguards.
+category: management-operations
+tags: [processkartläggning, SIPOC, simbana, RACI, ledtid, flödeseffektivitet, lean, BPMN, Mermaid, verksamhetsutveckling]
+audiences: [verksamhetsutvecklare, kvalitetsutvecklare, chefer, handlaggare, projektledare, digitaliseringsstrateger]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig kartlägga processen för bygglov och förklara varför handläggningen tar så lång tid.
+  - Gör en simbana av de här intervjuanteckningarna, som tabell och Mermaid-kod.
+  - Ta fram en frågeguide inför en processworkshop om fakturahantering.
+  - Vilka förbättringar kan vi pröva i vår ärendeprocess, och hur följer vi upp dem?
+inputs:
+  - Vilken process och varför den ska kartläggas
+  - Rutiner, intervjuanteckningar eller workshopdokumentation
+  - Ärendedata med tidsstämplar om sådana finns
+outputs:
+  - SIPOC-tabell och avgränsning
+  - Simbana som tabell och Mermaid-kod, RACI vid behov
+  - Analys av tider, överlämningar, flaskhalsar, dubbelarbete och beroenden
+  - Önskat läge och förbättringslogg med mått för uppföljning
+  - Frågeguide för intervjuer och workshoppar
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [code_execution]
+risk:
+  class: lag
+  notes: Allmänt metodstöd. Förslag som påverkar myndighetsutövning, informationsflöden med personuppgifter eller medarbetarnas arbetssituation markeras för juridisk granskning, riskbedömning och samverkan. Inga bedömningar av enskilda medarbetare.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [sipoc, bpmn-2-0-2, mermaid-flowchart, modig-ahlstrom-lean, radnor-holweg-waring-2012, radnor-osborne-2013-lean, forvaltningslagen-2017-900, kommunallagen-2017-725, osl-2009-400, afs-2023-1-sam, mbl-1976-580]
+upstream: []
+related: [rotorsaksanalys, forandringsledning, intressentanalys, automatiseringsanalys, verksamhetsarkitektur, workshopdesign, intervjumetodik, kvalitetsledning, nyttorealisering, verksamhetsuppfoljning, informationshantering]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

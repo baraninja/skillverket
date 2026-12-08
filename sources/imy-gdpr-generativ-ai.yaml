@@ -1,0 +1,21 @@
+id: imy-gdpr-generativ-ai
+title: GDPR vid användning av generativ AI
+author_org: Integritetsskyddsmyndigheten (IMY)
+url: https://www.imy.se/publikationer/gdpr-vid-anvandning-av-generativ-ai/
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2025-02-05'
+version: '2025'
+license_or_reuse: Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- ai-agentutvardering
+- konsekvensbedomning-dataskydd
+- ai-riskbedomning
+- ai-anvandningsfall
+- promptdesign
+supports_claims:
+- Användning av generativ AI med personuppgifter kräver rättslig grund, ändamålsbegränsning och ofta en konsekvensbedömning
+limitations: ''
+verification_status: verified

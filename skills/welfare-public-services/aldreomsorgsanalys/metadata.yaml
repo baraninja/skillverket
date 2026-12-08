@@ -1,0 +1,61 @@
+id: aldreomsorgsanalys
+version: 0.1.0
+name:
+  sv: Verksamhetsanalys i äldreomsorgen
+  en: Elderly care performance analysis
+summary:
+  sv: Analysera äldreomsorgens kvalitet, kostnader, personal och framtida behov på aggregerad nivå med Kolada, Öppna jämförelser och Socialstyrelsens brukarundersökning – med rätt jämförelsegrupp och tydliga reservationer.
+  en: Analyse quality, costs, staffing and future needs in municipal elderly care at aggregate level using Kolada and national comparisons, with appropriate peer groups and clear caveats.
+category: welfare-public-services
+tags: [äldreomsorg, hemtjänst, särskilt boende, Kolada, Öppna jämförelser, brukarundersökning, kostnad per brukare, kontinuitet, verksamhetsanalys]
+audiences: [analytiker, kvalitetsutvecklare, verksamhetsutvecklare, chefer, ekonomer, politiker]
+sectors: [kommun]
+example_prompts:
+  - Varför är vår hemtjänst dyrare än i liknande kommuner?
+  - Analysera resultaten från Vad tycker de äldre om äldreomsorgen för våra boenden.
+  - Behöver vi fler platser i särskilt boende till 2032?
+  - Ta fram indikatorer för uppföljning av hemtjänstutförare.
+inputs:
+  - Fråga och beslut som analysen ska stödja
+  - Nyckeltal och statistik (hämtade med verktyg eller inklistrade)
+  - Lokal kunskap om organisation, utförare och förändringar
+outputs:
+  - Indikatortabell med källor
+  - Analys av kvalitet, kostnad, personal och behov
+  - Tolkning med alternativa förklaringar och reservationer
+  - Förslag på fördjupning och åtgärder
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [mcp, web_search, code_execution, spreadsheet]
+risk:
+  class: medel
+  notes: Underlag kan påverka resurser och prioriteringar i äldreomsorgen. Analysen görs bara på aggregerad nivå; uppgifter om enskilda brukare avvisas. Felrisker (påhittade värden, övertolkning av små enkäter, felaktig jämförelsegrupp) hanteras med krav på källa, osäkerhetsredovisning och mänsklig granskning.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources:
+  - socialtjanstlagen-2025-400
+  - hsl-2017-30
+  - patientsakerhetslagen-2010-659
+  - hslf-fs-2023-14-underskoterska
+  - socialstyrelsen-vad-tycker-de-aldre
+  - socialstyrelsen-oppna-jamforelser
+  - socialstyrelsen-statistikdatabas
+  - kolada-rka
+  - skr-kommungruppsindelning-2023
+  - kommunalekonomisk-utjamning
+  - scb-befolkningsframskrivning-2026
+  - osl-2009-400
+upstream: []
+related: [kommunanalys, vardkvalitetsanalys, socialtjanstuppfoljning, demografisk-analys, kompetensforsorjningsanalys, nyckeltalsanalys, statistikvisualisering, effektutvardering, rotorsaksanalys, beslutsunderlag, svenska-datakallor]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version. Socialtjänstlagen (2025:400), HSL, skyddad yrkestitel och Socialstyrelsens brukarundersökning 2026 kontrollerade 2026-12-08.}

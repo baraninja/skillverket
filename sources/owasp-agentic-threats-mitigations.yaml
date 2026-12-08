@@ -1,0 +1,19 @@
+id: owasp-agentic-threats-mitigations
+title: Agentic AI – Threats and Mitigations
+author_org: OWASP GenAI Security Project (Agentic Security Initiative)
+url: https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/
+type: etablerad-praxis
+normative_status: etablerad-praxis
+published: 2025-02
+version: '1.0'
+license_or_reuse: CC BY-SA 4.0
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- ai-agentutvardering
+- aiv-security-reviewer
+- aiv-skill-importer
+supports_claims:
+- Agentiska system har särskilda hot som minnesförgiftning, verktygsmissbruk och privilegieeskalering
+limitations: Publiceringsdatum bör bekräftas på sidan.
+verification_status: partially-verified

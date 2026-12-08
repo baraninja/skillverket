@@ -1,0 +1,48 @@
+id: barnkonsekvensanalys
+version: 0.1.0
+name:
+  sv: Barnkonsekvensanalys – prövning av barnets bästa
+  en: Child rights impact assessment
+summary:
+  sv: Pröva barnets bästa i beslut som berör barn generellt eller som grupp, med barnkonventionens grundprinciper, Barnombudsmannens stegmodell, åldersanpassad delaktighet, konsekvenser för olika grupper av barn och öppen avvägning.
+  en: Assess the best interests of the child in decisions affecting children generally or as a group, using the CRC general principles, the Swedish Ombudsman for Children's step model, age-appropriate participation and transparent balancing.
+category: public-administration
+tags: [barnkonsekvensanalys, barnets bästa, barnkonventionen, barnrätt, barnperspektiv, delaktighet, Barnombudsmannen, konsekvensanalys]
+audiences: [utredare, handlaggare, verksamhetsutvecklare, chefer, politiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör en barnkonsekvensanalys av förslaget att stänga fritidsgården.
+  - Hur får vi med barns synpunkter inför beslutet om ny skolorganisation?
+  - Skriv avsnittet Konsekvenser för barn i budgetärendet.
+inputs:
+  - Ärendet och förslaget, med alternativ
+  - Uppgifter om berörda barn (aggregerade)
+  - Barns synpunkter om sådana har inhämtats
+  - Relevanta styrdokument och lagkrav
+outputs:
+  - Enklare prövning för tjänsteskrivelse
+  - Fördjupad prövning av barnets bästa som bilaga
+  - Plan för barns delaktighet och återkoppling
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [mcp, web_search]
+risk:
+  class: hog
+  notes: Berör barn, ofta i utsatta situationer, och kan beröra känsliga uppgifter. Avgränsad till beslut som berör barn generellt eller som grupp; prövning för enskilda barn i myndighetsutövning (socialtjänst, skola, vård, migration, familjerätt) omfattas inte. Barns synpunkter får aldrig simuleras. Kräver dokumenterad mänsklig granskning innan status över ai-metodgranskad.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [barnkonventionen-lag-2018-1197, barnombudsmannen-provning-barnets-basta, barnombudsmannen-verktyg, fn-barnrattskommitten-allman-kommentar-14, kolada-rka, osl-2009-400, tf-1949-105, gdpr-2016-679]
+upstream: []
+related: [konsekvensanalys, tjansteskrivelse, jamstalldhetsanalys, remissvar, verksamhetsuppfoljning, konsekvensbedomning-dataskydd, forskningsoversikt, intressentanalys]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

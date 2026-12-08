@@ -1,0 +1,20 @@
+id: hyndman-fpp3
+title: 'Forecasting: Principles and Practice (3rd ed)'
+author_org: Rob J Hyndman och George Athanasopoulos (Monash University)
+url: https://otexts.com/fpp3/
+type: bok
+normative_status: forskningsbaserad-metodik
+published: '2021'
+version: 3:e upplagan (onlineversion, senast ändrad 2026-12-05)
+license_or_reuse: Fritt tillgänglig online; licens anges inte på startsidan – återge inte text, hänvisa
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- prognosmetodik
+supports_claims:
+- Enkla referensmetoder (naiv, säsongsnaiv, medelvärde, drift) ska användas som jämförelse för mer avancerade prognosmetoder
+- Prognoser bör redovisas med prognosintervall, och träffsäkerhet bör bedömas på data som inte använts för att skatta modellen (t.ex. rullande ursprung)
+- MAPE är odefinierat eller missvisande när utfallet är noll eller nära noll; skalade mått som MASE är alternativ
+- Exponentiell utjämning (ETS) och ARIMA är två kompletterande huvudfamiljer av tidsseriemodeller
+limitations: Utgivningsåret för tredje upplagan anges inte på startsidan (2021 enligt allmän kunskap). Exemplen är i R.
+verification_status: verified

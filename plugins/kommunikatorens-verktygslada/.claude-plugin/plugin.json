@@ -1,0 +1,17 @@
+{
+  "name": "kommunikatorens-verktygslada",
+  "version": "0.1.0",
+  "displayName": "AI-verkstaden: Kommunikatörens verktygslåda",
+  "description": "Klarspråk, målgruppsanpassning, tillgänglighet, kommunikationsplanering och rapporter.",
+  "author": {
+    "name": "AI-verkstaden"
+  },
+  "homepage": "https://github.com/baraninja/ai-verkstaden",
+  "repository": "https://github.com/baraninja/ai-verkstaden",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "offentlig-sektor",
+    "verktygslada",
+    "kommunikatorer"
+  ]
+}

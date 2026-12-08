@@ -1,0 +1,47 @@
+id: scenarioanalys
+version: 0.1.0
+name:
+  sv: Scenario- och framtidsanalys
+  en: Scenario and foresight analysis
+summary:
+  sv: Ta fram explorativa och normativa scenarier med scenariokors, berättelser, backcasting och vindtunneltest – utan att presentera dem som prognoser.
+  en: Develop explorative and normative scenarios using scenario crosses, narratives, backcasting and wind-tunnelling – without presenting them as forecasts.
+category: research-analysis
+tags: [scenarier, framtidsanalys, framsyn, scenariokors, backcasting, vindtunnel, horisontspaning, strategisk planering]
+audiences: [utredare, analytiker, verksamhetsutvecklare, chefer, politiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Ta fram scenarier för kommunens kompetensförsörjning 2040.
+  - Stresstesta vår strategi mot olika framtider.
+  - Hjälp oss med backcasting från klimatmålet 2045.
+inputs:
+  - Fokusfråga och beslut som scenarierna ska stödja
+  - Omvärldsanalys, prognoser och strategi/plan som ska prövas
+outputs:
+  - Drivkrafter och kritiska osäkerheter
+  - Scenariokors och scenarioberättelser
+  - Vindtunneltest eller backcastingplan
+  - Signaler att bevaka
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [web_search]
+risk:
+  class: lag
+  notes: Planeringsstöd. Huvudrisken är att scenarier misstas för prognoser; hanteras med obligatorisk märkning och förbud mot sannolikheter för explorativa scenarier.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [borjeson-2006-scenariotyper, oecd-foresight-toolkit-2025, jrc-megatrends-hub, ansoff-1975-svaga-signaler, regeringsformen-1974-152]
+upstream: []
+related: [omvarldsanalys, prognosmetodik, demografisk-analys, trendanalys, riskanalys, risk-och-sarbarhetsanalys, strategisk-planering, kanslighetsanalys, workshopdesign, kallkritik]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

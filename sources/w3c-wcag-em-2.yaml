@@ -1,0 +1,17 @@
+id: w3c-wcag-em-2
+title: WCAG Evaluation Methodology (WCAG-EM) 2.0
+author_org: W3C Accessibility Guidelines Working Group
+url: https://www.w3.org/TR/wcag-em-2/
+type: metodhandbok
+normative_status: etablerad-praxis
+published: '2026-07-23'
+version: W3C Group Note 2026-07-23 (ersätter WCAG-EM 1.0 från 2014)
+license_or_reuse: W3C Document License – fri att citera med källangivelse
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- tillganglighetsgranskning
+supports_claims:
+- 'WCAG-EM beskriver fem steg för utvärdering: definiera omfattning, utforska, välja representativt urval, utvärdera urvalet och rapportera'
+limitations: Group Note – stöds av arbetsgruppen men är inte en W3C-rekommendation.
+verification_status: verified

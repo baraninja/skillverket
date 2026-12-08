@@ -1,0 +1,48 @@
+id: tjansteskrivelse
+version: 0.1.0
+name:
+  sv: Tjänsteskrivelse och nämndunderlag
+  en: Committee reports (municipal and regional)
+summary:
+  sv: Skriva och granska tjänsteskrivelser och nämndunderlag i kommuner och regioner med exakta beslutssatser, saklig bedömning, proportionerliga konsekvensavsnitt och kontroll av beredning, jäv och delegation.
+  en: Draft and review municipal and regional committee reports with precise decision clauses, factual assessment, proportionate impact sections and checks on preparation, conflicts of interest and delegation.
+category: public-administration
+tags: [tjänsteskrivelse, tjänsteutlåtande, nämndunderlag, beslutssatser, förslag till beslut, kommunallagen, delegation, jäv, klarspråk]
+audiences: [handlaggare, utredare, chefer, administratorer, verksamhetsutvecklare]
+sectors: [kommun, region]
+example_prompts:
+  - Skriv en tjänsteskrivelse till kommunstyrelsen om ny riktlinje för medborgardialog.
+  - Granska mina beslutssatser – är de verkställbara?
+  - Vilka konsekvenser behöver vi ta med i ärendet om nedläggning av fritidsgården?
+inputs:
+  - Vad som ska beslutas och av vilken instans
+  - Hur ärendet väckts, diarienummer och tidigare beslut
+  - Utredning, ekonomiskt underlag och samråd
+  - Kommunens mall, reglemente och delegationsordning
+outputs:
+  - Utkast till tjänsteskrivelse med beslutssatser
+  - Lista över antaganden och saknade uppgifter
+  - Granskningslista
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [document_reading]
+risk:
+  class: medel
+  notes: Underlaget styr politiska beslut och blir allmän handling. Hanteras med förbud mot påhittade fakta, krav på saklighet, påminnelse om befogenhet, jäv och sekretess samt granskning av ansvarig chef. Myndighetsutövning mot enskild är avgränsad bort.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [kommunallagen-2017-725, forvaltningslagen-2017-900, tf-1949-105, osl-2009-400, spraklagen-2009-600, myndigheternas-skrivregler, klarsprak-isof, barnkonventionen-lag-2018-1197, jamstalldhetsintegrering, regeringsformen-1974-152]
+upstream: []
+related: [beslutsunderlag, konsekvensanalys, barnkonsekvensanalys, jamstalldhetsanalys, klarsprak, remissvar, remissammanstallning, budgetanalys, informationshantering, offentlighet-sekretess]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

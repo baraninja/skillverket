@@ -1,0 +1,16 @@
+{
+  "name": "finance-procurement",
+  "version": "0.1.0",
+  "description": "Ekonomistyrning, budget, uppföljning, kostnadsanalys, investeringsbedömning och offentlig upphandling.",
+  "author": {
+    "name": "AI-verkstaden"
+  },
+  "license": "CC-BY-4.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AI-verkstaden: Ekonomi och upphandling",
+    "shortDescription": "Ekonomistyrning, budget, uppföljning, kostnadsanalys, investeringsbedömning och offentlig upphandling.",
+    "developerName": "AI-verkstaden",
+    "category": "Productivity"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "chefens-verktygslada",
+  "version": "0.1.0",
+  "description": "Beslutsunderlag, risker, uppföljning, prioritering, förändringsledning och ledningssammanfattningar.",
+  "author": {
+    "name": "AI-verkstaden"
+  },
+  "license": "CC-BY-4.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AI-verkstaden: Chefens verktygslåda",
+    "shortDescription": "Beslutsunderlag, risker, uppföljning, prioritering, förändringsledning och ledningssammanfattningar.",
+    "developerName": "AI-verkstaden",
+    "category": "Productivity"
+  }
+}

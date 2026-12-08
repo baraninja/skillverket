@@ -1,0 +1,16 @@
+{
+  "name": "welfare-public-services",
+  "version": "0.1.0",
+  "description": "Verksamhetsnära metodstöd för vård, omsorg, skola, socialtjänst, arbetsmarknad, samhällsplanering och krisberedskap.",
+  "author": {
+    "name": "AI-verkstaden"
+  },
+  "license": "CC-BY-4.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AI-verkstaden: Välfärd och samhällsservice",
+    "shortDescription": "Verksamhetsnära metodstöd för vård, omsorg, skola, socialtjänst, arbetsmarknad, samhällsplanering och krisberedskap.",
+    "developerName": "AI-verkstaden",
+    "category": "Productivity"
+  }
+}

@@ -1,0 +1,48 @@
+id: rekryteringsprofil
+version: 0.1.0
+name:
+  sv: Kompetensbaserad rekrytering
+  en: Competency-based recruitment
+summary:
+  sv: Metodstöd för kravprofil, strukturerade intervjuer, bedömningsmall och referenstagning i offentlig sektor – sakligt, icke-diskriminerande och utan att AI bedömer verkliga sökande.
+  en: Method support for job requirement profiles, structured interviews, assessment templates and reference checks in the public sector – objective, non-discriminatory, and without AI assessing real candidates.
+category: hr-workforce
+tags: [rekrytering, kravprofil, kompetensbaserad rekrytering, strukturerad intervju, bedömningsmatris, referenstagning, diskrimineringslagen, aktiva åtgärder]
+audiences: [chefer, hr-specialister]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig ta fram en kravprofil för en socialsekreterare.
+  - Skriv kompetensbaserade intervjufrågor med bedömningsskala för en controller.
+  - Granska vår annons – finns det formuleringar som kan vara diskriminerande?
+inputs:
+  - Tjänstens uppdrag och arbetsuppgifter
+  - Befintliga kravprofiler eller annonser
+  - Organisationens rekryteringsriktlinjer
+outputs:
+  - Behovsanalys och kravprofil
+  - Annonsunderlag och processbeskrivning
+  - Intervjuguide med förankrade skalor och bedömningsmatris
+  - Referensguide och dokumentationschecklista
+capability:
+  base: 1
+  enhanced: 1
+  optional_tools: [web_search]
+risk:
+  class: hog
+  notes: Rekrytering är ett högriskområde enligt AI-förordningen (bilaga III punkt 4 a) och berör diskrimineringsskydd och personuppgifter. Skillen ger endast metodstöd och rangordnar, poängsätter eller bedömer aldrig verkliga sökande. Kräver dokumenterad mänsklig granskning före skarp användning.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [diskrimineringslagen-2008-567, regeringsformen-1974-152, lag-1994-260-offentlig-anstallning, schmidt-hunter-1998, sackett-2022-validity, eu-ai-act-2024-1689, eu-ai-omnibus-2026-1744, gdpr-2016-679, tf-1949-105, osl-2009-400, mbl-1976-580]
+upstream: []
+related: [introduktionsplanering, kompetensforsorjningsanalys, arbetsgivarattraktivitet, kompetenskartlaggning, rattsutredning, offentlighet-sekretess, ai-riskbedomning, malgruppsanpassning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

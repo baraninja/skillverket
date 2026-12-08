@@ -1,0 +1,19 @@
+id: uk-af-colours-in-charts
+title: 'Data visualisation: colours'
+author_org: UK Government Analysis Function
+url: https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-colours-in-charts/
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2021-11-23'
+version: Uppdaterad 2026-02-12
+license_or_reuse: Open Government Licence v3.0 (Crown copyright) – fri återanvändning med attribution
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- statistikvisualisering
+supports_claims:
+- Intilliggande grafiska element bör ha kontrast minst 3:1 och text minst 4,5:1
+- Färg får inte vara det enda sättet att förmedla information (WCAG 1.4.1); märk linjer och sektorer direkt
+- Begränsa antalet färger och serier; kontrollera diagram i gråskala och använd samma färg för samma variabel i en serie diagram
+limitations: Brittisk kontext; paletten är UK-myndigheternas egen.
+verification_status: verified

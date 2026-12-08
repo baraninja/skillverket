@@ -1,0 +1,21 @@
+id: en-301-549
+title: EN 301 549 – Accessibility requirements for ICT products and services
+author_org: ETSI/CEN/CENELEC
+url: https://www.etsi.org/deliver/etsi_en/301500_301599/301549/
+type: standard
+normative_status: rattsligt-krav
+published: 2026-09
+version: V4.1.1 (publicerad hösten 2026; ersätter V3.2.1 från 2021)
+license_or_reuse: ETSI-standarder är fritt nedladdningsbara; copyright ETSI – hänvisa
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- malgruppsanpassning
+- kravspecifikation
+- rapportskrivning
+- tillganglighetsgranskning
+supports_claims:
+- EN 301 549 är den harmoniserade standarden för tillgänglighet i IKT och grunden för DOS-lagens krav
+- Version 4.1.1 flyttar webbaslinjen från WCAG 2.1 till WCAG 2.2
+limitations: Presumtion om överensstämmelse kräver hänvisning i EUT; när V4.1.1 citeras var inte bekräftat 2026-12-08 (sekundärkällor angav ca 30 nov 2026). Uppgifter från sekundärkällor.
+verification_status: partially-verified

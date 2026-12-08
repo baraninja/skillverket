@@ -1,0 +1,20 @@
+id: skolverket-statistik
+title: Statistik om förskola, skola och vuxenutbildning
+author_org: Skolverket
+url: https://www.skolverket.se/statistik-och-utvarderingar/statistik-om-forskola-och-skola
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2026'
+version: Löpande (officiell statistik)
+license_or_reuse: Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- skolresultatanalys
+- svenska-datakallor
+- kommunanalys
+- datakvalitetsgranskning
+supports_claims:
+- Skolverket publicerar officiell statistik om skolväsendet på kommun- och skolenhetsnivå
+limitations: Små enheter sekretessmarkeras; betygsdata påverkas av betygssättningspraxis.
+verification_status: verified

@@ -1,0 +1,21 @@
+id: cox-2008-risk-matrices
+title: What's Wrong with Risk Matrices?
+author_org: Cox, L. A. (Tony) Jr., Risk Analysis 28(2), 497–512
+url: https://doi.org/10.1111/j.1539-6924.2008.01030.x
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: 2008-04
+version: null
+license_or_reuse: Hänvisa.
+last_checked: '2026-12-08'
+next_check: '2028-12-08'
+supports_skills:
+- risk-och-sarbarhetsanalys
+- riskanalys
+- ai-riskbedomning
+supports_claims:
+- Riskmatriser har dålig upplösning och kan placera kvantitativt mycket olika risker i samma ruta (range compression)
+- Riskmatriser kan rangordna risker felaktigt, och kategoriseringen av sannolikhet och konsekvens kräver subjektiva tolkningar
+- Riskmatriser bör användas med försiktighet och med tydlig redovisning av de bedömningar som ligger bakom
+limitations: Matematisk analys av idealiserade matriser; fulltext bakom betalvägg (metadata kontrollerad via Crossref och utgivaren).
+verification_status: partially-verified

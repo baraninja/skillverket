@@ -1,0 +1,18 @@
+id: statsmodels
+title: statsmodels – statistical models, hypothesis tests and data exploration in Python
+author_org: statsmodels-utvecklarna (öppen källkod, BSD-licens)
+url: https://www.statsmodels.org/stable/index.html
+type: verktyg
+normative_status: etablerad-praxis
+published: null
+version: stable (aktuell dokumentation)
+license_or_reuse: BSD 3-Clause.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- prognosmetodik
+- statistisk-analys
+supports_claims:
+- statsmodels tillhandahåller linjär och logistisk regression (OLS, GLM, Logit), robusta standardfel, diagnostik och korrektion för multipla test.
+limitations: Programvarudokumentation; säger inget om när en metod är lämplig.
+verification_status: verified

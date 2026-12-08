@@ -1,0 +1,20 @@
+id: socialstyrelsen-statistikdatabas
+title: Socialstyrelsens statistikdatabas
+author_org: Socialstyrelsen
+url: https://socialstyrelsen.se/statistik-och-data/statistik/statistikdatabasen/
+type: statistik
+normative_status: officiell-rekommendation
+published: '2026'
+version: Löpande (års- och månadsuppdateringar)
+license_or_reuse: Öppna data (CC0 enligt Socialstyrelsens förteckning över öppna data); ange källa
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- aldreomsorgsanalys
+- svenska-datakallor
+- rojanderiskbedomning
+supports_claims:
+- Statistikdatabasen omfattar bland annat hälso- och sjukvård, tandvård, socialtjänst och dödsorsaker, med tabeller, diagram och kartor
+- Uppgifterna i Socialstyrelsens hälsodataregister omfattas av statistiksekretess enligt 24 kap. 8 § OSL
+limitations: Själva databasen (sdb.socialstyrelsen.se) blockerade automatisk hämtning; uppgifterna bygger på Socialstyrelsens informationssidor. Regler för maskering av små tal har inte kontrollerats.
+verification_status: partially-verified

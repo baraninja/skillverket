@@ -1,0 +1,19 @@
+id: wwc-standards-handbook
+title: What Works Clearinghouse Procedures and Standards Handbook
+author_org: Institute of Education Sciences (IES), U.S. Department of Education
+url: https://ies.ed.gov/ncee/wwc/Handbooks
+type: metodhandbok
+normative_status: forskningsbaserad-metodik
+published: '2022'
+version: Version 5.0
+license_or_reuse: US Government work – public domain i USA; hänvisa
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- evidensgradering
+- effektutvardering
+- forskningsoversikt
+supports_claims:
+- Randomiserade studier med lågt bortfall kan uppfylla WWC:s standarder utan reservation; kvasiexperiment måste visa baslinjeekvivalens
+limitations: IES genomgick omfattande nedskärningar 2025; kontrollera att handboken fortfarande underhålls.
+verification_status: partially-verified

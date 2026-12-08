@@ -1,0 +1,17 @@
+id: ess-qaf
+title: Quality Assurance Framework of the European Statistical System (ESS QAF)
+author_org: European Statistical System / Eurostat
+url: https://ec.europa.eu/eurostat/web/quality/european-quality-standards/quality-assurance-framework
+type: standard
+normative_status: officiell-rekommendation
+published: 2019-05
+version: Version 2.0
+license_or_reuse: © Europeiska unionen – återanvändning tillåten med källangivelse (beslut 2011/833/EU)
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- datakvalitetsgranskning
+supports_claims:
+- ESS QAF operationaliserar uppförandekoden med metoder och verktyg på institutions-, process- och produktnivå
+limitations: Stödjande dokument, inte rättsligt bindande.
+verification_status: verified

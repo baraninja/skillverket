@@ -1,0 +1,49 @@
+id: beslutsunderlag
+version: 0.1.0
+name:
+  sv: Beslutsunderlag
+  en: Decision briefs
+summary:
+  sv: Ta fram sakliga beslutsunderlag – tjänsteskrivelser, beslutspromemorior och ledningssammanfattningar – med problem, mål, alternativ inklusive nollalternativ, bedömning, konsekvenser, risker och förslag till beslut.
+  en: Produce impartial decision briefs – committee reports, decision memos and executive summaries – with problem, objectives, options including a do-nothing baseline, appraisal, impacts, risks and proposed resolutions.
+category: public-administration
+tags: [tjänsteskrivelse, tjänsteutlåtande, nämndunderlag, beslutspromemoria, alternativanalys, nollalternativ, beslutssatser, ledningssammanfattning]
+audiences: [utredare, handlaggare, analytiker, chefer, verksamhetsutvecklare, politiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig skriva en tjänsteskrivelse till socialnämnden om att införa digital tillsyn i hemtjänsten.
+  - Vilka alternativ bör vi ta med i underlaget om skolans lokaler i Västby, och vad är nollalternativet?
+  - Granska mina beslutssatser och ledningssammanfattningen i det här utkastet.
+  - Skriv en beslutspromemoria till generaldirektören om att samla myndighetens kundtjänst på en ort.
+inputs:
+  - Ärendet och vem som beslutar
+  - Befintligt underlag (utredningar, statistik, ekonomiska beräkningar, samråd)
+  - Organisationens mall och eventuella krav på konsekvensavsnitt
+outputs:
+  - Tjänsteskrivelse eller beslutspromemoria med förslag till beslut
+  - Alternativ- och jämförelsetabell
+  - Ledningssammanfattning på en sida
+  - Lista över uppgifter som saknas och vad som ska granskas
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [document_reading, spreadsheet]
+risk:
+  class: medel
+  notes: Underlag påverkar politiska och ledningsbeslut om resurser och verksamhet. Hanteras med krav på nollalternativ, saklig redovisning av alternativ, förbud mot att tillskriva aktörer ståndpunkter och konkret mänsklig granskning av ekonomi, behörighet och beslutssatser. Skriver inte beslut i enskilda ärenden.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [kommunallagen-2017-725, forvaltningslagen-2017-900, myndighetsforordningen-2007-515, regeringsformen-1974-152, barnkonventionen-lag-2018-1197, spraklagen-2009-600, hm-treasury-green-book-2026, hm-treasury-magenta-book-2020, forordning-2024-183-konsekvensutredningar, finansieringsprincipen, myndigheternas-skrivregler]
+upstream: []
+related: [konsekvensanalys, tjansteskrivelse, ledningssammanfattning, kostnadsnyttoanalys, investeringsbedomning, riskanalys, kommunanalys, forskningsoversikt, barnkonsekvensanalys, jamstalldhetsanalys, klarsprak, intressentanalys, rotorsaksanalys]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

@@ -1,0 +1,46 @@
+id: aiv-marketplace-publisher
+version: 0.1.0
+name:
+  sv: Releaseförberedelse (förvaltning)
+  en: Marketplace publisher (maintainers)
+summary:
+  sv: Förbereder releaser – kontroller, versionshöjningar, changelog, releaseanteckningar, tagg och release-utkast – och publicerar aldrig utan uttryckligt godkännande.
+  en: Prepares releases – checks, version bumps, changelog, release notes, tag and draft release – and never publishes without explicit approval.
+category: maintainers
+tags: [release, versionering, semver, changelog, releaseanteckningar, tagg, GitHub-release, publicering]
+audiences: [ai-utvecklare, verksamhetsutvecklare]
+example_prompts:
+  - Förbered release v0.2.0.
+  - Skriv releaseanteckningar för det som ändrats sedan förra taggen.
+  - Är vi redo att släppa en ny version?
+inputs:
+  - Önskad release och gren
+  - Tillgång till git och skal (valfritt)
+outputs:
+  - Release-PM med kontrollresultat och versionsförslag
+  - Releaseanteckningar
+  - Lista över beslut och väntande publiceringskommandon
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [shell, git, gh]
+risk:
+  class: medel
+  notes: Felaktig eller obehörig publicering kan sprida ogranskat innehåll eller binda projektet till en licens. Hanteras med strikt åtskillnad mellan förberedelse och publicering, uttryckligt godkännande per steg och kontroller som stoppar releasen.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [semver-2-0-0, agentskills-specifikation, cc-by-4-0-legal-code, apache-license-2-0]
+upstream: []
+related: [aiv-platform-exporter, aiv-license-reviewer, aiv-security-reviewer, aiv-skill-evaluator]
+license: CC-BY-4.0
+languages: [sv]
+internal: true
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

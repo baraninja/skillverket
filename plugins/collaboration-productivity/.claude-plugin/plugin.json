@@ -1,0 +1,19 @@
+{
+  "name": "collaboration-productivity",
+  "version": "0.1.0",
+  "displayName": "AI-verkstaden: Samarbete och vardagsproduktivitet",
+  "description": "Möten, workshops, kunskapsöverföring, dokumentarbete, planering och samverkan.",
+  "author": {
+    "name": "AI-verkstaden"
+  },
+  "homepage": "https://github.com/baraninja/ai-verkstaden",
+  "repository": "https://github.com/baraninja/ai-verkstaden",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "offentlig-sektor",
+    "kommun",
+    "region",
+    "myndighet",
+    "collaboration-productivity"
+  ]
+}

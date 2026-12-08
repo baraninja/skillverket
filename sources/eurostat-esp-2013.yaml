@@ -1,0 +1,18 @@
+id: eurostat-esp-2013
+title: "Revision of the European Standard Population – Report of Eurostat's task force – 2013 edition"
+author_org: Eurostat (KS-RA-13-028)
+url: https://ec.europa.eu/eurostat/documents/3859598/5926869/KS-RA-13-028-EN.PDF
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2013'
+version: 2013 edition (ESP 2013)
+license_or_reuse: Får återges med källangivelse enligt Eurostats villkor.
+last_checked: '2026-12-08'
+next_check: '2028-12-08'
+supports_skills:
+- statistisk-analys
+supports_claims:
+- Direkt åldersstandardisering använder en standardbefolkning; Eurostats reviderade europeiska standardbefolkning (ESP 2013) ersatte 1976 års standard.
+- Åldersstandardiserade tal är jämförelsetal och beror på vald standardbefolkning; de ska inte tolkas som faktiska nivåer.
+limitations: Svenska producenter kan använda andra standardbefolkningar (t.ex. Sveriges befolkning ett visst år); kontrollera vilken som använts.
+verification_status: verified

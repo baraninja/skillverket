@@ -1,0 +1,18 @@
+id: benjamini-hochberg-1995
+title: 'Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing'
+author_org: Benjamini Y, Hochberg Y; Journal of the Royal Statistical Society Series B 1995;57(1):289–300
+url: https://doi.org/10.1111/j.2517-6161.1995.tb02031.x
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '1995'
+version: null
+license_or_reuse: Citera med källangivelse.
+last_checked: '2026-12-08'
+next_check: '2028-12-08'
+supports_skills:
+- enkatanalys
+- statistisk-analys
+supports_claims:
+- Vid många samtidiga test ökar risken för falska fynd; kontroll av false discovery rate (Benjamini–Hochberg) är ett alternativ till Bonferroni-korrigering.
+limitations: null
+verification_status: verified

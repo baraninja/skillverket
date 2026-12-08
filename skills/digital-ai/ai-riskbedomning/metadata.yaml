@@ -1,0 +1,72 @@
+id: ai-riskbedomning
+version: 0.1.0
+name:
+  sv: AI-riskbedömning
+  en: AI risk assessment
+summary:
+  sv: Preliminär klassning av en AI-användning enligt AI-förordningen och riskbedömning med skadekedjor, riskregister och klassnings-PM som underlag för juridisk prövning.
+  en: Preliminary classification of an AI use under the EU AI Act and risk assessment with harm chains, a risk register and a classification memo for legal review.
+category: digital-ai
+tags: [AI-förordningen, AI Act, högrisk, förbjudna AI-praktiker, tillhandahållare, FRIA, AI-kunnighet, riskregister, NIST AI RMF, generativ AI]
+audiences: [digitaliseringsstrateger, jurister, informationssakerhetsspecialister, verksamhetsutvecklare, chefer, upphandlare, ai-utvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Är vår AI-tjänst för att prioritera ansökningar högrisk enligt AI-förordningen?
+  - Gör ett riskregister för vår AI-chattbot inför pilot.
+  - Vad kräver AI-förordningen av oss som kommun när vi köper en AI-tjänst?
+  - Granska leverantörens påstående om att produkten är AI Act-compliant.
+inputs:
+  - Beskrivning av AI-användningen (ändamål, användare, berörda, beslut, data, leverantör)
+  - Eventuellt leverantörsunderlag, avtal eller befintlig riskbedömning
+  - Organisationens egen riskmodell om sådan finns
+outputs:
+  - Klassnings-PM märkt preliminärt, med steg-för-steg-motivering och frågor till jurist
+  - Riskregister med skadekedjor, ordinalbedömning, åtgärdsstatus och verifiering
+  - Kort sammanfattning för beslutsfattare
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [web_search, eu_law_database]
+risk:
+  class: hog
+  notes: Berör rättslig klassning, personuppgifter, sekretess och system som kan påverka enskildas rättigheter. Hanteras genom uttrycklig avgränsning (preliminärt underlag, inga rättsliga avgöranden eller intyg om efterlevnad), krav på juridisk granskning, avrådan från personuppgifter i underlag och att riskbedömning görs av användningar, inte av enskilda personer. Kräver dokumenterad mänsklig granskning före status över ai-metodgranskad.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources:
+  - eu-ai-act-2024-1689
+  - eu-ai-omnibus-2026-1744
+  - nist-ai-rmf-1-0
+  - nist-ai-600-1
+  - digg-imy-riktlinjer-generativ-ai
+  - imy-gdpr-generativ-ai
+  - imy-ai-och-gdpr
+  - imy-konsekvensbedomning
+  - gdpr-2016-679
+  - osl-2009-400
+  - forvaltningslagen-2017-900
+  - kommunallagen-2017-725
+  - diskrimineringslagen-2008-567
+  - mbl-1976-580
+  - afs-2023-1-sam
+  - iso-iec-42001-2023
+  - cox-2008-risk-matrices
+  - regeringen-pm-digitaliseringsmyndigheten-2026
+upstream:
+  - repo: microsoft/cat-agent-skills
+    path: submissions/agent-rai-impact-assessment/SKILL.md
+    commit: 8ae0d398403a7dc41b15773a2c93f48586297df6
+    relation: inspiration
+    license: MIT
+    notes: Idén att skriva risker som skadekedjor med id, att skilja belagda, påstådda och planerade åtgärder och att inte sänka risk för planerade åtgärder. All text är nyskriven och anpassad till AI-förordningen och svensk förvaltning.
+related: [ai-anvandningsfall, ai-agentutvardering, ai-konsekvensbedomning, konsekvensbedomning-dataskydd, informationsklassning, offentlighet-sekretess, sakerhetsgranskning, riskanalys, rattsutredning, automatiseringsanalys, kravspecifikation, upphandlingsforberedelse]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version. Tillämpningsdatum och förbud enligt AI-omnibusen (EU) 2026/1744 kontrollerade mot EUT-texten.}

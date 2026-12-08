@@ -1,0 +1,46 @@
+id: aiv-skill-creator
+version: 0.1.0
+name:
+  sv: Skapa skill (förvaltning)
+  en: Skill creator (maintainers)
+summary:
+  sv: Skapar nya skills för AI-verkstaden enligt skillstandarden – research, källor, SKILL.md, referenser, testfall, metadata och validering.
+  en: Creates new AI-verkstaden skills according to the skill standard – research, sources, SKILL.md, references, tests, metadata and validation.
+category: maintainers
+tags: [skillutveckling, skillstandard, Agent Skills, SKILL.md, metadata, testfall, validering]
+audiences: [ai-utvecklare, verksamhetsutvecklare]
+example_prompts:
+  - Implementera roadmap-posten arendebeskrivning som en ny skill.
+  - Bygg ut den här idén till en skill som passerar validate.
+  - Skapa en skill för kvalitetsgranskning av nämndprotokoll.
+inputs:
+  - Roadmap-id eller beskrivning av behovet
+  - Eventuella metodkällor eller externa skills att utgå från
+outputs:
+  - Komplett skillmapp under skills/<kategori>/<id>/
+  - Nya källfiler i sources/ (endast verifierade)
+  - Valideringsresultat och lista över overifierade uppgifter
+capability:
+  base: 2
+  enhanced: 4
+  optional_tools: [shell, web_search, web_fetch, gh]
+risk:
+  class: lag
+  notes: Internt utvecklingsstöd. Risker är påhittade källor, kopierad text och för hög status; hanteras med verifieringskrav, licensregler och förbud mot att sätta granskningsfält.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [agentskills-specifikation, semver-2-0-0, upphovsrattslagen-1960-729, spraklagen-2009-600, klarsprak-isof]
+upstream: []
+related: [aiv-skill-importer, aiv-method-reviewer, aiv-public-sector-adapter, aiv-skill-evaluator, aiv-license-reviewer, aiv-security-reviewer]
+license: CC-BY-4.0
+languages: [sv]
+internal: true
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

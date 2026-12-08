@@ -1,0 +1,59 @@
+id: promptdesign
+version: 0.1.0
+name:
+  sv: Promptdesign
+  en: Prompt design
+summary:
+  sv: Skriv, förbättra och testa prompter, mallar och systeminstruktioner till AI-assistenter – leverantörsneutralt och utan personuppgifter.
+  en: Write, improve and test prompts, templates and system instructions for AI assistants – vendor-neutral and without personal data.
+category: digital-ai
+tags: [prompt, promptmall, systeminstruktion, generativ AI, Copilot, AI-assistent, AI-kunnighet, klarspråk, promptinjektion]
+audiences: [medarbetare, handlaggare, administratorer, kommunikatorer, digitaliseringsstrateger, ai-utvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hur ska jag skriva för att få bättre sammanfattningar från vår AI-assistent?
+  - Gör en promptmall för att skriva om beslutsbrev i klarspråk.
+  - Skriv en systeminstruktion till vår interna HR-assistent.
+  - Varför hittar AI:n på saker när jag ber den sammanfatta?
+inputs:
+  - Uppgiften och vad resultatet ska användas till
+  - Eventuell befintlig prompt och exempel på dåliga svar
+  - Vilken AI-tjänst som används (valfritt)
+outputs:
+  - Färdig prompt eller mall med platshållare
+  - Systeminstruktion med förslag på testfall
+  - Förklaring av ändringar och vad som ska granskas i svaret
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [llm_api]
+risk:
+  class: lag
+  notes: Allmänt metodstöd. Risker – personuppgifter eller sekretess i prompter och överdriven tillit till AI-svar – hanteras med regel om platshållare, påminnelser om granskning och hänvisning till ai-riskbedomning och ai-agentutvardering när prompter blir tjänster.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources:
+  - anthropic-prompt-engineering
+  - openai-prompt-engineering
+  - google-prompt-design-strategies
+  - microsoft-prompt-engineering-techniques
+  - digg-imy-riktlinjer-generativ-ai
+  - imy-gdpr-generativ-ai
+  - eu-ai-act-2024-1689
+  - eu-ai-omnibus-2026-1744
+  - osl-2009-400
+  - spraklagen-2009-600
+  - owasp-llm-top10-2025
+upstream: []
+related: [ai-agentutvardering, ai-anvandningsfall, ai-riskbedomning, agentdesign, skillutveckling, klarsprak, remissammanstallning, motessammanfattning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

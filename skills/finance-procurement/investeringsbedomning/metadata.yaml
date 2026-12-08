@@ -1,0 +1,48 @@
+id: investeringsbedomning
+version: 0.1.0
+name:
+  sv: Investeringsbedömning
+  en: Investment appraisal
+summary:
+  sv: Behovspröva, kalkylera och prioritera investeringar i kommuner, regioner och myndigheter – driftkonsekvenser, kapitalkostnader, nuvärde, annuitet, pay-back, IRR med förbehåll, känslighet och portfölj.
+  en: Assess, calculate and prioritise public-sector investments – operating cost consequences, capital costs, present value, annuity, payback, IRR with caveats, sensitivity and portfolio.
+category: finance-procurement
+tags: [investering, investeringskalkyl, driftkonsekvenser, kapitalkostnad, internränta, nuvärde, komponentavskrivning, investeringsplan, god ekonomisk hushållning]
+audiences: [ekonomer, chefer, verksamhetsutvecklare, politiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig ta fram investeringsunderlag för en ny förskola.
+  - Vad blir driftkonsekvenserna av en investering på 60 miljoner?
+  - Hur prioriterar vi investeringsplanen när utrymmet inte räcker?
+inputs:
+  - Behovsbeskrivning och prognos
+  - Alternativ och investeringsutgifter med kalkylnivå
+  - Organisationens riktlinjer (internränta, nyttjandeperioder, beloppsgränser)
+outputs:
+  - Investeringsunderlag med alternativ och nollalternativ
+  - Driftkonsekvenstabell per år
+  - Jämförelsemått och känslighetsanalys
+  - Prioriteringsunderlag för investeringsportföljen
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [code_execution, kolada_mcp]
+risk:
+  class: medel
+  notes: Underlag för beslut om stora resurser. Beräkningar görs bara med kodverktyg; parametrar ska ha källa och år; redovisningsfrågor avgörs av redovisningsansvarig.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [kommunallagen-2017-725, lag-2018-597-kommunal-bokforing-redovisning, rkr-rekommendationer, skr-internranta, kapitalforsorjningsforordningen-2011-210, forordning-2000-605-arsredovisning, statskontoret, trafikverket-asek, hm-treasury-green-book-2026, lou-2016-1145]
+upstream: []
+related: [kostnadsnyttoanalys, livscykelkostnad, kanslighetsanalys, budgetanalys, portfoljstyrning, beslutsunderlag, tjansteskrivelse, prioriteringsmatris, demografisk-analys]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}
