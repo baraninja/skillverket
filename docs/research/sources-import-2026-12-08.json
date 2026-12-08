@@ -1,0 +1,3221 @@
+{
+  "$schema": "../schemas/sources.schema.json",
+  "generated": "2026-12-08",
+  "sources": [
+    {
+      "id": "prisma-2020",
+      "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+      "author_org": "Page MJ, McKenzie JE, Bossuyt PM m.fl. (PRISMA-gruppen); BMJ 2021;372:n71",
+      "url": "https://www.prisma-statement.org/prisma-2020",
+      "type": "forskning-peer-reviewed",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2021-03-29",
+      "version": "PRISMA 2020 (27-punkters checklista, flödesschema)",
+      "license_or_reuse": "CC BY 4.0 (artikeln i BMJ); checklista och flödesschema får återanvändas med källangivelse",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "forskningsoversikt"
+      ],
+      "supports_claims": [
+        "PRISMA 2020 är rapporteringsriktlinjen för systematiska översikter och ersätter PRISMA 2009",
+        "En systematisk översikt ska redovisa sökstrategi, urvalsprocess och flödesschema så att den kan upprepas",
+        "PRISMA är en rapporteringsstandard, inte en metod för att genomföra översikten"
+      ],
+      "limitations": "Rapporteringsriktlinje – säger inte hur översikten ska göras eller hur evidens ska graderas. Tillägg finns (PRISMA-S för sökning, PRISMA-ScR för scoping).",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prisma-scr",
+      "title": "PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation",
+      "author_org": "Tricco AC, Lillie E, Zarin W m.fl.; Annals of Internal Medicine 2018;169(7):467–473",
+      "url": "https://www.prisma-statement.org/scoping",
+      "type": "forskning-peer-reviewed",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2018-10-02",
+      "version": "PRISMA-ScR (20 + 2 valfria punkter)",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord (checklistan finns fritt på prisma-statement.org)",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "forskningsoversikt"
+      ],
+      "supports_claims": [
+        "En scopingöversikt kartlägger forskningsfältets omfattning och kunskapsluckor snarare än att besvara en effektfråga",
+        "Kvalitetsgranskning av ingående studier är valfri i en scopingöversikt"
+      ],
+      "limitations": "Rapporteringsriktlinje; metodstegen beskrivs i JBI-manualen och Arksey & O'Malley 2005.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "arksey-omalley-2005",
+      "title": "Scoping studies: towards a methodological framework",
+      "author_org": "Arksey H, O'Malley L; International Journal of Social Research Methodology 2005;8(1):19–32",
+      "url": "https://doi.org/10.1080/1364557032000119616",
+      "type": "forskning-peer-reviewed",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2005",
+      "version": "",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "forskningsoversikt"
+      ],
+      "supports_claims": [
+        "Scopingstudier genomförs i fem steg (fråga, identifiera studier, urval, kartläggning, sammanställning) med valfritt konsultationssteg"
+      ],
+      "limitations": "Äldre ramverk; vidareutvecklat av Levac m.fl. 2010 och JBI. Förlagssidan blockerar automatisk kontroll – DOI verifierad mot källhänvisningar.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "cochrane-handbook",
+      "title": "Cochrane Handbook for Systematic Reviews of Interventions",
+      "author_org": "Higgins JPT, Thomas J m.fl. (red.); Cochrane",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "type": "metodhandbok",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2024-08",
+      "version": "Version 6.5 (augusti 2024)",
+      "license_or_reuse": "Copyright Cochrane/Wiley – fritt läsbar online, återge inte text; hänvisa till kapitel och version",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "forskningsoversikt",
+        "statistisk-analys"
+      ],
+      "supports_claims": [
+        "Cochrane Handbook är referensverket för systematiska översikter av interventioners effekter",
+        "Risk för bias i randomiserade studier bedöms med RoB 2",
+        "Metaanalys kräver tillräcklig klinisk och metodologisk homogenitet"
+      ],
+      "limitations": "Inriktad på hälso- och sjukvårdsinterventioner. Kapitel 21 om kvalitativ evidenssyntes är borttaget och hänvisas till separat Cochrane–Campbell-handbok.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "jbi-manual-evidence-synthesis",
+      "title": "JBI Manual for Evidence Synthesis",
+      "author_org": "Aromataris E, Lockwood C, Porritt K, Pilla B, Jordan Z (red.); JBI, University of Adelaide",
+      "url": "https://synthesismanual.jbi.global",
+      "type": "metodhandbok",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2024",
+      "version": "Löpande uppdaterad onlineversion (2024-utgåvan)",
+      "license_or_reuse": "Copyright JBI – fritt läsbar online, hänvisa",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "forskningsoversikt",
+        "tematisk-analys"
+      ],
+      "supports_claims": [
+        "JBI-manualen beskriver metoder för scopingöversikter, kvalitativa synteser, paraplyöversikter m.fl. översiktstyper",
+        "Scopingöversikter bör ha ett förregistrerat protokoll och använda PCC-modellen (Population, Concept, Context)"
+      ],
+      "limitations": "Kapitelvisa versioner uppdateras löpande; ange åtkomstdatum. URL omdirigeras till JBI:s wiki.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "campbell-collaboration",
+      "title": "Campbell Collaboration – Campbell Systematic Reviews och metodstandarder (MECCIR)",
+      "author_org": "The Campbell Collaboration",
+      "url": "https://www.campbellcollaboration.org/",
+      "type": "metodhandbok",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2025",
+      "version": "Löpande",
+      "license_or_reuse": "Campbell Systematic Reviews publiceras open access (CC BY 4.0 för översikterna); övrigt material – hänvisa",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "forskningsoversikt",
+        "effektutvardering"
+      ],
+      "supports_claims": [
+        "Campbell producerar systematiska översikter om sociala insatser, utbildning, kriminalpolitik och internationell utveckling",
+        "Campbells metodkrav bygger på Cochranes men är anpassade till samhällsvetenskapliga insatser"
+      ],
+      "limitations": "Djuplänkar till metodstandarder ändras ofta; använd rotadressen och sök 'MECCIR'.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "sbu-metodbok",
+      "title": "Utvärdering av insatser i hälso- och sjukvården och socialtjänsten – En metodbok",
+      "author_org": "SBU – Statens beredning för medicinsk och social utvärdering",
+      "url": "https://www.sbu.se/sv/metod/metodboken-2023/",
+      "type": "metodhandbok",
+      "normative_status": "officiell-rekommendation",
+      "published": "2023",
+      "version": "2023 års utgåva, redaktionellt uppdaterad december 2024",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "forskningsoversikt",
+        "effektutvardering"
+      ],
+      "supports_claims": [
+        "SBU:s metodbok beskriver hur svenska myndigheter genomför systematiska översikter inom hälso- och sjukvård och socialtjänst",
+        "SBU använder GRADE för att bedöma tillförlitligheten i det samlade vetenskapliga underlaget"
+      ],
+      "limitations": "Licens för metodboken anges inte på sidan; SBU:s granskningsmallar är fria att använda med källangivelse. Kontrollera innan längre återgivning.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "grade-handbook",
+      "title": "GRADE Handbook – Handbook for grading the quality of evidence and the strength of recommendations",
+      "author_org": "Schünemann H, Brożek J, Guyatt G, Oxman A (red.); GRADE Working Group",
+      "url": "https://gdt.gradepro.org/app/handbook/handbook.html",
+      "type": "metodhandbok",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2013",
+      "version": "Uppdaterad onlineversion (ursprungligen oktober 2013)",
+      "license_or_reuse": "Fritt tillgänglig; copyright GRADE Working Group – hänvisa",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "forskningsoversikt",
+        "effektutvardering"
+      ],
+      "supports_claims": [
+        "GRADE graderar evidensens tillförlitlighet i fyra nivåer (hög, måttlig, låg, mycket låg)",
+        "Tillförlitligheten sänks för risk för bias, inkonsistens, indirekthet, bristande precision och publiceringsbias"
+      ],
+      "limitations": "Utvecklad för hälsoområdet; GRADE-CERQual krävs för kvalitativ evidens. Se även gradeworkinggroup.org för nyare artiklar.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "equator-network",
+      "title": "EQUATOR Network – library of reporting guidelines",
+      "author_org": "EQUATOR Network (UK EQUATOR Centre, University of Oxford)",
+      "url": "https://www.equator-network.org/",
+      "type": "etablerad-praxis",
+      "normative_status": "etablerad-praxis",
+      "published": "2025",
+      "version": "Löpande databas",
+      "license_or_reuse": "Fritt tillgänglig; respektive riktlinje har egen licens",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "forskningsoversikt",
+        "tematisk-analys",
+        "statistisk-analys",
+        "effektutvardering"
+      ],
+      "supports_claims": [
+        "Rapporteringsriktlinjer för olika studietyper (t.ex. PRISMA, COREQ, SRQR, CONSORT) finns samlade i EQUATOR-biblioteket"
+      ],
+      "limitations": "Katalog, inte själv normerande.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "braun-clarke-2006",
+      "title": "Using thematic analysis in psychology",
+      "author_org": "Braun V, Clarke V; Qualitative Research in Psychology 2006;3(2):77–101",
+      "url": "https://doi.org/10.1191/1478088706qp063oa",
+      "type": "forskning-peer-reviewed",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2006",
+      "version": "",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "tematisk-analys"
+      ],
+      "supports_claims": [
+        "Tematisk analys är en metod för att identifiera, analysera och rapportera mönster (teman) i kvalitativa data",
+        "Analysen beskrivs i sex faser från datafamiliarisering till rapportskrivning"
+      ],
+      "limitations": "Författarna har senare preciserat metoden som 'reflexiv tematisk analys' och tagit avstånd från vissa tolkningar av 2006-artikeln (t.ex. att teman 'uppstår' ur data).",
+      "verification_status": "verified"
+    },
+    {
+      "id": "braun-clarke-2019",
+      "title": "Reflecting on reflexive thematic analysis",
+      "author_org": "Braun V, Clarke V; Qualitative Research in Sport, Exercise and Health 2019;11(4):589–597",
+      "url": "https://doi.org/10.1080/2159676X.2019.1628806",
+      "type": "forskning-peer-reviewed",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2019",
+      "version": "",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "tematisk-analys"
+      ],
+      "supports_claims": [
+        "Reflexiv tematisk analys bygger på forskarens subjektivitet som resurs, inte på kodaröverensstämmelse",
+        "Teman är mönster av gemensam mening kring ett centralt organiserande koncept, inte ämnessammanfattningar"
+      ],
+      "limitations": "Positionerar reflexiv TA mot kodboksbaserade och 'coding reliability'-varianter – välj en ansats och var konsekvent.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "braun-clarke-2021",
+      "title": "One size fits all? What counts as quality practice in (reflexive) thematic analysis?",
+      "author_org": "Braun V, Clarke V; Qualitative Research in Psychology 2021;18(3):328–352",
+      "url": "https://doi.org/10.1080/14780887.2020.1769238",
+      "type": "forskning-peer-reviewed",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2021",
+      "version": "",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord (artikeln är open access – kontrollera licens på förlagssidan)",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "tematisk-analys"
+      ],
+      "supports_claims": [
+        "Tematisk analys är en familj av metoder: coding reliability, kodboksansatser (t.ex. framework, template) och reflexiv TA",
+        "Mätning av interbedömarreliabilitet (t.ex. Cohens kappa) är inte förenligt med reflexiv TA",
+        "Rapporter bör ange vilken variant av tematisk analys som använts"
+      ],
+      "limitations": "Förlagssidan blockerar automatisk kontroll – metadata verifierade via DOI.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "braun-clarke-2022-bok",
+      "title": "Thematic Analysis: A Practical Guide",
+      "author_org": "Braun V, Clarke V; SAGE Publications",
+      "url": "https://www.thematicanalysis.net/",
+      "type": "metodhandbok",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2022",
+      "version": "1:a upplagan",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "tematisk-analys"
+      ],
+      "supports_claims": [
+        "Reflexiv tematisk analys beskrivs i sex faser: familiarisering, kodning, initial temagenerering, utveckling och granskning, förfining och namngivning, rapportskrivning"
+      ],
+      "limitations": "Kommersiell bok; författarnas webbplats thematicanalysis.net sammanfattar och listar vanliga fel.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "gale-2013-framework",
+      "title": "Using the framework method for the analysis of qualitative data in multi-disciplinary health research",
+      "author_org": "Gale NK, Heath G, Cameron E, Rashid S, Redwood S; BMC Medical Research Methodology 2013;13:117",
+      "url": "https://doi.org/10.1186/1471-2288-13-117",
+      "type": "forskning-peer-reviewed",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2013",
+      "version": "",
+      "license_or_reuse": "CC BY 2.0",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "tematisk-analys"
+      ],
+      "supports_claims": [
+        "Framework-metoden organiserar kodad data i en matris (fall × koder/teman) för systematisk jämförelse",
+        "Framework-metoden lämpar sig för team och tillämpad policyforskning med förbestämda frågor"
+      ],
+      "limitations": "Kodboksbaserad ansats – inte samma epistemologi som reflexiv TA.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "coreq-2007",
+      "title": "Consolidated criteria for reporting qualitative research (COREQ): a 32-item checklist for interviews and focus groups",
+      "author_org": "Tong A, Sainsbury P, Craig J; International Journal for Quality in Health Care 2007;19(6):349–357",
+      "url": "https://www.equator-network.org/reporting-guidelines/coreq/",
+      "type": "forskning-peer-reviewed",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2007",
+      "version": "32 punkter",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord (checklistan får användas med källangivelse)",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "tematisk-analys"
+      ],
+      "supports_claims": [
+        "Rapporter från intervju- och fokusgruppsstudier bör redovisa forskarteam, studiedesign och analys enligt COREQ:s 32 punkter"
+      ],
+      "limitations": "Gäller intervjuer och fokusgrupper; vissa punkter (t.ex. datamättnad) passar dåligt med reflexiv TA.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "srqr-2014",
+      "title": "Standards for Reporting Qualitative Research: a synthesis of recommendations (SRQR)",
+      "author_org": "O'Brien BC, Harris IB, Beckman TJ, Reed DA, Cook DA; Academic Medicine 2014;89(9):1245–1251",
+      "url": "https://www.equator-network.org/reporting-guidelines/srqr/",
+      "type": "forskning-peer-reviewed",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2014",
+      "version": "21 punkter",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "tematisk-analys"
+      ],
+      "supports_claims": [
+        "SRQR är en bredare rapporteringsstandard för kvalitativ forskning oavsett datainsamlingsmetod"
+      ],
+      "limitations": "Rapporteringsstöd – inte kvalitetskriterier för själva analysen.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "scb-kvalitetsdeklaration",
+      "title": "Kvalitet och framtagning – kvalitetsdeklarationer och Statistikens framställning (StaF)",
+      "author_org": "SCB – Statistiska centralbyrån",
+      "url": "https://www.scb.se/dokumentation/kvalitet-och-framtagning/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026",
+      "version": "Löpande",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "datakvalitetsgranskning",
+        "statistisk-analys",
+        "kommunanalys"
+      ],
+      "supports_claims": [
+        "SCB:s kvalitetsdeklarationer beskriver statistikens kvalitet under rubrikerna relevans, tillförlitlighet, aktualitet och punktlighet, tillgänglighet och tydlighet samt jämförbarhet och samanvändbarhet",
+        "Före 2017 användes 'Beskrivning av statistiken' (BaS) i stället för kvalitetsdeklaration"
+      ],
+      "limitations": "Ramverket gäller officiell statistik; för annan data (t.ex. verksamhetssystem) behövs anpassning.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "scb-fs-2016-17",
+      "title": "Statistiska centralbyråns föreskrifter och allmänna råd om kvalitet i den officiella statistiken (SCB-FS 2016:17)",
+      "author_org": "SCB – Statistiska centralbyrån",
+      "url": "https://www.scb.se/dokumentation/kvalitet-och-framtagning/",
+      "type": "foreskrift",
+      "normative_status": "rattsligt-krav",
+      "published": "2016",
+      "version": "SCB-FS 2016:17",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "datakvalitetsgranskning"
+      ],
+      "supports_claims": [
+        "Statistikansvariga myndigheter ska kvalitetsdeklarera den officiella statistiken enligt SCB:s föreskrifter"
+      ],
+      "limitations": "Bindande endast för statistikansvariga myndigheter och officiell statistik. Konsoliderad lydelse har inte kontrollerats i SCB:s författningssamling.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "scb-kvalitet-handbok",
+      "title": "Kvalitet för den officiella statistiken – en handbok",
+      "author_org": "SCB – Statistiska centralbyrån (för Rådet för den officiella statistiken)",
+      "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/ovrigt/ovrigt/ovriga-publikationer-ej-statistik/pong/publikationer/kvalitet-for-den-officiella-statistiken---en-handbok/",
+      "type": "metodhandbok",
+      "normative_status": "officiell-rekommendation",
+      "published": "2018",
+      "version": "Senaste utgåva enligt SCB (årtal ej kontrollerat)",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "datakvalitetsgranskning",
+        "statistisk-analys"
+      ],
+      "supports_claims": [
+        "Kvalitetsbegreppet för officiell statistik beskriver kvalitetskomponenter och felkällor (t.ex. täckning, mätning, bortfall, bearbetning, modellantaganden)"
+      ],
+      "limitations": "Utgåvans årtal kunde inte bekräftas – kontrollera på sidan.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "lag-2001-99-officiell-statistik",
+      "title": "Lag (2001:99) om den officiella statistiken",
+      "author_org": "Riksdagen (SFS 2001:99)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-200199-om-den-officiella-statistiken_sfs-2001-99/",
+      "type": "lag",
+      "normative_status": "rattsligt-krav",
+      "published": "2001",
+      "version": "SFS 2001:99 i senaste lydelse",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "datakvalitetsgranskning",
+        "statistisk-analys"
+      ],
+      "supports_claims": [
+        "Officiell statistik ska vara objektiv och allmänt tillgänglig och framställas av statistikansvariga myndigheter",
+        "Uppgifter som lämnats för statistik omfattas av statistiksekretess (24 kap. 8 § OSL)"
+      ],
+      "limitations": "Gäller endast officiell statistik.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "forordning-2001-100-officiell-statistik",
+      "title": "Förordning (2001:100) om den officiella statistiken",
+      "author_org": "Regeringen (SFS 2001:100)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-2001100-om-den-officiella_sfs-2001-100/",
+      "type": "forordning",
+      "normative_status": "rattsligt-krav",
+      "published": "2001",
+      "version": "SFS 2001:100 i senaste lydelse",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "datakvalitetsgranskning",
+        "kommunanalys"
+      ],
+      "supports_claims": [
+        "Förordningen anger vilka myndigheter som är statistikansvariga och för vilka områden",
+        "Individbaserad officiell statistik ska vara uppdelad efter kön om det inte finns särskilda skäl (14 §)"
+      ],
+      "limitations": "Bilagan med statistikansvar ändras ofta – kontrollera aktuell lydelse.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ess-code-of-practice",
+      "title": "European Statistics Code of Practice – for the national statistical authorities and Eurostat",
+      "author_org": "European Statistical System Committee (ESSC) / Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/quality/european-quality-standards/european-statistics-code-of-practice",
+      "type": "standard",
+      "normative_status": "officiell-rekommendation",
+      "published": "2017-11-16",
+      "version": "Revision 2017 (antagen av ESSC 16 november 2017)",
+      "license_or_reuse": "© Europeiska unionen – återanvändning tillåten med källangivelse (beslut 2011/833/EU)",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "datakvalitetsgranskning",
+        "statistisk-analys"
+      ],
+      "supports_claims": [
+        "Europeisk statistik ska uppfylla principer om bl.a. professionellt oberoende, statistisk konfidentialitet, relevans, korrekthet och tillförlitlighet, aktualitet, jämförbarhet och tillgänglighet"
+      ],
+      "limitations": "Riktad till statistikmyndigheter. Eurostat har aviserat möjlig revision efter peer review-omgången 2021–2023; ingen ny version hittades 2026-12-08.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ess-qaf",
+      "title": "Quality Assurance Framework of the European Statistical System (ESS QAF)",
+      "author_org": "European Statistical System / Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/quality/european-quality-standards/quality-assurance-framework",
+      "type": "standard",
+      "normative_status": "officiell-rekommendation",
+      "published": "2019-05",
+      "version": "Version 2.0",
+      "license_or_reuse": "© Europeiska unionen – återanvändning tillåten med källangivelse (beslut 2011/833/EU)",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "datakvalitetsgranskning"
+      ],
+      "supports_claims": [
+        "ESS QAF operationaliserar uppförandekoden med metoder och verktyg på institutions-, process- och produktnivå"
+      ],
+      "limitations": "Stödjande dokument, inte rättsligt bindande.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "eu-forordning-223-2009-andrad-2024-3018",
+      "title": "Förordning (EG) nr 223/2009 om europeisk statistik, ändrad genom förordning (EU) 2024/3018",
+      "author_org": "Europaparlamentet och rådet",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/3018/oj",
+      "type": "eu-rattsakt",
+      "normative_status": "rattsligt-krav",
+      "published": "2024-12-06",
+      "version": "Ändringsförordning (EU) 2024/3018",
+      "license_or_reuse": "EU-rättsakt – fri återanvändning med källangivelse (kommissionens beslut 2011/833/EU)",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "datakvalitetsgranskning"
+      ],
+      "supports_claims": [
+        "Den europeiska statistiklagstiftningen ändrades 2024 bl.a. för att underlätta tillgång till privatägda data och nya datakällor"
+      ],
+      "limitations": "Innehållet i ändringarna har inte detaljgranskats; påverkar främst statistikmyndigheter.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "uk-government-data-quality-framework",
+      "title": "The Government Data Quality Framework",
+      "author_org": "Government Data Quality Hub (UK Cabinet Office/ONS)",
+      "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2020-12-03",
+      "version": "2020 (med fallstudier 2021)",
+      "license_or_reuse": "Open Government Licence v3.0 (Crown copyright) – fri återanvändning med attribution",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "datakvalitetsgranskning"
+      ],
+      "supports_claims": [
+        "Datakvalitet bör bedömas utifrån sex dimensioner: fullständighet, unikhet, konsistens, aktualitet, giltighet och korrekthet",
+        "Datakvalitet är 'fit for purpose' – samma data kan ha god kvalitet för ett syfte och dålig för ett annat"
+      ],
+      "limitations": "Brittisk förvaltningskontext; publiceringsdatum bör dubbelkollas på sidan.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "iso-8000",
+      "title": "ISO 8000 – Data quality (standardserie)",
+      "author_org": "ISO/TC 184/SC 4",
+      "url": "https://www.iso.org/",
+      "type": "standard",
+      "normative_status": "etablerad-praxis",
+      "published": "2022",
+      "version": "Flerdelad serie (t.ex. ISO 8000-1:2022, ISO 8000-8)",
+      "license_or_reuse": "Copyright ISO/IEC – hänvisa endast till namn och nummer; återge inte text, tabeller eller definitioner",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "datakvalitetsgranskning"
+      ],
+      "supports_claims": [
+        "Det finns en internationell standardserie för datakvalitet och masterdata (ISO 8000)"
+      ],
+      "limitations": "Hänvisa endast till namn – texten är upphovsrättsskyddad och avgiftsbelagd. ISO:s webbplats blockerar automatisk kontroll.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "iso-iec-25012",
+      "title": "ISO/IEC 25012:2008 – Data quality model (SQuaRE)",
+      "author_org": "ISO/IEC JTC 1/SC 7",
+      "url": "https://www.iso.org/standard/35736.html",
+      "type": "standard",
+      "normative_status": "etablerad-praxis",
+      "published": "2008",
+      "version": "ISO/IEC 25012:2008",
+      "license_or_reuse": "Copyright ISO/IEC – hänvisa endast till namn och nummer; återge inte text, tabeller eller definitioner",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "datakvalitetsgranskning"
+      ],
+      "supports_claims": [
+        "ISO/IEC 25012 delar in datakvalitet i inneboende och systemberoende egenskaper"
+      ],
+      "limitations": "Hänvisa endast till namn och nummer. Sidan blockerar automatisk kontroll.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "dama-dmbok",
+      "title": "DAMA-DMBOK: Data Management Body of Knowledge",
+      "author_org": "DAMA International",
+      "url": "https://dama.org/learning-resources/dama-data-management-body-of-knowledge-dmbok/",
+      "type": "metodhandbok",
+      "normative_status": "etablerad-praxis",
+      "published": "2024",
+      "version": "2:a upplagan, reviderad (DMBOK2R)",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "datakvalitetsgranskning"
+      ],
+      "supports_claims": [
+        "Datakvalitetsdimensioner som fullständighet, korrekthet, aktualitet och konsistens används brett i datahanteringspraxis"
+      ],
+      "limitations": "Det finns ingen enhetlig, standardiserad uppsättning 'DAMA-dimensioner' – listor varierar mellan DMBOK, DAMA UK 2013 och andra källor. Presentera dimensionerna som praxis, inte norm.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "asa-p-values-2016",
+      "title": "The ASA Statement on p-Values: Context, Process, and Purpose",
+      "author_org": "Wasserstein RL, Lazar NA; American Statistical Association; The American Statistician 2016;70(2):129–133",
+      "url": "https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf",
+      "type": "forskning-peer-reviewed",
+      "normative_status": "officiell-rekommendation",
+      "published": "2016-03-07",
+      "version": "",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord (fritt tillgänglig från ASA)",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "statistisk-analys",
+        "effektutvardering"
+      ],
+      "supports_claims": [
+        "Ett p-värde mäter inte sannolikheten att hypotesen är sann",
+        "Vetenskapliga slutsatser och beslut bör inte enbart baseras på om p-värdet passerar en tröskel",
+        "Statistisk signifikans säger inget om effektens storlek eller betydelse"
+      ],
+      "limitations": "Uttalandet är ett ASA-styrelseuttalande; ASA-presidentens arbetsgrupp 2021 betonade att det inte innebär förbud mot signifikanstest.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "wasserstein-2019-beyond-p005",
+      "title": "Moving to a World Beyond 'p < 0.05'",
+      "author_org": "Wasserstein RL, Schirm AL, Lazar NA; The American Statistician 2019;73(sup1):1–19",
+      "url": "https://doi.org/10.1080/00031305.2019.1583913",
+      "type": "forskning-peer-reviewed",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2019",
+      "version": "",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord (open access)",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "statistisk-analys"
+      ],
+      "supports_claims": [
+        "Rapportera effektstorlekar och osäkerhetsintervall i stället för dikotoma signifikansbedömningar"
+      ],
+      "limitations": "Ledare, inte officiellt ASA-uttalande.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "uk-aqua-book-2025",
+      "title": "The AQuA Book: guidance on producing quality analysis for government",
+      "author_org": "HM Treasury / Government Analysis Function",
+      "url": "https://www.gov.uk/guidance/the-aqua-book",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2025",
+      "version": "2025 års reviderade utgåva (ersätter 2015)",
+      "license_or_reuse": "Open Government Licence v3.0 (Crown copyright) – fri återanvändning med attribution",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "statistisk-analys",
+        "datakvalitetsgranskning",
+        "effektutvardering",
+        "beslutsunderlag"
+      ],
+      "supports_claims": [
+        "Kvalitetssäkring av analys ska vara proportionerlig mot analysens betydelse och risk",
+        "Analysprocessen följer faserna avgränsning, design, genomförande samt leverans, kommunikation och godkännande",
+        "Beställare, analytiker och granskare har olika ansvar i kvalitetssäkringen"
+      ],
+      "limitations": "Brittisk statsförvaltning; principerna är överförbara men rollerna motsvarar inte svenska.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "uk-analysis-functional-standard",
+      "title": "Government Functional Standard GovS 010: Analysis",
+      "author_org": "UK Government Analysis Function",
+      "url": "https://www.gov.uk/government/publications/government-analysis-functional-standard--2",
+      "type": "standard",
+      "normative_status": "officiell-rekommendation",
+      "published": "2024",
+      "version": "Version 2",
+      "license_or_reuse": "Open Government Licence v3.0 (Crown copyright) – fri återanvändning med attribution",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "statistisk-analys",
+        "datakvalitetsgranskning"
+      ],
+      "supports_claims": [
+        "Analys i offentlig förvaltning bör följa en dokumenterad standard för planering, kvalitetssäkring och kommunikation av osäkerhet"
+      ],
+      "limitations": "Versionsnummer och datum bör kontrolleras på sidan.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "uk-analysis-function-guidance",
+      "title": "Analysis Function – Policy store (vägledning om diagram, osäkerhet, statistikpublicering)",
+      "author_org": "UK Government Analysis Function",
+      "url": "https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2025",
+      "version": "Löpande",
+      "license_or_reuse": "Open Government Licence v3.0 (Crown copyright) – fri återanvändning med attribution",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "statistisk-analys",
+        "malgruppsanpassning"
+      ],
+      "supports_claims": [
+        "Diagram ska väljas efter budskapet och vara tillgängliga, med tydliga axlar och undvikande av vilseledande skalor",
+        "Osäkerhet i statistik bör kommuniceras tydligt till icke-specialister"
+      ],
+      "limitations": "Brittisk kontext.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "gelman-hill-vehtari-2020",
+      "title": "Regression and Other Stories",
+      "author_org": "Gelman A, Hill J, Vehtari A; Cambridge University Press",
+      "url": "https://avehtari.github.io/ROS-Examples/",
+      "type": "metodhandbok",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2020",
+      "version": "1:a upplagan",
+      "license_or_reuse": "Copyright Cambridge University Press (PDF fritt tillgänglig från författarna för personligt bruk) – hänvisa",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "statistisk-analys",
+        "effektutvardering"
+      ],
+      "supports_claims": [
+        "Regressionsanalys kräver att antaganden, osäkerhet och kausala tolkningar redovisas explicit",
+        "Kausala slutsatser från observationsdata kräver explicita identifieringsantaganden"
+      ],
+      "limitations": "Standardtext bland flera; välj lärobok efter målgrupp.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "hm-treasury-magenta-book-2020",
+      "title": "The Magenta Book: Central Government guidance on evaluation",
+      "author_org": "HM Treasury",
+      "url": "https://www.gov.uk/government/publications/the-magenta-book",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2020-03",
+      "version": "2020 års utgåva med bilagor",
+      "license_or_reuse": "Open Government Licence v3.0 (Crown copyright) – fri återanvändning med attribution",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "effektutvardering",
+        "beslutsunderlag"
+      ],
+      "supports_claims": [
+        "Utvärdering bör planeras redan när insatsen utformas, med en förändringsteori (theory of change)",
+        "Utvärderingar delas in i process-, effekt- och ekonomisk utvärdering",
+        "Valet av effektutvärderingsdesign beror på möjligheten att skapa en trovärdig kontrafaktisk jämförelse"
+      ],
+      "limitations": "Brittisk statsförvaltning; kompletteras av Green Book (ex ante).",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ifau",
+      "title": "IFAU – Institutet för arbetsmarknads- och utbildningspolitisk utvärdering",
+      "author_org": "IFAU",
+      "url": "https://www.ifau.se/",
+      "type": "officiell-vagledning",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2026",
+      "version": "Löpande (rapporter och working papers)",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "effektutvardering",
+        "statistisk-analys"
+      ],
+      "supports_claims": [
+        "IFAU utvärderar effekter av arbetsmarknads-, utbildnings- och socialförsäkringspolitik med kvasiexperimentella och experimentella metoder"
+      ],
+      "limitations": "Enskilda rapporter är källan; rotadressen är ingång.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "statskontoret",
+      "title": "Statskontoret (sammanslaget med Ekonomistyrningsverket från 2026-01-01)",
+      "author_org": "Statskontoret",
+      "url": "https://www.statskontoret.se/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026-01-01",
+      "version": "Myndighet enligt förordning (2025:681) med instruktion för Statskontoret",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "effektutvardering",
+        "konsekvensanalys",
+        "beslutsunderlag",
+        "riskanalys",
+        "processkartlaggning",
+        "forandringsledning"
+      ],
+      "supports_claims": [
+        "Statskontoret och Ekonomistyrningsverket slogs samman den 1 januari 2026 under namnet Statskontoret",
+        "Statskontoret ansvarar för stöd inom ekonomisk styrning, intern styrning och kontroll, konsekvensutredningar och förvaltningsutveckling",
+        "ESV:s tidigare webbplats esv.se är nedlagd (404 vid kontroll 2026-12-08); stödmaterialet finns på statskontoret.se och forum.statskontoret.se"
+      ],
+      "limitations": "Gamla ESV-länkar och -publikationer kan vara inaktuella; kontrollera att vägledningar flyttats och fortfarande gäller.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "statskontoret-instruktion-2025-681",
+      "title": "Förordning (2025:681) med instruktion för Statskontoret",
+      "author_org": "Regeringen (SFS 2025:681)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-2025681-med-instruktion-for_sfs-2025-681/",
+      "type": "forordning",
+      "normative_status": "rattsligt-krav",
+      "published": "2025-06",
+      "version": "SFS 2025:681, i kraft 2026-01-01",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "effektutvardering",
+        "konsekvensanalys",
+        "riskanalys"
+      ],
+      "supports_claims": [
+        "Förordning (2016:1023) med instruktion för Ekonomistyrningsverket upphävdes den 1 januari 2026",
+        "Statskontoret ansvarar för metodutveckling, vägledning och utbildning enligt förordningen (2024:183) om konsekvensutredningar"
+      ],
+      "limitations": "Vissa uppgifter om felaktiga utbetalningar fördes i stället till Utbetalningsmyndigheten.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "tillvaxtverket-utvardering",
+      "title": "Tillväxtverket – analys och utvärdering av näringslivs- och regionalpolitik",
+      "author_org": "Tillväxtverket",
+      "url": "https://tillvaxtverket.se/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026",
+      "version": "Löpande",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "effektutvardering",
+        "konsekvensanalys"
+      ],
+      "supports_claims": [
+        "Tillväxtverket utvärderar regional- och näringspolitiska insatser, bl.a. EU:s strukturfondsprogram"
+      ],
+      "limitations": "Tidigare djuplänk till utvärderingssidan ger 404; använd rotadressen och sök. Metodansvaret för konsekvensutredningar har flyttats till Statskontoret.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "oecd-dac-criteria-2019",
+      "title": "Better Criteria for Better Evaluation: Revised Evaluation Criteria Definitions and Principles for Use",
+      "author_org": "OECD DAC Network on Development Evaluation (EvalNet)",
+      "url": "https://www.oecd.org/en/publications/better-criteria-for-better-evaluation_15a9c26b-en.html",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2019-12",
+      "version": "2019 (kompletterad av 'Applying Evaluation Criteria Thoughtfully', 2021)",
+      "license_or_reuse": "© OECD – citera med källhänvisning; kontrollera licens per publikation (många är CC BY 4.0 eller CC BY-NC-SA 3.0 IGO)",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "effektutvardering"
+      ],
+      "supports_claims": [
+        "OECD/DAC:s sex utvärderingskriterier är relevans, samstämmighet (coherence), ändamålsenlighet (effectiveness), effektivitet (efficiency), effekt (impact) och hållbarhet",
+        "Kriterierna ska tillämpas eftertänksamt och inte som checklista"
+      ],
+      "limitations": "Utvecklat för biståndsutvärdering. OECD:s webbplats blockerar automatisk kontroll – URL ej bekräftad men titel och år säkra.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "wwc-standards-handbook",
+      "title": "What Works Clearinghouse Procedures and Standards Handbook",
+      "author_org": "Institute of Education Sciences (IES), U.S. Department of Education",
+      "url": "https://ies.ed.gov/ncee/wwc/Handbooks",
+      "type": "metodhandbok",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2022",
+      "version": "Version 5.0",
+      "license_or_reuse": "US Government work – public domain i USA; hänvisa",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "effektutvardering",
+        "forskningsoversikt"
+      ],
+      "supports_claims": [
+        "Randomiserade studier med lågt bortfall kan uppfylla WWC:s standarder utan reservation; kvasiexperiment måste visa baslinjeekvivalens"
+      ],
+      "limitations": "IES genomgick omfattande nedskärningar 2025; kontrollera att handboken fortfarande underhålls.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "vedung-utvardering",
+      "title": "Utvärdering i politik och förvaltning",
+      "author_org": "Vedung E; Studentlitteratur",
+      "url": "https://www.studentlitteratur.se/",
+      "type": "metodhandbok",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2009",
+      "version": "3:e upplagan",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "effektutvardering"
+      ],
+      "supports_claims": [
+        "Utvärderingsmodeller kan delas in i effektmodeller, ekonomiska modeller och yrkesmodeller",
+        "Måluppfyllelse och effekt är olika saker – en insats kan nå målet utan att ha orsakat det"
+      ],
+      "limitations": "Upplaga och URL inte kontrollerade; svensk standardtext.",
+      "verification_status": "unverified"
+    },
+    {
+      "id": "riksrevisionen",
+      "title": "Riksrevisionen – effektivitetsrevision och granskningsrapporter",
+      "author_org": "Riksrevisionen",
+      "url": "https://www.riksrevisionen.se/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026",
+      "version": "Löpande",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "effektutvardering",
+        "beslutsunderlag",
+        "riskanalys"
+      ],
+      "supports_claims": [
+        "Riksrevisionens granskningar är oberoende bedömningar av statlig verksamhets effektivitet",
+        "Riksrevisionen granskar bl.a. intern styrning och kontroll i årlig revision"
+      ],
+      "limitations": "Granskar staten, inte kommuner (kommunal revision gäller där).",
+      "verification_status": "verified"
+    },
+    {
+      "id": "kolada-rka",
+      "title": "Kolada – databas med nyckeltal för kommuner och regioner",
+      "author_org": "RKA – Rådet för främjande av kommunala analyser",
+      "url": "https://www.kolada.se/",
+      "type": "verktyg",
+      "normative_status": "etablerad-praxis",
+      "published": "2026",
+      "version": "Löpande (öppet API v2/v3)",
+      "license_or_reuse": "Öppna data – fri användning med källangivelse 'Källa: Kolada (RKA)'",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "kommunanalys",
+        "statistisk-analys",
+        "datakvalitetsgranskning"
+      ],
+      "supports_claims": [
+        "Kolada innehåller jämförbara nyckeltal för Sveriges kommuner och regioner",
+        "Saknade värden i Kolada betyder inte noll – de kan bero på sekretess eller bortfall"
+      ],
+      "limitations": "Nyckeltalsdefinitioner ändras mellan år; kontrollera metadata per nyckeltal.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "rka",
+      "title": "RKA – Rådet för främjande av kommunala analyser",
+      "author_org": "RKA (ideell förening, staten och SKR)",
+      "url": "https://www.rka.nu/",
+      "type": "officiell-vagledning",
+      "normative_status": "etablerad-praxis",
+      "published": "2026",
+      "version": "Löpande",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "kommunanalys"
+      ],
+      "supports_claims": [
+        "RKA är huvudman för Kolada och främjar jämförelser mellan kommuner"
+      ],
+      "limitations": "Ingen myndighet – normativ status endast praxis.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "skr-kommungruppsindelning-2023",
+      "title": "Kommungruppsindelning 2023",
+      "author_org": "SKR – Sveriges Kommuner och Regioner (publicerad även via SCB)",
+      "url": "https://www.scb.se/hitta-statistik/regional-statistik-och-kartor/regionala-indelningar/funktionella-regioner-och-kommungrupper/",
+      "type": "etablerad-praxis",
+      "normative_status": "etablerad-praxis",
+      "published": "2023-01-01",
+      "version": "2023 (samma nio grupper som 2017)",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "kommunanalys"
+      ],
+      "supports_claims": [
+        "SKR:s kommungruppsindelning 2023 delar in kommunerna i nio grupper inom tre huvudgrupper",
+        "Jämförelser mellan liknande kommuner bör göras inom samma kommungrupp eller med andra strukturjusterade jämförelser"
+      ],
+      "limitations": "SKR:s egen djuplänk gav 404 vid kontroll; SCB:s sida och PDF (skl-kommungrupper-2023.pdf) fungerar.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "kommunalekonomisk-utjamning",
+      "title": "Kommunalekonomisk utjämning och utjämning av LSS-kostnader (statistik och beskrivning)",
+      "author_org": "SCB – Statistiska centralbyrån",
+      "url": "https://www.scb.se/OE0115",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026-06-17",
+      "version": "Utjämningsåret 2027 (preliminär beskrivning juni 2026)",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "kommunanalys",
+        "konsekvensanalys"
+      ],
+      "supports_claims": [
+        "Utjämningssystemet för kommuner består av inkomstutjämning, kostnadsutjämning, strukturbidrag, införandebidrag och regleringsbidrag/-avgift",
+        "Kostnadsutjämningen kompenserar för strukturella kostnadsskillnader som kommunen inte kan påverka"
+      ],
+      "limitations": "Regeringen remitterade i november 2025 ändringar i kostnadsutjämningen (bl.a. administration för små kommuner); beslut ej bekräftat.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "lag-2004-773-kommunalekonomisk-utjamning",
+      "title": "Lag (2004:773) om kommunalekonomisk utjämning",
+      "author_org": "Riksdagen (SFS 2004:773)",
+      "url": "https://www.riksdagen.se/sv/dokument-lagar/dokument/_sfs-2004-773",
+      "type": "lag",
+      "normative_status": "rattsligt-krav",
+      "published": "2004",
+      "version": "SFS 2004:773 i senaste lydelse (beräkningsregler i förordning 2004:881)",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "kommunanalys",
+        "konsekvensanalys"
+      ],
+      "supports_claims": [
+        "Det kommunalekonomiska utjämningssystemet regleras i lag (2004:773) och förordning (2004:881)"
+      ],
+      "limitations": "Ändras ofta; kontrollera senaste lydelse.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "socialstyrelsen-oppna-jamforelser",
+      "title": "Öppna jämförelser – socialtjänst och hälso- och sjukvård",
+      "author_org": "Socialstyrelsen",
+      "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-jamforelser/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026",
+      "version": "Löpande årliga publiceringar",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "kommunanalys",
+        "datakvalitetsgranskning"
+      ],
+      "supports_claims": [
+        "Öppna jämförelser redovisar indikatorer för kvalitet och resultat i kommuners och regioners verksamheter"
+      ],
+      "limitations": "Indikatorer bygger delvis på enkäter med självrapportering – tolka med försiktighet.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "skolverket-statistik",
+      "title": "Statistik om förskola, skola och vuxenutbildning",
+      "author_org": "Skolverket",
+      "url": "https://www.skolverket.se/statistik-och-utvarderingar/statistik-om-forskola-och-skola",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026",
+      "version": "Löpande (officiell statistik)",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "kommunanalys",
+        "datakvalitetsgranskning"
+      ],
+      "supports_claims": [
+        "Skolverket publicerar officiell statistik om skolväsendet på kommun- och skolenhetsnivå"
+      ],
+      "limitations": "Små enheter sekretessmarkeras; betygsdata påverkas av betygssättningspraxis.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "vardenisiffror",
+      "title": "Vården i siffror",
+      "author_org": "SKR – Sveriges Kommuner och Regioner",
+      "url": "https://vardenisiffror.se/",
+      "type": "verktyg",
+      "normative_status": "etablerad-praxis",
+      "published": "2026",
+      "version": "Löpande",
+      "license_or_reuse": "Öppna data med källangivelse 'Källa: Vården i siffror (SKR)'",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "kommunanalys"
+      ],
+      "supports_claims": [
+        "Vården i siffror redovisar jämförbara indikatorer för hälso- och sjukvård per region och enhet"
+      ],
+      "limitations": "Indikatorer har olika önskvärd riktning; maskerade värden är inte noll.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "forordning-2024-183-konsekvensutredningar",
+      "title": "Förordning (2024:183) om konsekvensutredningar",
+      "author_org": "Regeringen (SFS 2024:183)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-2024183-om-konsekvensutredningar_sfs-2024-183/",
+      "type": "forordning",
+      "normative_status": "rattsligt-krav",
+      "published": "2024-05-06",
+      "version": "SFS 2024:183, ändrad t.o.m. SFS 2025:1239 (2, 7, 15 §§, i kraft 2026-01-01)",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "konsekvensanalys",
+        "beslutsunderlag"
+      ],
+      "supports_claims": [
+        "Förordningen (2024:183) om konsekvensutredningar ersatte den 6 maj 2024 förordningen (2007:1244) om konsekvensutredning vid regelgivning",
+        "En konsekvensutredning ska beskriva problemet, nollalternativet, alternativa lösningar och det förordade alternativet (6 §)",
+        "Konsekvensutredningen ska analysera kostnader och intäkter för staten, kommuner, regioner, företag och enskilda (7 §)",
+        "Påverkan på den kommunala självstyrelsen ska analyseras (8 §)",
+        "Förordningen gäller både förvaltningsmyndigheter och kommittéer/särskilda utredare"
+      ],
+      "limitations": "Gäller inte kommittéer tillsatta före 2024-05-06 (där gäller 6–7 §§ i 2007:1244). Statskontoret följer upp regelverket (slutredovisning 2027-04-15) – ändringar kan komma.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "forordning-2007-1244-upphavd",
+      "title": "Förordning (2007:1244) om konsekvensutredning vid regelgivning (upphävd)",
+      "author_org": "Regeringen (SFS 2007:1244)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-20071244-om-konsekvensutredning-vid_sfs-2007-1244/",
+      "type": "forordning",
+      "normative_status": "rattsligt-krav",
+      "published": "2007",
+      "version": "Upphävd 2024-05-06 genom SFS 2024:183",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "konsekvensanalys"
+      ],
+      "supports_claims": [
+        "Förordningen (2007:1244) är upphävd men 6–7 §§ gäller fortfarande för kommittéer och särskilda utredare tillsatta före 6 maj 2024"
+      ],
+      "limitations": "Hänvisa inte till 2007:1244 som gällande rätt för nya utredningar eller myndighetsföreskrifter.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "kommitteforordningen-1998-1474",
+      "title": "Kommittéförordning (1998:1474)",
+      "author_org": "Regeringen (SFS 1998:1474)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/kommitteforordning-19981474_sfs-1998-1474/",
+      "type": "forordning",
+      "normative_status": "rattsligt-krav",
+      "published": "1998",
+      "version": "SFS 1998:1474, 14–15 §§ i lydelse enligt SFS 2024:185",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "konsekvensanalys",
+        "beslutsunderlag"
+      ],
+      "supports_claims": [
+        "Enligt 14 § kommittéförordningen finns bestämmelser om kommitténs konsekvensutredning i förordningen (2024:183)",
+        "15 § kommittéförordningen kräver förslag till finansiering när förslag medför kostnadsökningar eller intäktsminskningar för det allmänna",
+        "15 a § kommittéförordningen upphävdes den 6 maj 2024"
+      ],
+      "limitations": "Äldre lydelse av 14–15 a §§ gäller för kommittéer tillsatta före 2024-05-06. Exakt lydelse av 15 § bör läsas i SFS 2024:185.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "regelradet",
+      "title": "Regelrådet",
+      "author_org": "Regelrådet (särskilt beslutsorgan inom Tillväxtverket)",
+      "url": "https://www.regelradet.se/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026",
+      "version": "Löpande yttranden och årsrapporter",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "konsekvensanalys"
+      ],
+      "supports_claims": [
+        "Regelrådet granskar och yttrar sig över kvaliteten i konsekvensutredningar för regelförslag som påverkar företag",
+        "Regelrådets yttranden visar vanliga brister, t.ex. otillräcklig redovisning av alternativ och kostnader för företag"
+      ],
+      "limitations": "Granskar främst företagsperspektivet; yttranden är inte bindande.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "statskontoret-konsekvensutredning",
+      "title": "Konsekvensutredning – stöd, vägledning och webbutbildning",
+      "author_org": "Statskontoret",
+      "url": "https://forum.statskontoret.se/konsekvensutredning/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026",
+      "version": "Löpande",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "konsekvensanalys",
+        "beslutsunderlag"
+      ],
+      "supports_claims": [
+        "Statskontoret ansvarar sedan förordningen (2024:183) för metodstöd och utbildning om konsekvensutredningar – tidigare låg ansvaret hos Tillväxtverket och ESV",
+        "Statskontoret samverkar med Regelrådet om regler som påverkar företag"
+      ],
+      "limitations": "Stödmaterial under uppbyggnad efter sammanslagningen med ESV; äldre Tillväxtverket-guider kan vara inaktuella.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "sb-pm-2025-4-myndigheters-foreskrifter",
+      "title": "Myndigheternas föreskrifter – handbok för författningsskrivning (SB PM 2025:4)",
+      "author_org": "Statsrådsberedningen, Regeringskansliet",
+      "url": "https://www.regeringen.se/contentassets/4a78b51adf5a41b09dc93f2bc2fe2846/myndigheternas-foreskrifter-pm-20254.pdf",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2025",
+      "version": "SB PM 2025:4",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "konsekvensanalys",
+        "beslutsunderlag",
+        "malgruppsanpassning"
+      ],
+      "supports_claims": [
+        "Myndigheter som meddelar föreskrifter ska utgå från bemyndigande och göra konsekvensutredning",
+        "Myndigheternas skrivregler är ett stöd även i föreskriftsarbetet"
+      ],
+      "limitations": "Riktad till statliga myndigheter; innehållet har bara delvis granskats.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "finansieringsprincipen",
+      "title": "Den kommunala finansieringsprincipen",
+      "author_org": "Riksdagen (godkänd 1993, prop. 1993/94:150); tillämpas av regeringen och SKR",
+      "url": "https://skr.se/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "1993",
+      "version": "Riksdagsbeslut 1993 (ej lagfäst)",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "konsekvensanalys",
+        "kommunanalys",
+        "beslutsunderlag"
+      ],
+      "supports_claims": [
+        "Enligt finansieringsprincipen ska staten inte ålägga kommuner och regioner nya uppgifter utan att samtidigt ge dem möjlighet att finansiera dem",
+        "Finansieringsprincipen är inte lagfäst utan bygger på riksdagsbeslut och praxis"
+      ],
+      "limitations": "Källhänvisning till förarbetet bör verifieras (prop. 1993/94:150, bil. 7); SKR:s tolkning är partsinlaga. Djuplänk ej verifierad.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "regeringsformen-1974-152",
+      "title": "Regeringsformen (1974:152) – 14 kap. 2–3 §§ kommunal självstyrelse och proportionalitet",
+      "author_org": "Riksdagen (SFS 1974:152)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/kungorelse-1974152-om-beslutad-ny-regeringsform_sfs-1974-152/",
+      "type": "lag",
+      "normative_status": "rattsligt-krav",
+      "published": "1974",
+      "version": "SFS 1974:152 i senaste lydelse",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "konsekvensanalys",
+        "beslutsunderlag"
+      ],
+      "supports_claims": [
+        "En inskränkning i den kommunala självstyrelsen bör inte gå utöver vad som är nödvändigt med hänsyn till ändamålen (14 kap. 3 § RF)",
+        "Kommunerna sköter lokala och regionala angelägenheter på grundval av kommunal självstyrelse (14 kap. 2 § RF)"
+      ],
+      "limitations": "Proportionalitetsprövningen ska redovisas i lagstiftningsärenden – kopplas till 8 § förordningen (2024:183).",
+      "verification_status": "verified"
+    },
+    {
+      "id": "kommunallagen-2017-725",
+      "title": "Kommunallag (2017:725)",
+      "author_org": "Riksdagen (SFS 2017:725)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/kommunallag-2017725_sfs-2017-725/",
+      "type": "lag",
+      "normative_status": "rattsligt-krav",
+      "published": "2017",
+      "version": "SFS 2017:725, ändrad t.o.m. SFS 2026:1991",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "beslutsunderlag",
+        "konsekvensanalys",
+        "kommunanalys",
+        "riskanalys"
+      ],
+      "supports_claims": [
+        "Ärenden som ska avgöras av fullmäktige ska beredas av en nämnd eller fullmäktigeberedning (5 kap. 26 §)",
+        "Nämnderna ska se till att verksamheten bedrivs enligt mål och riktlinjer och att den interna kontrollen är tillräcklig (6 kap. 6 §)",
+        "Delegering av beslutanderätt regleras i 6 kap. 37–40 §§",
+        "Beslut kan laglighetsprövas om de inte tillkommit i laga ordning (13 kap.)"
+      ],
+      "limitations": "6 kap. 6 § kontrollerad mot lagtext 2026-12-08; övriga paragrafhänvisningar bör kontrolleras mot aktuell lydelse.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "barnkonventionen-lag-2018-1197",
+      "title": "Lag (2018:1197) om Förenta nationernas konvention om barnets rättigheter",
+      "author_org": "Riksdagen (SFS 2018:1197)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-20181197-om-forenta-nationernas-konvention_sfs-2018-1197/",
+      "type": "lag",
+      "normative_status": "rattsligt-krav",
+      "published": "2020-01-01",
+      "version": "SFS 2018:1197, i kraft 2020-01-01",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "konsekvensanalys",
+        "beslutsunderlag",
+        "intressentanalys"
+      ],
+      "supports_claims": [
+        "Barnkonventionen är svensk lag sedan 1 januari 2020",
+        "Vid alla åtgärder som rör barn ska barnets bästa komma i främsta rummet (artikel 3)",
+        "Barn har rätt att uttrycka sina åsikter i frågor som rör dem (artikel 12)"
+      ],
+      "limitations": "Lagen ger inga nya processregler; barnrättsanalys bygger på praxis och Barnombudsmannens stöd.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "barnombudsmannen-verktyg",
+      "title": "Verktyg för att genomföra barnkonventionen (barnrättsbaserade beslutsprocesser, prövning av barnets bästa)",
+      "author_org": "Barnombudsmannen",
+      "url": "https://www.barnombudsmannen.se/stod-och-verktyg/genomfora-barnkonventionen/verktyg-for-att-genomfora-barnkonventionen/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026",
+      "version": "Löpande",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "konsekvensanalys",
+        "intressentanalys",
+        "beslutsunderlag"
+      ],
+      "supports_claims": [
+        "Barnombudsmannen erbjuder stöd för prövning av barnets bästa och barns delaktighet i beslutsprocesser"
+      ],
+      "limitations": "Tidigare djuplänk till 'barnkonsekvensanalys' ger 404 – begreppet har ersatts av barnrättsbaserad beslutsprocess.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "jamstalldhetsintegrering",
+      "title": "Jämställdhetsintegrering – stöd och metoder",
+      "author_org": "Jämställdhetsmyndigheten",
+      "url": "https://jamstalldhetsmyndigheten.se/jamstalldhetsintegrering/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026",
+      "version": "Löpande",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "konsekvensanalys",
+        "beslutsunderlag",
+        "statistisk-analys"
+      ],
+      "supports_claims": [
+        "Jämställdhetsintegrering är regeringens huvudstrategi för att nå de jämställdhetspolitiska målen",
+        "Könsuppdelad statistik är en förutsättning för jämställdhetsanalys; individbaserad officiell statistik ska vara uppdelad efter kön (14 § förordningen (2001:100))"
+      ],
+      "limitations": "Jämställdhetsmyndighetens metodstöd är rekommendationer; kravet på könsuppdelning gäller officiell statistik.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "hm-treasury-green-book-2026",
+      "title": "The Green Book (Central Government Guidance on Appraisal)",
+      "author_org": "HM Treasury",
+      "url": "https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026-02-05",
+      "version": "2026 års utgåva (efter Green Book Review 2025), uppdaterad 2026-10-28 (diskontering)",
+      "license_or_reuse": "Open Government Licence v3.0 (Crown copyright) – fri återanvändning med attribution",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "beslutsunderlag",
+        "effektutvardering",
+        "konsekvensanalys"
+      ],
+      "supports_claims": [
+        "Green Book reviderades i februari 2026: kortare, ändrad syn på kostnads-nyttokvoter och värde för pengarna; 'evaluation' togs bort ur undertiteln",
+        "Beslutsunderlag bör jämföra alternativ inklusive ett nollalternativ (business as usual)",
+        "Diskonteringsmetoden uppdaterades i oktober 2026 efter Green Book Discount Rate Review 2026"
+      ],
+      "limitations": "Brittiska parametrar (diskonteringsränta, värderingar) gäller inte svenska förhållanden – använd metodlogiken, inte talen. 2022-utgåvan är ersatt.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "forvaltningslagen-2017-900",
+      "title": "Förvaltningslag (2017:900)",
+      "author_org": "Riksdagen (SFS 2017:900)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forvaltningslag-2017900_sfs-2017-900/",
+      "type": "lag",
+      "normative_status": "rattsligt-krav",
+      "published": "2017",
+      "version": "SFS 2017:900, ändrad t.o.m. SFS 2025:582 (33 §)",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "beslutsunderlag",
+        "konsekvensanalys",
+        "malgruppsanpassning",
+        "ai-agentutvardering"
+      ],
+      "supports_claims": [
+        "Myndigheter ska se till att ärenden blir utredda i den omfattning som deras beskaffenhet kräver (23 §)",
+        "Beslut som kan antas påverka någons situation på ett inte obetydligt sätt ska innehålla en klargörande motivering (32 §)",
+        "Beslut får fattas automatiserat (28 §)"
+      ],
+      "limitations": "Ändringen genom SFS 2025:582 (33 § om underrättelse) har inte detaljgranskats. Gäller inte kommunal beslutsfattande enligt KL i alla delar.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "myndighetsforordningen-2007-515",
+      "title": "Myndighetsförordning (2007:515)",
+      "author_org": "Regeringen (SFS 2007:515)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/myndighetsforordning-2007515_sfs-2007-515/",
+      "type": "forordning",
+      "normative_status": "rattsligt-krav",
+      "published": "2007",
+      "version": "SFS 2007:515, ändrad t.o.m. SFS 2025:1034",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "beslutsunderlag",
+        "riskanalys"
+      ],
+      "supports_claims": [
+        "Myndighetsledningen ska säkerställa att det finns en intern styrning och kontroll som fungerar på ett betryggande sätt (3 § p. 4)"
+      ],
+      "limitations": "Gäller statliga förvaltningsmyndigheter under regeringen.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "statsradsberedningen-svara-pa-remiss",
+      "title": "Svara på remiss – hur och varför (SB PM)",
+      "author_org": "Statsrådsberedningen, Regeringskansliet",
+      "url": "https://www.regeringen.se/remisser/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2021",
+      "version": "SB PM 2021:1 (senast reviderad version ej kontrollerad)",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "beslutsunderlag",
+        "intressentanalys"
+      ],
+      "supports_claims": [
+        "Remissvar bör inledas med en sammanfattande ställning och följa betänkandets disposition"
+      ],
+      "limitations": "Tidigare djuplänk ger 404; regeringen.se omdirigerar äldre material till arkiv.regeringen.se. Sök på 'Svara på remiss' och kontrollera senaste SB PM-nummer.",
+      "verification_status": "unverified"
+    },
+    {
+      "id": "iso-31000-2018",
+      "title": "ISO 31000:2018 – Risk management – Guidelines",
+      "author_org": "ISO/TC 262",
+      "url": "https://www.iso.org/standard/65694.html",
+      "type": "standard",
+      "normative_status": "etablerad-praxis",
+      "published": "2018",
+      "version": "ISO 31000:2018",
+      "license_or_reuse": "Copyright ISO/IEC – hänvisa endast till namn och nummer; återge inte text, tabeller eller definitioner",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "riskanalys"
+      ],
+      "supports_claims": [
+        "Riskhantering beskrivs som en iterativ process: kontext, riskidentifiering, riskanalys, riskvärdering och riskbehandling, med kommunikation och uppföljning"
+      ],
+      "limitations": "Hänvisa endast till namn och nummer. ISO:s sida blockerar automatisk kontroll. ISO/TC 262 arbetar med revision – kontrollera status.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "mcf-risk-och-sarbarhetsanalyser",
+      "title": "Risk- och sårbarhetsanalyser – stöd, riskkatalog och sekretess",
+      "author_org": "Myndigheten för civilt försvar (MCF, f.d. MSB)",
+      "url": "https://www.mcf.se/sv/amnesomraden/beredskap-for-kris-och-krig/beredskap-for-aktorer/risk--och-sarbarhetsanalyser/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026",
+      "version": "Löpande",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "riskanalys"
+      ],
+      "supports_claims": [
+        "MSB bytte namn till Myndigheten för civilt försvar (MCF) den 1 januari 2026",
+        "MCF ger stöd och vägledning för risk- och sårbarhetsanalyser hos statliga myndigheter, kommuner och regioner",
+        "Uppgifter i risk- och sårbarhetsanalyser kan omfattas av sekretess"
+      ],
+      "limitations": "Äldre MSB-vägledningar (msb.se) omdirigeras; publikationsnummer och årtal på enskilda vägledningar har inte kontrollerats.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "msbfs-2024-5",
+      "title": "MSB:s föreskrifter om statliga myndigheters redovisning av risk- och sårbarhetsbedömningar (MSBFS 2024:5)",
+      "author_org": "Myndigheten för samhällsskydd och beredskap (nu MCF)",
+      "url": "https://lagen.nu/msbfs/2024:5",
+      "type": "foreskrift",
+      "normative_status": "rattsligt-krav",
+      "published": "2024-07-01",
+      "version": "MSBFS 2024:5, i kraft 2024-07-01 (ersatte MSBFS 2016:7)",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "riskanalys"
+      ],
+      "supports_claims": [
+        "Statliga myndigheter med beredskapsansvar redovisar risk- och sårbarhetsbedömningar enligt MSBFS 2024:5",
+        "Redovisningen ska kommentera förändringar i hot, risker, sårbarheter och förmåga sedan föregående redovisning"
+      ],
+      "limitations": "Fortsatt giltighet efter namnbytet till MCF är inte uttryckligen bekräftad; kontrollera MCF:s författningssamling (MCFFS).",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "mcffs-2026-9-upphavande-rsa-kommuner",
+      "title": "MCFFS 2026:9 – upphävande av MSBFS 2015:4 (regioners) och MSBFS 2015:5 (kommuners) risk- och sårbarhetsanalyser",
+      "author_org": "Myndigheten för civilt försvar",
+      "url": "https://www.mcf.se/contentassets/e12d0d90eb6348eca09d86dbbdb51db7/mcffs-2026-9.pdf",
+      "type": "foreskrift",
+      "normative_status": "rattsligt-krav",
+      "published": "2026-05-27",
+      "version": "MCFFS 2026:9 (beslutad 2026-05-27, utkom 2026-06-01)",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "riskanalys",
+        "kommunanalys"
+      ],
+      "supports_claims": [
+        "MSB:s föreskrifter om kommuners (MSBFS 2015:5) och regioners (MSBFS 2015:4) risk- och sårbarhetsanalyser upphörde att gälla den 15 juni 2026",
+        "Kommuners och regioners skyldighet att analysera risker kvarstår enligt lag (2006:544) även utan MCF:s föreskrifter"
+      ],
+      "limitations": "Enligt MCF:s konsekvensutredning väntas nya föreskrifter först efter att en ny lag (LKRB) ersatt LEH, sannolikt tidigast 2029.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "forordning-2022-524-beredskap",
+      "title": "Förordning (2022:524) om statliga myndigheters beredskap",
+      "author_org": "Regeringen (SFS 2022:524)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-2022524-om-statliga-myndigheters_sfs-2022-524/",
+      "type": "forordning",
+      "normative_status": "rattsligt-krav",
+      "published": "2022-10-01",
+      "version": "SFS 2022:524, ändrad t.o.m. SFS 2026:620",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "riskanalys"
+      ],
+      "supports_claims": [
+        "Statliga myndigheter med beredskapsansvar ska analysera risker och sårbarheter och bedöma sin förmåga",
+        "Förordningen (2022:524) ersatte förordningen (2015:1052) om krisberedskap och bevakningsansvariga myndigheters åtgärder vid höjd beredskap",
+        "MCF är beredskapsmyndighet och sektorsansvarig myndighet enligt förordningen"
+      ],
+      "limitations": "Ändras ofta (2026:8, 2026:620); kontrollera aktuell lydelse.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "forordning-2015-1052-upphavd",
+      "title": "Förordning (2015:1052) om krisberedskap och bevakningsansvariga myndigheters åtgärder vid höjd beredskap (upphävd)",
+      "author_org": "Regeringen (SFS 2015:1052)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-20151052-om-krisberedskap-och_sfs-2015-1052/",
+      "type": "forordning",
+      "normative_status": "rattsligt-krav",
+      "published": "2015",
+      "version": "Upphävd genom SFS 2022:524",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "riskanalys"
+      ],
+      "supports_claims": [
+        "Förordningen (2015:1052) gäller inte längre och ska inte citeras som gällande rätt"
+      ],
+      "limitations": "Endast historisk referens.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "leh-2006-544",
+      "title": "Lag (2006:544) om kommuners och regioners åtgärder inför och vid extraordinära händelser i fredstid och höjd beredskap (LEH)",
+      "author_org": "Riksdagen (SFS 2006:544); kompletteras av förordning (2006:637)",
+      "url": "https://www.riksdagen.se/sv/dokument-lagar/dokument/_sfs-2006-544",
+      "type": "lag",
+      "normative_status": "rattsligt-krav",
+      "published": "2006",
+      "version": "SFS 2006:544 i senaste lydelse; förordning 2006:637 ändrad genom SFS 2025:1117 (i kraft 2026-01-01)",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "riskanalys",
+        "kommunanalys"
+      ],
+      "supports_claims": [
+        "Kommuner och regioner ska analysera vilka extraordinära händelser som kan inträffa och hur de påverkar verksamheten, och sammanställa resultatet i en risk- och sårbarhetsanalys"
+      ],
+      "limitations": "SOU 2024:65 föreslår en ny lag om kommuners och regioners grundläggande beredskap (LKRB) som ska ersätta LEH; ikraftträdande ej bekräftat 2026-12-08.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "forordning-2007-603-isk",
+      "title": "Förordning (2007:603) om intern styrning och kontroll",
+      "author_org": "Regeringen (SFS 2007:603)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-2007603-om-intern-styrning-och_sfs-2007-603/",
+      "type": "forordning",
+      "normative_status": "rattsligt-krav",
+      "published": "2007",
+      "version": "SFS 2007:603, senast ändrad SFS 2025:1209",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "riskanalys"
+      ],
+      "supports_claims": [
+        "Myndigheter som omfattas ska ha en process för intern styrning och kontroll som omfattar riskanalys, kontrollåtgärder, uppföljning och dokumentation",
+        "Myndighetsledningen ska i årsredovisningen bedöma om den interna styrningen och kontrollen har varit betryggande"
+      ],
+      "limitations": "Gäller statliga myndigheter som omfattas av internrevisionsförordningen; kommuner styrs av KL 6 kap. 6 §. ESV:s föreskrifter och allmänna råd till förordningen förvaltas nu av Statskontoret – kontrollera aktuell beteckning.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "statskontoret-intern-styrning-kontroll",
+      "title": "Internrevision samt intern styrning och kontroll – stöd",
+      "author_org": "Statskontoret (tidigare ESV)",
+      "url": "https://www.statskontoret.se/kunskapsstod-och-regler/rapportering/internrevision-intern-styrning-och-kontroll/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026",
+      "version": "Löpande",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "riskanalys"
+      ],
+      "supports_claims": [
+        "Statskontoret har tagit över ESV:s stöd om intern styrning och kontroll och internrevision i staten"
+      ],
+      "limitations": "Om ESV:s äldre vägledningar (t.ex. ESV 2016:31-serien) fortfarande gäller oförändrat är inte bekräftat.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "coso-internal-control-2013",
+      "title": "Internal Control – Integrated Framework (2013) och Enterprise Risk Management – Integrating with Strategy and Performance (2017)",
+      "author_org": "COSO – Committee of Sponsoring Organizations of the Treadway Commission",
+      "url": "https://www.coso.org/",
+      "type": "standard",
+      "normative_status": "etablerad-praxis",
+      "published": "2013",
+      "version": "2013 (IC) / 2017 (ERM)",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "riskanalys"
+      ],
+      "supports_claims": [
+        "COSO-ramverket beskriver intern kontroll i fem komponenter: kontrollmiljö, riskbedömning, kontrollaktiviteter, information och kommunikation samt uppföljning"
+      ],
+      "limitations": "Hänvisa endast till namn; text och figurer är upphovsrättsskyddade.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "bpmn-2-0-2",
+      "title": "Business Process Model and Notation (BPMN) Version 2.0.2",
+      "author_org": "Object Management Group (OMG)",
+      "url": "https://www.omg.org/spec/BPMN/2.0.2/",
+      "type": "standard",
+      "normative_status": "etablerad-praxis",
+      "published": "2013-12",
+      "version": "2.0.2 (även ISO/IEC 19510:2013)",
+      "license_or_reuse": "OMG-specifikation – fritt nedladdningsbar; copyright OMG, hänvisa",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "processkartlaggning"
+      ],
+      "supports_claims": [
+        "BPMN 2.0 är den etablerade notationen för processmodellering med händelser, aktiviteter, gateways och simbanor"
+      ],
+      "limitations": "Notationen är omfattande – för verksamhetsdialog räcker ofta en delmängd.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "sipoc",
+      "title": "SIPOC (Suppliers, Inputs, Process, Outputs, Customers)",
+      "author_org": "Etablerad praxis inom Lean/Six Sigma (bl.a. ASQ)",
+      "url": "https://asq.org/quality-resources/sipoc",
+      "type": "etablerad-praxis",
+      "normative_status": "etablerad-praxis",
+      "published": "",
+      "version": "",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "processkartlaggning"
+      ],
+      "supports_claims": [
+        "SIPOC avgränsar en process på övergripande nivå innan detaljerad kartläggning"
+      ],
+      "limitations": "Ingen normerande ursprungskälla; ASQ:s sida blockerar automatisk kontroll.",
+      "verification_status": "unverified"
+    },
+    {
+      "id": "radnor-osborne-2013-lean",
+      "title": "Lean: A failed theory for public services?",
+      "author_org": "Radnor Z, Osborne SP; Public Management Review 2013;15(2):265–287",
+      "url": "https://doi.org/10.1080/14719037.2012.748820",
+      "type": "forskning-peer-reviewed",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2013",
+      "version": "",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "processkartlaggning",
+        "forandringsledning"
+      ],
+      "supports_claims": [
+        "Lean i offentlig sektor har ofta fokuserat på verktyg och effektivisering snarare än medborgarvärde",
+        "Lean behöver anpassas till offentliga tjänsters logik för att ge varaktiga resultat"
+      ],
+      "limitations": "Kritisk översiktsartikel; DOI ej direkt kontrollerbar (förlagsblockering).",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "kotter-1995",
+      "title": "Leading Change: Why Transformation Efforts Fail",
+      "author_org": "Kotter JP; Harvard Business Review 1995;73(2):59–67",
+      "url": "https://hbr.org/1995/03/leading-change-why-transformation-efforts-fail-2",
+      "type": "forskning-peer-reviewed",
+      "normative_status": "etablerad-praxis",
+      "published": "1995",
+      "version": "",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "forandringsledning"
+      ],
+      "supports_claims": [
+        "Kotters åttastegsmodell är en vanligt använd praktikermodell för förändringsledning"
+      ],
+      "limitations": "Inte peer review-granskad forskning; empiriskt stöd för modellen som helhet är begränsat (jfr Appelbaum m.fl. 2012, J Manag Dev 31(8):764–782, doi 10.1108/02621711211253231). Använd som praktikerheuristik.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "lewin-1947",
+      "title": "Frontiers in group dynamics: Concept, method and reality in social science",
+      "author_org": "Lewin K; Human Relations 1947;1(1):5–41",
+      "url": "https://doi.org/10.1177/001872674700100103",
+      "type": "forskning-peer-reviewed",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "1947",
+      "version": "",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "forandringsledning"
+      ],
+      "supports_claims": [
+        "Lewins fältteori och tankar om 'unfreezing–moving–refreezing' är grunden för många förändringsmodeller"
+      ],
+      "limitations": "Tremodellen tillskrivs Lewin i förenklad form; se Cummings m.fl. 2016 för kritik.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "cummings-2016-lewin",
+      "title": "Unfreezing change as three steps: Rethinking Kurt Lewin's legacy for change management",
+      "author_org": "Cummings S, Bridgman T, Brown KG; Human Relations 2016;69(1):33–60",
+      "url": "https://doi.org/10.1177/0018726715577707",
+      "type": "forskning-peer-reviewed",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2016",
+      "version": "",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "forandringsledning"
+      ],
+      "supports_claims": [
+        "Den populära 'tre steg'-modellen är en efterhandskonstruktion och speglar inte Lewins eget arbete väl"
+      ],
+      "limitations": "DOI ej direkt kontrollerbar (förlagsblockering).",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "fixsen-2005-nirn",
+      "title": "Implementation Research: A Synthesis of the Literature",
+      "author_org": "Fixsen DL, Naoom SF, Blase KA, Friedman RM, Wallace F; National Implementation Research Network (NIRN), University of South Florida",
+      "url": "https://nirn.fpg.unc.edu/",
+      "type": "forskning-peer-reviewed",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2005",
+      "version": "FMHI Publication #231",
+      "license_or_reuse": "Fritt tillgänglig; copyright författarna – hänvisa",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "forandringsledning"
+      ],
+      "supports_claims": [
+        "Implementering sker i faser (utforskning, installation, initial implementering, full implementering)",
+        "Implementeringsdrivkrafter (kompetens, organisation, ledarskap) avgör om en insats används som avsett"
+      ],
+      "limitations": "Monografi, inte peer review-artikel. NIRN finns nu vid UNC (FPG); nirn.org omdirigerar till Active Implementation Research Network (airn.org).",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "cfir-2-0",
+      "title": "The updated Consolidated Framework for Implementation Research based on user feedback (CFIR 2.0)",
+      "author_org": "Damschroder LJ, Reardon CM, Widerquist MAO, Lowery J; Implementation Science 2022;17:75",
+      "url": "https://doi.org/10.1186/s13012-022-01245-0",
+      "type": "forskning-peer-reviewed",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2022-10-29",
+      "version": "CFIR 2.0",
+      "license_or_reuse": "CC BY 4.0",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "forandringsledning",
+        "effektutvardering"
+      ],
+      "supports_claims": [
+        "CFIR 2.0 beskriver faktorer för implementering i fem domäner: innovationen, yttre kontext, inre kontext, individer och implementeringsprocessen"
+      ],
+      "limitations": "Ramverk för att identifiera hinder och möjliggörare – inte en processmodell. Mer stöd på cfirguide.org.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "weiner-2009",
+      "title": "A theory of organizational readiness for change",
+      "author_org": "Weiner BJ; Implementation Science 2009;4:67",
+      "url": "https://doi.org/10.1186/1748-5908-4-67",
+      "type": "forskning-peer-reviewed",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2009",
+      "version": "",
+      "license_or_reuse": "CC BY 2.0",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "forandringsledning"
+      ],
+      "supports_claims": [
+        "Organisatorisk förändringsberedskap består av förändringsåtagande (change commitment) och förändringsförmåga (change efficacy)"
+      ],
+      "limitations": "Teoretisk artikel; mätinstrument (ORIC) utvecklades senare.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "socialstyrelsen-implementering",
+      "title": "Om implementering – implementering av evidensbaserad praktik",
+      "author_org": "Socialstyrelsen",
+      "url": "https://socialstyrelsen.se/kunskapsstod-och-regler/omraden/evidensbaserad-praktik/om-implementering/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026",
+      "version": "Löpande",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "forandringsledning"
+      ],
+      "supports_claims": [
+        "Implementering kan beskrivas i fyra faser med början i behovsinventering",
+        "Det tar ofta två till fyra år innan en ny metod är integrerad i det ordinarie arbetet"
+      ],
+      "limitations": "Inriktad på socialtjänst och hälso- och sjukvård.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "afs-2023-1-sam",
+      "title": "Systematiskt arbetsmiljöarbete – grundläggande skyldigheter för dig med arbetsgivaransvar (AFS 2023:1)",
+      "author_org": "Arbetsmiljöverket",
+      "url": "https://www.av.se/globalassets/filer/publikationer/foreskrifter/systematiskt-arbetsmiljoarbete-grundlaggande-skyldigheter-for-dig-med-arbetsgivaransvar-afs2023-1.pdf",
+      "type": "foreskrift",
+      "normative_status": "rattsligt-krav",
+      "published": "2025-01-01",
+      "version": "AFS 2023:1, i kraft 2025-01-01 (ersatte AFS 2001:1)",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "forandringsledning",
+        "riskanalys"
+      ],
+      "supports_claims": [
+        "När ändringar i verksamheten planeras ska arbetsgivaren undersöka om ändringarna medför risker för ohälsa eller olycksfall och bedöma riskerna (AFS 2023:1, 11 § andra stycket)",
+        "Arbetsmiljöverkets föreskrifter fick ny struktur den 1 januari 2025"
+      ],
+      "limitations": "Paragrafhänvisningen (11 § andra st.) är bekräftad via sekundärkälla – kontrollera i konsoliderad version.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "afs-2023-2-osa",
+      "title": "Planering och organisering av arbetsmiljöarbete – grundläggande skyldigheter för dig med arbetsgivaransvar (AFS 2023:2)",
+      "author_org": "Arbetsmiljöverket",
+      "url": "https://www.av.se/globalassets/filer/publikationer/foreskrifter/planering-och-organisering-av-arbetsmiljoarbete-grundlaggande-skyldigheter-for-dig-med-arbetsgivaransvar-afs2023-2.pdf",
+      "type": "foreskrift",
+      "normative_status": "rattsligt-krav",
+      "published": "2025-01-01",
+      "version": "AFS 2023:2, i kraft 2025-01-01 (kap. 2 ersatte AFS 2015:4 om organisatorisk och social arbetsmiljö)",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "forandringsledning",
+        "riskanalys",
+        "workshopdesign"
+      ],
+      "supports_claims": [
+        "Reglerna om organisatorisk och social arbetsmiljö (arbetsbelastning, arbetstid, kränkande särbehandling) finns sedan 2025 i AFS 2023:2 kapitel 2",
+        "AFS 2015:4 gäller inte längre"
+      ],
+      "limitations": "Hänvisa till kapitel och paragraf i AFS 2023:2, inte till gamla AFS 2015:4-paragrafer.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "av-vagledning-osa",
+      "title": "Vägledning om organisatorisk och social arbetsmiljö",
+      "author_org": "Arbetsmiljöverket",
+      "url": "https://www.av.se/globalassets/filer/publikationer/vagledning/vagledning-organisatorisk-och-social-arbetsmiljo.pdf",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2025",
+      "version": "Utgåva till AFS 2023:2 (datum ej kontrollerat)",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "forandringsledning"
+      ],
+      "supports_claims": [
+        "Arbetsmiljöverket ger vägledning om hur kraven på organisatorisk och social arbetsmiljö kan uppfyllas, inklusive vid förändringar"
+      ],
+      "limitations": "Utgåvedatum ej bekräftat.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "arbetsmiljolagen-1977-1160",
+      "title": "Arbetsmiljölag (1977:1160)",
+      "author_org": "Riksdagen (SFS 1977:1160)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/arbetsmiljolag-19771160_sfs-1977-1160/",
+      "type": "lag",
+      "normative_status": "rattsligt-krav",
+      "published": "1977",
+      "version": "SFS 1977:1160 i senaste lydelse",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "forandringsledning"
+      ],
+      "supports_claims": [
+        "Arbetsgivare och arbetstagare ska samverka för att åstadkomma en god arbetsmiljö (6 kap. 1 §)",
+        "Skyddsombud ska delta vid planering av nya eller ändrade arbetsprocesser (6 kap. 6 §)"
+      ],
+      "limitations": "",
+      "verification_status": "verified"
+    },
+    {
+      "id": "mbl-1976-580",
+      "title": "Lag (1976:580) om medbestämmande i arbetslivet (MBL)",
+      "author_org": "Riksdagen (SFS 1976:580)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1976580-om-medbestammande-i-arbetslivet_sfs-1976-580/",
+      "type": "lag",
+      "normative_status": "rattsligt-krav",
+      "published": "1976",
+      "version": "SFS 1976:580 i senaste lydelse",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "forandringsledning",
+        "intressentanalys"
+      ],
+      "supports_claims": [
+        "Arbetsgivaren ska på eget initiativ förhandla med arbetstagarorganisationen före beslut om viktigare förändring av verksamheten (11 §)",
+        "Arbetsgivaren ska fortlöpande informera arbetstagarorganisationen om verksamhetens utveckling (19 §)"
+      ],
+      "limitations": "Kollektivavtal om samverkan (t.ex. inom kommunsektorn) kan reglera formerna.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "mendelow-1981",
+      "title": "Environmental Scanning – The Impact of the Stakeholder Concept",
+      "author_org": "Mendelow AL; Proceedings of the Second International Conference on Information Systems (ICIS 1981)",
+      "url": "https://aisel.aisnet.org/icis1981/20",
+      "type": "forskning-peer-reviewed",
+      "normative_status": "etablerad-praxis",
+      "published": "1981",
+      "version": "",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "intressentanalys"
+      ],
+      "supports_claims": [
+        "Intressenter kan sorteras efter makt och intresse (Mendelows makt/intresse-matris)"
+      ],
+      "limitations": "Matrisen i sin populära form härrör från senare läroböcker; ursprungstexten handlar om omvärldsbevakning.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "bryson-2004",
+      "title": "What to do when stakeholders matter: stakeholder identification and analysis techniques",
+      "author_org": "Bryson JM; Public Management Review 2004;6(1):21–53",
+      "url": "https://doi.org/10.1080/14719030410001675722",
+      "type": "forskning-peer-reviewed",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2004",
+      "version": "",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "intressentanalys",
+        "workshopdesign"
+      ],
+      "supports_claims": [
+        "Bryson beskriver ett femtontal tekniker för intressentidentifiering och -analys i offentlig sektor, t.ex. makt/intresse-rutnät och intressentpåverkansdiagram",
+        "Intressentanalys bör göras stegvis och iterativt och inkludera fler än de uppenbart mäktiga"
+      ],
+      "limitations": "DOI ej direkt kontrollerbar (förlagsblockering), metadata säkra.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "reed-2009",
+      "title": "Who's in and why? A typology of stakeholder analysis methods for natural resource management",
+      "author_org": "Reed MS, Graves A, Dandy N m.fl.; Journal of Environmental Management 2009;90(5):1933–1949",
+      "url": "https://doi.org/10.1016/j.jenvman.2009.01.001",
+      "type": "forskning-peer-reviewed",
+      "normative_status": "forskningsbaserad-metodik",
+      "published": "2009",
+      "version": "",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "intressentanalys"
+      ],
+      "supports_claims": [
+        "Intressentanalys omfattar tre steg: identifiera intressenter, kategorisera dem och undersöka relationerna mellan dem"
+      ],
+      "limitations": "Utvecklad i miljöförvaltning men allmänt tillämpbar.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "oecd-citizen-participation-guidelines-2022",
+      "title": "OECD Guidelines for Citizen Participation Processes",
+      "author_org": "OECD",
+      "url": "https://www.oecd.org/en/publications/oecd-guidelines-for-citizen-participation-processes_f765caf6-en.html",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2022-09",
+      "version": "2022",
+      "license_or_reuse": "© OECD – citera med källhänvisning; kontrollera licens per publikation (många är CC BY 4.0 eller CC BY-NC-SA 3.0 IGO)",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "intressentanalys",
+        "workshopdesign"
+      ],
+      "supports_claims": [
+        "Medborgardelaktighet bör planeras i tydliga steg: problemdefinition, val av metod, rekrytering, genomförande, användning av resultat och utvärdering"
+      ],
+      "limitations": "OECD:s webbplats blockerar automatisk kontroll – URL ej bekräftad.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "oecd-open-government-recommendation",
+      "title": "Recommendation of the Council on Open Government (OECD/LEGAL/0438)",
+      "author_org": "OECD",
+      "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0438",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2017-12-14",
+      "version": "OECD/LEGAL/0438",
+      "license_or_reuse": "© OECD – citera med källhänvisning; kontrollera licens per publikation (många är CC BY 4.0 eller CC BY-NC-SA 3.0 IGO)",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "intressentanalys"
+      ],
+      "supports_claims": [
+        "OECD rekommenderar att offentliga organisationer ger intressenter lika och rättvisa möjligheter att informeras och konsulteras i alla faser av policycykeln"
+      ],
+      "limitations": "Rekommendation till stater, inte bindande.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "spraklagen-2009-600",
+      "title": "Språklag (2009:600)",
+      "author_org": "Riksdagen (SFS 2009:600)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/spraklag-2009600_sfs-2009-600/",
+      "type": "lag",
+      "normative_status": "rattsligt-krav",
+      "published": "2009",
+      "version": "SFS 2009:600",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "malgruppsanpassning"
+      ],
+      "supports_claims": [
+        "Språket i offentlig verksamhet ska vara vårdat, enkelt och begripligt (11 §)",
+        "Svenska är huvudspråk i Sverige (4 §)"
+      ],
+      "limitations": "",
+      "verification_status": "verified"
+    },
+    {
+      "id": "myndigheternas-skrivregler",
+      "title": "Myndigheternas skrivregler",
+      "author_org": "Språkrådet, Institutet för språk och folkminnen (Isof)",
+      "url": "https://www.isof.se/utforska/publikationer/publikationer/2014-01-01-myndigheternas-skrivregler",
+      "type": "metodhandbok",
+      "normative_status": "officiell-rekommendation",
+      "published": "2014",
+      "version": "8:e upplagan (senaste per 2026-12-08)",
+      "license_or_reuse": "Copyright Språkrådet/Norstedts Juridik – gratis PDF via Isof:s DiVA; hänvisa och återge inte längre avsnitt",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "malgruppsanpassning",
+        "beslutsunderlag",
+        "konsekvensanalys"
+      ],
+      "supports_claims": [
+        "Myndigheternas skrivregler är den offentliga förvaltningens gemensamma skrivregler, förvaltade av Språkrådet",
+        "Senaste upplagan är den åttonde från 2014"
+      ],
+      "limitations": "Ingen nionde upplaga har hittats; kontrollera Isof inför varje revision.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "klarsprak-isof",
+      "title": "Klarspråk – stöd och verktyg (bl.a. Klarspråkshjälpen)",
+      "author_org": "Språkrådet, Institutet för språk och folkminnen (Isof)",
+      "url": "https://www.isof.se/svenska-spraket/klarsprak",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026",
+      "version": "Löpande",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "malgruppsanpassning"
+      ],
+      "supports_claims": [
+        "Klarspråk innebär att skriva med mottagaren i fokus: viktigast först, tydlig struktur, vardagliga ord och aktiva verb"
+      ],
+      "limitations": "",
+      "verification_status": "verified"
+    },
+    {
+      "id": "dos-lagen-2018-1937",
+      "title": "Lag (2018:1937) om tillgänglighet till digital offentlig service",
+      "author_org": "Riksdagen (SFS 2018:1937)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-20181937-om-tillganglighet-till-digital_sfs-2018-1937/",
+      "type": "lag",
+      "normative_status": "rattsligt-krav",
+      "published": "2019-01-01",
+      "version": "SFS 2018:1937",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "malgruppsanpassning"
+      ],
+      "supports_claims": [
+        "Offentliga aktörers webbplatser och appar ska uppfylla tillgänglighetskrav (genomför webbtillgänglighetsdirektivet (EU) 2016/2102)",
+        "Offentliga aktörer ska publicera en tillgänglighetsredogörelse"
+      ],
+      "limitations": "Tillsynsmyndighet är Digg, som slås ihop med PTS till Digitaliseringsmyndigheten 2027-01-01.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "webbtillganglighetsdirektivet-2016-2102",
+      "title": "Direktiv (EU) 2016/2102 om tillgänglighet avseende offentliga myndigheters webbplatser och mobila applikationer",
+      "author_org": "Europaparlamentet och rådet",
+      "url": "https://eur-lex.europa.eu/eli/dir/2016/2102/oj",
+      "type": "eu-rattsakt",
+      "normative_status": "rattsligt-krav",
+      "published": "2016-10-26",
+      "version": "",
+      "license_or_reuse": "EU-rättsakt – fri återanvändning med källangivelse (kommissionens beslut 2011/833/EU)",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "malgruppsanpassning"
+      ],
+      "supports_claims": [
+        "Tillgänglighetskraven för offentliga webbplatser bygger på den harmoniserade standarden EN 301 549"
+      ],
+      "limitations": "Genomförs i Sverige genom DOS-lagen.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "wcag-2-2",
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "author_org": "W3C (Web Accessibility Initiative)",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "type": "standard",
+      "normative_status": "etablerad-praxis",
+      "published": "2023-10-05",
+      "version": "W3C Recommendation (uppdaterad 2024-12)",
+      "license_or_reuse": "W3C Document License – fri att citera med källangivelse",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "malgruppsanpassning"
+      ],
+      "supports_claims": [
+        "WCAG 2.2 lägger till nio nya framgångskriterier jämfört med WCAG 2.1 (sex på nivå A/AA)",
+        "WCAG bygger på fyra principer: möjlig att uppfatta, hanterbar, begriplig och robust"
+      ],
+      "limitations": "Rättsligt krav uppstår via EN 301 549; WCAG 2.2 blir baslinje i EN 301 549 V4.1.1.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "wcag-2-1",
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.1",
+      "author_org": "W3C (Web Accessibility Initiative)",
+      "url": "https://www.w3.org/TR/WCAG21/",
+      "type": "standard",
+      "normative_status": "etablerad-praxis",
+      "published": "2018-06-05",
+      "version": "W3C Recommendation",
+      "license_or_reuse": "W3C Document License – fri att citera med källangivelse",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "malgruppsanpassning"
+      ],
+      "supports_claims": [
+        "WCAG 2.1 nivå AA är den nivå som refereras i EN 301 549 V3.2.1"
+      ],
+      "limitations": "Ersätts som baslinje av WCAG 2.2 när EN 301 549 V4.1.1 citerats i EUT.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "en-301-549",
+      "title": "EN 301 549 – Accessibility requirements for ICT products and services",
+      "author_org": "ETSI/CEN/CENELEC",
+      "url": "https://www.etsi.org/deliver/etsi_en/301500_301599/301549/",
+      "type": "standard",
+      "normative_status": "rattsligt-krav",
+      "published": "2026-09",
+      "version": "V4.1.1 (publicerad hösten 2026; ersätter V3.2.1 från 2021)",
+      "license_or_reuse": "ETSI-standarder är fritt nedladdningsbara; copyright ETSI – hänvisa",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "malgruppsanpassning"
+      ],
+      "supports_claims": [
+        "EN 301 549 är den harmoniserade standarden för tillgänglighet i IKT och grunden för DOS-lagens krav",
+        "Version 4.1.1 flyttar webbaslinjen från WCAG 2.1 till WCAG 2.2"
+      ],
+      "limitations": "Presumtion om överensstämmelse kräver hänvisning i EUT; när V4.1.1 citeras var inte bekräftat 2026-12-08 (sekundärkällor angav ca 30 nov 2026). Uppgifter från sekundärkällor.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "digg-digital-tillganglighet",
+      "title": "Digital tillgänglighet – stöd, tillsyn och tillgänglighetsredogörelse",
+      "author_org": "Myndigheten för digital förvaltning (Digg)",
+      "url": "https://www.digg.se/kunskap-och-stod/digital-tillganglighet",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026",
+      "version": "Löpande",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "malgruppsanpassning"
+      ],
+      "supports_claims": [
+        "Digg är tillsynsmyndighet för DOS-lagen och ger stöd för tillgänglighetsredogörelser"
+      ],
+      "limitations": "Digg slås ihop med PTS till Digitaliseringsmyndigheten 2027-01-01 – URL:er kan ändras.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "mtm-lattlast",
+      "title": "Lättläst – stöd och tjänster",
+      "author_org": "Myndigheten för tillgängliga medier (MTM)",
+      "url": "https://www.mtm.se/produkter-och-tjanster/lattlast/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026",
+      "version": "Löpande",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "malgruppsanpassning"
+      ],
+      "supports_claims": [
+        "Lättläst svenska är en anpassning för personer med lässvårigheter och skiljer sig från klarspråk som riktar sig till alla"
+      ],
+      "limitations": "",
+      "verification_status": "verified"
+    },
+    {
+      "id": "liberating-structures",
+      "title": "Liberating Structures",
+      "author_org": "Lipmanowicz H, McCandless K (Liberating Structures)",
+      "url": "https://www.liberatingstructures.com/",
+      "type": "etablerad-praxis",
+      "normative_status": "etablerad-praxis",
+      "published": "2014",
+      "version": "Webbplats och 'The Surprising Power of Liberating Structures' (2014)",
+      "license_or_reuse": "CC BY-SA 4.0 – kommersiell och icke-kommersiell användning tillåten med attribution och dela-lika (NC-villkoret är borttaget)",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "workshopdesign",
+        "intressentanalys",
+        "forandringsledning"
+      ],
+      "supports_claims": [
+        "Liberating Structures är ett bibliotek med 33 mikrostrukturer för inkluderande möten, t.ex. 1-2-4-All och TRIZ",
+        "Materialet får användas och bearbetas med attribution under CC BY-SA 4.0"
+      ],
+      "limitations": "Tidigare licens var CC BY-NC; äldre texter som anger NC är inaktuella. Bearbetningar måste delas under samma licens.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "double-diamond",
+      "title": "The Double Diamond (Framework for Innovation)",
+      "author_org": "Design Council (UK)",
+      "url": "https://www.designcouncil.org.uk/resources/the-double-diamond/",
+      "type": "etablerad-praxis",
+      "normative_status": "etablerad-praxis",
+      "published": "2005",
+      "version": "Ursprunglig 2005; Framework for Innovation uppdaterad 2019",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord (figuren är Design Councils – rita egen variant med hänvisning)",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "workshopdesign",
+        "processkartlaggning"
+      ],
+      "supports_claims": [
+        "Dubbeldiamanten beskriver designprocessen i fyra faser: upptäcka, definiera, utveckla och leverera",
+        "Processen växlar mellan divergent och konvergent tänkande"
+      ],
+      "limitations": "Förenklad modell; verkligt arbete är iterativt.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "kaner-facilitators-guide",
+      "title": "Facilitator's Guide to Participatory Decision-Making",
+      "author_org": "Kaner S m.fl.; Jossey-Bass/Wiley",
+      "url": "https://www.wiley.com/en-us/Facilitator%27s+Guide+to+Participatory+Decision+Making%2C+3rd+Edition-p-9781118404959",
+      "type": "metodhandbok",
+      "normative_status": "etablerad-praxis",
+      "published": "2014",
+      "version": "3:e upplagan",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "workshopdesign"
+      ],
+      "supports_claims": [
+        "Gruppbeslut passerar ofta en 'groan zone' mellan divergent och konvergent fas där facilitering behövs mest"
+      ],
+      "limitations": "Kommersiell bok; återge inte modeller ordagrant.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "iaf-core-competencies",
+      "title": "IAF Core Facilitator Competencies",
+      "author_org": "International Association of Facilitators (IAF)",
+      "url": "https://iaf-world.org/discover-the-iaf",
+      "type": "etablerad-praxis",
+      "normative_status": "etablerad-praxis",
+      "published": "2015",
+      "version": "Kärnkompetenser (certifieringsgrund)",
+      "license_or_reuse": "Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "workshopdesign"
+      ],
+      "supports_claims": [
+        "IAF:s kärnkompetenser för facilitatorer omfattar bl.a. att skapa samarbete med klienten, planera lämpliga processer och skapa en deltagande miljö"
+      ],
+      "limitations": "Djuplänk har ändrats; årtal för senaste revision ej bekräftat.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "nist-ai-rmf-1-0",
+      "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST AI 100-1",
+      "author_org": "National Institute of Standards and Technology (NIST)",
+      "url": "https://doi.org/10.6028/NIST.AI.100-1",
+      "type": "standard",
+      "normative_status": "etablerad-praxis",
+      "published": "2023-01-26",
+      "version": "1.0",
+      "license_or_reuse": "US Government work – public domain i USA; fri att citera",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "ai-agentutvardering",
+        "riskanalys"
+      ],
+      "supports_claims": [
+        "NIST AI RMF organiserar AI-riskhantering i fyra funktioner: Govern, Map, Measure och Manage",
+        "Pålitlig AI kännetecknas bl.a. av validitet, säkerhet, transparens, förklarbarhet, integritetsskydd och rättvisa"
+      ],
+      "limitations": "Frivilligt amerikanskt ramverk; ingen rättslig verkan i Sverige.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "nist-ai-600-1",
+      "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1)",
+      "author_org": "National Institute of Standards and Technology (NIST)",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "type": "standard",
+      "normative_status": "etablerad-praxis",
+      "published": "2024-07-26",
+      "version": "NIST AI 600-1",
+      "license_or_reuse": "US Government work – public domain i USA; fri att citera",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "ai-agentutvardering"
+      ],
+      "supports_claims": [
+        "Generativ AI medför särskilda risker som konfabulering, informationsintegritet, informationssäkerhet och skadligt innehåll",
+        "Generativa AI-system bör testas med red teaming och förhandsutvärdering före driftsättning"
+      ],
+      "limitations": "Frivillig profil; amerikansk politisk kontext kan påverka framtida revisioner.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "eu-ai-act-2024-1689",
+      "title": "Förordning (EU) 2024/1689 om harmoniserade regler för artificiell intelligens (AI-förordningen)",
+      "author_org": "Europaparlamentet och rådet",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "type": "eu-rattsakt",
+      "normative_status": "rattsligt-krav",
+      "published": "2024-07-12",
+      "version": "Ändrad genom förordning (EU) 2026/1744 (AI-omnibus)",
+      "license_or_reuse": "EU-rättsakt – fri återanvändning med källangivelse (kommissionens beslut 2011/833/EU)",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "ai-agentutvardering",
+        "riskanalys"
+      ],
+      "supports_claims": [
+        "AI-förordningen trädde i kraft den 1 augusti 2024",
+        "Förbjudna AI-praktiker och kravet på AI-kunnighet gäller från 2 februari 2025",
+        "Skyldigheter för AI-modeller för allmänna ändamål gäller från 2 augusti 2025",
+        "Efter AI-omnibusen gäller kraven för fristående högrisksystem (bilaga III) från 2 december 2027 och för högrisksystem i produkter (bilaga I) från 2 augusti 2028"
+      ],
+      "limitations": "Datumen ändrades genom omnibusen 2026 – ange alltid källa och kontrollera konsoliderad version. Konsoliderad text saknar rättslig verkan; endast EUT gäller.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "eu-ai-omnibus-2026-1744",
+      "title": "Förordning (EU) 2026/1744 om ändring av AI-förordningen (Digital Omnibus on AI)",
+      "author_org": "Europaparlamentet och rådet",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj",
+      "type": "eu-rattsakt",
+      "normative_status": "rattsligt-krav",
+      "published": "2026-07-24",
+      "version": "Offentliggjord i EUT 2026-07-24, i kraft 2026-07-27",
+      "license_or_reuse": "EU-rättsakt – fri återanvändning med källangivelse (kommissionens beslut 2011/833/EU)",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "ai-agentutvardering"
+      ],
+      "supports_claims": [
+        "AI-omnibusen sköt upp tillämpningen av högriskkraven i AI-förordningen till december 2027 respektive augusti 2028",
+        "Omnibusen justerade också kravet på AI-kunnighet och införde nya förbud mot vissa skadliga generativa AI-praktiker"
+      ],
+      "limitations": "Innehåll bekräftat via sekundärkällor (advokatbyråer); läs EUT-texten innan detaljer citeras.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "owasp-llm-top10-2025",
+      "title": "OWASP Top 10 for LLM Applications 2025",
+      "author_org": "OWASP GenAI Security Project",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/",
+      "type": "etablerad-praxis",
+      "normative_status": "etablerad-praxis",
+      "published": "2024-11-18",
+      "version": "2025",
+      "license_or_reuse": "CC BY-SA 4.0",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "ai-agentutvardering"
+      ],
+      "supports_claims": [
+        "Prompt injection är den främsta säkerhetsrisken för LLM-applikationer (LLM01:2025)",
+        "2025-listan lade till bl.a. system prompt leakage och vector/embedding weaknesses"
+      ],
+      "limitations": "Uppdateras årligen; kontrollera ny version.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "owasp-agentic-top10-2026",
+      "title": "OWASP Top 10 for Agentic Applications for 2026",
+      "author_org": "OWASP GenAI Security Project (Agentic Security Initiative)",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+      "type": "etablerad-praxis",
+      "normative_status": "etablerad-praxis",
+      "published": "2025-12-09",
+      "version": "2026 (ASI01–ASI10)",
+      "license_or_reuse": "CC BY-SA 4.0",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "ai-agentutvardering"
+      ],
+      "supports_claims": [
+        "De främsta riskerna för AI-agenter inkluderar kapning av agentens mål (ASI01), missbruk av verktyg (ASI02) och identitets- och behörighetsmissbruk (ASI03)"
+      ],
+      "limitations": "Fullständig lista ska läsas på källan; ny version kan komma 2027.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "owasp-agentic-threats-mitigations",
+      "title": "Agentic AI – Threats and Mitigations",
+      "author_org": "OWASP GenAI Security Project (Agentic Security Initiative)",
+      "url": "https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/",
+      "type": "etablerad-praxis",
+      "normative_status": "etablerad-praxis",
+      "published": "2025-02",
+      "version": "1.0",
+      "license_or_reuse": "CC BY-SA 4.0",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "ai-agentutvardering"
+      ],
+      "supports_claims": [
+        "Agentiska system har särskilda hot som minnesförgiftning, verktygsmissbruk och privilegieeskalering"
+      ],
+      "limitations": "Publiceringsdatum bör bekräftas på sidan.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "iso-iec-42001-2023",
+      "title": "ISO/IEC 42001:2023 – Artificial intelligence – Management system",
+      "author_org": "ISO/IEC JTC 1/SC 42",
+      "url": "https://www.iso.org/standard/81230.html",
+      "type": "standard",
+      "normative_status": "etablerad-praxis",
+      "published": "2023-12",
+      "version": "ISO/IEC 42001:2023",
+      "license_or_reuse": "Copyright ISO/IEC – hänvisa endast till namn och nummer; återge inte text, tabeller eller definitioner",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "ai-agentutvardering",
+        "riskanalys"
+      ],
+      "supports_claims": [
+        "Det finns en certifierbar ledningssystemstandard för AI (ISO/IEC 42001)"
+      ],
+      "limitations": "Hänvisa endast till namn och nummer. ISO:s sida blockerar automatisk kontroll.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "digg-imy-riktlinjer-generativ-ai",
+      "title": "Riktlinjer för generativ AI inom offentlig förvaltning",
+      "author_org": "Myndigheten för digital förvaltning (Digg) och Integritetsskyddsmyndigheten (IMY)",
+      "url": "https://www.digg.se/ai-for-offentlig-forvaltning/riktlinjer-for-generativ-ai",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2025-01-20",
+      "version": "2025 (regeringsuppdrag Fi2024/01535)",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "ai-agentutvardering"
+      ],
+      "supports_claims": [
+        "Digg och IMY tog i januari 2025 fram nationella, icke bindande riktlinjer för generativ AI i offentlig förvaltning",
+        "Myndigheter bör bl.a. bedöma om automatiserat beslutsfattande och överföring till tredjeland förekommer"
+      ],
+      "limitations": "Ingen uppdaterad version hittad. Digg uppgår i Digitaliseringsmyndigheten 2027-01-01 – URL kan ändras.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "imy-gdpr-generativ-ai",
+      "title": "GDPR vid användning av generativ AI",
+      "author_org": "Integritetsskyddsmyndigheten (IMY)",
+      "url": "https://www.imy.se/publikationer/gdpr-vid-anvandning-av-generativ-ai/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2025-02-05",
+      "version": "2025",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "ai-agentutvardering"
+      ],
+      "supports_claims": [
+        "Användning av generativ AI med personuppgifter kräver rättslig grund, ändamålsbegränsning och ofta en konsekvensbedömning"
+      ],
+      "limitations": "",
+      "verification_status": "verified"
+    },
+    {
+      "id": "imy-ai-och-gdpr",
+      "title": "GDPR och AI – vägledning (innovationsportalen) samt IMY som marknadskontrollmyndighet för AI-förordningen",
+      "author_org": "Integritetsskyddsmyndigheten (IMY)",
+      "url": "https://www.imy.se/verksamhet/ai/gdpr-och-ai/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026",
+      "version": "Löpande",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "ai-agentutvardering"
+      ],
+      "supports_claims": [
+        "IMY ger vägledning om rättslig grund, korrekthet och automatiserat beslutsfattande vid AI-användning",
+        "IMY har utsetts till marknadskontrollmyndighet för delar av AI-förordningen"
+      ],
+      "limitations": "Omfattningen av IMY:s marknadskontrollroll har inte detaljgranskats.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "uk-ai-playbook-2025",
+      "title": "Artificial Intelligence Playbook for the UK Government",
+      "author_org": "Government Digital Service (GDS)",
+      "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2025-02-10",
+      "version": "2025 (ersätter Generative AI Framework for HMG 2024)",
+      "license_or_reuse": "Open Government Licence v3.0 (Crown copyright) – fri återanvändning med attribution",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "ai-agentutvardering"
+      ],
+      "supports_claims": [
+        "UK AI Playbook anger tio principer för säker och ansvarsfull AI-användning i offentlig förvaltning, bl.a. mänsklig kontroll och att förstå AI:s begränsningar"
+      ],
+      "limitations": "Brittisk kontext.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "inspect-ai",
+      "title": "Inspect – ramverk för utvärdering av stora språkmodeller och agenter",
+      "author_org": "UK AI Security Institute",
+      "url": "https://inspect.aisi.org.uk/",
+      "type": "verktyg",
+      "normative_status": "etablerad-praxis",
+      "published": "2024",
+      "version": "Löpande (öppen källkod)",
+      "license_or_reuse": "MIT License",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "ai-agentutvardering"
+      ],
+      "supports_claims": [
+        "Inspect kan användas för reproducerbara utvärderingar av LLM-agenter med uppgifter, lösare och bedömare (scorers)"
+      ],
+      "limitations": "Verktyg, inte metodstandard.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "promptfoo",
+      "title": "promptfoo – testning och red teaming av LLM-applikationer",
+      "author_org": "Promptfoo",
+      "url": "https://www.promptfoo.dev/docs/intro/",
+      "type": "verktyg",
+      "normative_status": "etablerad-praxis",
+      "published": "2025",
+      "version": "Löpande (öppen källkod)",
+      "license_or_reuse": "MIT License",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "ai-agentutvardering"
+      ],
+      "supports_claims": [
+        "promptfoo kan köra deklarativa testfall och automatiserad red teaming mot LLM-applikationer"
+      ],
+      "limitations": "Verktyg; kommersiella tillägg finns. Ägarförhållanden och licens bör kontrolleras inför upphandling.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "oecd-ai-recommendation",
+      "title": "Recommendation of the Council on Artificial Intelligence (OECD/LEGAL/0449)",
+      "author_org": "OECD",
+      "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2019-05-22",
+      "version": "Reviderad 2024-05-03",
+      "license_or_reuse": "© OECD – citera med källhänvisning; kontrollera licens per publikation (många är CC BY 4.0 eller CC BY-NC-SA 3.0 IGO)",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "ai-agentutvardering"
+      ],
+      "supports_claims": [
+        "OECD:s AI-principer omfattar inkluderande tillväxt, mänskliga rättigheter, transparens, robusthet och ansvarsskyldighet",
+        "OECD:s definition av AI-system ligger till grund för definitionen i EU:s AI-förordning"
+      ],
+      "limitations": "Icke bindande rekommendation.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "gdpr-2016-679",
+      "title": "Förordning (EU) 2016/679 – allmän dataskyddsförordning (GDPR)",
+      "author_org": "Europaparlamentet och rådet",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "type": "eu-rattsakt",
+      "normative_status": "rattsligt-krav",
+      "published": "2016-04-27",
+      "version": "Tillämplig sedan 2018-05-25",
+      "license_or_reuse": "EU-rättsakt – fri återanvändning med källangivelse (kommissionens beslut 2011/833/EU)",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "forskningsoversikt",
+        "tematisk-analys",
+        "datakvalitetsgranskning",
+        "statistisk-analys",
+        "effektutvardering",
+        "kommunanalys",
+        "konsekvensanalys",
+        "beslutsunderlag",
+        "riskanalys",
+        "processkartlaggning",
+        "forandringsledning",
+        "intressentanalys",
+        "malgruppsanpassning",
+        "workshopdesign",
+        "ai-agentutvardering"
+      ],
+      "supports_claims": [
+        "Personuppgifter ska behandlas lagligt, korrekt och öppet, för särskilda ändamål och inte i större omfattning än nödvändigt (artikel 5)",
+        "En konsekvensbedömning krävs när behandling sannolikt leder till hög risk för fysiska personers rättigheter (artikel 35)",
+        "Enskilda har rätt att inte bli föremål för enbart automatiserade beslut med rättsliga följder (artikel 22)"
+      ],
+      "limitations": "Kommissionens digitala omnibus (förslag 2025) kan ändra GDPR – lagstiftningsprocessen pågick 2026-12-08.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "dataskyddslagen-2018-218",
+      "title": "Lag (2018:218) med kompletterande bestämmelser till EU:s dataskyddsförordning",
+      "author_org": "Riksdagen (SFS 2018:218)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2018218-med-kompletterande-bestammelser_sfs-2018-218/",
+      "type": "lag",
+      "normative_status": "rattsligt-krav",
+      "published": "2018-05-25",
+      "version": "SFS 2018:218 i senaste lydelse",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "forskningsoversikt",
+        "tematisk-analys",
+        "datakvalitetsgranskning",
+        "statistisk-analys",
+        "effektutvardering",
+        "kommunanalys",
+        "konsekvensanalys",
+        "beslutsunderlag",
+        "riskanalys",
+        "processkartlaggning",
+        "forandringsledning",
+        "intressentanalys",
+        "malgruppsanpassning",
+        "workshopdesign",
+        "ai-agentutvardering"
+      ],
+      "supports_claims": [
+        "Personuppgifter får behandlas om det är nödvändigt för att utföra en uppgift av allmänt intresse som följer av lag eller annan författning (2 kap. 2 §)"
+      ],
+      "limitations": "",
+      "verification_status": "verified"
+    },
+    {
+      "id": "osl-2009-400",
+      "title": "Offentlighets- och sekretesslag (2009:400)",
+      "author_org": "Riksdagen (SFS 2009:400)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/offentlighets-och-sekretesslag-2009400_sfs-2009-400/",
+      "type": "lag",
+      "normative_status": "rattsligt-krav",
+      "published": "2009",
+      "version": "SFS 2009:400 i senaste lydelse",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "forskningsoversikt",
+        "tematisk-analys",
+        "datakvalitetsgranskning",
+        "statistisk-analys",
+        "effektutvardering",
+        "kommunanalys",
+        "konsekvensanalys",
+        "beslutsunderlag",
+        "riskanalys",
+        "processkartlaggning",
+        "forandringsledning",
+        "intressentanalys",
+        "malgruppsanpassning",
+        "workshopdesign",
+        "ai-agentutvardering"
+      ],
+      "supports_claims": [
+        "Sekretess hindrar inte att uppgifter lämnas till en leverantör som endast tekniskt bearbetar eller lagrar dem för myndighetens räkning, under förutsättningar i 10 kap. 2 a § OSL – relevant vid bedömning av externa AI-tjänster",
+        "Statistiksekretess gäller enligt 24 kap. 8 §"
+      ],
+      "limitations": "Ändrades 2026 (prop. 2025/26:191) bl.a. för enskilda huvudmän i skolväsendet.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "tf-1949-105",
+      "title": "Tryckfrihetsförordningen (1949:105) – 2 kap. om allmänna handlingars offentlighet",
+      "author_org": "Riksdagen (SFS 1949:105)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/tryckfrihetsforordning-1949105_sfs-1949-105/",
+      "type": "lag",
+      "normative_status": "rattsligt-krav",
+      "published": "1949",
+      "version": "SFS 1949:105 i senaste lydelse",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "forskningsoversikt",
+        "tematisk-analys",
+        "datakvalitetsgranskning",
+        "statistisk-analys",
+        "effektutvardering",
+        "kommunanalys",
+        "konsekvensanalys",
+        "beslutsunderlag",
+        "riskanalys",
+        "processkartlaggning",
+        "forandringsledning",
+        "intressentanalys",
+        "malgruppsanpassning",
+        "workshopdesign",
+        "ai-agentutvardering"
+      ],
+      "supports_claims": [
+        "Var och en har rätt att ta del av allmänna handlingar (2 kap. 1 § TF)",
+        "En handling är allmän om den förvaras hos myndighet och är inkommen eller upprättad (2 kap. 4 § TF)",
+        "AI-genererade utkast och promptloggar kan bli allmänna handlingar"
+      ],
+      "limitations": "Bedömningen av när AI-utkast blir allmänna handlingar saknar etablerad praxis – påståendet är en tolkning.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "arkivlagen-1990-782",
+      "title": "Arkivlag (1990:782)",
+      "author_org": "Riksdagen (SFS 1990:782)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/arkivlag-1990782_sfs-1990-782/",
+      "type": "lag",
+      "normative_status": "rattsligt-krav",
+      "published": "1990",
+      "version": "SFS 1990:782, ändrad t.o.m. SFS 2026:715",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "forskningsoversikt",
+        "tematisk-analys",
+        "datakvalitetsgranskning",
+        "statistisk-analys",
+        "effektutvardering",
+        "kommunanalys",
+        "konsekvensanalys",
+        "beslutsunderlag",
+        "riskanalys",
+        "processkartlaggning",
+        "forandringsledning",
+        "intressentanalys",
+        "malgruppsanpassning",
+        "workshopdesign",
+        "ai-agentutvardering"
+      ],
+      "supports_claims": [
+        "Myndigheternas arkiv ska bevaras, hållas ordnade och vårdas så att de tillgodoser rätten att ta del av allmänna handlingar"
+      ],
+      "limitations": "SOU 2019:58 föreslog en ny arkivlag; den har inte antagits per 2026-12-08.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "lou-2016-1145",
+      "title": "Lag (2016:1145) om offentlig upphandling (LOU)",
+      "author_org": "Riksdagen (SFS 2016:1145)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-20161145-om-offentlig-upphandling_sfs-2016-1145/",
+      "type": "lag",
+      "normative_status": "rattsligt-krav",
+      "published": "2017-01-01",
+      "version": "SFS 2016:1145, ändrad bl.a. 2026-07-01 (förenklad leverantörskontroll, prop. 2025/26:177)",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "ai-agentutvardering",
+        "beslutsunderlag"
+      ],
+      "supports_claims": [
+        "Upphandlande myndigheter ska behandla leverantörer likvärdigt och icke-diskriminerande samt agera öppet och proportionerligt (4 kap. 1 §)"
+      ],
+      "limitations": "EU-kommissionen föreslog 2026-09-09 en ny upphandlingsförordning som ska ersätta direktiven – LOU kan komma att ersättas på sikt.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "upphandlingsmyndigheten",
+      "title": "Upphandlingsmyndigheten – vägledning om offentlig upphandling, inkl. upphandling av AI och digitala tjänster",
+      "author_org": "Upphandlingsmyndigheten",
+      "url": "https://www.upphandlingsmyndigheten.se/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026",
+      "version": "Löpande",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "ai-agentutvardering",
+        "beslutsunderlag"
+      ],
+      "supports_claims": [
+        "Upphandlingsmyndigheten ger nationellt stöd och vägledning om offentlig upphandling",
+        "Vissa uppgifter från Digg och Kammarkollegiet (bl.a. statliga ramavtal/digital upphandling) skulle inordnas i Upphandlingsmyndigheten den 1 juli 2026"
+      ],
+      "limitations": "Genomförandet av överföringen 2026-07-01 har inte bekräftats.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "imy-konsekvensbedomning",
+      "title": "Konsekvensbedömningar och förhandssamråd",
+      "author_org": "Integritetsskyddsmyndigheten (IMY)",
+      "url": "https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/konsekvensbedomning/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026",
+      "version": "Löpande (inkl. IMY:s förteckning över när konsekvensbedömning krävs)",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-06-08",
+      "supports_skills": [
+        "ai-agentutvardering",
+        "konsekvensanalys",
+        "riskanalys"
+      ],
+      "supports_claims": [
+        "IMY:s förteckning anger när en konsekvensbedömning avseende dataskydd alltid krävs, t.ex. vid innovativ teknik i kombination med andra kriterier"
+      ],
+      "limitations": "",
+      "verification_status": "verified"
+    },
+    {
+      "id": "esam-vagledningar",
+      "title": "eSam – vägledningar och rättsliga uttalanden om digital samverkan",
+      "author_org": "eSam (medlemsorganisation för offentlig sektor)",
+      "url": "https://www.esamverka.se/",
+      "type": "officiell-vagledning",
+      "normative_status": "etablerad-praxis",
+      "published": "2026",
+      "version": "Löpande",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "ai-agentutvardering",
+        "beslutsunderlag"
+      ],
+      "supports_claims": [
+        "eSam har publicerat rättsliga uttalanden om bl.a. molntjänster, röjande vid utkontraktering och AI i offentlig förvaltning"
+      ],
+      "limitations": "Uttalandena är inte bindande; djuplänkar ändras – använd rotadressen.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "skr",
+      "title": "SKR – Sveriges Kommuner och Regioner (stödmaterial, ekonomi, intern kontroll, statistik)",
+      "author_org": "SKR",
+      "url": "https://skr.se/",
+      "type": "officiell-vagledning",
+      "normative_status": "etablerad-praxis",
+      "published": "2026",
+      "version": "Löpande",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "kommunanalys",
+        "konsekvensanalys",
+        "riskanalys",
+        "beslutsunderlag"
+      ],
+      "supports_claims": [
+        "SKR ger stöd till kommuner och regioner om bl.a. ekonomi, intern kontroll och verksamhetsjämförelser",
+        "SKR:s skrift om intern kontroll i kommuner och regioner bygger på kommunallagens krav (6 kap. 6 §)"
+      ],
+      "limitations": "Arbetsgivar- och intresseorganisation – inte myndighet. Flera djuplänkar till SKR-material gav 404 vid kontroll.",
+      "verification_status": "partially-verified"
+    },
+    {
+      "id": "upphovsrattslagen-1960-729",
+      "title": "Lag (1960:729) om upphovsrätt till litterära och konstnärliga verk",
+      "author_org": "Riksdagen (SFS 1960:729)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1960729-om-upphovsratt-till-litterara-och_sfs-1960-729/",
+      "type": "lag",
+      "normative_status": "rattsligt-krav",
+      "published": "1960",
+      "version": "SFS 1960:729 i senaste lydelse",
+      "license_or_reuse": "Författningstext – fri att återge (1 kap. 9 § upphovsrättslagen (1960:729))",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "forskningsoversikt",
+        "tematisk-analys",
+        "datakvalitetsgranskning",
+        "statistisk-analys",
+        "effektutvardering",
+        "kommunanalys",
+        "konsekvensanalys",
+        "beslutsunderlag",
+        "riskanalys",
+        "processkartlaggning",
+        "forandringsledning",
+        "intressentanalys",
+        "malgruppsanpassning",
+        "workshopdesign",
+        "ai-agentutvardering"
+      ],
+      "supports_claims": [
+        "Författningar och myndighetsbeslut är inte upphovsrättsskyddade (1 kap. 9 §)",
+        "Myndigheters vägledningar och handböcker kan vara upphovsrättsskyddade men får citeras i den omfattning som motiveras av ändamålet (2 kap. 22 §)"
+      ],
+      "limitations": "Grund för license_or_reuse-fälten i registret.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "regeringen-pm-nya-statskontoret-2025",
+      "title": "Regeringen beslutar om instruktion för nya Statskontoret (pressmeddelande)",
+      "author_org": "Regeringen, Finansdepartementet",
+      "url": "https://arkiv.regeringen.se/pressmeddelanden/2025/06/regeringen-beslutar-om-instruktion-for-nya-statskontoret/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2025-06",
+      "version": "",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "effektutvardering",
+        "konsekvensanalys",
+        "riskanalys",
+        "beslutsunderlag"
+      ],
+      "supports_claims": [
+        "Statskontoret och Ekonomistyrningsverket slås samman den 1 januari 2026 under namnet Statskontoret"
+      ],
+      "limitations": "Pressmeddelande; regeringen.se omdirigerar nu till arkiv.regeringen.se.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "regeringen-pm-msb-blir-mcf-2025",
+      "title": "MSB blir Myndigheten för civilt försvar (pressmeddelande)",
+      "author_org": "Regeringen, Försvarsdepartementet",
+      "url": "https://arkiv.regeringen.se/pressmeddelanden/2025/11/msb-blir-myndigheten-for-civilt-forsvar/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2025-11-13",
+      "version": "Prop. 2024/25:205, bet. 2025/26:FöU4",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-12-08",
+      "supports_skills": [
+        "riskanalys"
+      ],
+      "supports_claims": [
+        "Myndigheten för samhällsskydd och beredskap (MSB) bytte namn till Myndigheten för civilt försvar (MCF) den 1 januari 2026",
+        "MCF:s instruktion finns i förordning (2008:1002) med instruktion för Myndigheten för civilt försvar"
+      ],
+      "limitations": "",
+      "verification_status": "verified"
+    },
+    {
+      "id": "regeringen-pm-digitaliseringsmyndigheten-2026",
+      "title": "Digg och PTS blir Digitaliseringsmyndigheten (pressmeddelande)",
+      "author_org": "Regeringen, Finansdepartementet",
+      "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/digg-och-pts-blir-digitaliseringsmyndigheten/",
+      "type": "officiell-vagledning",
+      "normative_status": "officiell-rekommendation",
+      "published": "2026-05",
+      "version": "",
+      "license_or_reuse": "Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-02-08",
+      "supports_skills": [
+        "ai-agentutvardering",
+        "malgruppsanpassning"
+      ],
+      "supports_claims": [
+        "Myndigheten för digital förvaltning (Digg) och Post- och telestyrelsen (PTS) slås ihop den 1 januari 2027 till Digitaliseringsmyndigheten"
+      ],
+      "limitations": "Aviserat beslut; kontrollera instruktion och nya URL:er efter 2027-01-01.",
+      "verification_status": "verified"
+    }
+  ]
+}

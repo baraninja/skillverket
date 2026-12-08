@@ -1,0 +1,139 @@
+{
+  "generated": "2026-12-08",
+  "access_date": "2026-12-08",
+  "common_skill_rules": {
+    "name_regex_recommended": "^[a-z0-9]+(-[a-z0-9]+)*$",
+    "name_max_chars": 64,
+    "name_must_match_dir": true,
+    "description_max_chars": 1024,
+    "spec_frontmatter_fields": ["name", "description", "license", "compatibility", "metadata", "allowed-tools"],
+    "skill_md_guidance": {"max_lines": 500, "max_body_tokens": 5000, "microsoft_max_instruction_chars": 20000},
+    "strictest_companion_limits": {"max_files": 20, "max_file_mb": 5, "max_total_mb": 10, "source": "Copilot Cowork"},
+    "paths": "relative, start with ./, no .., stay inside plugin root; copy instead of symlink"
+  },
+  "platforms": {
+    "agentskills_spec": {
+      "skills_supported": true,
+      "skill_md_supported": true,
+      "skill_dirs": [".agents/skills (convention, not mandated)", "~/.agents/skills (convention)"],
+      "plugin_manifest_path": null,
+      "marketplace_manifest_path": null,
+      "install_commands": ["skills-ref validate ./my-skill"],
+      "packaging": "directory with SKILL.md + optional scripts/ references/ assets/",
+      "max_sizes": {"name_chars": 64, "description_chars": 1024, "compatibility_chars": 500, "skill_md_lines_recommended": 500, "body_tokens_recommended": 5000},
+      "status": "official spec; allowed-tools experimental; skills-ref is demo-only and accepts Unicode letters in name",
+      "related_standard": {"name": "Agent Plugins", "published": "1.0.0", "draft": "1.1.0", "manifest": "plugin.json (root)", "schema_uri": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json", "required": ["$schema", "name"], "skills_dir": "skills/<name>/SKILL.md (fixed, non-recursive)"},
+      "sources": ["https://github.com/agentskills/agentskills/blob/main/docs/specification.mdx", "https://github.com/agentskills/agentskills/blob/main/skills-ref/src/skills_ref/validator.py", "https://github.com/agentskills/agentskills/blob/main/docs/client-implementation/adding-skills-support.mdx", "https://github.com/agentplugins/agent-plugins-spec"]
+    },
+    "claude_code": {
+      "skills_supported": true,
+      "skill_md_supported": true,
+      "skill_dirs": ["~/.claude/skills/<name>/SKILL.md", ".claude/skills/<name>/SKILL.md", "<subdir>/.claude/skills/", "<managed-settings-dir>/.claude/skills/", "<plugin>/skills/<name>/SKILL.md"],
+      "plugin_manifest_path": ".claude-plugin/plugin.json (optional; only name required)",
+      "plugin_skills_field": "skills: path or array; ADDS to default skills/; must start with ./ ('.' allowed); must resolve inside plugin root; '..' is a validation error",
+      "marketplace_manifest_path": ".claude-plugin/marketplace.json",
+      "marketplace_required_fields": ["name", "owner.name", "plugins[].name", "plugins[].source"],
+      "plugin_source_types": ["\"./relative\"", "github{repo,ref,sha}", "url{url,ref,sha}", "git-subdir{url,path,ref,sha}", "npm{package,version,registry}", "archive{url,sha256}", "command{command,timeout,mode}"],
+      "strict_default": true,
+      "install_commands": [
+        "/plugin marketplace add <owner>/<repo>",
+        "/plugin install <plugin>@<marketplace>",
+        "claude plugin marketplace add <owner>/<repo> [--scope user|project|local] [--sparse ...]",
+        "claude plugin install <plugin>@<marketplace> [-s user|project|local]",
+        "claude plugin update <plugin>@<marketplace>",
+        "claude plugin marketplace update [name]",
+        "claude plugin validate <path> [--strict] [--json]",
+        "claude plugin tag [path] [--push]"
+      ],
+      "packaging": "git repo with .claude-plugin/marketplace.json and plugin dirs; or a single plugin dir/zip; personal/project skill folder copy",
+      "max_sizes": {"description_plus_when_to_use_listing_chars": 1536, "compatibility_chars": 500, "archive_zip_mib": 256, "url_marketplace_json_mib": 5, "skill_md_lines_recommended": 500},
+      "reserved_names": "marketplace: agent-skills, claude-plugins-official, anthropic-*, claudeai-*, non-ASCII etc.; plugin: claude-*, anthropic-*, cc-plugin-*",
+      "updates": "auto-update off by default for third-party marketplaces; version in plugin.json pins users; omit version to track commits",
+      "status": "official (CLI v2.1.339 verified)",
+      "sources": ["https://code.claude.com/docs/en/skills", "https://code.claude.com/docs/en/plugins-reference", "https://code.claude.com/docs/en/plugins/marketplace-reference.md", "https://code.claude.com/docs/en/plugin-marketplaces", "https://code.claude.com/docs/en/plugins/host-marketplace.md"]
+    },
+    "openai_codex": {
+      "skills_supported": true,
+      "skill_md_supported": true,
+      "skill_dirs": [".agents/skills (cwd, parents up to repo root)", "<project>/.codex/skills", "~/.agents/skills", "~/.codex/skills ($CODEX_HOME/skills, deprecated but still read; $skill-installer target)", "/etc/codex/skills"],
+      "optional_skill_metadata": "agents/openai.yaml: interface{display_name<=64,short_description<=1024,icon_small,icon_large,brand_color,default_prompt<=1024}, policy{allow_implicit_invocation}, dependencies{tools[]}",
+      "plugin_manifest_path": "plugin.json (root, $schema Agent Plugins 1.0.0 only) | .codex-plugin/plugin.json | .claude-plugin/plugin.json | .cursor-plugin/plugin.json",
+      "marketplace_manifest_path": ".agents/plugins/marketplace.json (also ~/.agents/plugins/marketplace.json; legacy .claude-plugin/marketplace.json; .cursor-plugin/marketplace.json)",
+      "marketplace_required_fields": ["name", "plugins[].name", "plugins[].source", "plugins[].policy (default AVAILABLE/ON_INSTALL in code)", "plugins[].category (required per docs)"],
+      "plugin_source_types": ["\"./relative\"", "local{path}", "url{url,path,ref,sha}", "git-subdir{url,path,ref,sha}", "npm{package,version,registry}"],
+      "unsupported_source_types": ["github", "archive", "command"],
+      "install_commands": [
+        "codex plugin marketplace add <owner>/<repo>[@ref] [--ref <ref>] [--sparse <path>]",
+        "codex plugin marketplace upgrade [name]",
+        "codex plugin add <plugin>@<marketplace>",
+        "codex plugin list",
+        "$skill-installer install https://github.com/<owner>/<repo>/tree/<ref>/<path>"
+      ],
+      "packaging": "Agent Plugins dir (plugin.json + skills/) in git marketplace; standalone skill folder",
+      "max_sizes": {"name_chars": 64, "skill_list_context_share": "2% of context or 8000 chars", "scan_depth": 6, "dirs_per_root": 2000, "plugin_default_prompts": 3, "default_prompt_chars": 512},
+      "status": "official; plugins and skill_search features stable in CLI 0.167.0; openai/skills repo deprecated",
+      "sources": ["https://learn.chatgpt.com/docs/build-skills", "https://developers.openai.com/codex/plugins/build", "https://github.com/openai/codex/blob/main/codex-rs/core-plugins/src/marketplace.rs", "https://github.com/openai/codex/blob/main/codex-rs/utils/plugins/src/plugin_namespace.rs", "https://github.com/openai/codex/blob/main/codex-rs/ext/skills/src/host_roots.rs", "https://github.com/openai/codex/blob/main/codex-rs/skills/src/parser.rs", "https://github.com/openai/plugins", "https://github.com/openai/skills"]
+    },
+    "gemini_cli": {
+      "skills_supported": true,
+      "skill_md_supported": true,
+      "skill_dirs": ["~/.gemini/skills", "~/.agents/skills (alias, wins within tier)", ".gemini/skills", ".agents/skills (alias, wins within tier)", "<extension>/skills/<name>/SKILL.md"],
+      "plugin_manifest_path": "gemini-extension.json (extension root; required: name ^[a-zA-Z0-9-]+$, version)",
+      "marketplace_manifest_path": null,
+      "gallery": "geminicli.com/extensions: public GitHub repo + topic gemini-cli-extension + manifest at repo root or release archive",
+      "install_commands": [
+        "gemini skills install https://github.com/<owner>/<repo>.git [--path <subdir>] [--scope user|workspace] [--consent]",
+        "gemini skills link <path>",
+        "gemini extensions install https://github.com/<owner>/<repo> [--ref <ref>] [--auto-update] [--consent]",
+        "gemini extensions update <name>|--all",
+        "gemini extensions validate <path>"
+      ],
+      "packaging": "standalone skill dir or .skill zip; extension repo/release archive with gemini-extension.json + skills/",
+      "max_sizes": {"skill_discovery_depth": "SKILL.md or */SKILL.md (one level)"},
+      "status": "official; skills.enabled default true (no experimental flag); per-activation consent prompt; sub-agents preview",
+      "sources": ["https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/skills.md", "https://github.com/google-gemini/gemini-cli/blob/main/docs/extensions/reference.md", "https://github.com/google-gemini/gemini-cli/blob/main/docs/extensions/releasing.md", "https://github.com/google-gemini/gemini-cli/blob/main/docs/reference/configuration.md", "https://github.com/google-gemini/gemini-cli/blob/main/packages/core/src/skills/skillLoader.ts", "https://github.com/google-gemini/gemini-cli/blob/main/packages/cli/src/config/extension-manager.ts"]
+    },
+    "microsoft_365_copilot": {
+      "skills_supported": true,
+      "skill_md_supported": true,
+      "skill_dirs": ["Copilot Chat upload (Agents > More agents > Upload skill)", "Agent Builder Configure > Skills", "Copilot Studio Build > Skills", "app package skills/<name>/ referenced by manifest.json agentSkills or declarativeAgent.json agent_skills"],
+      "plugin_manifest_path": "manifest.json (M365 app manifest v1.28/1.29, agentSkills[{folder}]) or declarativeAgent.json v1.9 (agent_skills[{folder}], max 8)",
+      "marketplace_manifest_path": null,
+      "install_commands": [
+        "Copilot Chat: Agents > More agents > Add (dropdown) > Upload skill (SKILL.md or zip)",
+        "Agent Builder: Configure > Skills > Add (complete .zip only)",
+        "wiqd plugin create / add skill / provision / package / share",
+        "atk import openplugin --path <claude-plugin-dir>; atk package --manifest-file ./appPackage/manifest.json ...",
+        "M365 admin center > Agents > Tools > Registry > Upload"
+      ],
+      "packaging": "zip with SKILL.md at root (no enclosing folder); app package zip with manifest.json + color.png 192x192 + outline.png 32x32 + skills/",
+      "max_sizes": {
+        "skill_instructions_chars": 20000,
+        "agent_builder": {"skills_per_agent": 8, "zip_mb": 50, "file_mb": 25, "files_total": 350, "dir_depth": 3},
+        "agents_toolkit_app_package_mb": 10,
+        "cowork_per_skill": {"companion_files": 20, "companion_file_mb": 5, "companion_total_mb": 10},
+        "declarative_agent_instructions_chars": 8000,
+        "declarative_agent_name_chars": 100,
+        "declarative_agent_description_chars": 1000,
+        "embedded_knowledge": {"files": 10, "file_mb": 1}
+      },
+      "allowed_file_types": [".json",".xml",".yaml",".yml",".ini",".config",".utf8",".docx",".doc",".docm",".pdf",".ppt",".pptx",".ppsm",".xlsx",".xls",".xlsm",".csv",".tsv",".txt",".rtf",".md",".html",".htm",".png",".jpg",".jpeg",".gif",".bmp",".log",".py",".js",".mjs",".cjs",".ts",".mts",".sh",".bash"],
+      "script_runtime": "sandbox, no network (except browser use), no package install, preinstalled pandas/python-docx/openpyxl/pypdf etc.",
+      "licensing": {
+        "copilot_chat_personal_skills": "Microsoft Copilot (Premium) only; not Copilot Chat (Basic)",
+        "agent_builder_skills": "eligible M365 subscription with Copilot Chat; add-on not required; org-data knowledge needs license or PAYG",
+        "cowork": "Microsoft 365 Copilot license per user",
+        "copilot_studio_harness": "usage-based (Copilot Credits)",
+        "price_unverified": "M365 Copilot ~USD 30/user/month list (secondary sources)"
+      },
+      "status": "Copilot Chat skills GA (Learn 2026-11-19); Agent Builder skills documented (GA/preview not explicit); Copilot Studio harness agents preview; Cowork + wiqd preview/Frontier",
+      "github_copilot_note": {
+        "skill_dirs": [".github/skills", ".claude/skills", ".agents/skills", "~/.copilot/skills", "~/.agents/skills"],
+        "plugin_manifest_path": "plugin.json (Agent Plugins 1.0.0, extensions.com.github.copilot)",
+        "marketplace_manifest_path": ".github/plugin/marketplace.json",
+        "install_commands": ["copilot plugin marketplace add <owner>/<repo>", "copilot plugin install <plugin>@<marketplace>"]
+      },
+      "sources": ["https://learn.microsoft.com/en-us/plugins/build-copilot-chat-skills", "https://learn.microsoft.com/en-us/plugins/agent-builder-add-skills", "https://learn.microsoft.com/en-us/plugins/declarative-agent-skills", "https://learn.microsoft.com/en-us/plugins/prerequisites", "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/declarative-agent-manifest-1.9", "https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-plugin-development", "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/skills-add-existing", "https://support.microsoft.com/en-us/microsoft-365-copilot/create-edit-skills-copilot", "https://github.com/MicrosoftDocs/Agent-Skills", "https://docs.github.com/en/copilot/concepts/agents/about-agent-skills", "https://github.com/github/awesome-copilot"]
+    }
+  }
+}
