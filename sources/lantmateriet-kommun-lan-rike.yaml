@@ -1,0 +1,20 @@
+id: lantmateriet-kommun-lan-rike
+title: Kommun, län och rike Nedladdning (administrativ indelning, GeoPackage)
+author_org: Lantmäteriet
+url: https://api.lantmateriet.se/stac-vektor/v1/collections/kommun-lan-rike
+type: statistik
+normative_status: officiell-rekommendation
+published: '2025-02-03'
+version: 'Årsvisa filer 1971, 1980, 1990, 2000, 2010, 2020, 2025, 2026 samt "aktuell" (uppdateras veckovis; senast 2026-12-04)'
+license_or_reuse: 'CC BY 4.0 enligt STAC-katalogens license-fält (https://creativecommons.org/licenses/by/4.0/). Avgiftsfri som HVD (High Value Data), men kräver beställning och behörighet via Geotorget; nedladdning utan inloggning ger HTTP 401.'
+last_checked: '2026-12-08'
+next_check: '2027-03-08'
+supports_skills:
+- statistikvisualisering
+- svenska-datakallor
+- kartvisualisering
+supports_claims:
+- Lantmäteriet tillhandahåller exakta kommun-, läns- och riksgränser som GeoPackage i SWEREF 99 TM (EPSG:3006), både aktuella och som årgångar tillbaka till 1971
+- Nedladdning kräver behörighet via Geotorget (Basic-autentisering mot dl1.lantmateriet.se)
+limitations: 'Inte nedladdad 2026-12-08 eftersom inloggning krävs; attributfält och antal objekt är därför inte kontrollerade. Licensen är läst ur STAC-metadata, inte ur ett produktblad. Kontrollera Lantmäteriets villkor på https://lantmateriet.se/en/geodata/our-products/open-data innan paketering.'
+verification_status: partially-verified

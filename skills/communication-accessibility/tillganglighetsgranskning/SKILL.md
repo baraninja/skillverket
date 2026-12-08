@@ -4,7 +4,7 @@ description: Granskar dokument (Word, PDF), webbsidor och presentationer mot til
 license: CC-BY-4.0
 metadata:
   publisher: AI-verkstaden
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -120,6 +120,10 @@ Ange alltid att:
 2. **Kontrast** ska mätas med ett kontrastverktyg på de faktiska färgerna.
 3. **Tillgänglighetsredogörelsen** ska fastställas av den offentliga aktören. Den kan inte bygga enbart på en AI-granskning.
 4. Vid upphandling eller tvist ska bedömningen göras av en kvalificerad tillgänglighetsgranskare.
+
+## Visuell produktion
+
+Den tekniska granskningen av visuellt material, som kontrast i presentationer, alt-text, läsordning och färgblindsäkerhet, kan göras med skripten i `visuell-granskning`.
 
 ## Referensfiler
 

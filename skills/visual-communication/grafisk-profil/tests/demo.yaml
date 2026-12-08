@@ -1,0 +1,25 @@
+# Demonstrationer för galleriet. Exempelkommun är en fiktiv profil – inga verkliga organisationers färger eller logotyper.
+demos:
+  - id: exempelkommun-stilguide
+    title: Stilguide för den fiktiva profilen Exempelkommun
+    description: HTML-stilguide med färger och användning, kontrasttabell (WCAG 2.2), palett med färgseendekontroll, sekventiell och divergerande skala, typografi, diagramexempel, logotypregler och tonalitet. Även CSS-variabler och matplotlib-stil.
+    command: ["{python}", "scripts/profil.py", "exportera", "examples/exempelkommun-profil.json", "--ut", "{out}", "--format", "html,css,mpl"]
+    outputs: [exempelkommun-stilguide.html, exempelkommun-tokens.css, exempelkommun-matplotlib.json, exempelkommun.mplstyle]
+    preview: exempelkommun-stilguide.html
+    expression: institutionell
+    data_sources: []
+  - id: exempelkommun-pptx-tema
+    title: PowerPoint-mall med Exempelkommuns tema
+    description: 16:9-mall där profilens färger och typsnitt är skrivna i Office-temat – titelbild, temafärger och typografi. Diagram som skapas i mallen får profilens palett.
+    command: ["{python}", "scripts/profil.py", "exportera", "examples/exempelkommun-profil.json", "--ut", "{out}", "--format", "pptx"]
+    outputs: [exempelkommun-mall.pptx]
+    preview: exempelkommun-mall.pptx
+    expression: institutionell
+    data_sources: []
+  - id: exempelkommun-word-mall
+    title: Word-mall med Exempelkommuns formatmallar
+    description: Word-mall med tema, formatmallar för rubriker, brödtext, faktaruta och källrad, språk sv-SE och exempelinnehåll.
+    command: ["{python}", "scripts/profil.py", "exportera", "examples/exempelkommun-profil.json", "--ut", "{out}", "--format", "docx"]
+    outputs: [exempelkommun-mall.docx]
+    expression: institutionell
+    data_sources: []

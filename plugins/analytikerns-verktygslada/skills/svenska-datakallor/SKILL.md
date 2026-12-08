@@ -4,7 +4,7 @@ description: Vägvisare till svenska offentliga datakällor – SCB:s Statistikd
 license: CC-BY-4.0
 metadata:
   publisher: AI-verkstaden
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -54,6 +54,10 @@ Läs nyckeltalsbeskrivningen eller kvalitetsdeklarationen (SCB-mallens rubriker:
 
 ### 5. Redovisa
 Värden (om hämtade) med källa, hämtningsdatum, definition, nivå, period, status (preliminär/slutlig), sekretessmarkeringar och kända brott i tidsserien. Mall: `templates/kallredovisning.md`.
+
+## Visuell produktion
+
+Geografiska koder: kommunkoderna är desamma hos SCB och Kolada (fyra tecken, spara som text). Kolada anger län som "00" följt av länskoden. `kartvisualisering` innehåller SCB:s kodlista, indelningsändringar sedan 1992 och förenklade kommun- och länsgränser (CC0).
 
 ## Leverans
 

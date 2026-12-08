@@ -1,0 +1,118 @@
+{
+  "titel": "Hemtjänstens kapacitet 2026–2030 – Exempelkommun (fiktivt exempel)",
+  "uttryck": "institutionell",
+  "motion": "ingen",
+  "forfattare": "Exempelkommun, socialförvaltningen (fiktiv)",
+  "sidfot": "Fiktivt exempel · Socialnämnden 2026-12-15",
+  "_kalla_och_fiktion": "Riksdata: SCB, Folkmängden efter region, civilstånd, ålder och kön (tabell BefolkningNy), 31 december, hämtad via PxWebApi 2026-12-08. Alla uppgifter om Exempelkommun är påhittade för demonstration.",
+  "bilder": [
+    {
+      "layout": "titel",
+      "rubrik": "Hemtjänsten behöver 40 nya årsarbeten till 2030",
+      "underrubrik": "Underlag inför beslut om kapacitetsplan för hemtjänsten",
+      "organisation": "Socialförvaltningen, Exempelkommun (fiktiv)",
+      "datum": "Socialnämnden 15 december 2026",
+      "anteckningar": "Inled med beslutet: nämnden ombeds ge förvaltningen i uppdrag att ta fram en kapacitetsplan. Säg tydligt att kommunuppgifterna i bildspelet är ett fiktivt räkneexempel."
+    },
+    {
+      "layout": "agenda",
+      "rubrik": "Dagordning",
+      "punkter": [
+        {"text": "Varför frågan är aktuell nu", "mal": "bakgrund"},
+        {"text": "Behovet fram till 2030", "mal": "behov"},
+        {"text": "Tre handlingsalternativ", "mal": "alternativ"},
+        {"text": "Förslag till beslut", "mal": "beslut"}
+      ],
+      "anteckningar": "Punkterna är länkade till avsnitten. I bildspelsläget kan du klicka för att hoppa, och varje avsnittsbild har en länk tillbaka hit."
+    },
+    {
+      "layout": "avsnitt", "id": "bakgrund", "nummer": "01",
+      "rubrik": "Varför frågan är aktuell nu",
+      "ingress": "Antalet invånare som är 80 år eller äldre ökar snabbare än någonsin tidigare i Sverige."
+    },
+    {
+      "layout": "stort-tal",
+      "rubrik": "Antalet personer över 80 år har ökat med 34 procent på tjugo år",
+      "tal": "647 646",
+      "etikett": "personer i Sverige var 80 år eller äldre den 31 december 2024",
+      "kontext": "År 2004 var de 482 337. Ökningen har gått fortare efter 2015, när de stora årskullarna från 1940-talet började fylla 80.",
+      "kalla": "SCB, Folkmängden efter ålder (BefolkningNy), 31 december 2004 och 2024",
+      "anteckningar": "Räkna inte upp siffrorna – säg 'en tredjedel fler på tjugo år' och låt bilden visa talet."
+    },
+    {
+      "layout": "diagram",
+      "rubrik": "Ökningen har tagit fart efter 2015",
+      "diagram": {
+        "typ": "stapel",
+        "kategorier": ["2000", "2005", "2010", "2015", "2020", "2024"],
+        "serier": [{"namn": "Personer 80 år och äldre", "varden": [452562, 487163, 496904, 501650, 543720, 647646]}],
+        "enhet": "Antal personer",
+        "markera": ["2020", "2024"]
+      },
+      "slutsats": "Mellan 2015 och 2024 ökade gruppen med nästan 146 000 personer – tre gånger så mycket som under de femton åren dessförinnan.",
+      "kalla": "SCB, Folkmängden efter ålder (BefolkningNy), riket, 31 december",
+      "anteckningar": "Peka på de två markerade staplarna. Riksbilden är verklig statistik; kommunens siffror på nästa bilder är fiktiva."
+    },
+    {
+      "layout": "avsnitt", "id": "behov", "nummer": "02",
+      "rubrik": "Behovet fram till 2030",
+      "ingress": "Räkneexempel för Exempelkommun (fiktiva uppgifter)."
+    },
+    {
+      "layout": "nyckeltal",
+      "rubrik": "Fler brukare och fler timmar per brukare driver behovet",
+      "tal": [
+        {"varde": "+22 %", "etikett": "brukare med hemtjänst 2026–2030", "forandring": "Fiktivt antagande", "riktning": "upp"},
+        {"varde": "+9 %", "etikett": "beviljade timmar per brukare", "forandring": "Fiktivt antagande", "riktning": "upp"},
+        {"varde": "40", "etikett": "nya årsarbeten behövs till 2030", "forandring": "Fiktiv beräkning"}
+      ],
+      "kalla": "Exempelkommun, socialförvaltningens beräkning (FIKTIVA uppgifter)",
+      "anteckningar": "Förklara att 40 årsarbeten är summan av volymökningen och ökningen per brukare, med dagens produktivitet."
+    },
+    {
+      "layout": "tabell",
+      "rubrik": "Tre alternativ med olika kostnad och risk",
+      "kolumner": ["Alternativ", "Nya årsarbeten", "Kostnad 2030, mnkr", "Risk"],
+      "rader": [
+        ["A. Rekrytera i takt med behovet", "40", "24,0", "Rekryteringsläget"],
+        ["B. Digital tillsyn och planering", "28", "19,5", "Införandetid"],
+        ["C. Oförändrad bemanning", "0", "0,0", "Kvalitet och arbetsmiljö"]
+      ],
+      "fet_forsta_kolumn": true,
+      "slutsats": "Alternativ B ger lägst kostnad per beviljad timme men kräver beslut om investering 2027.",
+      "kalla": "Exempelkommun (FIKTIVA uppgifter)",
+      "id": "alternativ"
+    },
+    {
+      "layout": "jamforelse",
+      "rubrik": "Alternativ B kräver mer i början men mindre över tid",
+      "vanster": {"rubrik": "A. Rekrytering", "punkter": ["Snabbt att starta", "Beroende av arbetsmarknaden", "Kostnaden växer varje år"]},
+      "hoger": {"rubrik": "B. Digital tillsyn", "punkter": ["Investering 2027", "Frigör tid för omsorg", "Kräver utbildning och samverkan"]},
+      "slutsats": "Förvaltningen rekommenderar alternativ B kombinerat med riktad rekrytering.",
+      "kalla": "Exempelkommun (FIKTIVA uppgifter)"
+    },
+    {
+      "layout": "tidslinje",
+      "rubrik": "Planen kan vara på plats till hösten 2027",
+      "steg": [
+        {"tid": "Jan 2027", "text": "Uppdrag och projektgrupp"},
+        {"tid": "Mar 2027", "text": "Dialog med brukare och fack"},
+        {"tid": "Maj 2027", "text": "Kapacitetsplan till nämnden"},
+        {"tid": "Sep 2027", "text": "Start av införandet"}
+      ],
+      "kalla": "Exempelkommun (FIKTIV tidplan)"
+    },
+    {
+      "layout": "beslut", "id": "beslut",
+      "rubrik": "Förslag till beslut",
+      "ingress": "Socialnämnden föreslås besluta",
+      "punkter": [
+        "att ge socialförvaltningen i uppdrag att ta fram en kapacitetsplan för hemtjänsten 2027–2030 enligt alternativ B,",
+        "att planen ska redovisas för nämnden senast i maj 2027, och",
+        "att samverkan med brukarorganisationer och fackliga parter ska ingå i uppdraget."
+      ],
+      "kontakt": "Handläggare: utredare vid socialförvaltningen (fiktiv) · socialforvaltningen@exempelkommun.se",
+      "anteckningar": "Läs upp att-satserna ordagrant. Fråga om nämnden behöver mer underlag innan beslut."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+/* Designtokens för Exempelkommun – genererade av AI-verkstadens grafisk-profil. */
+:root {
+  --color-primary: #1D4E5F;
+  --color-secondary: #9C3D1E;
+  --color-accent: #E3A72F;
+  --color-text: #1B242C;
+  --color-muted: #55626B;
+  --color-background: #FFFFFF;
+  --color-panel: #EEF2F3;
+  --color-link: #1D4E5F;
+  --color-on-primary: #FFFFFF;
+  --palette-1: #1D4E5F;
+  --palette-2: #E3A72F;
+  --palette-3: #5A9BB0;
+  --palette-4: #9C3D1E;
+  --palette-5: #7C6FA8;
+  --palette-6: #6B8F3A;
+  --seq-1: #E4F2F7;
+  --seq-2: #B7DCE9;
+  --seq-3: #8AC6DB;
+  --seq-4: #5DB1CE;
+  --seq-5: #3897B8;
+  --seq-6: #2B738C;
+  --seq-7: #1D4E5F;
+  --div-1: #9C3D1E;
+  --div-2: #B97963;
+  --div-3: #D6B5A7;
+  --div-4: #F3F1EC;
+  --div-5: #ACBBBD;
+  --div-6: #64848E;
+  --div-7: #1D4E5F;
+  --font-heading: Georgia, 'Times New Roman', serif;
+  --font-body: Arial, 'Helvetica Neue', Helvetica, sans-serif;
+  --fs-h1: 2.75rem;
+  --fs-h2: 1.75rem;
+  --fs-h3: 1.25rem;
+  --fs-body: 1.062rem;
+  --fs-small: 0.875rem;
+  --grid-columns: 12;
+  --chart-grid: #DCE2E5;
+  --chart-axis: #55626B;
+}

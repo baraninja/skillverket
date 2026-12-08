@@ -1,0 +1,17 @@
+id: drawio-filformat
+title: draw.io – filformat för att spara diagram
+author_org: JGraph Ltd (draw.io)
+url: https://www.drawio.com/doc/faq/save-file-formats
+type: verktyg
+normative_status: etablerad-praxis
+published: null
+version: ''
+license_or_reuse: Dokumentationen är upphovsrättsskyddad – hänvisa och sammanfatta med egna ord. draw.io är öppen källkod (Apache 2.0).
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- visuella-diagram
+supports_claims:
+- Filformatet .drawio är en okomprimerad XML-fil med draw.io:s egen filändelse
+limitations: Sidan beskriver inte XML-schemat (mxfile, mxGraphModel, mxCell) i detalj; skillens exportör bygger på öppna exempelfiler och provöppning i draw.io.
+verification_status: verified

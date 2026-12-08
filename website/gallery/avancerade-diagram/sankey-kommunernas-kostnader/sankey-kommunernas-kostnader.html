@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skola och omsorg står för nästan 85 procent av kommunernas kostnader</title>
+<style>
+:root { --bg:#FFFFFF; --text:#1A1A1A; --muted:#555555; --accent:#1F4E79; --panel:#F2F4F7; --grid:#E4E4E4; --on-accent:#FFFFFF; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, 'Segoe UI', Arial, sans-serif; line-height: 1.45; }
+main { max-width: 1148px; margin: 0 auto; padding: 24px; }
+.chart { position: relative; }
+.chart svg { width: 100%; height: auto; display: block; }
+.chart svg:focus { outline: none; }
+.chart svg:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.mark.is-focus { stroke: var(--text) !important; stroke-width: 2.5px !important; }
+.dim:not([opacity="0"]) { opacity: .08 !important; transition: opacity .2s; }
+.tip { position: absolute; pointer-events: none; background: var(--text); color: var(--bg); padding: 6px 9px; border-radius: 4px; font-size: 14px; max-width: 320px; box-shadow: 0 4px 14px rgba(0,0,0,.18); transform: translate(-50%, calc(-100% - 12px)); white-space: normal; z-index: 5; }
+.tip[hidden] { display: none; }
+.toggles, .player, .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+button { font: inherit; font-size: 14px; padding: 6px 12px; border-radius: 4px; border: 1px solid var(--muted); background: var(--bg); color: var(--text); cursor: pointer; min-height: 36px; }
+button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+button:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+input[type=range] { width: min(420px, 60vw); accent-color: var(--accent); }
+details { margin-top: 10px; border-top: 1px solid var(--grid); padding-top: 8px; }
+summary { cursor: pointer; font-weight: 600; padding: 6px 0; }
+table { border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; margin: 8px 0 16px; }
+th, td { border-bottom: 1px solid var(--grid); padding: 5px 10px; text-align: right; }
+th:first-child, thead th:first-child { text-align: left; }
+thead th { border-bottom: 2px solid var(--text); }
+.hint { color: var(--muted); font-size: 13px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+@media print { .toggles, .player, .actions, .hint { display: none; } details { display: block; } details > * { display: block; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<main>
+<div class="chart" id="chart"><svg viewBox="0 0 1100 680" width="1100" height="680" role="img" aria-labelledby="aivc-t aivc-d" font-family="system-ui, &#x27;Segoe UI&#x27;, Arial, sans-serif" style="--aiv-heading:system-ui, &#x27;Segoe UI&#x27;, Arial, sans-serif">
+<title id="aivc-t">Skola och omsorg står för nästan 85 procent av kommunernas kostnader</title>
+<desc id="aivc-d">Sankeydiagram: Skola och omsorg står för nästan 85 procent av kommunernas kostnader. Totalt 928,4 mdkr flödar från 2 källor till 10 slutposter. Största källa: Skatter, statsbidrag m.m. (nettokostnad) (79 %). Största slutpost: Vård och omsorg om äldre (20 %). Källa: SCB, Räkenskapssammandrag för kommuner, Kostnader och intäkter efter verksamhetsområde (TAB4199), egen bearbetning.</desc>
+<defs><pattern id="aiv-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#DADADA"/><line x1="0" y1="0" x2="0" y2="6" stroke="#B6B6B6" stroke-width="1.6"/></pattern></defs>
+<style>text { font-variant-numeric: tabular-nums; } .halo, text.mark { paint-order: stroke; stroke: #FFFFFF; stroke-width: 3px; stroke-linejoin: round; } </style>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="32" y="61" font-size="23" fill="#1A1A1A" text-anchor="start" font-weight="700" font-family="var(--aiv-heading, inherit)">Skola och omsorg står för nästan 85 procent av kommunernas kostnader</text>
+<text x="32" y="88.58" font-size="14.5" fill="#555555" text-anchor="start">Kommunernas finansiering och bruttokostnader för egentlig verksamhet 2025, riket, miljarder kronor (löpande priser).</text>
+<text x="32" y="656" font-size="11.5" fill="#555555" text-anchor="start" font-weight="700">Källa: SCB, Räkenskapssammandrag för kommuner, Kostnader och intäkter efter verksamhetsområde (TAB4199), egen bearbetning.</text>
+<text x="32" y="639.9" font-size="11.5" fill="#555555" text-anchor="start">Bruttokostnad enligt driftredovisningen, inklusive interna poster; affärsverksamhet ingår inte. Nettokostnaden finansieras av skatter, generella statsbidrag och utjämning samt finansnetto.</text>
+<path d="M46 182.57 C172.88 182.57 172.88 177.59 299.76 177.59 L299.76 500.61 C172.88 500.61 172.88 505.6 46 505.6 Z" fill="#0072B2" opacity="0.34" data-series="fin" data-key="skatt&gt;tot" data-tip="Skatter, statsbidrag m.m. (nettokostnad) → Bruttokostnad egentlig verksamhet: 736,4 mdkr (79,3 % av totalen)" class="mark"><title>Skatter, statsbidrag m.m. (nettokostnad) → Bruttokostnad egentlig verksamhet: 736,4 mdkr (79,3 % av totalen)</title></path>
+<path d="M313.76 236.3 C440.65 236.3 440.65 225.29 567.53 225.29 L567.53 409.3 C440.65 409.3 440.65 420.32 313.76 420.32 Z" fill="#C48700" opacity="0.34" data-series="tot" data-key="tot&gt;490" data-tip="Bruttokostnad egentlig verksamhet → Pedagogisk verksamhet: 419,5 mdkr (45,2 % av totalen)" class="mark"><title>Bruttokostnad egentlig verksamhet → Pedagogisk verksamhet: 419,5 mdkr (45,2 % av totalen)</title></path>
+<path d="M313.76 420.32 C440.65 420.32 440.65 425.3 567.53 425.3 L567.53 583.89 C440.65 583.89 440.65 578.9 313.76 578.9 Z" fill="#009E73" opacity="0.34" data-series="tot" data-key="tot&gt;590" data-tip="Bruttokostnad egentlig verksamhet → Vård och omsorg: 361,6 mdkr (38,9 % av totalen)" class="mark"><title>Bruttokostnad egentlig verksamhet → Vård och omsorg: 361,6 mdkr (38,9 % av totalen)</title></path>
+<path d="M46 521.6 C172.88 521.6 172.88 500.61 299.76 500.61 L299.76 584.81 C172.88 584.81 172.88 605.8 46 605.8 Z" fill="#D55E00" opacity="0.34" data-series="fin2" data-key="intakt&gt;tot" data-tip="Avgifter, ersättningar och bidrag → Bruttokostnad egentlig verksamhet: 192,0 mdkr (20,7 % av totalen)" class="mark"><title>Avgifter, ersättningar och bidrag → Bruttokostnad egentlig verksamhet: 192,0 mdkr (20,7 % av totalen)</title></path>
+<path d="M581.53 425.3 C708.41 425.3 708.41 383.21 835.29 383.21 L835.29 463.69 C708.41 463.69 708.41 505.78 581.53 505.78 Z" fill="#009E73" opacity="0.34" data-series="590" data-key="590&gt;510" data-tip="Vård och omsorg → Vård och omsorg om äldre: 183,5 mdkr (19,8 % av totalen)" class="mark"><title>Vård och omsorg → Vård och omsorg om äldre: 183,5 mdkr (19,8 % av totalen)</title></path>
+<path d="M581.53 225.29 C708.41 225.29 708.41 119.2 835.29 119.2 L835.29 197.39 C708.41 197.39 708.41 303.48 581.53 303.48 Z" fill="#C48700" opacity="0.34" data-series="490" data-key="490&gt;440" data-tip="Pedagogisk verksamhet → Grundskola: 178,3 mdkr (19,2 % av totalen)" class="mark"><title>Pedagogisk verksamhet → Grundskola: 178,3 mdkr (19,2 % av totalen)</title></path>
+<path d="M581.53 303.48 C708.41 303.48 708.41 213.39 835.29 213.39 L835.29 258.21 C708.41 258.21 708.41 348.3 581.53 348.3 Z" fill="#C48700" opacity="0.34" data-series="490" data-key="490&gt;407" data-tip="Pedagogisk verksamhet → Förskola: 102,2 mdkr (11,0 % av totalen)" class="mark"><title>Pedagogisk verksamhet → Förskola: 102,2 mdkr (11,0 % av totalen)</title></path>
+<path d="M581.53 505.78 C708.41 505.78 708.41 479.69 835.29 479.69 L835.29 517.27 C708.41 517.27 708.41 543.36 581.53 543.36 Z" fill="#009E73" opacity="0.34" data-series="590" data-key="590&gt;513" data-tip="Vård och omsorg → Insatser enligt LSS/SFB: 85,7 mdkr (9,2 % av totalen)" class="mark"><title>Vård och omsorg → Insatser enligt LSS/SFB: 85,7 mdkr (9,2 % av totalen)</title></path>
+<path d="M313.76 181.48 C440.65 181.48 440.65 138.46 567.53 138.46 L567.53 173.19 C440.65 173.19 440.65 216.21 313.76 216.21 Z" fill="#CC79A7" opacity="0.34" data-series="tot" data-key="tot&gt;290" data-tip="Bruttokostnad egentlig verksamhet → Infrastruktur och skydd: 79,2 mdkr (8,5 % av totalen)" class="mark"><title>Bruttokostnad egentlig verksamhet → Infrastruktur och skydd: 79,2 mdkr (8,5 % av totalen)</title></path>
+<path d="M581.53 348.3 C708.41 348.3 708.41 274.21 835.29 274.21 L835.29 304.24 C708.41 304.24 708.41 378.33 581.53 378.33 Z" fill="#C48700" opacity="0.34" data-series="490" data-key="490&gt;450" data-tip="Pedagogisk verksamhet → Gymnasieskola: 68,5 mdkr (7,4 % av totalen)" class="mark"><title>Pedagogisk verksamhet → Gymnasieskola: 68,5 mdkr (7,4 % av totalen)</title></path>
+<path d="M313.76 216.21 C440.65 216.21 440.65 189.19 567.53 189.19 L567.53 209.29 C440.65 209.29 440.65 236.3 313.76 236.3 Z" fill="#4999C6" opacity="0.34" data-series="tot" data-key="tot&gt;390" data-tip="Bruttokostnad egentlig verksamhet → Kultur och fritid: 45,8 mdkr (4,9 % av totalen)" class="mark"><title>Bruttokostnad egentlig verksamhet → Kultur och fritid: 45,8 mdkr (4,9 % av totalen)</title></path>
+<path d="M581.53 390.05 C708.41 390.05 708.41 347.96 835.29 347.96 L835.29 367.21 C708.41 367.21 708.41 409.3 581.53 409.3 Z" fill="#C48700" opacity="0.34" data-series="490" data-key="490&gt;490o" data-tip="Pedagogisk verksamhet → Övrigt inom pedagogisk verksamhet: 43,9 mdkr (4,7 % av totalen)" class="mark"><title>Pedagogisk verksamhet → Övrigt inom pedagogisk verksamhet: 43,9 mdkr (4,7 % av totalen)</title></path>
+<path d="M581.53 566.02 C708.41 566.02 708.41 587.93 835.29 587.93 L835.29 605.8 C708.41 605.8 708.41 583.89 581.53 583.89 Z" fill="#009E73" opacity="0.34" data-series="590" data-key="590&gt;590o" data-tip="Vård och omsorg → Övrigt inom vård och omsorg: 40,7 mdkr (4,4 % av totalen)" class="mark"><title>Vård och omsorg → Övrigt inom vård och omsorg: 40,7 mdkr (4,4 % av totalen)</title></path>
+<path d="M581.53 543.36 C708.41 543.36 708.41 533.27 835.29 533.27 L835.29 548.8 C708.41 548.8 708.41 558.88 581.53 558.88 Z" fill="#009E73" opacity="0.34" data-series="590" data-key="590&gt;569" data-tip="Vård och omsorg → Barn och ungdomsvård: 35,4 mdkr (3,8 % av totalen)" class="mark"><title>Vård och omsorg → Barn och ungdomsvård: 35,4 mdkr (3,8 % av totalen)</title></path>
+<path d="M581.53 378.33 C708.41 378.33 708.41 320.24 835.29 320.24 L835.29 331.96 C708.41 331.96 708.41 390.05 581.53 390.05 Z" fill="#C48700" opacity="0.34" data-series="490" data-key="490&gt;425" data-tip="Pedagogisk verksamhet → Fritidshem: 26,7 mdkr (2,9 % av totalen)" class="mark"><title>Pedagogisk verksamhet → Fritidshem: 26,7 mdkr (2,9 % av totalen)</title></path>
+<path d="M581.53 558.88 C708.41 558.88 708.41 564.8 835.29 564.8 L835.29 571.93 C708.41 571.93 708.41 566.02 581.53 566.02 Z" fill="#009E73" opacity="0.34" data-series="590" data-key="590&gt;575" data-tip="Vård och omsorg → Ekonomiskt bistånd: 16,3 mdkr (1,8 % av totalen)" class="mark"><title>Vård och omsorg → Ekonomiskt bistånd: 16,3 mdkr (1,8 % av totalen)</title></path>
+<path d="M313.76 578.9 C440.65 578.9 440.65 599.89 567.53 599.89 L567.53 605.8 C440.65 605.8 440.65 584.81 313.76 584.81 Z" fill="#9C942B" opacity="0.34" data-series="tot" data-key="tot&gt;690" data-tip="Bruttokostnad egentlig verksamhet → Särskilt riktade insatser: 13,5 mdkr (1,5 % av totalen)" class="mark"><title>Bruttokostnad egentlig verksamhet → Särskilt riktade insatser: 13,5 mdkr (1,5 % av totalen)</title></path>
+<path d="M313.76 177.59 C440.65 177.59 440.65 118.58 567.53 118.58 L567.53 122.46 C440.65 122.46 440.65 181.48 313.76 181.48 Z" fill="#4D4D4D" opacity="0.34" data-series="tot" data-key="tot&gt;190" data-tip="Bruttokostnad egentlig verksamhet → Politisk verksamhet: 8,9 mdkr (1,0 % av totalen)" class="mark"><title>Bruttokostnad egentlig verksamhet → Politisk verksamhet: 8,9 mdkr (1,0 % av totalen)</title></path>
+<rect x="32" y="182.57" width="14" height="323.02" fill="#0072B2" data-series="fin" data-key="skatt" data-tip="Skatter, statsbidrag m.m. (nettokostnad): 736,4 mdkr (79,3 %)" class="mark"><title>Skatter, statsbidrag m.m. (nettokostnad): 736,4 mdkr (79,3 %)</title></rect>
+<text x="54" y="336.34" font-size="12.5" fill="#1A1A1A" text-anchor="start" font-weight="700" class="halo">Skatter, statsbidrag m.m.</text>
+<text x="54" y="350.84" font-size="12.5" fill="#1A1A1A" text-anchor="start" font-weight="700" class="halo">(nettokostnad)</text>
+<text x="54" y="366.34" font-size="11.5" fill="#555555" text-anchor="start" class="halo">736,4 mdkr · 79 %</text>
+<rect x="32" y="521.6" width="14" height="84.2" fill="#D55E00" data-series="fin2" data-key="intakt" data-tip="Avgifter, ersättningar och bidrag: 192,0 mdkr (20,7 %)" class="mark"><title>Avgifter, ersättningar och bidrag: 192,0 mdkr (20,7 %)</title></rect>
+<text x="54" y="563.2" font-size="12.5" fill="#1A1A1A" text-anchor="start" font-weight="700" class="halo">Avgifter, ersättningar och bidrag</text>
+<text x="54" y="578.7" font-size="11.5" fill="#555555" text-anchor="start" class="halo">192,0 mdkr · 21 %</text>
+<rect x="299.76" y="177.59" width="14" height="407.22" fill="#44505C" data-series="tot" data-key="tot" data-tip="Bruttokostnad egentlig verksamhet: 928,4 mdkr (100,0 %)" class="mark"><title>Bruttokostnad egentlig verksamhet: 928,4 mdkr (100,0 %)</title></rect>
+<text x="321.76" y="380.7" font-size="12.5" fill="#1A1A1A" text-anchor="start" font-weight="700" class="halo">Bruttokostnad egentlig verksamhet</text>
+<text x="321.76" y="396.2" font-size="11.5" fill="#555555" text-anchor="start" class="halo">928,4 mdkr · 100 %</text>
+<rect x="567.53" y="118.58" width="14" height="3.89" fill="#4D4D4D" data-series="190" data-key="190" data-tip="Politisk verksamhet: 8,9 mdkr (1,0 %)" class="mark"><title>Politisk verksamhet: 8,9 mdkr (1,0 %)</title></rect>
+<text x="589.53" y="124.52" font-size="11.5" fill="#1A1A1A" text-anchor="start" class="halo">Politisk verksamhet 8,9 mdkr</text>
+<rect x="567.53" y="138.46" width="14" height="34.73" fill="#CC79A7" data-series="290" data-key="290" data-tip="Infrastruktur och skydd: 79,2 mdkr (8,5 %)" class="mark"><title>Infrastruktur och skydd: 79,2 mdkr (8,5 %)</title></rect>
+<text x="589.53" y="155.33" font-size="12.5" fill="#1A1A1A" text-anchor="start" font-weight="700" class="halo">Infrastruktur och skydd</text>
+<text x="589.53" y="170.83" font-size="11.5" fill="#555555" text-anchor="start" class="halo">79,2 mdkr · 9 %</text>
+<rect x="567.53" y="189.19" width="14" height="20.1" fill="#4999C6" data-series="390" data-key="390" data-tip="Kultur och fritid: 45,8 mdkr (4,9 %)" class="mark"><title>Kultur och fritid: 45,8 mdkr (4,9 %)</title></rect>
+<text x="589.53" y="198.74" font-size="12.5" fill="#1A1A1A" text-anchor="start" font-weight="700" class="halo">Kultur och fritid</text>
+<text x="589.53" y="214.24" font-size="11.5" fill="#555555" text-anchor="start" class="halo">45,8 mdkr · 5 %</text>
+<rect x="567.53" y="225.29" width="14" height="184.01" fill="#C48700" data-series="490" data-key="490" data-tip="Pedagogisk verksamhet: 419,5 mdkr (45,2 %)" class="mark"><title>Pedagogisk verksamhet: 419,5 mdkr (45,2 %)</title></rect>
+<text x="589.53" y="316.79" font-size="12.5" fill="#1A1A1A" text-anchor="start" font-weight="700" class="halo">Pedagogisk verksamhet</text>
+<text x="589.53" y="332.29" font-size="11.5" fill="#555555" text-anchor="start" class="halo">419,5 mdkr · 45 %</text>
+<rect x="567.53" y="425.3" width="14" height="158.59" fill="#009E73" data-series="590" data-key="590" data-tip="Vård och omsorg: 361,6 mdkr (38,9 %)" class="mark"><title>Vård och omsorg: 361,6 mdkr (38,9 %)</title></rect>
+<text x="589.53" y="504.1" font-size="12.5" fill="#1A1A1A" text-anchor="start" font-weight="700" class="halo">Vård och omsorg</text>
+<text x="589.53" y="519.6" font-size="11.5" fill="#555555" text-anchor="start" class="halo">361,6 mdkr · 39 %</text>
+<rect x="567.53" y="599.89" width="14" height="5.91" fill="#9C942B" data-series="690" data-key="690" data-tip="Särskilt riktade insatser: 13,5 mdkr (1,5 %)" class="mark"><title>Särskilt riktade insatser: 13,5 mdkr (1,5 %)</title></rect>
+<text x="589.53" y="606.84" font-size="11.5" fill="#1A1A1A" text-anchor="start" class="halo">Särskilt riktade insatser 13,5 mdkr</text>
+<rect x="835.29" y="119.2" width="14" height="78.19" fill="#C48700" data-series="490" data-key="440" data-tip="Grundskola: 178,3 mdkr (19,2 %)" class="mark"><title>Grundskola: 178,3 mdkr (19,2 %)</title></rect>
+<text x="857.29" y="157.79" font-size="12.5" fill="#1A1A1A" text-anchor="start" font-weight="700" class="halo">Grundskola</text>
+<text x="857.29" y="173.29" font-size="11.5" fill="#555555" text-anchor="start" class="halo">178,3 mdkr · 19 %</text>
+<rect x="835.29" y="213.39" width="14" height="44.82" fill="#C48700" data-series="490" data-key="407" data-tip="Förskola: 102,2 mdkr (11,0 %)" class="mark"><title>Förskola: 102,2 mdkr (11,0 %)</title></rect>
+<text x="857.29" y="235.3" font-size="12.5" fill="#1A1A1A" text-anchor="start" font-weight="700" class="halo">Förskola</text>
+<text x="857.29" y="250.8" font-size="11.5" fill="#555555" text-anchor="start" class="halo">102,2 mdkr · 11 %</text>
+<rect x="835.29" y="274.21" width="14" height="30.03" fill="#C48700" data-series="490" data-key="450" data-tip="Gymnasieskola: 68,5 mdkr (7,4 %)" class="mark"><title>Gymnasieskola: 68,5 mdkr (7,4 %)</title></rect>
+<text x="857.29" y="288.72" font-size="12.5" fill="#1A1A1A" text-anchor="start" font-weight="700" class="halo">Gymnasieskola</text>
+<text x="857.29" y="304.22" font-size="11.5" fill="#555555" text-anchor="start" class="halo">68,5 mdkr · 7 %</text>
+<rect x="835.29" y="320.24" width="14" height="11.72" fill="#C48700" data-series="490" data-key="425" data-tip="Fritidshem: 26,7 mdkr (2,9 %)" class="mark"><title>Fritidshem: 26,7 mdkr (2,9 %)</title></rect>
+<text x="857.29" y="330.1" font-size="11.5" fill="#1A1A1A" text-anchor="start" class="halo">Fritidshem 26,7 mdkr</text>
+<rect x="835.29" y="347.96" width="14" height="19.26" fill="#C48700" data-series="490" data-key="490o" data-tip="Övrigt inom pedagogisk verksamhet: 43,9 mdkr (4,7 %)" class="mark"><title>Övrigt inom pedagogisk verksamhet: 43,9 mdkr (4,7 %)</title></rect>
+<text x="857.29" y="357.09" font-size="12.5" fill="#1A1A1A" text-anchor="start" font-weight="700" class="halo">Övrigt inom pedagogisk verksamhet</text>
+<text x="857.29" y="372.59" font-size="11.5" fill="#555555" text-anchor="start" class="halo">43,9 mdkr · 5 %</text>
+<rect x="835.29" y="383.21" width="14" height="80.47" fill="#009E73" data-series="590" data-key="510" data-tip="Vård och omsorg om äldre: 183,5 mdkr (19,8 %)" class="mark"><title>Vård och omsorg om äldre: 183,5 mdkr (19,8 %)</title></rect>
+<text x="857.29" y="422.95" font-size="12.5" fill="#1A1A1A" text-anchor="start" font-weight="700" class="halo">Vård och omsorg om äldre</text>
+<text x="857.29" y="438.45" font-size="11.5" fill="#555555" text-anchor="start" class="halo">183,5 mdkr · 20 %</text>
+<rect x="835.29" y="479.69" width="14" height="37.59" fill="#009E73" data-series="590" data-key="513" data-tip="Insatser enligt LSS/SFB: 85,7 mdkr (9,2 %)" class="mark"><title>Insatser enligt LSS/SFB: 85,7 mdkr (9,2 %)</title></rect>
+<text x="857.29" y="497.98" font-size="12.5" fill="#1A1A1A" text-anchor="start" font-weight="700" class="halo">Insatser enligt LSS/SFB</text>
+<text x="857.29" y="513.48" font-size="11.5" fill="#555555" text-anchor="start" class="halo">85,7 mdkr · 9 %</text>
+<rect x="835.29" y="533.27" width="14" height="15.52" fill="#009E73" data-series="590" data-key="569" data-tip="Barn och ungdomsvård: 35,4 mdkr (3,8 %)" class="mark"><title>Barn och ungdomsvård: 35,4 mdkr (3,8 %)</title></rect>
+<text x="857.29" y="545.03" font-size="11.5" fill="#1A1A1A" text-anchor="start" class="halo">Barn och ungdomsvård 35,4 mdkr</text>
+<rect x="835.29" y="564.8" width="14" height="7.14" fill="#009E73" data-series="590" data-key="575" data-tip="Ekonomiskt bistånd: 16,3 mdkr (1,8 %)" class="mark"><title>Ekonomiskt bistånd: 16,3 mdkr (1,8 %)</title></rect>
+<text x="857.29" y="572.37" font-size="11.5" fill="#1A1A1A" text-anchor="start" class="halo">Ekonomiskt bistånd 16,3 mdkr</text>
+<rect x="835.29" y="587.93" width="14" height="17.87" fill="#009E73" data-series="590" data-key="590o" data-tip="Övrigt inom vård och omsorg: 40,7 mdkr (4,4 %)" class="mark"><title>Övrigt inom vård och omsorg: 40,7 mdkr (4,4 %)</title></rect>
+<text x="857.29" y="596.37" font-size="12.5" fill="#1A1A1A" text-anchor="start" font-weight="700" class="halo">Övrigt inom vård och omsorg</text>
+<text x="857.29" y="611.87" font-size="11.5" fill="#555555" text-anchor="start" class="halo">40,7 mdkr · 4 %</text>
+</svg><div class="tip" id="tip" role="status" hidden></div></div>
+<div class="toggles" role="group" aria-label="Visa eller dölj serier"><button type="button" aria-pressed="true" data-toggle="fin">fin</button><button type="button" aria-pressed="true" data-toggle="tot">tot</button><button type="button" aria-pressed="true" data-toggle="fin2">fin2</button><button type="button" aria-pressed="true" data-toggle="590">590</button><button type="button" aria-pressed="true" data-toggle="490">490</button><button type="button" aria-pressed="true" data-toggle="190">190</button><button type="button" aria-pressed="true" data-toggle="290">290</button><button type="button" aria-pressed="true" data-toggle="390">390</button><button type="button" aria-pressed="true" data-toggle="690">690</button></div>
+<p class="sr" aria-live="polite" id="live"></p>
+
+<div class="actions"><button type="button" id="csv">Ladda ned data (CSV)</button><span class="hint">Tangentbord: Tabba till diagrammet och bläddra med piltangenterna. Esc döljer etiketten.</span></div>
+<details><summary>Beskrivning av diagrammet</summary><p>Sankeydiagram: Skola och omsorg står för nästan 85 procent av kommunernas kostnader. Totalt 928,4 mdkr flödar från 2 källor till 10 slutposter. Största källa: Skatter, statsbidrag m.m. (nettokostnad) (79 %). Största slutpost: Vård och omsorg om äldre (20 %). Källa: SCB, Räkenskapssammandrag för kommuner, Kostnader och intäkter efter verksamhetsområde (TAB4199), egen bearbetning.</p></details>
+<details><summary>Datatabell</summary><div style="overflow-x:auto"><table><caption class="sr">Skola och omsorg står för nästan 85 procent av kommunernas kostnader</caption><thead><tr><th scope="col">Från</th><th scope="col">Till</th><th scope="col">Värde</th><th scope="col">Andel av totalen (%)</th></tr></thead><tbody><tr><th scope="row">Skatter, statsbidrag m.m. (nettokostnad)</th><td>Bruttokostnad egentlig verksamhet</td><td>736,4</td><td>0,1</td></tr><tr><th scope="row">Avgifter, ersättningar och bidrag</th><td>Bruttokostnad egentlig verksamhet</td><td>192,0</td><td>0,0</td></tr><tr><th scope="row">Bruttokostnad egentlig verksamhet</th><td>Politisk verksamhet</td><td>8,9</td><td>0,0</td></tr><tr><th scope="row">Bruttokostnad egentlig verksamhet</th><td>Infrastruktur och skydd</td><td>79,2</td><td>0,0</td></tr><tr><th scope="row">Bruttokostnad egentlig verksamhet</th><td>Kultur och fritid</td><td>45,8</td><td>0,0</td></tr><tr><th scope="row">Bruttokostnad egentlig verksamhet</th><td>Pedagogisk verksamhet</td><td>419,5</td><td>0,0</td></tr><tr><th scope="row">Bruttokostnad egentlig verksamhet</th><td>Vård och omsorg</td><td>361,6</td><td>0,0</td></tr><tr><th scope="row">Bruttokostnad egentlig verksamhet</th><td>Särskilt riktade insatser</td><td>13,5</td><td>0,0</td></tr><tr><th scope="row">Pedagogisk verksamhet</th><td>Grundskola</td><td>178,3</td><td>0,0</td></tr><tr><th scope="row">Pedagogisk verksamhet</th><td>Förskola</td><td>102,2</td><td>0,0</td></tr><tr><th scope="row">Pedagogisk verksamhet</th><td>Gymnasieskola</td><td>68,5</td><td>0,0</td></tr><tr><th scope="row">Pedagogisk verksamhet</th><td>Fritidshem</td><td>26,7</td><td>0,0</td></tr><tr><th scope="row">Pedagogisk verksamhet</th><td>Övrigt inom pedagogisk verksamhet</td><td>43,9</td><td>0,0</td></tr><tr><th scope="row">Vård och omsorg</th><td>Vård och omsorg om äldre</td><td>183,5</td><td>0,0</td></tr><tr><th scope="row">Vård och omsorg</th><td>Insatser enligt LSS/SFB</td><td>85,7</td><td>0,0</td></tr><tr><th scope="row">Vård och omsorg</th><td>Barn och ungdomsvård</td><td>35,4</td><td>0,0</td></tr><tr><th scope="row">Vård och omsorg</th><td>Ekonomiskt bistånd</td><td>16,3</td><td>0,0</td></tr><tr><th scope="row">Vård och omsorg</th><td>Övrigt inom vård och omsorg</td><td>40,7</td><td>0,0</td></tr></tbody></table></div><p class="hint">Källa: SCB, Räkenskapssammandrag för kommuner, Kostnader och intäkter efter verksamhetsområde (TAB4199), egen bearbetning.</p></details>
+</main>
+<script type="application/json" id="aiv-data">{"frames": [], "labels": [], "csv": [["Från", "Till", "Värde", "Andel av totalen (%)"], ["Skatter, statsbidrag m.m. (nettokostnad)", "Bruttokostnad egentlig verksamhet", "736446,0", "79,3"], ["Avgifter, ersättningar och bidrag", "Bruttokostnad egentlig verksamhet", "191969,0", "20,7"], ["Bruttokostnad egentlig verksamhet", "Politisk verksamhet", "8866,0", "1,0"], ["Bruttokostnad egentlig verksamhet", "Infrastruktur och skydd", "79176,0", "8,5"], ["Bruttokostnad egentlig verksamhet", "Kultur och fritid", "45814,0", "4,9"], ["Bruttokostnad egentlig verksamhet", "Pedagogisk verksamhet", "419527,0", "45,2"], ["Bruttokostnad egentlig verksamhet", "Vård och omsorg", "361556,0", "38,9"], ["Bruttokostnad egentlig verksamhet", "Särskilt riktade insatser", "13476,0", "1,5"], ["Pedagogisk verksamhet", "Grundskola", "178257,0", "19,2"], ["Pedagogisk verksamhet", "Förskola", "102183,0", "11,0"], ["Pedagogisk verksamhet", "Gymnasieskola", "68464,0", "7,4"], ["Pedagogisk verksamhet", "Fritidshem", "26723,0", "2,9"], ["Pedagogisk verksamhet", "Övrigt inom pedagogisk verksamhet", "43900,0", "4,7"], ["Vård och omsorg", "Vård och omsorg om äldre", "183467,0", "19,8"], ["Vård och omsorg", "Insatser enligt LSS/SFB", "85690,0", "9,2"], ["Vård och omsorg", "Barn och ungdomsvård", "35392,0", "3,8"], ["Vård och omsorg", "Ekonomiskt bistånd", "16277,0", "1,8"], ["Vård och omsorg", "Övrigt inom vård och omsorg", "40730,0", "4,4"]], "file": "diagramdata.csv"}</script>
+<script>
+(function () {
+  "use strict";
+  var D = JSON.parse(document.getElementById("aiv-data").textContent);
+  var chart = document.getElementById("chart"), tip = document.getElementById("tip"), live = document.getElementById("live");
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var hidden = {};
+  var idx = -1;
+  function svg() { return chart.querySelector("svg"); }
+  function marks() { return Array.prototype.filter.call(svg().querySelectorAll("[data-tip]"), function (e) { return !e.classList.contains("dim"); }); }
+  function place(el) {
+    var r = el.getBoundingClientRect(), c = chart.getBoundingClientRect();
+    tip.style.left = (r.left + r.width / 2 - c.left) + "px";
+    tip.style.top = (r.top - c.top) + "px";
+  }
+  function show(el) { tip.textContent = el.getAttribute("data-tip"); tip.hidden = false; place(el); }
+  function hide() { tip.hidden = true; }
+  function bind() {
+    var s = svg();
+    s.setAttribute("tabindex", "0");
+    s.addEventListener("pointerover", function (e) { var m = e.target.closest("[data-tip]"); if (m) show(m); });
+    s.addEventListener("pointerout", function (e) { if (e.target.closest("[data-tip]")) hide(); });
+    s.addEventListener("keydown", function (e) {
+      var ms = marks(); if (!ms.length) return;
+      var k = e.key;
+      if (k === "Escape") { hide(); return; }
+      if (["ArrowRight", "ArrowDown", "ArrowLeft", "ArrowUp", "Home", "End"].indexOf(k) < 0) return;
+      e.preventDefault();
+      if (idx >= 0 && ms[idx]) ms[idx].classList.remove("is-focus");
+      if (k === "Home") idx = 0; else if (k === "End") idx = ms.length - 1;
+      else idx = (idx + ((k === "ArrowRight" || k === "ArrowDown") ? 1 : -1) + ms.length) % ms.length;
+      ms[idx].classList.add("is-focus"); show(ms[idx]); live.textContent = ms[idx].getAttribute("data-tip");
+    });
+    s.addEventListener("blur", function () { hide(); });
+    applyHidden();
+  }
+  function applyHidden() {
+    Array.prototype.forEach.call(svg().querySelectorAll("[data-series]"), function (el) {
+      var off = hidden[el.getAttribute("data-series")] && !el.hasAttribute("data-legend");
+      el.classList.toggle("dim", !!off);
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll("[data-toggle]"), function (b) {
+    b.addEventListener("click", function () {
+      var s = b.getAttribute("data-toggle"); hidden[s] = !hidden[s];
+      b.setAttribute("aria-pressed", hidden[s] ? "false" : "true"); applyHidden();
+      live.textContent = s + (hidden[s] ? " dold" : " visas");
+    });
+  });
+  document.getElementById("csv").addEventListener("click", function () {
+    var txt = D.csv.map(function (r) { return r.map(function (v) { v = String(v); return /[";\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }).join(";"); }).join("\r\n");
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob(["\ufeff" + txt], { type: "text/csv;charset=utf-8" }));
+    a.download = D.file; document.body.appendChild(a); a.click(); a.remove();
+  });
+  // Animering mellan bildrutor: interpolerar element med samma data-key.
+  var NUM = ["x", "y", "width", "height", "cx", "cy", "r", "x1", "x2", "y1", "y2"];
+  function go(i) {
+    var tmp = document.createElement("div"); tmp.innerHTML = D.frames[i];
+    var next = tmp.querySelector("svg"), cur = svg();
+    document.getElementById("flabel").textContent = D.labels[i];
+    document.getElementById("frame").setAttribute("aria-valuetext", D.labels[i]);
+    live.textContent = "Visar " + D.labels[i];
+    var done = false;
+    function swap() { if (done) return; done = true; cur.replaceWith(next); idx = -1; bind(); }
+    if (reduce) { swap(); return; }
+    var pairs = [];
+    Array.prototype.forEach.call(next.querySelectorAll("[data-key]"), function (n) {
+      var o = cur.querySelector('[data-key="' + CSS.escape(n.getAttribute("data-key")) + '"]');
+      if (!o) return;
+      var a = {};
+      NUM.forEach(function (p) { if (n.hasAttribute(p) && o.hasAttribute(p)) a[p] = [parseFloat(o.getAttribute(p)), parseFloat(n.getAttribute(p))]; });
+      pairs.push([o, a]);
+    });
+    var t0 = null, dur = 650;
+    var fl = cur.querySelector("[data-frame-label]"); if (fl) fl.textContent = D.labels[i];
+    function step(ts) {
+      if (t0 === null) t0 = ts;
+      var k = Math.min(1, (ts - t0) / dur), e = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+      pairs.forEach(function (p) { for (var q in p[1]) p[0].setAttribute(q, p[1][q][0] + (p[1][q][1] - p[1][q][0]) * e); });
+      if (k < 1 && !done) requestAnimationFrame(step); else swap();
+    }
+    requestAnimationFrame(step);
+    setTimeout(swap, dur + 200);  // reserv om webbläsaren stryper animationsramar
+  }
+  if (D.frames.length) {
+    var range = document.getElementById("frame"), play = document.getElementById("play"), timer = null;
+    range.addEventListener("input", function () { go(+range.value); });
+    play.addEventListener("click", function () {
+      if (timer) { clearInterval(timer); timer = null; play.textContent = "▶ Spela"; return; }
+      play.textContent = "❚❚ Pausa";
+      timer = setInterval(function () {
+        var v = (+range.value + 1) % D.frames.length; range.value = v; go(v);
+        if (v === D.frames.length - 1) { clearInterval(timer); timer = null; play.textContent = "▶ Spela"; }
+      }, reduce ? 1600 : 1100);
+    });
+  }
+  bind();
+})();
+</script>
+</body>
+</html>

@@ -25,8 +25,8 @@ LOGO = (
     '<circle cx="17" cy="9" r="2.2" fill="#143d30"/></svg>'
 )
 
-NAV = [("index.html", "Start"), ("katalog/index.html", "Katalog"), ("verktygslador/index.html", "Verktygslådor"),
-       ("plattformar/index.html", "Installera"), ("kvalitet/index.html", "Kvalitet"), ("roadmap/index.html", "Roadmap"),
+NAV = [("index.html", "Start"), ("katalog/index.html", "Katalog"), ("galleri/index.html", "Galleri"), ("verktygslador/index.html", "Verktygslådor"),
+       ("plattformar/index.html", "Installera"), ("administrator/index.html", "För IT"), ("kvalitet/index.html", "Kvalitet"), ("roadmap/index.html", "Roadmap"),
        ("bidra/index.html", "Bidra")]
 
 STATUS_BADGE = {
@@ -217,6 +217,30 @@ def home(records, tax, cols, roadmap) -> str:
 """
 
 
+OFFICE_APPS = {"m365-powerpoint": "PowerPoint", "m365-excel": "Excel", "m365-word": "Word"}
+GALLERY_DIR = core.ROOT / "website" / "gallery"
+
+
+def editions_for(r: dict) -> list[dict]:
+    """Distributionsformer (registry/platform-profiles.yaml) som gäller skillen, utifrån plattformsstatus."""
+    from . import profiles
+    return [e for e in profiles.profiles()["editions"] if r["platforms"].get(e["platform"], "ej-stodd") != "ej-stodd"]
+
+
+def derived(r: dict) -> dict:
+    eds = editions_for(r)
+    forms = sorted({k for e in eds for k, v in e["install"].items() if v}, key=["individual", "team", "organisation"].index)
+    office = [app for env, app in OFFICE_APPS.items() if (r["environments"].get(env) or {}).get("mode", "ej-stodd") != "ej-stodd"]
+    return {"install_forms": forms, "no_admin": any(e["admin_approval"] in ("nej", "valfritt") for e in eds),
+            "central": any(e["install"].get("organisation") for e in eds), "office": office,
+            "output_formats": r.get("output_formats") or ["text"]}
+
+
+def load_gallery() -> list[dict]:
+    p = GALLERY_DIR / "gallery.json"
+    return json.loads(p.read_text(encoding="utf-8"))["demos"] if p.exists() else []
+
+
 def catalog_page(records, tax) -> str:
     public = [r for r in records if not r["internal"]]
     cats = [c for c in tax["categories"] if not c.get("internal")]
@@ -227,8 +251,10 @@ def catalog_page(records, tax) -> str:
     def boxes(name, items):
         return "".join(f'<label><input type="checkbox" name="{name}" value="{E(v)}"> {E(label)}</label>' for v, label in items)
 
-    data = [{k: r[k] for k in ("id", "name", "summary", "description", "tags", "example_prompts", "category", "category_name", "audiences",
-                               "platforms", "capability", "status", "risk", "license", "standalone", "external_dependencies", "updated")} for r in public]
+    data = [{**{k: r[k] for k in ("id", "name", "summary", "description", "tags", "example_prompts", "category", "category_name", "audiences",
+                                  "platforms", "capability", "status", "risk", "license", "standalone", "external_dependencies", "updated")},
+             **derived(r)} for r in public]
+    used_formats = [f for f in tax.get("output_formats", {}) if any(f in d["output_formats"] for d in data)]
     cards = "".join(card(r, tax, "../") for r in sorted(public, key=lambda r: r["name"]["sv"]))
     return f"""
 <h1>Skillkatalog</h1>
@@ -238,7 +264,11 @@ def catalog_page(records, tax) -> str:
 <p><label for="q" class="visually-hidden">Sök</label><input id="q" class="search" type="search" placeholder="Sök, t.ex. remiss, statistik, workshop" autocomplete="off"></p>
 <fieldset><legend>Kategori</legend>{boxes("category", [(c["id"], c["sv"]) for c in cats])}</fieldset>
 <fieldset><legend>Målgrupp</legend>{boxes("audience", [(a, tax["audiences"][a]) for a in used_aud])}</fieldset>
+<fieldset><legend>Vad vill du skapa?</legend>{boxes("format", [(f, tax["output_formats"][f]["sv"]) for f in used_formats])}</fieldset>
 <fieldset><legend>Plattform</legend>{boxes("platform", [(p, v["sv"]) for p, v in tax["platforms"].items()])}</fieldset>
+<fieldset><legend>Office-program (Copilot)</legend>{boxes("office", [(a, a) for a in OFFICE_APPS.values()])}</fieldset>
+<fieldset><legend>Installation</legend>{boxes("install", [("individual", "Personlig installation"), ("team", "Delning i arbetsgrupp"), ("organisation", "Central installation i organisationen")])}
+<label><input type="checkbox" name="noadmin" value="1"> Kräver ingen administratör</label></fieldset>
 <fieldset><legend>Kapacitetsnivå</legend>{boxes("level", [(str(k), f"{k} – {v['sv']}") for k, v in tax["capability_levels"].items()])}</fieldset>
 <fieldset><legend>Kvalitetsstatus</legend>{boxes("status", [(s["id"], s["sv"]) for s in used_status])}</fieldset>
 <fieldset><legend>Riskklass</legend>{boxes("risk", [(k, v["sv"]) for k, v in tax["risk_classes"].items()])}</fieldset>
@@ -258,7 +288,113 @@ def catalog_page(records, tax) -> str:
 """
 
 
-def skill_page(r, tax, records_by_id, install_html, srcs, skill_dir: Path) -> str:
+def environments_html(r: dict, tax: dict) -> str:
+    envs = r.get("environments") or {}
+    if not envs:
+        return ""
+    modes = tax.get("environment_modes", {})
+    rows = []
+    for env, spec in envs.items():
+        mode = spec.get("mode", "")
+        label = tax.get("environments", {}).get(env, {}).get("sv", env)
+        produces = ", ".join(spec.get("produces", [])) or "–"
+        extra = " ".join(x for x in (spec.get("notes", ""), ("Fallback: " + spec["fallback"]) if spec.get("fallback") else "") if x)
+        rows.append(f"<tr><th scope=\"row\">{E(label)}</th><td>{E(modes.get(mode, {}).get('sv', mode))}</td><td>{E(produces)}</td><td>{E(extra)}</td></tr>")
+    return ("<h2>Vad skillen gör i olika miljöer</h2><p>Funktionsnivån beskriver vad skillen är byggd för att göra i miljön. "
+            "Den är inte ett belägg för att funktionen är provad där – se plattformsstatus.</p>"
+            "<div class=\"table-wrap\"><table><thead><tr><th>Miljö</th><th>Funktionsnivå</th><th>Producerar</th><th>Förutsättningar och fallback</th></tr></thead>"
+            f"<tbody>{''.join(rows)}</tbody></table></div>")
+
+
+def distribution_html(r: dict, m365_index: list[dict]) -> str:
+    eds = editions_for(r)
+    if not eds:
+        return ""
+    yes = {True: "Ja", False: "Nej"}
+    rows = "".join(
+        f"<tr><th scope=\"row\">{E(e['sv'])}</th><td>{yes[e['install']['individual']]}</td><td>{yes[e['install']['team']]}</td>"
+        f"<td>{yes[e['install']['organisation']]}</td><td>{E(e['admin_approval'])}</td><td>{E(e['licence_sv'])}</td></tr>" for e in eds)
+    pk = [p for p in m365_index if r["id"] in p["skills"]]
+    pk_items = "".join(
+        f"<li>{E(p['id'])}: " + " · ".join(f'<a href="../../{E(p[k])}">{lbl}</a>' for k, lbl in (("agent_builder", "Agent Builder"), ("declarative_agent", "app-paket (agent)"), ("plugin", "plugin-app-paket")) if p.get(k)) + "</li>"
+        for p in pk)
+    return ("<h2>Distribution</h2><div class=\"table-wrap\"><table><thead><tr><th>Distributionsform</th><th>Personlig</th><th>Arbetsgrupp</th>"
+            f"<th>Central</th><th>Administratör</th><th>Licens</th></tr></thead><tbody>{rows}</tbody></table></div>"
+            + (f"<h3>Ingår i Microsoft 365-paket</h3><ul>{pk_items}</ul>" if pk_items else "")
+            + '<p><small>Krav och kostnader kommer från plattformarnas dokumentation (december 2026). Se <a href="../../administrator/index.html">sidan för IT-administratörer</a>.</small></p>')
+
+
+def gallery_cards(demos: list[dict], up: str) -> str:
+    out = []
+    for d in demos:
+        base = f"{up}galleri/{E(d['skill'])}/{E(d['id'])}/"
+        img = (f'<img src="{base}{E(d["previews"][0])}" alt="Förhandsvisning: {E(d["title"])}" loading="lazy">' if d.get("previews")
+               else '<div class="noprev">Ingen bildförhandsvisning</div>')
+        files = " ".join(f'<a href="{base}{E(f)}" download>{E(f.rsplit(".", 1)[-1].upper())}</a>' for f in d["files"])
+        kinds = " ".join(sorted({f.rsplit(".", 1)[-1].lower() for f in d["files"]}))
+        desc = " ".join(d.get("descriptions", {}).values())
+        out.append(f'<li class="demo" data-kinds="{E(kinds)}"><a class="thumb" href="{base}{E(d["previews"][0]) if d.get("previews") else ""}">{img}</a>'
+                   f'<h3>{E(d["title"])}</h3><p>{E(d["description"])}</p>'
+                   f'<p><small>Skill: <a href="{up}skills/{E(d["skill"])}/index.html">{E(d["skill_name"])}</a>'
+                   f'{" · uttryck: " + E(d["expression"]) if d.get("expression") else ""}</small></p>'
+                   + (f"<p><small>{E(desc)}</small></p>" if desc else "")
+                   + (f'<p><small>{E(d["renderer_note"])}</small></p>' if d.get("renderer_note") else "")
+                   + f'<p class="files">Ladda ner: {files}</p></li>')
+    return "".join(out)
+
+
+def gallery_page(demos: list[dict]) -> str:
+    ok = [d for d in demos if d["status"] == "ok"]
+    kinds = sorted({f.rsplit(".", 1)[-1].lower() for d in ok for f in d["files"]})
+    chips = "".join(f'<label><input type="checkbox" name="kind" value="{E(k)}"> {E(k.upper())}</label>' for k in kinds)
+    return f"""<h1>Galleri</h1>
+<p class="lead">{len(ok)} verkliga resultat som skillsens skript har producerat: presentationer, kartor, infografik, diagram, dashboards och dokument.
+Alla filer går att ladda ner och redigera.</p>
+<p><small>Siffror i exemplen kommer från offentliga källor, som anges i varje fil, eller är tydligt märkta som fiktiva. Förhandsbilder av
+PowerPoint-filer ritas av AI-verkstadens egen förhandsrenderare och kan skilja sig något från PowerPoint.</small></p>
+<form class="filters inline" id="gallery-filter" aria-label="Filtrera galleriet"><fieldset><legend>Filformat</legend>{chips}</fieldset></form>
+<ul class="gallery" id="gallery">{gallery_cards(ok, "../")}</ul>"""
+
+
+def admin_page(records: list[dict], m365_index: list[dict], tax: dict) -> str:
+    from . import profiles
+    eds = profiles.profiles()["editions"]
+    by_id = {r["id"]: r for r in records}
+    rows = "".join(
+        f"<tr><th scope=\"row\">{E(e['sv'])}</th><td>{E(tax['platforms'][e['platform']]['sv'])}</td>"
+        f"<td>{', '.join(k for k, lbl in (('personlig', 'individual'), ('arbetsgrupp', 'team'), ('central', 'organisation')) if e['install'][lbl])}</td>"
+        f"<td>{E(e['admin_approval'])}<br><small>{E(e['admin_notes_sv'])}</small></td><td>{E(e['licence_sv'])}<br><small>{E(e['costs_sv'])}</small></td>"
+        f"<td><small>{E(e['permissions_sv'])}</small></td><td>{E(e['status_basis'])}</td></tr>" for e in eds)
+    pk_rows = "".join(
+        f"<tr><th scope=\"row\">{E(p['id'])}</th><td>{len(p['skills'])}</td><td><small>{E(', '.join(by_id[s]['name']['sv'] for s in p['skills'] if s in by_id))}</small></td>"
+        f"<td>" + "<br>".join(f'<a href="../{E(p[k])}">{lbl}</a>' for k, lbl in (("agent_builder", "Agent Builder (zip)"), ("declarative_agent", "Deklarativ agent (app-paket)"), ("plugin", "Plugin-app-paket")) if p.get(k)) + "</td></tr>"
+        for p in m365_index)
+    return f"""<h1>För IT-administratörer</h1>
+<p class="lead">Här finns paketen som kan distribueras centralt i organisationen, och vad som krävs för varje distributionsform.
+Inget paket har ännu provats i en Microsoft 365-miljö av AI-verkstaden. Prova först i en testmiljö eller för en pilotgrupp.</p>
+<div class="callout"><strong>Personlig eller central installation?</strong> En medarbetare med rätt licens kan själv ladda upp en skill i Copilot
+eller installera en plugin i Claude Code eller Codex. Central installation innebär att IT laddar upp ett app-paket i Microsoft 365 administrationscenter
+eller styr tillåtna plugins via hanterade inställningar. Då kan skillsen nå alla användare eller utvalda grupper och styras centralt.</div>
+<h2>Distributionsformer och krav</h2>
+<div class="table-wrap"><table><thead><tr><th>Form</th><th>Plattform</th><th>Installation</th><th>Administratörskrav</th><th>Licens och kostnad</th><th>Behörigheter</th><th>Underlag</th></tr></thead><tbody>{rows}</tbody></table></div>
+<h2>Organisationspaket för Microsoft 365 Copilot</h2>
+<p>Paketen bygger på verktygslådor och kategorier. Agent Builder och deklarativa agenter tar högst 8 skills, så större paket är uppdelade.
+Plugin-app-paketet innehåller hela paketet och kan laddas upp av en administratör så att skillsen blir tillgängliga i Copilot Chat, Cowork, PowerPoint och Excel.</p>
+<ol>
+<li>Ladda ner plugin-app-paketet (eller agentpaketet).</li>
+<li>Byt webbadresserna för integritetspolicy och användarvillkor i <code>manifest.json</code> mot organisationens egna, om ni distribuerar paketet vidare. Höj <code>version</code> vid varje ändring.</li>
+<li>Microsoft 365 administrationscenter → <strong>Agenter → Verktyg → Register → Ladda upp</strong>. Välj vilka användare eller grupper som ska få paketet.</li>
+<li>Kontrollera under <strong>Agenter → Inställningar</strong> att agenter och plugins från den egna organisationen är tillåtna.</li>
+<li>Prova med en testanvändare: PowerPoint (+ → Välj skills), Excel (@namn), Copilot Chat och Cowork.</li></ol>
+<p>Manifesten valideras mot Microsofts JSON-scheman (Teams-manifest 1.28 och deklarativ agent v1.9) i AI-verkstadens byggsteg. Utförlig guide: <code>docs/m365-organisationsdistribution.md</code> i repositoryt.</p>
+<div class="table-wrap"><table><thead><tr><th>Paket</th><th>Skills</th><th>Innehåll</th><th>Ladda ner</th></tr></thead><tbody>{pk_rows}</tbody></table></div>
+<h2>Claude Code, Codex och Gemini CLI</h2>
+<p>Marketplace-filerna i repositoryt (<code>.claude-plugin/marketplace.json</code> och <code>.agents/plugins/marketplace.json</code>) kan läggas till centralt.
+Claude Team och Enterprise kan provisionera plugins med skills till hela organisationen eller till grupper. Gemini CLI saknar central administration och installeras per användare.
+Skript i skills körs lokalt med användarens behörigheter efter godkännande. Granska <code>scripts/</code> innan central distribution.</p>"""
+
+
+def skill_page(r, tax, records_by_id, install_html, srcs, skill_dir: Path, m365_index=None, demos=None) -> str:
     plats = tax["platforms"]
     pst = tax["platform_statuses"]
     st = {s["id"]: s for s in tax["statuses"]}
@@ -307,8 +443,11 @@ def skill_page(r, tax, records_by_id, install_html, srcs, skill_dir: Path) -> st
 <h3>Exempel på frågor</h3><ul>{examples}</ul>
 <h3>Underlag du behöver</h3><ul>{inputs}</ul>
 <h3>Förväntat resultat</h3><ul>{outputs}</ul>
+{('<h2>Exempelresultat</h2><ul class="gallery">' + gallery_cards(demos, "../../") + '</ul>') if demos else ""}
+{environments_html(r, tax)}
 <h2>Installera</h2>
 {install_html}
+{distribution_html(r, m365_index or [])}
 <h2>Metodgrund och källor</h2>
 <ul>{"".join(src_items) or "<li>Inga källor angivna.</li>"}</ul>
 {limits}
@@ -396,10 +535,19 @@ def build_site(records: list[dict], out: Path):
     write("katalog/index.html", "Katalog", catalog_page(records, tax), "katalog/index.html")
     write("verktygslador/index.html", "Verktygslådor", collections_page(cols, by_id, tax), "verktygslador/index.html")
     write("roadmap/index.html", "Roadmap", roadmap_page(roadmap, tax), "roadmap/index.html")
+    m365_path = out / "registry" / "m365-packages.json"
+    m365_index = json.loads(m365_path.read_text(encoding="utf-8"))["packages"] if m365_path.exists() else []
+    demos = [d for d in load_gallery() if d["skill"] in by_id]
+    if GALLERY_DIR.exists():
+        shutil.copytree(GALLERY_DIR, site / "galleri", ignore=shutil.ignore_patterns("logg.txt"))
+    write("galleri/index.html", "Galleri", gallery_page(demos), "galleri/index.html",
+          "Verkliga exempel på presentationer, kartor, infografik och diagram från AI-verkstadens skills.")
+    write("administrator/index.html", "För IT-administratörer", admin_page(records, m365_index, tax), "administrator/index.html")
     skill_dirs = {s.id: s.path for s in core.discover_skills()}
     for r in records:
+        sd = [d for d in demos if d["skill"] == r["id"] and d["status"] == "ok"]
         write(f"skills/{r['id']}/index.html", r["name"]["sv"],
-              skill_page(r, tax, by_id, platforms.install_html(r), srcs, skill_dirs[r["id"]]), "katalog/index.html", r["summary"]["sv"])
+              skill_page(r, tax, by_id, platforms.install_html(r), srcs, skill_dirs[r["id"]], m365_index, sd), "katalog/index.html", r["summary"]["sv"])
     # Plattformsguider och textsidor från website/pages/*.md
     for p in sorted(SITE_PAGES.rglob("*.md")):
         rel = p.relative_to(SITE_PAGES).with_suffix("")

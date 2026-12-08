@@ -1,0 +1,26 @@
+# Demonstrationer för galleriet. SCB-data hämtade 2026-12-08 via PxWebApi (tabell och beräkningar står i varje specifikation).
+demos:
+  - id: befolkning-sverige-2025
+    title: Sveriges befolkning 2025 – infografik
+    description: A4-affisch med hjältetal, nyckeltal, piktogram (2 av 10 födda utomlands), åldersstaplar och linjediagram 2015–2025. SVG och redigerbar PPTX.
+    command: ["{python}", "scripts/bygg_infografik.py", "tests/demo/befolkning-sverige-2025.json", "--out", "{out}/befolkning-sverige-2025.svg", "--pptx", "{out}/befolkning-sverige-2025.pptx"]
+    outputs: [befolkning-sverige-2025.svg, befolkning-sverige-2025.pptx]
+    preview: befolkning-sverige-2025.svg
+    expression: datadriven
+    data_sources: [scb-pxwebapi-2]
+  - id: lagstiftningskedjan-tidslinje
+    title: Så blir en lag – tidslinje
+    description: Pedagogisk 16:9-bild med lagstiftningskedjans steg, processen i riksdagen och en faktaruta. Tidplanen är ett påhittat exempel. SVG och PPTX.
+    command: ["{python}", "scripts/bygg_infografik.py", "tests/demo/lagstiftningskedjan-tidslinje.json", "--out", "{out}/lagstiftningskedjan-tidslinje.svg", "--pptx", "{out}/lagstiftningskedjan-tidslinje.pptx"]
+    outputs: [lagstiftningskedjan-tidslinje.svg, lagstiftningskedjan-tidslinje.pptx]
+    preview: lagstiftningskedjan-tidslinje.svg
+    expression: pedagogisk
+    data_sources: [regeringen-lagstiftningskedjan, riksdagen-beslutar-om-lagar]
+  - id: bostadsbyggande-isometrisk
+    title: Färdigställda bostäder 2018–2025 – isometrisk infografik
+    description: A4 liggande med isometriska kubstaplar (1 kub = 5 000 bostäder), hjältetal för förändringen och nyckeltal per hustyp. SVG och PPTX.
+    command: ["{python}", "scripts/bygg_infografik.py", "tests/demo/bostadsbyggande-isometrisk.json", "--out", "{out}/bostadsbyggande-isometrisk.svg", "--pptx", "{out}/bostadsbyggande-isometrisk.pptx"]
+    outputs: [bostadsbyggande-isometrisk.svg, bostadsbyggande-isometrisk.pptx]
+    preview: bostadsbyggande-isometrisk.svg
+    expression: illustrativ
+    data_sources: [scb-pxwebapi-2]

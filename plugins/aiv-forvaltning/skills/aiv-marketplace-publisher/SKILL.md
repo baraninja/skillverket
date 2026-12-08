@@ -4,7 +4,7 @@ description: Förbereder releaser av AI-verkstaden – kontrollerar att valideri
 license: CC-BY-4.0
 metadata:
   publisher: AI-verkstaden
-  version: 0.1.0
+  version: 0.2.0
   language: sv
 ---
 
@@ -56,6 +56,12 @@ Passar inte:
    ```
    Be om uttryckligt godkännande för varje steg som lämnar den lokala maskinen. Utkastet publiceras sedan manuellt av ägaren i GitHub. Webbplatsen driftsätts bara via manuell körning av `pages.yml`.
 7. **Checklista före godkännande:** `templates/releaseutkast.md`.
+
+## Galleri och distributionspaket
+
+- Kör `aiv demos` före release så att galleriet (`website/gallery/`) speglar aktuella skript; checka in resultaten. Demos med status `fel` stoppar releasen.
+- Kontrollera att varje demo anger datakälla eller är märkt som fiktiv, och att förhandsvisningar av pptx är märkta som approximativa.
+- Kör `aiv m365-check` (med Microsofts scheman om möjligt) och bifoga resultatet i releaseanteckningen. Organisationspaket publiceras bara som filer i release-utkastet – ingen uppladdning till någon tenant utan uttryckligt godkännande.
 
 ## Utan verktyg
 

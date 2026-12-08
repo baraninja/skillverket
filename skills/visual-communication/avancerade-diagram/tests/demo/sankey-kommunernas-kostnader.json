@@ -1,0 +1,216 @@
+{
+ "typ": "sankey",
+ "designuttryck": "institutionell",
+ "titel": "Skola och omsorg står för nästan 85 procent av kommunernas kostnader",
+ "underrubrik": "Kommunernas finansiering och bruttokostnader för egentlig verksamhet 2025, riket, miljarder kronor (löpande priser).",
+ "kalla": "Källa: SCB, Räkenskapssammandrag för kommuner, Kostnader och intäkter efter verksamhetsområde (TAB4199), egen bearbetning.",
+ "fotnot": "Bruttokostnad enligt driftredovisningen, inklusive interna poster; affärsverksamhet ingår inte. Nettokostnaden finansieras av skatter, generella statsbidrag och utjämning samt finansnetto.",
+ "format": {
+  "decimaler": 1,
+  "delare": 1000,
+  "suffix": " mdkr"
+ },
+ "data": {
+  "noder": [
+   {
+    "id": "skatt",
+    "namn": "Skatter, statsbidrag m.m. (nettokostnad)",
+    "grupp": "fin"
+   },
+   {
+    "id": "intakt",
+    "namn": "Avgifter, ersättningar och bidrag",
+    "grupp": "fin2"
+   },
+   {
+    "id": "tot",
+    "namn": "Bruttokostnad egentlig verksamhet",
+    "grupp": "tot",
+    "farg": "#44505C"
+   },
+   {
+    "id": "190",
+    "namn": "Politisk verksamhet",
+    "grupp": "190"
+   },
+   {
+    "id": "290",
+    "namn": "Infrastruktur och skydd",
+    "grupp": "290"
+   },
+   {
+    "id": "390",
+    "namn": "Kultur och fritid",
+    "grupp": "390"
+   },
+   {
+    "id": "490",
+    "namn": "Pedagogisk verksamhet",
+    "grupp": "490"
+   },
+   {
+    "id": "590",
+    "namn": "Vård och omsorg",
+    "grupp": "590"
+   },
+   {
+    "id": "690",
+    "namn": "Särskilt riktade insatser",
+    "grupp": "690"
+   },
+   {
+    "id": "440",
+    "namn": "Grundskola",
+    "grupp": "490"
+   },
+   {
+    "id": "407",
+    "namn": "Förskola",
+    "grupp": "490"
+   },
+   {
+    "id": "450",
+    "namn": "Gymnasieskola",
+    "grupp": "490"
+   },
+   {
+    "id": "425",
+    "namn": "Fritidshem",
+    "grupp": "490"
+   },
+   {
+    "id": "490o",
+    "namn": "Övrigt inom pedagogisk verksamhet",
+    "grupp": "490"
+   },
+   {
+    "id": "510",
+    "namn": "Vård och omsorg om äldre",
+    "grupp": "590"
+   },
+   {
+    "id": "513",
+    "namn": "Insatser enligt LSS/SFB",
+    "grupp": "590"
+   },
+   {
+    "id": "569",
+    "namn": "Barn och ungdomsvård",
+    "grupp": "590"
+   },
+   {
+    "id": "575",
+    "namn": "Ekonomiskt bistånd",
+    "grupp": "590"
+   },
+   {
+    "id": "590o",
+    "namn": "Övrigt inom vård och omsorg",
+    "grupp": "590"
+   }
+  ],
+  "floden": [
+   {
+    "fran": "skatt",
+    "till": "tot",
+    "varde": 736446
+   },
+   {
+    "fran": "intakt",
+    "till": "tot",
+    "varde": 191969
+   },
+   {
+    "fran": "tot",
+    "till": "190",
+    "varde": 8866
+   },
+   {
+    "fran": "tot",
+    "till": "290",
+    "varde": 79176
+   },
+   {
+    "fran": "tot",
+    "till": "390",
+    "varde": 45814
+   },
+   {
+    "fran": "tot",
+    "till": "490",
+    "varde": 419527
+   },
+   {
+    "fran": "tot",
+    "till": "590",
+    "varde": 361556
+   },
+   {
+    "fran": "tot",
+    "till": "690",
+    "varde": 13476
+   },
+   {
+    "fran": "490",
+    "till": "440",
+    "varde": 178257
+   },
+   {
+    "fran": "490",
+    "till": "407",
+    "varde": 102183
+   },
+   {
+    "fran": "490",
+    "till": "450",
+    "varde": 68464
+   },
+   {
+    "fran": "490",
+    "till": "425",
+    "varde": 26723
+   },
+   {
+    "fran": "490",
+    "till": "490o",
+    "varde": 43900
+   },
+   {
+    "fran": "590",
+    "till": "510",
+    "varde": 183467
+   },
+   {
+    "fran": "590",
+    "till": "513",
+    "varde": 85690
+   },
+   {
+    "fran": "590",
+    "till": "569",
+    "varde": 35392
+   },
+   {
+    "fran": "590",
+    "till": "575",
+    "varde": 16277
+   },
+   {
+    "fran": "590",
+    "till": "590o",
+    "varde": 40730
+   }
+  ]
+ },
+ "datakalla": {
+  "tabell": "TAB4199",
+  "namn": "Kostnader och intäkter för kommuner efter region och verksamhetsområde. År 2011–2025",
+  "url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB4199/data",
+  "region": "00 Riket",
+  "ar": "2025",
+  "uppdaterad": "2026-08-28T06:00:00Z",
+  "hamtad": "2026-12-08",
+  "licens": "SCB öppna data (CC0)",
+  "bearbetning": "Tkr omräknat till mnkr (avrundat) i data; visas i mdkr. Övrigt = gruppens summa minus de visade delarna."
+ }
+}

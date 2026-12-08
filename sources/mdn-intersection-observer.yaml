@@ -1,0 +1,18 @@
+id: mdn-intersection-observer
+title: Intersection Observer API
+author_org: MDN Web Docs (Mozilla)
+url: https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API
+type: verktyg
+normative_status: etablerad-praxis
+published: null
+version: Kontrollerad 2026-12-08
+license_or_reuse: Prosa CC BY-SA 2.5; kodexempel CC0.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- webbpresentation
+supports_claims:
+- IntersectionObserver rapporterar asynkront när ett element korsar visningsytan, utan att lyssna på varje scrollhändelse
+- rootMargin krymper eller växer visningsytan och threshold anger vid vilka synlighetsandelar anropet sker – grunden för scrollstyrda tillstånd
+limitations: Referensdokumentation; scrollytelling som berättarform har ingen normerande källa här.
+verification_status: verified

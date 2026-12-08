@@ -1,0 +1,19 @@
+id: microsoft-copilot-excel-skills
+title: Use skills with Copilot in Excel to complete repeatable tasks
+author_org: Microsoft
+url: https://support.microsoft.com/excel/copilot/copilot-in-excel-skills
+type: verktyg
+normative_status: etablerad-praxis
+published: null
+version: Kontrollerad 2026-12-08 (sidan saknar datum)
+license_or_reuse: Microsofts dokumentation – hänvisa, återge inte.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- excel-rapport
+supports_claims:
+- En skill anropas i Copilot i Excel genom att skriva @ följt av skillens namn
+- Egna skills sparas i en särskild mapp i användarens OneDrive som Copilot skapar
+- En skill kan utöver SKILL.md innehålla mapparna scripts, references och assets; mappnamnet måste vara lika med name i SKILL.md
+limitations: Skill-builder rullas ut och finns inte hos alla kunder. Utvecklarskills med Office.js-skript är förhandsversion (docs/research/office-copilot.md).
+verification_status: verified

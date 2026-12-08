@@ -1,0 +1,17 @@
+id: python-pptx
+title: python-pptx
+author_org: Steve Canny m.fl. (öppen källkod, MIT-licens)
+url: https://python-pptx.readthedocs.io/en/latest/
+type: verktyg
+normative_status: etablerad-praxis
+published: null
+version: 1.0.0 (skripten testade med 1.0.2)
+license_or_reuse: MIT.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- grafisk-profil
+supports_claims:
+- python-pptx skapar och ändrar PowerPoint-presentationer (.pptx) och har uppräkningen MSO_THEME_COLOR för temafärger
+limitations: Dokumentationen beskriver inte hur temat (färgschema och teckensnitt) ändras; det görs genom att skriva temadelens XML direkt.
+verification_status: verified

@@ -1,0 +1,312 @@
+kod,namn,niva,lanskod,lan,kolada_id,kolada_namn,la_kod,kommungrupp_skr,degurba,x,y
+01,Stockholms län,lan,01,Stockholms län,0001,Region Stockholm,,,,669800,6601100
+03,Uppsala län,lan,03,Uppsala län,0003,Region Uppsala,,,,642700,6659300
+04,Södermanlands län,lan,04,Södermanlands län,0004,Region Sörmland,,,,584400,6550400
+05,Östergötlands län,lan,05,Östergötlands län,0005,Region Östergötland,,,,543600,6469100
+06,Jönköpings län,lan,06,Jönköpings län,0006,Region Jönköpings län,,,,477400,6374800
+07,Kronobergs län,lan,07,Kronobergs län,0007,Region Kronoberg,,,,463500,6295400
+08,Kalmar län,lan,08,Kalmar län,0008,Region Kalmar,,,,560200,6342600
+09,Gotlands län,lan,09,Gotlands län,0009,Region Gotland,,,,708200,6374200
+10,Blekinge län,lan,10,Blekinge län,0010,Region Blekinge,,,,514100,6234800
+12,Skåne län,lan,12,Skåne län,0012,Region Skåne,,,,410700,6199500
+13,Hallands län,lan,13,Hallands län,0013,Region Halland,,,,380100,6315300
+14,Västra Götalands län,lan,14,Västra Götalands län,0014,Västra Götalandsregionen,,,,387300,6454900
+17,Värmlands län,lan,17,Värmlands län,0017,Region Värmland,,,,411000,6652600
+18,Örebro län,lan,18,Örebro län,0018,Region Örebro län,,,,499800,6586000
+19,Västmanlands län,lan,19,Västmanlands län,0019,Region Västmanland,,,,563700,6625600
+20,Dalarnas län,lan,20,Dalarnas län,0020,Region Dalarna,,,,457600,6770600
+21,Gävleborgs län,lan,21,Gävleborgs län,0021,Region Gävleborg,,,,574700,6794500
+22,Västernorrlands län,lan,22,Västernorrlands län,0022,Region Västernorrland,,,,633000,6996900
+23,Jämtlands län,lan,23,Jämtlands län,0023,Region Jämtland Härjedalen,,,,455500,7025200
+24,Västerbottens län,lan,24,Västerbottens län,0024,Region Västerbotten,,,,638400,7201200
+25,Norrbottens län,lan,25,Norrbottens län,0025,Region Norrbotten,,,,724400,7452400
+0114,Upplands Väsby,kommun,01,Stockholms län,0114,Upplands Väsby,LA2401,A2,2,665500,6601700
+0115,Vallentuna,kommun,01,Stockholms län,0115,Vallentuna,LA2401,A2,2,681900,6610600
+0117,Österåker,kommun,01,Stockholms län,0117,Österåker,LA2401,A2,2,690100,6601300
+0120,Värmdö,kommun,01,Stockholms län,0120,Värmdö,LA2401,A2,3,694100,6577400
+0123,Järfälla,kommun,01,Stockholms län,0123,Järfälla,LA2401,A2,1,660600,6592300
+0125,Ekerö,kommun,01,Stockholms län,0125,Ekerö,LA2401,A2,2,653600,6585400
+0126,Huddinge,kommun,01,Stockholms län,0126,Huddinge,LA2401,A2,1,673900,6567600
+0127,Botkyrka,kommun,01,Stockholms län,0127,Botkyrka,LA2401,A2,2,663100,6561600
+0128,Salem,kommun,01,Stockholms län,0128,Salem,LA2401,A2,2,654300,6568900
+0136,Haninge,kommun,01,Stockholms län,0136,Haninge,LA2401,A2,2,678000,6558600
+0138,Tyresö,kommun,01,Stockholms län,0138,Tyresö,LA2401,A2,1,689700,6568600
+0139,Upplands-Bro,kommun,01,Stockholms län,0139,Upplands-Bro,LA2401,A2,2,652400,6603300
+0140,Nykvarn,kommun,01,Stockholms län,0140,Nykvarn,LA2401,B4,2,637100,6564300
+0160,Täby,kommun,01,Stockholms län,0160,Täby,LA2401,A2,1,674000,6596200
+0162,Danderyd,kommun,01,Stockholms län,0162,Danderyd,LA2401,A2,1,673100,6590000
+0163,Sollentuna,kommun,01,Stockholms län,0163,Sollentuna,LA2401,A2,1,667000,6593600
+0180,Stockholm,kommun,01,Stockholms län,0180,Stockholm,LA2401,A1,1,672500,6578300
+0181,Södertälje,kommun,01,Stockholms län,0181,Södertälje,LA2401,B3,1,642500,6555900
+0182,Nacka,kommun,01,Stockholms län,0182,Nacka,LA2401,A2,2,682600,6577000
+0183,Sundbyberg,kommun,01,Stockholms län,0183,Sundbyberg,LA2401,A2,1,668200,6585400
+0184,Solna,kommun,01,Stockholms län,0184,Solna,LA2401,A2,1,671400,6585500
+0186,Lidingö,kommun,01,Stockholms län,0186,Lidingö,LA2401,A2,1,680300,6585300
+0187,Vaxholm,kommun,01,Stockholms län,0187,Vaxholm,LA2401,A2,2,682800,6590000
+0188,Norrtälje,kommun,01,Stockholms län,0188,Norrtälje,LA2401,C6,3,708600,6642900
+0191,Sigtuna,kommun,01,Stockholms län,0191,Sigtuna,LA2401,A2,2,660300,6616400
+0192,Nynäshamn,kommun,01,Stockholms län,0192,Nynäshamn,LA2401,A2,2,664400,6538200
+0305,Håbo,kommun,03,Uppsala län,0305,Håbo,LA2401,A2,2,639700,6613300
+0319,Älvkarleby,kommun,03,Uppsala län,0319,Älvkarleby,LA2440,B4,2,633300,6717600
+0330,Knivsta,kommun,03,Uppsala län,0330,Knivsta,LA2401,B4,2,660300,6626900
+0331,Heby,kommun,03,Uppsala län,0331,Heby,LA2401,B4,3,611300,6662700
+0360,Tierp,kommun,03,Uppsala län,0360,Tierp,LA2401,B4,3,642200,6696500
+0380,Uppsala,kommun,03,Uppsala län,0380,Uppsala,LA2401,B3,1,653700,6650100
+0381,Enköping,kommun,03,Uppsala län,0381,Enköping,LA2401,B4,2,621400,6619500
+0382,Östhammar,kommun,03,Uppsala län,0382,Östhammar,LA2401,B5,3,675500,6685200
+0428,Vingåker,kommun,04,Södermanlands län,0428,Vingåker,LA2403,C7,3,549500,6550400
+0461,Gnesta,kommun,04,Södermanlands län,0461,Gnesta,LA2401,B4,2,621000,6551900
+0480,Nyköping,kommun,04,Södermanlands län,0480,Nyköping,LA2402,C6,2,613100,6525500
+0481,Oxelösund,kommun,04,Södermanlands län,0481,Oxelösund,LA2402,C7,2,618800,6507600
+0482,Flen,kommun,04,Södermanlands län,0482,Flen,LA2403,C7,3,599400,6549800
+0483,Katrineholm,kommun,04,Södermanlands län,0483,Katrineholm,LA2403,C6,2,572900,6540300
+0484,Eskilstuna,kommun,04,Södermanlands län,0484,Eskilstuna,LA2403,B3,2,577200,6576300
+0486,Strängnäs,kommun,04,Södermanlands län,0486,Strängnäs,LA2401,B4,3,617300,6580200
+0488,Trosa,kommun,04,Södermanlands län,0488,Trosa,LA2401,B4,3,643700,6531000
+0509,Ödeshög,kommun,05,Östergötlands län,0509,Ödeshög,LA2404,C7,3,484300,6454700
+0512,Ydre,kommun,05,Östergötlands län,0512,Ydre,LA2405,C7,3,517100,6413100
+0513,Kinda,kommun,05,Östergötlands län,0513,Kinda,LA2404,B4,3,540800,6429600
+0560,Boxholm,kommun,05,Östergötlands län,0560,Boxholm,LA2404,C7,3,505800,6443700
+0561,Åtvidaberg,kommun,05,Östergötlands län,0561,Åtvidaberg,LA2404,B4,2,565800,6453700
+0562,Finspång,kommun,05,Östergötlands län,0562,Finspång,LA2404,B5,2,542900,6520300
+0563,Valdemarsvik,kommun,05,Östergötlands län,0563,Valdemarsvik,LA2404,B4,3,595200,6450700
+0580,Linköping,kommun,05,Östergötlands län,0580,Linköping,LA2404,B3,1,539000,6469600
+0581,Norrköping,kommun,05,Östergötlands län,0581,Norrköping,LA2404,B3,1,562800,6500100
+0582,Söderköping,kommun,05,Östergötlands län,0582,Söderköping,LA2404,B4,3,579300,6474200
+0583,Motala,kommun,05,Östergötlands län,0583,Motala,LA2404,B5,2,508400,6500000
+0584,Vadstena,kommun,05,Östergötlands län,0584,Vadstena,LA2404,C7,2,492200,6475800
+0586,Mjölby,kommun,05,Östergötlands län,0586,Mjölby,LA2404,B4,3,505200,6462600
+0604,Aneby,kommun,06,Jönköpings län,0604,Aneby,LA2405,B4,3,485500,6415800
+0617,Gnosjö,kommun,06,Jönköpings län,0617,Gnosjö,LA2406,C7,3,426700,6359100
+0642,Mullsjö,kommun,06,Jönköpings län,0642,Mullsjö,LA2405,B4,2,429400,6424100
+0643,Habo,kommun,06,Jönköpings län,0643,Habo,LA2405,B4,2,442500,6427200
+0662,Gislaved,kommun,06,Jönköpings län,0662,Gislaved,LA2406,C8,3,409200,6350700
+0665,Vaggeryd,kommun,06,Jönköpings län,0665,Vaggeryd,LA2405,B4,3,449700,6371400
+0680,Jönköping,kommun,06,Jönköpings län,0680,Jönköping,LA2405,B3,2,466900,6409400
+0682,Nässjö,kommun,06,Jönköpings län,0682,Nässjö,LA2405,B5,2,475200,6385800
+0683,Värnamo,kommun,06,Jönköpings län,0683,Värnamo,LA2406,C6,2,441600,6331900
+0684,Sävsjö,kommun,06,Jönköpings län,0684,Sävsjö,LA2405,C7,3,476700,6351800
+0685,Vetlanda,kommun,06,Jönköpings län,0685,Vetlanda,LA2405,C8,3,509500,6356600
+0686,Eksjö,kommun,06,Jönköpings län,0686,Eksjö,LA2405,C7,2,512200,6387800
+0687,Tranås,kommun,06,Jönköpings län,0687,Tranås,LA2405,C8,2,489000,6434600
+0760,Uppvidinge,kommun,07,Kronobergs län,0760,Uppvidinge,LA2407,B5,3,529500,6321500
+0761,Lessebo,kommun,07,Kronobergs län,0761,Lessebo,LA2407,B4,3,515000,6289000
+0763,Tingsryd,kommun,07,Kronobergs län,0763,Tingsryd,LA2407,B5,3,497800,6264600
+0764,Alvesta,kommun,07,Kronobergs län,0764,Alvesta,LA2407,B4,3,466300,6302300
+0765,Älmhult,kommun,07,Kronobergs län,0765,Älmhult,LA2407,C7,2,445600,6272700
+0767,Markaryd,kommun,07,Kronobergs län,0767,Markaryd,LA2408,C7,3,415800,6267400
+0780,Växjö,kommun,07,Kronobergs län,0780,Växjö,LA2407,B3,1,493800,6307200
+0781,Ljungby,kommun,07,Kronobergs län,0781,Ljungby,LA2408,C6,2,426900,6298900
+0821,Högsby,kommun,08,Kalmar län,0821,Högsby,LA2410,C7,3,553500,6331600
+0834,Torsås,kommun,08,Kalmar län,0834,Torsås,LA2409,B4,3,554400,6254300
+0840,Mörbylånga,kommun,08,Kalmar län,0840,Mörbylånga,LA2409,B4,3,592200,6262300
+0860,Hultsfred,kommun,08,Kalmar län,0860,Hultsfred,LA2412,C7,3,545300,6362800
+0861,Mönsterås,kommun,08,Kalmar län,0861,Mönsterås,LA2410,C7,3,583200,6327200
+0862,Emmaboda,kommun,08,Kalmar län,0862,Emmaboda,LA2409,C7,3,533100,6277000
+0880,Kalmar,kommun,08,Kalmar län,0880,Kalmar,LA2409,B3,2,574400,6285200
+0881,Nybro,kommun,08,Kalmar län,0881,Nybro,LA2409,B5,2,550400,6300600
+0882,Oskarshamn,kommun,08,Kalmar län,0882,Oskarshamn,LA2410,C6,2,578500,6356200
+0883,Västervik,kommun,08,Kalmar län,0883,Västervik,LA2411,C6,2,578500,6412000
+0884,Vimmerby,kommun,08,Kalmar län,0884,Vimmerby,LA2412,C8,3,546200,6393500
+0885,Borgholm,kommun,08,Kalmar län,0885,Borgholm,LA2409,C9,3,613300,6321600
+0980,Gotland,kommun,09,Gotlands län,0980,Gotland,LA2413,C6,3,708200,6374200
+1060,Olofström,kommun,10,Blekinge län,1060,Olofström,LA2415,C7,2,472900,6242400
+1080,Karlskrona,kommun,10,Blekinge län,1080,Karlskrona,LA2414,C6,2,543800,6239200
+1081,Ronneby,kommun,10,Blekinge län,1081,Ronneby,LA2414,C7,3,512400,6239900
+1082,Karlshamn,kommun,10,Blekinge län,1082,Karlshamn,LA2415,C6,2,492600,6238700
+1083,Sölvesborg,kommun,10,Blekinge län,1083,Sölvesborg,LA2417,B4,3,477900,6217400
+1214,Svalöv,kommun,12,Skåne län,1214,Svalöv,LA2416,B4,3,384100,6204500
+1230,Staffanstorp,kommun,12,Skåne län,1230,Staffanstorp,LA2416,A2,2,387900,6169500
+1231,Burlöv,kommun,12,Skåne län,1231,Burlöv,LA2416,A2,2,379700,6167200
+1233,Vellinge,kommun,12,Skåne län,1233,Vellinge,LA2416,A2,2,373900,6147700
+1256,Östra Göinge,kommun,12,Skåne län,1256,Östra Göinge,LA2417,B4,3,446600,6239700
+1257,Örkelljunga,kommun,12,Skåne län,1257,Örkelljunga,LA2416,B4,3,397700,6243000
+1260,Bjuv,kommun,12,Skåne län,1260,Bjuv,LA2416,B4,3,373900,6213600
+1261,Kävlinge,kommun,12,Skåne län,1261,Kävlinge,LA2416,A2,2,378100,6184200
+1262,Lomma,kommun,12,Skåne län,1262,Lomma,LA2416,A2,2,379600,6174200
+1263,Svedala,kommun,12,Skåne län,1263,Svedala,LA2416,A2,2,389800,6157600
+1264,Skurup,kommun,12,Skåne län,1264,Skurup,LA2416,A2,2,408700,6149400
+1265,Sjöbo,kommun,12,Skåne län,1265,Sjöbo,LA2416,B4,3,423800,6168900
+1266,Hörby,kommun,12,Skåne län,1266,Hörby,LA2416,B4,3,420300,6190200
+1267,Höör,kommun,12,Skåne län,1267,Höör,LA2416,C7,2,406900,6200000
+1270,Tomelilla,kommun,12,Skåne län,1270,Tomelilla,LA2416,C7,3,439900,6165700
+1272,Bromölla,kommun,12,Skåne län,1272,Bromölla,LA2417,B4,2,469300,6220700
+1273,Osby,kommun,12,Skåne län,1273,Osby,LA2407,C7,2,434500,6253200
+1275,Perstorp,kommun,12,Skåne län,1275,Perstorp,LA2417,B4,2,398300,6229400
+1276,Klippan,kommun,12,Skåne län,1276,Klippan,LA2416,B4,3,391400,6220500
+1277,Åstorp,kommun,12,Skåne län,1277,Åstorp,LA2416,B4,2,373800,6222800
+1278,Båstad,kommun,12,Skåne län,1278,Båstad,LA2416,C9,3,364300,6253300
+1280,Malmö,kommun,12,Skåne län,1280,Malmö,LA2416,A1,1,375600,6160300
+1281,Lund,kommun,12,Skåne län,1281,Lund,LA2416,B3,1,403000,6169200
+1282,Landskrona,kommun,12,Skåne län,1282,Landskrona,LA2416,B4,2,369100,6195600
+1283,Helsingborg,kommun,12,Skåne län,1283,Helsingborg,LA2416,B3,1,362900,6216100
+1284,Höganäs,kommun,12,Skåne län,1284,Höganäs,LA2416,B4,2,354200,6233300
+1285,Eslöv,kommun,12,Skåne län,1285,Eslöv,LA2416,B4,2,392700,6190800
+1286,Ystad,kommun,12,Skåne län,1286,Ystad,LA2416,C6,2,424600,6149200
+1287,Trelleborg,kommun,12,Skåne län,1287,Trelleborg,LA2416,A2,2,389800,6144300
+1290,Kristianstad,kommun,12,Skåne län,1290,Kristianstad,LA2417,B3,2,448700,6209900
+1291,Simrishamn,kommun,12,Skåne län,1291,Simrishamn,LA2416,C9,3,452400,6157800
+1292,Ängelholm,kommun,12,Skåne län,1292,Ängelholm,LA2416,B4,2,374800,6235700
+1293,Hässleholm,kommun,12,Skåne län,1293,Hässleholm,LA2417,B5,3,420400,6227500
+1315,Hylte,kommun,13,Hallands län,1315,Hylte,LA2418,B5,3,395600,6315200
+1380,Halmstad,kommun,13,Hallands län,1380,Halmstad,LA2418,B3,2,376800,6291500
+1381,Laholm,kommun,13,Hallands län,1381,Laholm,LA2418,B4,3,390000,6264100
+1382,Falkenberg,kommun,13,Hallands län,1382,Falkenberg,LA2420,C6,2,364300,6323300
+1383,Varberg,kommun,13,Hallands län,1383,Varberg,LA2420,C6,2,344100,6339600
+1384,Kungsbacka,kommun,13,Hallands län,1384,Kungsbacka,LA2420,A2,2,334200,6371400
+1401,Härryda,kommun,14,Västra Götalands län,1401,Härryda,LA2420,A2,2,338900,6395100
+1402,Partille,kommun,14,Västra Götalands län,1402,Partille,LA2420,A2,1,329600,6401700
+1407,Öckerö,kommun,14,Västra Götalands län,1407,Öckerö,LA2420,A2,2,302100,6402000
+1415,Stenungsund,kommun,14,Västra Götalands län,1415,Stenungsund,LA2420,A2,2,319800,6440100
+1419,Tjörn,kommun,14,Västra Götalands län,1419,Tjörn,LA2420,C7,3,304300,6434900
+1421,Orust,kommun,14,Västra Götalands län,1421,Orust,LA2420,C7,3,302100,6452700
+1427,Sotenäs,kommun,14,Västra Götalands län,1427,Sotenäs,LA2420,C9,2,288800,6481500
+1430,Munkedal,kommun,14,Västra Götalands län,1430,Munkedal,LA2420,C7,3,306100,6501400
+1435,Tanum,kommun,14,Västra Götalands län,1435,Tanum,LA2421,C9,3,294900,6511700
+1438,Dals-Ed,kommun,14,Västra Götalands län,1438,Dals-Ed,LA2419,C7,3,320600,6543700
+1439,Färgelanda,kommun,14,Västra Götalands län,1439,Färgelanda,LA2420,C7,3,326000,6502400
+1440,Ale,kommun,14,Västra Götalands län,1440,Ale,LA2420,A2,2,335800,6428000
+1441,Lerum,kommun,14,Västra Götalands län,1441,Lerum,LA2420,A2,2,340000,6415400
+1442,Vårgårda,kommun,14,Västra Götalands län,1442,Vårgårda,LA2420,C7,3,368200,6429900
+1443,Bollebygd,kommun,14,Västra Götalands län,1443,Bollebygd,LA2420,A2,3,355600,6401700
+1444,Grästorp,kommun,14,Västra Götalands län,1444,Grästorp,LA2420,B4,3,361800,6465900
+1445,Essunga,kommun,14,Västra Götalands län,1445,Essunga,LA2422,C7,3,369200,6451900
+1446,Karlsborg,kommun,14,Västra Götalands län,1446,Karlsborg,LA2423,C7,3,467200,6496200
+1447,Gullspång,kommun,14,Västra Götalands län,1447,Gullspång,LA2423,C7,3,451300,6532300
+1452,Tranemo,kommun,14,Västra Götalands län,1452,Tranemo,LA2420,B5,3,406000,6373300
+1460,Bengtsfors,kommun,14,Västra Götalands län,1460,Bengtsfors,LA2419,C8,3,341900,6544800
+1461,Mellerud,kommun,14,Västra Götalands län,1461,Mellerud,LA2420,C7,3,346500,6509200
+1462,Lilla Edet,kommun,14,Västra Götalands län,1462,Lilla Edet,LA2420,A2,3,328900,6449200
+1463,Mark,kommun,14,Västra Götalands län,1463,Mark,LA2420,B4,3,357000,6370900
+1465,Svenljunga,kommun,14,Västra Götalands län,1465,Svenljunga,LA2420,B4,3,383500,6365700
+1466,Herrljunga,kommun,14,Västra Götalands län,1466,Herrljunga,LA2420,B4,3,389800,6432300
+1470,Vara,kommun,14,Västra Götalands län,1470,Vara,LA2422,C7,3,388600,6457300
+1471,Götene,kommun,14,Västra Götalands län,1471,Götene,LA2422,C7,3,413100,6493400
+1472,Tibro,kommun,14,Västra Götalands län,1472,Tibro,LA2423,C7,2,453800,6479600
+1473,Töreboda,kommun,14,Västra Götalands län,1473,Töreboda,LA2423,C7,3,448400,6501700
+1480,Göteborg,kommun,14,Västra Götalands län,1480,Göteborg,LA2420,A1,1,318800,6400600
+1481,Mölndal,kommun,14,Västra Götalands län,1481,Mölndal,LA2420,A2,1,328600,6388900
+1482,Kungälv,kommun,14,Västra Götalands län,1482,Kungälv,LA2420,A2,2,317900,6423700
+1484,Lysekil,kommun,14,Västra Götalands län,1484,Lysekil,LA2420,C8,2,296500,6475500
+1485,Uddevalla,kommun,14,Västra Götalands län,1485,Uddevalla,LA2420,B5,2,323500,6466100
+1486,Strömstad,kommun,14,Västra Götalands län,1486,Strömstad,LA2421,C9,2,287000,6545200
+1487,Vänersborg,kommun,14,Västra Götalands län,1487,Vänersborg,LA2420,B4,2,337700,6480300
+1488,Trollhättan,kommun,14,Västra Götalands län,1488,Trollhättan,LA2420,B3,2,344400,6454700
+1489,Alingsås,kommun,14,Västra Götalands län,1489,Alingsås,LA2420,A2,2,353600,6429200
+1490,Borås,kommun,14,Västra Götalands län,1490,Borås,LA2420,B3,1,378900,6401500
+1491,Ulricehamn,kommun,14,Västra Götalands län,1491,Ulricehamn,LA2420,B5,3,408000,6408100
+1492,Åmål,kommun,14,Västra Götalands län,1492,Åmål,LA2429,C7,2,360500,6545400
+1493,Mariestad,kommun,14,Västra Götalands län,1493,Mariestad,LA2423,C6,2,433900,6508900
+1494,Lidköping,kommun,14,Västra Götalands län,1494,Lidköping,LA2422,C6,2,385100,6487100
+1495,Skara,kommun,14,Västra Götalands län,1495,Skara,LA2423,C7,2,409300,6471400
+1496,Skövde,kommun,14,Västra Götalands län,1496,Skövde,LA2423,C6,2,436200,6477800
+1497,Hjo,kommun,14,Västra Götalands län,1497,Hjo,LA2423,C7,2,449900,6459400
+1498,Tidaholm,kommun,14,Västra Götalands län,1498,Tidaholm,LA2423,C7,2,436500,6443900
+1499,Falköping,kommun,14,Västra Götalands län,1499,Falköping,LA2423,C6,2,411800,6449200
+1715,Kil,kommun,17,Värmlands län,1715,Kil,LA2426,B4,2,397300,6606300
+1730,Eda,kommun,17,Värmlands län,1730,Eda,LA2428,C9,3,342000,6632800
+1737,Torsby,kommun,17,Värmlands län,1737,Torsby,LA2424,C8,3,388600,6716600
+1760,Storfors,kommun,17,Värmlands län,1760,Storfors,LA2431,C7,3,458200,6592600
+1761,Hammarö,kommun,17,Värmlands län,1761,Hammarö,LA2426,B4,2,415800,6577100
+1762,Munkfors,kommun,17,Värmlands län,1762,Munkfors,LA2426,B5,3,415200,6633800
+1763,Forshaga,kommun,17,Värmlands län,1763,Forshaga,LA2426,B4,2,414300,6614200
+1764,Grums,kommun,17,Värmlands län,1764,Grums,LA2426,B4,2,388200,6583800
+1765,Årjäng,kommun,17,Värmlands län,1765,Årjäng,LA2425,C9,3,336300,6591600
+1766,Sunne,kommun,17,Värmlands län,1766,Sunne,LA2424,C8,3,391000,6640100
+1780,Karlstad,kommun,17,Värmlands län,1780,Karlstad,LA2426,B3,2,432100,6601900
+1781,Kristinehamn,kommun,17,Värmlands län,1781,Kristinehamn,LA2426,B5,2,453100,6570600
+1782,Filipstad,kommun,17,Värmlands län,1782,Filipstad,LA2426,C8,2,452800,6642000
+1783,Hagfors,kommun,17,Värmlands län,1783,Hagfors,LA2427,C8,3,423800,6664800
+1784,Arvika,kommun,17,Värmlands län,1784,Arvika,LA2428,C8,2,368200,6624000
+1785,Säffle,kommun,17,Värmlands län,1785,Säffle,LA2429,C8,2,383400,6560000
+1814,Lekeberg,kommun,18,Örebro län,1814,Lekeberg,LA2431,B4,3,489000,6559500
+1860,Laxå,kommun,18,Örebro län,1860,Laxå,LA2431,B5,3,471100,6532100
+1861,Hallsberg,kommun,18,Örebro län,1861,Hallsberg,LA2431,B4,3,516300,6540400
+1862,Degerfors,kommun,18,Örebro län,1862,Degerfors,LA2431,C7,2,467600,6556200
+1863,Hällefors,kommun,18,Örebro län,1863,Hällefors,LA2430,C8,3,481000,6623500
+1864,Ljusnarsberg,kommun,18,Örebro län,1864,Ljusnarsberg,LA2438,C7,3,498800,6647100
+1880,Örebro,kommun,18,Örebro län,1880,Örebro,LA2431,B3,1,515900,6567000
+1881,Kumla,kommun,18,Örebro län,1881,Kumla,LA2431,B4,2,506400,6553600
+1882,Askersund,kommun,18,Örebro län,1882,Askersund,LA2431,B5,3,495900,6524600
+1883,Karlskoga,kommun,18,Örebro län,1883,Karlskoga,LA2431,C6,2,474100,6582800
+1884,Nora,kommun,18,Örebro län,1884,Nora,LA2431,B4,2,495700,6601100
+1885,Lindesberg,kommun,18,Örebro län,1885,Lindesberg,LA2431,B5,3,513000,6616200
+1904,Skinnskatteberg,kommun,19,Västmanlands län,1904,Skinnskatteberg,LA2432,C7,3,540700,6629300
+1907,Surahammar,kommun,19,Västmanlands län,1907,Surahammar,LA2432,B4,2,563700,6627600
+1960,Kungsör,kommun,19,Västmanlands län,1960,Kungsör,LA2432,C7,3,560500,6588100
+1961,Hallstahammar,kommun,19,Västmanlands län,1961,Hallstahammar,LA2432,B4,2,568900,6606500
+1962,Norberg,kommun,19,Västmanlands län,1962,Norberg,LA2432,C7,3,552100,6658800
+1980,Västerås,kommun,19,Västmanlands län,1980,Västerås,LA2432,B3,1,589500,6612500
+1981,Sala,kommun,19,Västmanlands län,1981,Sala,LA2432,B4,2,580700,6650600
+1982,Fagersta,kommun,19,Västmanlands län,1982,Fagersta,LA2432,C7,2,549400,6648400
+1983,Köping,kommun,19,Västmanlands län,1983,Köping,LA2432,B5,2,548400,6608200
+1984,Arboga,kommun,19,Västmanlands län,1984,Arboga,LA2432,C7,2,545300,6584500
+2021,Vansbro,kommun,20,Dalarnas län,2021,Vansbro,LA2433,C8,3,458500,6708000
+2023,Malung-Sälen,kommun,20,Dalarnas län,2023,Malung-Sälen,LA2434,C9,3,418800,6745700
+2026,Gagnef,kommun,20,Dalarnas län,2026,Gagnef,LA2436,B4,3,492300,6703100
+2029,Leksand,kommun,20,Dalarnas län,2029,Leksand,LA2436,C9,3,492800,6732600
+2031,Rättvik,kommun,20,Dalarnas län,2031,Rättvik,LA2436,C9,3,518000,6786300
+2034,Orsa,kommun,20,Dalarnas län,2034,Orsa,LA2435,C9,3,484600,6799400
+2039,Älvdalen,kommun,20,Dalarnas län,2039,Älvdalen,LA2435,C9,3,390200,6837500
+2061,Smedjebacken,kommun,20,Dalarnas län,2061,Smedjebacken,LA2438,C7,3,524400,6660100
+2062,Mora,kommun,20,Dalarnas län,2062,Mora,LA2435,C9,3,468100,6781000
+2080,Falun,kommun,20,Dalarnas län,2080,Falun,LA2436,C6,2,546000,6735800
+2081,Borlänge,kommun,20,Dalarnas län,2081,Borlänge,LA2436,B3,2,522400,6703400
+2082,Säter,kommun,20,Dalarnas län,2082,Säter,LA2436,B4,3,540900,6697600
+2083,Hedemora,kommun,20,Dalarnas län,2083,Hedemora,LA2437,C7,3,564400,6695500
+2084,Avesta,kommun,20,Dalarnas län,2084,Avesta,LA2437,C6,2,576000,6677400
+2085,Ludvika,kommun,20,Dalarnas län,2085,Ludvika,LA2438,C6,2,483600,6675300
+2101,Ockelbo,kommun,21,Gävleborgs län,2101,Ockelbo,LA2440,B4,3,584400,6753100
+2104,Hofors,kommun,21,Gävleborgs län,2104,Hofors,LA2440,C7,2,579800,6707500
+2121,Ovanåker,kommun,21,Gävleborgs län,2121,Ovanåker,LA2442,C8,3,545600,6799900
+2132,Nordanstig,kommun,21,Gävleborgs län,2132,Nordanstig,LA2443,C7,3,609100,6880300
+2161,Ljusdal,kommun,21,Gävleborgs län,2161,Ljusdal,LA2439,C8,3,535600,6867300
+2180,Gävle,kommun,21,Gävleborgs län,2180,Gävle,LA2440,B3,2,613200,6728400
+2181,Sandviken,kommun,21,Gävleborgs län,2181,Sandviken,LA2440,B5,2,597300,6706700
+2182,Söderhamn,kommun,21,Gävleborgs län,2182,Söderhamn,LA2441,C8,2,605300,6795200
+2183,Bollnäs,kommun,21,Gävleborgs län,2183,Bollnäs,LA2442,C8,3,577400,6800100
+2184,Hudiksvall,kommun,21,Gävleborgs län,2184,Hudiksvall,LA2443,C6,3,597200,6857900
+2260,Ånge,kommun,22,Västernorrlands län,2260,Ånge,LA2444,C8,3,532400,6929400
+2262,Timrå,kommun,22,Västernorrlands län,2262,Timrå,LA2444,B4,2,617200,6949600
+2280,Härnösand,kommun,22,Västernorrlands län,2280,Härnösand,LA2444,C6,2,640900,6955700
+2281,Sundsvall,kommun,22,Västernorrlands län,2281,Sundsvall,LA2444,B3,2,596000,6937900
+2282,Kramfors,kommun,22,Västernorrlands län,2282,Kramfors,LA2445,C8,3,645800,6987400
+2283,Sollefteå,kommun,22,Västernorrlands län,2283,Sollefteå,LA2446,C8,3,587900,7036500
+2284,Örnsköldsvik,kommun,22,Västernorrlands län,2284,Örnsköldsvik,LA2447,C6,3,662100,7048600
+2303,Ragunda,kommun,23,Jämtlands län,2303,Ragunda,LA2450,C8,3,549400,7004400
+2305,Bräcke,kommun,23,Jämtlands län,2305,Bräcke,LA2450,B5,3,531700,6970900
+2309,Krokom,kommun,23,Jämtlands län,2309,Krokom,LA2450,B4,3,459700,7077800
+2313,Strömsund,kommun,23,Jämtlands län,2313,Strömsund,LA2448,C8,3,529300,7119800
+2321,Åre,kommun,23,Jämtlands län,2321,Åre,LA2450,C9,3,392300,7046000
+2326,Berg,kommun,23,Jämtlands län,2326,Berg,LA2450,B5,3,467900,6950200
+2361,Härjedalen,kommun,23,Jämtlands län,2361,Härjedalen,LA2449,C9,3,455900,6894500
+2380,Östersund,kommun,23,Jämtlands län,2380,Östersund,LA2450,B3,2,499600,7014200
+2401,Nordmaling,kommun,24,Västerbottens län,2401,Nordmaling,LA2455,B4,3,717800,7068500
+2403,Bjurholm,kommun,24,Västerbottens län,2403,Bjurholm,LA2455,B4,3,693700,7100200
+2404,Vindeln,kommun,24,Västerbottens län,2404,Vindeln,LA2455,B5,3,718900,7148900
+2409,Robertsfors,kommun,24,Västerbottens län,2409,Robertsfors,LA2455,B4,3,776800,7131200
+2417,Norsjö,kommun,24,Västerbottens län,2417,Norsjö,LA2457,C8,3,712400,7207600
+2418,Malå,kommun,24,Västerbottens län,2418,Malå,LA2456,C8,3,673500,7240400
+2421,Storuman,kommun,24,Västerbottens län,2421,Storuman,LA2451,C9,3,538800,7258100
+2422,Sorsele,kommun,24,Västerbottens län,2422,Sorsele,LA2459,C9,3,576300,7293000
+2425,Dorotea,kommun,24,Västerbottens län,2425,Dorotea,LA2452,C8,3,553700,7149700
+2460,Vännäs,kommun,24,Västerbottens län,2460,Vännäs,LA2455,B4,3,729800,7099800
+2462,Vilhelmina,kommun,24,Västerbottens län,2462,Vilhelmina,LA2453,C8,3,548000,7201200
+2463,Åsele,kommun,24,Västerbottens län,2463,Åsele,LA2454,C8,3,628700,7120200
+2480,Umeå,kommun,24,Västerbottens län,2480,Umeå,LA2455,B3,1,759100,7102500
+2481,Lycksele,kommun,24,Västerbottens län,2481,Lycksele,LA2456,C8,2,660200,7168200
+2482,Skellefteå,kommun,24,Västerbottens län,2482,Skellefteå,LA2457,C6,2,765700,7201400
+2505,Arvidsjaur,kommun,25,Norrbottens län,2505,Arvidsjaur,LA2458,C8,3,698900,7288800
+2506,Arjeplog,kommun,25,Norrbottens län,2506,Arjeplog,LA2459,C9,3,556600,7364800
+2510,Jokkmokk,kommun,25,Norrbottens län,2510,Jokkmokk,LA2463,C9,3,663100,7425400
+2513,Överkalix,kommun,25,Norrbottens län,2513,Överkalix,LA2460,C8,3,837400,7399100
+2514,Kalix,kommun,25,Norrbottens län,2514,Kalix,LA2464,C8,3,860000,7343400
+2518,Övertorneå,kommun,25,Norrbottens län,2518,Övertorneå,LA2461,C8,3,873100,7402800
+2521,Pajala,kommun,25,Norrbottens län,2521,Pajala,LA2462,C8,3,838600,7499300
+2523,Gällivare,kommun,25,Norrbottens län,2523,Gällivare,LA2463,C9,2,743200,7461300
+2560,Älvsbyn,kommun,25,Norrbottens län,2560,Älvsbyn,LA2464,B5,3,760200,7304600
+2580,Luleå,kommun,25,Norrbottens län,2580,Luleå,LA2464,B3,2,827800,7321500
+2581,Piteå,kommun,25,Norrbottens län,2581,Piteå,LA2464,C6,2,758700,7266300
+2582,Boden,kommun,25,Norrbottens län,2582,Boden,LA2464,B5,2,779900,7340400
+2583,Haparanda,kommun,25,Norrbottens län,2583,Haparanda,LA2465,C8,2,894000,7347800
+2584,Kiruna,kommun,25,Norrbottens län,2584,Kiruna,LA2466,C6,2,734300,7573200

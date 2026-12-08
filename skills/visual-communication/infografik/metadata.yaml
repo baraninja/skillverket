@@ -1,0 +1,87 @@
+id: infografik
+version: 0.1.0
+name:
+  sv: Infografik, visuella sammanfattningar och illustration
+  en: Infographics, visual summaries and illustration
+summary:
+  sv: Infografik för offentlig sektor – statistik i korthet, whiteboard till ren grafik, förklaringsmodeller, tidslinjer, jämförelser, sammanfattningar på en sida, affischer, piktogram och isometriska översikter – byggd från en JSON-specifikation i ett 12-kolumnsrutnät till SVG och redigerbar PowerPoint, med källa i bilden och varje tal spårbart till underlaget.
+  en: Infographics for the public sector – statistics at a glance, whiteboard to clean graphics, explanatory models, timelines, comparisons, one-page summaries, posters, pictograms and isometric overviews – built from a JSON specification on a 12-column grid to SVG and editable PowerPoint, with the source in the image and every number traceable to the input.
+category: visual-communication
+tags: [infografik, visuell sammanfattning, affisch, piktogram, ikoner, isometrisk, tidslinje, förklaringsmodell, nyckeltal, sammanfattning på en sida, whiteboard, sociala medier, PowerPoint, SVG, redaktionell design, illustration]
+audiences: [kommunikatorer, formgivare, analytiker, utredare, verksamhetsutvecklare, pedagoger, chefer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör en infografik på en A4 om befolkningen i vår kommun utifrån SCB-tabellen jag bifogar.
+  - Här är ett foto av whiteboarden från workshopen – kan du göra en ren infografik av de fyra stegen?
+  - Gör en bild till intranätet som förklarar hur en lag kommer till.
+  - Sammanfatta rapportens huvudresultat på en sida som vi kan dela med nämnden.
+  - Jag vill ha en affisch med "3 av 10" som budskap till vår kampanj.
+  - Kan Copilot i PowerPoint bygga en infografikbild med våra nyckeltal?
+inputs:
+  - Budskap, mottagare, kanal och format
+  - Underlag med tal och källa (tabell, rapport, foto av whiteboard, anteckningar)
+  - Eventuell grafisk profil och designuttryck
+outputs:
+  - Infografik som SVG och/eller redigerbar PPTX med alt-text per modul och datatabeller i anteckningarna
+  - Alt-text och datatabell som Markdown
+  - JSON-specifikation med källor och dokumenterade beräkningar
+  - Instruktioner och promptmall för Copilot i PowerPoint
+output_formats: [svg, pptx, md, text]
+environments:
+  cli:
+    mode: full
+    produces: [svg, pptx, md]
+    requires: [Python 3.10+, python-pptx för PPTX, headless webbläsare för förhandsgranskning]
+    fallback: SVG med enbart standardbiblioteket om python-pptx saknas.
+  m365-chat:
+    mode: skript
+    produces: [pptx, md]
+    requires: [Kodtolken (Code Interpreter) med python-pptx]
+    fallback: Disposition, modulinnehåll, alt-text och färdig specifikation som text (rad).
+    notes: SVG tillåts inte som paketfil men kan skrivas under sessionen; PPTX är huvudleveransen.
+  m365-agent:
+    mode: skript
+    produces: [pptx, md]
+    requires: [Kodtolken aktiverad i agenten]
+    fallback: Disposition, modulinnehåll, alt-text och färdig specifikation som text.
+  m365-cowork:
+    mode: skript
+    produces: [pptx, md]
+    requires: [Cowork med kodkörning]
+    fallback: Disposition, modulinnehåll, alt-text och färdig specifikation som text.
+  m365-powerpoint:
+    mode: instruktion
+    produces: [pptx]
+    requires: [Copilot i PowerPoint med skills]
+    fallback: Bygg PPTX med skriptet i Copilot Chat eller Cowork och öppna den i PowerPoint.
+    notes: Copilot vägleds steg för steg med former, ikoner, SmartArt och diagram; talen klistras in ordagrant och kontrolleras efteråt.
+  begransad:
+    mode: rad
+    produces: [text, md]
+    fallback: Disposition med läsordning, modulinnehåll med tal och källa, alt-text, färgval och färdig JSON-specifikation – ingen bild ritas.
+shared_files:
+  - scripts/aiv_design.py
+  - scripts/aiv_ritning.py
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: medel
+  notes: Infografik sprids lätt utan sitt sammanhang; felaktiga, påhittade eller vinklade tal kan vilseleda invånare och beslutsfattare. Skillen kräver att varje tal finns i underlaget, att källan står i bilden, ärliga former och att generativa bilder bara används som dekor. Mänsklig granskning av tal och budskap före publicering. Skripten läser bara lokala filer, gör inga nätverksanrop och raderar inget.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [wcag-2-2, digg-digital-tillganglighet, lag-2023-254-tillganglighet, myndigheternas-skrivregler, okabe-ito-2008-cud, uk-af-colours-in-charts, uk-analysis-function-guidance, digg-imy-riktlinjer-generativ-ai, python-pptx, scb-pxwebapi-2, regeringen-lagstiftningskedjan, riksdagen-beslutar-om-lagar]
+upstream: []
+related: [statistikvisualisering, visuella-diagram, presentationsdesign, dokumentdesign, grafisk-profil, kartvisualisering, dashboarddesign, tillganglighetsgranskning, klarsprak, lattlast, kommunikationsplanering, malgruppsanpassning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med byggskript (12-kolumnsrutnät, 13 modultyper, SVG och redigerbar PPTX), eget ikonbibliotek och demos med SCB-data.}

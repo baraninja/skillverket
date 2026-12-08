@@ -1,0 +1,18 @@
+id: harrower-brewer-2003
+title: 'ColorBrewer.org: An Online Tool for Selecting Colour Schemes for Maps'
+author_org: Harrower M, Brewer CA; The Cartographic Journal 2003;40(1):27–37
+url: https://doi.org/10.1179/000870403235002042
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2003'
+version: null
+license_or_reuse: Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord. Verktyget finns på https://colorbrewer2.org/.
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- kartvisualisering
+supports_claims:
+- Färgskalor för tematiska kartor väljs efter datatyp – sekventiella för värden med en riktning, divergerande för avvikelser från ett meningsfullt mittvärde och kvalitativa för kategorier
+- Antalet urskiljbara klasser i en koroplet är begränsat, och skalor bör väljas med hänsyn till nedsatt färgseende och återgivning i tryck och på skärm
+limitations: Bibliografiska uppgifter kontrollerade mot Crossref 2026-12-08; förlagets sida blockerar automatisk hämtning, så artikeltexten har inte lästs i denna session. Påståendena är allmänt vedertagen kartografisk praxis som artikeln och verktyget ColorBrewer representerar.
+verification_status: partially-verified

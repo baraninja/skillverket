@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antalet födda har minskat varje år sedan 2021</title>
+<style>
+:root { --bg:#FFFDF8; --text:#161616; --muted:#5E5A54; --accent:#A4161A; --panel:#F3EEE4; --grid:#E3E1DD; --on-accent:#FFFFFF; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: Georgia, 'Iowan Old Style', serif; line-height: 1.45; }
+main { max-width: 1048px; margin: 0 auto; padding: 24px; }
+.chart { position: relative; }
+.chart svg { width: 100%; height: auto; display: block; }
+.chart svg:focus { outline: none; }
+.chart svg:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.mark.is-focus { stroke: var(--text) !important; stroke-width: 2.5px !important; }
+.dim:not([opacity="0"]) { opacity: .08 !important; transition: opacity .2s; }
+.tip { position: absolute; pointer-events: none; background: var(--text); color: var(--bg); padding: 6px 9px; border-radius: 4px; font-size: 14px; max-width: 320px; box-shadow: 0 4px 14px rgba(0,0,0,.18); transform: translate(-50%, calc(-100% - 12px)); white-space: normal; z-index: 5; }
+.tip[hidden] { display: none; }
+.toggles, .player, .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+button { font: inherit; font-size: 14px; padding: 6px 12px; border-radius: 4px; border: 1px solid var(--muted); background: var(--bg); color: var(--text); cursor: pointer; min-height: 36px; }
+button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+button:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+input[type=range] { width: min(420px, 60vw); accent-color: var(--accent); }
+details { margin-top: 10px; border-top: 1px solid var(--grid); padding-top: 8px; }
+summary { cursor: pointer; font-weight: 600; padding: 6px 0; }
+table { border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; margin: 8px 0 16px; }
+th, td { border-bottom: 1px solid var(--grid); padding: 5px 10px; text-align: right; }
+th:first-child, thead th:first-child { text-align: left; }
+thead th { border-bottom: 2px solid var(--text); }
+.hint { color: var(--muted); font-size: 13px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+@media print { .toggles, .player, .actions, .hint { display: none; } details { display: block; } details > * { display: block; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<main>
+<div class="chart" id="chart"><svg viewBox="0 0 1000 600" width="1000" height="600" role="img" aria-labelledby="aivc-t aivc-d" font-family="Georgia, &#x27;Iowan Old Style&#x27;, serif" style="--aiv-heading:Georgia, &#x27;Iowan Old Style&#x27;, serif">
+<title id="aivc-t">Antalet födda har minskat varje år sedan 2021</title>
+<desc id="aivc-d">Linjediagram: Antalet födda har minskat varje år sedan 2021. Födda ökade från 90 441 (2000) till 97 483 (2025); högst 117 425 (2016). Döda minskade från 93 078 (2000) till 91 919 (2025); högst 97 870 (2020). Källa: SCB, Födda och döda per månad (TAB4392, TAB6654), egen bearbetning.</desc>
+<defs><pattern id="aiv-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#DAD8D4"/><line x1="0" y1="0" x2="0" y2="6" stroke="#B4B3B0" stroke-width="1.6"/></pattern></defs>
+<style>text { font-variant-numeric: tabular-nums; } .halo, text.mark { paint-order: stroke; stroke: #FFFDF8; stroke-width: 3px; stroke-linejoin: round; } </style>
+<rect width="100%" height="100%" fill="#FFFDF8"/>
+<text x="32" y="61" font-size="23" fill="#161616" text-anchor="start" font-weight="700" font-family="var(--aiv-heading, inherit)">Antalet födda har minskat varje år sedan 2021</text>
+<text x="32" y="88.58" font-size="14.5" fill="#5E5A54" text-anchor="start">Levande födda och döda per år i Sverige 2000–2025, antal.</text>
+<text x="32" y="576" font-size="11.5" fill="#5E5A54" text-anchor="start" font-weight="700">Källa: SCB, Födda och döda per månad (TAB4392, TAB6654), egen bearbetning.</text>
+<text x="32" y="559.9" font-size="11.5" fill="#5E5A54" text-anchor="start">Observera: den lodräta axeln börjar vid 80 000, inte vid noll.</text>
+<line x1="93.25" y1="503.8" x2="872.24" y2="503.8" stroke="#E3E1DD" stroke-width="1"/>
+<text x="85.25" y="507.8" font-size="12" fill="#5E5A54" text-anchor="end">80 000</text>
+<line x1="93.25" y1="408.99" x2="872.24" y2="408.99" stroke="#E3E1DD" stroke-width="1"/>
+<text x="85.25" y="412.99" font-size="12" fill="#5E5A54" text-anchor="end">90 000</text>
+<line x1="93.25" y1="314.19" x2="872.24" y2="314.19" stroke="#E3E1DD" stroke-width="1"/>
+<text x="85.25" y="318.19" font-size="12" fill="#5E5A54" text-anchor="end">100 000</text>
+<line x1="93.25" y1="219.38" x2="872.24" y2="219.38" stroke="#E3E1DD" stroke-width="1"/>
+<text x="85.25" y="223.38" font-size="12" fill="#5E5A54" text-anchor="end">110 000</text>
+<line x1="93.25" y1="124.57" x2="872.24" y2="124.57" stroke="#E3E1DD" stroke-width="1"/>
+<text x="85.25" y="128.57" font-size="12" fill="#5E5A54" text-anchor="end">120 000</text>
+<text x="93.25" y="523.8" font-size="12" fill="#5E5A54" text-anchor="middle">2000</text>
+<line x1="93.25" y1="503.8" x2="93.25" y2="508.8" stroke="#969592" stroke-width="1"/>
+<text x="155.57" y="523.8" font-size="12" fill="#5E5A54" text-anchor="middle">2002</text>
+<line x1="155.57" y1="503.8" x2="155.57" y2="508.8" stroke="#969592" stroke-width="1"/>
+<text x="217.89" y="523.8" font-size="12" fill="#5E5A54" text-anchor="middle">2004</text>
+<line x1="217.89" y1="503.8" x2="217.89" y2="508.8" stroke="#969592" stroke-width="1"/>
+<text x="280.21" y="523.8" font-size="12" fill="#5E5A54" text-anchor="middle">2006</text>
+<line x1="280.21" y1="503.8" x2="280.21" y2="508.8" stroke="#969592" stroke-width="1"/>
+<text x="342.53" y="523.8" font-size="12" fill="#5E5A54" text-anchor="middle">2008</text>
+<line x1="342.53" y1="503.8" x2="342.53" y2="508.8" stroke="#969592" stroke-width="1"/>
+<text x="404.85" y="523.8" font-size="12" fill="#5E5A54" text-anchor="middle">2010</text>
+<line x1="404.85" y1="503.8" x2="404.85" y2="508.8" stroke="#969592" stroke-width="1"/>
+<text x="467.17" y="523.8" font-size="12" fill="#5E5A54" text-anchor="middle">2012</text>
+<line x1="467.17" y1="503.8" x2="467.17" y2="508.8" stroke="#969592" stroke-width="1"/>
+<text x="529.49" y="523.8" font-size="12" fill="#5E5A54" text-anchor="middle">2014</text>
+<line x1="529.49" y1="503.8" x2="529.49" y2="508.8" stroke="#969592" stroke-width="1"/>
+<text x="591.8" y="523.8" font-size="12" fill="#5E5A54" text-anchor="middle">2016</text>
+<line x1="591.8" y1="503.8" x2="591.8" y2="508.8" stroke="#969592" stroke-width="1"/>
+<text x="654.12" y="523.8" font-size="12" fill="#5E5A54" text-anchor="middle">2018</text>
+<line x1="654.12" y1="503.8" x2="654.12" y2="508.8" stroke="#969592" stroke-width="1"/>
+<text x="716.44" y="523.8" font-size="12" fill="#5E5A54" text-anchor="middle">2020</text>
+<line x1="716.44" y1="503.8" x2="716.44" y2="508.8" stroke="#969592" stroke-width="1"/>
+<text x="778.76" y="523.8" font-size="12" fill="#5E5A54" text-anchor="middle">2022</text>
+<line x1="778.76" y1="503.8" x2="778.76" y2="508.8" stroke="#969592" stroke-width="1"/>
+<text x="841.08" y="523.8" font-size="12" fill="#5E5A54" text-anchor="middle">2024</text>
+<line x1="841.08" y1="503.8" x2="841.08" y2="508.8" stroke="#969592" stroke-width="1"/>
+<polyline points="93.25,404.81 124.41,395.1 155.57,353.86 186.73,322.18 217.89,305.39 249.05,301.43 280.21,258.13 311.37,243.83 342.53,226.01 373.69,202.31 404.85,165.9 436.01,202.6 467.17,189.26 498.33,185.32 529.49,172.86 560.64,173.21 591.8,148.99 622.96,168.03 654.12,164.09 685.28,176.5 716.44,190.21 747.6,178.97 778.76,269.31 809.92,313.7 841.08,328.87 872.24,338.05" fill="none" stroke="#0072B2" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" data-series="Födda"/>
+<circle cx="93.25" cy="404.81" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2000" data-tip="Födda, 2000: 90 441" class="mark"><title>Födda, 2000: 90 441</title></circle>
+<circle cx="124.41" cy="395.1" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2001" data-tip="Födda, 2001: 91 466" class="mark"><title>Födda, 2001: 91 466</title></circle>
+<circle cx="155.57" cy="353.86" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2002" data-tip="Födda, 2002: 95 815" class="mark"><title>Födda, 2002: 95 815</title></circle>
+<circle cx="186.73" cy="322.18" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2003" data-tip="Födda, 2003: 99 157" class="mark"><title>Födda, 2003: 99 157</title></circle>
+<circle cx="217.89" cy="305.39" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2004" data-tip="Födda, 2004: 100 928" class="mark"><title>Födda, 2004: 100 928</title></circle>
+<circle cx="249.05" cy="301.43" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2005" data-tip="Födda, 2005: 101 346" class="mark"><title>Födda, 2005: 101 346</title></circle>
+<circle cx="280.21" cy="258.13" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2006" data-tip="Födda, 2006: 105 913" class="mark"><title>Födda, 2006: 105 913</title></circle>
+<circle cx="311.37" cy="243.83" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2007" data-tip="Födda, 2007: 107 421" class="mark"><title>Födda, 2007: 107 421</title></circle>
+<circle cx="342.53" cy="226.01" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2008" data-tip="Födda, 2008: 109 301" class="mark"><title>Födda, 2008: 109 301</title></circle>
+<circle cx="373.69" cy="202.31" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2009" data-tip="Födda, 2009: 111 801" class="mark"><title>Födda, 2009: 111 801</title></circle>
+<circle cx="404.85" cy="165.9" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2010" data-tip="Födda, 2010: 115 641" class="mark"><title>Födda, 2010: 115 641</title></circle>
+<circle cx="436.01" cy="202.6" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2011" data-tip="Födda, 2011: 111 770" class="mark"><title>Födda, 2011: 111 770</title></circle>
+<circle cx="467.17" cy="189.26" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2012" data-tip="Födda, 2012: 113 177" class="mark"><title>Födda, 2012: 113 177</title></circle>
+<circle cx="498.33" cy="185.32" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2013" data-tip="Födda, 2013: 113 593" class="mark"><title>Födda, 2013: 113 593</title></circle>
+<circle cx="529.49" cy="172.86" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2014" data-tip="Födda, 2014: 114 907" class="mark"><title>Födda, 2014: 114 907</title></circle>
+<circle cx="560.64" cy="173.21" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2015" data-tip="Födda, 2015: 114 870" class="mark"><title>Födda, 2015: 114 870</title></circle>
+<circle cx="591.8" cy="148.99" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2016" data-tip="Födda, 2016: 117 425" class="mark"><title>Födda, 2016: 117 425</title></circle>
+<circle cx="622.96" cy="168.03" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2017" data-tip="Födda, 2017: 115 416" class="mark"><title>Födda, 2017: 115 416</title></circle>
+<circle cx="654.12" cy="164.09" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2018" data-tip="Födda, 2018: 115 832" class="mark"><title>Födda, 2018: 115 832</title></circle>
+<circle cx="685.28" cy="176.5" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2019" data-tip="Födda, 2019: 114 523" class="mark"><title>Födda, 2019: 114 523</title></circle>
+<circle cx="716.44" cy="190.21" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2020" data-tip="Födda, 2020: 113 077" class="mark"><title>Födda, 2020: 113 077</title></circle>
+<circle cx="747.6" cy="178.97" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2021" data-tip="Födda, 2021: 114 263" class="mark"><title>Födda, 2021: 114 263</title></circle>
+<circle cx="778.76" cy="269.31" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2022" data-tip="Födda, 2022: 104 734" class="mark"><title>Födda, 2022: 104 734</title></circle>
+<circle cx="809.92" cy="313.7" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2023" data-tip="Födda, 2023: 100 051" class="mark"><title>Födda, 2023: 100 051</title></circle>
+<circle cx="841.08" cy="328.87" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2024" data-tip="Födda, 2024: 98 451" class="mark"><title>Födda, 2024: 98 451</title></circle>
+<circle cx="872.24" cy="338.05" r="4" fill="#0072B2" opacity="0" data-series="Födda" data-key="Födda|2025" data-tip="Födda, 2025: 97 483" class="mark"><title>Födda, 2025: 97 483</title></circle>
+<polyline points="93.25,379.81 124.41,377.39 155.57,365.31 186.73,384.86 217.89,407.23 249.05,394.73 280.21,399.34 311.37,393.91 342.53,396.32 373.69,409.37 404.85,404.8 436.01,410.07 467.17,390.83 498.33,405.37 529.49,418.91 560.64,401.26 591.8,401.45 622.96,392.17 654.12,390.63 685.28,423.18 716.44,334.38 747.6,393.17 778.76,366.69 809.92,370.08 841.08,399.33 872.24,390.8" fill="none" stroke="#C48700" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" data-series="Döda"/>
+<circle cx="93.25" cy="379.81" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2000" data-tip="Döda, 2000: 93 078" class="mark"><title>Döda, 2000: 93 078</title></circle>
+<circle cx="124.41" cy="377.39" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2001" data-tip="Döda, 2001: 93 333" class="mark"><title>Döda, 2001: 93 333</title></circle>
+<circle cx="155.57" cy="365.31" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2002" data-tip="Döda, 2002: 94 608" class="mark"><title>Döda, 2002: 94 608</title></circle>
+<circle cx="186.73" cy="384.86" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2003" data-tip="Döda, 2003: 92 546" class="mark"><title>Döda, 2003: 92 546</title></circle>
+<circle cx="217.89" cy="407.23" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2004" data-tip="Döda, 2004: 90 186" class="mark"><title>Döda, 2004: 90 186</title></circle>
+<circle cx="249.05" cy="394.73" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2005" data-tip="Döda, 2005: 91 504" class="mark"><title>Döda, 2005: 91 504</title></circle>
+<circle cx="280.21" cy="399.34" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2006" data-tip="Döda, 2006: 91 018" class="mark"><title>Döda, 2006: 91 018</title></circle>
+<circle cx="311.37" cy="393.91" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2007" data-tip="Döda, 2007: 91 591" class="mark"><title>Döda, 2007: 91 591</title></circle>
+<circle cx="342.53" cy="396.32" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2008" data-tip="Döda, 2008: 91 337" class="mark"><title>Döda, 2008: 91 337</title></circle>
+<circle cx="373.69" cy="409.37" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2009" data-tip="Döda, 2009: 89 960" class="mark"><title>Döda, 2009: 89 960</title></circle>
+<circle cx="404.85" cy="404.8" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2010" data-tip="Döda, 2010: 90 442" class="mark"><title>Döda, 2010: 90 442</title></circle>
+<circle cx="436.01" cy="410.07" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2011" data-tip="Döda, 2011: 89 886" class="mark"><title>Döda, 2011: 89 886</title></circle>
+<circle cx="467.17" cy="390.83" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2012" data-tip="Döda, 2012: 91 916" class="mark"><title>Döda, 2012: 91 916</title></circle>
+<circle cx="498.33" cy="405.37" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2013" data-tip="Döda, 2013: 90 382" class="mark"><title>Döda, 2013: 90 382</title></circle>
+<circle cx="529.49" cy="418.91" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2014" data-tip="Döda, 2014: 88 954" class="mark"><title>Döda, 2014: 88 954</title></circle>
+<circle cx="560.64" cy="401.26" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2015" data-tip="Döda, 2015: 90 816" class="mark"><title>Döda, 2015: 90 816</title></circle>
+<circle cx="591.8" cy="401.45" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2016" data-tip="Döda, 2016: 90 796" class="mark"><title>Döda, 2016: 90 796</title></circle>
+<circle cx="622.96" cy="392.17" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2017" data-tip="Döda, 2017: 91 775" class="mark"><title>Döda, 2017: 91 775</title></circle>
+<circle cx="654.12" cy="390.63" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2018" data-tip="Döda, 2018: 91 937" class="mark"><title>Döda, 2018: 91 937</title></circle>
+<circle cx="685.28" cy="423.18" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2019" data-tip="Döda, 2019: 88 504" class="mark"><title>Döda, 2019: 88 504</title></circle>
+<circle cx="716.44" cy="334.38" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2020" data-tip="Döda, 2020: 97 870" class="mark"><title>Döda, 2020: 97 870</title></circle>
+<circle cx="747.6" cy="393.17" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2021" data-tip="Döda, 2021: 91 669" class="mark"><title>Döda, 2021: 91 669</title></circle>
+<circle cx="778.76" cy="366.69" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2022" data-tip="Döda, 2022: 94 462" class="mark"><title>Döda, 2022: 94 462</title></circle>
+<circle cx="809.92" cy="370.08" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2023" data-tip="Döda, 2023: 94 105" class="mark"><title>Döda, 2023: 94 105</title></circle>
+<circle cx="841.08" cy="399.33" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2024" data-tip="Döda, 2024: 91 019" class="mark"><title>Döda, 2024: 91 019</title></circle>
+<circle cx="872.24" cy="390.8" r="4" fill="#C48700" opacity="0" data-series="Döda" data-key="Döda|2025" data-tip="Döda, 2025: 91 919" class="mark"><title>Döda, 2025: 91 919</title></circle>
+<circle cx="872.24" cy="338.05" r="3.6" fill="#0072B2" stroke="#FFFDF8" stroke-width="1.2" data-series="Födda"/>
+<text x="882.24" y="342.05" font-size="12.5" fill="#0072B2" text-anchor="start" font-weight="700" data-series="Födda">Födda 97 483</text>
+<circle cx="872.24" cy="390.8" r="3.6" fill="#C48700" stroke="#FFFDF8" stroke-width="1.2" data-series="Döda"/>
+<text x="882.24" y="394.8" font-size="12.5" fill="#C48700" text-anchor="start" font-weight="700" data-series="Döda">Döda 91 919</text>
+<line x1="747.6" y1="172.97" x2="747.6" y2="144.57" stroke="#161616" stroke-width="1"/>
+<circle cx="747.6" cy="178.97" r="4.5" fill="none" stroke="#161616" stroke-width="1.5"/>
+<text x="743.6" y="138.57" font-size="12" fill="#161616" text-anchor="end" font-weight="700" class="halo">2021: 114 263 födda</text>
+<line x1="716.44" y1="328.38" x2="716.44" y2="294.38" stroke="#161616" stroke-width="1"/>
+<circle cx="716.44" cy="334.38" r="4.5" fill="none" stroke="#161616" stroke-width="1.5"/>
+<text x="712.44" y="288.38" font-size="12" fill="#161616" text-anchor="end" font-weight="700" class="halo">2020: covid-19</text>
+</svg><div class="tip" id="tip" role="status" hidden></div></div>
+<div class="toggles" role="group" aria-label="Visa eller dölj serier"><button type="button" aria-pressed="true" data-toggle="Födda">Födda</button><button type="button" aria-pressed="true" data-toggle="Döda">Döda</button></div>
+<p class="sr" aria-live="polite" id="live"></p>
+
+<div class="actions"><button type="button" id="csv">Ladda ned data (CSV)</button><span class="hint">Tangentbord: Tabba till diagrammet och bläddra med piltangenterna. Esc döljer etiketten.</span></div>
+<details><summary>Beskrivning av diagrammet</summary><p>Linjediagram: Antalet födda har minskat varje år sedan 2021. Födda ökade från 90 441 (2000) till 97 483 (2025); högst 117 425 (2016). Döda minskade från 93 078 (2000) till 91 919 (2025); högst 97 870 (2020). Källa: SCB, Födda och döda per månad (TAB4392, TAB6654), egen bearbetning.</p></details>
+<details><summary>Datatabell</summary><div style="overflow-x:auto"><table><caption class="sr">Antalet födda har minskat varje år sedan 2021</caption><thead><tr><th scope="col">Period</th><th scope="col">Födda</th><th scope="col">Döda</th></tr></thead><tbody><tr><th scope="row">2000</th><td>90 441</td><td>93 078</td></tr><tr><th scope="row">2001</th><td>91 466</td><td>93 333</td></tr><tr><th scope="row">2002</th><td>95 815</td><td>94 608</td></tr><tr><th scope="row">2003</th><td>99 157</td><td>92 546</td></tr><tr><th scope="row">2004</th><td>100 928</td><td>90 186</td></tr><tr><th scope="row">2005</th><td>101 346</td><td>91 504</td></tr><tr><th scope="row">2006</th><td>105 913</td><td>91 018</td></tr><tr><th scope="row">2007</th><td>107 421</td><td>91 591</td></tr><tr><th scope="row">2008</th><td>109 301</td><td>91 337</td></tr><tr><th scope="row">2009</th><td>111 801</td><td>89 960</td></tr><tr><th scope="row">2010</th><td>115 641</td><td>90 442</td></tr><tr><th scope="row">2011</th><td>111 770</td><td>89 886</td></tr><tr><th scope="row">2012</th><td>113 177</td><td>91 916</td></tr><tr><th scope="row">2013</th><td>113 593</td><td>90 382</td></tr><tr><th scope="row">2014</th><td>114 907</td><td>88 954</td></tr><tr><th scope="row">2015</th><td>114 870</td><td>90 816</td></tr><tr><th scope="row">2016</th><td>117 425</td><td>90 796</td></tr><tr><th scope="row">2017</th><td>115 416</td><td>91 775</td></tr><tr><th scope="row">2018</th><td>115 832</td><td>91 937</td></tr><tr><th scope="row">2019</th><td>114 523</td><td>88 504</td></tr><tr><th scope="row">2020</th><td>113 077</td><td>97 870</td></tr><tr><th scope="row">2021</th><td>114 263</td><td>91 669</td></tr><tr><th scope="row">2022</th><td>104 734</td><td>94 462</td></tr><tr><th scope="row">2023</th><td>100 051</td><td>94 105</td></tr><tr><th scope="row">2024</th><td>98 451</td><td>91 019</td></tr><tr><th scope="row">2025</th><td>97 483</td><td>91 919</td></tr></tbody></table></div><p class="hint">Källa: SCB, Födda och döda per månad (TAB4392, TAB6654), egen bearbetning.</p></details>
+</main>
+<script type="application/json" id="aiv-data">{"frames": [], "labels": [], "csv": [["Period", "Födda", "Döda"], [2000, "90441,0", "93078,0"], [2001, "91466,0", "93333,0"], [2002, "95815,0", "94608,0"], [2003, "99157,0", "92546,0"], [2004, "100928,0", "90186,0"], [2005, "101346,0", "91504,0"], [2006, "105913,0", "91018,0"], [2007, "107421,0", "91591,0"], [2008, "109301,0", "91337,0"], [2009, "111801,0", "89960,0"], [2010, "115641,0", "90442,0"], [2011, "111770,0", "89886,0"], [2012, "113177,0", "91916,0"], [2013, "113593,0", "90382,0"], [2014, "114907,0", "88954,0"], [2015, "114870,0", "90816,0"], [2016, "117425,0", "90796,0"], [2017, "115416,0", "91775,0"], [2018, "115832,0", "91937,0"], [2019, "114523,0", "88504,0"], [2020, "113077,0", "97870,0"], [2021, "114263,0", "91669,0"], [2022, "104734,0", "94462,0"], [2023, "100051,0", "94105,0"], [2024, "98451,0", "91019,0"], [2025, "97483,0", "91919,0"]], "file": "diagramdata.csv"}</script>
+<script>
+(function () {
+  "use strict";
+  var D = JSON.parse(document.getElementById("aiv-data").textContent);
+  var chart = document.getElementById("chart"), tip = document.getElementById("tip"), live = document.getElementById("live");
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var hidden = {};
+  var idx = -1;
+  function svg() { return chart.querySelector("svg"); }
+  function marks() { return Array.prototype.filter.call(svg().querySelectorAll("[data-tip]"), function (e) { return !e.classList.contains("dim"); }); }
+  function place(el) {
+    var r = el.getBoundingClientRect(), c = chart.getBoundingClientRect();
+    tip.style.left = (r.left + r.width / 2 - c.left) + "px";
+    tip.style.top = (r.top - c.top) + "px";
+  }
+  function show(el) { tip.textContent = el.getAttribute("data-tip"); tip.hidden = false; place(el); }
+  function hide() { tip.hidden = true; }
+  function bind() {
+    var s = svg();
+    s.setAttribute("tabindex", "0");
+    s.addEventListener("pointerover", function (e) { var m = e.target.closest("[data-tip]"); if (m) show(m); });
+    s.addEventListener("pointerout", function (e) { if (e.target.closest("[data-tip]")) hide(); });
+    s.addEventListener("keydown", function (e) {
+      var ms = marks(); if (!ms.length) return;
+      var k = e.key;
+      if (k === "Escape") { hide(); return; }
+      if (["ArrowRight", "ArrowDown", "ArrowLeft", "ArrowUp", "Home", "End"].indexOf(k) < 0) return;
+      e.preventDefault();
+      if (idx >= 0 && ms[idx]) ms[idx].classList.remove("is-focus");
+      if (k === "Home") idx = 0; else if (k === "End") idx = ms.length - 1;
+      else idx = (idx + ((k === "ArrowRight" || k === "ArrowDown") ? 1 : -1) + ms.length) % ms.length;
+      ms[idx].classList.add("is-focus"); show(ms[idx]); live.textContent = ms[idx].getAttribute("data-tip");
+    });
+    s.addEventListener("blur", function () { hide(); });
+    applyHidden();
+  }
+  function applyHidden() {
+    Array.prototype.forEach.call(svg().querySelectorAll("[data-series]"), function (el) {
+      var off = hidden[el.getAttribute("data-series")] && !el.hasAttribute("data-legend");
+      el.classList.toggle("dim", !!off);
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll("[data-toggle]"), function (b) {
+    b.addEventListener("click", function () {
+      var s = b.getAttribute("data-toggle"); hidden[s] = !hidden[s];
+      b.setAttribute("aria-pressed", hidden[s] ? "false" : "true"); applyHidden();
+      live.textContent = s + (hidden[s] ? " dold" : " visas");
+    });
+  });
+  document.getElementById("csv").addEventListener("click", function () {
+    var txt = D.csv.map(function (r) { return r.map(function (v) { v = String(v); return /[";\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }).join(";"); }).join("\r\n");
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob(["\ufeff" + txt], { type: "text/csv;charset=utf-8" }));
+    a.download = D.file; document.body.appendChild(a); a.click(); a.remove();
+  });
+  // Animering mellan bildrutor: interpolerar element med samma data-key.
+  var NUM = ["x", "y", "width", "height", "cx", "cy", "r", "x1", "x2", "y1", "y2"];
+  function go(i) {
+    var tmp = document.createElement("div"); tmp.innerHTML = D.frames[i];
+    var next = tmp.querySelector("svg"), cur = svg();
+    document.getElementById("flabel").textContent = D.labels[i];
+    document.getElementById("frame").setAttribute("aria-valuetext", D.labels[i]);
+    live.textContent = "Visar " + D.labels[i];
+    var done = false;
+    function swap() { if (done) return; done = true; cur.replaceWith(next); idx = -1; bind(); }
+    if (reduce) { swap(); return; }
+    var pairs = [];
+    Array.prototype.forEach.call(next.querySelectorAll("[data-key]"), function (n) {
+      var o = cur.querySelector('[data-key="' + CSS.escape(n.getAttribute("data-key")) + '"]');
+      if (!o) return;
+      var a = {};
+      NUM.forEach(function (p) { if (n.hasAttribute(p) && o.hasAttribute(p)) a[p] = [parseFloat(o.getAttribute(p)), parseFloat(n.getAttribute(p))]; });
+      pairs.push([o, a]);
+    });
+    var t0 = null, dur = 650;
+    var fl = cur.querySelector("[data-frame-label]"); if (fl) fl.textContent = D.labels[i];
+    function step(ts) {
+      if (t0 === null) t0 = ts;
+      var k = Math.min(1, (ts - t0) / dur), e = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+      pairs.forEach(function (p) { for (var q in p[1]) p[0].setAttribute(q, p[1][q][0] + (p[1][q][1] - p[1][q][0]) * e); });
+      if (k < 1 && !done) requestAnimationFrame(step); else swap();
+    }
+    requestAnimationFrame(step);
+    setTimeout(swap, dur + 200);  // reserv om webbläsaren stryper animationsramar
+  }
+  if (D.frames.length) {
+    var range = document.getElementById("frame"), play = document.getElementById("play"), timer = null;
+    range.addEventListener("input", function () { go(+range.value); });
+    play.addEventListener("click", function () {
+      if (timer) { clearInterval(timer); timer = null; play.textContent = "▶ Spela"; return; }
+      play.textContent = "❚❚ Pausa";
+      timer = setInterval(function () {
+        var v = (+range.value + 1) % D.frames.length; range.value = v; go(v);
+        if (v === D.frames.length - 1) { clearInterval(timer); timer = null; play.textContent = "▶ Spela"; }
+      }, reduce ? 1600 : 1100);
+    });
+  }
+  bind();
+})();
+</script>
+</body>
+</html>

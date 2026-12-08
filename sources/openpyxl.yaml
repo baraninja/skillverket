@@ -1,0 +1,18 @@
+id: openpyxl
+title: openpyxl – A Python library to read/write Excel 2010 xlsx/xlsm files
+author_org: Eric Gazoni och Charlie Clark (öppen källkod, MIT-licens)
+url: https://openpyxl.readthedocs.io/en/stable/
+type: verktyg
+normative_status: etablerad-praxis
+published: '2024-05-29'
+version: Dokumentationen visar 3.1.3; skripten testade med 3.1.5
+license_or_reuse: MIT/Expat.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- excel-rapport
+supports_claims:
+- openpyxl kan skapa diagram av typerna yta, stapel, bubbla, linje, punkt, cirkel, ring, radar, aktie och yta (surface)
+- openpyxl har bara lässtöd för pivottabeller så att de bevaras i befintliga filer; det är inte avsett att klientkod ska kunna skapa pivottabeller
+limitations: openpyxl räknar inte ut formler; värden beräknas när filen öppnas i Excel. Utsnitt (slicers) och kartdiagram stöds inte.
+verification_status: verified

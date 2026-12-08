@@ -1,0 +1,43 @@
+{
+  "profil": "Exempelkommun",
+  "rcParams": {
+    "font.family": "sans-serif",
+    "font.sans-serif": [
+      "Arial",
+      "Helvetica",
+      "Segoe UI",
+      "DejaVu Sans"
+    ],
+    "font.size": 10,
+    "text.color": "#1B242C",
+    "axes.labelcolor": "#1B242C",
+    "axes.edgecolor": "#55626B",
+    "axes.facecolor": "#FFFFFF",
+    "figure.facecolor": "#FFFFFF",
+    "axes.grid": true,
+    "axes.grid.axis": "y",
+    "grid.color": "#DCE2E5",
+    "grid.linewidth": 0.8,
+    "axes.spines.top": false,
+    "axes.spines.right": false,
+    "axes.titlesize": 13,
+    "axes.titleweight": "bold",
+    "axes.titlelocation": "left",
+    "xtick.color": "#55626B",
+    "ytick.color": "#55626B",
+    "legend.frameon": false,
+    "savefig.dpi": 200,
+    "savefig.bbox": "tight"
+  },
+  "palette": [
+    "#1D4E5F",
+    "#E3A72F",
+    "#5A9BB0",
+    "#9C3D1E",
+    "#7C6FA8",
+    "#6B8F3A"
+  ],
+  "highlight": "#1D4E5F",
+  "context_series": "#B9C4C9",
+  "anvandning": "import json, matplotlib.pyplot as plt; from cycler import cycler; s = json.load(open('profil-matplotlib.json')); plt.rcParams.update(s['rcParams']); plt.rcParams['axes.prop_cycle'] = cycler(color=s['palette'])"
+}

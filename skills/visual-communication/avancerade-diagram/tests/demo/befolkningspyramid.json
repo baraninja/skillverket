@@ -1,0 +1,158 @@
+{
+ "typ": "befolkningspyramid",
+ "designuttryck": "datadriven",
+ "titel": "Fler äldre och färre barn och unga 2040",
+ "underrubrik": "Sveriges befolkning efter ålder och kön, andel av hela befolkningen (%). Staplar: 2025 (utfall). Linje: 2040 (SCB:s framskrivning).",
+ "kalla": "Källa: SCB, Befolkningsstatistik (TAB6667) och Befolkningsframskrivning 2026 (TAB5974), egen bearbetning.",
+ "fotnot": "Framskrivningen bygger på antaganden om fruktsamhet, dödlighet och migration och är ingen säker prognos.",
+ "format": {
+  "decimaler": 1
+ },
+ "data": {
+  "matt": "andel",
+  "aldersgrupper": [
+   "0–4",
+   "5–9",
+   "10–14",
+   "15–19",
+   "20–24",
+   "25–29",
+   "30–34",
+   "35–39",
+   "40–44",
+   "45–49",
+   "50–54",
+   "55–59",
+   "60–64",
+   "65–69",
+   "70–74",
+   "75–79",
+   "80–84",
+   "85–89",
+   "90–94",
+   "95–99",
+   "100+"
+  ],
+  "serier": [
+   {
+    "namn": "2025",
+    "man": [
+     267980,
+     307604,
+     321618,
+     327102,
+     309831,
+     322689,
+     380555,
+     386391,
+     341441,
+     324535,
+     337356,
+     334908,
+     317266,
+     273462,
+     246349,
+     236725,
+     176531,
+     83021,
+     28875,
+     5785,
+     551
+    ],
+    "kvinnor": [
+     254300,
+     291037,
+     302881,
+     307233,
+     292992,
+     295331,
+     365142,
+     370261,
+     325722,
+     314440,
+     330114,
+     328256,
+     312999,
+     276697,
+     258943,
+     259399,
+     203242,
+     113894,
+     53185,
+     16442,
+     2439
+    ],
+    "typ": "utfall"
+   },
+   {
+    "namn": "2040 (framskrivning)",
+    "man": [
+     283723,
+     275867,
+     264080,
+     283276,
+     327279,
+     353393,
+     365950,
+     346593,
+     340492,
+     384779,
+     376862,
+     326716,
+     306692,
+     310949,
+     294695,
+     257872,
+     191958,
+     128738,
+     66037,
+     16021,
+     1226
+    ],
+    "kvinnor": [
+     268343,
+     260800,
+     249311,
+     267989,
+     310879,
+     335891,
+     347280,
+     328601,
+     315890,
+     370851,
+     366608,
+     319075,
+     304103,
+     312311,
+     299819,
+     269704,
+     213039,
+     159034,
+     97632,
+     31175,
+     3681
+    ],
+    "typ": "overlay"
+   }
+  ]
+ },
+ "datakalla": {
+  "tabeller": [
+   {
+    "tabell": "TAB6667",
+    "namn": "Folkmängden efter ålder och kön. År 2025",
+    "url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB6667/data",
+    "uppdaterad": "2026-02-24T07:00:00Z"
+   },
+   {
+    "tabell": "TAB5974",
+    "namn": "Folkmängd efter inrikes/utrikes född, ålder och kön. År 2026–2120 (befolkningsframskrivning 2026)",
+    "url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB5974/data",
+    "uppdaterad": "2026-04-16T06:00:00Z"
+   }
+  ],
+  "hamtad": "2026-12-08",
+  "licens": "SCB öppna data (CC0), källangivelse 'Källa: SCB'",
+  "bearbetning": "Ettårsklasser i framskrivningen summerade till femårsklasser; 100 år och äldre i en klass. SCB tillför sedan 2025 en liten kontrollerad slumpmässig osäkerhet i redovisade uppgifter."
+ }
+}

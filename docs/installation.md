@@ -75,7 +75,15 @@ gemini skills install https://github.com/baraninja/ai-verkstaden.git --path plug
 3. Skriv en kort instruktion till agenten: "Använd AI-verkstadens skills när de är relevanta. Följ deras principer om källor och osäkerhet."
 4. Dela agenten.
 
-**Hela organisationen (IT):** se [plattformar.md](plattformar.md#microsoft-365-copilot-tre-vägar).
+**I PowerPoint och Excel** (kräver Microsoft 365 Copilot-licens): Lägg skillens zip-innehåll i mappen *Skills* i din OneDrive, eller ladda upp zip-filen via Copilot Chat. Därefter:
+- **PowerPoint:** välj skillen under **+ → Välj skills** i Copilot-panelen.
+- **Excel:** anropa skillen med `@namn`.
+
+Skills för visuell kommunikation, som `presentationsdesign`, `excel-rapport` och `visuell-granskning`, har särskilda avsnitt för apparna. Där styr de Copilots egna funktioner. Skripten körs i Copilot Chat eller i en agent, eftersom det inte är dokumenterat att de kan köras inne i Office-apparna. Word laddar inga egna skills. `dokumentdesign` ger i stället färdiga uppmaningar för Copilot i Word.
+
+**Färdiga paket för en agent (Agent Builder):** `packages/m365-agent-builder/<paket>-agent-builder.zip` innehåller upp till 8 skill-zippar, en agentinstruktion att klistra in (`agent-instruktioner.txt`) och `LASMIG.md`. Det finns ett paket per verktygslåda, ett per kategori och ett Office-paket.
+
+**Hela organisationen (IT):** app-paket för deklarativ agent (`packages/m365-app/`) och plugin-app-paket med skills (`packages/m365-plugin/`) laddas upp av en administratör. Se [m365-organisationsdistribution.md](m365-organisationsdistribution.md) och webbplatsens sida *För IT*. Paketen följer Microsofts scheman (manifest 1.28, deklarativ agent v1.9) men är inte provade i någon tenant ännu.
 
 ## Verifiera nedladdade paket
 

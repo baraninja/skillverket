@@ -1,0 +1,69 @@
+{
+  "_om": "Mall för en grafisk profil som designtokens (AI-verkstaden, grafisk-profil). Fält som börjar med _ är förklaringar och kan tas bort. Fyll i med värden ur organisationens egen grafiska manual. Hitta aldrig på värden: lämna fältet tomt (null) och skriv en fråga i _oppna_fragor.",
+  "name": "Organisationens namn",
+  "version": "1.0",
+  "fictional": false,
+  "description": "En mening om vad profilen gäller (t.ex. extern kommunikation, rapporter och presentationer).",
+  "source": {
+    "_om": "Var värdena kommer ifrån. Krävs för att profilen ska kunna granskas.",
+    "document": "Namn på organisationens grafiska manual",
+    "version_or_date": "2026-01-01",
+    "owner": "Kommunikationsavdelningen (funktion, inte person)"
+  },
+  "colors": {
+    "_om": "Hexkoder med sex tecken. text och background är huvudparet för brödtext. panel är bakgrund för faktarutor och kort. muted är dämpad text (källor, fotnoter).",
+    "primary": "#1F4E79",
+    "secondary": "#C55A11",
+    "accent": "#F2A900",
+    "text": "#1A1A1A",
+    "muted": "#555555",
+    "background": "#FFFFFF",
+    "panel": "#F2F4F7",
+    "link": "#1F4E79"
+  },
+  "_palette_om": "Kategorisk palett: 4–8 färger i den ordning de ska användas i diagram. sequential_base är basfärgen för ljust-till-mörkt-skalor (kartor, heatmaps). diverging används för avvikelse från ett referensvärde.",
+  "palette": ["#1F4E79", "#F2A900", "#4A90A4", "#C55A11", "#6E5BA6", "#5B8C3A"],
+  "sequential_base": "#1F4E79",
+  "diverging": {"low": "#C55A11", "mid": "#F4F4F2", "high": "#1F4E79"},
+  "fonts": {
+    "_om": "heading och body är typsnitt i Office. web är CSS-stackar. fallbacks används när typsnittet saknas hos mottagaren – ange alltid minst ett systemtypsnitt.",
+    "heading": "Georgia",
+    "body": "Calibri",
+    "web": "Calibri, 'Segoe UI', Arial, sans-serif",
+    "web_heading": "Georgia, 'Times New Roman', serif",
+    "fallbacks": {"heading": ["Georgia", "Times New Roman"], "body": ["Arial", "Segoe UI"]}
+  },
+  "type_scale": {
+    "_om": "Punktstorlekar. document gäller Word, slides gäller 16:9-presentationer, web gäller px.",
+    "document": {"title": 28, "h1": 18, "h2": 14, "h3": 12, "body": 11, "small": 9},
+    "slides": {"display": 40, "h1": 30, "h2": 22, "body": 18, "small": 12},
+    "web": {"h1": 40, "h2": 28, "h3": 21, "body": 17, "small": 14}
+  },
+  "grid": {"columns": 12, "margin_mm": 20, "gutter_mm": 5, "baseline_pt": 6},
+  "logo": {
+    "_om": "Skillen bäddar aldrig in en logotyp. Ange bara regler. Användaren lägger själv in organisationens egen logotypfil i mallen.",
+    "file": null,
+    "placement": "Övre vänstra hörnet på omslag och första bild; sidfot på övriga sidor",
+    "clear_space": "Frizon minst lika stor som logotypens versalhöjd runt om",
+    "min_width_mm": 25,
+    "variants": ["positiv (mörk på ljus)", "negativ (vit på mörk)"],
+    "rules": ["Förvräng, rotera eller färglägg aldrig om logotypen", "Placera inte logotypen på oroliga bilder"]
+  },
+  "tone": {
+    "voice": "Saklig, varm och tydlig. Klarspråk.",
+    "use": ["aktiva verb", "du-tilltal i extern kommunikation"],
+    "avoid": ["förkortningar utan förklaring", "versaler för betoning"]
+  },
+  "charts": {
+    "gridlines": "#D9D9D9",
+    "axis": "#555555",
+    "font_size_pt": 10,
+    "highlight": "primary",
+    "context_series": "#B8C2CC",
+    "direct_labels": true,
+    "source_line": true
+  },
+  "do": ["Använd primärfärgen för rubriker och den viktigaste serien i diagram", "Låt vitytan arbeta"],
+  "dont": ["Använd inte accentfärgen för text på vit bakgrund", "Använd inte fler än sex färger i ett diagram"],
+  "_oppna_fragor": ["Exempel: Saknas typsnitt för webb i manualen?"]
+}

@@ -4,7 +4,7 @@ description: Hjälper till att välja och utforma diagram och tabeller för stat
 license: CC-BY-4.0
 metadata:
   publisher: AI-verkstaden
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -76,6 +76,10 @@ Gå igenom `references/kvalitetskriterier.md`, särskilt listan över vilseledan
 - **Med kodverktyg:** skriv koden, kör den, granska resultatet (axlar, etiketter, kontrast) och redovisa vad som kontrollerats. Spara bilden och datatabellen.
 - **Utan kodverktyg:** leverera en diagramspecifikation (`templates/diagramspecifikation.md`) och vid behov kod som användaren själv kör. Skriv tydligt: "Koden är inte körd – kontrollera resultatet."
 - Ställ in svensk formatering (decimalkomma, tusentalsmellanrum) i koden, se `references/metodik.md` avsnitt 5.
+
+## Visuell produktion
+
+Den här skillen väljer och granskar diagram. Själva produktionen görs av andra skills: `avancerade-diagram` (bland annat sankey, heatmap, befolkningspyramid och osäkerhetsband som SVG, PNG eller interaktiv HTML), `kartvisualisering` (kommun- och länskartor), `dashboarddesign`, `excel-rapport` (native Excel-diagram) och `presentationsdesign` (native PowerPoint-diagram). Den färdiga grafiken granskas med `visuell-granskning`.
 
 ## Leverans
 

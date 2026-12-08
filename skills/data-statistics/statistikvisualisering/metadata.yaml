@@ -1,5 +1,5 @@
 id: statistikvisualisering
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Statistikvisualisering och diagramval
   en: Statistical visualisation and chart choice
@@ -39,11 +39,12 @@ platforms:
   m365-copilot: paketerad
 sources: [uk-analysis-function-guidance, uk-af-colours-in-charts, wcag-2-2, myndigheternas-skrivregler, dos-lagen-2018-1937, spraklagen-2009-600, kolada-api-v3]
 upstream: []
-related: [statistisk-analys, kartvisualisering, tillganglighetsgranskning, presentationsdesign, rojanderiskbedomning, malgruppsanpassning, visuell-kommunikation, nyckeltalsanalys, prognosmetodik]
+related: [statistisk-analys, kartvisualisering, tillganglighetsgranskning, presentationsdesign, rojanderiskbedomning, malgruppsanpassning, visuell-kommunikation, nyckeltalsanalys, prognosmetodik, avancerade-diagram, dashboarddesign, excel-rapport, visuell-granskning, infografik]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-08, change: Hänvisningar till de visuella produktionsskillsen.}
   - {version: 0.1.0, date: 2026-12-08, change: Första version.}

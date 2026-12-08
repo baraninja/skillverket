@@ -1,0 +1,167 @@
+{
+  "typ": "simbana",
+  "titel": "Ansökan om bygglov – nuläge",
+  "underrubrik": "Processkarta med simbanor från ansökan till beslut. Exempelkommun, samhällsbyggnadsförvaltningen.",
+  "kalla": "Fiktivt exempel (Exempelkommun) för demonstration – inte en beskrivning av någon verklig kommuns process.",
+  "fotnot": "Förenklad nulägesbild. Startbesked och slutbesked ingår inte.",
+  "uttryck": "institutionell",
+  "banor": [
+    {
+      "id": "sok",
+      "namn": "Sökande"
+    },
+    {
+      "id": "reg",
+      "namn": "Registrator"
+    },
+    {
+      "id": "hand",
+      "namn": "Bygglovshandläggare"
+    },
+    {
+      "id": "gran",
+      "namn": "Grannar och remissinstanser"
+    },
+    {
+      "id": "nämnd",
+      "namn": "Byggnadsnämnden"
+    }
+  ],
+  "noder": [
+    {
+      "id": "ans",
+      "text": "Skickar ansökan i e-tjänsten",
+      "bana": "sok",
+      "typ": "start"
+    },
+    {
+      "id": "regi",
+      "text": "Registrerar ärendet",
+      "bana": "reg"
+    },
+    {
+      "id": "kompl",
+      "text": "Är ansökan komplett?",
+      "bana": "hand",
+      "typ": "beslut"
+    },
+    {
+      "id": "beg",
+      "text": "Begär komplettering",
+      "bana": "hand"
+    },
+    {
+      "id": "kompl2",
+      "text": "Kompletterar",
+      "bana": "sok"
+    },
+    {
+      "id": "bekr",
+      "text": "Bekräftar komplett ansökan",
+      "bana": "hand",
+      "typ": "dokument"
+    },
+    {
+      "id": "avv",
+      "text": "Avviker från detaljplanen?",
+      "bana": "hand",
+      "typ": "beslut"
+    },
+    {
+      "id": "hor",
+      "text": "Lämnar synpunkter",
+      "bana": "gran"
+    },
+    {
+      "id": "bed",
+      "text": "Bedömer och skriver förslag till beslut",
+      "bana": "hand"
+    },
+    {
+      "id": "deleg",
+      "text": "Beslut på delegation?",
+      "bana": "hand",
+      "typ": "beslut"
+    },
+    {
+      "id": "nbes",
+      "text": "Beslutar i sammanträde",
+      "bana": "nämnd"
+    },
+    {
+      "id": "skick",
+      "text": "Beslutet skickas och kungörs",
+      "bana": "reg",
+      "typ": "slut"
+    }
+  ],
+  "kanter": [
+    {
+      "fran": "ans",
+      "till": "regi"
+    },
+    {
+      "fran": "regi",
+      "till": "kompl"
+    },
+    {
+      "fran": "kompl",
+      "till": "beg",
+      "text": "Nej"
+    },
+    {
+      "fran": "beg",
+      "till": "kompl2",
+      "stil": "streckad"
+    },
+    {
+      "fran": "kompl2",
+      "till": "kompl"
+    },
+    {
+      "fran": "kompl",
+      "till": "bekr",
+      "text": "Ja"
+    },
+    {
+      "fran": "bekr",
+      "till": "avv"
+    },
+    {
+      "fran": "avv",
+      "till": "hor",
+      "text": "Ja"
+    },
+    {
+      "fran": "hor",
+      "till": "bed"
+    },
+    {
+      "fran": "avv",
+      "till": "bed",
+      "text": "Nej"
+    },
+    {
+      "fran": "bed",
+      "till": "deleg"
+    },
+    {
+      "fran": "deleg",
+      "till": "nbes",
+      "text": "Nej"
+    },
+    {
+      "fran": "deleg",
+      "till": "skick",
+      "text": "Ja"
+    },
+    {
+      "fran": "nbes",
+      "till": "skick"
+    }
+  ],
+  "streckad_betyder": "Begäran till sökande (brev eller e-post)",
+  "nodbredd": 128,
+  "kolumnavstand": 36,
+  "textstorlek": 10
+}

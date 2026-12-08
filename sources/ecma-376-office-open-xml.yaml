@@ -1,0 +1,19 @@
+id: ecma-376-office-open-xml
+title: ECMA-376 Office Open XML file formats
+author_org: Ecma International (även ISO/IEC 29500)
+url: https://ecma-international.org/publications-and-standards/standards/ecma-376/
+type: standard
+normative_status: etablerad-praxis
+published: '2016-12'
+version: Del 1 femte utgåvan december 2016; del 2 femte utgåvan december 2021
+license_or_reuse: Fritt nedladdningsbar standard – hänvisa, återge inte.
+last_checked: '2026-12-08'
+next_check: '2028-12-08'
+supports_skills:
+- dokumentdesign
+- excel-rapport
+- grafisk-profil
+supports_claims:
+- Office Open XML är filformatet för .docx, .xlsx och .pptx, standardiserat som ECMA-376 och ISO/IEC 29500
+limitations: Detaljregler om elementordning, teman, fält och formatmallar har kontrollerats i skripten men inte återgetts från standarden.
+verification_status: verified

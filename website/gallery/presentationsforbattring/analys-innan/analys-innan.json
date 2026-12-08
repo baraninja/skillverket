@@ -1,0 +1,345 @@
+{
+  "fil": "innan.pptx",
+  "bilder": 7,
+  "format": "10.0 × 7.5 tum",
+  "tema_typsnitt": {
+    "rubrik": "Calibri",
+    "brodtext": "Calibri"
+  },
+  "typsnitt_totalt": {
+    "Calibri": 23,
+    "Comic Sans MS": 1,
+    "Times New Roman": 5,
+    "Arial Black": 1,
+    "Georgia": 1
+  },
+  "antal_problem": {
+    "prioritet_1": 10,
+    "prioritet_2": 16,
+    "prioritet_3": 5
+  },
+  "presentation": [
+    {
+      "prioritet": 3,
+      "kod": "typsnitt",
+      "problem": "5 typsnitt i presentationen: Calibri, Comic Sans MS, Times New Roman, Arial Black, Georgia.",
+      "atgard": "Använd mallens rubrik- och brödtypsnitt (forbattra_pptx.py --typsnitt kan ensa dem)."
+    },
+    {
+      "prioritet": 3,
+      "kod": "format",
+      "problem": "Bildformatet är 1.33:1 (inte 16:9).",
+      "atgard": "Överväg 16:9 om presentationen visas på moderna skärmar."
+    },
+    {
+      "prioritet": 2,
+      "kod": "anteckningar",
+      "problem": "1 bilder har talaranteckningar.",
+      "atgard": "Talaranteckningar följer med filen och kan lämnas ut som allmän handling. Kontrollera innehållet innan filen delas."
+    }
+  ],
+  "per_bild": [
+    {
+      "bild": 1,
+      "rubrik": "Lägesrapport",
+      "ord": 8,
+      "minsta_pt": 32.0,
+      "typsnitt": {
+        "Calibri": 2
+      },
+      "textfarger": {
+        "#000000": 2
+      },
+      "punktnivaer": 0,
+      "punkter": 0,
+      "anteckningar_ord": 0,
+      "bakgrund": "#FFFFFF",
+      "problem": [
+        {
+          "prioritet": 2,
+          "kod": "amnesrubrik",
+          "problem": "Rubriken 'Lägesrapport' säger vad bilden handlar om men inte vad den visar.",
+          "atgard": "Skriv om till en budskapsrubrik: en hel mening med slutsatsen (t.ex. 'Kostnaden ökade med 4 procent')."
+        }
+      ]
+    },
+    {
+      "bild": 2,
+      "rubrik": "Bakgrund",
+      "ord": 58,
+      "minsta_pt": 14.0,
+      "typsnitt": {
+        "Calibri": 13
+      },
+      "textfarger": {
+        "#000000": 13
+      },
+      "punktnivaer": 3,
+      "punkter": 12,
+      "anteckningar_ord": 0,
+      "bakgrund": "#FFFFFF",
+      "problem": [
+        {
+          "prioritet": 2,
+          "kod": "amnesrubrik",
+          "problem": "Rubriken 'Bakgrund' säger vad bilden handlar om men inte vad den visar.",
+          "atgard": "Skriv om till en budskapsrubrik: en hel mening med slutsatsen (t.ex. 'Kostnaden ökade med 4 procent')."
+        },
+        {
+          "prioritet": 2,
+          "kod": "punktvagg",
+          "problem": "12 punkter – en 'punktvägg'.",
+          "atgard": "Gör om till ett diagram, en process, en jämförelse eller kort med ikoner – eller dela bilden."
+        },
+        {
+          "prioritet": 2,
+          "kod": "punktdjup",
+          "problem": "Punktlistan har 3 nivåer.",
+          "atgard": "Använd högst två nivåer; gör undernivåer till egna bilder eller talarmanus."
+        },
+        {
+          "prioritet": 2,
+          "kod": "liten-text",
+          "problem": "Minsta text är 14.0 pt ('Content Placeholder 2').",
+          "atgard": "Brödtext bör vara minst 18 pt när bilden visas på skärm i ett rum."
+        }
+      ]
+    },
+    {
+      "bild": 3,
+      "rubrik": "",
+      "ord": 74,
+      "minsta_pt": 10.0,
+      "typsnitt": {
+        "Comic Sans MS": 1,
+        "Times New Roman": 5,
+        "Arial Black": 1,
+        "Calibri": 1
+      },
+      "textfarger": {
+        "#BBBBBB": 1,
+        "#999999": 5,
+        "#FF0000": 1,
+        "#C62828": 1
+      },
+      "punktnivaer": 0,
+      "punkter": 0,
+      "anteckningar_ord": 0,
+      "bakgrund": "#FFFFFF",
+      "problem": [
+        {
+          "prioritet": 1,
+          "kod": "utanfor",
+          "problem": "'Rectangle 4' ligger helt eller delvis utanför bilden.",
+          "atgard": "Flytta in formen eller ta bort den (forbattra_pptx.py flyttar in den automatiskt)."
+        },
+        {
+          "prioritet": 1,
+          "kod": "rubrik-saknas",
+          "problem": "Bilden saknar rubrik i rubrikplatshållaren.",
+          "atgard": "Lägg till en rubrik (gärna en budskapsrubrik). Skärmläsare och dispositionsvyn använder den."
+        },
+        {
+          "prioritet": 2,
+          "kod": "textmangd",
+          "problem": "74 ord på bilden.",
+          "atgard": "Sikta på högst 40–60 ord. Flytta detaljer till talarmanus."
+        },
+        {
+          "prioritet": 1,
+          "kod": "liten-text",
+          "problem": "Minsta text är 10.0 pt ('TextBox 2').",
+          "atgard": "Höj till minst 18 pt för brödtext och 12 pt för källor; dela bilden om texten inte ryms."
+        },
+        {
+          "prioritet": 1,
+          "kod": "kontrast",
+          "problem": "Låg kontrast 1.92:1 (krav 3.0:1) för 'Status per delprojekt' (#BBBBBB mot #FFFFFF) i 'TextBox 1'.",
+          "atgard": "Byt textfärg eller bakgrund så att kontrasten når kravet (WCAG 2.2, 1.4.3)."
+        },
+        {
+          "prioritet": 1,
+          "kod": "kontrast",
+          "problem": "Låg kontrast 2.85:1 (krav 4.5:1) för 'E-tjänster: 14 av 20 planerade' (#999999 mot #FFFFFF) i 'TextBox 2'.",
+          "atgard": "Byt textfärg eller bakgrund så att kontrasten når kravet (WCAG 2.2, 1.4.3)."
+        },
+        {
+          "prioritet": 1,
+          "kod": "kontrast",
+          "problem": "Låg kontrast 2.85:1 (krav 4.5:1) för 'Digital post: anslutning klar ' (#999999 mot #FFFFFF) i 'TextBox 2'.",
+          "atgard": "Byt textfärg eller bakgrund så att kontrasten når kravet (WCAG 2.2, 1.4.3)."
+        },
+        {
+          "prioritet": 1,
+          "kod": "kontrast",
+          "problem": "Ytterligare 5 textavsnitt med låg kontrast.",
+          "atgard": "Se över färgerna på hela bilden."
+        },
+        {
+          "prioritet": 2,
+          "kod": "overlapp",
+          "problem": "Textrutorna 'TextBox 2' och 'TextBox 3' överlappar (8 %).",
+          "atgard": "Flytta isär rutorna eller slå ihop texten."
+        },
+        {
+          "prioritet": 3,
+          "kod": "typsnitt",
+          "problem": "4 typsnitt på bilden: Comic Sans MS, Times New Roman, Arial Black, Calibri.",
+          "atgard": "Använd högst två typsnitt (rubrik och brödtext) från mallen."
+        }
+      ]
+    },
+    {
+      "bild": 4,
+      "rubrik": "Kompetens",
+      "ord": 24,
+      "minsta_pt": 18.0,
+      "typsnitt": {
+        "Calibri": 2,
+        "Georgia": 1
+      },
+      "textfarger": {
+        "#000000": 2,
+        "#1F1F1F": 1
+      },
+      "punktnivaer": 1,
+      "punkter": 1,
+      "anteckningar_ord": 0,
+      "bakgrund": "#FFFFFF",
+      "problem": [
+        {
+          "prioritet": 1,
+          "kod": "alt-text",
+          "problem": "Bilden 'Picture 3' har bara ett filnamn som alt-text ('image.png').",
+          "atgard": "Skriv en alt-text som säger vad bilden visar och varför den finns, eller markera den som dekorativ."
+        },
+        {
+          "prioritet": 2,
+          "kod": "amnesrubrik",
+          "problem": "Rubriken 'Kompetens' säger vad bilden handlar om men inte vad den visar.",
+          "atgard": "Skriv om till en budskapsrubrik: en hel mening med slutsatsen (t.ex. 'Kostnaden ökade med 4 procent')."
+        },
+        {
+          "prioritet": 2,
+          "kod": "overlapp",
+          "problem": "Textrutorna 'Content Placeholder 2' och 'TextBox 4' överlappar (100 %).",
+          "atgard": "Flytta isär rutorna eller slå ihop texten."
+        },
+        {
+          "prioritet": 2,
+          "kod": "lasordning",
+          "problem": "Rubriken läses inte först av skärmläsare (den ligger inte först i läsordningen).",
+          "atgard": "Flytta rubriken först i Markeringsfönstret / Läsordning (Granska > Tillgänglighet)."
+        },
+        {
+          "prioritet": 2,
+          "kod": "lasordning",
+          "problem": "Läsordningen följer inte bildens visuella ordning (uppifrån och ned, vänster till höger).",
+          "atgard": "Kontrollera läsordningen i PowerPoint (Granska > Kontrollera tillgänglighet > Läsordning)."
+        }
+      ]
+    },
+    {
+      "bild": 5,
+      "rubrik": "Ekonomi",
+      "ord": 7,
+      "minsta_pt": 32.0,
+      "typsnitt": {
+        "Calibri": 2
+      },
+      "textfarger": {
+        "#000000": 2
+      },
+      "punktnivaer": 1,
+      "punkter": 1,
+      "anteckningar_ord": 0,
+      "bakgrund": "#FFFFFF",
+      "problem": [
+        {
+          "prioritet": 1,
+          "kod": "alt-text",
+          "problem": "Diagrammet 'Chart 3' saknar alt-text.",
+          "atgard": "Skriv en alt-text med diagrammets budskap och de viktigaste värdena, eller lägg datatabell i bilaga."
+        },
+        {
+          "prioritet": 2,
+          "kod": "amnesrubrik",
+          "problem": "Rubriken 'Ekonomi' säger vad bilden handlar om men inte vad den visar.",
+          "atgard": "Skriv om till en budskapsrubrik: en hel mening med slutsatsen (t.ex. 'Kostnaden ökade med 4 procent')."
+        },
+        {
+          "prioritet": 3,
+          "kod": "dubblerad-rubrik",
+          "problem": "Samma rubrik på bilderna 5, 6.",
+          "atgard": "Ge varje bild en egen rubrik så att navigering och disposition fungerar."
+        }
+      ]
+    },
+    {
+      "bild": 6,
+      "rubrik": "Ekonomi",
+      "ord": 8,
+      "minsta_pt": 32.0,
+      "typsnitt": {
+        "Calibri": 2
+      },
+      "textfarger": {
+        "#000000": 2
+      },
+      "punktnivaer": 1,
+      "punkter": 1,
+      "anteckningar_ord": 9,
+      "bakgrund": "#FFFFFF",
+      "problem": [
+        {
+          "prioritet": 1,
+          "kod": "malltext",
+          "problem": "Kvarlämnad malltext: 'Klicka här för att lägga till text'.",
+          "atgard": "Ta bort eller ersätt texten."
+        },
+        {
+          "prioritet": 2,
+          "kod": "amnesrubrik",
+          "problem": "Rubriken 'Ekonomi' säger vad bilden handlar om men inte vad den visar.",
+          "atgard": "Skriv om till en budskapsrubrik: en hel mening med slutsatsen (t.ex. 'Kostnaden ökade med 4 procent')."
+        },
+        {
+          "prioritet": 2,
+          "kod": "dold",
+          "problem": "Bilden är dold men följer med filen.",
+          "atgard": "Ta bort dolda bilder innan filen delas – de kan läsas av mottagaren."
+        },
+        {
+          "prioritet": 3,
+          "kod": "dubblerad-rubrik",
+          "problem": "Samma rubrik på bilderna 5, 6.",
+          "atgard": "Ge varje bild en egen rubrik så att navigering och disposition fungerar."
+        }
+      ]
+    },
+    {
+      "bild": 7,
+      "rubrik": "Frågor?",
+      "ord": 1,
+      "minsta_pt": 44.0,
+      "typsnitt": {
+        "Calibri": 1
+      },
+      "textfarger": {
+        "#000000": 1
+      },
+      "punktnivaer": 0,
+      "punkter": 0,
+      "anteckningar_ord": 0,
+      "bakgrund": "#FFFFFF",
+      "problem": [
+        {
+          "prioritet": 2,
+          "kod": "amnesrubrik",
+          "problem": "Rubriken 'Frågor?' säger vad bilden handlar om men inte vad den visar.",
+          "atgard": "Skriv om till en budskapsrubrik: en hel mening med slutsatsen (t.ex. 'Kostnaden ökade med 4 procent')."
+        }
+      ]
+    }
+  ]
+}

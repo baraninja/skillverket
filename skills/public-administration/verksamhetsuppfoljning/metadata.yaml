@@ -1,5 +1,5 @@
 id: verksamhetsuppfoljning
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Verksamhetsuppföljning
   en: Performance monitoring
@@ -37,11 +37,12 @@ platforms:
   m365-copilot: paketerad
 sources: [kommunallagen-2017-725, lag-2018-597-kommunal-bokforing-redovisning, forordning-2000-605-arsredovisning, myndighetsforordningen-2007-515, sou-2018-47-tillitsdelegationen, statskontoret, kolada-rka, skr-kommungruppsindelning-2023, hm-treasury-magenta-book-2020, jamstalldhetsintegrering]
 upstream: []
-related: [indikatorutveckling, effektutvardering, nyckeltalsanalys, kommunanalys, budgetanalys, verksamhetsplanering, strategisk-planering, socialtjanstuppfoljning, tematisk-analys, statistisk-analys, barnkonsekvensanalys]
+related: [indikatorutveckling, effektutvardering, nyckeltalsanalys, kommunanalys, budgetanalys, verksamhetsplanering, strategisk-planering, socialtjanstuppfoljning, tematisk-analys, statistisk-analys, barnkonsekvensanalys, dashboarddesign, excel-rapport, avancerade-diagram]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-08, change: Hänvisningar till de visuella produktionsskillsen.}
   - {version: 0.1.0, date: 2026-12-08, change: Första version.}

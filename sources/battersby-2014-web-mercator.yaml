@@ -1,0 +1,17 @@
+id: battersby-2014-web-mercator
+title: Implications of Web Mercator and Its Use in Online Mapping
+author_org: Battersby SE, Finn MP, Usery EL, Yamamoto KH; Cartographica 2014;49(2):85–101
+url: https://doi.org/10.3138/carto.49.2.2313
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2014'
+version: null
+license_or_reuse: Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord.
+last_checked: '2026-12-08'
+next_check: '2028-12-08'
+supports_skills:
+- kartvisualisering
+supports_claims:
+- Web Mercator är utformad för webbkartor med plattor och förvränger ytor kraftigt på höga breddgrader; den är olämplig när ytor ska jämföras, som i tematiska kartor
+limitations: Bibliografiska uppgifter kontrollerade mot Crossref 2026-12-08; förlagets sida blockerar automatisk hämtning, så artikeltexten har inte lästs i denna session. Att Mercatorprojektionens areaskala ökar med 1/cos²(latitud) är matematiskt givet.
+verification_status: partially-verified

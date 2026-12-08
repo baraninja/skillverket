@@ -1,0 +1,67 @@
+{
+  "title": "Budgetuppföljning januari–oktober 2026",
+  "subtitle": "Exempelkommun (fiktiv) – utfall mot budget per verksamhet, tusen kronor",
+  "expression": "institutionell",
+  "fictional": true,
+  "keywords": ["budgetuppföljning", "fiktivt exempel"],
+  "source": {
+    "name": "Fiktiva data för Exempelkommun (påhittade för demonstration)",
+    "retrieved": "2026-12-08",
+    "citation": "Fiktiva värden – inga verkliga uppgifter."
+  },
+  "data": {
+    "csv": "budget-exempelkommun.csv",
+    "sheet": "Data",
+    "table": "tblBudget",
+    "types": {"Månad": "text", "Belopp (tkr)": "number"},
+    "formats": {"Belopp (tkr)": "heltal"},
+    "names": {"d_verks": "Verksamhet", "d_manad": "Månad", "d_typ": "Typ", "d_belopp": "Belopp (tkr)"}
+  },
+  "sheets": [
+    {"name": "Utfall", "title": "Utfall per verksamhet och månad, tkr",
+     "rows": {"field": "Verksamhet"}, "columns": {"field": "Månad"}, "value": "Belopp (tkr)",
+     "filters": {"Typ": "Utfall"}, "agg": "sum", "number_format": "heltal", "change": [], "average_row": false,
+     "total_column": true, "total_label": "Summa jan–okt", "col_width": 9,
+     "chart": {"type": "pie", "title": "Andel av utfallet januari–oktober", "column": "total"}},
+    {"name": "Budget", "title": "Budget per verksamhet och månad (periodiserad), tkr",
+     "rows": {"field": "Verksamhet"}, "columns": {"field": "Månad"}, "value": "Belopp (tkr)",
+     "filters": {"Typ": "Budget"}, "agg": "sum", "number_format": "heltal", "change": [], "average_row": false,
+     "total_column": true, "total_label": "Summa jan–okt", "col_width": 9},
+    {"name": "Avvikelse", "title": "Avvikelse utfall minus budget, tkr (positivt = överskridande)",
+     "rows": {"field": "Verksamhet"}, "columns": {"field": "Månad"}, "formula": "{Utfall}-{Budget}",
+     "number_format": "+#,##0;-#,##0;0", "change": [], "average_row": false,
+     "total_column": true, "total_label": "Summa jan–okt", "col_width": 9,
+     "conditional": {"rule": {"operator": "greaterThan", "value": 50, "fill": "#F8D7CF"}},
+     "notes": ["Celler med rosa bakgrund: överskridande med mer än 50 tkr den månaden. Värdet står alltid i cellen."],
+     "chart": {"type": "bar", "title": "Avvikelse januari–oktober per verksamhet, tkr", "column": "total"}}
+  ],
+  "dashboard": {
+    "name": "Översikt",
+    "title": "Budgetuppföljning januari–oktober 2026",
+    "subtitle": "Exempelkommun – fiktiva siffror. Välj verksamhet.",
+    "selector": {"matrix": "Utfall", "label": "Verksamhet", "default": "Äldreomsorg"},
+    "kpis": [
+      {"label": "Utfall jan–okt, tkr", "matrix": "Utfall", "column": "total"},
+      {"label": "Budget jan–okt, tkr", "matrix": "Budget", "column": "total"},
+      {"label": "Avvikelse jan–okt, tkr", "matrix": "Avvikelse", "column": "total", "format": "+#,##0;-#,##0;0"},
+      {"label": "Utfall senaste månaden, tkr", "matrix": "Utfall"}
+    ],
+    "charts": [
+      {"type": "column", "title": "Utfall och budget per månad – vald verksamhet", "y_title": "tkr",
+       "series": [{"matrix": "Utfall", "row": "selected"}, {"matrix": "Budget", "row": "selected"}]},
+      {"type": "line", "title": "Avvikelse per månad – vald verksamhet", "y_title": "tkr",
+       "series": [{"matrix": "Avvikelse", "row": "selected"}]},
+      {"type": "pie", "title": "Andel av utfallet januari–oktober", "matrix": "Utfall", "column": "total"},
+      {"type": "bar", "title": "Avvikelse januari–oktober per verksamhet, tkr", "matrix": "Avvikelse", "column": "total"}
+    ]
+  },
+  "definitions": [
+    {"term": "Utfall", "definition": "Bokförda nettokostnader per månad (fiktiva)."},
+    {"term": "Budget", "definition": "Årsbudget periodiserad per månad efter säsongsmönster (fiktiv)."},
+    {"term": "Avvikelse", "definition": "Utfall minus budget. Positivt värde betyder att kostnaden är högre än budget."}
+  ],
+  "quality_notes": [
+    "FIKTIVA DATA. Siffrorna är påhittade och visar bara hur rapporten fungerar.",
+    "November och december saknas eftersom perioden inte är avslutad."
+  ]
+}

@@ -1,0 +1,17 @@
+# Demonstrationer för galleriet. Beslutsunderlaget är fiktivt (Exempelkommun). Kortrapporten bygger på verkliga
+# nyckeltal ur Kolada, hämtade 2026-12-08 via Kolada API v3 (källa och datum i dokumentet).
+demos:
+  - id: beslutsunderlag-exempelkommun
+    title: Visuellt beslutsunderlag – kvällsbemanning i hemtjänsten (fiktivt)
+    description: Institutionell layout med omslag, innehållsförteckning, nyckeltal, beslutsruta, linjediagram, faktaruta, jämförelsetabell, stapeldiagram med markering, citat och noter. Word-dokument med formatmallar.
+    command: ["{python}", "scripts/bygg_dokument.py", "tests/demo/beslutsunderlag-exempelkommun.json", "--ut", "{out}/beslutsunderlag-exempelkommun.docx"]
+    outputs: [beslutsunderlag-exempelkommun.docx]
+    expression: institutionell
+    data_sources: []
+  - id: hemtjanst-kortrapport
+    title: Kortrapport om hemtjänstens kostnad i sex kommuner (Kolada)
+    description: Vetenskaplig layout byggd från ett Markdown-utkast – faktaruta, tabell med källrad, liggande stapeldiagram med riket markerat, citat och slutnoter. Verkliga nyckeltal N21006 och N21826.
+    command: ["{python}", "scripts/bygg_dokument.py", "tests/demo/hemtjanst-kortrapport.md", "--ut", "{out}/hemtjanst-kortrapport.docx"]
+    outputs: [hemtjanst-kortrapport.docx]
+    expression: vetenskaplig
+    data_sources: [kolada-api-v3]

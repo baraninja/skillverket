@@ -1,0 +1,81 @@
+id: webbpresentation
+version: 0.1.0
+name:
+  sv: Webbpresentationer och scrollytelling
+  en: Web presentations and scrollytelling
+summary:
+  sv: Presentationer och datadrivna berättelser som en fristående HTML-fil – helskärmsbildspel med tangentbords- och pekstyrning, översikt, talarvy, stegvis visning, räknande nyckeltal, SVG-diagram och PDF-utskrift, eller scrollytelling där ett klistrat diagram byter tillstånd när läsaren rullar. Inga externa beroenden; följer reducerad rörelse och WCAG 2.2.
+  en: Presentations and data stories as one self-contained HTML file – full-screen slides with keyboard and touch navigation, overview, presenter view, fragments, animated counters, SVG charts and print to PDF, or scrollytelling where a sticky chart changes state as the reader scrolls. No external dependencies; respects reduced motion and WCAG 2.2.
+category: visual-communication
+tags: [webbpresentation, HTML, bildspel, keynote, scrollytelling, datastory, talarvy, SVG, diagram, prefers-reduced-motion, tillgänglighet, offline, fristående]
+audiences: [kommunikatorer, analytiker, statistiker, utredare, chefer, formgivare, pedagoger]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör en keynote i webbläsaren om befolkningsutvecklingen till regionens konferens.
+  - Gör en scrollytelling av årsrapportens tre viktigaste fynd till intranätet.
+  - Jag vill kunna mejla presentationen som en fil som fungerar utan internet.
+  - Bygg en HTML-presentation med talarvy och anteckningar.
+  - Gör om den här bildplanen till en webbpresentation i vår grafiska profil.
+inputs:
+  - Underlag och data med källor
+  - Storyline eller bildplan, mottagare och visningssätt
+  - Grafisk profil i JSON (valfritt)
+outputs:
+  - En fristående HTML-fil (bildspel eller scrollytelling)
+  - JSON-specifikation som kan byggas om när data uppdateras
+output_formats: [html, md, text]
+environments:
+  cli:
+    mode: full
+    produces: [html, md]
+    requires: [Python 3.10+, webbläsare för granskning (headless Chrome)]
+    fallback: Specifikation och text om Python saknas.
+  m365-chat:
+    mode: skript
+    produces: [html, md]
+    requires: [Kodtolken (Code Interpreter)]
+    fallback: Storyline, text per bild eller steg och specifikation (rad).
+    notes: Bara standardbiblioteket; filen finns bara under sessionen och granskas av användaren i webbläsaren.
+  m365-agent:
+    mode: skript
+    produces: [html, md]
+    requires: [Kodtolken aktiverad i agenten]
+    fallback: Storyline, text per bild eller steg och specifikation.
+  m365-cowork:
+    mode: skript
+    produces: [html, md]
+    requires: [Cowork med kodkörning]
+    fallback: Storyline, text per bild eller steg och specifikation.
+  m365-powerpoint:
+    mode: ej-stodd
+    produces: []
+    fallback: Använd presentationsdesign för presentationer i PowerPoint.
+  begransad:
+    mode: rad
+    produces: [text, md]
+    fallback: Storyline, bildplan eller scrollsekvenser med text per steg, diagramdata med källor och färdig specifikation – ingen fil skapas.
+shared_files:
+  - scripts/aiv_design.py
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: medel
+  notes: Datastories och presentationer kan påverka hur statistik uppfattas; dramaturgi och urval kan överdriva. Skillen kräver källor, fasta axlar, redovisad osäkerhet och mänsklig granskning. Talaranteckningar ligger i filen. Publicering kräver tillgänglighetsgranskning. Skriptet använder bara standardbiblioteket, läser lokala filer, gör inga nätverksanrop, raderar inget och skriver HTML utan externa resurser.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [wcag-2-2, en-301-549, dos-lagen-2018-1937, digg-digital-tillganglighet, mdn-prefers-reduced-motion, mdn-intersection-observer, myndigheternas-skrivregler, klarsprak-isof, uk-af-colours-in-charts, scb-pxwebapi-2]
+upstream: []
+related: [presentationsdesign, presentationsforbattring, statistikvisualisering, grafisk-profil, infografik, dashboarddesign, kartvisualisering, tillganglighetsgranskning, rapportskrivning, visuell-granskning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med skript för fristående HTML-bildspel (översikt, talarvy, fragment, räknare, SVG-diagram, utskrift) och scrollytelling, samt demos med SCB-data.}

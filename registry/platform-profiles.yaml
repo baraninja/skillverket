@@ -1,0 +1,123 @@
+# Exportprofiler och distributionsformer (ADR-0008).
+# Tekniska gränser tillämpas vid export av respektive plattformsgrupp – inte i källträdet.
+# Fakta om distributionsformer bygger på docs/research/plattformar.md och docs/research/office-copilot.md.
+# Märkning: officiell = officiell dokumentation, preview = förhandsversion, miljo = beror på tenant/licens.
+
+groups:
+  cli:
+    sv: CLI-miljöer (Claude Code, Codex, Gemini CLI)
+    constraints:
+      max_skill_md_lines: 500
+      max_file_bytes: 1000000
+      allowed_suffixes: null        # inga filtypsbegränsningar utöver säkerhetsskanningen
+      max_companion_files: null
+      max_depth: null
+    auto_exclude: []
+  m365:
+    sv: Microsoft 365 Copilot
+    constraints:
+      max_skill_md_chars: 20000
+      max_companion_files: 20       # strängaste gränsen (Copilot Cowork)
+      max_total_bytes: 10485760
+      max_file_bytes: 5242880
+      max_depth: 3
+      # Snittet av tillåtna filtyper i Copilot Chat/Agent Builder (ingen .svg) och i PowerPoint/Excel (ingen .png/.pdf),
+      # så att samma paket fungerar på alla ytor och i organisationspaket (docs/research/office-copilot.md avsnitt 8).
+      allowed_suffixes: [.md, .txt, .csv, .json, .xml, .html, .py, .js]
+      no_bom: true
+    # Filer som utesluts automatiskt ur M365-utgåvan. SKILL.md (efter plattformsfiltrering) får inte hänvisa till dem.
+    # Filer med andra filtyper utesluts automatiskt; SKILL.md (efter plattformsfiltrering) får inte hänvisa till dem.
+    auto_exclude: []
+    # Office-taggar som läggs i SKILL.md:s metadata.tags när skillen anger funktionsnivå för miljön (dokumenterat för Excel).
+    office_tags: {m365-powerpoint: powerpoint, m365-excel: excel, m365-word: word}
+
+# Distributionsformer. Varje skill som stöds av plattformen får en "utgåva" per form i catalog.json.
+editions:
+  - id: claude-code-plugin
+    platform: claude-code
+    sv: Claude Code – plugin från marketplace
+    install: {individual: true, team: true, organisation: true}
+    admin_approval: valfritt
+    admin_notes_sv: Organisationer kan styra tillåtna marketplaces och plugins via hanterade inställningar (managed settings).
+    licence_sv: Claude-abonnemang (Pro, Max, Team eller Enterprise) eller API-konto.
+    costs_sv: Ingår i abonnemang eller debiteras per token via API.
+    permissions_sv: Skript körs lokalt med användarens behörigheter efter godkännande i Claude Code.
+    package: plugins/<plugin>
+    status_basis: officiell
+  - id: codex-plugin
+    platform: codex
+    sv: Codex – plugin från marketplace
+    install: {individual: true, team: true, organisation: true}
+    admin_approval: valfritt
+    admin_notes_sv: Organisationer kan begränsa plugins och marketplaces i Codex-konfigurationen.
+    licence_sv: ChatGPT-abonnemang med Codex eller OpenAI API-konto.
+    costs_sv: Ingår i abonnemang eller debiteras per token via API.
+    permissions_sv: Skript körs lokalt i Codex sandlåda enligt vald godkännandenivå.
+    package: plugins/<plugin>
+    status_basis: officiell
+  - id: gemini-extension
+    platform: gemini-cli
+    sv: Gemini CLI – extension eller skills-installation
+    install: {individual: true, team: true, organisation: false}
+    admin_approval: nej
+    admin_notes_sv: Ingen central administration dokumenterad för skills; distribueras via git eller release-arkiv.
+    licence_sv: Google-konto (gratisnivå) eller Gemini API/Vertex AI.
+    costs_sv: Gratisnivå med kvoter, annars per token.
+    permissions_sv: Gemini frågar om samtycke när en skill aktiveras.
+    package: packages/gemini/<plugin>-<version>.zip
+    status_basis: officiell
+  - id: m365-personal
+    platform: m365-copilot
+    sv: Copilot Chat – personlig skill
+    install: {individual: true, team: false, organisation: false}
+    admin_approval: nej
+    admin_notes_sv: Administratören kan stänga av skills för tenanten. Inte tillgängligt i tenanter med Information Barriers.
+    licence_sv: Microsoft 365 Copilot-licens (Premium). Fungerar inte i kostnadsfria Copilot Chat (Basic).
+    costs_sv: Ingår i licensen.
+    permissions_sv: Skript körs i Microsofts sandlåda utan nätverk. Skillfilerna lagras i tenantens SharePoint Embedded.
+    package: packages/m365/<skill>-<version>.zip
+    status_basis: officiell
+  - id: m365-office-app
+    platform: m365-copilot
+    sv: Copilot i PowerPoint och Excel – personlig skill
+    install: {individual: true, team: false, organisation: false}
+    admin_approval: nej
+    admin_notes_sv: Skills sparas i användarens OneDrive-mapp Skills. PowerPoint väljer skills via + > Välj skills, Excel via @namn. Kan också distribueras centralt med plugin-app-paketet.
+    licence_sv: Microsoft 365 Copilot-licens.
+    costs_sv: Ingår i licensen.
+    permissions_sv: Copilot redigerar den öppna filen. Om skillens skript körs i PowerPoint-appen är inte dokumenterat – AI-verkstadens Office-skills fungerar därför med enbart instruktioner i apparna.
+    package: packages/m365/<skill>-<version>.zip
+    status_basis: officiell
+  - id: m365-agent-builder
+    platform: m365-copilot
+    sv: Agent Builder – delad agent med upp till 8 skills
+    install: {individual: true, team: true, organisation: false}
+    admin_approval: nej
+    admin_notes_sv: Delning av agenter kan begränsas av tenantpolicy.
+    licence_sv: Microsoft 365-prenumeration med Copilot Chat räcker för agenten. Kunskap från SharePoint eller inbäddade filer kräver licens eller betalning per användning.
+    costs_sv: Ingen extra kostnad för skills; vissa kapabiliteter debiteras via Copilot Credits.
+    permissions_sv: Som personlig skill. Användare som agenten delas med ser skillens instruktioner.
+    package: packages/m365-agent-builder/<paket>-agent-builder.zip
+    status_basis: officiell
+  - id: m365-declarative-agent
+    platform: m365-copilot
+    sv: Deklarativ agent – app-paket (Agents Toolkit)
+    install: {individual: false, team: true, organisation: true}
+    admin_approval: ja
+    admin_notes_sv: Sidladdning kräver att "Upload custom apps" är tillåtet. Organisationsdistribution kräver att en administratör laddar upp och godkänner app-paketet.
+    licence_sv: Som Agent Builder.
+    costs_sv: Som Agent Builder.
+    permissions_sv: Appen begär inga behörigheter utöver Copilot. Inga API-anrop eller connectors ingår i AI-verkstadens paket.
+    package: packages/m365-app/<paket>-agent.zip
+    status_basis: officiell
+  - id: m365-plugin
+    platform: m365-copilot
+    sv: Plugin-app-paket med skills (Cowork och Copilot Chat)
+    install: {individual: false, team: true, organisation: true}
+    admin_approval: ja
+    admin_notes_sv: Laddas upp i Microsoft 365 administrationscenter (Agenter > Verktyg > Register) och tilldelas alla eller utvalda användare och grupper. Samma paket når Copilot Chat, Cowork, PowerPoint och Excel. Cowork är en förhandsversion och använder inom EU Data Boundary endast GPT-modeller.
+    licence_sv: Microsoft 365 Copilot-licens per användare.
+    costs_sv: Ingår i licensen; Cowork debiteras dessutom användningsbaserat enligt Microsofts FAQ (2026-12-02).
+    permissions_sv: Som personlig skill.
+    package: packages/m365-plugin/<paket>-plugin.zip
+    status_basis: preview

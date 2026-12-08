@@ -1,0 +1,19 @@
+id: scb-skyddsmetoder-rojandekontroll
+title: Skyddsmetoder för röjandekontroll
+author_org: SCB – Statistiska centralbyrån
+url: https://www.scb.se/dokumentation/statistiska-metoder/skyddsmetoder-for-rojandekontroll/
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: null
+version: null
+license_or_reuse: Offentlig webbsida – hänvisa och sammanfatta med egna ord.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- kartvisualisering
+supports_claims:
+- SCB använder bland annat aggregering, Cell Key Method (CKM) och avrundning för att skydda uppgifter om enskilda i statistiken
+- Med CKM justeras statistikvärden större än noll slumpmässigt med ett heltal mellan −3 och 3, vilket gör att redovisade totaler inte alltid är lika med summan av delarna och att andelar baserade på låga frekvenser ska tolkas med försiktighet
+- Enligt SCB:s tabellnot till befolkningstabellerna (t.ex. TAB628) tillförs från och med referensåret 2025 en liten kontrollerad slumpmässig osäkerhet med CKM
+limitations: Sidan anger inget publiceringsdatum. Tabellnoten om CKM från 2025 lästes i PxWebApi-metadata för TAB628 den 2026-12-08.
+verification_status: verified

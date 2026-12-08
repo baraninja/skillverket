@@ -1,7 +1,7 @@
 import zipfile
 
 from conftest import PILOT, load
-from tooling.aiv import build, platforms
+from tooling.aiv import profiles, build, platforms
 from tooling.aiv.evaluate import case_passed, run_checks
 
 
@@ -26,10 +26,11 @@ def test_deterministic_zip(tmp_path):
 
 
 def test_m365_check_flags_disallowed_types(tmp_path):
-    pkg = build.normalized_package(load(PILOT), tmp_path)
-    assert platforms.m365_check(pkg) == []
-    (pkg / "references" / "bild.svg").write_text("<svg/>", encoding="utf-8")
-    assert any(".svg" in p for p in platforms.m365_check(pkg))
+    pkg = build.normalized_package(load(PILOT), tmp_path, "m365")
+    files = {p.relative_to(pkg).as_posix(): p.stat().st_size for p in pkg.rglob("*") if p.is_file()}
+    assert profiles.check_package("m365", files, (pkg / "SKILL.md").read_text(encoding="utf-8")) == []
+    files["references/bild.svg"] = 6
+    assert any(".svg" in p for p in profiles.check_package("m365", files, ""))
 
 
 def test_sources_md_groups_by_normative_status(tmp_path):

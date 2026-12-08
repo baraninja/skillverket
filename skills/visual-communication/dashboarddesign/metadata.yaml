@@ -1,0 +1,91 @@
+id: dashboarddesign
+version: 0.1.0
+name:
+  sv: Dashboards för verksamhetsuppföljning
+  en: Dashboards for performance monitoring
+summary:
+  sv: Utformar och bygger dashboards för verksamhetsuppföljning – syfte och målgrupp, urval av nyckeltal, översikt före detalj, nyckeltalsrutor med jämförelse mot mål, föregående period och riket, sparklines, status med symbol och text, filter, uppdateringsrytm och datakvalitet – med ett skript som gör en fristående interaktiv HTML-dashboard och anvisningar för Excel med Copilot.
+  en: Designs and builds dashboards for performance monitoring – purpose and audience, KPI selection, overview before detail, KPI tiles compared with targets, previous period and national figures, sparklines, status with symbol and text, filters, update cadence and data quality – with a script that produces a self-contained interactive HTML dashboard and guidance for Excel with Copilot.
+category: visual-communication
+tags: [dashboard, instrumentpanel, verksamhetsuppföljning, nyckeltal, KPI, styrkort, månadsuppföljning, Kolada, sparklines, status, målvärde, jämförelse, filter, interaktiv HTML, Excel, pivottabell, Power BI, tillgänglighet]
+audiences: [chefer, verksamhetsutvecklare, analytiker, ekonomer, kvalitetsutvecklare, politiker, utredare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Bygg en dashboard för äldreomsorgen med Koladas nyckeltal där vi jämför oss med liknande kommuner och riket.
+  - Vi vill följa sjukfrånvaro, budget och personalkontinuitet per enhet varje månad. Hur ska dashboarden se ut?
+  - Vilka nyckeltal ska vara med på nämndens styrkort, och hur visar vi om vi når målen?
+  - Gör om vår Excelfil med månadssiffror till en interaktiv dashboard som chefer kan filtrera.
+  - Hjälp mig bygga en dashboard i Excel med pivottabeller och utsnitt.
+  - Granska vår dashboard – den har 24 mätare i rött, gult och grönt.
+inputs:
+  - Data i långt format (enhet, period, mått, värde) som CSV, Excel eller JSON
+  - Syfte, målgrupp och uppdateringsrytm
+  - Nyckeltal med definition, riktning, mål och källa för målet
+outputs:
+  - Dashboardplan med syfte, målgrupp, nyckeltal och förvaltning
+  - Fristående interaktiv HTML-dashboard med filter, rutor, diagram, tabell, CSV-export och utskriftsvy
+  - Valideringsrapport om saknade värden, luckor och brister i specifikationen
+  - Anvisningar för Excel-dashboard med Copilot
+output_formats: [html, csv, md, text, xlsx]
+environments:
+  cli:
+    mode: full
+    produces: [html, csv, md]
+    requires: [Python 3.10+, webbläsare för förhandsgranskning]
+    fallback: Dashboardplan och specifikation i Markdown.
+  m365-chat:
+    mode: skript
+    produces: [html, csv, md]
+    requires: [Kodtolken (Code Interpreter)]
+    fallback: Dashboardplan, statusberäkning och specifikation som text (rad).
+    notes: Skriptet använder bara standardbiblioteket; HTML-filen laddas ner under sessionen.
+  m365-agent:
+    mode: skript
+    produces: [html, csv, md]
+    requires: [Kodtolken aktiverad i agenten]
+    fallback: Dashboardplan och specifikation som text.
+  m365-cowork:
+    mode: skript
+    produces: [html, csv, md]
+    requires: [Cowork med kodkörning]
+    fallback: Dashboardplan och specifikation som text.
+  m365-excel:
+    mode: instruktion
+    produces: [xlsx]
+    requires: [Excel för Microsoft 365 med Copilot, beräkning satt till Automatiskt]
+    fallback: Användaren lägger till utsnitt själv via Infoga > Utsnitt.
+    notes: Copilot i Excel kan skapa diagram, pivottabeller, villkorsstyrd formatering, formler och dashboards; utsnitt är inte dokumenterade som Copilot-förmåga.
+  m365-powerpoint:
+    mode: instruktion
+    produces: [pptx]
+    requires: [Copilot i PowerPoint]
+    fallback: Två–tre nyckeltal med jämförelse per bild i stället för en dashboard.
+  begransad:
+    mode: rad
+    produces: [text, md]
+    fallback: Dashboardplan, nyckeltalsurval, layout i text, statusregler, färdig specifikation och status beräknad för hand – ingen fil byggs.
+shared_files:
+  - scripts/aiv_design.py
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: medel
+  notes: Dashboards används i styrning och kan leda till felslut om mått, mål, jämförelser eller status är fel eller saknar sammanhang. Skillen kräver definitioner, riktning, källor för mål, synliga saknade värden och kvalitetsnoter, och att verksamhet och dataägare granskar innan publicering. Uppföljning på individnivå avböjs. Skriptet läser bara lokala filer, gör inga nätverksanrop och raderar inget.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [uk-af-building-dashboards, uk-af-testing-dashboards, uk-af-data-visualisation-charts, uk-af-colours-in-charts, uk-analysis-function-guidance, okabe-ito-2008-cud, wcag-2-2, dos-lagen-2018-1937, microsoft-copilot-excel, kolada-api-v3, kolada-rka, socialstyrelsen-vad-tycker-de-aldre, skolverket-statistik, myndigheternas-skrivregler]
+upstream: []
+related: [verksamhetsuppfoljning, nyckeltalsanalys, excel-rapport, avancerade-diagram, statistikvisualisering, kommunanalys, svenska-datakallor, grafisk-profil, presentationsdesign, tillganglighetsgranskning, rojanderiskbedomning, datakvalitetsgranskning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med metod, skript för interaktiv HTML-dashboard, Excel-anvisningar för Copilot och demos med Kolada-data och ett fiktivt exempel.}

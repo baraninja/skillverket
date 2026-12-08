@@ -1,0 +1,84 @@
+id: presentationsforbattring
+version: 0.1.0
+name:
+  sv: Förbättring av befintliga presentationer
+  en: Improving existing presentations
+summary:
+  sv: Analyserar en befintlig PowerPoint bild för bild – textmängd, teckenstorlek, typsnitt, färger, kontrast, alt-text, rubriker, överlapp, läsordning och mallrester – ger en prioriterad åtgärdslista, gör säkra automatiska rättningar i en ny fil och leder omarbetningen till budskapsrubriker och tydligare bilder via ett specifikationsutkast.
+  en: Analyses an existing PowerPoint slide by slide – word count, font size, fonts, colours, contrast, alt text, titles, overlaps, reading order and template leftovers – gives a prioritised action list, applies safe automatic fixes to a new file and guides restructuring towards message titles and clearer slides through a specification draft.
+category: visual-communication
+tags: [presentation, PowerPoint, pptx, granskning, förbättring, tillgänglighet, kontrast, alt-text, läsordning, textmängd, budskapsrubrik, omarbetning, WCAG]
+audiences: [handlaggare, utredare, chefer, kommunikatorer, analytiker, pedagoger, formgivare, medarbetare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Kan du granska min presentation till nämnden? Jag tror det är för mycket text.
+  - Gör den här PowerPoint-filen tillgänglig – kontrast, alt-text och rubriker.
+  - Rätta teckenstorlekar och typsnitt i presentationen men ändra inte innehållet.
+  - Gör om lägesrapporten så att den blir tydligare, med budskapsrubriker.
+  - Jag är i PowerPoint – hjälp mig att förbättra bilderna med Copilot.
+inputs:
+  - Befintlig presentation (.pptx), eller bilder och text från den
+  - Syfte och mottagare, mall eller grafisk profil (valfritt)
+  - Hur mycket som får ändras (bara form eller även innehåll)
+outputs:
+  - Analysrapport med prioriterad åtgärdslista (Markdown) och analysdata (JSON)
+  - Förbättrad kopia (.pptx) med ändringslogg
+  - Omarbetningsförslag eller specifikationsutkast för presentationsdesign
+output_formats: [pptx, md, text]
+environments:
+  cli:
+    mode: full
+    produces: [pptx, md]
+    requires: [Python 3.10+, python-pptx]
+    fallback: Manuell granskning mot kontrollpunkterna om python-pptx saknas.
+  m365-chat:
+    mode: skript
+    produces: [pptx, md]
+    requires: [Kodtolken (Code Interpreter) med python-pptx, uppladdad .pptx]
+    fallback: Granskning utifrån inklistrad text (rad).
+    notes: Filerna finns bara under sessionen och måste laddas ner.
+  m365-agent:
+    mode: skript
+    produces: [pptx, md]
+    requires: [Kodtolken aktiverad i agenten]
+    fallback: Granskning utifrån inklistrad text.
+  m365-cowork:
+    mode: skript
+    produces: [pptx, md]
+    requires: [Cowork med kodkörning]
+    fallback: Granskning utifrån inklistrad text.
+  m365-powerpoint:
+    mode: instruktion
+    produces: [pptx]
+    requires: [Copilot i PowerPoint]
+    fallback: Prioriterad åtgärdslista och prompter per bild; användaren rättar teckenstorlek, kontrast, alt-text och läsordning själv.
+    notes: Skripten körs inte i appen; mätbar analys kräver Chat eller Cowork.
+  begransad:
+    mode: rad
+    produces: [text, md]
+    fallback: Granskning mot kontrollpunkterna utifrån beskrivning eller inklistrad text, omskrivna rubriker och texter – mått som teckenstorlek och kontrast kan inte mätas.
+shared_files:
+  - scripts/aiv_design.py
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: medel
+  notes: Presentationer används i beslutsunderlag; omskrivning kan ändra innebörd. Skillen rättar bara form automatiskt, föreslår innehållsändringar för godkännande, lägger inte till fakta och skriver aldrig över originalet. Påminner om att talaranteckningar och dolda bilder följer med filen och kan bli allmän handling. Skripten läser bara lokala filer, gör inga nätverksanrop och raderar inga filer.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [wcag-2-2, en-301-549, dos-lagen-2018-1937, digg-digital-tillganglighet, microsoft-powerpoint-tillganglighet, microsoft-copilot-powerpoint, microsoft-copilot-powerpoint-skills, myndigheternas-skrivregler, klarsprak-isof, tf-1949-105, python-pptx, ecma-376-office-open-xml]
+upstream: []
+related: [presentationsdesign, webbpresentation, tillganglighetsgranskning, klarsprak, grafisk-profil, statistikvisualisering, visuell-granskning, dokumentdesign]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med analysskript (prioriterad åtgärdslista och specifikationsutkast), skript för säkra automatiska rättningar, omarbetningsmetod och demo med fiktiv presentation.}

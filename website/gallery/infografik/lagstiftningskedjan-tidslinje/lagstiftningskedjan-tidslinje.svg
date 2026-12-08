@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 960 540" role="img" aria-labelledby="svg-titel svg-beskr" xml:lang="sv" font-family="Verdana, 'Segoe UI', sans-serif"><title id="svg-titel">Så blir en lag</title><desc id="svg-beskr">Så blir en lag. Lagstiftningskedjan i typfallet för ett lagförslag från regeringen – med en tänkt tidsplan Tidslinje: Feb 2027 Kommittédirektiv; Mars 2028 Betänkande (SOU); Juni 2028 Remiss; Dec 2028 Lagrådsremiss; Feb 2029 Proposition; Maj 2029 Riksdagsbeslut; 1 jan 2030 Ikraftträdande. Process i steg: 1. Motioner i riksdagen; 2. Utskott; 3. Kammaren; 4. SFS. Bra att veta.  Lagar som bygger på EU-beslut börjar ofta med ett förslag från kommissionen. Lagrådets yttrande kan i vissa fall undvaras. Källa: Regeringskansliet, Beskrivning av stegen i lagstiftningskedjan; Sveriges riksdag, Beslutar om lagar (båda lästa 2026-12-08)..</desc><defs><marker id="pil-9A9FA5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9A9FA5"/></marker><marker id="pil-7A858C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7A858C"/></marker></defs><rect x="0" y="0" width="960" height="540" fill="#FFFFFF"/><rect x="43.2" y="43.2" width="36" height="4" rx="0" fill="#00796B"/>
+<text x="43.2" y="81.99" font-size="31.9" fill="#1E2A38" text-anchor="start" font-weight="700"><tspan x="43.2" dy="0">Så blir en lag</tspan></text>
+<text x="43.2" y="110.95" font-size="14" fill="#51606F" text-anchor="start"><tspan x="43.2" dy="0">Lagstiftningskedjan i typfallet för ett lagförslag från regeringen – med en tänkt tidsplan</tspan></text>
+<g id="modul-1-tidslinje" role="group" aria-label="Tidslinje: Feb 2027 Kommittédirektiv; Mars 2028 Betänkande (SOU); Juni 2028 Remiss; Dec 2028 Lagrådsremiss; Feb 2029 Proposition; Maj 2029 Riksdagsbeslut; 1 jan 2030 Ikraftträdande.">
+<polyline points="43.2,213.92 916.8,213.92" fill="none" stroke="#9A9FA5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pil-9A9FA5)"/>
+<polyline points="105.6,198.92 105.6,208.42" fill="none" stroke="#9A9FA5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="150.53" y="164.39" font-size="11.5" fill="#00796B" text-anchor="middle" font-weight="700"><tspan x="150.53" dy="0">Feb 2027</tspan></text>
+<text x="150.53" y="178.48" font-size="11.5" fill="#1E2A38" text-anchor="middle" font-weight="700"><tspan x="150.53" dy="0">Kommittédirektiv</tspan></text>
+<text x="150.53" y="192.77" font-size="9" fill="#51606F" text-anchor="middle"><tspan x="150.53" dy="0">Regeringen tillsätter en utredning</tspan></text>
+<ellipse cx="105.6" cy="213.92" rx="5.5" ry="5.5" fill="#00796B" stroke="#FFFFFF" stroke-width="2"/>
+<polyline points="230.4,219.42 230.4,228.92" fill="none" stroke="#9A9FA5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="230.4" y="242.27" font-size="11.5" fill="#00796B" text-anchor="middle" font-weight="700"><tspan x="230.4" dy="0">Mars 2028</tspan></text>
+<text x="230.4" y="256.36" font-size="11.5" fill="#1E2A38" text-anchor="middle" font-weight="700"><tspan x="230.4" dy="0">Betänkande (SOU)</tspan></text>
+<text x="230.4" y="270.64" font-size="9" fill="#51606F" text-anchor="middle"><tspan x="230.4" dy="0">Utredningen lämnar förslag</tspan></text>
+<ellipse cx="230.4" cy="213.92" rx="5.5" ry="5.5" fill="#00796B" stroke="#FFFFFF" stroke-width="2"/>
+<polyline points="355.2,198.92 355.2,208.42" fill="none" stroke="#9A9FA5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="355.2" y="164.39" font-size="11.5" fill="#00796B" text-anchor="middle" font-weight="700"><tspan x="355.2" dy="0">Juni 2028</tspan></text>
+<text x="355.2" y="178.48" font-size="11.5" fill="#1E2A38" text-anchor="middle" font-weight="700"><tspan x="355.2" dy="0">Remiss</tspan></text>
+<text x="355.2" y="192.77" font-size="9" fill="#51606F" text-anchor="middle"><tspan x="355.2" dy="0">Berörda yttrar sig</tspan></text>
+<ellipse cx="355.2" cy="213.92" rx="5.5" ry="5.5" fill="#00796B" stroke="#FFFFFF" stroke-width="2"/>
+<polyline points="480,219.42 480,228.92" fill="none" stroke="#9A9FA5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="480" y="242.27" font-size="11.5" fill="#00796B" text-anchor="middle" font-weight="700"><tspan x="480" dy="0">Dec 2028</tspan></text>
+<text x="480" y="256.36" font-size="11.5" fill="#1E2A38" text-anchor="middle" font-weight="700"><tspan x="480" dy="0">Lagrådsremiss</tspan></text>
+<text x="480" y="270.64" font-size="9" fill="#51606F" text-anchor="middle"><tspan x="480" dy="0">Lagrådet granskar</tspan></text>
+<ellipse cx="480" cy="213.92" rx="5.5" ry="5.5" fill="#00796B" stroke="#FFFFFF" stroke-width="2"/>
+<polyline points="604.8,198.92 604.8,206.92" fill="none" stroke="#9A9FA5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="604.8" y="164.39" font-size="11.5" fill="#F2A900" text-anchor="middle" font-weight="700"><tspan x="604.8" dy="0">Feb 2029</tspan></text>
+<text x="604.8" y="178.48" font-size="11.5" fill="#1E2A38" text-anchor="middle" font-weight="700"><tspan x="604.8" dy="0">Proposition</tspan></text>
+<text x="604.8" y="192.77" font-size="9" fill="#51606F" text-anchor="middle"><tspan x="604.8" dy="0">Förslaget går till riksdagen</tspan></text>
+<ellipse cx="604.8" cy="213.92" rx="7" ry="7" fill="#F2A900" stroke="#FFFFFF" stroke-width="2"/>
+<polyline points="729.6,219.42 729.6,228.92" fill="none" stroke="#9A9FA5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="729.6" y="242.27" font-size="11.5" fill="#00796B" text-anchor="middle" font-weight="700"><tspan x="729.6" dy="0">Maj 2029</tspan></text>
+<text x="729.6" y="256.36" font-size="11.5" fill="#1E2A38" text-anchor="middle" font-weight="700"><tspan x="729.6" dy="0">Riksdagsbeslut</tspan></text>
+<text x="729.6" y="270.64" font-size="9" fill="#51606F" text-anchor="middle"><tspan x="729.6" dy="0">Kammaren beslutar</tspan></text>
+<ellipse cx="729.6" cy="213.92" rx="5.5" ry="5.5" fill="#00796B" stroke="#FFFFFF" stroke-width="2"/>
+<polyline points="854.4,198.92 854.4,208.42" fill="none" stroke="#9A9FA5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="809.47" y="164.39" font-size="11.5" fill="#00796B" text-anchor="middle" font-weight="700"><tspan x="809.47" dy="0">1 jan 2030</tspan></text>
+<text x="809.47" y="178.48" font-size="11.5" fill="#1E2A38" text-anchor="middle" font-weight="700"><tspan x="809.47" dy="0">Ikraftträdande</tspan></text>
+<text x="809.47" y="192.77" font-size="9" fill="#51606F" text-anchor="middle"><tspan x="809.47" dy="0">Lagen börjar gälla</tspan></text>
+<ellipse cx="854.4" cy="213.92" rx="5.5" ry="5.5" fill="#00796B" stroke="#FFFFFF" stroke-width="2"/>
+</g>
+<g id="modul-2-process" role="group" aria-label="Process i steg: 1. Motioner i riksdagen; 2. Utskott; 3. Kammaren; 4. SFS.">
+<rect x="43.2" y="306.05" width="574.48" height="125.9" rx="10.8" fill="#EAF4F2"/>
+<ellipse cx="125.51" cy="342.05" rx="22" ry="22" fill="#00796B"/>
+<polygon points="117.81,331.05 128.26,331.05 133.76,336.55 133.76,353.05 117.81,353.05" fill="#FFFFFF" stroke-linejoin="round"/>
+<polygon points="127.71,331.6 133.21,337.1 127.71,337.1" fill="#00796B" stroke-linejoin="round"/>
+<rect x="121.11" y="340.95" width="9.35" height="1.76" rx="0.55" fill="#00796B"/>
+<rect x="121.11" y="344.8" width="9.35" height="1.76" rx="0.55" fill="#00796B"/>
+<rect x="121.11" y="348.65" width="6.05" height="1.76" rx="0.55" fill="#00796B"/>
+<polyline points="153.51,342.05 234.13,342.05" fill="none" stroke="#7A858C" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pil-7A858C)"/>
+<text x="125.51" y="384.68" font-size="11.5" fill="#1E2A38" text-anchor="middle" font-weight="700"><tspan x="125.51" dy="0">1. Motioner i</tspan><tspan x="125.51" dy="14.38">riksdagen</tspan></text>
+<text x="125.51" y="414.57" font-size="9" fill="#51606F" text-anchor="middle"><tspan x="125.51" dy="0">Följdmotioner inom 15 dagar</tspan></text>
+<ellipse cx="262.13" cy="342.05" rx="22" ry="22" fill="#00796B"/>
+<ellipse cx="256.19" cy="338.22" rx="2.85" ry="2.85" fill="#FFFFFF"/>
+<polygon points="250.25,351.92 250.25,346.94 250.45,345.4 251.05,343.97 251.99,342.73 253.22,341.79 254.65,341.2 256.19,341 257.73,341.2 259.16,341.79 260.39,342.73 261.33,343.97 261.93,345.4 262.13,346.94 262.13,351.92" fill="#FFFFFF" stroke-linejoin="round"/>
+<ellipse cx="268.07" cy="338.22" rx="2.85" ry="2.85" fill="#FFFFFF"/>
+<polygon points="262.13,351.92 262.13,346.94 262.33,345.4 262.93,343.97 263.87,342.73 265.1,341.79 266.53,341.2 268.07,341 269.61,341.2 271.04,341.79 272.27,342.73 273.21,343.97 273.81,345.4 274.01,346.94 274.01,351.92" fill="#FFFFFF" stroke-linejoin="round"/>
+<ellipse cx="262.13" cy="335.86" rx="4.99" ry="4.99" fill="#00796B"/>
+<polygon points="253.71,354.02 253.3,347.02 253.53,344.73 254.35,342.56 255.73,340.66 257.57,339.17 259.76,338.23 262.13,337.9 264.5,338.23 266.69,339.17 268.53,340.66 269.91,342.56 270.73,344.73 270.96,347.02 270.55,354.02" fill="#00796B" stroke-linejoin="round"/>
+<ellipse cx="262.13" cy="335.86" rx="3.56" ry="3.56" fill="#FFFFFF"/>
+<polygon points="254.71,352.99 254.71,346.75 254.96,344.83 255.7,343.04 256.88,341.5 258.42,340.32 260.21,339.58 262.13,339.33 264.05,339.58 265.84,340.32 267.38,341.5 268.56,343.04 269.3,344.83 269.56,346.75 269.56,352.99" fill="#FFFFFF" stroke-linejoin="round"/>
+<polyline points="290.13,342.05 370.75,342.05" fill="none" stroke="#7A858C" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pil-7A858C)"/>
+<text x="262.13" y="384.68" font-size="11.5" fill="#1E2A38" text-anchor="middle" font-weight="700"><tspan x="262.13" dy="0">2. Utskott</tspan></text>
+<text x="262.13" y="400.2" font-size="9" fill="#51606F" text-anchor="middle"><tspan x="262.13" dy="0">Betänkande</tspan></text>
+<ellipse cx="398.75" cy="342.05" rx="22" ry="22" fill="#00796B"/>
+<ellipse cx="398.75" cy="342.05" rx="11" ry="11" fill="#FFFFFF"/>
+<polygon points="392.7,342.6 394.9,340.4 397.43,342.93 402.93,337.43 405.13,339.63 397.43,347.33" fill="#00796B" stroke-linejoin="round"/>
+<polyline points="426.75,342.05 507.37,342.05" fill="none" stroke="#7A858C" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pil-7A858C)"/>
+<text x="398.75" y="384.68" font-size="11.5" fill="#1E2A38" text-anchor="middle" font-weight="700"><tspan x="398.75" dy="0">3. Kammaren</tspan></text>
+<text x="398.75" y="400.2" font-size="9" fill="#51606F" text-anchor="middle"><tspan x="398.75" dy="0">Beslut</tspan></text>
+<ellipse cx="535.37" cy="342.05" rx="22" ry="22" fill="#00796B"/>
+<rect x="525.47" y="333.8" width="19.8" height="18.7" rx="2.2" fill="#FFFFFF"/>
+<rect x="527.67" y="339.3" width="15.4" height="11" rx="0.66" fill="#00796B"/>
+<rect x="529.87" y="331.05" width="2.2" height="5.5" rx="0.88" fill="#FFFFFF"/>
+<rect x="538.67" y="331.05" width="2.2" height="5.5" rx="0.88" fill="#FFFFFF"/>
+<rect x="529.32" y="340.95" width="2.64" height="2.42" rx="0.33" fill="#FFFFFF"/>
+<rect x="533.61" y="340.95" width="2.64" height="2.42" rx="0.33" fill="#FFFFFF"/>
+<rect x="537.9" y="340.95" width="2.64" height="2.42" rx="0.33" fill="#FFFFFF"/>
+<rect x="529.32" y="344.91" width="2.64" height="2.42" rx="0.33" fill="#FFFFFF"/>
+<rect x="533.61" y="344.91" width="2.64" height="2.42" rx="0.33" fill="#FFFFFF"/>
+<rect x="537.9" y="344.91" width="2.64" height="2.42" rx="0.33" fill="#FFFFFF"/>
+<text x="535.37" y="384.68" font-size="11.5" fill="#1E2A38" text-anchor="middle" font-weight="700"><tspan x="535.37" dy="0">4. SFS</tspan></text>
+<text x="535.37" y="400.2" font-size="9" fill="#51606F" text-anchor="middle"><tspan x="535.37" dy="0">Lagen publiceras</tspan></text>
+</g>
+<g id="modul-3-text" role="group" aria-label="Bra att veta.  Lagar som bygger på EU-beslut börjar ofta med ett förslag från kommissionen. Lagrådets yttrande kan i vissa fall undvaras.">
+<rect x="641.44" y="306.05" width="275.36" height="125.9" rx="10.8" fill="#EAF4F2"/>
+<text x="655.44" y="333.1" font-size="14.5" fill="#1E2A38" text-anchor="start" font-weight="700"><tspan x="655.44" dy="0">Bra att veta</tspan></text>
+<ellipse cx="658.44" cy="354.58" rx="2.4" ry="2.4" fill="#00796B"/>
+<text x="666.44" y="358.66" font-size="11.5" fill="#1E2A38" text-anchor="start"><tspan x="666.44" dy="0">Lagar som bygger på EU-beslut börjar</tspan><tspan x="666.44" dy="15.53">ofta med ett förslag från kommissionen.</tspan></text>
+<ellipse cx="658.44" cy="389.63" rx="2.4" ry="2.4" fill="#00796B"/>
+<text x="666.44" y="393.71" font-size="11.5" fill="#1E2A38" text-anchor="start"><tspan x="666.44" dy="0">Lagrådets yttrande kan i vissa fall</tspan><tspan x="666.44" dy="15.53">undvaras.</tspan></text>
+</g>
+<rect x="43.2" y="470.14" width="873.6" height="0.8" rx="0" fill="#BCBFC3"/>
+<text x="43.2" y="486.91" font-size="9" fill="#1E2A38" text-anchor="start"><tspan x="43.2" dy="0">Källa: Regeringskansliet, Beskrivning av stegen i lagstiftningskedjan; Sveriges riksdag, Beslutar om lagar (båda lästa 2026-12-08).</tspan></text>
+<text x="43.2" y="502.06" font-size="9" fill="#51606F" text-anchor="start"><tspan x="43.2" dy="0">Fiktiv tidsplan för illustration. Alla förslag går inte igenom alla steg.</tspan></text>
+<text x="916.8" y="486.24" font-size="9" fill="#51606F" text-anchor="end" font-weight="700"><tspan x="916.8" dy="0">AI-verkstaden – demo</tspan></text></svg>

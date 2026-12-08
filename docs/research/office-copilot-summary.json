@@ -1,0 +1,538 @@
+{
+  "generated": "2026-12-08",
+  "access_date": "2026-12-08",
+  "complements": "docs/research/plattformar.md section 5",
+  "surfaces": [
+    {
+      "id": "powerpoint",
+      "name": "Copilot in PowerPoint",
+      "loads_skills": true,
+      "install_modes": [
+        "personal upload (+ > Choose skills > Manage skills > Add skill; saved to OneDrive Skills folder)",
+        "paste skill text",
+        "OneDrive Skills folder (Custom skills > Create OneDrive folder)",
+        "admin deployment of M365 app package with agentSkills (all users or users/groups)",
+        "Brand Kit skills (mechanism undocumented)"
+      ],
+      "built_in_skills": [
+        "Review Presentation",
+        "Prepare for Questions",
+        "Visualize Slide"
+      ],
+      "limits": {
+        "folder_name_must_equal_name": true,
+        "zip_allowed_types_examples": [
+          "md",
+          "txt",
+          "csv",
+          "json",
+          "xml",
+          "html",
+          "svg",
+          "py",
+          "js"
+        ],
+        "zip_disallowed": [
+          "png",
+          "pdf",
+          "nested zip"
+        ],
+        "size_or_count": "not stated",
+        "script_execution_in_app": "unknown"
+      },
+      "office_capabilities": {
+        "create_from_prompt": "documented",
+        "create_from_word_file": "documented (<24 MB best)",
+        "org_template": "user opens template first",
+        "brand_kit": "GA, admin/brand manager publishes, user selects",
+        "org_asset_library": "via Brand Kit (OAL, Templafy) - admin",
+        "charts": "example prompt only",
+        "smartart": "example prompt only",
+        "animations_transitions_designer_speaker_notes": "not documented"
+      },
+      "platforms": [
+        "Windows (PowerPoint for M365)",
+        "Mac",
+        "iPad"
+      ],
+      "licence": "Microsoft 365 Copilot licence (skills + Brand Kit)",
+      "status": "GA",
+      "sources": [
+        "https://support.microsoft.com/en-us/powerpoint/copilot/copilot-in-powerpoint-skills",
+        "https://support.microsoft.com/en-us/powerpoint/copilot/deploy-organization-skills-for-copilot-in-powerpoint",
+        "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/brand-kit-and-skills-in-copilot-in-powerpoint/4554932",
+        "https://support.microsoft.com/en-us/powerpoint/edit-with-copilot-in-powerpoint",
+        "https://support.microsoft.com/en-us/copilot-powerpoint"
+      ]
+    },
+    {
+      "id": "excel",
+      "name": "Copilot in Excel",
+      "loads_skills": true,
+      "install_modes": [
+        "@skill-builder",
+        "record skill from workbook changes",
+        "OneDrive Skills folder (Settings > Manage plugins > Custom skills)",
+        "plugin skills (Microsoft/org/third party)"
+      ],
+      "built_in_skills": [
+        "brandkit",
+        "chart-design",
+        "clean-data",
+        "skill-builder",
+        "theme-design"
+      ],
+      "limits": {
+        "optional_folders": [
+          "scripts",
+          "references",
+          "assets"
+        ],
+        "size_or_count": "not stated",
+        "calculation_mode": "Automatic required for editing"
+      },
+      "office_capabilities": {
+        "charts": "documented",
+        "pivottables": "documented",
+        "conditional_formatting": "documented",
+        "data_validation": "documented",
+        "formulas": "documented",
+        "dashboards": "documented",
+        "map_charts": "not documented",
+        "python_in_copilot": "not available (FAQ)",
+        "copilot_function": "retired 2026-09-14"
+      },
+      "developer_skills_officejs": {
+        "status": "preview",
+        "requires": "Excel 2608 (Build 20305.20002)+, Beta or Current Channel (Preview)",
+        "frontmatter": "metadata.tags: excel",
+        "scripts": "JS in scripts/ calling Excel.run, no Office.onReady"
+      },
+      "licence": "Microsoft 365 Copilot or eligible plans (FAQ lists Premium, commercial Copilot, Copilot Chat-eligible business)",
+      "status": "GA (skills status not explicitly stated; skill-builder rolling out; Office.js skills preview)",
+      "sources": [
+        "https://support.microsoft.com/excel/copilot/copilot-in-excel-skills",
+        "https://support.microsoft.com/en-us/office/agent-mode-in-excel-a2fd6fe4-97ac-416b-b89a-22f4d1357c7a",
+        "https://support.microsoft.com/office/frequently-asked-questions-about-agent-mode-in-excel-1cfd906d-40b4-46be-8e2d-65b893e28a02",
+        "https://learn.microsoft.com/en-us/office/dev/add-ins/excel/excel-skills",
+        "https://support.microsoft.com/en-us/excel/copilot-function"
+      ]
+    },
+    {
+      "id": "word",
+      "name": "Copilot in Word",
+      "loads_skills": "unknown",
+      "install_modes": [
+        "declarative agents supported in Word (agent_skills support in Word undocumented)"
+      ],
+      "limits": {},
+      "office_capabilities": {
+        "edit_with_copilot": "create/refine/format/summarize/reorganize, text to table, insert image",
+        "draft_from_files": "up to 20 references via /",
+        "templates": "start from template/existing document"
+      },
+      "licence": "Microsoft Copilot / M365 Premium",
+      "status": "GA (editing); custom skills undocumented",
+      "sources": [
+        "https://support.microsoft.com/en-us/word/edit-with-copilot-in-word",
+        "https://support.microsoft.com/en-us/copilot-word",
+        "https://learn.microsoft.com/en-us/plugins/build-declarative-agents"
+      ]
+    },
+    {
+      "id": "cowork",
+      "name": "Microsoft Copilot Cowork",
+      "loads_skills": true,
+      "install_modes": [
+        "OneDrive /Documents/Cowork/skills/<name>/SKILL.md (max 50)",
+        "plugin from App Store",
+        "wiqd plugin share (Shared with me)",
+        "admin upload (Discover; auto-available, not removable)"
+      ],
+      "limits": {
+        "skills_per_package": 20,
+        "companion_files_per_skill": 20,
+        "companion_file_mb": 5,
+        "companion_total_mb": 10,
+        "download_timeout_s": 15,
+        "personal_skills_max": 50,
+        "attachment_mb": 200,
+        "custom_instructions_kb": 20
+      },
+      "office_capabilities": {
+        "create": "Word, Excel, PowerPoint, PDF in OneDrive/SharePoint",
+        "edit_existing": "yes, in place with version history"
+      },
+      "licence": "M365 Copilot licence per user (dev guide); usage-based billing (FAQ)",
+      "status": "GA per FAQ wording unclear; App skill Frontier; wiqd CLI preview",
+      "notes": "EU Data Boundary: only GPT models",
+      "sources": [
+        "https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-faq",
+        "https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-plugin-development"
+      ]
+    },
+    {
+      "id": "copilot-chat",
+      "name": "Microsoft 365 Copilot Chat (personal and plugin skills)",
+      "loads_skills": true,
+      "install_modes": [
+        "Upload skill (SKILL.md or zip, SKILL.md at root)",
+        "plugin via wiqd/admin"
+      ],
+      "limits": {
+        "skill_md_chars_recommended": 20000,
+        "svg_allowed": false,
+        "geojson_allowed": false,
+        "png_allowed": true
+      },
+      "licence": "Microsoft Copilot (Premium)",
+      "status": "GA",
+      "sources": [
+        "https://learn.microsoft.com/en-us/plugins/build-copilot-chat-skills"
+      ]
+    },
+    {
+      "id": "agent-builder",
+      "name": "Agent Builder (declarative agent)",
+      "loads_skills": true,
+      "install_modes": [
+        "Configure > Skills > Add (zip only)"
+      ],
+      "limits": {
+        "skills_per_agent": 8,
+        "zip_mb": 50,
+        "file_mb": 25,
+        "files_total": 350,
+        "depth": 3,
+        "reuse_across_agents": false
+      },
+      "licence": "M365 subscription with Copilot Chat",
+      "status": "unknown (not stated)",
+      "sources": [
+        "https://learn.microsoft.com/en-us/plugins/declarative-agent-skills"
+      ]
+    },
+    {
+      "id": "agents-toolkit-da",
+      "name": "Declarative agent via Microsoft 365 Agents Toolkit",
+      "loads_skills": true,
+      "install_modes": [
+        "atk add skill (folder, TEAMSFX_AGENT_SKILLS=true)",
+        "atk provision (requires Upload custom apps)"
+      ],
+      "limits": {
+        "skills_per_agent": 8,
+        "app_package_mb": 10,
+        "files_total": 350,
+        "depth": 3,
+        "instructions_chars": 8000,
+        "zip_skills": false
+      },
+      "licence": "as Agent Builder",
+      "status": "GA for DA; skills flag-gated",
+      "sources": [
+        "https://learn.microsoft.com/en-us/plugins/build-declarative-agents-add-custom-skills",
+        "https://learn.microsoft.com/en-us/plugins/declarative-agent-skills"
+      ]
+    },
+    {
+      "id": "copilot-studio",
+      "name": "Copilot Studio (Microsoft Copilot harness)",
+      "loads_skills": true,
+      "install_modes": [
+        "Upload a skill (.md or zip)",
+        "create from blank / AI",
+        "Browse shared skills (preview)",
+        "Share skill (preview)"
+      ],
+      "limits": {
+        "size": "not stated",
+        "description": "must not be too long",
+        "encoding": "UTF-8 without BOM",
+        "created_file_mb": 10,
+        "created_file_retention_days": 28
+      },
+      "export": {
+        "download": "Markdown file only",
+        "solution_package": "not documented"
+      },
+      "licence": "Copilot Credits (usage-based)",
+      "status": "preview",
+      "sources": [
+        "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/skills-overview",
+        "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/skills-add-existing",
+        "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/skills-manage",
+        "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/created-files-overview"
+      ]
+    },
+    {
+      "id": "openai-chatgpt",
+      "name": "ChatGPT skills (Business/Enterprise/Healthcare/Edu)",
+      "loads_skills": true,
+      "install_modes": [
+        "upload from computer (scanned)",
+        "share/publish to workspace library",
+        "admin upload/download/delete; role permissions"
+      ],
+      "limits": {},
+      "licence": "Business, Enterprise, Healthcare, Edu",
+      "status": "GA (off by default Enterprise/Edu; planned default-on 2026-07-23)",
+      "sources": [
+        "https://help.openai.com/en/articles/20001066-skills-in-chatgpt"
+      ]
+    },
+    {
+      "id": "google-workspace",
+      "name": "Gemini app and Workspace skills",
+      "loads_skills": true,
+      "install_modes": [
+        "create in Gemini app or Workspace (Docs skill builder)",
+        "admin curate/distribute via Agent Registry"
+      ],
+      "limits": {
+        "sync_between_gemini_app_and_workspace": false,
+        "min_age": 18
+      },
+      "licence": "Workspace Business/Enterprise Starter, Standard, Plus and others",
+      "status": "rolling out (from 2026-10-05/19; 'started rolling out' 2026-11-09)",
+      "sources": [
+        "https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html"
+      ]
+    },
+    {
+      "id": "anthropic-claude",
+      "name": "Claude apps (org-provisioned skills)",
+      "loads_skills": true,
+      "install_modes": [
+        "owner uploads zip with SKILL.md (Organization settings > Plugins & skills)",
+        "Enterprise: group targeting via plugin",
+        "publishing: Requires review / Open / Off",
+        "Organization skills directory"
+      ],
+      "built_in_skills": [
+        "Excel, Word, PowerPoint, PDF document creation"
+      ],
+      "limits": {},
+      "licence": "org provisioning: Team, Enterprise; skills on all plans incl. Free",
+      "status": "GA",
+      "sources": [
+        "https://support.claude.com/en/articles/12512176-what-are-skills",
+        "https://support.claude.com/en/articles/13119606-provision-and-manage-skills-for-your-organization"
+      ]
+    }
+  ],
+  "sandbox": {
+    "applies_to": [
+      "copilot-chat",
+      "agent-builder",
+      "agents-toolkit-da"
+    ],
+    "network": false,
+    "package_install": false,
+    "packages": {
+      "documents": [
+        "python-docx",
+        "python-pptx",
+        "openpyxl",
+        "xlsxwriter",
+        "docx",
+        "pptxgenjs",
+        "LibreOffice",
+        "Pandoc"
+      ],
+      "pdf": [
+        "pypdf",
+        "pymupdf",
+        "pdfplumber",
+        "reportlab",
+        "pdf-lib",
+        "pdfjs-dist",
+        "Poppler",
+        "Ghostscript"
+      ],
+      "data": [
+        "numpy",
+        "pandas",
+        "scipy",
+        "scikit-learn"
+      ],
+      "charting": [
+        "matplotlib",
+        "plotly",
+        "seaborn"
+      ],
+      "image_vector": [
+        "pillow",
+        "sharp",
+        "ImageMagick",
+        "Inkscape"
+      ],
+      "ocr": [
+        "pytesseract",
+        "ocrmypdf",
+        "Tesseract"
+      ],
+      "other": [
+        "FFmpeg",
+        "TeX Live",
+        "jq",
+        "TypeScript",
+        "ts-node",
+        "Jupyter",
+        "Playwright"
+      ]
+    },
+    "downloadable_outputs": "yes via code interpreter, session-only",
+    "sources": [
+      "https://learn.microsoft.com/en-us/plugins/declarative-agent-skills",
+      "https://learn.microsoft.com/en-us/plugins/code-interpreter"
+    ]
+  },
+  "packages": {
+    "agent_builder_bundle": {
+      "format": "one zip per skill, SKILL.md at zip root, no enclosing folder",
+      "limits": {
+        "zip_mb": 50,
+        "file_mb": 25,
+        "files": 350,
+        "depth": 3
+      }
+    },
+    "declarative_agent_app_package": {
+      "files": [
+        "manifest.json",
+        "declarativeAgent.json",
+        "color.png (192x192)",
+        "outline.png (32x32)",
+        "skills/<name>/SKILL.md"
+      ],
+      "manifest": {
+        "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.28/MicrosoftTeams.schema.json",
+        "manifestVersion": "1.28",
+        "copilotAgents": {
+          "declarativeAgents": [
+            {
+              "id": "<id>",
+              "file": "declarativeAgent.json"
+            }
+          ]
+        }
+      },
+      "declarative_agent": {
+        "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.9/schema.json",
+        "version": "v1.9",
+        "required": [
+          "version",
+          "name",
+          "description"
+        ],
+        "agent_skills_max": 8,
+        "instructions_max_chars": 8000
+      },
+      "toolkit": {
+        "env": "TEAMSFX_AGENT_SKILLS=true",
+        "commands": [
+          "atk add skill --from <dir>",
+          "atk package",
+          "atk provision --env local",
+          "atk validate --validate-method validation-rules"
+        ],
+        "package_mb": 10
+      }
+    },
+    "plugin_app_package": {
+      "files": [
+        "manifest.json",
+        "color.png",
+        "outline.png",
+        "skills/<name>/SKILL.md"
+      ],
+      "manifest_required": [
+        "manifestVersion",
+        "version",
+        "id",
+        "developer{name,websiteUrl,privacyUrl,termsOfUseUrl}",
+        "name{short<=30}",
+        "description{short<=80,full<=4000}",
+        "icons{color,outline}",
+        "accentColor"
+      ],
+      "additionalProperties": false,
+      "agentSkills": {
+        "max": 20,
+        "folder_max_chars": 256
+      },
+      "manifest_versions": {
+        "documented": {
+          "1.28": "Cowork hand-authored",
+          "1.29": "wiqd plugin create",
+          "1.30": "PowerPoint org skills"
+        },
+        "schema_published": [
+          "1.28",
+          "1.29",
+          "1.30",
+          "1.31"
+        ],
+        "agentSkills_identical_across": true,
+        "recommended": "1.28 (test 1.30 if PowerPoint upload rejects)"
+      },
+      "validation": {
+        "wiqd plugin validate": "offline static (skills-only passes trivially)",
+        "wiqd plugin validate --mode deep": "packages + App Validation Library locally (sign-in requirement unverified)",
+        "askill_rules": [
+          "M001",
+          "M002",
+          "M003",
+          "P001",
+          "P002",
+          "P003",
+          "P004",
+          "P005",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    "admin_upload": {
+      "paths": [
+        "Agents > Tools > Registry > Upload",
+        "Agents > All agents > ... > Add agent (PowerPoint doc)",
+        "Manage apps > Upload custom app > Add agent (Cowork doc)"
+      ],
+      "scoping": [
+        "All users",
+        "No users",
+        "Specific users and groups"
+      ],
+      "granularity": "per package, not per skill",
+      "org_policy": "Agents > Settings > Agent and plugin access (publisher categories: Microsoft, your organization, certified external publishers)",
+      "requests": "Agents > Tools > Requests",
+      "block": "Agents > Tools > Plugins > Block",
+      "roles": {
+        "mcp_approval_and_consent": [
+          "AI Administrator",
+          "Global Administrator"
+        ],
+        "skill_upload_minimum": "not explicitly documented"
+      },
+      "information_barriers": "skills/plugins blocked",
+      "data_residency": "Claude models excluded from EU Data Boundary, off by default in EU/EFTA/UK; Cowork in EUDB GPT-only; setting changes effective 2026-12-09",
+      "sources": [
+        "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers",
+        "https://learn.microsoft.com/en-us/plugins/deploy-plugin",
+        "https://learn.microsoft.com/en-us/plugins/publish",
+        "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor"
+      ]
+    }
+  },
+  "contradictions_with_plattformar_md": [
+    "PowerPoint and Excel load SKILL.md in-app (not covered before)",
+    "manifestVersion 1.30 used in official PowerPoint doc; schema 1.31 published",
+    "PowerPoint zip allows .svg but not .png/.pdf (Chat/agents: opposite for svg/png)",
+    "Sandbox package list includes python-pptx, xlsxwriter, pptxgenjs, LibreOffice, Inkscape",
+    "Cowork billed usage-based per FAQ; EU Data Boundary GPT-only",
+    "Excel COPILOT() function retired 2026-09-14"
+  ]
+}

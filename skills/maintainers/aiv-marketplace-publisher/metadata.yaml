@@ -1,5 +1,5 @@
 id: aiv-marketplace-publisher
-version: 0.1.0
+version: 0.2.0
 name:
   sv: Releaseförberedelse (förvaltning)
   en: Marketplace publisher (maintainers)
@@ -43,4 +43,5 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.2.0, date: 2026-12-08, change: "Galleri, demos och kontroll av M365-organisationspaket före release."}
   - {version: 0.1.0, date: 2026-12-08, change: Första version.}

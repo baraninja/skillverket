@@ -156,3 +156,57 @@ Varje skill ska om möjligt ha en användbar grundversion på nivå 1 eller 2. O
 - Höj `version` (patch: språk och förtydliganden; minor: ny metodik eller nya avsnitt; major: ändrat syfte eller bakåtinkompatibel struktur).
 - Lägg till en rad i `changelog`.
 - `version` i `metadata.yaml` och SKILL.md-frontmatter ska vara samma.
+
+## 10. Plattformsutgåvor (ADR-0008)
+
+En skill har en källmapp men exporteras i en utgåva per plattformsgrupp. `cli` gäller Claude Code, Codex och Gemini CLI, och `m365` gäller Microsoft 365 Copilot.
+
+- **Plattformsblock.** Text som bara gäller en grupp står mellan markörerna `::: plattform cli` (eller `m365`, eller `cli m365`) och `:::`, var och en på egen rad. Det gemensamma står utanför blocken. Blocken kan inte nästlas.
+- **Plattformsspecifika filer.** Filer i `platforms/<grupp>/` kommer bara med i den gruppens utgåva, på samma relativa sökväg. Exempel: `platforms/m365/references/i-powerpoint.md` blir `references/i-powerpoint.md`.
+- **Delade filer.** Med `shared_files` i `metadata.yaml` tas filer från `shared/` med, till exempel `scripts/aiv_design.py` eller `assets/geodata/kommuner.json`. De hamnar på samma relativa sökväg i paketet. Kopiera aldrig delade filer in i skillmappen.
+- **Gränser.** De tillämpas vid export enligt `registry/platform-profiles.yaml`.
+  - M365-utgåvan innehåller bara filtyper som både Copilot Chat och PowerPoint och Excel accepterar: `.md .txt .csv .json .xml .html .py .js`.
+  - Andra filer, som `.svg`, `.png` och `.yaml`, utesluts automatiskt.
+  - Valideringen underkänner en M365-text som hänvisar till en utesluten fil.
+  - Högst 20 kompletterande filer, djup 3 och SKILL.md under 20 000 tecken. Det inkluderar injicerade filer som `references/kallor.md`, `references/ai-verkstaden-principer.md` och `LICENSE.txt`.
+- **Funktionsnivå per miljö** anges i `environments`. Nivåerna är `rad`, `instruktion`, `skript`, `full` och `ej-stodd`. För varje miljö anges också vad som produceras, vad som krävs och vilken fallback som gäller:
+  - Miljöerna är `cli`, `m365-chat`, `m365-agent`, `m365-cowork`, `m365-powerpoint`, `m365-excel`, `m365-word` och `begransad`.
+  - Byggsteget lägger in Office-taggar (`powerpoint`, `excel`, `word`) i M365-utgåvans frontmatter.
+  - Ange aldrig en högre nivå än den du har belägg för.
+
+## 11. Visuella skills
+
+Visuella skills ska producera professionella, redigerbara resultat, inte bara ge designråd.
+
+1. **Metod eller produktion.** Ange om skillen är en metodskill eller en produktionsskill. En metodskill, som `processkartlaggning`, beskriver arbetssättet. En produktionsskill, som `visuella-diagram`, producerar filen. Hänvisa mellan dem med `related`.
+2. **Redigerbart först.** Föredra native-objekt: former, diagram och tabeller i pptx, docx och xlsx, eller SVG, draw.io och Mermaid. Använd rasterbilder bara när inget redigerbart alternativ finns.
+3. **Designuttryck.** Använd `shared/scripts/aiv_design.py` för designuttryck, färgskalor, kontrast, grid och svensk sifferformatering:
+   - Designuttrycken är `institutionell`, `minimalistisk`, `vetenskaplig`, `redaktionell`, `pedagogisk`, `illustrativ`, `kreativ`, `datadriven` och `cinematisk`.
+   - En grafisk profil i JSON ersätter färger och typsnitt. Se `grafisk-profil`.
+4. **Skript.** Skripten följer de här kraven:
+   - De använder Pythons standardbibliotek plus högst de bibliotek som finns i Copilots sandlåda: python-pptx, python-docx, openpyxl, matplotlib och pandas.
+   - De gör inga nätverksanrop och raderar inga filer.
+   - De har `--help`, läser en specifikation i JSON och skriver till en angiven utfil.
+   - De skriver ut en kort sammanfattning och varningar på svenska.
+5. **Fakta.** Fakta får aldrig hittas på. Siffror, gränser, positioner och citat i visuellt material ska komma från användarens underlag eller verifierade källor, och källan ska anges i bilden. Generativa bilder får bara användas som dekor, aldrig för att visa fakta.
+6. **Tillgänglighet.** Följande krävs:
+   - kontrast enligt WCAG 2.2
+   - att information inte förmedlas med enbart färg
+   - alt-text eller datatabell
+   - läsordning
+   - rörelse som respekterar `prefers-reduced-motion`
+7. **Rendera och granska.** I CLI-miljöer ska skillen be modellen rendera resultatet och granska det innan det lämnas över. Det kan göras med `scripts/` i `visuell-granskning`, eller till PNG via webbläsare.
+8. **Demonstrationer.** `tests/demo.yaml` listar kommandon som tar fram demonstrationsresultat för galleriet från specifikationer i `tests/demo/`. Byggsteget `aiv demos` kör dem och renderar förhandsvisningar. Demodata ska vara offentliga data med angiven källa eller tydligt märkta fiktiva exempel.
+
+```yaml
+# tests/demo.yaml
+demos:
+  - id: kommunkarta-befolkning
+    title: Befolkningsförändring per kommun 2015–2025
+    description: Koropletkarta med kvantilklasser, saknade värden markerade och källa.
+    command: ["{python}", "scripts/karta.py", "tests/demo/befolkning.json", "--out", "{out}/karta.svg"]
+    outputs: [karta.svg]
+    preview: karta.svg
+    expression: datadriven
+    data_sources: [scb-befolkning-kommun]
+```

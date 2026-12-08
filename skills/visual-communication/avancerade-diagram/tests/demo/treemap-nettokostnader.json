@@ -1,0 +1,269 @@
+{
+ "typ": "treemap",
+ "designuttryck": "datadriven",
+ "titel": "Grundskola, äldreomsorg och förskola – kommunernas tre största kostnadsposter",
+ "underrubrik": "Kommunernas nettokostnad för egentlig verksamhet 2025 per verksamhetsområde, riket, miljarder kronor. Ytan är proportionell mot kostnaden.",
+ "kalla": "Källa: SCB, Räkenskapssammandrag för kommuner (TAB4199), egen bearbetning.",
+ "fotnot": "Flyktingmottagande hade en negativ nettokostnad (intäkterna översteg kostnaderna) och kan inte visas som yta. Små skillnader mot totalsummor beror på avrundning till mnkr.",
+ "format": {
+  "decimaler": 1,
+  "delare": 1000,
+  "suffix": " mdkr"
+ },
+ "data": {
+  "noder": [
+   {
+    "namn": "Politisk verksamhet",
+    "summa": 8186,
+    "barn": [
+     {
+      "namn": "Nämnd- och styrelseverksamhet",
+      "varde": 4084
+     },
+     {
+      "namn": "Stöd till politiska partier",
+      "varde": 600
+     },
+     {
+      "namn": "Revision",
+      "varde": 570
+     },
+     {
+      "namn": "Övrig politisk verksamhet",
+      "varde": 2932
+     }
+    ]
+   },
+   {
+    "namn": "Infrastruktur och skydd",
+    "summa": 54580,
+    "barn": [
+     {
+      "namn": "Fysisk och teknisk planering, bostadsförbättring",
+      "varde": 8527
+     },
+     {
+      "namn": "Näringslivsfrämjande åtgärder",
+      "varde": 2428
+     },
+     {
+      "namn": "Konsument- och energirådgivning",
+      "varde": 151
+     },
+     {
+      "namn": "Turistverksamhet",
+      "varde": 938
+     },
+     {
+      "namn": "Väg- och järnvägsnät, parkering",
+      "varde": 20346
+     },
+     {
+      "namn": "Parker",
+      "varde": 7997
+     },
+     {
+      "namn": "Miljö- och hälsoskydd, myndighetsutövning",
+      "varde": 1773
+     },
+     {
+      "namn": "Miljö- hälsa och hållbar utveckling",
+      "varde": 1571
+     },
+     {
+      "namn": "Alkoholtillstånd m.m.",
+      "varde": 15
+     },
+     {
+      "namn": "Räddningstjänst",
+      "varde": 10075
+     },
+     {
+      "namn": "Totalförsvar och samhällsskydd",
+      "varde": 758
+     }
+    ]
+   },
+   {
+    "namn": "Kultur och fritid",
+    "summa": 38018,
+    "barn": [
+     {
+      "namn": "Stöd till studieorganisationer",
+      "varde": 587
+     },
+     {
+      "namn": "Allmän kulturverksamhet, övrigt",
+      "varde": 5866
+     },
+     {
+      "namn": "Bibliotek",
+      "varde": 5703
+     },
+     {
+      "namn": "Musikskola / kulturskola",
+      "varde": 3396
+     },
+     {
+      "namn": "Allmän fritidsverksamhet",
+      "varde": 3140
+     },
+     {
+      "namn": "Idrotts- och fritidsanläggningar",
+      "varde": 16116
+     },
+     {
+      "namn": "Fritidsgårdar",
+      "varde": 3210
+     }
+    ]
+   },
+   {
+    "namn": "Pedagogisk verksamhet",
+    "summa": 331874,
+    "barn": [
+     {
+      "namn": "Öppen förskola",
+      "varde": 618
+     },
+     {
+      "namn": "Förskola",
+      "varde": 81163
+     },
+     {
+      "namn": "Pedagogisk omsorg",
+      "varde": 760
+     },
+     {
+      "namn": "Öppen fritidsverksamhet",
+      "varde": 347
+     },
+     {
+      "namn": "Fritidshem",
+      "varde": 19011
+     },
+     {
+      "namn": "Förskoleklass",
+      "varde": 8931
+     },
+     {
+      "namn": "Grundskola",
+      "varde": 146040
+     },
+     {
+      "namn": "Anpassad grundskola",
+      "varde": 9608
+     },
+     {
+      "namn": "Gymnasieskola",
+      "varde": 52474
+     },
+     {
+      "namn": "Anpassad gymnasieskola",
+      "varde": 4167
+     },
+     {
+      "namn": "Grundläggande vuxenutbildning",
+      "varde": 1456
+     },
+     {
+      "namn": "Gymnasial vuxen- och påbyggnadsutbildning",
+      "varde": 3322
+     },
+     {
+      "namn": "Svenska för invandrare",
+      "varde": 2968
+     },
+     {
+      "namn": "Komvux anpassad utbildning",
+      "varde": 302
+     },
+     {
+      "namn": "Högskoleutbildning m.m.",
+      "varde": 517
+     },
+     {
+      "namn": "Uppdragsutbildning m.m.",
+      "varde": 190
+     }
+    ]
+   },
+   {
+    "namn": "Vård och omsorg",
+    "summa": 297791,
+    "barn": [
+     {
+      "namn": "Primärvård",
+      "varde": 277
+     },
+     {
+      "namn": "Hälso- och sjukvård, övrigt exkl. hemsjukvård",
+      "varde": 2467
+     },
+     {
+      "namn": "Vård och omsorg om äldre",
+      "varde": 143481
+     },
+     {
+      "namn": "Insatser till personer med funktionsnedsättning (ej LSS/SFB)",
+      "varde": 15758
+     },
+     {
+      "namn": "Insatser enligt LSS/SFB",
+      "varde": 72385
+     },
+     {
+      "namn": "Färdtjänst/riksfärdtjänst",
+      "varde": 2867
+     },
+     {
+      "namn": "Vård för vuxna med missbruksproblem",
+      "varde": 8632
+     },
+     {
+      "namn": "Barn och ungdomsvård",
+      "varde": 31924
+     },
+     {
+      "namn": "Övriga insatser till vuxna",
+      "varde": 3368
+     },
+     {
+      "namn": "Ekonomiskt bistånd",
+      "varde": 15375
+     },
+     {
+      "namn": "Familjerätt och familjerådgivning",
+      "varde": 1258
+     }
+    ]
+   },
+   {
+    "namn": "Särskilt riktade insatser",
+    "summa": 5997,
+    "barn": [
+     {
+      "namn": "Flyktingmottagande",
+      "varde": -486
+     },
+     {
+      "namn": "Arbetsmarknadsåtgärder",
+      "varde": 6484
+     }
+    ]
+   }
+  ],
+  "summa": 736446,
+  "restpost": false
+ },
+ "datakalla": {
+  "tabell": "TAB4199",
+  "url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB4199/data",
+  "region": "00 Riket",
+  "ar": "2025",
+  "uppdaterad": "2026-08-28T06:00:00Z",
+  "hamtad": "2026-12-08",
+  "licens": "SCB öppna data (CC0)",
+  "bearbetning": "Nettokostnad, tkr omräknat till mnkr."
+ }
+}

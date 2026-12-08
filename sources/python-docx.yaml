@@ -1,0 +1,19 @@
+id: python-docx
+title: python-docx
+author_org: Steve Canny m.fl. (öppen källkod, MIT-licens)
+url: https://python-docx.readthedocs.io/en/latest/
+type: verktyg
+normative_status: etablerad-praxis
+published: null
+version: 1.2.0
+license_or_reuse: MIT.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- dokumentdesign
+- grafisk-profil
+supports_claims:
+- python-docx skapar och ändrar Word-dokument med formatmallar, tabeller, bilder, sidhuvuden och sidfötter samt avsnitt
+- Dokumentationen beskriver inget API för fotnoter
+limitations: Fält (innehållsförteckning, SEQ, sidnummer), numrering, tabellformatmallar och temafärger kräver egen XML-hantering; fältens värden uppdateras först i Word.
+verification_status: verified

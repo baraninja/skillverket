@@ -118,13 +118,44 @@ def validate_skill(s: core.Skill, rep: Report, all_ids: set[str], planned: set[s
         if u.get("relation") == "adapted" and u.get("license") in {"NOASSERTION", "none", ""}:
             rep.err(where, f"upstream {u.get('repo')} saknar licens men är markerad som adapted")
 
-    # --- refererade filer
-    for ref in sorted(set(REF_RE.findall(s.body))):
-        ref_path = ref.split("#")[0]
-        if ref_path in core.INJECTED_FILES:
-            continue
-        if not (s.path / ref_path).exists():
-            rep.err(where, f"SKILL.md refererar till {ref_path} som inte finns")
+    for f in meta.get("output_formats", []):
+        if f not in tax.get("output_formats", {}):
+            rep.err(where, f"okänt utdataformat '{f}'")
+    for env, spec in (meta.get("environments") or {}).items():
+        if env not in tax.get("environments", {}):
+            rep.err(where, f"okänd miljö '{env}' i environments")
+    for f in meta.get("shared_files", []):
+        if not (core.SHARED_DIR / f).exists():
+            rep.err(where, f"delad fil shared/{f} finns inte")
+
+    # --- plattformsblock och plattformsmappar (ADR-0008)
+    _, block_errors = core.platform_blocks(s.body)
+    for e in block_errors:
+        rep.err(where, f"SKILL.md: {e}")
+    pdir = s.path / core.PLATFORM_DIR
+    if pdir.exists():
+        for child in pdir.iterdir():
+            if child.name not in core.PLATFORM_GROUPS and not child.name.startswith("."):
+                rep.err(where, f"{core.PLATFORM_DIR}/{child.name}: okänd plattformsgrupp")
+
+    # --- refererade filer, per utgåva
+    from . import profiles
+    groups = s.supported_groups() or list(core.PLATFORM_GROUPS)
+    for group in groups:
+        body = core.render_platform(s.body, group)
+        kept, excluded = profiles.package_files(s, group)
+        for ref in sorted(set(REF_RE.findall(body))):
+            ref_path = ref.split("#")[0]
+            if ref_path in core.INJECTED_FILES or ref_path in kept:
+                continue
+            if any(ref_path == e or e.startswith(ref_path.rstrip("/") + "/") for e in excluded):
+                if ref_path.endswith("/"):
+                    continue
+                rep.err(where, f"SKILL.md ({group}) hänvisar till {ref_path}, som utesluts ur {group}-utgåvan – lägg hänvisningen i ett plattformsblock")
+            elif ref_path.endswith("/") and any(k.startswith(ref_path) for k in kept):
+                continue
+            else:
+                rep.err(where, f"SKILL.md ({group}) refererar till {ref_path} som inte finns")
     for p in s.files():
         if p.stat().st_size > MAX_FILE_BYTES:
             rep.err(where, f"{p.relative_to(s.path)} är större än {MAX_FILE_BYTES} byte")
@@ -137,9 +168,11 @@ def validate_skill(s: core.Skill, rep: Report, all_ids: set[str], planned: set[s
             if b"\r\n" in raw:
                 rep.warn(where, f"{p.relative_to(s.path)} har CRLF-radslut")
     # Referensfiler som inte nämns i SKILL.md hittas aldrig av modellen.
-    for p in (s.path / "references").glob("*.md") if (s.path / "references").exists() else []:
-        if f"references/{p.name}" not in s.body:
-            rep.warn(where, f"references/{p.name} nämns inte i SKILL.md")
+    ref_dirs = [s.path / "references"] + [s.path / core.PLATFORM_DIR / g / "references" for g in core.PLATFORM_GROUPS]
+    for d in ref_dirs:
+        for p in d.glob("*.md") if d.exists() else []:
+            if f"references/{p.name}" not in s.body:
+                rep.warn(where, f"references/{p.name} nämns inte i SKILL.md")
 
     # --- testfall
     cases_path = s.path / "tests" / "cases.yaml"

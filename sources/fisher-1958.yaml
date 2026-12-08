@@ -1,0 +1,17 @@
+id: fisher-1958
+title: On Grouping for Maximum Homogeneity
+author_org: Fisher WD; Journal of the American Statistical Association 1958;53(284):789–798
+url: https://doi.org/10.1080/01621459.1958.10501479
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '1958'
+version: null
+license_or_reuse: Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord.
+last_checked: '2026-12-08'
+next_check: '2028-12-08'
+supports_skills:
+- kartvisualisering
+supports_claims:
+- En endimensionell serie kan delas i k grupper så att kvadratsumman inom grupperna minimeras exakt med dynamisk programmering; metoden ligger till grund för 'naturliga brytpunkter' (Fisher-Jenks) i kartografin
+limitations: Bibliografiska uppgifter kontrollerade mot Crossref 2026-12-08; förlagets sida blockerar automatisk hämtning. Kopplingen till Jenks naturliga brytpunkter är vedertagen i kartografisk litteratur men Jenks egen text (1967) har inte kontrollerats.
+verification_status: partially-verified

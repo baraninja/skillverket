@@ -1,0 +1,67 @@
+{
+ "typ": "slope",
+ "designuttryck": "datadriven",
+ "titel": "Nöjdheten med hemtjänsten har sjunkit i alla jämförda kommuner",
+ "underrubrik": "Andel (%) av hemtjänsttagare 65+ som är mycket eller ganska nöjda med hemtjänsten sammantaget, 2019 och 2025.",
+ "kalla": "Källa: Kolada (RKA), nyckeltal U21468, ursprungligen Socialstyrelsens brukarundersökning Vad tycker de äldre om äldreomsorgen?",
+ "fotnot": "Enkätdata med urvalsosäkerhet; skillnader på några procentenheter kan bero på slumpen. Riket markerat.",
+ "format": {
+  "decimaler": 0,
+  "suffix": " %"
+ },
+ "data": {
+  "perioder": [
+   "2019",
+   "2025"
+  ],
+  "rader": [
+   {
+    "namn": "Uppsala",
+    "fran": 86.0,
+    "till": 83.7,
+    "markera": false
+   },
+   {
+    "namn": "Linköping",
+    "fran": 88.0,
+    "till": 83.29,
+    "markera": false
+   },
+   {
+    "namn": "Jönköping",
+    "fran": 93.0,
+    "till": 88.86,
+    "markera": false
+   },
+   {
+    "namn": "Örebro",
+    "fran": 90.0,
+    "till": 82.52,
+    "markera": false
+   },
+   {
+    "namn": "Västerås",
+    "fran": 89.0,
+    "till": 83.96,
+    "markera": false
+   },
+   {
+    "namn": "Umeå",
+    "fran": 92.0,
+    "till": 84.77,
+    "markera": false
+   },
+   {
+    "namn": "Riket",
+    "fran": 88.0,
+    "till": 84.95,
+    "markera": true
+   }
+  ]
+ },
+ "datakalla": {
+  "api": "https://api.kolada.se/v3/data/kpi/U21468/municipality/0000,0380,0580,0680,1880,1980,2480/year/2019,2025",
+  "hamtad": "2026-12-08",
+  "licens": "Fri användning med källangivelse 'Källa: Kolada'"
+ }
+}

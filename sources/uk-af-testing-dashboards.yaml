@@ -1,0 +1,20 @@
+id: uk-af-testing-dashboards
+title: 'Data visualisation: testing dashboards for design and accessibility'
+author_org: UK Government Analysis Function (GSS Presentation Champions)
+url: https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-testing-dashboards-for-design-and-accessibility/
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2026-02-06'
+version: Publicerad 2026-02-06
+license_or_reuse: Open Government Licence v3.0 (Crown copyright) – fri återanvändning med attribution
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- dashboarddesign
+- avancerade-diagram
+supports_claims:
+- Hela dashboarden inklusive diagramelement och förklaringar ska gå att använda med enbart tangentbord, med synlig fokusmarkering och logisk tabbordning
+- Inget diagram är fullt tillgängligt – erbjud data och budskap i annan form, till exempel tabell, alt-text och nedladdningsbar fil
+- Testa med skärmläsare och 200 % zoom; automatiska verktyg räcker inte
+limitations: Brittisk kontext.
+verification_status: verified

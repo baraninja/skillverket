@@ -1,0 +1,89 @@
+{
+  "titel": "Så blir en lag",
+  "underrubrik": "Lagstiftningskedjan i typfallet för ett lagförslag från regeringen – med en tänkt tidsplan",
+  "uttryck": "pedagogisk",
+  "format": "bild",
+  "kalla": "Regeringskansliet, Beskrivning av stegen i lagstiftningskedjan; Sveriges riksdag, Beslutar om lagar (båda lästa 2026-12-08).",
+  "fotnot": "Fiktiv tidsplan för illustration. Alla förslag går inte igenom alla steg.",
+  "avsandare": "AI-verkstaden – demo",
+  "moduler": [
+    {
+      "typ": "tidslinje",
+      "bredd": 12,
+      "kort": false,
+      "handelser": [
+        {
+          "datum": "Feb 2027",
+          "rubrik": "Kommittédirektiv",
+          "text": "Regeringen tillsätter en utredning"
+        },
+        {
+          "datum": "Mars 2028",
+          "rubrik": "Betänkande (SOU)",
+          "text": "Utredningen lämnar förslag"
+        },
+        {
+          "datum": "Juni 2028",
+          "rubrik": "Remiss",
+          "text": "Berörda yttrar sig"
+        },
+        {
+          "datum": "Dec 2028",
+          "rubrik": "Lagrådsremiss",
+          "text": "Lagrådet granskar"
+        },
+        {
+          "datum": "Feb 2029",
+          "rubrik": "Proposition",
+          "text": "Förslaget går till riksdagen",
+          "markerad": true
+        },
+        {
+          "datum": "Maj 2029",
+          "rubrik": "Riksdagsbeslut",
+          "text": "Kammaren beslutar"
+        },
+        {
+          "datum": "1 jan 2030",
+          "rubrik": "Ikraftträdande",
+          "text": "Lagen börjar gälla"
+        }
+      ]
+    },
+    {
+      "typ": "process",
+      "bredd": 8,
+      "steg": [
+        {
+          "rubrik": "Motioner i riksdagen",
+          "text": "Följdmotioner inom 15 dagar",
+          "ikon": "dokument"
+        },
+        {
+          "rubrik": "Utskott",
+          "text": "Betänkande",
+          "ikon": "personer"
+        },
+        {
+          "rubrik": "Kammaren",
+          "text": "Beslut",
+          "ikon": "bock"
+        },
+        {
+          "rubrik": "SFS",
+          "text": "Lagen publiceras",
+          "ikon": "kalender"
+        }
+      ]
+    },
+    {
+      "typ": "text",
+      "bredd": 4,
+      "rubrik": "Bra att veta",
+      "punkter": [
+        "Lagar som bygger på EU-beslut börjar ofta med ett förslag från kommissionen.",
+        "Lagrådets yttrande kan i vissa fall undvaras."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "visuella-verkstaden",
+  "version": "0.1.0",
+  "description": "Presentationer, infografik, diagram, dokumentdesign och grafisk profil – med redigerbara filer och visuell kvalitetsgranskning.",
+  "author": {
+    "name": "AI-verkstaden"
+  },
+  "homepage": "https://github.com/baraninja/ai-verkstaden",
+  "repository": "https://github.com/baraninja/ai-verkstaden",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "offentlig-sektor",
+    "verktygslada",
+    "kommunikatorer",
+    "formgivare",
+    "utredare",
+    "chefer"
+  ]
+}

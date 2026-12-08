@@ -1,0 +1,53 @@
+{
+ "typ": "vattenfall",
+ "designuttryck": "institutionell",
+ "titel": "Exempelkommun: från budgeterat resultat till prognos",
+ "underrubrik": "FIKTIVT EXEMPEL. Årets resultat 2026, budget och prognos efter oktober, miljoner kronor.",
+ "kalla": "Källa: Fiktiva siffror för Exempelkommun (demonstration, inga verkliga uppgifter).",
+ "format": {
+  "decimaler": 1,
+  "suffix": " mnkr"
+ },
+ "data": {
+  "y_titel": "mnkr",
+  "steg": [
+   {
+    "namn": "Budgeterat resultat",
+    "typ": "start",
+    "varde": 42.0
+   },
+   {
+    "namn": "Skatteintäkter",
+    "varde": -18.5
+   },
+   {
+    "namn": "Generella statsbidrag",
+    "varde": 6.2
+   },
+   {
+    "namn": "Barn och utbildning",
+    "varde": -12.4
+   },
+   {
+    "namn": "Vård och omsorg",
+    "varde": -21.7
+   },
+   {
+    "namn": "Samhällsbyggnad",
+    "varde": 4.1
+   },
+   {
+    "namn": "Finansnetto",
+    "varde": 3.3
+   },
+   {
+    "namn": "Prognos årets resultat",
+    "typ": "summa",
+    "varde": 3.0
+   }
+  ]
+ },
+ "datakalla": {
+  "fiktiv": true
+ }
+}

@@ -23,19 +23,25 @@ Status per skill och plattform. Definitioner: `paketerad` = exportpaketet följe
 | `aldreomsorgsanalys` | paketerad | paketerad | paketerad | paketerad |
 | `arbetsmiljoanalys` | paketerad | paketerad | paketerad | paketerad |
 | `automatiseringsanalys` | paketerad | paketerad | paketerad | paketerad |
+| `avancerade-diagram` | paketerad | paketerad | paketerad | paketerad |
 | `barnkonsekvensanalys` | paketerad | paketerad | paketerad | paketerad |
 | `beslutsunderlag` | paketerad | paketerad | paketerad | paketerad |
 | `budgetanalys` | paketerad | paketerad | paketerad | paketerad |
+| `dashboarddesign` | paketerad | paketerad | paketerad | paketerad |
 | `datakvalitetsgranskning` | paketerad | paketerad | paketerad | paketerad |
 | `dokumentanalys` | paketerad | paketerad | paketerad | paketerad |
+| `dokumentdesign` | paketerad | paketerad | paketerad | paketerad |
 | `effektutvardering` | paketerad | paketerad | paketerad | paketerad |
 | `enkatanalys` | paketerad | paketerad | paketerad | paketerad |
 | `enkatkonstruktion` | paketerad | paketerad | paketerad | paketerad |
 | `evidensgradering` | paketerad | paketerad | paketerad | paketerad |
+| `excel-rapport` | paketerad | paketerad | paketerad | paketerad |
 | `faktagranskning` | paketerad | paketerad | paketerad | paketerad |
 | `faktapromemoria` | paketerad | paketerad | paketerad | paketerad |
 | `forandringsledning` | paketerad | paketerad | paketerad | paketerad |
 | `forskningsoversikt` | paketerad | paketerad | paketerad | paketerad |
+| `grafisk-profil` | paketerad | paketerad | paketerad | paketerad |
+| `infografik` | paketerad | paketerad | paketerad | paketerad |
 | `informationsklassning` | paketerad | paketerad | paketerad | paketerad |
 | `intern-kontroll` | paketerad | paketerad | paketerad | paketerad |
 | `internationell-jamforelse` | paketerad | paketerad | paketerad | paketerad |
@@ -44,6 +50,7 @@ Status per skill och plattform. Definitioner: `paketerad` = exportpaketet följe
 | `investeringsbedomning` | paketerad | paketerad | paketerad | paketerad |
 | `jamstalldhetsanalys` | paketerad | paketerad | paketerad | paketerad |
 | `kallkritik` | paketerad | paketerad | paketerad | paketerad |
+| `kartvisualisering` | paketerad | paketerad | paketerad | paketerad |
 | `klarsprak` | paketerad | paketerad | paketerad | paketerad |
 | `kommunanalys` | paketerad | paketerad | paketerad | paketerad |
 | `kommunikationsplanering` | paketerad | paketerad | paketerad | paketerad |
@@ -62,6 +69,8 @@ Status per skill och plattform. Definitioner: `paketerad` = exportpaketet följe
 | `nyttorealisering` | paketerad | paketerad | paketerad | paketerad |
 | `offentlighet-sekretess` | paketerad | paketerad | paketerad | paketerad |
 | `omvarldsanalys` | paketerad | paketerad | paketerad | paketerad |
+| `presentationsdesign` | paketerad | paketerad | paketerad | paketerad |
+| `presentationsforbattring` | paketerad | paketerad | paketerad | paketerad |
 | `prioriteringsmatris` | paketerad | paketerad | paketerad | paketerad |
 | `processkartlaggning` | paketerad | paketerad | paketerad | paketerad |
 | `prognosmetodik` | paketerad | paketerad | paketerad | paketerad |
@@ -88,4 +97,28 @@ Status per skill och plattform. Definitioner: `paketerad` = exportpaketet följe
 | `utredningsmetodik` | paketerad | paketerad | paketerad | paketerad |
 | `verksamhetsplanering` | paketerad | paketerad | paketerad | paketerad |
 | `verksamhetsuppfoljning` | paketerad | paketerad | paketerad | paketerad |
+| `visuell-granskning` | paketerad | paketerad | paketerad | paketerad |
+| `visuella-diagram` | paketerad | paketerad | paketerad | paketerad |
+| `webbpresentation` | paketerad | paketerad | paketerad | paketerad |
 | `workshopdesign` | paketerad | paketerad | paketerad | paketerad |
+
+## Funktionsnivå per miljö
+
+Vad skillen är byggd för att göra i varje miljö (ADR-0008): `rad` = råd och struktur, `instruktion` = styr programmets egna funktioner, `skript` = kör medföljande skript i sandlåda, `full` = full produktion med lokala bibliotek. Funktionsnivån är en designuppgift – inte ett belägg för att funktionen är provad i plattformen (se statusen ovan).
+
+| Skill | CLI-agent (Claude Code | Copilot Chat (personlig skill) | Agent i Agent Builder eller app-paket | Copilot Cowork | Copilot i PowerPoint | Copilot i Excel | Copilot i Word | Chatt utan kodkörning eller filer |
+|---|---|---|---|---|---|---|---|---|
+| `avancerade-diagram` | full | skript | skript | skript | instruktion | instruktion | instruktion | rad |
+| `dashboarddesign` | full | skript | skript | skript | instruktion | instruktion | – | rad |
+| `dokumentdesign` | full | skript | skript | skript | – | – | instruktion | rad |
+| `excel-rapport` | full | skript | skript | skript | – | instruktion | – | rad |
+| `grafisk-profil` | full | skript | skript | skript | instruktion | – | – | rad |
+| `infografik` | full | skript | skript | skript | instruktion | – | – | rad |
+| `kartvisualisering` | full | skript | skript | skript | instruktion | instruktion | – | rad |
+| `presentationsdesign` | full | skript | skript | skript | instruktion | – | – | rad |
+| `presentationsforbattring` | full | skript | skript | skript | instruktion | – | – | rad |
+| `visuell-granskning` | full | skript | skript | skript | instruktion | – | – | rad |
+| `visuella-diagram` | full | skript | skript | skript | instruktion | – | – | rad |
+| `webbpresentation` | full | skript | skript | skript | ej-stodd | – | – | rad |
+
+Nivåer: `rad` = Råd och struktur; `instruktion` = Styr programmets funktioner; `skript` = Skript i sandlåda; `full` = Full produktion.

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" role="img" aria-labelledby="aiv-t aiv-d" font-family="&#x27;Segoe UI&#x27;, system-ui, Arial, sans-serif" style="--aiv-heading:&#x27;Segoe UI&#x27;, system-ui, Arial, sans-serif">
+<title id="aiv-t">Nöjdheten med hemtjänsten har sjunkit i alla jämförda kommuner</title>
+<desc id="aiv-d">Lutningsdiagram: Nöjdheten med hemtjänsten har sjunkit i alla jämförda kommuner. 0 av 7 ökade mellan 2019 och 2025. Störst förändring: Örebro (−7 %). Källa: Kolada (RKA), nyckeltal U21468, ursprungligen Socialstyrelsens brukarundersökning Vad tycker de äldre om äldreomsorgen?</desc>
+<defs><pattern id="aiv-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#DADBDD"/><line x1="0" y1="0" x2="0" y2="6" stroke="#B4B8BB" stroke-width="1.6"/></pattern></defs>
+<style>text { font-variant-numeric: tabular-nums; } .halo, text.mark { paint-order: stroke; stroke: #FFFFFF; stroke-width: 3px; stroke-linejoin: round; } </style>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="32" y="61" font-size="23" fill="#16202A" text-anchor="start" font-weight="700" font-family="var(--aiv-heading, inherit)">Nöjdheten med hemtjänsten har sjunkit i alla jämförda kommuner</text>
+<text x="32" y="88.58" font-size="14.5" fill="#5B6B7A" text-anchor="start">Andel (%) av hemtjänsttagare 65+ som är mycket eller ganska nöjda med hemtjänsten sammantaget, 2019 och 2025.</text>
+<text x="32" y="616" font-size="11.5" fill="#5B6B7A" text-anchor="start" font-weight="700">Källa: Kolada (RKA), nyckeltal U21468, ursprungligen Socialstyrelsens brukarundersökning Vad tycker de äldre om äldreomsorgen?</text>
+<text x="32" y="599.9" font-size="11.5" fill="#5B6B7A" text-anchor="start">Enkätdata med urvalsosäkerhet; skillnader på några procentenheter kan bero på slumpen. Riket markerat.</text>
+<text x="190" y="124.57" font-size="13.5" fill="#16202A" text-anchor="middle" font-weight="700">2019</text>
+<text x="710" y="124.57" font-size="13.5" fill="#16202A" text-anchor="middle" font-weight="700">2025</text>
+<line x1="190" y1="136.57" x2="190" y2="561.8" stroke="#969B9F" stroke-width="1"/>
+<line x1="710" y1="136.57" x2="710" y2="561.8" stroke="#969B9F" stroke-width="1"/>
+<line x1="190" y1="443.86" x2="710" y2="521.36" stroke="#B4B8BB" stroke-width="1.4" stroke-linecap="round" data-series="Uppsala" data-key="Uppsala" data-tip="Uppsala: 86 % (2019) → 84 % (2025), −2 %" class="mark"><title>Uppsala: 86 % (2019) → 84 % (2025), −2 %</title></line>
+<circle cx="190" cy="443.86" r="3" fill="#B4B8BB" data-series="Uppsala"/>
+<circle cx="710" cy="521.36" r="3" fill="#B4B8BB" data-series="Uppsala"/>
+<text x="180" y="447.86" font-size="12.5" fill="#5B6B7A" text-anchor="end" data-series="Uppsala">Uppsala  86 %</text>
+<text x="720" y="527.05" font-size="12.5" fill="#5B6B7A" text-anchor="start" data-series="Uppsala">84 %  Uppsala</text>
+<line x1="190" y1="376.46" x2="710" y2="535.18" stroke="#B4B8BB" stroke-width="1.4" stroke-linecap="round" data-series="Linköping" data-key="Linköping" data-tip="Linköping: 88 % (2019) → 83 % (2025), −5 %" class="mark"><title>Linköping: 88 % (2019) → 83 % (2025), −5 %</title></line>
+<circle cx="190" cy="376.46" r="3" fill="#B4B8BB" data-series="Linköping"/>
+<circle cx="710" cy="535.18" r="3" fill="#B4B8BB" data-series="Linköping"/>
+<text x="180" y="372.71" font-size="12.5" fill="#5B6B7A" text-anchor="end" data-series="Linköping">Linköping  88 %</text>
+<text x="720" y="542.55" font-size="12.5" fill="#5B6B7A" text-anchor="start" data-series="Linköping">83 %  Linköping</text>
+<line x1="190" y1="207.97" x2="710" y2="347.48" stroke="#B4B8BB" stroke-width="1.4" stroke-linecap="round" data-series="Jönköping" data-key="Jönköping" data-tip="Jönköping: 93 % (2019) → 89 % (2025), −4 %" class="mark"><title>Jönköping: 93 % (2019) → 89 % (2025), −4 %</title></line>
+<circle cx="190" cy="207.97" r="3" fill="#B4B8BB" data-series="Jönköping"/>
+<circle cx="710" cy="347.48" r="3" fill="#B4B8BB" data-series="Jönköping"/>
+<text x="180" y="211.97" font-size="12.5" fill="#5B6B7A" text-anchor="end" data-series="Jönköping">Jönköping  93 %</text>
+<text x="720" y="351.48" font-size="12.5" fill="#5B6B7A" text-anchor="start" data-series="Jönköping">89 %  Jönköping</text>
+<line x1="190" y1="309.06" x2="710" y2="561.13" stroke="#B4B8BB" stroke-width="1.4" stroke-linecap="round" data-series="Örebro" data-key="Örebro" data-tip="Örebro: 90 % (2019) → 83 % (2025), −7 %" class="mark"><title>Örebro: 90 % (2019) → 83 % (2025), −7 %</title></line>
+<circle cx="190" cy="309.06" r="3" fill="#B4B8BB" data-series="Örebro"/>
+<circle cx="710" cy="561.13" r="3" fill="#B4B8BB" data-series="Örebro"/>
+<text x="180" y="313.06" font-size="12.5" fill="#5B6B7A" text-anchor="end" data-series="Örebro">Örebro  90 %</text>
+<text x="720" y="565.13" font-size="12.5" fill="#5B6B7A" text-anchor="start" data-series="Örebro">83 %  Örebro</text>
+<line x1="190" y1="342.76" x2="710" y2="512.6" stroke="#B4B8BB" stroke-width="1.4" stroke-linecap="round" data-series="Västerås" data-key="Västerås" data-tip="Västerås: 89 % (2019) → 84 % (2025), −5 %" class="mark"><title>Västerås: 89 % (2019) → 84 % (2025), −5 %</title></line>
+<circle cx="190" cy="342.76" r="3" fill="#B4B8BB" data-series="Västerås"/>
+<circle cx="710" cy="512.6" r="3" fill="#B4B8BB" data-series="Västerås"/>
+<text x="180" y="346.76" font-size="12.5" fill="#5B6B7A" text-anchor="end" data-series="Västerås">Västerås  89 %</text>
+<text x="720" y="511.55" font-size="12.5" fill="#5B6B7A" text-anchor="start" data-series="Västerås">84 %  Västerås</text>
+<line x1="190" y1="241.67" x2="710" y2="485.31" stroke="#B4B8BB" stroke-width="1.4" stroke-linecap="round" data-series="Umeå" data-key="Umeå" data-tip="Umeå: 92 % (2019) → 85 % (2025), −7 %" class="mark"><title>Umeå: 92 % (2019) → 85 % (2025), −7 %</title></line>
+<circle cx="190" cy="241.67" r="3" fill="#B4B8BB" data-series="Umeå"/>
+<circle cx="710" cy="485.31" r="3" fill="#B4B8BB" data-series="Umeå"/>
+<text x="180" y="245.67" font-size="12.5" fill="#5B6B7A" text-anchor="end" data-series="Umeå">Umeå  92 %</text>
+<text x="720" y="494.02" font-size="12.5" fill="#5B6B7A" text-anchor="start" data-series="Umeå">85 %  Umeå</text>
+<line x1="190" y1="376.46" x2="710" y2="479.24" stroke="#D55E00" stroke-width="2.6" stroke-linecap="round" data-series="Riket" data-key="Riket" data-tip="Riket: 88 % (2019) → 85 % (2025), −3 %" class="mark"><title>Riket: 88 % (2019) → 85 % (2025), −3 %</title></line>
+<circle cx="190" cy="376.46" r="4.2" fill="#D55E00" data-series="Riket"/>
+<circle cx="710" cy="479.24" r="4.2" fill="#D55E00" data-series="Riket"/>
+<text x="180" y="388.21" font-size="12.5" fill="#16202A" text-anchor="end" font-weight="700" data-series="Riket">Riket  88 %</text>
+<text x="720" y="478.52" font-size="12.5" fill="#16202A" text-anchor="start" font-weight="700" data-series="Riket">85 %  Riket</text>
+</svg>

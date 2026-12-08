@@ -27,9 +27,26 @@ Administratören kan ha stängt av skills, och de saknas i organisationer med in
 3. Ge agenten en kort instruktion: *"Använd AI-verkstadens skills när de är relevanta och följ deras principer om källor, osäkerhet och mänsklig granskning."*
 4. Dela agenten med dina kollegor.
 
+## I PowerPoint och Excel
+
+Copilot i PowerPoint och Excel kan också använda skills. Lägg skillen i mappen *Skills* i din OneDrive, eller ladda upp den i Copilot Chat.
+
+- **PowerPoint:** välj skillen under **+ → Välj skills**.
+- **Excel:** skriv `@` och skillens namn.
+
+AI-verkstadens visuella skills har avsnitt för varje app. Där styr de Copilots egna funktioner, som struktur, diagram, formatering och granskning. Skripten, till exempel för en redigerbar presentation med native-diagram, körs i Copilot Chat eller i en agent. Det är inte dokumenterat att de kan köras inne i apparna. Word laddar inga egna skills. `dokumentdesign` ger i stället färdiga uppmaningar för Copilot i Word.
+
+Funktionsnivån per app visas på varje skills sida under *Funktionsnivå per miljö*.
+
 ## Hela organisationen
 
-IT kan bygga ett app-paket (`manifest.json` med `agentSkills`) från AI-verkstadens plugin-mappar, till exempel med Microsoft 365 Agents Toolkit. Paketet laddas upp i administrationscentret. Verktygen för detta är delvis i förhandsversion.
+AI-verkstaden bygger färdiga paket för varje verktygslåda, kategori och Office-paketet:
+
+- **Agent Builder-paket** med upp till åtta skill-zippar och en agentinstruktion att klistra in.
+- **Deklarativ agent** (app-paket, `declarativeAgent.json` v1.9) som IT sidladdar eller publicerar.
+- **Plugin-app-paket** (manifest 1.28 med `agentSkills`) som en administratör laddar upp i administrationscentret. Det når Copilot Chat, Cowork, PowerPoint och Excel.
+
+Paketen kontrolleras mot Microsofts JSON-scheman vid varje bygge. De är ännu inte provade i någon organisation. Se sidan *För IT*.
 
 ## Begränsningar
 

@@ -1,0 +1,20 @@
+id: microsoft-copilot-powerpoint-skills
+title: Use skills in Copilot in PowerPoint
+author_org: Microsoft
+url: https://support.microsoft.com/en-us/powerpoint/copilot/copilot-in-powerpoint-skills
+type: verktyg
+normative_status: etablerad-praxis
+published: null
+version: Kontrollerad 2026-12-08 (sidan saknar datum)
+license_or_reuse: Microsofts dokumentation – hänvisa, återge inte.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- presentationsdesign
+- presentationsforbattring
+supports_claims:
+- Skills väljs i PowerPoint via + > Choose skills eller med @namn; listan visar både Copilots egna och uppladdade skills
+- Egna skills sparas i användarens Skills-mapp i OneDrive, och mappnamnet måste vara lika med name i SKILL.md
+- Zip-uppladdning tar bland annat md, txt, csv, json, xml, html, svg, py och js men inte PNG, PDF eller nästlade zip-filer
+limitations: Sidan namnger inte de inbyggda skills som finns i listan; om skript i en skill körs i PowerPoint-appen är inte dokumenterat.
+verification_status: verified

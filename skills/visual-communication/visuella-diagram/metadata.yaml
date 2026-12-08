@@ -1,0 +1,87 @@
+id: visuella-diagram
+version: 0.1.0
+name:
+  sv: Visuella processkartor, organisationsscheman och systemdiagram
+  en: Visual process maps, org charts and system diagrams
+summary:
+  sv: Strukturdiagram för offentlig sektor – simbanor (BPMN-lite), flöden, organisationsscheman, beslutsträd, makt/intresse-matriser, ekosystemkartor, kundresor, tjänstekartor, orsaksloopar, Gantt-scheman och färdplaner med svenska datum, beroendenätverk och RACI – med automatisk layout, överlappskontroll och export till SVG, draw.io, Mermaid och redigerbar PowerPoint.
+  en: Structural diagrams for the public sector – swimlanes (BPMN-lite), flowcharts, org charts, decision trees, power/interest grids, ecosystem maps, customer journeys, service blueprints, causal loops, Gantt charts and roadmaps with Swedish dates, dependency networks and RACI – with automatic layout, overlap checks and export to SVG, draw.io, Mermaid and editable PowerPoint.
+category: visual-communication
+tags: [processkarta, simbanor, swimlane, BPMN, flödesschema, organisationsschema, beslutsträd, makt/intresse-matris, ekosystemkarta, kundresa, tjänstekarta, service blueprint, orsaksloopdiagram, Gantt, färdplan, roadmap, beroenden, RACI, draw.io, Mermaid, PowerPoint]
+audiences: [verksamhetsutvecklare, projektledare, utredare, chefer, kommunikatorer, formgivare, analytiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Rita vår bygglovsprocess som en processkarta med simbanor utifrån stegen jag listar.
+  - Gör ett organisationsschema över förvaltningen som vi kan redigera i PowerPoint.
+  - Här är projektets aktiviteter och datum – gör ett Gantt-schema med beroenden och milstolpar.
+  - Gör en tjänstekarta för ansökan om försörjningsstöd via e-tjänst.
+  - Placera intressenterna från analysen i en makt/intresse-matris.
+  - Rita orsaksloopen vi kom fram till i rotorsaksanalysen och exportera den till draw.io.
+inputs:
+  - Steg, roller, beslut, relationer, aktiviteter med datum eller tilldelningar
+  - Syfte, mottagare och läge (nuläge, förslag, beslutat)
+  - Underlag med datum (kartläggning, workshop, beslut) och eventuell grafisk profil
+outputs:
+  - Diagram som SVG med teckenförklaring, källa och alt-text
+  - Redigerbar draw.io-fil, Mermaid-text och PowerPoint med former och kopplingslinjer
+  - Textalternativ och kontrollrapport för överlapp
+  - JSON-specifikation
+output_formats: [svg, drawio, mermaid, pptx, md, text]
+environments:
+  cli:
+    mode: full
+    produces: [svg, drawio, mermaid, pptx, md]
+    requires: [Python 3.10+, python-pptx för PPTX, headless webbläsare för förhandsgranskning]
+    fallback: SVG, draw.io och Mermaid med enbart standardbiblioteket om python-pptx saknas.
+  m365-chat:
+    mode: skript
+    produces: [pptx, drawio, mermaid, md]
+    requires: [Kodtolken (Code Interpreter) med python-pptx]
+    fallback: Strukturtabell, Mermaid-text och färdig specifikation som text (rad).
+    notes: SVG tillåts inte som paketfil men kan skrivas under sessionen; PPTX är huvudleveransen.
+  m365-agent:
+    mode: skript
+    produces: [pptx, drawio, mermaid, md]
+    requires: [Kodtolken aktiverad i agenten]
+    fallback: Strukturtabell, Mermaid-text och färdig specifikation som text.
+  m365-cowork:
+    mode: skript
+    produces: [pptx, drawio, mermaid, md]
+    requires: [Cowork med kodkörning]
+    fallback: Strukturtabell, Mermaid-text och färdig specifikation som text.
+  m365-powerpoint:
+    mode: instruktion
+    produces: [pptx]
+    requires: [Copilot i PowerPoint med skills]
+    fallback: Bygg PPTX med skriptet i Copilot Chat eller Cowork och öppna den i PowerPoint.
+    notes: Enkla flöden, organisationsscheman, tidslinjer och matriser med SmartArt; simbanor, tjänstekartor och Gantt med beroenden kräver skriptvägen.
+  begransad:
+    mode: rad
+    produces: [text, md, mermaid]
+    fallback: Strukturtabell, Mermaid-text där typen har en motsvarighet och färdig JSON-specifikation – ingen bild ritas.
+shared_files:
+  - scripts/aiv_design.py
+  - scripts/aiv_ritning.py
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: medel
+  notes: Processkartor, organisationsscheman och RACI påverkar hur ansvar och arbete uppfattas; ett diagram som ser färdigt ut kan ge intryck av beslut. Skillen ritar bara det som finns i underlaget, kräver källa och läge i rubriken, använder roller i stället för personnamn och märker matriser som stöd, inte rangordning. Skripten läser bara lokala filer, gör inga nätverksanrop och raderar inget.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [bpmn-2-0-2, mermaid-flowchart, mermaid-gantt, drawio-filformat, python-pptx, mendelow-1981, nngroup-service-blueprint-2017, wcag-2-2, digg-digital-tillganglighet, okabe-ito-2008-cud, myndigheternas-skrivregler]
+upstream: []
+related: [processkartlaggning, intressentanalys, rotorsaksanalys, projektplanering, infografik, presentationsdesign, dokumentdesign, grafisk-profil, statistikvisualisering, tillganglighetsgranskning, verksamhetsarkitektur, organisationsanalys]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med diagramskript för 13 typer (automatisk layout, ortogonal dragning, överlappskontroll) och export till SVG, draw.io, Mermaid och PPTX samt fyra fiktiva demos.}

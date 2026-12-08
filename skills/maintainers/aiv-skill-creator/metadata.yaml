@@ -1,5 +1,5 @@
 id: aiv-skill-creator
-version: 0.1.0
+version: 0.2.0
 name:
   sv: Skapa skill (förvaltning)
   en: Skill creator (maintainers)
@@ -43,4 +43,5 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.2.0, date: 2026-12-08, change: "Avsnitt om visuella och plattformsspecifika skills (ADR-0008, standarden avsnitt 10–11); metadatamallen som Markdown."}
   - {version: 0.1.0, date: 2026-12-08, change: Första version.}

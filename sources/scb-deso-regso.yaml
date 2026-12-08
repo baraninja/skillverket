@@ -1,0 +1,22 @@
+id: scb-deso-regso
+title: Demografiska statistikområden (DeSO) och Regionala statistikområden (RegSO) – öppna geodata
+author_org: SCB – Statistiska centralbyrån
+url: https://www.scb.se/vara-tjanster/oppna-data/oppna-geodata/demografiska-statistikomraden-deso/
+type: statistik
+normative_status: officiell-rekommendation
+published: '2025'
+version: 'DeSO 2025 och RegSO 2025 (version 2025_v2, referensdatum 20250101); äldre DeSO 2018 och RegSO 2020 finns kvar'
+license_or_reuse: 'SCB:s öppna data, CC0 (https://www.scb.se/vara-tjanster/oppna-data/); WFS-tjänsten anger Fees NONE och AccessConstraints NONE. Rekommenderad källangivelse "Källa: SCB"'
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- statistikvisualisering
+- svenska-datakallor
+- kartvisualisering
+supports_claims:
+- SCB införde 2025 nya versioner av DeSO och RegSO; statistik från och med 2025 redovisas enligt DeSO 2025/RegSO 2025 och äldre årgångar räknas inte om
+- DeSO och RegSO följer läns- och kommungränserna
+- DeSO 2025 har 6 160 områden och RegSO 2025 3 363 områden enligt SCB:s WFS 2026-12-08
+- Geodata laddas ner anonymt som GeoPackage (EPSG:3006) via geodata.scb.se/geoserver/stat/wfs
+limitations: 'Stora filer (DeSO 2025 ca 42 MB, RegSO 2025 ca 34 MB som GeoPackage). Fysiskt detaljerade gränser, inte förenklade för tematiska kartor. DeSO 2018 och DeSO 2025 är inte jämförbara utan kopplingstabell (SCB publicerar historiska förändringar och kopplingstabeller som xlsx).'
+verification_status: verified

@@ -1,0 +1,84 @@
+id: excel-rapport
+version: 0.1.0
+name:
+  sv: Avancerade Excel-rapporter och Excel-dashboards
+  en: Advanced Excel reports and Excel dashboards
+summary:
+  sv: Bygger spårbara Excel-rapporter och dashboards för uppföljning – data som Excel-tabell, rapportblad med formler, förändringar, summor, villkorsstyrd formatering, namngivna områden, dashboard med listval och diagram samt blad med källa och kvalitetsnoter – och granskar befintliga arbetsböcker. Saknade värden visas som saknade; pivottabeller, utsnitt och kartdiagram vägleds med steg och Copilot-uppmaningar.
+  en: Builds traceable Excel reports and dashboards for monitoring – data as an Excel table, report sheets with formulas, changes, totals, conditional formatting, named ranges, a dashboard with a selector and charts, and a sheet with source and quality notes – and reviews existing workbooks. Missing values stay missing; PivotTables, slicers and map charts are covered with steps and Copilot prompts.
+category: visual-communication
+tags: [Excel, xlsx, dashboard, uppföljning, nyckeltal, Kolada, budgetuppföljning, formler, villkorsstyrd formatering, pivottabell, utsnitt, diagram, namngivna områden, formelgranskning, Copilot i Excel]
+audiences: [analytiker, ekonomer, verksamhetsutvecklare, utredare, statistiker, chefer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Bygg en Excel-rapport med dashboard för våra Kolada-nyckeltal där man väljer kommun.
+  - Gör en budgetuppföljning per verksamhet och månad med avvikelse och markering av överskridanden.
+  - Granska formlerna i den här arbetsboken innan den går till nämnden.
+  - Hur gör jag en pivottabell med utsnitt av datat?
+  - Gör om vår breda Excelfil till en rapport som är lätt att uppdatera.
+inputs:
+  - Data i långt format (CSV) med enhet, period, mått och värde, eller en befintlig arbetsbok att granska
+  - Källa, hämtdatum, definitioner och kända kvalitetsproblem
+  - Önskade nyckeltal, jämförelser och eventuell grafisk profil
+outputs:
+  - Arbetsbok (.xlsx) med dashboard, rapportblad, datatabell och Om data
+  - Granskningsrapport för formler, referenser, källa och diagram
+  - Steg och Copilot-uppmaningar för pivottabeller, utsnitt och kartdiagram
+output_formats: [xlsx, md, text]
+environments:
+  cli:
+    mode: full
+    produces: [xlsx, md]
+    requires: [Python 3.10+, openpyxl]
+    fallback: Bladplan, formler och specifikation som text.
+  m365-chat:
+    mode: skript
+    produces: [xlsx, md]
+    requires: [Kodtolken (Code Interpreter) med openpyxl]
+    fallback: Bladplan, formler, villkorsstyrd formatering och specifikation som text (rad).
+    notes: Filen finns bara under sessionen och laddas ner av användaren.
+  m365-agent:
+    mode: skript
+    produces: [xlsx, md]
+    requires: [Kodtolken aktiverad i agenten]
+    fallback: Bladplan och formler som text.
+  m365-cowork:
+    mode: skript
+    produces: [xlsx, md]
+    requires: [Cowork med kodkörning]
+    fallback: Bladplan och formler som text.
+  m365-excel:
+    mode: instruktion
+    produces: [xlsx]
+    requires: [Copilot i Excel med egna skills (@namn, skillmapp i OneDrive)]
+    fallback: Manuella steg för tabell, formler, pivottabell, utsnitt och diagram.
+    notes: Skillen vägleder Copilot i Excel att bygga tabell, formler, villkorsstyrd formatering, pivottabeller och diagram i arbetsboken. Office.js-skript i skills är förhandsversion och används inte. Utsnitt är ingen dokumenterad Copilot-förmåga och läggs till manuellt.
+  begransad:
+    mode: rad
+    produces: [md, text]
+    fallback: Bladplan, exakta formler, regler för villkorsstyrd formatering, diagramval, text till Om data och färdig specifikation – ingen arbetsbok skapas.
+shared_files:
+  - scripts/aiv_design.py
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: medel
+  notes: Excel-rapporter används ofta som beslutsunderlag och felaktiga formler eller nollor i stället för saknade värden kan ge fel slutsatser. Skillen hittar inte på siffror, visar saknade värden som saknade, lägger källa och kvalitetsnoter i arbetsboken och granskar formler, men kan inte avgöra om formlerna räknar rätt sak – det kräver mänsklig granskning. Den skriver inga makron och kör inga makron i granskade filer. Skripten läser bara lokala filer, gör inga nätverksanrop och raderar inget.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [openpyxl, microsoft-copilot-excel, microsoft-copilot-excel-skills, ecma-376-office-open-xml, kolada-api-v3, kolada-rka, uk-af-building-dashboards, uk-af-colours-in-charts, wcag-2-2]
+upstream: []
+related: [dashboarddesign, kartvisualisering, nyckeltalsanalys, kommunanalys, verksamhetsuppfoljning, datakvalitetsgranskning, statistikvisualisering, svenska-datakallor, grafisk-profil, dokumentdesign]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med skript som bygger Excel-rapporter med dashboard, formler, villkorsstyrd formatering och Om data, och som granskar arbetsböcker, samt demos med Kolada-data och fiktiv budgetuppföljning.}

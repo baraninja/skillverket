@@ -1,0 +1,123 @@
+# Demonstrationer för galleriet. Verkliga offentliga data från SCB och Kolada, hämtade 2026-12-08 (källa,
+# tabell eller API-anrop och bearbetning står i varje specifikations 'datakalla'). Exempelkommun är fiktiv.
+demos:
+  - id: sankey-kommunernas-kostnader
+    title: Kommunernas finansiering och kostnader 2025 – sankey
+    description: Egen sankeylayout med tre led, balanskontroll per nod och färg per verksamhetsområde. SVG och interaktiv HTML.
+    command: ["{python}", "scripts/diagram.py", "tests/demo/sankey-kommunernas-kostnader.json", "--out", "{out}/sankey-kommunernas-kostnader.svg", "--out", "{out}/sankey-kommunernas-kostnader.html"]
+    outputs: [sankey-kommunernas-kostnader.svg, sankey-kommunernas-kostnader.html]
+    preview: sankey-kommunernas-kostnader.svg
+    expression: institutionell
+    data_sources: [scb-pxwebapi-2, scb-rakenskapssammandrag]
+  - id: befolkningspyramid
+    title: Befolkningspyramid 2025 med framskrivning 2040
+    description: Andel av hela befolkningen per åldersgrupp och kön, framskrivningen som kontur. PNG via matplotlib (fungerar i Copilots kodmiljö) och PDF.
+    command: ["{python}", "scripts/diagram.py", "tests/demo/befolkningspyramid.json", "--out", "{out}/befolkningspyramid.png", "--out", "{out}/befolkningspyramid.pdf"]
+    outputs: [befolkningspyramid.png, befolkningspyramid.pdf]
+    preview: befolkningspyramid.png
+    expression: datadriven
+    data_sources: [scb-pxwebapi-2, scb-befolkningsframskrivning-2026]
+  - id: befolkningspyramid-animerad
+    title: Åldersstrukturen 2025–2070 – animerad pyramid
+    description: Tio bildrutor med reglage och uppspelning, 2025 som kontur. Spelas bara på begäran och respekterar reducerad rörelse. Interaktiv HTML.
+    command: ["{python}", "scripts/diagram.py", "tests/demo/befolkningspyramid-animerad.json", "--out", "{out}/befolkningspyramid-animerad.html"]
+    outputs: [befolkningspyramid-animerad.html]
+    preview: befolkningspyramid-animerad.html
+    expression: datadriven
+    data_sources: [scb-pxwebapi-2, scb-befolkningsframskrivning-2026]
+  - id: solfjader-befolkning
+    title: Befolkningsframskrivning med osäkerhetsband – solfjäderdiagram
+    description: Utfall 1990–2025, huvudalternativ med scenarioband från SCB:s alternativa antaganden och den nya framskrivningen som jämförelse. SVG och PDF.
+    command: ["{python}", "scripts/diagram.py", "tests/demo/solfjader-befolkning.json", "--out", "{out}/solfjader-befolkning.svg", "--out", "{out}/solfjader-befolkning.pdf"]
+    outputs: [solfjader-befolkning.svg, solfjader-befolkning.pdf]
+    preview: solfjader-befolkning.svg
+    expression: vetenskaplig
+    data_sources: [scb-pxwebapi-2, scb-befolkningsframskrivning-2026]
+  - id: scenarier-migration
+    title: Migrationsscenarier för Sveriges folkmängd
+    description: Huvudalternativ och alternativ med hög och låg invandring; skillnaden mot huvudalternativet i etiketterna. PNG.
+    command: ["{python}", "scripts/diagram.py", "tests/demo/scenarier-migration.json", "--out", "{out}/scenarier-migration.png"]
+    outputs: [scenarier-migration.png]
+    preview: scenarier-migration.png
+    expression: institutionell
+    data_sources: [scb-pxwebapi-2]
+  - id: treemap-nettokostnader
+    title: Kommunernas nettokostnader per verksamhet – treemap
+    description: Squarified treemap i två nivåer. Integritetskontrollen flaggar en negativ post och en grupp vars delar inte summerar. SVG.
+    command: ["{python}", "scripts/diagram.py", "tests/demo/treemap-nettokostnader.json", "--out", "{out}/treemap-nettokostnader.svg"]
+    outputs: [treemap-nettokostnader.svg]
+    preview: treemap-nettokostnader.svg
+    expression: datadriven
+    data_sources: [scb-pxwebapi-2, scb-rakenskapssammandrag]
+  - id: heatmap-doda-per-manad
+    title: Döda per månad 2000–2025 – värmekarta
+    description: Säsongsmönster och pandemiåren med annoteringar och klassad skala. SVG.
+    command: ["{python}", "scripts/diagram.py", "tests/demo/heatmap-doda-per-manad.json", "--out", "{out}/heatmap-doda-per-manad.svg"]
+    outputs: [heatmap-doda-per-manad.svg]
+    preview: heatmap-doda-per-manad.svg
+    expression: redaktionell
+    data_sources: [scb-pxwebapi-2]
+  - id: kalender-exempelkommun
+    title: Kalenderheatmap – ärenden per dag (fiktivt exempel)
+    description: Exempelkommunens kontaktcenter dag för dag 2025, med ett saknat värde skrafferat. SVG.
+    command: ["{python}", "scripts/diagram.py", "tests/demo/kalender-exempelkommun.json", "--out", "{out}/kalender-exempelkommun.svg"]
+    outputs: [kalender-exempelkommun.svg]
+    preview: kalender-exempelkommun.svg
+    expression: pedagogisk
+    data_sources: []
+  - id: intervall-bemotande
+    title: Bemötande i hemtjänsten med osäkerhetsintervall
+    description: Prickdiagram med Koladas felmarginal, riket som referenslinje och markerad kommun. PNG.
+    command: ["{python}", "scripts/diagram.py", "tests/demo/intervall-bemotande.json", "--out", "{out}/intervall-bemotande.png"]
+    outputs: [intervall-bemotande.png]
+    preview: intervall-bemotande.png
+    expression: vetenskaplig
+    data_sources: [kolada-api-v3]
+  - id: beeswarm-hemtjanst-kommuner
+    title: Nöjdhet med hemtjänsten i 289 kommuner – svärmdiagram
+    description: En punkt per kommun med median, riket och tre markerade kommuner. Interaktiv HTML med verktygstips och tabell.
+    command: ["{python}", "scripts/diagram.py", "tests/demo/beeswarm-hemtjanst-kommuner.json", "--out", "{out}/beeswarm-hemtjanst-kommuner.html"]
+    outputs: [beeswarm-hemtjanst-kommuner.html]
+    preview: beeswarm-hemtjanst-kommuner.html
+    expression: datadriven
+    data_sources: [kolada-api-v3]
+  - id: slope-hemtjanst-nojdhet
+    title: Nöjdhet med hemtjänsten 2019 och 2025 – lutningsdiagram
+    description: Sex kommuner och riket, riket markerat. SVG.
+    command: ["{python}", "scripts/diagram.py", "tests/demo/slope-hemtjanst-nojdhet.json", "--out", "{out}/slope-hemtjanst-nojdhet.svg"]
+    outputs: [slope-hemtjanst-nojdhet.svg]
+    preview: slope-hemtjanst-nojdhet.svg
+    expression: datadriven
+    data_sources: [kolada-api-v3]
+  - id: smamultiplar-nojdhet
+    title: Nöjdhet med hemtjänsten 2018–2025 – småmultiplar
+    description: Sex paneler med samma skala och riket som referens; glapp för år utan mätning. SVG.
+    command: ["{python}", "scripts/diagram.py", "tests/demo/smamultiplar-nojdhet.json", "--out", "{out}/smamultiplar-nojdhet.svg"]
+    outputs: [smamultiplar-nojdhet.svg]
+    preview: smamultiplar-nojdhet.svg
+    expression: datadriven
+    data_sources: [kolada-api-v3]
+  - id: bump-kostnad-aldreomsorg
+    title: Rangordning efter kostnad för äldreomsorg – rangdiagram
+    description: Sex kommuner 2018–2025 med värden i verktygstipsen. Interaktiv HTML.
+    command: ["{python}", "scripts/diagram.py", "tests/demo/bump-kostnad-aldreomsorg.json", "--out", "{out}/bump-kostnad-aldreomsorg.html"]
+    outputs: [bump-kostnad-aldreomsorg.html]
+    preview: bump-kostnad-aldreomsorg.html
+    expression: datadriven
+    data_sources: [kolada-api-v3]
+  - id: linje-fodda-doda
+    title: Födda och döda 2000–2025 – annoterat linjediagram
+    description: Två serier med annoteringar och not om axelns utsnitt. Interaktiv HTML med serieväxling.
+    command: ["{python}", "scripts/diagram.py", "tests/demo/linje-fodda-doda.json", "--out", "{out}/linje-fodda-doda.html"]
+    outputs: [linje-fodda-doda.html]
+    preview: linje-fodda-doda.html
+    expression: redaktionell
+    data_sources: [scb-pxwebapi-2]
+  - id: vattenfall-exempelkommun
+    title: Från budgeterat till faktiskt resultat – vattenfall (fiktivt exempel)
+    description: Exempelkommunens resultatposter med kontroll av summan. SVG.
+    command: ["{python}", "scripts/diagram.py", "tests/demo/vattenfall-exempelkommun.json", "--out", "{out}/vattenfall-exempelkommun.svg"]
+    outputs: [vattenfall-exempelkommun.svg]
+    preview: vattenfall-exempelkommun.svg
+    expression: institutionell
+    data_sources: []

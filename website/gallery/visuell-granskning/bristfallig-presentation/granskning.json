@@ -1,0 +1,1159 @@
+{
+  "fil": "bristfallig.pptx",
+  "verktyg": "granska_pptx.py",
+  "bildstorlek_pt": [
+    960.0,
+    540.0
+  ],
+  "sammanfattning": {
+    "kritiskt": 7,
+    "viktigt": 14,
+    "förbättring": 13,
+    "bilder": 6
+  },
+  "bilder": [
+    {
+      "bild": 1,
+      "rubrik": "Verksamhetsuppföljning 2025",
+      "ord": 7,
+      "punkter": 0,
+      "former": 2
+    },
+    {
+      "bild": 2,
+      "rubrik": "",
+      "ord": 219,
+      "punkter": 0,
+      "former": 2
+    },
+    {
+      "bild": 3,
+      "rubrik": "Nöjdheten ökar kraftigt",
+      "ord": 3,
+      "punkter": 0,
+      "former": 2
+    },
+    {
+      "bild": 4,
+      "rubrik": "",
+      "ord": 48,
+      "punkter": 0,
+      "former": 5
+    },
+    {
+      "bild": 5,
+      "rubrik": "Kostnadsfördelning",
+      "ord": 5,
+      "punkter": 0,
+      "former": 4
+    },
+    {
+      "bild": 6,
+      "rubrik": "Befolkning per kommundel",
+      "ord": 7,
+      "punkter": 0,
+      "former": 3
+    }
+  ],
+  "fynd": [
+    {
+      "prioritet": "kritiskt",
+      "kategori": "siffror",
+      "bild": null,
+      "element": null,
+      "problem": "Befolkning hela kommunen 2025: underlaget anger 41 822, presentationen visar \"40 855\" (bild 6, Tabell befolkning (tabellrad 5)); \"41 228\" (bild 6, Tabell befolkning (tabellrad 5)); \"+0,9 %\" (bild 6, Tabell befolkning (tabellrad 5)).",
+      "atgard": "Rätta siffran eller ange varför den skiljer sig. Källa: Exempelkommunens befolkningsregister (fiktivt).",
+      "id": "F001"
+    },
+    {
+      "prioritet": "kritiskt",
+      "kategori": "kontrast",
+      "bild": 1,
+      "element": "Subtitle 2",
+      "problem": "Kontrast 1,67:1 mellan text #C8C8C8 och bakgrund #FFFFFF (krav 3,0:1 för stor text) – \"Exempelkommun – fiktiva siffror för demo\".",
+      "atgard": "Mörka texten eller ljusa bakgrunden (eller tvärtom) tills kravet nås. Kontrollera med kontrast.py.",
+      "kriterium": "WCAG 2.2 1.4.3",
+      "matvarde": {
+        "kontrast": 1.67
+      },
+      "id": "F002"
+    },
+    {
+      "prioritet": "kritiskt",
+      "kategori": "diagram",
+      "bild": 3,
+      "element": "Diagram nöjdhet",
+      "problem": "Värdeaxeln börjar på 89 i ett stapel-/ytdiagram (trunkerad axel).",
+      "atgard": "Låt axeln börja på noll – stapelns längd tolkas som värdet. Vill du visa små skillnader: använd linje- eller prickdiagram och markera axelbrytningen.",
+      "kriterium": "UK Analysis Function: Data visualisation: charts",
+      "matvarde": {
+        "axel_min": 89.0
+      },
+      "id": "F003"
+    },
+    {
+      "prioritet": "kritiskt",
+      "kategori": "geometri",
+      "bild": 4,
+      "element": "Påstående A / Påstående B",
+      "problem": "Texter överlappar (ca 34 % av den mindre textytan).",
+      "atgard": "Flytta isär rutorna eller korta texten så att de inte ligger på varandra.",
+      "matvarde": {
+        "overlapp_pt": [
+          313.1,
+          20.4
+        ]
+      },
+      "id": "F004"
+    },
+    {
+      "prioritet": "kritiskt",
+      "kategori": "kontrast",
+      "bild": 4,
+      "element": "Kort utanför",
+      "problem": "Kontrast 1,44:1 mellan text #FFFFFF och bakgrund #FFD166 (krav 3,0:1 för stor text) – \"Kostnaden per invånare: 52 400 kr (+3,4 \".",
+      "atgard": "Mörka texten eller ljusa bakgrunden (eller tvärtom) tills kravet nås. Kontrollera med kontrast.py.",
+      "kriterium": "WCAG 2.2 1.4.3",
+      "matvarde": {
+        "kontrast": 1.44
+      },
+      "id": "F005"
+    },
+    {
+      "prioritet": "kritiskt",
+      "kategori": "kontrast",
+      "bild": 5,
+      "element": "Gul platta",
+      "problem": "Kontrast 1,32:1 mellan text #FFFFFF och bakgrund #F0E442 (krav 3,0:1 för stor text) – \"Totalt 2,9 mdkr\".",
+      "atgard": "Mörka texten eller ljusa bakgrunden (eller tvärtom) tills kravet nås. Kontrollera med kontrast.py.",
+      "kriterium": "WCAG 2.2 1.4.3",
+      "matvarde": {
+        "kontrast": 1.32
+      },
+      "id": "F006"
+    },
+    {
+      "prioritet": "kritiskt",
+      "kategori": "statistik",
+      "bild": 5,
+      "element": "Cirkeldiagram kostnader",
+      "problem": "Andelarna i cirkeldiagrammet summerar till 104,0 %.",
+      "atgard": "Kontrollera data – delarna i ett cirkeldiagram ska utgöra en helhet (100 %).",
+      "id": "F007"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "siffror",
+      "bild": null,
+      "element": null,
+      "problem": "15 tal saknar motsvarighet i källunderlaget, t.ex. \"12 %\" (bild 4, Påstående B), \"+3,4 procentenheter\" (bild 4, Kort utanför), \"2,9 mdkr\" (bild 5, Gul platta), \"12 345\" (bild 6, Tabell befolkning (tabellrad 2)).",
+      "atgard": "Kontrollera varje tal mot källan (se faktagranskning) eller lägg till det i underlaget.",
+      "id": "F008"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "tillgänglighet",
+      "bild": 2,
+      "element": null,
+      "problem": "Bilden saknar rubrik i rubrikplatshållaren.",
+      "atgard": "Ge varje bild en unik, beskrivande rubrik i rubrikplatshållaren (kan döljas visuellt vid behov). Skärmläsare och navigering använder den.",
+      "kriterium": "WCAG 2.2 2.4.2/2.4.6 (tillämpat på bilder)",
+      "id": "F009"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "textmängd",
+      "bild": 2,
+      "element": null,
+      "problem": "Mycket text på bilden (219 ord).",
+      "atgard": "Dela upp bilden, flytta detaljer till talaranteckningar eller en bilaga.",
+      "matvarde": {
+        "ord": 219
+      },
+      "id": "F010"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "tillgänglighet",
+      "bild": 3,
+      "element": "Diagram nöjdhet",
+      "problem": "Diagram saknar alternativtext.",
+      "atgard": "Skriv alt-text som återger budskapet (för diagram: huvudslutsatsen och var data finns), eller markera som dekorativ.",
+      "kriterium": "WCAG 2.2 1.1.1",
+      "id": "F011"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "tillgänglighet",
+      "bild": 3,
+      "element": "Diagram nöjdhet",
+      "problem": "Seriefärger som kan förväxlas vid nedsatt färgseende: #D62728/#2CA02C (deuteranopi, ΔE 7,3)",
+      "atgard": "Byt till en färgblindsäker palett (t.ex. Okabe–Ito) och använd direktetiketter.",
+      "kriterium": "WCAG 2.2 1.4.1, 1.4.11",
+      "id": "F012"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "statistik",
+      "bild": 3,
+      "element": "Diagram nöjdhet",
+      "problem": "Ingen källangivelse hittades på bilden med diagrammet.",
+      "atgard": "Ange källa (producent, tabell, uttagsdatum) i en rad under diagrammet.",
+      "kriterium": "Statistikvisualisering: källa och fotnoter",
+      "id": "F013"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "tillgänglighet",
+      "bild": 4,
+      "element": null,
+      "problem": "Bilden saknar rubrik i rubrikplatshållaren.",
+      "atgard": "Ge varje bild en unik, beskrivande rubrik i rubrikplatshållaren (kan döljas visuellt vid behov). Skärmläsare och navigering använder den.",
+      "kriterium": "WCAG 2.2 2.4.2/2.4.6 (tillämpat på bilder)",
+      "id": "F014"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "geometri",
+      "bild": 4,
+      "element": "Kort utanför",
+      "problem": "Elementet sticker delvis utanför bildytan.",
+      "atgard": "Flytta eller förminska elementet så att det ligger innanför bildens kanter och marginaler.",
+      "matvarde": {
+        "x": 504.0,
+        "y": 108.0,
+        "x2": 1000.8,
+        "y2": 338.4
+      },
+      "id": "F015"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "typografi",
+      "bild": 4,
+      "element": "Fotnot",
+      "problem": "Text i 9,0 pt (under 12 pt).",
+      "atgard": "Öka teckenstorleken. Riktvärde: brödtext minst 18 pt, källor och fotnoter minst 12 pt.",
+      "matvarde": {
+        "min_pt": 9.0
+      },
+      "id": "F016"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "kontrast",
+      "bild": 4,
+      "element": "Fotnot",
+      "problem": "Kontrast 4,48:1 mellan text #777777 och bakgrund #FFFFFF (krav 4,5:1) – \"Not: uppgifterna är preliminära och kan \".",
+      "atgard": "Mörka texten eller ljusa bakgrunden (eller tvärtom) tills kravet nås. Kontrollera med kontrast.py.",
+      "kriterium": "WCAG 2.2 1.4.3",
+      "matvarde": {
+        "kontrast": 4.48
+      },
+      "id": "F017"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "tillgänglighet",
+      "bild": 5,
+      "element": "Cirkeldiagram kostnader",
+      "problem": "Diagram saknar alternativtext.",
+      "atgard": "Skriv alt-text som återger budskapet (för diagram: huvudslutsatsen och var data finns), eller markera som dekorativ.",
+      "kriterium": "WCAG 2.2 1.1.1",
+      "id": "F018"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "tillgänglighet",
+      "bild": 5,
+      "element": "Cirkeldiagram kostnader",
+      "problem": "Seriefärger som kan förväxlas vid nedsatt färgseende: #4F81BD/#8064A2 (protanopi, ΔE 8,7), #9BBB59/#F79646 (protanopi, ΔE 6,3)",
+      "atgard": "Byt till en färgblindsäker palett (t.ex. Okabe–Ito) och använd direktetiketter.",
+      "kriterium": "WCAG 2.2 1.4.1, 1.4.11",
+      "id": "F019"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "statistik",
+      "bild": 5,
+      "element": "Cirkeldiagram kostnader",
+      "problem": "Ingen källangivelse hittades på bilden med diagrammet.",
+      "atgard": "Ange källa (producent, tabell, uttagsdatum) i en rad under diagrammet.",
+      "kriterium": "Statistikvisualisering: källa och fotnoter",
+      "id": "F020"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "tillgänglighet",
+      "bild": 6,
+      "element": "Tabell befolkning",
+      "problem": "Tabellen har ingen markerad rubrikrad.",
+      "atgard": "Markera första raden som rubrikrad (Tabelldesign › Rubrikrad).",
+      "kriterium": "WCAG 2.2 1.3.1",
+      "id": "F021"
+    },
+    {
+      "prioritet": "förbättring",
+      "kategori": "typografi",
+      "bild": null,
+      "element": null,
+      "problem": "9 olika teckenstorlekar: 9, 12, 16, 20, 22, 24, 32, 36, 44",
+      "atgard": "Använd en typskala med få steg (t.ex. 40/28/20/14 pt).",
+      "id": "F022"
+    },
+    {
+      "prioritet": "förbättring",
+      "kategori": "typografi",
+      "bild": 2,
+      "element": "Rubrikliknande text",
+      "problem": "Stycke i versaler: \"SAMMANFATTNING AV ÅRETS ARBETE OCH VIKTIGA HÄNDELS\".",
+      "atgard": "Använd gemener med versal inledning – versaler är svårare att läsa i längre text.",
+      "id": "F023"
+    },
+    {
+      "prioritet": "förbättring",
+      "kategori": "typografi",
+      "bild": 2,
+      "element": "Brödtext",
+      "problem": "Långa rader (upp till ca 117 tecken).",
+      "atgard": "Sikta på högst 60–80 tecken per rad: smalna av textrutan eller dela i spalter.",
+      "id": "F024"
+    },
+    {
+      "prioritet": "förbättring",
+      "kategori": "diagram",
+      "bild": 3,
+      "element": "Diagram nöjdhet",
+      "problem": "Serierna skiljs bara åt med färg och förklaring.",
+      "atgard": "Överväg direktetiketter vid linjerna/staplarna – det minskar ögonrörelser och beroende av färg.",
+      "kriterium": "WCAG 2.2 1.4.1",
+      "id": "F025"
+    },
+    {
+      "prioritet": "förbättring",
+      "kategori": "layout",
+      "bild": 4,
+      "element": "Fotnot / Påstående A",
+      "problem": "Nästan samma vänsterkant men inte exakt (1,4 pt skillnad).",
+      "atgard": "Linjera elementen mot samma vänsterkant eller stödlinje i gridet.",
+      "matvarde": {
+        "skillnad_pt": 1.44
+      },
+      "id": "F026"
+    },
+    {
+      "prioritet": "förbättring",
+      "kategori": "layout",
+      "bild": 4,
+      "element": "Fotnot / Påstående B",
+      "problem": "Nästan samma vänsterkant men inte exakt (4,3 pt skillnad).",
+      "atgard": "Linjera elementen mot samma vänsterkant eller stödlinje i gridet.",
+      "matvarde": {
+        "skillnad_pt": 4.32
+      },
+      "id": "F027"
+    },
+    {
+      "prioritet": "förbättring",
+      "kategori": "layout",
+      "bild": 4,
+      "element": "Påstående A / Påstående B",
+      "problem": "Nästan samma vänsterkant men inte exakt (2,9 pt skillnad).",
+      "atgard": "Linjera elementen mot samma vänsterkant eller stödlinje i gridet.",
+      "matvarde": {
+        "skillnad_pt": 2.88
+      },
+      "id": "F028"
+    },
+    {
+      "prioritet": "förbättring",
+      "kategori": "layout",
+      "bild": 4,
+      "element": "Kort utanför / Påstående A",
+      "problem": "Nästan samma överkant men inte exakt (3,6 pt skillnad).",
+      "atgard": "Linjera elementen mot samma överkant eller stödlinje i gridet.",
+      "matvarde": {
+        "skillnad_pt": 3.6
+      },
+      "id": "F029"
+    },
+    {
+      "prioritet": "förbättring",
+      "kategori": "tillgänglighet",
+      "bild": 4,
+      "element": null,
+      "problem": "Läsordningen följer inte den visuella ordningen (uppifrån och ned, vänster till höger).",
+      "atgard": "Kontrollera läsordningen. Föreslagen ordning: Rubrik (textruta) → Påstående A → Påstående B → Kort utanför → Fotnot",
+      "kriterium": "WCAG 2.2 1.3.2",
+      "matvarde": {
+        "nu": [
+          "Påstående A",
+          "Påstående B",
+          "Kort utanför",
+          "Fotnot",
+          "Rubrik (textruta)"
+        ],
+        "visuellt": [
+          "Rubrik (textruta)",
+          "Påstående A",
+          "Påstående B",
+          "Kort utanför",
+          "Fotnot"
+        ]
+      },
+      "id": "F030"
+    },
+    {
+      "prioritet": "förbättring",
+      "kategori": "tillgänglighet",
+      "bild": 5,
+      "element": "Foto stadshus",
+      "problem": "Alt-texten är kort eller generisk: \"image.png\".",
+      "atgard": "Beskriv vad bilden visar och varför den finns på bilden.",
+      "kriterium": "WCAG 2.2 1.1.1",
+      "id": "F031"
+    },
+    {
+      "prioritet": "förbättring",
+      "kategori": "layout",
+      "bild": 5,
+      "element": "Title 1 / Cirkeldiagram kostnader",
+      "problem": "Nästan samma vänsterkant men inte exakt (5,8 pt skillnad).",
+      "atgard": "Linjera elementen mot samma vänsterkant eller stödlinje i gridet.",
+      "matvarde": {
+        "skillnad_pt": 5.76
+      },
+      "id": "F032"
+    },
+    {
+      "prioritet": "förbättring",
+      "kategori": "diagram",
+      "bild": 5,
+      "element": "Cirkeldiagram kostnader",
+      "problem": "Cirkeldiagram med 8 delar.",
+      "atgard": "Använd ett sorterat stapeldiagram när delarna är fler än 5–6.",
+      "id": "F033"
+    },
+    {
+      "prioritet": "förbättring",
+      "kategori": "konsekvens",
+      "bild": 5,
+      "element": "Title 1",
+      "problem": "Rubriken ligger 15,8 pt / 8,2 pt från rubrikpositionen på övriga bilder med layouten \"Title Only\".",
+      "atgard": "Använd layoutens rubrikplatshållare utan att flytta den (Återställ bild).",
+      "matvarde": {
+        "dx": 15.8,
+        "dy": 8.2
+      },
+      "id": "F034"
+    }
+  ],
+  "siffror": [
+    {
+      "text": "91.0",
+      "varde": 91.0,
+      "visat_varde": 91.0,
+      "enhet": "",
+      "typ": "diagramvärde",
+      "plats": "bild 3, Diagram nöjdhet (diagram)",
+      "sammanhang": "Hemtjänst"
+    },
+    {
+      "text": "92.5",
+      "varde": 92.5,
+      "visat_varde": 92.5,
+      "enhet": "",
+      "typ": "diagramvärde",
+      "plats": "bild 3, Diagram nöjdhet (diagram)",
+      "sammanhang": "Hemtjänst"
+    },
+    {
+      "text": "93.1",
+      "varde": 93.1,
+      "visat_varde": 93.1,
+      "enhet": "",
+      "typ": "diagramvärde",
+      "plats": "bild 3, Diagram nöjdhet (diagram)",
+      "sammanhang": "Hemtjänst"
+    },
+    {
+      "text": "94.0",
+      "varde": 94.0,
+      "visat_varde": 94.0,
+      "enhet": "",
+      "typ": "diagramvärde",
+      "plats": "bild 3, Diagram nöjdhet (diagram)",
+      "sammanhang": "Hemtjänst"
+    },
+    {
+      "text": "90.2",
+      "varde": 90.2,
+      "visat_varde": 90.2,
+      "enhet": "",
+      "typ": "diagramvärde",
+      "plats": "bild 3, Diagram nöjdhet (diagram)",
+      "sammanhang": "Särskilt boende"
+    },
+    {
+      "text": "91.0",
+      "varde": 91.0,
+      "visat_varde": 91.0,
+      "enhet": "",
+      "typ": "diagramvärde",
+      "plats": "bild 3, Diagram nöjdhet (diagram)",
+      "sammanhang": "Särskilt boende"
+    },
+    {
+      "text": "92.4",
+      "varde": 92.4,
+      "visat_varde": 92.4,
+      "enhet": "",
+      "typ": "diagramvärde",
+      "plats": "bild 3, Diagram nöjdhet (diagram)",
+      "sammanhang": "Särskilt boende"
+    },
+    {
+      "text": "92.9",
+      "varde": 92.9,
+      "visat_varde": 92.9,
+      "enhet": "",
+      "typ": "diagramvärde",
+      "plats": "bild 3, Diagram nöjdhet (diagram)",
+      "sammanhang": "Särskilt boende"
+    },
+    {
+      "text": "78 procent",
+      "varde": 78.0,
+      "visat_varde": 78.0,
+      "enhet": "%",
+      "typ": "värde",
+      "plats": "bild 4, Påstående A",
+      "sammanhang": "Andelen invånare som är nöjda med servicen har ökat till 78 procent."
+    },
+    {
+      "text": "41 dagar",
+      "varde": 41.0,
+      "visat_varde": 41.0,
+      "enhet": "dagar",
+      "typ": "värde",
+      "plats": "bild 4, Påstående B",
+      "sammanhang": "Handläggningstiden för bygglov minskade till 41 dagar i snitt, en minskning med 12 %."
+    },
+    {
+      "text": "12 %",
+      "varde": 12.0,
+      "visat_varde": 12.0,
+      "enhet": "%",
+      "typ": "värde",
+      "plats": "bild 4, Påstående B",
+      "sammanhang": "ör bygglov minskade till 41 dagar i snitt, en minskning med 12 %."
+    },
+    {
+      "text": "52 400 kr",
+      "varde": 52400.0,
+      "visat_varde": 52400.0,
+      "enhet": "kr",
+      "typ": "värde",
+      "plats": "bild 4, Kort utanför",
+      "sammanhang": "Kostnaden per invånare: 52 400 kr (+3,4 procentenheter)"
+    },
+    {
+      "text": "+3,4 procentenheter",
+      "varde": 3.4,
+      "visat_varde": 3.4,
+      "enhet": "procentenheter",
+      "typ": "förändring",
+      "plats": "bild 4, Kort utanför",
+      "sammanhang": "Kostnaden per invånare: 52 400 kr (+3,4 procentenheter)"
+    },
+    {
+      "text": "0.31",
+      "varde": 0.31,
+      "visat_varde": 0.31,
+      "enhet": "",
+      "typ": "diagramvärde",
+      "plats": "bild 5, Cirkeldiagram kostnader (diagram)",
+      "sammanhang": "Andel"
+    },
+    {
+      "text": "0.16",
+      "varde": 0.16,
+      "visat_varde": 0.16,
+      "enhet": "",
+      "typ": "diagramvärde",
+      "plats": "bild 5, Cirkeldiagram kostnader (diagram)",
+      "sammanhang": "Andel"
+    },
+    {
+      "text": "0.22",
+      "varde": 0.22,
+      "visat_varde": 0.22,
+      "enhet": "",
+      "typ": "diagramvärde",
+      "plats": "bild 5, Cirkeldiagram kostnader (diagram)",
+      "sammanhang": "Andel"
+    },
+    {
+      "text": "0.09",
+      "varde": 0.09,
+      "visat_varde": 0.09,
+      "enhet": "",
+      "typ": "diagramvärde",
+      "plats": "bild 5, Cirkeldiagram kostnader (diagram)",
+      "sammanhang": "Andel"
+    },
+    {
+      "text": "0.08",
+      "varde": 0.08,
+      "visat_varde": 0.08,
+      "enhet": "",
+      "typ": "diagramvärde",
+      "plats": "bild 5, Cirkeldiagram kostnader (diagram)",
+      "sammanhang": "Andel"
+    },
+    {
+      "text": "0.06",
+      "varde": 0.06,
+      "visat_varde": 0.06,
+      "enhet": "",
+      "typ": "diagramvärde",
+      "plats": "bild 5, Cirkeldiagram kostnader (diagram)",
+      "sammanhang": "Andel"
+    },
+    {
+      "text": "0.07",
+      "varde": 0.07,
+      "visat_varde": 0.07,
+      "enhet": "",
+      "typ": "diagramvärde",
+      "plats": "bild 5, Cirkeldiagram kostnader (diagram)",
+      "sammanhang": "Andel"
+    },
+    {
+      "text": "0.05",
+      "varde": 0.05,
+      "visat_varde": 0.05,
+      "enhet": "",
+      "typ": "diagramvärde",
+      "plats": "bild 5, Cirkeldiagram kostnader (diagram)",
+      "sammanhang": "Andel"
+    },
+    {
+      "text": "2,9 mdkr",
+      "varde": 2900000000.0,
+      "visat_varde": 2.9,
+      "enhet": "kr",
+      "typ": "värde",
+      "plats": "bild 5, Gul platta",
+      "sammanhang": "Totalt 2,9 mdkr"
+    },
+    {
+      "text": "12 345",
+      "varde": 12345.0,
+      "visat_varde": 12345.0,
+      "enhet": "",
+      "typ": "värde",
+      "plats": "bild 6, Tabell befolkning (tabellrad 2)",
+      "sammanhang": "Norra | 12 345 | 12 870 | +4,3 %"
+    },
+    {
+      "text": "12 870",
+      "varde": 12870.0,
+      "visat_varde": 12870.0,
+      "enhet": "",
+      "typ": "värde",
+      "plats": "bild 6, Tabell befolkning (tabellrad 2)",
+      "sammanhang": "Norra | 12 345 | 12 870 | +4,3 %"
+    },
+    {
+      "text": "+4,3 %",
+      "varde": 4.3,
+      "visat_varde": 4.3,
+      "enhet": "%",
+      "typ": "förändring",
+      "plats": "bild 6, Tabell befolkning (tabellrad 2)",
+      "sammanhang": "Norra | 12 345 | 12 870 | +4,3 %"
+    },
+    {
+      "text": "8 100",
+      "varde": 8100.0,
+      "visat_varde": 8100.0,
+      "enhet": "",
+      "typ": "värde",
+      "plats": "bild 6, Tabell befolkning (tabellrad 3)",
+      "sammanhang": "Södra | 8 100 | 7 950 | −1,9 %"
+    },
+    {
+      "text": "7 950",
+      "varde": 7950.0,
+      "visat_varde": 7950.0,
+      "enhet": "",
+      "typ": "värde",
+      "plats": "bild 6, Tabell befolkning (tabellrad 3)",
+      "sammanhang": "Södra | 8 100 | 7 950 | −1,9 %"
+    },
+    {
+      "text": "−1,9 %",
+      "varde": -1.9,
+      "visat_varde": -1.9,
+      "enhet": "%",
+      "typ": "värde",
+      "plats": "bild 6, Tabell befolkning (tabellrad 3)",
+      "sammanhang": "Södra | 8 100 | 7 950 | −1,9 %"
+    },
+    {
+      "text": "20 410",
+      "varde": 20410.0,
+      "visat_varde": 20410.0,
+      "enhet": "",
+      "typ": "värde",
+      "plats": "bild 6, Tabell befolkning (tabellrad 4)",
+      "sammanhang": "Centrum | 20 410 | 20 408 | 0,0 %"
+    },
+    {
+      "text": "20 408",
+      "varde": 20408.0,
+      "visat_varde": 20408.0,
+      "enhet": "",
+      "typ": "värde",
+      "plats": "bild 6, Tabell befolkning (tabellrad 4)",
+      "sammanhang": "Centrum | 20 410 | 20 408 | 0,0 %"
+    },
+    {
+      "text": "0,0 %",
+      "varde": 0.0,
+      "visat_varde": 0.0,
+      "enhet": "%",
+      "typ": "värde",
+      "plats": "bild 6, Tabell befolkning (tabellrad 4)",
+      "sammanhang": "Centrum | 20 410 | 20 408 | 0,0 %"
+    },
+    {
+      "text": "40 855",
+      "varde": 40855.0,
+      "visat_varde": 40855.0,
+      "enhet": "",
+      "typ": "värde",
+      "plats": "bild 6, Tabell befolkning (tabellrad 5)",
+      "sammanhang": "Hela kommunen | 40 855 | 41 228 | +0,9 %"
+    },
+    {
+      "text": "41 228",
+      "varde": 41228.0,
+      "visat_varde": 41228.0,
+      "enhet": "",
+      "typ": "värde",
+      "plats": "bild 6, Tabell befolkning (tabellrad 5)",
+      "sammanhang": "Hela kommunen | 40 855 | 41 228 | +0,9 %"
+    },
+    {
+      "text": "+0,9 %",
+      "varde": 0.9,
+      "visat_varde": 0.9,
+      "enhet": "%",
+      "typ": "förändring",
+      "plats": "bild 6, Tabell befolkning (tabellrad 5)",
+      "sammanhang": "Hela kommunen | 40 855 | 41 228 | +0,9 %"
+    }
+  ],
+  "kalljamforelse": {
+    "jamforelser": [
+      {
+        "status": "avviker",
+        "forvantat": {
+          "etikett": "Befolkning hela kommunen 2025",
+          "varde": 41822.0,
+          "enhet": "",
+          "tolerans": 0.0,
+          "kalla": "Exempelkommunens befolkningsregister (fiktivt)",
+          "nyckelord": [
+            "hela kommunen"
+          ]
+        },
+        "hittat": [
+          {
+            "text": "40 855",
+            "varde": 40855.0,
+            "visat_varde": 40855.0,
+            "enhet": "",
+            "typ": "värde",
+            "plats": "bild 6, Tabell befolkning (tabellrad 5)",
+            "sammanhang": "Hela kommunen | 40 855 | 41 228 | +0,9 %"
+          },
+          {
+            "text": "41 228",
+            "varde": 41228.0,
+            "visat_varde": 41228.0,
+            "enhet": "",
+            "typ": "värde",
+            "plats": "bild 6, Tabell befolkning (tabellrad 5)",
+            "sammanhang": "Hela kommunen | 40 855 | 41 228 | +0,9 %"
+          },
+          {
+            "text": "+0,9 %",
+            "varde": 0.9,
+            "visat_varde": 0.9,
+            "enhet": "%",
+            "typ": "förändring",
+            "plats": "bild 6, Tabell befolkning (tabellrad 5)",
+            "sammanhang": "Hela kommunen | 40 855 | 41 228 | +0,9 %"
+          }
+        ],
+        "kommentar": "Nyckelorden finns men talet i närheten skiljer sig från underlaget."
+      },
+      {
+        "status": "stämmer",
+        "forvantat": {
+          "etikett": "Nöjda invånare",
+          "varde": 78.0,
+          "enhet": "%",
+          "tolerans": 0.5,
+          "kalla": "Medborgarundersökning (fiktiv)",
+          "nyckelord": [
+            "nöjda"
+          ]
+        },
+        "hittat": [
+          {
+            "text": "78 procent",
+            "varde": 78.0,
+            "visat_varde": 78.0,
+            "enhet": "%",
+            "typ": "värde",
+            "plats": "bild 4, Påstående A",
+            "sammanhang": "Andelen invånare som är nöjda med servicen har ökat till 78 procent."
+          }
+        ]
+      },
+      {
+        "status": "stämmer",
+        "forvantat": {
+          "etikett": "Handläggningstid bygglov",
+          "varde": 41.0,
+          "enhet": "dagar",
+          "tolerans": 0.0,
+          "kalla": "Bygglovsstatistik (fiktiv)",
+          "nyckelord": [
+            "handläggningstid"
+          ]
+        },
+        "hittat": [
+          {
+            "text": "41 dagar",
+            "varde": 41.0,
+            "visat_varde": 41.0,
+            "enhet": "dagar",
+            "typ": "värde",
+            "plats": "bild 4, Påstående B",
+            "sammanhang": "Handläggningstiden för bygglov minskade till 41 dagar i snitt, en minskning med 12 %."
+          }
+        ]
+      },
+      {
+        "status": "stämmer",
+        "forvantat": {
+          "etikett": "Kostnad per invånare",
+          "varde": 52400.0,
+          "enhet": "kr",
+          "tolerans": 100.0,
+          "kalla": "Räkenskapssammandrag (fiktivt)",
+          "nyckelord": [
+            "kostnaden per invånare"
+          ]
+        },
+        "hittat": [
+          {
+            "text": "52 400 kr",
+            "varde": 52400.0,
+            "visat_varde": 52400.0,
+            "enhet": "kr",
+            "typ": "värde",
+            "plats": "bild 4, Kort utanför",
+            "sammanhang": "Kostnaden per invånare: 52 400 kr (+3,4 procentenheter)"
+          }
+        ]
+      }
+    ],
+    "utan_kalla": [
+      {
+        "text": "91.0",
+        "varde": 91.0,
+        "visat_varde": 91.0,
+        "enhet": "",
+        "typ": "diagramvärde",
+        "plats": "bild 3, Diagram nöjdhet (diagram)",
+        "sammanhang": "Hemtjänst"
+      },
+      {
+        "text": "92.5",
+        "varde": 92.5,
+        "visat_varde": 92.5,
+        "enhet": "",
+        "typ": "diagramvärde",
+        "plats": "bild 3, Diagram nöjdhet (diagram)",
+        "sammanhang": "Hemtjänst"
+      },
+      {
+        "text": "93.1",
+        "varde": 93.1,
+        "visat_varde": 93.1,
+        "enhet": "",
+        "typ": "diagramvärde",
+        "plats": "bild 3, Diagram nöjdhet (diagram)",
+        "sammanhang": "Hemtjänst"
+      },
+      {
+        "text": "94.0",
+        "varde": 94.0,
+        "visat_varde": 94.0,
+        "enhet": "",
+        "typ": "diagramvärde",
+        "plats": "bild 3, Diagram nöjdhet (diagram)",
+        "sammanhang": "Hemtjänst"
+      },
+      {
+        "text": "90.2",
+        "varde": 90.2,
+        "visat_varde": 90.2,
+        "enhet": "",
+        "typ": "diagramvärde",
+        "plats": "bild 3, Diagram nöjdhet (diagram)",
+        "sammanhang": "Särskilt boende"
+      },
+      {
+        "text": "91.0",
+        "varde": 91.0,
+        "visat_varde": 91.0,
+        "enhet": "",
+        "typ": "diagramvärde",
+        "plats": "bild 3, Diagram nöjdhet (diagram)",
+        "sammanhang": "Särskilt boende"
+      },
+      {
+        "text": "92.4",
+        "varde": 92.4,
+        "visat_varde": 92.4,
+        "enhet": "",
+        "typ": "diagramvärde",
+        "plats": "bild 3, Diagram nöjdhet (diagram)",
+        "sammanhang": "Särskilt boende"
+      },
+      {
+        "text": "92.9",
+        "varde": 92.9,
+        "visat_varde": 92.9,
+        "enhet": "",
+        "typ": "diagramvärde",
+        "plats": "bild 3, Diagram nöjdhet (diagram)",
+        "sammanhang": "Särskilt boende"
+      },
+      {
+        "text": "12 %",
+        "varde": 12.0,
+        "visat_varde": 12.0,
+        "enhet": "%",
+        "typ": "värde",
+        "plats": "bild 4, Påstående B",
+        "sammanhang": "ör bygglov minskade till 41 dagar i snitt, en minskning med 12 %."
+      },
+      {
+        "text": "+3,4 procentenheter",
+        "varde": 3.4,
+        "visat_varde": 3.4,
+        "enhet": "procentenheter",
+        "typ": "förändring",
+        "plats": "bild 4, Kort utanför",
+        "sammanhang": "Kostnaden per invånare: 52 400 kr (+3,4 procentenheter)"
+      },
+      {
+        "text": "0.31",
+        "varde": 0.31,
+        "visat_varde": 0.31,
+        "enhet": "",
+        "typ": "diagramvärde",
+        "plats": "bild 5, Cirkeldiagram kostnader (diagram)",
+        "sammanhang": "Andel"
+      },
+      {
+        "text": "0.16",
+        "varde": 0.16,
+        "visat_varde": 0.16,
+        "enhet": "",
+        "typ": "diagramvärde",
+        "plats": "bild 5, Cirkeldiagram kostnader (diagram)",
+        "sammanhang": "Andel"
+      },
+      {
+        "text": "0.22",
+        "varde": 0.22,
+        "visat_varde": 0.22,
+        "enhet": "",
+        "typ": "diagramvärde",
+        "plats": "bild 5, Cirkeldiagram kostnader (diagram)",
+        "sammanhang": "Andel"
+      },
+      {
+        "text": "0.09",
+        "varde": 0.09,
+        "visat_varde": 0.09,
+        "enhet": "",
+        "typ": "diagramvärde",
+        "plats": "bild 5, Cirkeldiagram kostnader (diagram)",
+        "sammanhang": "Andel"
+      },
+      {
+        "text": "0.08",
+        "varde": 0.08,
+        "visat_varde": 0.08,
+        "enhet": "",
+        "typ": "diagramvärde",
+        "plats": "bild 5, Cirkeldiagram kostnader (diagram)",
+        "sammanhang": "Andel"
+      },
+      {
+        "text": "0.06",
+        "varde": 0.06,
+        "visat_varde": 0.06,
+        "enhet": "",
+        "typ": "diagramvärde",
+        "plats": "bild 5, Cirkeldiagram kostnader (diagram)",
+        "sammanhang": "Andel"
+      },
+      {
+        "text": "0.07",
+        "varde": 0.07,
+        "visat_varde": 0.07,
+        "enhet": "",
+        "typ": "diagramvärde",
+        "plats": "bild 5, Cirkeldiagram kostnader (diagram)",
+        "sammanhang": "Andel"
+      },
+      {
+        "text": "0.05",
+        "varde": 0.05,
+        "visat_varde": 0.05,
+        "enhet": "",
+        "typ": "diagramvärde",
+        "plats": "bild 5, Cirkeldiagram kostnader (diagram)",
+        "sammanhang": "Andel"
+      },
+      {
+        "text": "2,9 mdkr",
+        "varde": 2900000000.0,
+        "visat_varde": 2.9,
+        "enhet": "kr",
+        "typ": "värde",
+        "plats": "bild 5, Gul platta",
+        "sammanhang": "Totalt 2,9 mdkr"
+      },
+      {
+        "text": "12 345",
+        "varde": 12345.0,
+        "visat_varde": 12345.0,
+        "enhet": "",
+        "typ": "värde",
+        "plats": "bild 6, Tabell befolkning (tabellrad 2)",
+        "sammanhang": "Norra | 12 345 | 12 870 | +4,3 %"
+      },
+      {
+        "text": "12 870",
+        "varde": 12870.0,
+        "visat_varde": 12870.0,
+        "enhet": "",
+        "typ": "värde",
+        "plats": "bild 6, Tabell befolkning (tabellrad 2)",
+        "sammanhang": "Norra | 12 345 | 12 870 | +4,3 %"
+      },
+      {
+        "text": "+4,3 %",
+        "varde": 4.3,
+        "visat_varde": 4.3,
+        "enhet": "%",
+        "typ": "förändring",
+        "plats": "bild 6, Tabell befolkning (tabellrad 2)",
+        "sammanhang": "Norra | 12 345 | 12 870 | +4,3 %"
+      },
+      {
+        "text": "8 100",
+        "varde": 8100.0,
+        "visat_varde": 8100.0,
+        "enhet": "",
+        "typ": "värde",
+        "plats": "bild 6, Tabell befolkning (tabellrad 3)",
+        "sammanhang": "Södra | 8 100 | 7 950 | −1,9 %"
+      },
+      {
+        "text": "7 950",
+        "varde": 7950.0,
+        "visat_varde": 7950.0,
+        "enhet": "",
+        "typ": "värde",
+        "plats": "bild 6, Tabell befolkning (tabellrad 3)",
+        "sammanhang": "Södra | 8 100 | 7 950 | −1,9 %"
+      },
+      {
+        "text": "−1,9 %",
+        "varde": -1.9,
+        "visat_varde": -1.9,
+        "enhet": "%",
+        "typ": "värde",
+        "plats": "bild 6, Tabell befolkning (tabellrad 3)",
+        "sammanhang": "Södra | 8 100 | 7 950 | −1,9 %"
+      },
+      {
+        "text": "20 410",
+        "varde": 20410.0,
+        "visat_varde": 20410.0,
+        "enhet": "",
+        "typ": "värde",
+        "plats": "bild 6, Tabell befolkning (tabellrad 4)",
+        "sammanhang": "Centrum | 20 410 | 20 408 | 0,0 %"
+      },
+      {
+        "text": "20 408",
+        "varde": 20408.0,
+        "visat_varde": 20408.0,
+        "enhet": "",
+        "typ": "värde",
+        "plats": "bild 6, Tabell befolkning (tabellrad 4)",
+        "sammanhang": "Centrum | 20 410 | 20 408 | 0,0 %"
+      },
+      {
+        "text": "0,0 %",
+        "varde": 0.0,
+        "visat_varde": 0.0,
+        "enhet": "%",
+        "typ": "värde",
+        "plats": "bild 6, Tabell befolkning (tabellrad 4)",
+        "sammanhang": "Centrum | 20 410 | 20 408 | 0,0 %"
+      },
+      {
+        "text": "40 855",
+        "varde": 40855.0,
+        "visat_varde": 40855.0,
+        "enhet": "",
+        "typ": "värde",
+        "plats": "bild 6, Tabell befolkning (tabellrad 5)",
+        "sammanhang": "Hela kommunen | 40 855 | 41 228 | +0,9 %"
+      },
+      {
+        "text": "41 228",
+        "varde": 41228.0,
+        "visat_varde": 41228.0,
+        "enhet": "",
+        "typ": "värde",
+        "plats": "bild 6, Tabell befolkning (tabellrad 5)",
+        "sammanhang": "Hela kommunen | 40 855 | 41 228 | +0,9 %"
+      },
+      {
+        "text": "+0,9 %",
+        "varde": 0.9,
+        "visat_varde": 0.9,
+        "enhet": "%",
+        "typ": "förändring",
+        "plats": "bild 6, Tabell befolkning (tabellrad 5)",
+        "sammanhang": "Hela kommunen | 40 855 | 41 228 | +0,9 %"
+      }
+    ]
+  }
+}

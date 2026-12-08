@@ -1,5 +1,5 @@
 id: svenska-datakallor
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Svenska offentliga datakällor
   en: Swedish public data sources
@@ -36,11 +36,12 @@ platforms:
   m365-copilot: paketerad
 sources: [lag-2001-99-officiell-statistik, forordning-2001-100-officiell-statistik, osl-2009-400, scb-pxwebapi-2, kolada-api-v3, kolada-rka, scb-kvalitetsdeklaration, scb-rojandekontroll-handbok, socialstyrelsen-statistikdatabas, socialstyrelsen-oppna-jamforelser, skolverket-statistik, vardenisiffror, dataportal-se, scb-befolkningsframskrivning-2026]
 upstream: []
-related: [statistisk-analys, nyckeltalsanalys, kommunanalys, datakvalitetsgranskning, rojanderiskbedomning, offentlighet-sekretess, internationell-jamforelse, kostnadsjamforelse, prognosmetodik]
+related: [statistisk-analys, nyckeltalsanalys, kommunanalys, datakvalitetsgranskning, rojanderiskbedomning, offentlighet-sekretess, internationell-jamforelse, kostnadsjamforelse, prognosmetodik, kartvisualisering]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-08, change: Hänvisningar till de visuella produktionsskillsen.}
   - {version: 0.1.0, date: 2026-12-08, change: Första version.}

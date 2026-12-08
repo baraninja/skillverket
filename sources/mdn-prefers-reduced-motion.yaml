@@ -1,0 +1,20 @@
+id: mdn-prefers-reduced-motion
+title: prefers-reduced-motion (CSS media feature)
+author_org: MDN Web Docs (Mozilla)
+url: https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion
+type: verktyg
+normative_status: etablerad-praxis
+published: null
+version: Kontrollerad 2026-12-08
+license_or_reuse: Prosa CC BY-SA 2.5; kodexempel CC0.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- webbpresentation
+- avancerade-diagram
+supports_claims:
+- prefers-reduced-motion har värdena no-preference och reduce och låter sidan ta bort, minska eller ersätta rörelse för användare som slagit på inställningen
+- Skalning och panorering av stora objekt kan utlösa besvär vid vestibulära störningar; tona hellre in än flytta
+- Funktionen har fungerat i alla större webbläsare sedan januari 2020
+limitations: Referensdokumentation, inte en norm; kravnivån för rörelse finns i WCAG 2.2 (2.2.2 och 2.3.3).
+verification_status: verified

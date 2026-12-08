@@ -1,0 +1,21 @@
+id: okabe-ito-2008-cud
+title: Color Universal Design (CUD) – How to make figures and presentations that are friendly to Colorblind people
+author_org: Masataka Okabe (Jikei Medical School) och Kei Ito (University of Tokyo)
+url: https://jfly.uni-koeln.de/color/
+type: metodhandbok
+normative_status: etablerad-praxis
+published: '2002-11-20'
+version: Ändrad 2008-02-15 och 2008-09-24
+license_or_reuse: Fri att använda i undervisning och seminarier med hänvisning till Okabe och Ito.
+last_checked: '2026-12-08'
+next_check: '2028-12-08'
+supports_skills:
+- avancerade-diagram
+- dashboarddesign
+- grafisk-profil
+- visuell-granskning
+supports_claims:
+- En palett med blått, himmelsblått, blågrönt, gult, orange, vermiljon och rödlila går att särskilja för personer med de vanligaste formerna av nedsatt färgseende
+- Färg bör kompletteras med form, mönster eller direktetiketter
+limitations: Paletten visas som bild på sidan; hexvärdena i aiv_design.py (OKABE_ITO) är de allmänt använda värdena och har inte stämts av mot bilden pixel för pixel.
+verification_status: verified

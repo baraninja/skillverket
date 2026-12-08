@@ -1,0 +1,18 @@
+# Demonstrationer för galleriet. Presentationen är fiktiv och byggs av tests/demo/bygg_daligt_deck.py.
+demos:
+  - id: analys-innan
+    title: Analys av en problematisk lägesrapport (fiktiv)
+    description: Avsiktligt bristfällig presentation i 4:3 – punktvägg i tre nivåer, saknad rubrik, liten grå text, överlapp, form utanför bilden, bild och diagram utan alt-text, dold bild med malltext. Analysen ger en prioriterad åtgärdslista och ett specifikationsutkast.
+    command: ["{python}", "tests/demo/demo_forbattring.py", "--out", "{out}"]
+    outputs: [innan.pptx, analys-innan.md, analys-innan.json, forbattringsspec-utkast.json]
+    preview: innan.pptx
+    expression: institutionell
+    data_sources: []
+  - id: automatiska-rattningar
+    title: Säkra automatiska rättningar (fiktiv)
+    description: Samma presentation efter forbattra_pptx.py – höjd teckenstorlek, ensade typsnitt, form flyttad in, kontrast rättad och tomma platshållare borttagna – med ändringslogg och ny analys.
+    command: ["{python}", "tests/demo/demo_forbattring.py", "--out", "{out}"]
+    outputs: [efter-automatiskt.pptx, andringar.md, analys-efter.md]
+    preview: efter-automatiskt.pptx
+    expression: institutionell
+    data_sources: []

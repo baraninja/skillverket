@@ -1,0 +1,58 @@
+# Demonstrationer för galleriet. Verkliga offentliga data, hämtade 2026-12-08 (källa och URL i varje specifikation).
+demos:
+  - id: befolkning-kommun
+    title: Befolkningsförändring per kommun 2015–2025
+    description: Koroplet med divergerande skala (minskning–ökning), manuella klassgränser, inzoomningar för storstadsområdena och etiketter. SVG.
+    command: ["{python}", "scripts/karta.py", "tests/demo/befolkning-kommun.json", "--out", "{out}/befolkning-kommun.svg"]
+    outputs: [befolkning-kommun.svg]
+    preview: befolkning-kommun.svg
+    expression: datadriven
+    data_sources: [scb-pxwebapi-2]
+  - id: aldreboende-kolada
+    title: Nöjdhet med äldreboendet per kommun 2024 (Kolada)
+    description: Koroplet med naturliga brytpunkter, skyddat värde och saknade värden markerade, riket som referens. PNG via matplotlib (fungerar i Copilots kodmiljö).
+    command: ["{python}", "scripts/karta.py", "tests/demo/aldreboende-kolada.json", "--out", "{out}/aldreboende-kolada.png", "--dpi", "150"]
+    outputs: [aldreboende-kolada.png]
+    preview: aldreboende-kolada.png
+    expression: institutionell
+    data_sources: [kolada-api-v3]
+  - id: befolkning-lan
+    title: Befolkningsförändring per län 2015–2025
+    description: Länskarta med rangordnat stapeldiagram och riket som referenslinje. SVG.
+    command: ["{python}", "scripts/karta.py", "tests/demo/befolkning-lan.json", "--out", "{out}/befolkning-lan.svg"]
+    outputs: [befolkning-lan.svg]
+    preview: befolkning-lan.svg
+    expression: institutionell
+    data_sources: [scb-pxwebapi-2]
+  - id: behorighet-smamultiplar
+    title: Behörighet till yrkesprogram 2023–2025 – små multiplar
+    description: Tre kommunkartor med samma klassgränser och riket per år. SVG.
+    command: ["{python}", "scripts/karta.py", "tests/demo/behorighet-smamultiplar.json", "--out", "{out}/behorighet-smamultiplar.svg"]
+    outputs: [behorighet-smamultiplar.svg]
+    preview: behorighet-smamultiplar.svg
+    expression: datadriven
+    data_sources: [kolada-api-v3]
+  - id: tathet-interaktiv
+    title: Befolkningstäthet per kommun 2025 – interaktiv karta
+    description: Fristående HTML med verktygstips, sökfält, tangentbordsnavigering, klassmarkering och datatabell.
+    command: ["{python}", "scripts/karta.py", "tests/demo/tathet-interaktiv.json", "--out", "{out}/tathet-interaktiv.html"]
+    outputs: [tathet-interaktiv.html]
+    preview: tathet-interaktiv.html
+    expression: datadriven
+    data_sources: [scb-pxwebapi-2]
+  - id: folkmangd-symboler
+    title: Folkmängd per kommun 2025 – proportionella symboler
+    description: Absoluta tal som cirklar (yta proportionell mot värdet) med inzoomningar. SVG.
+    command: ["{python}", "scripts/karta.py", "tests/demo/folkmangd-symboler.json", "--out", "{out}/folkmangd-symboler.svg"]
+    outputs: [folkmangd-symboler.svg]
+    preview: folkmangd-symboler.svg
+    expression: datadriven
+    data_sources: [scb-pxwebapi-2]
+  - id: pendling-flode
+    title: Pendlingsströmmar i Skåne 2021
+    description: Flödeskarta med de 40 största strömmarna, linjebredd efter antal och pil mot arbetsställekommunen. SVG.
+    command: ["{python}", "scripts/karta.py", "tests/demo/pendling-flode.json", "--out", "{out}/pendling-flode.svg"]
+    outputs: [pendling-flode.svg]
+    preview: pendling-flode.svg
+    expression: datadriven
+    data_sources: [scb-pxwebapi-2]

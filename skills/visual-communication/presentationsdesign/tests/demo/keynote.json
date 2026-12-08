@@ -1,0 +1,124 @@
+{
+  "titel": "Tio och en halv miljon – keynote om Sveriges befolkning",
+  "uttryck": "cinematisk",
+  "motion": "uttrycksfull",
+  "forfattare": "AI-verkstaden (demonstration)",
+  "sidfot": "Demonstration · data från SCB",
+  "_kalla": "SCB, Folkmängden efter region, civilstånd, ålder och kön (tabell BefolkningNy), folkmängd 31 december. Hämtad via SCB:s PxWebApi 2026-12-08. Procent och andelar är egna beräkningar på SCB:s tal.",
+  "bilder": [
+    {
+      "layout": "titel",
+      "rubrik": "Tio och en halv miljon",
+      "underrubrik": "Vad befolkningsstatistiken säger om välfärden vi ska bygga",
+      "organisation": "Demonstrationskeynote",
+      "datum": "Data: SCB 1968–2024",
+      "anteckningar": "Vänta tre sekunder innan du börjar prata. Låt rubriken landa."
+    },
+    {
+      "layout": "stort-tal",
+      "rubrik": "Vi har blivit 2,7 miljoner fler sedan 1968",
+      "tal": "10 587 710",
+      "etikett": "invånare i Sverige den 31 december 2024",
+      "kontext": "År 1968 var vi 7 931 193. Ökningen är större än hela dagens Stockholms län (2 473 307 invånare).",
+      "kalla": "SCB, Folkmängden (BefolkningNy), 31 december 1968 och 2024",
+      "anteckningar": "Talet räknas in en del i taget. Säg 'tio och en halv miljon' – inte hela talet."
+    },
+    {
+      "layout": "diagram",
+      "overrubrik": "Utveckling",
+      "rubrik": "Tillväxten tog fart efter 2005 och har mattats av de senaste åren",
+      "diagram": {
+        "typ": "linje",
+        "kategorier": ["2000", "2002", "2004", "2006", "2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024"],
+        "serier": [{"namn": "Folkmängd, miljoner", "varden": [8.88, 8.94, 9.01, 9.11, 9.26, 9.42, 9.56, 9.75, 10.0, 10.23, 10.38, 10.52, 10.59]}],
+        "decimaler": 2,
+        "min": 8.5,
+        "max": 11,
+        "enhet": "Miljoner invånare",
+        "dataetiketter": false
+      },
+      "slutsats": "Från 2014 till 2024 ökade folkmängden med 8,6 procent.",
+      "slutsats_etikett": "Poängen",
+      "kalla": "SCB, Folkmängden (BefolkningNy), 31 december, vartannat år"
+    },
+    {
+      "layout": "avsnitt",
+      "nummer": "01",
+      "rubrik": "Var vi blir fler",
+      "ingress": "Tillväxten är ojämnt fördelad över landet."
+    },
+    {
+      "layout": "diagram",
+      "overrubrik": "Län 2014–2024",
+      "rubrik": "Uppsala och Stockholm växer snabbast – två län krymper",
+      "diagram": {
+        "typ": "liggande",
+        "kategorier": ["Uppsala", "Stockholm", "Halland", "Skåne", "Västra Götaland", "Gävleborg", "Norrbotten", "Västernorrland"],
+        "serier": [{"namn": "Förändring 2014–2024, procent", "varden": [16.9, 12.5, 11.1, 10.8, 8.6, 1.6, -0.5, -0.7]}],
+        "decimaler": 1,
+        "enhet": "Procent",
+        "markera": ["Uppsala", "Stockholm"],
+        "min": -2
+      },
+      "slutsats": "Urval: de fem län som växte mest och de tre som växte minst av Sveriges 21 län.",
+      "slutsats_etikett": "Läs så här",
+      "kalla": "SCB, Folkmängden per län (BefolkningNy), 31 december 2014 och 2024; egen beräkning"
+    },
+    {
+      "layout": "avsnitt",
+      "nummer": "02",
+      "rubrik": "Vilka vi blir fler av",
+      "ingress": "Den stora förändringen sker i de äldsta åldersgrupperna."
+    },
+    {
+      "layout": "nyckeltal",
+      "rubrik": "Åldersgruppen 65–79 år växte mest på tjugo år",
+      "tal": [
+        {"varde": "+11 %", "etikett": "0–19 år", "forandring": "2004–2024", "riktning": "upp"},
+        {"varde": "+13 %", "etikett": "20–64 år", "forandring": "2004–2024", "riktning": "upp"},
+        {"varde": "+45 %", "etikett": "65–79 år", "forandring": "2004–2024", "riktning": "upp"},
+        {"varde": "+34 %", "etikett": "80 år och äldre", "forandring": "2004–2024", "riktning": "upp"}
+      ],
+      "kalla": "SCB, Folkmängden efter ålder (BefolkningNy), 31 december 2004 och 2024; egen beräkning"
+    },
+    {
+      "layout": "diagram",
+      "rubrik": "Var femte invånare är 65 år eller äldre",
+      "diagram": {
+        "typ": "ring",
+        "kategorier": ["0–19 år", "20–64 år", "65–79 år", "80+ år"],
+        "serier": [{"namn": "Andel av befolkningen 2024, procent", "varden": [22.7, 56.5, 14.7, 6.1]}],
+        "decimaler": 1,
+        "procent": true
+      },
+      "slutsats": "20,8 procent av befolkningen var 65 år eller äldre vid utgången av 2024.",
+      "slutsats_etikett": "Poängen",
+      "kalla": "SCB, Folkmängden efter ålder (BefolkningNy), 31 december 2024; egen beräkning"
+    },
+    {
+      "layout": "kort",
+      "rubrik": "Tre frågor varje verksamhet behöver ställa",
+      "kort": [
+        {"ikon": "manniska", "rubrik": "Vem möter vi?", "text": "Hur ser åldersstrukturen ut i just vår kommun eller region – och hur ändras den?"},
+        {"ikon": "kugghjul", "rubrik": "Hur arbetar vi?", "text": "Vilka arbetssätt behöver ändras när fler behöver stöd och färre ska arbeta?"},
+        {"ikon": "mal", "rubrik": "Vad prioriterar vi?", "text": "Vilka beslut måste tas i år för att kapaciteten ska finnas om fem år?"}
+      ],
+      "anteckningar": "Inga siffror här – låt publiken tänka på sin egen verksamhet."
+    },
+    {
+      "layout": "sammanfattning",
+      "rubrik": "Att ta med sig",
+      "budskap": [
+        "Vi är 10,6 miljoner – och tillväxten mattas av.",
+        "Storstadslänen växer, flera norrlandslän står still eller krymper.",
+        "De äldsta grupperna växer snabbast, och det märks i välfärden."
+      ]
+    },
+    {
+      "layout": "avslutning",
+      "rubrik": "Tack",
+      "text": "Alla siffror kommer från SCB:s öppna statistik och kan kontrolleras.",
+      "kontakt": "Bildspelet är en demonstration från AI-verkstaden"
+    }
+  ]
+}

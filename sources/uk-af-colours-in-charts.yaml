@@ -11,6 +11,11 @@ last_checked: '2026-12-08'
 next_check: '2027-12-08'
 supports_skills:
 - statistikvisualisering
+- avancerade-diagram
+- dokumentdesign
+- grafisk-profil
+- excel-rapport
+- visuell-granskning
 supports_claims:
 - Intilliggande grafiska element bör ha kontrast minst 3:1 och text minst 4,5:1
 - Färg får inte vara det enda sättet att förmedla information (WCAG 1.4.1); märk linjer och sektorer direkt

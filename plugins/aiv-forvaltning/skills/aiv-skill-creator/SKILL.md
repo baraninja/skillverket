@@ -4,7 +4,7 @@ description: Skapar en ny skill för AI-verkstaden enligt projektets skillstanda
 license: CC-BY-4.0
 metadata:
   publisher: AI-verkstaden
-  version: 0.1.0
+  version: 0.2.0
   language: sv
 ---
 
@@ -42,7 +42,7 @@ Skala efter uppdraget: en snabb förbättring av en befintlig skill kräver inte
 4. **SKILL.md.** Frontmatter enligt avsnitt 2 i skillstandarden (endast specifikationens fält). Skriv description på svenska med användarnas egna ord. Brödtext helst under 250 rader med disposition: syfte, passar/passar inte, grundregler, arbetsgång, metodval, leverans, kvalitetskontroll, mänsklig granskning, referensfiler.
 5. **Referenser, mallar, exempel.** Bara det som tillför värde. Exempel med fiktiva organisationer (Norrby kommun, Region Västmark) och syntetiska data. Filer över 100 rader får innehållsförteckning.
 6. **Testfall.** `tests/cases.yaml` enligt `schemas/test-cases.schema.json`: minst 10 fall (12 och `kanslig-information` vid risk `hog`), med `utanfor-syfte`, `ofullstandigt-underlag` och `promptinjektion` med fixture i `tests/fixtures/`. Se `references/testfall.md`.
-7. **metadata.yaml.** Se `templates/metadata-mall.yaml`. Plattformar `paketerad`, `review`-fälten `null`, `version` lika i frontmatter och metadata, en rad i `changelog`.
+7. **metadata.yaml.** Se `templates/metadata-mall.md`. Plattformar `paketerad`, `review`-fälten `null`, `version` lika i frontmatter och metadata, en rad i `changelog`.
 8. **Validera och rätta.** Kör från repo-roten:
    ```bash
    .venv/bin/python -m tooling.aiv validate
@@ -60,6 +60,15 @@ Skala efter uppdraget: en snabb förbättring av en befintlig skill kräver inte
 | Personuppgifter, sekretess, juridik, vård | Risk `hog`, uttrycklig avgränsning, ≥12 testfall inkl. `kanslig-information` |
 | Överlappande extern skill finns | Läs den bara om licensen är MIT/Apache-2.0/CC BY/CC0; ange i `upstream` med commit-SHA |
 | Osäkert om en uppgift stämmer | Skriv inte in den, eller markera den som overifierad |
+
+## Visuella och plattformsspecifika skills
+
+Följ `docs/skillstandard.md` avsnitt 10–11. Kort:
+- Skilj metodskill (hur man arbetar) från produktionsskill (producerar filen) och länka dem med `related`.
+- Skriv det gemensamma först; lägg plattformsskillnader i `::: plattform cli` / `::: plattform m365`-block eller i `platforms/<grupp>/`. M365-utgåvan får bara `.md .txt .csv .json .xml .html .py .js`.
+- Använd delade resurser via `shared_files` (t.ex. `shared/scripts/aiv_design.py` och `shared/assets/geodata/kommuner.json`) i stället för kopior.
+- Ange ärliga funktionsnivåer i `environments` och utdataformat i `output_formats`. Instruktioner för Copilot i PowerPoint/Excel bygger på `docs/research/office-copilot.md`.
+- Lägg `tests/demo.yaml` med offentliga eller fiktiva data och kör `aiv demos --skill <id>`; rendera och titta på resultatet.
 
 ## Vanliga fel som valideringen eller granskningen fångar
 
@@ -92,5 +101,5 @@ Gå igenom `references/kvalitetskriterier.md` innan du rapporterar.
 
 - `references/kvalitetskriterier.md` – checklista före leverans. Läs alltid i slutet.
 - `references/testfall.md` – hur bra testfall för skillen skrivs. Läs i steg 6.
-- `templates/metadata-mall.yaml` – utgångspunkt för metadata.yaml.
+- `templates/metadata-mall.md` – utgångspunkt för metadata.yaml.
 - `examples/exempel.md` – ett genomarbetat exempel på uppdrag och rapport.

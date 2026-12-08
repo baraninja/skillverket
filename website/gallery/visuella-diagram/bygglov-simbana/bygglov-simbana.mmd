@@ -1,0 +1,37 @@
+flowchart LR
+  subgraph nsok["Sökande"]
+      nans(["Skickar ansökan i e-tjänsten"])
+      nkompl2["Kompletterar"]
+  end
+  subgraph nreg["Registrator"]
+      nregi["Registrerar ärendet"]
+      nskick(["Beslutet skickas och kungörs"])
+  end
+  subgraph nhand["Bygglovshandläggare"]
+      nkompl{"Är ansökan komplett?"}
+      nbeg["Begär komplettering"]
+      nbekr["Bekräftar komplett ansökan"]
+      navv{"Avviker från detaljplanen?"}
+      nbed["Bedömer och skriver förslag till beslut"]
+      ndeleg{"Beslut på delegation?"}
+  end
+  subgraph ngran["Grannar och remissinstanser"]
+      nhor["Lämnar synpunkter"]
+  end
+  subgraph nn_mnd["Byggnadsnämnden"]
+      nnbes["Beslutar i sammanträde"]
+  end
+    nans --> nregi
+    nregi --> nkompl
+    nkompl -->|"Nej"| nbeg
+    nbeg -.-> nkompl2
+    nkompl2 --> nkompl
+    nkompl -->|"Ja"| nbekr
+    nbekr --> navv
+    navv -->|"Ja"| nhor
+    nhor --> nbed
+    navv -->|"Nej"| nbed
+    nbed --> ndeleg
+    ndeleg -->|"Nej"| nnbes
+    ndeleg -->|"Ja"| nskick
+    nnbes --> nskick

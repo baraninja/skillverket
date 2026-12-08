@@ -3,75 +3,453 @@
   "$id": "https://ai-verkstaden.example/schemas/skill-metadata.schema.json",
   "title": "AI-verkstaden skill metadata (metadata.yaml)",
   "type": "object",
-  "required": ["id", "version", "name", "summary", "category", "tags", "audiences", "capability", "risk", "status", "platforms", "sources", "related", "license", "languages", "changelog"],
+  "required": [
+    "id",
+    "version",
+    "name",
+    "summary",
+    "category",
+    "tags",
+    "audiences",
+    "capability",
+    "risk",
+    "status",
+    "platforms",
+    "sources",
+    "related",
+    "license",
+    "languages",
+    "changelog"
+  ],
   "additionalProperties": false,
   "properties": {
-    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 64, "description": "Stabilt unikt id. Samma som mappnamn och SKILL.md name. Byts aldrig."},
-    "version": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+(-[0-9A-Za-z.]+)?$"},
-    "name": {"$ref": "#/$defs/i18n"},
-    "summary": {"$ref": "#/$defs/i18n"},
-    "category": {"type": "string"},
-    "tags": {"type": "array", "items": {"type": "string"}, "minItems": 1},
-    "audiences": {"type": "array", "items": {"type": "string"}, "minItems": 1},
-    "sectors": {"type": "array", "items": {"enum": ["kommun", "region", "stat"]}},
-    "domains": {"type": "array", "items": {"type": "string"}, "description": "Verksamhetsområden, t.ex. äldreomsorg, skola."},
-    "example_prompts": {"type": "array", "items": {"type": "string"}},
-    "inputs": {"type": "array", "items": {"type": "string"}},
-    "outputs": {"type": "array", "items": {"type": "string"}},
-    "capability": {
-      "type": "object", "required": ["base"], "additionalProperties": false,
-      "properties": {
-        "base": {"enum": [1, 2, 3, 4]},
-        "enhanced": {"enum": [1, 2, 3, 4]},
-        "optional_tools": {"type": "array", "items": {"type": "string"}},
-        "required_tools": {"type": "array", "items": {"type": "string"}}
-      }
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 64,
+      "description": "Stabilt unikt id. Samma som mappnamn och SKILL.md name. Byts aldrig."
     },
-    "risk": {
-      "type": "object", "required": ["class", "notes"], "additionalProperties": false,
-      "properties": {"class": {"enum": ["lag", "medel", "hog"]}, "notes": {"type": "string"}}
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+(-[0-9A-Za-z.]+)?$"
     },
-    "status": {"type": "string"},
-    "platforms": {
-      "type": "object", "additionalProperties": false,
-      "properties": {
-        "claude-code": {"$ref": "#/$defs/pstatus"},
-        "codex": {"$ref": "#/$defs/pstatus"},
-        "gemini-cli": {"$ref": "#/$defs/pstatus"},
-        "m365-copilot": {"$ref": "#/$defs/pstatus"}
-      }
+    "name": {
+      "$ref": "#/$defs/i18n"
     },
-    "sources": {"type": "array", "items": {"type": "string"}, "description": "Id:n i sources/."},
-    "upstream": {
+    "summary": {
+      "$ref": "#/$defs/i18n"
+    },
+    "category": {
+      "type": "string"
+    },
+    "tags": {
       "type": "array",
       "items": {
-        "type": "object", "required": ["repo", "path", "commit", "relation", "license"], "additionalProperties": false,
-        "properties": {
-          "repo": {"type": "string"}, "path": {"type": "string"}, "commit": {"type": "string"},
-          "relation": {"enum": ["adapted", "inspiration", "method-reference", "technical-reference"]},
-          "license": {"type": "string"}, "notes": {"type": "string"}
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "audiences": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "sectors": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "kommun",
+          "region",
+          "stat"
+        ]
+      }
+    },
+    "domains": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Verksamhetsområden, t.ex. äldreomsorg, skola."
+    },
+    "example_prompts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "inputs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "outputs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "capability": {
+      "type": "object",
+      "required": [
+        "base"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "base": {
+          "enum": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "enhanced": {
+          "enum": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "optional_tools": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "required_tools": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
         }
       }
     },
-    "related": {"type": "array", "items": {"type": "string"}},
-    "depends_on": {"type": "array", "items": {"type": "string"}},
-    "license": {"type": "string"},
-    "languages": {"type": "array", "items": {"type": "string"}},
-    "internal": {"type": "boolean"},
-    "review": {
-      "type": "object", "additionalProperties": false,
+    "risk": {
+      "type": "object",
+      "required": [
+        "class",
+        "notes"
+      ],
+      "additionalProperties": false,
       "properties": {
-        "ai_method_review": {"type": ["null", "object"]},
-        "human_review": {"type": ["null", "object"], "properties": {"reviewer": {"type": "string"}, "organisation": {"type": "string"}, "date": {"type": "string"}, "document": {"type": "string"}}}
+        "class": {
+          "enum": [
+            "lag",
+            "medel",
+            "hog"
+          ]
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "status": {
+      "type": "string"
+    },
+    "platforms": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "claude-code": {
+          "$ref": "#/$defs/pstatus"
+        },
+        "codex": {
+          "$ref": "#/$defs/pstatus"
+        },
+        "gemini-cli": {
+          "$ref": "#/$defs/pstatus"
+        },
+        "m365-copilot": {
+          "$ref": "#/$defs/pstatus"
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Id:n i sources/."
+    },
+    "upstream": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "repo",
+          "path",
+          "commit",
+          "relation",
+          "license"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "repo": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "commit": {
+            "type": "string"
+          },
+          "relation": {
+            "enum": [
+              "adapted",
+              "inspiration",
+              "method-reference",
+              "technical-reference"
+            ]
+          },
+          "license": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "related": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "depends_on": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "license": {
+      "type": "string"
+    },
+    "languages": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "internal": {
+      "type": "boolean"
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "ai_method_review": {
+          "type": [
+            "null",
+            "object"
+          ]
+        },
+        "human_review": {
+          "type": [
+            "null",
+            "object"
+          ],
+          "properties": {
+            "reviewer": {
+              "type": "string"
+            },
+            "organisation": {
+              "type": "string"
+            },
+            "date": {
+              "type": "string"
+            },
+            "document": {
+              "type": "string"
+            }
+          }
+        }
       }
     },
     "changelog": {
-      "type": "array", "minItems": 1,
-      "items": {"type": "object", "required": ["version", "date", "change"], "properties": {"version": {"type": "string"}, "date": {"type": ["string"]}, "change": {"type": "string"}}}
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "version",
+          "date",
+          "change"
+        ],
+        "properties": {
+          "version": {
+            "type": "string"
+          },
+          "date": {
+            "type": [
+              "string"
+            ]
+          },
+          "change": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "output_formats": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Utdataformat enligt taxonomy.output_formats."
+    },
+    "environments": {
+      "type": "object",
+      "description": "Funktionsnivå per miljö (ADR-0008). Nyckel enligt taxonomy.environments.",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "mode"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "mode": {
+            "enum": [
+              "rad",
+              "instruktion",
+              "skript",
+              "full",
+              "ej-stodd"
+            ]
+          },
+          "produces": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "requires": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Bibliotek, program eller behörigheter som krävs i miljön."
+          },
+          "fallback": {
+            "type": "string",
+            "description": "Vad skillen gör när förutsättningarna saknas."
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "shared_files": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(scripts|assets|references|templates)/[A-Za-z0-9._/-]+$"
+      },
+      "description": "Filer under shared/ som kopieras till paketet på samma relativa sökväg (ADR-0008)."
+    },
+    "exports": {
+      "type": "object",
+      "description": "Exportregler per plattformsgrupp (ADR-0008).",
+      "additionalProperties": false,
+      "properties": {
+        "cli": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "exclude": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Glob-mönster relativt skillmappen som utesluts ur gruppens utgåva."
+            }
+          }
+        },
+        "m365": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "exclude": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Glob-mönster relativt skillmappen som utesluts ur gruppens utgåva."
+            }
+          }
+        }
+      }
+    },
+    "integrations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "kind"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "api",
+              "mcp",
+              "connector",
+              "program",
+              "bibliotek"
+            ]
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "auth": {
+            "type": "string"
+          },
+          "cost": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      },
+      "description": "Externa integrationer och verktyg som skillen kan använda eller kräver."
     }
   },
   "$defs": {
-    "i18n": {"type": "object", "required": ["sv", "en"], "properties": {"sv": {"type": "string", "minLength": 1}, "en": {"type": "string", "minLength": 1}}},
-    "pstatus": {"enum": ["ej-stodd", "paketerad", "installationstestad", "funktionellt-verifierad"]}
+    "i18n": {
+      "type": "object",
+      "required": [
+        "sv",
+        "en"
+      ],
+      "properties": {
+        "sv": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "pstatus": {
+      "enum": [
+        "ej-stodd",
+        "paketerad",
+        "installationstestad",
+        "funktionellt-verifierad"
+      ]
+    }
   }
 }

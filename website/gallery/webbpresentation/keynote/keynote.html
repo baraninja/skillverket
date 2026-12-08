@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tio och en halv miljon</title><meta name="generator" content="AI-verkstaden bygg_webbpresentation.py">
+<style>
+:root{--bg:#0B0F17;--text:#F2F4F8;--muted:#9AA5B5;--accent:#F4B942;--accent2:#4FB3BF;
+--accent-text:#F4B942;--panel:#151C28;--on-accent:#1A1A1A;--font:'Avenir Next', 'Helvetica Neue', sans-serif;
+--font-h:'Avenir Next', 'Helvetica Neue', sans-serif;--dur:.8s;--grid:#30343B;}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font-family:var(--font)}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+a{color:var(--accent-text)} :focus-visible{outline:4px solid var(--accent);outline-offset:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--panel);color:var(--text);padding:10px 16px;z-index:50}
+.skip:focus{left:8px}
+/* ---- bildspel ---- */
+.deck{position:fixed;inset:0;overflow:hidden}
+.stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0}
+.slide{position:absolute;inset:0;padding:110px 140px 120px;visibility:hidden;opacity:0;background:var(--bg);
+background-image:radial-gradient(1200px 700px at 78% 18%, #121F28, transparent 60%),radial-gradient(900px 600px at 10% 90%, #1B1B1A, transparent 60%);transition:opacity var(--dur) ease, visibility 0s linear var(--dur);overflow:hidden}
+.slide.active{visibility:visible;opacity:1;transition:opacity var(--dur) ease}
+.still .slide,.still .slide.active,.still .frag{transition:none}
+.slide h1,.slide h2{font-family:var(--font-h);font-weight:700;letter-spacing:-.015em;margin:0;line-height:1.08}
+.slide h2{font-size:68px;max-width:1500px}
+.kicker{font-size:24px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text);margin:0 0 22px}
+.lead{font-size:38px;line-height:1.35;color:var(--muted);max-width:1250px;margin:28px 0 0}
+.src{position:absolute;left:140px;bottom:46px;font-size:22px;color:var(--muted);max-width:1300px}
+.num{position:absolute;right:140px;bottom:46px;font-size:22px;color:var(--muted);font-variant-numeric:tabular-nums}
+.anim{opacity:1;transform:none}
+.motion .slide .anim{opacity:0;transform:translateY(28px)}
+.motion .slide.active .anim{opacity:1;transform:none;transition:opacity var(--dur) ease calc(var(--i,0)*120ms + 150ms),
+transform var(--dur) cubic-bezier(.2,.7,.2,1) calc(var(--i,0)*120ms + 150ms)}
+.frag{transition:opacity .35s ease, transform .35s ease}
+.js .frag{opacity:.0;transform:translateY(16px)} .js .frag.on{opacity:1;transform:none}
+/* titel */
+.s-titel{display:flex;flex-direction:column;justify-content:center}
+.s-titel h1{font-size:150px;max-width:1350px;letter-spacing:-.03em;line-height:.98}
+.s-titel .meta{position:absolute;left:140px;bottom:110px;font-size:26px;color:var(--muted);letter-spacing:.04em}
+.s-titel .rule{width:120px;height:8px;background:var(--accent);margin:0 0 44px}
+.halo{position:absolute;right:120px;top:50%;width:560px;height:560px;margin-top:-280px;border-radius:50%;
+border:3px solid #5D4A26;}
+.halo::after{content:"";position:absolute;inset:200px;border-radius:50%;background:var(--accent)}
+.motion .slide.active .halo{animation:spin 40s linear infinite} @keyframes spin{to{transform:rotate(360deg)}}
+.bgimg{position:absolute;inset:0;background-size:cover;background-position:center}
+.bgimg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0B0F17 18%,#0B0F17cc 45%,#0B0F1733)}
+.s-titel>h1,.s-titel>.lead,.s-titel>.rule{position:relative}
+/* avsnitt */
+.s-avsnitt{display:flex;flex-direction:column;justify-content:center}
+.s-avsnitt .ghost{position:absolute;right:80px;bottom:-120px;font-family:var(--font-h);font-weight:800;font-size:640px;
+line-height:1;color:#1B1F27;letter-spacing:-.05em}
+.s-avsnitt h2{font-size:120px;position:relative} .s-avsnitt .lead{position:relative}
+.s-avsnitt .nr{font-size:30px;font-weight:700;color:var(--accent-text);letter-spacing:.2em;margin-bottom:28px;position:relative}
+/* punkter */
+.s-punkter ul{list-style:none;margin:70px 0 0;padding:0;max-width:1450px}
+.s-punkter li{font-size:44px;line-height:1.3;margin:0 0 34px;padding-left:64px;position:relative}
+.s-punkter li::before{content:"";position:absolute;left:0;top:.5em;width:30px;height:6px;background:var(--accent)}
+/* stort tal */
+.s-tal{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:90px;align-content:center}
+.s-tal .big{font-family:var(--font-h);font-weight:800;font-size:230px;line-height:.9;color:var(--accent-text);
+letter-spacing:-.04em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.s-tal .lab{font-size:44px;line-height:1.25;margin-top:34px;font-weight:600;max-width:900px}
+.s-tal .ctx{font-size:34px;line-height:1.45;color:var(--muted);border-left:6px solid var(--accent);padding-left:44px;align-self:center}
+.s-tal h2{grid-column:1/-1;font-size:52px}
+/* nyckeltal */
+.kpis{display:grid;gap:36px;margin-top:80px}
+.kpi{background:var(--panel);padding:48px 44px;border-top:8px solid var(--accent);min-height:330px}
+.kpi .v{font-family:var(--font-h);font-size:104px;font-weight:800;color:var(--accent-text);line-height:1;
+letter-spacing:-.03em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.kpi .l{font-size:32px;font-weight:600;margin-top:24px;line-height:1.25} .kpi .c{font-size:24px;color:var(--muted);margin-top:16px}
+/* diagram */
+.s-diagram .body{display:grid;grid-template-columns:1fr 470px;gap:70px;margin-top:46px;align-items:start}
+.s-diagram .body.full{grid-template-columns:1fr}
+.chart{width:100%;height:auto;display:block;overflow:visible}
+.chart text{font-family:var(--font);fill:var(--text)} .chart .ax{font-size:24px;fill:var(--muted)}
+.chart .cat{fill:var(--text);font-size:26px} .chart .vl{font-size:24px;font-weight:600} .chart .hl{fill:var(--accent-text);font-weight:800}
+.chart .lg{font-size:24px;fill:var(--muted)} .chart .note{font-size:24px;font-style:italic}
+.take{border-left:6px solid var(--accent);padding:6px 0 6px 40px}
+.take .kicker{margin-bottom:16px} .take p{font-family:var(--font-h);font-size:40px;line-height:1.25;font-weight:700;margin:0}
+.motion .slide .bar{transform:scaleY(0);transform-origin:bottom;transform-box:fill-box}
+.motion .slide.active .bar{transform:none;transition:transform 1s cubic-bezier(.2,.7,.2,1) calc(var(--i)*60ms + 250ms)}
+.motion .slide .hbar{transform:scaleX(0);transform-origin:left;transform-box:fill-box}
+.motion .slide.active .hbar{transform:none;transition:transform 1s cubic-bezier(.2,.7,.2,1) calc(var(--i)*60ms + 250ms)}
+.motion .slide .line{stroke-dasharray:1;stroke-dashoffset:1}
+.motion .slide.active .line{stroke-dashoffset:0;transition:stroke-dashoffset 1.8s ease .3s}
+/* citat */
+.s-citat{display:flex;flex-direction:column;justify-content:center;padding-left:260px}
+.s-citat .q{position:absolute;left:120px;top:150px;font-family:Georgia,serif;font-size:300px;line-height:1;color:var(--accent)}
+.s-citat blockquote{margin:0;font-family:var(--font-h);font-size:70px;line-height:1.2;max-width:1400px;font-weight:600}
+.s-citat cite{display:block;margin-top:44px;font-style:normal;font-size:30px;color:var(--muted)}
+/* jämförelse */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:70px}
+.cmp section{background:var(--panel);padding:44px 48px} .cmp h3{font-size:40px;margin:0 0 26px;font-family:var(--font-h)}
+.cmp section:first-child h3{color:var(--accent-text)}
+.cmp ul{margin:0;padding-left:34px} .cmp li{font-size:34px;line-height:1.35;margin-bottom:14px}
+.verdict{font-family:var(--font-h);font-size:40px;font-weight:700;margin-top:46px}
+/* tidslinje */
+.tl{position:relative;margin-top:150px;display:grid;gap:20px}
+.tl::before{content:"";position:absolute;left:0;right:0;top:118px;height:4px;background:var(--grid)}
+.tl .st{position:relative;padding-top:160px} .tl .st::before{content:"";position:absolute;top:104px;left:0;width:32px;height:32px;
+border-radius:50%;background:var(--accent);box-shadow:0 0 0 10px var(--bg)}
+.tl .when{position:absolute;top:20px;font-family:var(--font-h);font-size:44px;font-weight:800;color:var(--accent-text)}
+.tl .what{font-size:30px;line-height:1.35;max-width:360px}
+/* process */
+.proc{display:grid;gap:30px;margin-top:110px;counter-reset:p}
+.proc .ps{background:var(--panel);padding:52px 46px;position:relative;min-height:540px}
+.proc .ps::before{counter-increment:p;content:counter(p);display:block;font-family:var(--font-h);font-size:110px;font-weight:800;
+color:var(--accent-text);line-height:1;margin-bottom:26px}
+.proc .ps::after{content:"";position:absolute;right:-26px;top:70px;border:13px solid transparent;border-left-color:var(--accent)}
+.proc .ps:last-child::after{display:none}
+.proc h3{font-size:46px;margin:0 0 22px;font-family:var(--font-h)} .proc p{font-size:33px;line-height:1.4;margin:0;color:var(--muted)}
+/* helbild */
+.s-bild{padding:0} .s-bild img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.s-bild .cap{position:absolute;left:0;right:0;bottom:0;padding:200px 140px 110px;background:linear-gradient(transparent,#0B0F17ee)}
+.s-bild .cap h2{font-size:80px} .s-bild .cap p{font-size:34px;color:var(--muted);margin:20px 0 0;max-width:1200px}
+.ph{position:absolute;inset:0;display:grid;place-items:center;background:var(--panel);color:var(--muted);font-size:34px}
+/* sammanfattning */
+.sum{list-style:none;padding:0;margin:80px 0 0;counter-reset:s}
+.sum li{display:grid;grid-template-columns:120px 1fr;align-items:baseline;font-size:52px;line-height:1.2;font-family:var(--font-h);
+font-weight:600;padding:34px 0;border-bottom:2px solid var(--grid)}
+.sum li::before{counter-increment:s;content:counter(s);font-size:64px;font-weight:800;color:var(--accent-text)}
+/* avslutning */
+.s-avslutning{display:flex;flex-direction:column;justify-content:center} .s-avslutning h2{font-size:170px}
+.s-avslutning>h2,.s-avslutning>.lead{position:relative;max-width:1100px}
+/* kontroller */
+.progress{position:fixed;left:0;top:0;height:6px;background:var(--accent);width:0;z-index:20;transition:width .3s ease}
+.hud{position:fixed;right:18px;bottom:14px;display:flex;gap:8px;z-index:20;opacity:.0;transition:opacity .3s}
+body:hover .hud,.hud:focus-within{opacity:1}
+.hud button{font:600 15px var(--font);background:var(--panel);color:var(--text);border:1px solid var(--grid);padding:9px 14px;cursor:pointer}
+.panel{position:fixed;inset:0;background:#0B0F17f2;z-index:30;display:none;overflow:auto;padding:60px 70px}
+.panel.open{display:block} .panel h2{font-family:var(--font-h);font-size:38px;margin:0 0 28px}
+.ov{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.ov button{text-align:left;background:var(--panel);color:var(--text);border:2px solid transparent;padding:18px 20px;font:16px/1.35 var(--font);cursor:pointer;min-height:110px}
+.ov button[aria-current="true"]{border-color:var(--accent)} .ov .n{display:block;color:var(--accent-text);font-weight:800;font-size:14px;letter-spacing:.1em;margin-bottom:6px}
+.ov .sec{grid-column:1/-1;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:14px}
+.keys td{padding:6px 18px 6px 0;font-size:18px} .keys kbd{background:var(--panel);padding:3px 9px;border:1px solid var(--grid);font:600 16px var(--font)}
+.presenter .deck{right:36%} .notes{position:fixed;top:0;right:0;bottom:0;width:36%;background:var(--panel);z-index:25;display:none;
+padding:40px 44px;overflow:auto;border-left:1px solid var(--grid)}
+.presenter .notes{display:block} .notes .timer{font:800 54px var(--font);font-variant-numeric:tabular-nums}
+.notes .cur{font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:18px}
+.notes .txt{font-size:24px;line-height:1.5;margin-top:14px;white-space:pre-wrap} .notes .nxt{margin-top:30px;color:var(--muted);font-size:18px}
+/* ---- scrollytelling ---- */
+.article{max-width:none}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding:9vh 7vw 12vh;position:relative;
+background-image:radial-gradient(1200px 700px at 78% 18%, #121F28, transparent 60%),radial-gradient(900px 600px at 10% 90%, #1B1B1A, transparent 60%);overflow:hidden}
+.hero h1{font-family:var(--font-h);font-size:clamp(48px,8.4vw,150px);line-height:.98;letter-spacing:-.03em;margin:0;max-width:16ch;position:relative}
+.hero .ingress{font-size:clamp(20px,1.9vw,30px);line-height:1.45;color:var(--muted);max-width:44ch;margin:3vh 0 0;position:relative}
+.hero .by{margin-top:4vh;font-size:16px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);position:relative}
+.hero .scrollhint{position:absolute;right:7vw;bottom:12vh;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.prose{max-width:720px;margin:0 auto;padding:12vh 24px;font-size:22px;line-height:1.65}
+.prose h2{font-family:var(--font-h);font-size:clamp(32px,3.4vw,52px);line-height:1.1;margin:0 0 28px;letter-spacing:-.01em}
+.prose p{margin:0 0 1.1em}
+.scrolly{position:relative;display:grid;grid-template-columns:minmax(320px,38%) 1fr;gap:4vw;padding:0 6vw}
+.graphic{position:sticky;top:0;height:100vh;display:flex;align-items:center;order:2}
+.graphic .frame{position:relative;width:100%} .graphic figure{margin:0} .graphic .chart{max-height:76vh}
+.js .graphic .state{position:absolute;inset:0;opacity:0;transition:opacity .6s ease} .js .graphic .state.on{opacity:1;position:relative}
+.graphic figcaption{font-size:15px;color:var(--muted);margin-top:14px}
+.graphic .gt{font-family:var(--font-h);font-size:clamp(20px,1.7vw,28px);font-weight:700;margin:0 0 18px}
+.steps{order:1;padding:40vh 0 50vh}
+.step{min-height:80vh;display:flex;align-items:center}
+.step .card{background:var(--panel);padding:30px 34px;font-size:21px;line-height:1.6;border-left:5px solid var(--grid);transition:border-color .4s, opacity .4s}
+.js .step .card{opacity:.45} .js .step.on .card{opacity:1;border-left-color:var(--accent)}
+.step .card strong{color:var(--accent-text)}
+.bignum{min-height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:10vh 6vw}
+.bignum .v{font-family:var(--font-h);font-weight:800;font-size:clamp(80px,15vw,260px);line-height:.9;color:var(--accent-text);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.bignum .l{font-size:clamp(20px,2vw,32px);max-width:30ch;margin-top:3vh}
+.fullbleed{position:relative;min-height:90vh;display:flex;align-items:flex-end} .fullbleed img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fullbleed .cap{position:relative;padding:20vh 7vw 8vh;width:100%;background:linear-gradient(transparent,#0B0F17f0);font-size:22px;color:var(--muted)}
+.sources{max-width:720px;margin:0 auto;padding:8vh 24px 14vh;font-size:16px;color:var(--muted);border-top:1px solid var(--grid)}
+.sprogress{position:fixed;left:0;top:0;height:5px;background:var(--accent);width:0;z-index:20}
+@media (max-width:900px){.scrolly{grid-template-columns:1fr;padding:0 5vw}.graphic{height:56vh;top:0;z-index:2;background:var(--bg)}
+.steps{padding-top:10vh}.step .card{background:#151C28f2}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important}
+.motion .slide .anim,.motion .slide .bar,.motion .slide .hbar{opacity:1!important;transform:none!important}.motion .slide .line{stroke-dashoffset:0!important}}
+@media print{@page{size:20in 11.25in;margin:0} html,body{height:auto;background:var(--bg)}
+.deck{position:static} .stage{position:static;transform:none!important;width:1920px;height:auto}
+.slide{position:relative;visibility:visible!important;opacity:1!important;width:1920px;height:1080px;page-break-after:always;break-after:page}
+.frag,.anim,.bar,.hbar{opacity:1!important;transform:none!important} .line{stroke-dashoffset:0!important}
+.progress,.hud,.panel,.notes,.skip{display:none!important} *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.js .graphic .state{position:relative;opacity:1} .graphic{position:static;height:auto} .steps{padding:0} .step{min-height:0;break-inside:avoid}}
+</style></head>
+<body>
+<a class="skip" href="#overview" onclick="return false">Tryck O för översikt och ? för hjälp</a>
+<div class="progress" aria-hidden="true"></div>
+<main class="deck" aria-label="Tio och en halv miljon"><div class="stage" tabindex="-1"><section class="slide s-titel" id="bild-1" data-title="Tio och en halv miljon" data-section="" role="group" aria-roledescription="bild" aria-label="Bild 1 av 11: Tio och en halv miljon"><div class="halo" aria-hidden="true"></div><div class="rule anim"></div><h1 class="anim" style="--i:1">Tio och en halv miljon</h1><p class="lead anim" style="--i:2">Vad befolkningsstatistiken säger om välfärden vi ska bygga</p><p class="meta anim" style="--i:3">Demonstrationskeynote · Data: SCB 1968–2024</p></section><section class="slide s-tal" id="bild-2" data-title="Vi har blivit 2,7 miljoner fler sedan 1968" data-section="" role="group" aria-roledescription="bild" aria-label="Bild 2 av 11: Vi har blivit 2,7 miljoner fler sedan 1968"><h2 class="anim" style="--i:0">Vi har blivit 2,7 miljoner fler sedan 1968</h2><div><div class="big anim" style="--i:1;font-size:166px" data-count="10587710" data-dec="0" data-prefix="" data-suffix="">10 587 710</div><div class="lab anim" style="--i:2">invånare i Sverige den 31 december 2024</div></div><div class="ctx anim" style="--i:3">År 1968 var vi 7 931 193. Ökningen är större än hela dagens Stockholms län.</div><p class="src">Källa: SCB, Folkmängden (BefolkningNy), 31 december 1968 och 2024</p><p class="num" aria-hidden="true">2 / 11</p></section><section class="slide s-diagram" id="bild-3" data-title="Tillväxten tog fart efter 2005 – och har nu mattats av" data-section="" role="group" aria-roledescription="bild" aria-label="Bild 3 av 11: Tillväxten tog fart efter 2005 – och har nu mattats av"><p class="kicker anim">Utveckling 2000–2024</p><h2 class="anim" style="--i:0">Tillväxten tog fart efter 2005 – och har nu mattats av</h2><div class="body"><div class="anim" style="--i:1"><svg class="chart chart-linje" viewBox="0 0 1120 600" role="img" aria-labelledby="c3-t c3-d" xmlns="http://www.w3.org/2000/svg"><title id="c3-t">Folkmängd i Sverige 2000–2024, miljoner</title><desc id="c3-d">Folkmängd, miljoner – 2000: 8,88 mn, 2002: 8,94 mn, 2004: 9,01 mn, 2006: 9,11 mn, 2008: 9,26 mn, 2010: 9,42 mn, 2012: 9,56 mn, 2014: 9,75 mn, 2016: 10,00 mn, 2018: 10,23 mn, 2020: 10,38 mn, 2022: 10,52 mn, 2024: 10,59 mn</desc><line x1="118.10000000000001" x2="986.0" y1="548.0" y2="548.0" stroke="#30343B" stroke-width="1.5"/><text x="104.10000000000001" y="557.1" text-anchor="end" class="ax">8,5 mn</text><line x1="118.10000000000001" x2="986.0" y1="445.7" y2="445.7" stroke="#30343B" stroke-width="1.5"/><text x="104.10000000000001" y="454.8" text-anchor="end" class="ax">9,0 mn</text><line x1="118.10000000000001" x2="986.0" y1="343.4" y2="343.4" stroke="#30343B" stroke-width="1.5"/><text x="104.10000000000001" y="352.5" text-anchor="end" class="ax">9,5 mn</text><line x1="118.10000000000001" x2="986.0" y1="241.0" y2="241.0" stroke="#30343B" stroke-width="1.5"/><text x="104.10000000000001" y="250.1" text-anchor="end" class="ax">10,0 mn</text><line x1="118.10000000000001" x2="986.0" y1="138.7" y2="138.7" stroke="#30343B" stroke-width="1.5"/><text x="104.10000000000001" y="147.8" text-anchor="end" class="ax">10,5 mn</text><line x1="118.10000000000001" x2="986.0" y1="36.4" y2="36.4" stroke="#30343B" stroke-width="1.5"/><text x="104.10000000000001" y="45.5" text-anchor="end" class="ax">11,0 mn</text><text x="151.5" y="581.8" text-anchor="middle" class="ax">2000</text><text x="285.0" y="581.8" text-anchor="middle" class="ax">2004</text><text x="418.5" y="581.8" text-anchor="middle" class="ax">2008</text><text x="552.1" y="581.8" text-anchor="middle" class="ax">2012</text><text x="685.6" y="581.8" text-anchor="middle" class="ax">2016</text><text x="819.1" y="581.8" text-anchor="middle" class="ax">2020</text><text x="952.6" y="581.8" text-anchor="middle" class="ax">2024</text><path d="M151.5,470.2 L218.2,458.0 L285.0,443.6 L351.8,423.2 L418.5,392.5 L485.3,359.7 L552.1,331.1 L618.8,292.2 L685.6,241.0 L752.3,194.0 L819.1,163.3 L885.9,134.6 L952.6,120.3 L952.6,548.0 L151.5,548.0 Z" fill="#F4B942" opacity="0.12"/><path class="line" d="M151.5,470.2 L218.2,458.0 L285.0,443.6 L351.8,423.2 L418.5,392.5 L485.3,359.7 L552.1,331.1 L618.8,292.2 L685.6,241.0 L752.3,194.0 L819.1,163.3 L885.9,134.6 L952.6,120.3" fill="none" stroke="#F4B942" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" pathLength="1"/><circle cx="151.5" cy="470.2" r="5" fill="#F4B942" stroke="#0B0F17" stroke-width="3"/><circle cx="218.2" cy="458.0" r="5" fill="#F4B942" stroke="#0B0F17" stroke-width="3"/><circle cx="285.0" cy="443.6" r="5" fill="#F4B942" stroke="#0B0F17" stroke-width="3"/><circle cx="351.8" cy="423.2" r="5" fill="#F4B942" stroke="#0B0F17" stroke-width="3"/><circle cx="418.5" cy="392.5" r="5" fill="#F4B942" stroke="#0B0F17" stroke-width="3"/><circle cx="485.3" cy="359.7" r="5" fill="#F4B942" stroke="#0B0F17" stroke-width="3"/><circle cx="552.1" cy="331.1" r="5" fill="#F4B942" stroke="#0B0F17" stroke-width="3"/><circle cx="618.8" cy="292.2" r="5" fill="#F4B942" stroke="#0B0F17" stroke-width="3"/><circle cx="685.6" cy="241.0" r="5" fill="#F4B942" stroke="#0B0F17" stroke-width="3"/><circle cx="752.3" cy="194.0" r="5" fill="#F4B942" stroke="#0B0F17" stroke-width="3"/><circle cx="819.1" cy="163.3" r="5" fill="#F4B942" stroke="#0B0F17" stroke-width="3"/><circle cx="885.9" cy="134.6" r="5" fill="#F4B942" stroke="#0B0F17" stroke-width="3"/><circle cx="952.6" cy="120.3" r="9" fill="#F4B942" stroke="#0B0F17" stroke-width="3"/><text x="970.6" y="129.4" class="vl hl">10,59 mn</text><line x1="752.3" x2="752.3" y1="36.4" y2="548.0" stroke="#F2F4F8" stroke-dasharray="6 8" stroke-width="2" opacity="0.7"/><text x="738.3" y="62.4" text-anchor="end" class="note">Över 10 miljoner sedan 2017</text></svg><table class="sr-only"><caption>Folkmängd i Sverige 2000–2024, miljoner</caption><tr><th scope="col">Kategori</th><th scope='col'>Folkmängd, miljoner</th></tr><tr><th scope='row'>2000</th><td>8,88 mn</td></tr><tr><th scope='row'>2002</th><td>8,94 mn</td></tr><tr><th scope='row'>2004</th><td>9,01 mn</td></tr><tr><th scope='row'>2006</th><td>9,11 mn</td></tr><tr><th scope='row'>2008</th><td>9,26 mn</td></tr><tr><th scope='row'>2010</th><td>9,42 mn</td></tr><tr><th scope='row'>2012</th><td>9,56 mn</td></tr><tr><th scope='row'>2014</th><td>9,75 mn</td></tr><tr><th scope='row'>2016</th><td>10,00 mn</td></tr><tr><th scope='row'>2018</th><td>10,23 mn</td></tr><tr><th scope='row'>2020</th><td>10,38 mn</td></tr><tr><th scope='row'>2022</th><td>10,52 mn</td></tr><tr><th scope='row'>2024</th><td>10,59 mn</td></tr></table></div><div class="take anim frag" style="--i:2"><p class="kicker">Poängen</p><p>Från 2014 till 2024 ökade folkmängden med 8,6 procent.</p></div></div><p class="src">Källa: SCB, Folkmängden (BefolkningNy), 31 december, vartannat år. Vid utgången av 2016 var folkmängden 9 995 153 och 2017 10 120 242.</p><p class="num" aria-hidden="true">3 / 11</p></section><section class="slide s-avsnitt" id="bild-4" data-title="Var vi blir fler" data-section="Var vi blir fler" role="group" aria-roledescription="bild" aria-label="Bild 4 av 11: Var vi blir fler"><div class="ghost" aria-hidden="true">01</div><p class="nr anim">AVSNITT 01</p><h2 class="anim" style="--i:1">Var vi blir fler</h2><p class="lead anim" style="--i:2">Tillväxten är ojämnt fördelad över landet.</p><p class="num" aria-hidden="true">4 / 11</p></section><section class="slide s-diagram" id="bild-5" data-title="Uppsala och Stockholm växer snabbast – två län krymper" data-section="Var vi blir fler" role="group" aria-roledescription="bild" aria-label="Bild 5 av 11: Uppsala och Stockholm växer snabbast – två län krymper"><p class="kicker anim">Län 2014–2024</p><h2 class="anim" style="--i:0">Uppsala och Stockholm växer snabbast – två län krymper</h2><div class="body"><div class="anim" style="--i:1"><svg class="chart chart-liggande" viewBox="0 0 1120 600" role="img" aria-labelledby="c5-t c5-d" xmlns="http://www.w3.org/2000/svg"><title id="c5-t">Befolkningsförändring 2014–2024, procent, urval av län</title><desc id="c5-d">Förändring, procent – Uppsala: 16,9 %, Stockholm: 12,5 %, Halland: 11,1 %, Skåne: 10,8 %, Västra Götaland: 8,6 %, Gävleborg: 1,6 %, Norrbotten: -0,5 %, Västernorrland: -0,7 %</desc><line x1="242.4" x2="242.4" y1="15.6" y2="553.2" stroke="#30343B" stroke-width="1.5"/><text x="242.4" y="584.4" text-anchor="middle" class="ax">-5,0 %</text><line x1="394.5" x2="394.5" y1="15.6" y2="553.2" stroke="#30343B" stroke-width="1.5"/><text x="394.5" y="584.4" text-anchor="middle" class="ax">0,0 %</text><line x1="546.6" x2="546.6" y1="15.6" y2="553.2" stroke="#30343B" stroke-width="1.5"/><text x="546.6" y="584.4" text-anchor="middle" class="ax">5,0 %</text><line x1="698.8" x2="698.8" y1="15.6" y2="553.2" stroke="#30343B" stroke-width="1.5"/><text x="698.8" y="584.4" text-anchor="middle" class="ax">10,0 %</text><line x1="850.9" x2="850.9" y1="15.6" y2="553.2" stroke="#30343B" stroke-width="1.5"/><text x="850.9" y="584.4" text-anchor="middle" class="ax">15,0 %</text><line x1="1003.0" x2="1003.0" y1="15.6" y2="553.2" stroke="#30343B" stroke-width="1.5"/><text x="1003.0" y="584.4" text-anchor="middle" class="ax">20,0 %</text><line x1="394.5" x2="394.5" y1="15.6" y2="553.2" stroke="#F2F4F8" stroke-width="2"/><text x="226.40000000000003" y="58.3" text-anchor="end" class="ax cat hl">Uppsala</text><rect class="hbar" style="--i:0" x="394.5" y="27.7" width="514.2" height="43.0" fill="#F4B942" rx="2"/><text x="920.7" y="58.3" class="vl hl">16,9 %</text><text x="226.40000000000003" y="125.5" text-anchor="end" class="ax cat hl">Stockholm</text><rect class="hbar" style="--i:1" x="394.5" y="94.9" width="380.3" height="43.0" fill="#F4B942" rx="2"/><text x="786.8" y="125.5" class="vl hl">12,5 %</text><text x="226.40000000000003" y="192.7" text-anchor="end" class="ax cat">Halland</text><rect class="hbar" style="--i:2" x="394.5" y="162.1" width="337.7" height="43.0" fill="#5A626E" rx="2"/><text x="744.2" y="192.7" class="vl">11,1 %</text><text x="226.40000000000003" y="259.9" text-anchor="end" class="ax cat">Skåne</text><rect class="hbar" style="--i:3" x="394.5" y="229.3" width="328.6" height="43.0" fill="#5A626E" rx="2"/><text x="735.1" y="259.9" class="vl">10,8 %</text><text x="226.40000000000003" y="327.1" text-anchor="end" class="ax cat">Västra Götaland</text><rect class="hbar" style="--i:4" x="394.5" y="296.5" width="261.6" height="43.0" fill="#5A626E" rx="2"/><text x="668.2" y="327.1" class="vl">8,6 %</text><text x="226.40000000000003" y="394.3" text-anchor="end" class="ax cat">Gävleborg</text><rect class="hbar" style="--i:5" x="394.5" y="363.7" width="48.7" height="43.0" fill="#5A626E" rx="2"/><text x="455.2" y="394.3" class="vl">1,6 %</text><text x="226.40000000000003" y="461.5" text-anchor="end" class="ax cat hl">Norrbotten</text><rect class="hbar" style="--i:6" x="379.3" y="430.9" width="15.2" height="43.0" fill="#F4B942" rx="2"/><text x="406.5" y="461.5" class="vl hl">-0,5 %</text><text x="226.40000000000003" y="528.7" text-anchor="end" class="ax cat hl">Västernorrland</text><rect class="hbar" style="--i:7" x="373.2" y="498.1" width="21.3" height="43.0" fill="#F4B942" rx="2"/><text x="406.5" y="528.7" class="vl hl">-0,7 %</text></svg><table class="sr-only"><caption>Befolkningsförändring 2014–2024, procent, urval av län</caption><tr><th scope="col">Kategori</th><th scope='col'>Förändring, procent</th></tr><tr><th scope='row'>Uppsala</th><td>16,9 %</td></tr><tr><th scope='row'>Stockholm</th><td>12,5 %</td></tr><tr><th scope='row'>Halland</th><td>11,1 %</td></tr><tr><th scope='row'>Skåne</th><td>10,8 %</td></tr><tr><th scope='row'>Västra Götaland</th><td>8,6 %</td></tr><tr><th scope='row'>Gävleborg</th><td>1,6 %</td></tr><tr><th scope='row'>Norrbotten</th><td>-0,5 %</td></tr><tr><th scope='row'>Västernorrland</th><td>-0,7 %</td></tr></table></div><div class="take anim" style="--i:2"><p class="kicker">Läs så här</p><p>Urval: de fem län som växte mest och de tre som växte minst av 21.</p></div></div><p class="src">Källa: SCB, Folkmängden per län (BefolkningNy), 31 december 2014 och 2024; egen beräkning</p><p class="num" aria-hidden="true">5 / 11</p></section><section class="slide s-avsnitt" id="bild-6" data-title="Vilka vi blir fler av" data-section="Vilka vi blir fler av" role="group" aria-roledescription="bild" aria-label="Bild 6 av 11: Vilka vi blir fler av"><div class="ghost" aria-hidden="true">02</div><p class="nr anim">AVSNITT 02</p><h2 class="anim" style="--i:1">Vilka vi blir fler av</h2><p class="lead anim" style="--i:2">Den stora förändringen sker i de äldsta åldersgrupperna.</p><p class="num" aria-hidden="true">6 / 11</p></section><section class="slide s-nyckeltal" id="bild-7" data-title="65–79-åringarna ökade mest på tjugo år" data-section="Vilka vi blir fler av" role="group" aria-roledescription="bild" aria-label="Bild 7 av 11: 65–79-åringarna ökade mest på tjugo år"><h2 class="anim" style="--i:0">65–79-åringarna ökade mest på tjugo år</h2><div class="kpis" style="grid-template-columns:repeat(4,minmax(0,1fr))"><div class="kpi anim frag" style="--i:1"><div class="v" style="font-size:95px" data-count="11" data-dec="0" data-prefix="+" data-suffix=" %">+11 %</div><div class="l">0–19 år</div><div class="c">2004–2024</div></div><div class="kpi anim frag" style="--i:2"><div class="v" style="font-size:95px" data-count="13" data-dec="0" data-prefix="+" data-suffix=" %">+13 %</div><div class="l">20–64 år</div><div class="c">2004–2024</div></div><div class="kpi anim frag" style="--i:3"><div class="v" style="font-size:95px" data-count="45" data-dec="0" data-prefix="+" data-suffix=" %">+45 %</div><div class="l">65–79 år</div><div class="c">2004–2024</div></div><div class="kpi anim frag" style="--i:4"><div class="v" style="font-size:95px" data-count="34" data-dec="0" data-prefix="+" data-suffix=" %">+34 %</div><div class="l">80 år och äldre</div><div class="c">2004–2024</div></div></div><p class="src">Källa: SCB, Folkmängden efter ålder (BefolkningNy), 31 december 2004 och 2024; egen beräkning</p><p class="num" aria-hidden="true">7 / 11</p></section><section class="slide s-diagram" id="bild-8" data-title="Fler i alla åldrar – men inte lika många fler" data-section="Vilka vi blir fler av" role="group" aria-roledescription="bild" aria-label="Bild 8 av 11: Fler i alla åldrar – men inte lika många fler"><h2 class="anim" style="--i:0">Fler i alla åldrar – men inte lika många fler</h2><div class="body"><div class="anim" style="--i:1"><svg class="chart chart-stapel" viewBox="0 0 1120 600" role="img" aria-labelledby="c8-t c8-d" xmlns="http://www.w3.org/2000/svg"><title id="c8-t">Folkmängd efter åldersgrupp 2004 och 2024, miljoner</title><desc id="c8-d">2004 – 0–19 år: 2,16 mn, 20–64 år: 5,30 mn, 65–79 år: 1,07 mn, 80+ år: 0,48 mn; 2024 – 0–19 år: 2,40 mn, 20–64 år: 5,98 mn, 65–79 år: 1,56 mn, 80+ år: 0,65 mn</desc><line x1="103.80000000000001" x2="1090.0" y1="548.0" y2="548.0" stroke="#30343B" stroke-width="1.5"/><text x="89.80000000000001" y="557.1" text-anchor="end" class="ax">0,0 mn</text><line x1="103.80000000000001" x2="1090.0" y1="384.4" y2="384.4" stroke="#30343B" stroke-width="1.5"/><text x="89.80000000000001" y="393.5" text-anchor="end" class="ax">2,0 mn</text><line x1="103.80000000000001" x2="1090.0" y1="220.8" y2="220.8" stroke="#30343B" stroke-width="1.5"/><text x="89.80000000000001" y="229.9" text-anchor="end" class="ax">4,0 mn</text><line x1="103.80000000000001" x2="1090.0" y1="57.2" y2="57.2" stroke="#30343B" stroke-width="1.5"/><text x="89.80000000000001" y="66.3" text-anchor="end" class="ax">6,0 mn</text><text x="227.1" y="581.8" text-anchor="middle" class="ax">0–19 år</text><text x="473.6" y="581.8" text-anchor="middle" class="ax">20–64 år</text><text x="720.2" y="581.8" text-anchor="middle" class="ax">65–79 år</text><text x="966.7" y="581.8" text-anchor="middle" class="ax">80+ år</text><rect class="bar" style="--i:0" x="145.7" y="371.3" width="81.4" height="176.7" fill="#F4B942" rx="2"/><rect class="bar" style="--i:1" x="392.3" y="114.5" width="81.4" height="433.5" fill="#F4B942" rx="2"/><rect class="bar" style="--i:2" x="638.8" y="460.5" width="81.4" height="87.5" fill="#F4B942" rx="2"/><rect class="bar" style="--i:3" x="885.4" y="508.7" width="81.4" height="39.3" fill="#F4B942" rx="2"/><rect class="bar" style="--i:0" x="227.1" y="351.7" width="81.4" height="196.3" fill="#4FB3BF" rx="2"/><rect class="bar" style="--i:1" x="473.6" y="58.8" width="81.4" height="489.2" fill="#4FB3BF" rx="2"/><rect class="bar" style="--i:2" x="720.2" y="420.4" width="81.4" height="127.6" fill="#4FB3BF" rx="2"/><rect class="bar" style="--i:3" x="966.7" y="494.8" width="81.4" height="53.2" fill="#4FB3BF" rx="2"/><rect x="103.80000000000001" y="6" width="21" height="21" rx="3" fill="#F4B942"/><text x="132" y="21" class="lg">2004</text><rect x="227.4" y="6" width="21" height="21" rx="3" fill="#4FB3BF"/><text x="256" y="21" class="lg">2024</text></svg><table class="sr-only"><caption>Folkmängd efter åldersgrupp 2004 och 2024, miljoner</caption><tr><th scope="col">Kategori</th><th scope='col'>2004</th><th scope='col'>2024</th></tr><tr><th scope='row'>0–19 år</th><td>2,16 mn</td><td>2,40 mn</td></tr><tr><th scope='row'>20–64 år</th><td>5,30 mn</td><td>5,98 mn</td></tr><tr><th scope='row'>65–79 år</th><td>1,07 mn</td><td>1,56 mn</td></tr><tr><th scope='row'>80+ år</th><td>0,48 mn</td><td>0,65 mn</td></tr></table></div><div class="take anim" style="--i:2"><p class="kicker">Poängen</p><p>Gruppen 65+ växte med 652 000 personer – nästan lika mycket som gruppen 20–64 år (681 000), som är 2,7 gånger så stor.</p></div></div><p class="src">Källa: SCB, Folkmängden efter ålder (BefolkningNy), 31 december 2004 och 2024</p><p class="num" aria-hidden="true">8 / 11</p></section><section class="slide s-process" id="bild-9" data-title="Från statistik till beslut i fyra steg" data-section="Vilka vi blir fler av" role="group" aria-roledescription="bild" aria-label="Bild 9 av 11: Från statistik till beslut i fyra steg"><h2 class="anim" style="--i:0">Från statistik till beslut i fyra steg</h2><div class="proc" style="grid-template-columns:repeat(4,1fr)"><div class="ps anim frag" style="--i:1"><h3>Läs läget</h3><p>Hämta befolkningen per ålder för din kommun eller region.</p></div><div class="ps anim frag" style="--i:2"><h3>Framskriv</h3><p>Använd en befolkningsprognos och redovisa osäkerheten.</p></div><div class="ps anim frag" style="--i:3"><h3>Översätt</h3><p>Räkna om till platser, timmar och årsarbeten.</p></div><div class="ps anim frag" style="--i:4"><h3>Besluta</h3><p>Prioritera det som måste vara på plats om fem år.</p></div></div><p class="num" aria-hidden="true">9 / 11</p></section><section class="slide s-sammanfattning" id="bild-10" data-title="Att ta med sig" data-section="Vilka vi blir fler av" role="group" aria-roledescription="bild" aria-label="Bild 10 av 11: Att ta med sig"><h2 class="anim" style="--i:0">Att ta med sig</h2><ol class="sum"><li class="anim frag" style="--i:1">Vi är 10,6 miljoner – och tillväxten mattas av.</li><li class="anim frag" style="--i:2">Storstadslänen växer, två norrlandslän krymper.</li><li class="anim frag" style="--i:3">De äldsta grupperna växer snabbast – det märks i välfärden.</li></ol><p class="num" aria-hidden="true">10 / 11</p></section><section class="slide s-avslutning" id="bild-11" data-title="Tack" data-section="Vilka vi blir fler av" role="group" aria-roledescription="bild" aria-label="Bild 11 av 11: Tack"><div class="halo" aria-hidden="true"></div><h2 class="anim">Tack</h2><p class="lead anim" style="--i:1">Alla siffror kommer från SCB:s öppna statistik och kan kontrolleras.</p><p class="lead anim" style="--i:2">Demonstration från AI-verkstaden · tryck O för översikt, S för talarvy</p><p class="num" aria-hidden="true">11 / 11</p></section></div></main>
+<div id="live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+<nav class="hud" aria-label="Styrning"><button data-act="prev" aria-label="Föregående bild">←</button>
+<button data-act="next" aria-label="Nästa bild">→</button><button data-act="ov">Översikt</button>
+<button data-act="notes">Talarvy</button><button data-act="help" aria-label="Hjälp">?</button></nav>
+<section id="overview" class="panel" role="dialog" aria-label="Översikt över bilderna"><h2>Översikt</h2><div class="ov"></div></section>
+<section id="help" class="panel" role="dialog" aria-label="Tangenter"><h2>Tangenter</h2><table class="keys">
+<tr><td><kbd>→</kbd> <kbd>Mellanslag</kbd></td><td>Nästa steg eller bild</td></tr><tr><td><kbd>←</kbd></td><td>Föregående</td></tr>
+<tr><td><kbd>O</kbd> <kbd>Esc</kbd></td><td>Översikt över avsnitt och bilder</td></tr><tr><td><kbd>S</kbd></td><td>Talarvy med anteckningar och timer</td></tr>
+<tr><td><kbd>F</kbd></td><td>Helskärm</td></tr><tr><td><kbd>Home</kbd> <kbd>End</kbd></td><td>Första eller sista bilden</td></tr>
+<tr><td>Svep</td><td>Bläddra på pekskärm</td></tr><tr><td>Skriv ut</td><td>En bild per sida (spara som PDF)</td></tr></table></section>
+<aside id="notes" class="notes" aria-label="Talarvy"><div class="timer" id="ntime">00:00</div><div class="cur" id="ncur"></div>
+<div class="txt" id="ntxt"></div><div class="nxt" id="nnext"></div></aside>
+<script>var MOTION="uttrycksfull";var NOTES=["Vänta tre sekunder innan du börjar prata. Låt rubriken landa.", "Talet räknas upp. Säg 'tio och en halv miljon' – inte hela talet.", "", "", "", "", "", "", "", "", ""];
+(function(){
+var d=document,root=d.documentElement;root.classList.add('js');
+var ALL=/[?&]alla/.test(location.search);
+var reduce=ALL||window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(MOTION!=='ingen'&&!reduce)root.classList.add('motion');else root.classList.add('still');
+var slides=[].slice.call(d.querySelectorAll('.slide')),stage=d.querySelector('.stage'),live=d.getElementById('live');
+var prog=d.querySelector('.progress'),notes=d.getElementById('notes'),ov=d.getElementById('overview'),help=d.getElementById('help');
+var cur=0,t0=null;
+function fit(){var w=innerWidth,h=innerHeight;if(d.body.classList.contains('presenter'))w=w*0.64;
+var s=Math.min(w/1920,h/1080);stage.style.transform='translate('+(-960*s)+'px,'+(-540*s)+'px) scale('+s+')';
+stage.style.left=(w/2)+'px';}
+function fmt(v,dec){return v.toLocaleString('sv-SE',{minimumFractionDigits:dec,maximumFractionDigits:dec});}
+function count(el){var to=parseFloat(el.dataset.count),dec=+el.dataset.dec||0,pre=el.dataset.prefix||'',suf=el.dataset.suffix||'';
+var fin=el.dataset.fin||(el.dataset.fin=el.textContent);if(reduce||MOTION==='ingen'){el.textContent=fin;return;}
+var st=null,dur=1600;function step(ts){if(!st)st=ts;var p=Math.min(1,(ts-st)/dur),e=1-Math.pow(1-p,3);
+el.textContent=pre+fmt(to*e,dec)+suf;if(p<1)requestAnimationFrame(step);else el.textContent=fin;}requestAnimationFrame(step);}
+function frags(s){return [].slice.call(s.querySelectorAll('.frag'));}
+function show(i,fromBack){i=Math.max(0,Math.min(slides.length-1,i));
+slides.forEach(function(s,k){var on=k===i;s.classList.toggle('active',on);s.setAttribute('aria-hidden',on?'false':'true');
+if(on)s.removeAttribute('inert');else s.setAttribute('inert','');});
+var s=slides[i];frags(s).forEach(function(f){f.classList.toggle('on',!!fromBack||ALL);});
+if(i!==cur||!s.dataset.seen){s.dataset.seen=1;[].forEach.call(s.querySelectorAll('[data-count]'),count);}
+cur=i;prog.style.width=((i+1)/slides.length*100)+'%';
+live.textContent='Bild '+(i+1)+' av '+slides.length+': '+s.dataset.title;
+if(history.replaceState)history.replaceState(null,'','#'+(i+1));renderNotes();}
+function next(){var f=frags(slides[cur]).filter(function(x){return !x.classList.contains('on');});
+if(f.length){f[0].classList.add('on');return;}show(cur+1);}
+function prev(){var f=frags(slides[cur]).filter(function(x){return x.classList.contains('on');});
+if(f.length){f[f.length-1].classList.remove('on');return;}show(cur-1,true);}
+function renderNotes(){if(!d.body.classList.contains('presenter'))return;var n=NOTES[cur]||'(inga anteckningar)';
+d.getElementById('ncur').textContent='Bild '+(cur+1)+' av '+slides.length+' – '+slides[cur].dataset.title;
+d.getElementById('ntxt').textContent=n;var nx=slides[cur+1];
+d.getElementById('nnext').textContent=nx?('Nästa: '+nx.dataset.title):'Sista bilden';}
+function tick(){if(t0){var s=Math.floor((Date.now()-t0)/1000);d.getElementById('ntime').textContent=
+String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}}
+setInterval(tick,1000);
+function toggle(p){var open=!p.classList.contains('open');[ov,help].forEach(function(x){x.classList.remove('open');});
+if(open){p.classList.add('open');var b=p.querySelector('[aria-current="true"]')||p.querySelector('button');if(b)b.focus();}
+else{stage.focus();}}
+function buildOverview(){var g=ov.querySelector('.ov'),last=null;slides.forEach(function(s,k){var sec=s.dataset.section;
+if(sec&&sec!==last){var h=d.createElement('div');h.className='sec';h.textContent=sec;g.appendChild(h);last=sec;}
+var b=d.createElement('button');b.innerHTML='<span class="n">BILD '+(k+1)+'</span>';b.appendChild(d.createTextNode(s.dataset.title));
+b.addEventListener('click',function(){toggle(ov);show(k);});g.appendChild(b);});}
+function markOverview(){[].forEach.call(ov.querySelectorAll('button'),function(b,k){b.setAttribute('aria-current',k===cur?'true':'false');});}
+d.addEventListener('keydown',function(e){if(e.altKey||e.ctrlKey||e.metaKey)return;var k=e.key;
+if(ov.classList.contains('open')||help.classList.contains('open')){if(k==='Escape'||k==='o'||k==='O'||k==='?'){
+toggle(ov.classList.contains('open')?ov:help);e.preventDefault();}return;}
+if(k==='ArrowRight'||k==='PageDown'||k===' '||k==='Enter'&&e.target===stage){next();e.preventDefault();}
+else if(k==='ArrowLeft'||k==='PageUp'||k==='Backspace'){prev();e.preventDefault();}
+else if(k==='Home'){show(0);}else if(k==='End'){show(slides.length-1);}
+else if(k==='o'||k==='O'||k==='Escape'){markOverview();toggle(ov);}
+else if(k==='s'||k==='S'){d.body.classList.toggle('presenter');if(!t0)t0=Date.now();fit();renderNotes();}
+else if(k==='f'||k==='F'){if(!d.fullscreenElement&&root.requestFullscreen)root.requestFullscreen();else if(d.exitFullscreen)d.exitFullscreen();}
+else if(k==='?'||k==='h'||k==='H'){toggle(help);}});
+var tx=null;d.addEventListener('touchstart',function(e){tx=e.changedTouches[0].clientX;},{passive:true});
+d.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>50){dx<0?next():prev();}tx=null;});
+d.querySelector('.deck').addEventListener('click',function(e){if(e.target.closest('a,button'))return;
+if(e.clientX>innerWidth*0.35)next();else prev();});
+[].forEach.call(d.querySelectorAll('[data-act]'),function(b){b.addEventListener('click',function(e){e.stopPropagation();var a=b.dataset.act;
+if(a==='prev')prev();if(a==='next')next();if(a==='ov'){markOverview();toggle(ov);}if(a==='help')toggle(help);
+if(a==='notes'){d.body.classList.toggle('presenter');if(!t0)t0=Date.now();fit();renderNotes();}});});
+addEventListener('resize',fit);buildOverview();fit();
+var h=parseInt((location.hash||'').slice(1),10);show(isNaN(h)?0:h-1);
+})();
+</script>
+</body></html>

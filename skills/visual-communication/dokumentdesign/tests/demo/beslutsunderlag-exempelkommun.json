@@ -1,0 +1,73 @@
+{
+  "_om": "FIKTIVT exempel. Exempelkommun, alla siffror, namn och förslag är påhittade för att visa layouten. Inga verkliga data.",
+  "meta": {
+    "title": "Kvällsbemanning i hemtjänsten",
+    "subtitle": "Visuellt beslutsunderlag om tre alternativ för kvällsinsatser 2027",
+    "document_type": "Beslutsunderlag",
+    "organisation": "Exempelkommun, vård- och omsorgsförvaltningen",
+    "author": "Vård- och omsorgsförvaltningen",
+    "reference": "VON 2026/0417",
+    "date": "2026-12-08",
+    "version": "1.0 (för beslut)",
+    "contact": "Förvaltningens kansli",
+    "keywords": ["hemtjänst", "bemanning", "beslutsunderlag", "fiktivt exempel"],
+    "fictional": true
+  },
+  "design": {"expression": "institutionell", "cover": true, "toc": true, "numbered_headings": true},
+  "notes": {
+    "1": "Påhittade värden för demonstration. I ett verkligt underlag anges uttag ur verksamhetssystemet med datum.",
+    "2": "Kostnaden avser helårseffekt i 2027 års prisnivå, fiktiv beräkning."
+  },
+  "blocks": [
+    {"type": "heading", "level": 1, "text": "Sammanfattning"},
+    {"type": "paragraph", "text": "Andelen hemtjänstinsatser som utförs efter klockan 18 har ökat varje år sedan 2022, men bemanningen på kvällen är oförändrad. Förvaltningen har jämfört tre alternativ och **rekommenderar alternativ B**: två fasta kvällslag med gemensam planering.[^1]"},
+    {"type": "nyckeltal", "title": "Nyckeltal i sammanfattning", "items": [
+      {"value": "31 %", "label": "av insatserna utförs efter kl. 18 (2026)"},
+      {"value": "+9 p.e.", "label": "ökning sedan 2022"},
+      {"value": "4,2 mnkr", "label": "kostnad för alternativ B per år"}
+    ], "source": "Fiktiva värden, Exempelkommun."},
+    {"type": "beslutsruta", "title": "Förslag till beslut", "intro": "Vård- och omsorgsnämnden föreslås besluta",
+     "items": ["att införa två fasta kvällslag i hemtjänsten från den 1 april 2027 (alternativ B),",
+               "att finansiera kostnaden inom nämndens ram för 2027, samt",
+               "att förvaltningen återrapporterar effekterna till nämnden i december 2027."]},
+    {"type": "heading", "level": 1, "text": "Bakgrund"},
+    {"type": "paragraph", "text": "Fler äldre bor kvar hemma längre och behöver insatser på kvällen, till exempel tillsyn, kvällsmål och hjälp vid sänggående. I dag planeras kvällsinsatserna av varje hemtjänstgrupp för sig, vilket ger korta men många resor och sårbarhet vid frånvaro."},
+    {"type": "diagram", "chart": "line", "caption": "Andel hemtjänstinsatser som utförs efter kl. 18, 2022–2026",
+     "categories": ["2022", "2023", "2024", "2025", "2026"],
+     "series": [{"name": "Exempelkommun", "values": [22, 24, 26, 29, 31]},
+                {"name": "Jämförbara kommuner", "values": [23, 24, 25, 26, 27]}],
+     "unit": "procent", "decimals": 0, "source": "Fiktiva värden för demonstration.",
+     "alt": "Linjediagram. Andelen insatser efter kl. 18 i Exempelkommun ökade från 22 procent 2022 till 31 procent 2026. Jämförbara kommuner ökade från 23 till 27 procent. Fiktiva värden."},
+    {"type": "faktaruta", "title": "Så har underlaget tagits fram",
+     "text": "Underlaget bygger på fiktiva uppgifter som visar hur ett visuellt beslutsunderlag kan se ut.",
+     "items": ["Insatsdata per timme ur verksamhetssystemet (påhittat uttag)",
+               "Dialog med två hemtjänstgrupper och det kommunala pensionärsrådet (påhittad)",
+               "Kostnadsberäkning från ekonomienheten (påhittad)"]},
+    {"type": "heading", "level": 1, "text": "Alternativ"},
+    {"type": "paragraph", "text": "Förvaltningen har bedömt tre alternativ mot fyra kriterier: kontinuitet för den enskilde, arbetsmiljö, kostnad och genomförbarhet under 2027."},
+    {"type": "tabell", "caption": "Jämförelse av alternativen",
+     "columns": ["Alternativ", "Beskrivning", "Kostnad per år (mnkr)", "Kontinuitet", "Arbetsmiljö"],
+     "rows": [
+       ["A. Nollalternativ", "Varje grupp planerar sina kvällsinsatser som i dag", 0, "Oförändrad", "Oförändrad"],
+       ["B. Två kvällslag", "Två fasta lag med gemensam planering", 4.2, "Högre", "Bättre"],
+       ["C. Köpt kvällstjänst", "Kvällsinsatser upphandlas från extern utförare", 5.1, "Lägre", "Ej bedömd"]
+     ],
+     "col_widths_cm": [3.4, 5.6, 2.6, 2.2, 2.2], "decimals": 1,
+     "source": "Fiktiv bedömning, Exempelkommun", "note": "Kostnaden är helårseffekt."},
+    {"type": "heading", "level": 2, "text": "Kostnad per alternativ"},
+    {"type": "diagram", "chart": "bar", "caption": "Årlig merkostnad per alternativ, miljoner kronor",
+     "categories": ["A. Nollalternativ", "B. Två kvällslag", "C. Köpt kvällstjänst"],
+     "series": [{"name": "Merkostnad", "values": [0, 4.2, 5.1]}],
+     "highlight": "B. Två kvällslag", "unit": "miljoner kronor", "decimals": 1, "height_cm": 5.5,
+     "source": "Fiktiv kostnadsberäkning.[^2]", "data_table": false},
+    {"type": "citat", "text": "Med samma personal varje kväll vet jag vem som kommer. Det gör att jag känner mig trygg.", "source": "Påhittat citat, brukare i hemtjänst"},
+    {"type": "heading", "level": 1, "text": "Bedömning och rekommendation"},
+    {"type": "paragraph", "text": "Alternativ B ger högst kontinuitet till lägre kostnad än alternativ C och kan genomföras med befintlig personal genom schemaändringar.[^2] Alternativ A löser inte problemet med växande kvällsbehov."},
+    {"type": "heading", "level": 2, "text": "Risker och osäkerheter"},
+    {"type": "list", "items": ["Rekryteringsläget kan försena starten av det andra kvällslaget.",
+                               "Kostnaden beror på hur många insatser som kan samplaneras – osäkerheten är ±0,6 mnkr (fiktiv).",
+                               "Effekten på kontinuitet behöver följas upp med brukarenkät."]},
+    {"type": "heading", "level": 2, "text": "Konsekvenser"},
+    {"type": "paragraph", "text": "Förslaget bedöms inte påverka barn direkt. För jämställdheten är det positivt att fasta scheman minskar delade turer, eftersom de flesta anställda i hemtjänsten är kvinnor (påhittad bedömning)."}
+  ]
+}

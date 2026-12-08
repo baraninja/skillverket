@@ -25,14 +25,20 @@ jobs:
         run: python -m tooling.aiv validate
       - name: Säkerhetsskanning
         run: python -m tooling.aiv scan
-      - name: Tester av verktygen
-        run: python -m pytest -q tests/tooling
+      - name: Tester av verktygen och skillskripten
+        run: python -m pytest -q
       - name: Bygg (stabil kanal)
         run: python -m tooling.aiv build
       - name: Genererade filer är i synk med källan
         run: |
           git status --porcelain -- plugins .claude-plugin .agents UPSTREAM_SOURCES.md THIRD_PARTY_NOTICES.md docs/katalog.md docs/kompatibilitet.md
           test -z "$(git status --porcelain -- plugins .claude-plugin .agents UPSTREAM_SOURCES.md THIRD_PARTY_NOTICES.md docs/katalog.md docs/kompatibilitet.md)" || (echo "Kör 'python -m tooling.aiv build' och checka in de genererade filerna." && exit 1)
+      - name: Microsoft 365-app-paket (mot Microsofts scheman)
+        run: |
+          mkdir -p /tmp/msschema
+          curl -sSfL -o /tmp/msschema/teams-1.28.json https://developer.microsoft.com/json-schemas/teams/v1.28/MicrosoftTeams.schema.json || true
+          curl -sSfL -o /tmp/msschema/da-1.9.json https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.9/schema.json || true
+          AIV_MS_SCHEMAS=/tmp/msschema python -m tooling.aiv m365-check
       - name: Reproducerbart bygge
         run: python -m tooling.aiv check-reproducible
       - name: Bygg experimentell kanal

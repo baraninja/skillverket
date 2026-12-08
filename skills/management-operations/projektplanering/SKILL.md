@@ -4,7 +4,7 @@ description: Tar fram projektdirektiv och projektplan för offentlig verksamhet 
 license: CC-BY-4.0
 metadata:
   publisher: AI-verkstaden
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -77,6 +77,10 @@ Beställare/projektägare (äger syfte och effektmål), styrgrupp (beslutar vid 
 ### 8. Avslut och överlämning
 
 Planera överlämningen från start: vem tar emot, vilka förvaltningsresurser behövs, hur effekthemtagningen följs upp efter projektet, slutrapport och erfarenhetsåterföring.
+
+## Visuell produktion
+
+Tidplaner som Gantt-schema eller roadmap kan ritas med `visuella-diagram`. Uppföljningsark kan byggas med `excel-rapport`.
 
 ## Leverans
 

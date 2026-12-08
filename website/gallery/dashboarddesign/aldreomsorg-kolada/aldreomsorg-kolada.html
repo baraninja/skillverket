@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verksamhetsuppföljning äldreomsorg</title>
+<style>
+:root { --bg:#FFFFFF; --text:#16202A; --muted:#5B6B7A; --accent:#005A8D; --on-accent:#FFFFFF; --panel:#F1F4F7; --line:#DEE0E1; --grid:#EAEBEC; --context:#B9BCBF; --r:2px; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--panel); color: var(--text); font-family: 'Segoe UI', system-ui, Arial, sans-serif; font-size: 16px; line-height: 1.45; font-variant-numeric: tabular-nums; }
+.wrap { max-width: 1320px; margin: 0 auto; padding: 0 28px; }
+.skip { position: absolute; left: -999px; } .skip:focus { left: 12px; top: 12px; background: var(--bg); padding: 8px; z-index: 9; }
+.top { background: var(--bg); border-bottom: 1px solid var(--line); padding: 26px 0 18px; }
+.org { margin: 0; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+h1 { margin: 4px 0 2px; font-size: clamp(26px, 3vw, 36px); line-height: 1.15; font-family: 'Segoe UI', system-ui, Arial, sans-serif; }
+.sub { margin: 0; color: var(--muted); font-size: 17px; }
+.meta { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
+.filters { position: sticky; top: 0; z-index: 4; background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: 0 2px 8px rgba(0,0,0,.04); }
+.row { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; padding-top: 10px; padding-bottom: 10px; }
+.spacer { flex: 1; }
+label { font-size: 14px; font-weight: 600; display: inline-flex; gap: 8px; align-items: center; }
+select, button { font: inherit; font-size: 15px; min-height: 40px; padding: 6px 12px; border-radius: var(--r); border: 1px solid var(--muted); background: var(--bg); color: var(--text); }
+button { cursor: pointer; font-weight: 600; }
+button:hover { border-color: var(--accent); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.summary { font-size: 18px; margin: 22px 0 14px; max-width: 70ch; }
+.summary strong { font-weight: 700; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+.tile { background: var(--bg); border: 1px solid var(--line); border-radius: var(--r); padding: 16px 16px 12px; display: flex; flex-direction: column; gap: 6px; position: relative; border-top: 4px solid var(--st, var(--context)); }
+.tile[aria-current="true"] { box-shadow: 0 0 0 2px var(--accent); }
+.tile h3 { margin: 0; font-size: 15px; line-height: 1.25; font-weight: 600; min-height: 2.5em; }
+.tile .val { font-size: 36px; font-weight: 700; line-height: 1.05; letter-spacing: -.01em; }
+.tile .val.na { color: var(--muted); }
+.tile .val small { font-size: 16px; font-weight: 600; color: var(--muted); margin-left: 4px; }
+.badge { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; color: var(--st, var(--muted)); }
+.badge .ic { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--st, var(--muted)); color: #fff; font-size: 12px; }
+.cmp { margin: 2px 0 0; padding: 0; list-style: none; font-size: 13.5px; color: var(--muted); }
+.cmp li { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 8px; border-top: 1px dashed var(--line); padding: 3px 0; }
+.cmp b { color: var(--text); font-weight: 600; white-space: nowrap; margin-left: auto; }
+.spark { width: 100%; height: 40px; display: block; margin-top: 4px; }
+.tile .more { align-self: flex-start; font-size: 13px; min-height: 32px; padding: 3px 10px; }
+.tile .more[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.detail h2, .card h2, .about h2 { font-size: 21px; margin: 30px 0 12px; }
+.card h2 { margin-top: 4px; }
+.charts { display: grid; grid-template-columns: 1.25fr 1fr; gap: 16px; }
+@media (max-width: 960px) { .charts { grid-template-columns: 1fr; } }
+.card { background: var(--bg); border: 1px solid var(--line); border-radius: var(--r); padding: 16px 18px; margin: 0; }
+section.card { margin-top: 24px; }
+figcaption { font-weight: 700; font-size: 15px; margin-bottom: 6px; }
+figcaption span { display: block; font-weight: 400; color: var(--muted); font-size: 13px; }
+.chart svg { width: 100%; height: auto; display: block; overflow: visible; }
+.chart svg:focus { outline: none; } .chart svg:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.pt.is-focus { stroke: var(--text); stroke-width: 3px; }
+.hint { color: var(--muted); font-size: 13px; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { padding: 6px 10px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+th[scope="row"], thead th:first-child { text-align: left; white-space: normal; }
+thead th { border-bottom: 2px solid var(--text); font-weight: 700; }
+tr.cmp-row th, tr.cmp-row td { color: var(--muted); font-size: 13px; }
+.about { columns: 2 380px; column-gap: 32px; }
+.about h2 { column-span: all; }
+.about article { break-inside: avoid; margin-bottom: 14px; }
+.about h3 { margin: 0 0 4px; font-size: 15px; }
+.about p { margin: 0 0 4px; font-size: 14px; }
+.about .q { color: var(--muted); }
+.foot { color: var(--muted); font-size: 13px; padding-top: 18px; padding-bottom: 40px; }
+.tip { position: fixed; pointer-events: none; background: var(--text); color: var(--bg); padding: 6px 9px; border-radius: 4px; font-size: 13.5px; z-index: 10; max-width: 300px; transform: translate(-50%, calc(-100% - 10px)); }
+.tip[hidden] { display: none; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+@media (prefers-reduced-motion: no-preference) { .tile { transition: box-shadow .15s; } }
+@media print {
+  body { background: #fff; font-size: 11pt; }
+  .filters, .more, .hint, .skip, #b-csv, #b-print { display: none !important; }
+  .tiles { grid-template-columns: repeat(3, 1fr); }
+  .tile, .card, .about article { break-inside: avoid; }
+  .charts { grid-template-columns: 1fr 1fr; }
+  .wrap { max-width: none; padding: 0 8mm; }
+  .top { border: 0; }
+  @page { size: A4 landscape; margin: 10mm; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#innehall">Hoppa till innehållet</a>
+<header class="top">
+  <div class="wrap">
+    <p class="org">Demonstration med öppna data</p>
+    <h1>Verksamhetsuppföljning äldreomsorg</h1>
+    <p class="sub">Sex jämförbara kommuner och riket, 2018–2025</p>
+    <p class="meta"><span>Källa: Kolada (RKA). Nyckeltalen kommer ursprungligen från Socialstyrelsen och SCB.</span> · <span>Data hämtad 2026-12-08</span> · <span>Uppdateras: Årligen. Kolada publicerar brukarundersökningen under hösten och kostnadsnyckeltal under våren året efter.</span></p>
+  </div>
+</header>
+<nav class="filters" aria-label="Filter">
+  <div class="wrap row">
+    <label>Kommun <select id="f-enhet"></select></label>
+    <label>År <select id="f-period"></select></label>
+    <span class="spacer"></span>
+    <button type="button" id="b-csv">Exportera data (CSV)</button>
+    <button type="button" id="b-print">Skriv ut</button>
+  </div>
+</nav>
+<main id="innehall" class="wrap">
+  <p id="summary" class="summary" aria-live="polite"></p>
+  <section aria-labelledby="h-kpi"><h2 id="h-kpi" class="sr">Nyckeltal</h2><div id="tiles" class="tiles"></div></section>
+  <section class="detail" aria-labelledby="h-detail">
+    <h2 id="h-detail">Fördjupning: <span id="d-kpi"></span></h2>
+    <div class="charts">
+      <figure class="card"><figcaption id="c-line-cap"></figcaption><div id="c-line" class="chart"></div></figure>
+      <figure class="card"><figcaption id="c-bar-cap"></figcaption><div id="c-bar" class="chart"></div></figure>
+    </div>
+    <p class="hint">Tabba till ett diagram och bläddra med piltangenterna. Samma uppgifter finns i tabellen nedan.</p>
+  </section>
+  <section aria-labelledby="h-table" class="card">
+    <h2 id="h-table">Alla nyckeltal för <span id="t-unit"></span></h2>
+    <div class="tablewrap"><table id="table"></table></div>
+  </section>
+  <section aria-labelledby="h-about" class="about">
+    <h2 id="h-about">Om data och kvalitet</h2>
+    <div id="about"></div>
+  </section>
+</main>
+<footer class="wrap foot"><p>Källa: Kolada (RKA). Nyckeltalen kommer ursprungligen från Socialstyrelsen och SCB.</p><p>Dashboarden är byggd med AI-verkstadens skill dashboarddesign. Statusmarkeringar och mål är egen bearbetning.</p></footer>
+<div class="tip" id="tip" role="status" hidden></div>
+<script type="application/json" id="cfg">{"titel": "Verksamhetsuppföljning äldreomsorg", "kalla": "Källa: Kolada (RKA). Nyckeltalen kommer ursprungligen från Socialstyrelsen och SCB.", "uppdatering": "Årligen. Kolada publicerar brukarundersökningen under hösten och kostnadsnyckeltal under våren året efter.", "hamtad": "2026-12-08", "enhetsnamn": "Kommun", "periodnamn": "År", "jamforelse": "Riket", "standardenhet": "Jönköping", "matt": [{"id": "U21468", "namn": "Nöjdhet hemtjänst", "kort": "Nöjda med hemtjänsten", "enhet": "%", "decimaler": 0, "riktning": "hogre_battre", "mal": 90, "beskrivning": "Andel 65+ med hemtjänst som är mycket eller ganska nöjda sammantaget.", "kvalitet": "Enkät (Socialstyrelsen). Ingen mätning 2021. Från 2024 redovisas decimaler och ny viktning – jämför över tid med försiktighet."}, {"id": "U23471", "namn": "Nöjdhet särskilt boende", "kort": "Nöjda med äldreboendet", "enhet": "%", "decimaler": 0, "riktning": "hogre_battre", "mal": 85, "beskrivning": "Andel 65+ i särskilt boende som är mycket eller ganska nöjda med sitt äldreboende.", "kvalitet": "Enkät (Socialstyrelsen). Ingen mätning 2021. Små kommuner kan ha få svarande."}, {"id": "U23401", "namn": "Väntetid särskilt boende", "kort": "Väntetid till särskilt boende", "enhet": "dagar", "decimaler": 0, "riktning": "lagre_battre", "mal": 60, "beskrivning": "Medelantal dagar från ansökan till första erbjudna inflyttningsdatum.", "kvalitet": "Medelvärde som påverkas starkt av enstaka långa väntetider. Uppgift för riket saknas i Kolada."}, {"id": "U21401", "namn": "Personalkontinuitet", "kort": "Personal per hemtjänsttagare (14 dagar)", "enhet": "personer", "decimaler": 0, "riktning": "lagre_battre", "mal": 15, "beskrivning": "Antal olika personal som en hemtjänsttagare med minst två besök dagligen möter under 14 dagar.", "kvalitet": "Mätningen upphörde efter 2024. Uppgift för riket saknas. Flera år saknas för vissa kommuner."}, {"id": "N20007", "namn": "Kostnad äldreomsorg", "kort": "Kostnad äldreomsorg per invånare 65+", "enhet": "kr", "decimaler": 0, "riktning": "ingen", "beskrivning": "Kostnad för äldreomsorg (SoL/HSL) per invånare 65+ i löpande priser.", "kvalitet": "Löpande priser – inte justerat för pris- och löneutveckling. Kostnad är ett sammanhangsmått, inte ett mål i sig."}, {"id": "N21701", "namn": "Andel 65+ med hemtjänst", "kort": "Invånare 65+ med hemtjänst", "enhet": "%", "decimaler": 1, "riktning": "ingen", "beskrivning": "Andel invånare 65+ med hemtjänst i ordinärt boende.", "kvalitet": "Beräkningen ändrades 2021 (median i stället för månadssnitt) – tidsseriebrott. Linköpings kraftiga minskning 2021 bör kontrolleras mot kommunens egen redovisning."}], "data": [{"enhet": "Riket", "period": "2018", "matt": "N20007", "varde": 62046.29}, {"enhet": "Riket", "period": "2019", "matt": "N20007", "varde": 62642.66}, {"enhet": "Riket", "period": "2020", "matt": "N20007", "varde": 64781.64}, {"enhet": "Riket", "period": "2021", "matt": "N20007", "varde": 65508.81}, {"enhet": "Riket", "period": "2022", "matt": "N20007", "varde": 68293.94}, {"enhet": "Riket", "period": "2023", "matt": "N20007", "varde": 72519.79}, {"enhet": "Riket", "period": "2024", "matt": "N20007", "varde": 75268.54}, {"enhet": "Riket", "period": "2025", "matt": "N20007", "varde": 75729.56}, {"enhet": "Uppsala", "period": "2018", "matt": "N20007", "varde": 58047.71}, {"enhet": "Uppsala", "period": "2019", "matt": "N20007", "varde": 57044.81}, {"enhet": "Uppsala", "period": "2020", "matt": "N20007", "varde": 58483.47}, {"enhet": "Uppsala", "period": "2021", "matt": "N20007", "varde": 60192.76}, {"enhet": "Uppsala", "period": "2022", "matt": "N20007", "varde": 63038.16}, {"enhet": "Uppsala", "period": "2023", "matt": "N20007", "varde": 67375.12}, {"enhet": "Uppsala", "period": "2024", "matt": "N20007", "varde": 68709.41}, {"enhet": "Uppsala", "period": "2025", "matt": "N20007", "varde": 68852.45}, {"enhet": "Linköping", "period": "2018", "matt": "N20007", "varde": 57535.29}, {"enhet": "Linköping", "period": "2019", "matt": "N20007", "varde": 59863.47}, {"enhet": "Linköping", "period": "2020", "matt": "N20007", "varde": 61261.67}, {"enhet": "Linköping", "period": "2021", "matt": "N20007", "varde": 64094.34}, {"enhet": "Linköping", "period": "2022", "matt": "N20007", "varde": 66899.38}, {"enhet": "Linköping", "period": "2023", "matt": "N20007", "varde": 64330.94}, {"enhet": "Linköping", "period": "2024", "matt": "N20007", "varde": 71830.21}, {"enhet": "Linköping", "period": "2025", "matt": "N20007", "varde": 75035.82}, {"enhet": "Jönköping", "period": "2018", "matt": "N20007", "varde": 64883.38}, {"enhet": "Jönköping", "period": "2019", "matt": "N20007", "varde": 66421.31}, {"enhet": "Jönköping", "period": "2020", "matt": "N20007", "varde": 70106.57}, {"enhet": "Jönköping", "period": "2021", "matt": "N20007", "varde": 68692.12}, {"enhet": "Jönköping", "period": "2022", "matt": "N20007", "varde": 72243.79}, {"enhet": "Jönköping", "period": "2023", "matt": "N20007", "varde": 79662.07}, {"enhet": "Jönköping", "period": "2024", "matt": "N20007", "varde": 82806.87}, {"enhet": "Jönköping", "period": "2025", "matt": "N20007", "varde": 84718.96}, {"enhet": "Örebro", "period": "2018", "matt": "N20007", "varde": 65525.36}, {"enhet": "Örebro", "period": "2019", "matt": "N20007", "varde": 68583.69}, {"enhet": "Örebro", "period": "2020", "matt": "N20007", "varde": 67501.46}, {"enhet": "Örebro", "period": "2021", "matt": "N20007", "varde": 66470.34}, {"enhet": "Örebro", "period": "2022", "matt": "N20007", "varde": 69598.53}, {"enhet": "Örebro", "period": "2023", "matt": "N20007", "varde": 73967.47}, {"enhet": "Örebro", "period": "2024", "matt": "N20007", "varde": 76047.04}, {"enhet": "Örebro", "period": "2025", "matt": "N20007", "varde": 76663.35}, {"enhet": "Västerås", "period": "2018", "matt": "N20007", "varde": 57536.39}, {"enhet": "Västerås", "period": "2019", "matt": "N20007", "varde": 57351.01}, {"enhet": "Västerås", "period": "2020", "matt": "N20007", "varde": 60989.37}, {"enhet": "Västerås", "period": "2021", "matt": "N20007", "varde": 64314.26}, {"enhet": "Västerås", "period": "2022", "matt": "N20007", "varde": 68051.37}, {"enhet": "Västerås", "period": "2023", "matt": "N20007", "varde": 68393.87}, {"enhet": "Västerås", "period": "2024", "matt": "N20007", "varde": 72751.84}, {"enhet": "Västerås", "period": "2025", "matt": "N20007", "varde": 72747.75}, {"enhet": "Umeå", "period": "2018", "matt": "N20007", "varde": 62730.32}, {"enhet": "Umeå", "period": "2019", "matt": "N20007", "varde": 65706.13}, {"enhet": "Umeå", "period": "2020", "matt": "N20007", "varde": 66725.9}, {"enhet": "Umeå", "period": "2021", "matt": "N20007", "varde": 70863.32}, {"enhet": "Umeå", "period": "2022", "matt": "N20007", "varde": 72608.73}, {"enhet": "Umeå", "period": "2023", "matt": "N20007", "varde": 78860.66}, {"enhet": "Umeå", "period": "2024", "matt": "N20007", "varde": 79312.6}, {"enhet": "Umeå", "period": "2025", "matt": "N20007", "varde": 76991.99}, {"enhet": "Riket", "period": "2018", "matt": "N21701", "varde": 7.39}, {"enhet": "Riket", "period": "2019", "matt": "N21701", "varde": 7.44}, {"enhet": "Riket", "period": "2020", "matt": "N21701", "varde": 7.12}, {"enhet": "Riket", "period": "2021", "matt": "N21701", "varde": 6.85}, {"enhet": "Riket", "period": "2022", "matt": "N21701", "varde": 6.89}, {"enhet": "Riket", "period": "2023", "matt": "N21701", "varde": 6.9}, {"enhet": "Riket", "period": "2024", "matt": "N21701", "varde": 6.86}, {"enhet": "Riket", "period": "2025", "matt": "N21701", "varde": 6.84}, {"enhet": "Uppsala", "period": "2018", "matt": "N21701", "varde": 6.54}, {"enhet": "Uppsala", "period": "2019", "matt": "N21701", "varde": 6.69}, {"enhet": "Uppsala", "period": "2020", "matt": "N21701", "varde": 6.29}, {"enhet": "Uppsala", "period": "2021", "matt": "N21701", "varde": 4.94}, {"enhet": "Uppsala", "period": "2022", "matt": "N21701", "varde": 6.41}, {"enhet": "Uppsala", "period": "2023", "matt": "N21701", "varde": 6.34}, {"enhet": "Uppsala", "period": "2024", "matt": "N21701", "varde": 6.17}, {"enhet": "Uppsala", "period": "2025", "matt": "N21701", "varde": 6.18}, {"enhet": "Linköping", "period": "2018", "matt": "N21701", "varde": 6.08}, {"enhet": "Linköping", "period": "2019", "matt": "N21701", "varde": 6.09}, {"enhet": "Linköping", "period": "2020", "matt": "N21701", "varde": 5.85}, {"enhet": "Linköping", "period": "2021", "matt": "N21701", "varde": 2.04}, {"enhet": "Linköping", "period": "2022", "matt": "N21701", "varde": 2.98}, {"enhet": "Linköping", "period": "2023", "matt": "N21701", "varde": 2.71}, {"enhet": "Linköping", "period": "2024", "matt": "N21701", "varde": 2.64}, {"enhet": "Linköping", "period": "2025", "matt": "N21701", "varde": 2.53}, {"enhet": "Jönköping", "period": "2018", "matt": "N21701", "varde": 8.24}, {"enhet": "Jönköping", "period": "2019", "matt": "N21701", "varde": 8.05}, {"enhet": "Jönköping", "period": "2020", "matt": "N21701", "varde": 7.48}, {"enhet": "Jönköping", "period": "2021", "matt": "N21701", "varde": 7.26}, {"enhet": "Jönköping", "period": "2022", "matt": "N21701", "varde": 6.9}, {"enhet": "Jönköping", "period": "2023", "matt": "N21701", "varde": 6.95}, {"enhet": "Jönköping", "period": "2024", "matt": "N21701", "varde": 6.93}, {"enhet": "Jönköping", "period": "2025", "matt": "N21701", "varde": 7.12}, {"enhet": "Örebro", "period": "2018", "matt": "N21701", "varde": 6.52}, {"enhet": "Örebro", "period": "2019", "matt": "N21701", "varde": 6.41}, {"enhet": "Örebro", "period": "2020", "matt": "N21701", "varde": 7.09}, {"enhet": "Örebro", "period": "2021", "matt": "N21701", "varde": 6.92}, {"enhet": "Örebro", "period": "2022", "matt": "N21701", "varde": 7.1}, {"enhet": "Örebro", "period": "2023", "matt": "N21701", "varde": 7.0}, {"enhet": "Örebro", "period": "2024", "matt": "N21701", "varde": 6.96}, {"enhet": "Örebro", "period": "2025", "matt": "N21701", "varde": 6.74}, {"enhet": "Västerås", "period": "2018", "matt": "N21701", "varde": 7.54}, {"enhet": "Västerås", "period": "2019", "matt": "N21701", "varde": 7.45}, {"enhet": "Västerås", "period": "2020", "matt": "N21701", "varde": 7.1}, {"enhet": "Västerås", "period": "2021", "matt": "N21701", "varde": 6.99}, {"enhet": "Västerås", "period": "2022", "matt": "N21701", "varde": 7.03}, {"enhet": "Västerås", "period": "2023", "matt": "N21701", "varde": 6.71}, {"enhet": "Västerås", "period": "2024", "matt": "N21701", "varde": 6.85}, {"enhet": "Västerås", "period": "2025", "matt": "N21701", "varde": 6.61}, {"enhet": "Umeå", "period": "2018", "matt": "N21701", "varde": 8.66}, {"enhet": "Umeå", "period": "2019", "matt": "N21701", "varde": 9.02}, {"enhet": "Umeå", "period": "2020", "matt": "N21701", "varde": 8.62}, {"enhet": "Umeå", "period": "2021", "matt": "N21701", "varde": 8.27}, {"enhet": "Umeå", "period": "2022", "matt": "N21701", "varde": 8.22}, {"enhet": "Umeå", "period": "2023", "matt": "N21701", "varde": 8.43}, {"enhet": "Umeå", "period": "2024", "matt": "N21701", "varde": 8.07}, {"enhet": "Umeå", "period": "2025", "matt": "N21701", "varde": 7.44}, {"enhet": "Uppsala", "period": "2018", "matt": "U21401", "varde": 18.0}, {"enhet": "Uppsala", "period": "2019", "matt": "U21401", "varde": 12.34}, {"enhet": "Uppsala", "period": "2020", "matt": "U21401", "varde": 11.53}, {"enhet": "Uppsala", "period": "2021", "matt": "U21401", "varde": 11.5}, {"enhet": "Uppsala", "period": "2022", "matt": "U21401", "varde": 18.0}, {"enhet": "Uppsala", "period": "2023", "matt": "U21401", "varde": 17.0}, {"enhet": "Uppsala", "period": "2024", "matt": "U21401", "varde": 16.0}, {"enhet": "Linköping", "period": "2018", "matt": "U21401", "varde": 12.0}, {"enhet": "Linköping", "period": "2019", "matt": "U21401", "varde": 10.8}, {"enhet": "Linköping", "period": "2020", "matt": "U21401", "varde": 11.7}, {"enhet": "Linköping", "period": "2022", "matt": "U21401", "varde": 11.0}, {"enhet": "Linköping", "period": "2023", "matt": "U21401", "varde": 19.0}, {"enhet": "Linköping", "period": "2024", "matt": "U21401", "varde": 19.0}, {"enhet": "Jönköping", "period": "2018", "matt": "U21401", "varde": 16.0}, {"enhet": "Jönköping", "period": "2019", "matt": "U21401", "varde": 16.0}, {"enhet": "Jönköping", "period": "2020", "matt": "U21401", "varde": 17.0}, {"enhet": "Jönköping", "period": "2023", "matt": "U21401", "varde": 11.0}, {"enhet": "Jönköping", "period": "2024", "matt": "U21401", "varde": 17.0}, {"enhet": "Örebro", "period": "2018", "matt": "U21401", "varde": 16.0}, {"enhet": "Örebro", "period": "2019", "matt": "U21401", "varde": 18.0}, {"enhet": "Örebro", "period": "2020", "matt": "U21401", "varde": 18.0}, {"enhet": "Örebro", "period": "2021", "matt": "U21401", "varde": 22.0}, {"enhet": "Örebro", "period": "2022", "matt": "U21401", "varde": 22.0}, {"enhet": "Örebro", "period": "2023", "matt": "U21401", "varde": 17.0}, {"enhet": "Örebro", "period": "2024", "matt": "U21401", "varde": 16.0}, {"enhet": "Västerås", "period": "2018", "matt": "U21401", "varde": 14.0}, {"enhet": "Västerås", "period": "2019", "matt": "U21401", "varde": 15.0}, {"enhet": "Västerås", "period": "2021", "matt": "U21401", "varde": 15.0}, {"enhet": "Västerås", "period": "2022", "matt": "U21401", "varde": 15.0}, {"enhet": "Umeå", "period": "2018", "matt": "U21401", "varde": 13.0}, {"enhet": "Umeå", "period": "2019", "matt": "U21401", "varde": 13.0}, {"enhet": "Umeå", "period": "2020", "matt": "U21401", "varde": 11.0}, {"enhet": "Umeå", "period": "2021", "matt": "U21401", "varde": 11.0}, {"enhet": "Umeå", "period": "2022", "matt": "U21401", "varde": 14.0}, {"enhet": "Umeå", "period": "2024", "matt": "U21401", "varde": 13.0}, {"enhet": "Riket", "period": "2018", "matt": "U21468", "varde": 88.0}, {"enhet": "Riket", "period": "2019", "matt": "U21468", "varde": 88.0}, {"enhet": "Riket", "period": "2020", "matt": "U21468", "varde": 88.0}, {"enhet": "Riket", "period": "2022", "matt": "U21468", "varde": 86.0}, {"enhet": "Riket", "period": "2023", "matt": "U21468", "varde": 86.0}, {"enhet": "Riket", "period": "2024", "matt": "U21468", "varde": 84.68}, {"enhet": "Riket", "period": "2025", "matt": "U21468", "varde": 84.95}, {"enhet": "Uppsala", "period": "2018", "matt": "U21468", "varde": 86.0}, {"enhet": "Uppsala", "period": "2019", "matt": "U21468", "varde": 86.0}, {"enhet": "Uppsala", "period": "2020", "matt": "U21468", "varde": 85.0}, {"enhet": "Uppsala", "period": "2022", "matt": "U21468", "varde": 81.0}, {"enhet": "Uppsala", "period": "2023", "matt": "U21468", "varde": 82.0}, {"enhet": "Uppsala", "period": "2024", "matt": "U21468", "varde": 80.53}, {"enhet": "Uppsala", "period": "2025", "matt": "U21468", "varde": 83.7}, {"enhet": "Linköping", "period": "2018", "matt": "U21468", "varde": 88.0}, {"enhet": "Linköping", "period": "2019", "matt": "U21468", "varde": 88.0}, {"enhet": "Linköping", "period": "2020", "matt": "U21468", "varde": 87.0}, {"enhet": "Linköping", "period": "2022", "matt": "U21468", "varde": 87.0}, {"enhet": "Linköping", "period": "2023", "matt": "U21468", "varde": 86.0}, {"enhet": "Linköping", "period": "2024", "matt": "U21468", "varde": 80.7}, {"enhet": "Linköping", "period": "2025", "matt": "U21468", "varde": 83.29}, {"enhet": "Jönköping", "period": "2018", "matt": "U21468", "varde": 91.0}, {"enhet": "Jönköping", "period": "2019", "matt": "U21468", "varde": 93.0}, {"enhet": "Jönköping", "period": "2020", "matt": "U21468", "varde": 93.0}, {"enhet": "Jönköping", "period": "2022", "matt": "U21468", "varde": 90.0}, {"enhet": "Jönköping", "period": "2023", "matt": "U21468", "varde": 89.0}, {"enhet": "Jönköping", "period": "2024", "matt": "U21468", "varde": 88.88}, {"enhet": "Jönköping", "period": "2025", "matt": "U21468", "varde": 88.86}, {"enhet": "Örebro", "period": "2018", "matt": "U21468", "varde": 89.0}, {"enhet": "Örebro", "period": "2019", "matt": "U21468", "varde": 90.0}, {"enhet": "Örebro", "period": "2020", "matt": "U21468", "varde": 91.0}, {"enhet": "Örebro", "period": "2022", "matt": "U21468", "varde": 88.0}, {"enhet": "Örebro", "period": "2023", "matt": "U21468", "varde": 87.0}, {"enhet": "Örebro", "period": "2024", "matt": "U21468", "varde": 83.43}, {"enhet": "Örebro", "period": "2025", "matt": "U21468", "varde": 82.52}, {"enhet": "Västerås", "period": "2018", "matt": "U21468", "varde": 88.0}, {"enhet": "Västerås", "period": "2019", "matt": "U21468", "varde": 89.0}, {"enhet": "Västerås", "period": "2020", "matt": "U21468", "varde": 88.0}, {"enhet": "Västerås", "period": "2022", "matt": "U21468", "varde": 85.0}, {"enhet": "Västerås", "period": "2023", "matt": "U21468", "varde": 81.0}, {"enhet": "Västerås", "period": "2024", "matt": "U21468", "varde": 81.67}, {"enhet": "Västerås", "period": "2025", "matt": "U21468", "varde": 83.96}, {"enhet": "Umeå", "period": "2018", "matt": "U21468", "varde": 94.0}, {"enhet": "Umeå", "period": "2019", "matt": "U21468", "varde": 92.0}, {"enhet": "Umeå", "period": "2020", "matt": "U21468", "varde": 93.0}, {"enhet": "Umeå", "period": "2022", "matt": "U21468", "varde": 89.0}, {"enhet": "Umeå", "period": "2023", "matt": "U21468", "varde": 90.0}, {"enhet": "Umeå", "period": "2024", "matt": "U21468", "varde": 86.54}, {"enhet": "Umeå", "period": "2025", "matt": "U21468", "varde": 84.77}, {"enhet": "Uppsala", "period": "2018", "matt": "U23401", "varde": 49.0}, {"enhet": "Uppsala", "period": "2019", "matt": "U23401", "varde": 33.0}, {"enhet": "Uppsala", "period": "2020", "matt": "U23401", "varde": 35.0}, {"enhet": "Uppsala", "period": "2021", "matt": "U23401", "varde": 21.0}, {"enhet": "Uppsala", "period": "2022", "matt": "U23401", "varde": 34.0}, {"enhet": "Uppsala", "period": "2023", "matt": "U23401", "varde": 57.4}, {"enhet": "Uppsala", "period": "2024", "matt": "U23401", "varde": 28.5}, {"enhet": "Uppsala", "period": "2025", "matt": "U23401", "varde": 40.55}, {"enhet": "Linköping", "period": "2018", "matt": "U23401", "varde": 43.0}, {"enhet": "Linköping", "period": "2019", "matt": "U23401", "varde": 72.0}, {"enhet": "Linköping", "period": "2020", "matt": "U23401", "varde": 58.0}, {"enhet": "Linköping", "period": "2021", "matt": "U23401", "varde": 53.0}, {"enhet": "Linköping", "period": "2022", "matt": "U23401", "varde": 53.0}, {"enhet": "Linköping", "period": "2023", "matt": "U23401", "varde": 69.0}, {"enhet": "Linköping", "period": "2024", "matt": "U23401", "varde": 63.0}, {"enhet": "Linköping", "period": "2025", "matt": "U23401", "varde": 82.8}, {"enhet": "Jönköping", "period": "2018", "matt": "U23401", "varde": 20.0}, {"enhet": "Jönköping", "period": "2019", "matt": "U23401", "varde": 39.0}, {"enhet": "Jönköping", "period": "2020", "matt": "U23401", "varde": 42.0}, {"enhet": "Jönköping", "period": "2023", "matt": "U23401", "varde": 86.0}, {"enhet": "Jönköping", "period": "2025", "matt": "U23401", "varde": 75.19}, {"enhet": "Örebro", "period": "2018", "matt": "U23401", "varde": 66.0}, {"enhet": "Örebro", "period": "2019", "matt": "U23401", "varde": 40.0}, {"enhet": "Örebro", "period": "2020", "matt": "U23401", "varde": 83.0}, {"enhet": "Örebro", "period": "2021", "matt": "U23401", "varde": 33.0}, {"enhet": "Örebro", "period": "2022", "matt": "U23401", "varde": 94.0}, {"enhet": "Örebro", "period": "2023", "matt": "U23401", "varde": 32.0}, {"enhet": "Örebro", "period": "2024", "matt": "U23401", "varde": 31.0}, {"enhet": "Örebro", "period": "2025", "matt": "U23401", "varde": 67.29}, {"enhet": "Västerås", "period": "2018", "matt": "U23401", "varde": 70.0}, {"enhet": "Västerås", "period": "2019", "matt": "U23401", "varde": 69.0}, {"enhet": "Västerås", "period": "2020", "matt": "U23401", "varde": 66.0}, {"enhet": "Västerås", "period": "2021", "matt": "U23401", "varde": 46.0}, {"enhet": "Västerås", "period": "2022", "matt": "U23401", "varde": 54.0}, {"enhet": "Västerås", "period": "2023", "matt": "U23401", "varde": 49.0}, {"enhet": "Västerås", "period": "2024", "matt": "U23401", "varde": 65.0}, {"enhet": "Västerås", "period": "2025", "matt": "U23401", "varde": 67.47}, {"enhet": "Umeå", "period": "2018", "matt": "U23401", "varde": 51.0}, {"enhet": "Umeå", "period": "2019", "matt": "U23401", "varde": 41.0}, {"enhet": "Umeå", "period": "2020", "matt": "U23401", "varde": 69.0}, {"enhet": "Umeå", "period": "2021", "matt": "U23401", "varde": 38.0}, {"enhet": "Umeå", "period": "2022", "matt": "U23401", "varde": 22.0}, {"enhet": "Umeå", "period": "2024", "matt": "U23401", "varde": 49.0}, {"enhet": "Umeå", "period": "2025", "matt": "U23401", "varde": 77.17}, {"enhet": "Riket", "period": "2018", "matt": "U23471", "varde": 81.0}, {"enhet": "Riket", "period": "2019", "matt": "U23471", "varde": 81.0}, {"enhet": "Riket", "period": "2020", "matt": "U23471", "varde": 81.0}, {"enhet": "Riket", "period": "2022", "matt": "U23471", "varde": 77.0}, {"enhet": "Riket", "period": "2023", "matt": "U23471", "varde": 78.0}, {"enhet": "Riket", "period": "2024", "matt": "U23471", "varde": 78.86}, {"enhet": "Riket", "period": "2025", "matt": "U23471", "varde": 78.86}, {"enhet": "Uppsala", "period": "2018", "matt": "U23471", "varde": 78.0}, {"enhet": "Uppsala", "period": "2019", "matt": "U23471", "varde": 74.0}, {"enhet": "Uppsala", "period": "2020", "matt": "U23471", "varde": 76.0}, {"enhet": "Uppsala", "period": "2022", "matt": "U23471", "varde": 72.0}, {"enhet": "Uppsala", "period": "2023", "matt": "U23471", "varde": 74.0}, {"enhet": "Uppsala", "period": "2024", "matt": "U23471", "varde": 72.53}, {"enhet": "Uppsala", "period": "2025", "matt": "U23471", "varde": 76.05}, {"enhet": "Linköping", "period": "2018", "matt": "U23471", "varde": 81.0}, {"enhet": "Linköping", "period": "2019", "matt": "U23471", "varde": 81.0}, {"enhet": "Linköping", "period": "2020", "matt": "U23471", "varde": 78.0}, {"enhet": "Linköping", "period": "2022", "matt": "U23471", "varde": 80.0}, {"enhet": "Linköping", "period": "2023", "matt": "U23471", "varde": 80.0}, {"enhet": "Linköping", "period": "2024", "matt": "U23471", "varde": 75.77}, {"enhet": "Linköping", "period": "2025", "matt": "U23471", "varde": 78.86}, {"enhet": "Jönköping", "period": "2018", "matt": "U23471", "varde": 85.0}, {"enhet": "Jönköping", "period": "2019", "matt": "U23471", "varde": 82.0}, {"enhet": "Jönköping", "period": "2020", "matt": "U23471", "varde": 83.0}, {"enhet": "Jönköping", "period": "2022", "matt": "U23471", "varde": 76.0}, {"enhet": "Jönköping", "period": "2023", "matt": "U23471", "varde": 77.0}, {"enhet": "Jönköping", "period": "2024", "matt": "U23471", "varde": 80.61}, {"enhet": "Jönköping", "period": "2025", "matt": "U23471", "varde": 81.09}, {"enhet": "Örebro", "period": "2018", "matt": "U23471", "varde": 83.0}, {"enhet": "Örebro", "period": "2019", "matt": "U23471", "varde": 81.0}, {"enhet": "Örebro", "period": "2020", "matt": "U23471", "varde": 84.0}, {"enhet": "Örebro", "period": "2022", "matt": "U23471", "varde": 77.0}, {"enhet": "Örebro", "period": "2023", "matt": "U23471", "varde": 80.0}, {"enhet": "Örebro", "period": "2024", "matt": "U23471", "varde": 78.35}, {"enhet": "Örebro", "period": "2025", "matt": "U23471", "varde": 79.47}, {"enhet": "Västerås", "period": "2018", "matt": "U23471", "varde": 77.0}, {"enhet": "Västerås", "period": "2019", "matt": "U23471", "varde": 79.0}, {"enhet": "Västerås", "period": "2020", "matt": "U23471", "varde": 77.0}, {"enhet": "Västerås", "period": "2022", "matt": "U23471", "varde": 78.0}, {"enhet": "Västerås", "period": "2023", "matt": "U23471", "varde": 76.0}, {"enhet": "Västerås", "period": "2024", "matt": "U23471", "varde": 79.96}, {"enhet": "Västerås", "period": "2025", "matt": "U23471", "varde": 79.96}, {"enhet": "Umeå", "period": "2018", "matt": "U23471", "varde": 82.0}, {"enhet": "Umeå", "period": "2019", "matt": "U23471", "varde": 81.0}, {"enhet": "Umeå", "period": "2020", "matt": "U23471", "varde": 82.0}, {"enhet": "Umeå", "period": "2022", "matt": "U23471", "varde": 69.0}, {"enhet": "Umeå", "period": "2023", "matt": "U23471", "varde": 69.0}, {"enhet": "Umeå", "period": "2024", "matt": "U23471", "varde": 72.07}, {"enhet": "Umeå", "period": "2025", "matt": "U23471", "varde": 72.99}], "enheter": ["Jönköping", "Linköping", "Umeå", "Uppsala", "Västerås", "Örebro", "Riket"], "perioder": ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025"], "marginal": 0.05, "noter": ["Saknade värden visas som '..' och räknas aldrig som noll.", "Målnivåerna är fiktiva exempel för demonstrationen – de är inte beslutade av någon kommun.", "Brukarundersökningen genomfördes inte 2021."], "status": {"bra": "#00704F", "nara": "#8A5300", "samre": "#B3261E", "neutral": "#5B6B7A"}, "filnamn": "dashboarddata"}</script>
+<script>
+(function () {
+"use strict";
+var C = JSON.parse(document.getElementById("cfg").textContent);
+var NF = {}; function nf(d) { return NF[d] || (NF[d] = new Intl.NumberFormat("sv-SE", { minimumFractionDigits: d, maximumFractionDigits: d })); }
+function fmt(v, d) { return v === null || v === undefined || isNaN(v) ? ".." : nf(d || 0).format(v).replace("-", "−"); }
+function unitStr(u) { return !u ? "" : (u === "%" ? " %" : " " + u); }
+function deltaUnit(u) { return u === "%" ? " p.e." : unitStr(u); }
+function cmpOK(k) { return C.jamforelse && S.unit !== C.jamforelse && k.jamforbar !== false; }
+function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+var IDX = {};
+C.data.forEach(function (r) { IDX[r.enhet + "\u0001" + r.period + "\u0001" + r.matt] = r.varde; });
+function get(k, u, p) { var v = IDX[u + "\u0001" + p + "\u0001" + k]; return v === undefined ? null : v; }
+var KP = {}; C.matt.forEach(function (k) { KP[k.id] = k; });
+var S = { unit: C.standardenhet, period: null, kpi: C.matt[0].id };
+var periodsWithData = C.perioder.filter(function (p) { return C.data.some(function (r) { return r.period === p && r.varde !== null; }); });
+S.period = periodsWithData[periodsWithData.length - 1];
+var monthly = /^\d{4}-\d{2}$/.test(C.perioder[0] || "");
+var MON = ["jan", "feb", "mar", "apr", "maj", "jun", "jul", "aug", "sep", "okt", "nov", "dec"];
+function plabel(p) { return monthly ? MON[+p.slice(5) - 1] + " " + p.slice(0, 4) : p; }
+function prev(p) { var i = C.perioder.indexOf(p); return i > 0 ? C.perioder[i - 1] : null; }
+function yearAgo(p) { if (!monthly) return null; var q = (+p.slice(0, 4) - 1) + p.slice(4); return C.perioder.indexOf(q) >= 0 ? q : null; }
+function status(k, v) {
+  if (v === null) return { key: "neutral", ic: "?", txt: "Uppgift saknas" };
+  if (k.mal === undefined || k.mal === null || k.riktning === "ingen" || !k.riktning) return { key: "neutral", ic: "–", txt: k.mal === undefined || k.mal === null ? "Inget mål" : "Ingen riktning" };
+  var m = +k.mal, marg = Math.max(Math.abs(m) * C.marginal, k.enhet === "tkr" || k.enhet === "kr" ? 0 : 0.0001);
+  var good = k.riktning === "hogre_battre" ? v >= m : v <= m;
+  var near = k.riktning === "hogre_battre" ? v >= m - marg : v <= m + marg;
+  if (good) return { key: "bra", ic: "✓", txt: "Når målet" };
+  if (near) return { key: "nara", ic: "!", txt: "Nära målet" };
+  return { key: "samre", ic: "✕", txt: "Når inte målet" };
+}
+function change(k, a, b) {
+  if (a === null || b === null) return { txt: "..", word: "" };
+  var f = Math.pow(10, k.decimaler || 0), d = Math.round(a * f) / f - Math.round(b * f) / f, word = "oförändrat";  // som läsaren ser talen
+  if (Math.abs(d) > 1e-9) {
+    if (k.riktning === "hogre_battre") word = d > 0 ? "bättre" : "sämre";
+    else if (k.riktning === "lagre_battre") word = d < 0 ? "bättre" : "sämre";
+    else word = d > 0 ? "högre" : "lägre";
+  }
+  var dd = k.decimaler || 0;
+  return { txt: (d > 0 ? "+" : d < 0 ? "−" : "±") + fmt(Math.abs(d), dd) + deltaUnit(k.enhet), word: word, arrow: Math.abs(d) < 1e-9 ? "→" : (d > 0 ? "↑" : "↓") };
+}
+// ---------------------------------------------------------------- filter
+var fe = document.getElementById("f-enhet"), fp = document.getElementById("f-period");
+C.enheter.forEach(function (u) { var o = document.createElement("option"); o.value = u; o.textContent = u + (u === C.jamforelse ? " (jämförelse)" : ""); fe.appendChild(o); });
+C.perioder.slice().reverse().forEach(function (p) { var o = document.createElement("option"); o.value = p; o.textContent = plabel(p); fp.appendChild(o); });
+fe.value = S.unit; fp.value = S.period;
+fe.addEventListener("change", function () { S.unit = fe.value; render(); });
+fp.addEventListener("change", function () { S.period = fp.value; render(); });
+document.getElementById("b-print").addEventListener("click", function () { window.print(); });
+document.getElementById("b-csv").addEventListener("click", function () {
+  var lines = ["enhet;period;matt_id;matt;enhet_matt;varde"];
+  C.data.forEach(function (r) { var k = KP[r.matt]; lines.push([r.enhet, r.period, r.matt, k ? k.namn : "", k ? (k.enhet || "") : "", r.varde === null ? "" : String(r.varde).replace(".", ",")].map(function (v) { v = String(v); return /[;"\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }).join(";")); });
+  var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["\ufeff" + lines.join("\r\n")], { type: "text/csv;charset=utf-8" }));
+  a.download = C.filnamn + ".csv"; document.body.appendChild(a); a.click(); a.remove();
+});
+// ---------------------------------------------------------------- SVG-hjälp
+var NS = "http://www.w3.org/2000/svg";
+function el(n, a, parent) { var e = document.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); if (parent) parent.appendChild(e); return e; }
+function txt(parent, x, y, s, a) { var t = el("text", Object.assign({ x: x, y: y, "font-size": 12, fill: "var(--muted)" }, a || {}), parent); t.textContent = s; return t; }
+function ticks(lo, hi, n) {
+  if (hi === lo) { hi = lo + 1; }
+  var raw = (hi - lo) / n, mag = Math.pow(10, Math.floor(Math.log10(raw))), step = [1, 2, 2.5, 5, 10].map(function (m) { return m * mag; }).find(function (s) { return s >= raw; });
+  var out = [], v = Math.floor(lo / step) * step; while (v <= hi + step * 1e-6) { out.push(+v.toFixed(10)); v += step; }
+  if (out[out.length - 1] < hi) out.push(out[out.length - 1] + step); return out;
+}
+var tip = document.getElementById("tip");
+function navigable(svg, label) {
+  svg.setAttribute("tabindex", "0"); svg.setAttribute("role", "img"); svg.setAttribute("aria-label", label);
+  var i = -1;
+  svg.addEventListener("pointerover", function (e) { var p = e.target.closest("[data-tip]"); if (p) showTip(p); });
+  svg.addEventListener("pointerout", function () { tip.hidden = true; });
+  svg.addEventListener("blur", function () { tip.hidden = true; });
+  svg.addEventListener("keydown", function (e) {
+    var pts = svg.querySelectorAll("[data-tip]"); if (!pts.length) return;
+    if (e.key === "Escape") { tip.hidden = true; return; }
+    if (["ArrowRight", "ArrowLeft", "ArrowUp", "ArrowDown", "Home", "End"].indexOf(e.key) < 0) return;
+    e.preventDefault(); if (pts[i]) pts[i].classList.remove("is-focus");
+    i = e.key === "Home" ? 0 : e.key === "End" ? pts.length - 1 : (i + ((e.key === "ArrowRight" || e.key === "ArrowDown") ? 1 : -1) + pts.length) % pts.length;
+    pts[i].classList.add("is-focus"); showTip(pts[i]); document.getElementById("summary").setAttribute("data-last", pts[i].getAttribute("data-tip"));
+    live(pts[i].getAttribute("data-tip"));
+  });
+}
+var liveEl = document.createElement("p"); liveEl.className = "sr"; liveEl.setAttribute("aria-live", "polite"); document.body.appendChild(liveEl);
+function live(s) { liveEl.textContent = s; }
+function showTip(p) { var r = p.getBoundingClientRect(); tip.textContent = p.getAttribute("data-tip"); tip.hidden = false; tip.style.left = (r.left + r.width / 2) + "px"; tip.style.top = r.top + "px"; }
+function spark(k, u) {
+  var W = 220, H = 40, svg = el("svg", { viewBox: "0 0 " + W + " " + H, class: "spark", "aria-hidden": "true", focusable: "false" });
+  var P = C.perioder.slice(-12), vals = P.map(function (p) { return get(k.id, u, p); }), cv = C.jamforelse && u !== C.jamforelse && k.jamforbar !== false ? P.map(function (p) { return get(k.id, C.jamforelse, p); }) : [];
+  var all = vals.concat(cv).filter(function (v) { return v !== null; }); if (all.length < 2) return svg;
+  var lo = Math.min.apply(null, all), hi = Math.max.apply(null, all); if (k.mal !== undefined && k.mal !== null) { lo = Math.min(lo, k.mal); hi = Math.max(hi, k.mal); }
+  var pad = (hi - lo) * 0.12 || 1; lo -= pad; hi += pad;
+  function X(i) { return 4 + i * (W - 10) / Math.max(P.length - 1, 1); } function Y(v) { return H - 4 - (v - lo) / (hi - lo) * (H - 8); }
+  if (k.mal !== undefined && k.mal !== null) el("line", { x1: 0, x2: W, y1: Y(k.mal), y2: Y(k.mal), stroke: "var(--context)", "stroke-dasharray": "2 3", "stroke-width": 1 }, svg);
+  function path(vs, a) { var d = "", pen = false; vs.forEach(function (v, i) { if (v === null) { pen = false; return; } d += (pen ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1); pen = true; }); if (d) el("path", Object.assign({ d: d, fill: "none" }, a), svg); }
+  path(cv, { stroke: "var(--context)", "stroke-width": 1.5, "stroke-dasharray": "3 2" });
+  path(vals, { stroke: "var(--accent)", "stroke-width": 2.2, "stroke-linejoin": "round" });
+  var li = vals.map(function (v, i) { return v === null ? -1 : i; }).filter(function (i) { return i >= 0; }).pop();
+  if (li !== undefined) el("circle", { cx: X(li), cy: Y(vals[li]), r: 3.2, fill: "var(--accent)" }, svg);
+  return svg;
+}
+// ---------------------------------------------------------------- rutor
+function tiles() {
+  var box = document.getElementById("tiles"); box.innerHTML = "";
+  var counts = { bra: 0, nara: 0, samre: 0, mal: 0 };
+  C.matt.forEach(function (k) {
+    var v = get(k.id, S.unit, S.period), st = status(k, v);
+    if (k.mal !== undefined && k.mal !== null && v !== null && k.riktning !== "ingen") { counts.mal++; counts[st.key]++; }
+    var p = prev(S.period), ch = change(k, v, p ? get(k.id, S.unit, p) : null);
+    var ya = yearAgo(S.period), chy = ya ? change(k, v, get(k.id, S.unit, ya)) : null;
+    var cvv = cmpOK(k) ? get(k.id, C.jamforelse, S.period) : null, chc = change(k, v, cvv);
+    var art = document.createElement("article"); art.className = "tile"; art.style.setProperty("--st", C.status[st.key]);
+    art.setAttribute("aria-current", S.kpi === k.id ? "true" : "false");
+    var h = '<h3>' + esc(k.namn) + '</h3>' +
+      (v === null ? '<div class="val na">..<small>uppgift saknas</small></div>' : '<div class="val">' + fmt(v, k.decimaler) + '<small>' + esc(k.enhet || "") + '</small></div>') +
+      '<span class="badge"><span class="ic" aria-hidden="true">' + st.ic + '</span>' + st.txt + (k.mal !== undefined && k.mal !== null ? ' (mål ' + fmt(k.mal, k.decimaler) + unitStr(k.enhet) + ')' : '') + '</span><ul class="cmp">';
+    if (p) h += '<li><span>Mot ' + esc(plabel(p)) + '</span><b>' + (ch.arrow || "") + ' ' + ch.txt + (ch.word ? ' · ' + ch.word : '') + '</b></li>';
+    if (chy) h += '<li><span>Mot ' + esc(plabel(ya)) + '</span><b>' + (chy.arrow || "") + ' ' + chy.txt + (chy.word ? ' · ' + chy.word : '') + '</b></li>';
+    if (cmpOK(k)) h += '<li><span>' + esc(C.jamforelse) + ' ' + fmt(cvv, k.decimaler) + unitStr(k.enhet) + '</span><b>' + (cvv === null || v === null ? 'uppgift saknas' : chc.txt + ' · ' + chc.word) + '</b></li>';
+    h += '</ul>';
+    art.innerHTML = h;
+    art.appendChild(spark(k, S.unit));
+    var b = document.createElement("button"); b.type = "button"; b.className = "more"; b.textContent = "Visa i diagrammen"; b.setAttribute("aria-pressed", S.kpi === k.id ? "true" : "false");
+    b.addEventListener("click", function () { S.kpi = k.id; render(); document.getElementById("h-detail").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); });
+    art.appendChild(b); box.appendChild(art);
+  });
+  var s = '<strong>' + esc(S.unit) + ', ' + esc(plabel(S.period)) + ':</strong> ';
+  s += counts.mal ? counts.bra + ' av ' + counts.mal + ' mått med mål når målet' + (counts.nara ? ', ' + counts.nara + ' är nära' : '') + (counts.samre ? ', ' + counts.samre + ' når inte målet' : '') + '.' : 'inga mål angivna för perioden.';
+  var miss = C.matt.filter(function (k) { return get(k.id, S.unit, S.period) === null; }).length;
+  if (miss) s += ' ' + miss + ' mått saknar uppgift för perioden.';
+  document.getElementById("summary").innerHTML = s;
+}
+// ---------------------------------------------------------------- linjediagram
+function lineChart() {
+  var k = KP[S.kpi], box = document.getElementById("c-line"); box.innerHTML = "";
+  var W = Math.max(box.clientWidth || 640, 420), H = 300, m = { l: 56, r: 130, t: 14, b: 30 };
+  var svg = el("svg", { viewBox: "0 0 " + W + " " + H }, box);
+  var P = C.perioder, units = C.enheter;
+  var all = []; units.forEach(function (u) { P.forEach(function (p) { var v = get(k.id, u, p); if (v !== null) all.push(v); }); });
+  if (k.mal !== undefined && k.mal !== null) all.push(+k.mal);
+  if (!all.length) { txt(svg, 20, 40, "Uppgift saknas"); return; }
+  var lo = Math.min.apply(null, all), hi = Math.max.apply(null, all);
+  if (lo >= 0 && lo < hi * 0.35) lo = 0;
+  var T = ticks(lo, hi, 4); lo = T[0]; hi = T[T.length - 1];
+  function X(i) { return m.l + i * (W - m.l - m.r) / Math.max(P.length - 1, 1); } function Y(v) { return H - m.b - (v - lo) / (hi - lo) * (H - m.t - m.b); }
+  T.forEach(function (v) { el("line", { x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: "var(--grid)" }, svg); txt(svg, m.l - 8, Y(v) + 4, fmt(v, Math.abs(T[1] - T[0]) < 1 ? 1 : 0), { "text-anchor": "end" }); });
+  var every = Math.ceil(P.length / Math.max(2, Math.floor((W - m.l - m.r) / 70)));
+  P.forEach(function (p, i) { if (i % every === 0 || (i === P.length - 1 && (P.length - 1) % every >= every / 2)) txt(svg, X(i), H - 8, plabel(p), { "text-anchor": "middle" }); });
+  if (k.mal !== undefined && k.mal !== null) { el("line", { x1: m.l, x2: W - m.r, y1: Y(k.mal), y2: Y(k.mal), stroke: "var(--text)", "stroke-dasharray": "5 4", "stroke-width": 1.2 }, svg); }
+  var pi = P.indexOf(S.period); el("line", { x1: X(pi), x2: X(pi), y1: m.t, y2: H - m.b, stroke: "var(--context)", "stroke-width": 1 }, svg);
+  var order = units.filter(function (u) { return u !== S.unit && u !== C.jamforelse; }).concat(C.jamforelse && C.jamforelse !== S.unit ? [C.jamforelse] : []).concat([S.unit]);
+  var labels = [];
+  if (k.mal !== undefined && k.mal !== null) labels.push({ u: "Mål " + fmt(k.mal, k.decimaler), y: Y(k.mal), col: "var(--muted)", main: false });
+  order.forEach(function (u) {
+    var main = u === S.unit, cmp = u === C.jamforelse && k.jamforbar !== false;
+    if (u === C.jamforelse && !cmp && !main) return;
+    var col = main ? "var(--accent)" : cmp ? "var(--text)" : "var(--context)";
+    var d = "", pen = false;
+    P.forEach(function (p, i) { var v = get(k.id, u, p); if (v === null) { pen = false; return; } d += (pen ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1); pen = true; });
+    if (d) el("path", { d: d, fill: "none", stroke: col, "stroke-width": main ? 3 : cmp ? 2 : 1.2, "stroke-dasharray": cmp && !main ? "5 3" : "none", "stroke-linejoin": "round", opacity: main || cmp ? 1 : 0.7 }, svg);
+    if (main || (cmp && k.jamforbar !== false)) {
+      P.forEach(function (p, i) { var v = get(k.id, u, p); if (v === null) return; var c = el("circle", { cx: X(i), cy: Y(v), r: main ? 4 : 3, fill: col, class: "pt", "data-tip": u + ", " + plabel(p) + ": " + fmt(v, k.decimaler) + unitStr(k.enhet) }, svg); });
+      var li = -1; P.forEach(function (p, i) { if (get(k.id, u, p) !== null) li = i; });
+      if (li >= 0) labels.push({ u: u, y: Y(get(k.id, u, P[li])), col: col, main: main });
+    }
+  });
+  labels.sort(function (a, b) { return a.y - b.y; }); for (var i = 1; i < labels.length; i++) if (labels[i].y - labels[i - 1].y < 15) labels[i].y = labels[i - 1].y + 15;
+  var over = labels.length ? labels[labels.length - 1].y - (H - m.b) : 0; if (over > 0) labels.forEach(function (l) { l.y -= over; });
+  labels.forEach(function (l) { txt(svg, W - m.r + 6, l.y + 4, l.u, { fill: l.col, "font-weight": l.main ? 700 : 400, "font-size": 12.5 }); });
+  var first = null, last = null; P.forEach(function (p) { var v = get(k.id, S.unit, p); if (v !== null) { if (first === null) first = [p, v]; last = [p, v]; } });
+  var lbl = "Linjediagram: " + k.namn + " för " + S.unit + (first ? ", från " + fmt(first[1], k.decimaler) + " (" + plabel(first[0]) + ") till " + fmt(last[1], k.decimaler) + unitStr(k.enhet) + " (" + plabel(last[0]) + ")" : ", uppgift saknas") + ". Grå linjer visar övriga enheter" + (C.jamforelse ? ", streckad linje " + C.jamforelse : "") + ".";
+  navigable(svg, lbl);
+  document.getElementById("c-line-cap").innerHTML = "Utveckling över tid<span>" + esc(k.namn) + unitStr(k.enhet) + " · " + esc(S.unit) + " markerad" + (C.jamforelse ? ", " + esc(C.jamforelse) + " streckad" : "") + ", övriga enheter grå</span>";
+}
+// ---------------------------------------------------------------- stapeldiagram
+function barChart() {
+  var k = KP[S.kpi], box = document.getElementById("c-bar"); box.innerHTML = "";
+  var rows = C.enheter.filter(function (u) { return u !== C.jamforelse || k.jamforbar !== false; }).map(function (u) { return { u: u, v: get(k.id, u, S.period) }; });
+  var have = rows.filter(function (r) { return r.v !== null; }), miss = rows.filter(function (r) { return r.v === null; });
+  have.sort(function (a, b) { return k.riktning === "lagre_battre" ? a.v - b.v : b.v - a.v; });
+  var W = Math.max(box.clientWidth || 480, 360), rh = 30, m = { l: 150, r: 70, t: 8, b: 26 }, H = m.t + m.b + rh * have.length + (miss.length ? 26 : 0);
+  var svg = el("svg", { viewBox: "0 0 " + W + " " + H }, box);
+  if (!have.length) { txt(svg, 10, 30, "Uppgift saknas för perioden"); return; }
+  var vals = have.map(function (r) { return r.v; }); if (k.mal !== undefined && k.mal !== null) vals.push(+k.mal);
+  var lo = Math.min(0, Math.min.apply(null, vals)), hi = Math.max(0, Math.max.apply(null, vals)), T = ticks(lo, hi, 4); lo = T[0]; hi = T[T.length - 1];
+  function X(v) { return m.l + (v - lo) / (hi - lo) * (W - m.l - m.r); }
+  var mix0 = "var(--context)";
+  T.forEach(function (v) { el("line", { x1: X(v), x2: X(v), y1: m.t, y2: H - m.b - (miss.length ? 26 : 0), stroke: v === 0 ? "var(--muted)" : "var(--grid)" }, svg); txt(svg, X(v), H - 8 - (miss.length ? 26 : 0), fmt(v, Math.abs(T[1] - T[0]) < 1 ? 1 : 0), { "text-anchor": "middle" }); });
+  if (k.mal !== undefined && k.mal !== null) { var mx = X(k.mal); el("line", { x1: mx, x2: mx, y1: m.t - 4, y2: m.t + rh * have.length, stroke: "var(--text)", "stroke-width": 1.6, "stroke-dasharray": "4 3" }, svg); }
+  have.forEach(function (r, i) {
+    var y = m.t + i * rh, main = r.u === S.unit, cmp = r.u === C.jamforelse;
+    var col = main ? "var(--accent)" : cmp ? "var(--text)" : mix0;
+    txt(svg, m.l - 10, y + rh / 2 + 4, r.u, { "text-anchor": "end", fill: "var(--text)", "font-weight": main ? 700 : 400, "font-size": 13 });
+    var x0 = X(Math.max(lo, Math.min(0, r.v))), x1 = X(Math.max(0, r.v));
+    if (r.v < 0) { x0 = X(r.v); x1 = X(0); }
+    el("rect", { x: x0, y: y + 5, width: Math.max(1, x1 - x0), height: rh - 10, fill: col, rx: 2, class: "pt", "data-tip": r.u + ", " + plabel(S.period) + ": " + fmt(r.v, k.decimaler) + unitStr(k.enhet) }, svg);
+    var inside = x1 - x0 > 46, onDark = main || cmp;
+    txt(svg, inside ? (r.v < 0 ? x0 + 6 : x1 - 6) : (r.v < 0 ? X(0) : x1) + 6, y + rh / 2 + 4, fmt(r.v, k.decimaler), { fill: inside && onDark ? (main ? "var(--on-accent)" : "var(--bg)") : "var(--text)", "font-weight": main ? 700 : 400, "font-size": 12.5, "text-anchor": inside && r.v >= 0 ? "end" : "start" });
+  });
+  if (miss.length) txt(svg, m.l, H - 6, "Uppgift saknas: " + miss.map(function (r) { return r.u; }).join(", "), { "font-style": "italic" });
+  navigable(svg, "Stapeldiagram: " + k.namn + ", " + plabel(S.period) + ". Högst " + have[0].u + " (" + fmt(have[0].v, k.decimaler) + "), lägst " + have[have.length - 1].u + " (" + fmt(have[have.length - 1].v, k.decimaler) + ")." + (miss.length ? " Uppgift saknas för " + miss.length + " enheter." : ""));
+  document.getElementById("c-bar-cap").innerHTML = "Jämförelse mellan enheter<span>" + esc(k.namn) + unitStr(k.enhet) + ", " + esc(plabel(S.period)) + (k.riktning === "ingen" ? ", sorterat efter värde" : ", bäst överst") + (k.mal !== undefined && k.mal !== null ? ", streckad linje = mål" : "") + "</span>";
+}
+// ---------------------------------------------------------------- tabell och om data
+function table() {
+  var P = C.perioder.slice(-8), tb = document.getElementById("table");
+  document.getElementById("t-unit").textContent = S.unit;
+  var h = '<caption class="sr">Alla nyckeltal för ' + esc(S.unit) + ' de senaste perioderna' + (C.jamforelse ? ', med ' + esc(C.jamforelse) + ' som jämförelse' : '') + '</caption><thead><tr><th scope="col">Nyckeltal</th>' + P.map(function (p) { return '<th scope="col">' + esc(plabel(p)) + '</th>'; }).join("") + '<th scope="col">Mål</th></tr></thead><tbody>';
+  C.matt.forEach(function (k) {
+    h += '<tr><th scope="row">' + esc(k.namn) + (k.enhet ? ' (' + esc(k.enhet) + ')' : '') + '</th>' + P.map(function (p) { return '<td>' + fmt(get(k.id, S.unit, p), k.decimaler) + '</td>'; }).join("") + '<td>' + (k.mal !== undefined && k.mal !== null ? fmt(k.mal, k.decimaler) : '–') + '</td></tr>';
+    if (cmpOK(k)) h += '<tr class="cmp-row"><th scope="row">' + esc(C.jamforelse) + '</th>' + P.map(function (p) { return '<td>' + fmt(get(k.id, C.jamforelse, p), k.decimaler) + '</td>'; }).join("") + '<td></td></tr>';
+  });
+  tb.innerHTML = h + '</tbody>';
+}
+function about() {
+  var h = "";
+  C.matt.forEach(function (k) {
+    var dir = { hogre_battre: "Högre värde är bättre.", lagre_battre: "Lägre värde är bättre.", ingen: "Varken högt eller lågt är i sig bättre – läs i sammanhang." }[k.riktning || "ingen"];
+    h += '<article><h3>' + esc(k.namn) + (k.id ? ' <span class="q">(' + esc(k.id) + ')</span>' : '') + '</h3><p>' + esc(k.beskrivning || "") + ' ' + dir + (k.mal !== undefined && k.mal !== null ? ' Mål: ' + fmt(k.mal, k.decimaler) + unitStr(k.enhet) + '.' : '') + '</p>' + (k.kvalitet ? '<p class="q">Kvalitet: ' + esc(k.kvalitet) + '</p>' : '') + '</article>';
+  });
+  h += '<article><h3>Allmänt</h3>' + C.noter.map(function (n) { return '<p>' + esc(n) + '</p>'; }).join("") + '<p>Förändringar för andelar anges i procentenheter (p.e.).</p><p>Status: ✓ når målet, ! nära målet (inom ' + nf(0).format(C.marginal * 100) + ' % av målvärdet), ✕ når inte målet, – inget mål, ? uppgift saknas. Färgen förstärker men bär aldrig ensam informationen.</p>' + (C.uppdatering ? '<p>Uppdatering: ' + esc(C.uppdatering) + '</p>' : '') + '<p>' + esc(C.kalla) + (C.hamtad ? ' Hämtad ' + esc(C.hamtad) + '.' : '') + '</p></article>';
+  document.getElementById("about").innerHTML = h;
+}
+function render() {
+  document.getElementById("d-kpi").textContent = KP[S.kpi].namn;
+  tiles(); lineChart(); barChart(); table();
+}
+about(); render();
+var rt; window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(function () { lineChart(); barChart(); }, 150); });
+window.addEventListener("beforeprint", function () { lineChart(); barChart(); });
+})();
+</script>
+</body>
+</html>

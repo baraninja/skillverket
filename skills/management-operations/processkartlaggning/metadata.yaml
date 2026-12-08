@@ -1,5 +1,5 @@
 id: processkartlaggning
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Processkartläggning
   en: Process mapping
@@ -40,11 +40,12 @@ platforms:
   m365-copilot: paketerad
 sources: [sipoc, bpmn-2-0-2, mermaid-flowchart, modig-ahlstrom-lean, radnor-holweg-waring-2012, radnor-osborne-2013-lean, forvaltningslagen-2017-900, kommunallagen-2017-725, osl-2009-400, afs-2023-1-sam, mbl-1976-580]
 upstream: []
-related: [rotorsaksanalys, forandringsledning, intressentanalys, automatiseringsanalys, verksamhetsarkitektur, workshopdesign, intervjumetodik, kvalitetsledning, nyttorealisering, verksamhetsuppfoljning, informationshantering]
+related: [rotorsaksanalys, forandringsledning, intressentanalys, automatiseringsanalys, verksamhetsarkitektur, workshopdesign, intervjumetodik, kvalitetsledning, nyttorealisering, verksamhetsuppfoljning, informationshantering, visuella-diagram, visuell-granskning]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-08, change: Hänvisningar till de visuella produktionsskillsen.}
   - {version: 0.1.0, date: 2026-12-08, change: Första version.}
