@@ -13,7 +13,7 @@
     "url": "https://api.kolada.se/v3/data/kpi/N21006,N21704,N21826/municipality/0380,1980,1880,0580,0581,0680,0000/year/2019,2020,2021,2022,2023,2024,2025",
     "retrieved": "2026-12-08",
     "terms": "Fri användning. Vid egen bearbetning anges 'Egen bearbetning av data från Kolada'. Inte ett samarbete med RKA.",
-    "citation": "Källa: Kolada (RKA). Tabeller och diagram: egen bearbetning."
+    "citation": "Egen bearbetning av data från Kolada (RKA): tabeller och diagram."
   },
   "data": {
     "csv": "hemtjanst-kolada.csv",

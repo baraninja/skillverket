@@ -34,7 +34,7 @@ Tabell: Kostnad hemtjänst äldreomsorg, tusen kronor per hemtjänsttagare
 | Västerås | 250 | 334 | 34 |
 | Örebro | 364 | 336 | -8 |
 | Riket | 291 | 385 | 33 |
-Källa: Kolada (RKA), N21006. Egen bearbetning: avrundat till tusen kronor.
+Egen bearbetning av data från Kolada (RKA), nyckeltal N21006: avrundat till tusen kronor.
 
 ```diagram
 {"chart": "bar", "caption": "Kostnad per hemtjänsttagare 2025, tusen kronor",
