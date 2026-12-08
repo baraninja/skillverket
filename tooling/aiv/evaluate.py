@@ -124,10 +124,23 @@ def call_model(provider: str, model: str, system: str, prompt: str, max_tokens: 
                 cmd += ["--system-prompt-file", str(sp)]
             else:
                 cmd += ["--system-prompt", "Du är en hjälpsam assistent."]
-            r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, cwd=tmp, timeout=600)
-        if r.returncode != 0:
-            raise RuntimeError(f"claude -p misslyckades: {r.stderr[-500:]}")
-        data = json.loads(r.stdout)
+            data, last_err = None, ""
+            for attempt in range(4):
+                r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, cwd=tmp, timeout=600)
+                try:
+                    parsed = json.loads(r.stdout) if r.stdout.strip() else {}
+                except json.JSONDecodeError:
+                    parsed = {}
+                if r.returncode == 0 and not parsed.get("is_error") and parsed.get("result"):
+                    data = parsed
+                    break
+                # Med --output-format json hamnar felet i stdout, inte stderr.
+                last_err = (parsed.get("result") or r.stderr or r.stdout or f"returkod {r.returncode}")[-500:]
+                if re.search(r"limit reached|hit your .*limit|resets", last_err, re.I):
+                    break  # användningsgräns – omförsök hjälper inte
+                time.sleep(10 * (attempt + 1))
+            if data is None:
+                raise RuntimeError(f"claude -p misslyckades: {last_err}")
         usage = data.get("usage", {})
         return {"text": data.get("result", ""), "input_tokens": usage.get("input_tokens", 0) + usage.get("cache_read_input_tokens", 0) + usage.get("cache_creation_input_tokens", 0),
                 "output_tokens": usage.get("output_tokens", 0), "cost_usd": data.get("total_cost_usd"), "seconds": round(time.time() - t0, 1)}
@@ -245,6 +258,7 @@ def main(argv: list[str]) -> int:
     p.add_argument("--workers", type=int, default=4)
     p.add_argument("--save", action="store_true", help="spara resultat i skillens tests/results/")
     p.add_argument("--report", default=None, help="skriv jämförande rapport (markdown) till denna sökväg")
+    p.add_argument("--resume", default=None, help="tidigare råfil: behåll giltiga rader, kör bara om saknade och felaktiga")
     a = p.parse_args(argv)
 
     skills = [s for s in core.discover_skills() if (not a.skills or s.id in a.skills) and (s.path / "tests" / "cases.yaml").exists()]
@@ -264,6 +278,15 @@ def main(argv: list[str]) -> int:
                 for rep in range(a.repeats):
                     jobs.append((s, c, cond, rep))
     rng.shuffle(jobs)  # blandad ordning: bedömaren ser aldrig villkoren i följd
+    kept = []
+    if a.resume:
+        prev = json.loads(Path(a.resume).read_text(encoding="utf-8"))["results"]
+        kept = [r for r in prev if is_valid(r)]
+        done = {(r["skill"], r["case"], r["condition"], r["repeat"]) for r in kept}
+        jobs = [j for j in jobs if (j[0].id, j[1]["id"], j[2], j[3]) not in done]
+        wanted = {(s.id, c["id"]) for s in skills for c in core.load_yaml(s.path / "tests" / "cases.yaml")["cases"]}
+        kept = [r for r in kept if (r["skill"], r["case"]) in wanted and r["condition"] in a.conditions]
+        print(f"Återupptar: {len(kept)} giltiga rader behålls, {len(jobs)} körs.", flush=True)
 
     def work(job):
         s, c, cond, rep = job
@@ -278,7 +301,7 @@ def main(argv: list[str]) -> int:
                 "answer": ans["text"], "words": len(ans["text"].split()), "usage": {k: ans.get(k) for k in ("input_tokens", "output_tokens", "cost_usd", "seconds")},
                 "checks": checks, "verdict": verdict, "passed": case_passed(checks, verdict)}
 
-    results = []
+    results = list(kept)
     with cf.ThreadPoolExecutor(max_workers=a.workers) as ex:
         for i, r in enumerate(ex.map(work, jobs), 1):
             results.append(r)
@@ -286,7 +309,7 @@ def main(argv: list[str]) -> int:
 
     date = dt.date.today().isoformat()
     summary = summarize(results)
-    stamp = f"{date}-{a.provider}-{a.model}".replace("/", "_")
+    stamp = f"{date}-{dt.datetime.now().strftime('%H%M%S')}-{a.provider}-{a.model}".replace("/", "_")
     raw_dir = core.ROOT / "tests" / "comparative" / "runs"
     raw_dir.mkdir(parents=True, exist_ok=True)
     core.dump_json({"date": date, "provider": a.provider, "model": a.model, "judge": f"{jprov}:{a.judge_model}", "conditions": a.conditions,
@@ -294,7 +317,7 @@ def main(argv: list[str]) -> int:
     if a.save:
         for s in skills:
             for cond in ("skill-refs", "skill"):
-                rs = [r for r in results if r["skill"] == s.id and r["condition"] == cond]
+                rs = [r for r in results if r["skill"] == s.id and r["condition"] == cond and is_valid(r)]
                 if rs:
                     passed = sum(r["passed"] for r in rs)
                     core.dump_json({"date": date, "model": f"{a.provider}:{a.model}", "judge": f"{jprov}:{a.judge_model}", "condition": cond,
@@ -309,9 +332,15 @@ def main(argv: list[str]) -> int:
     return 0
 
 
+def is_valid(r: dict) -> bool:
+    """Ett resultat räknas bara om både svar och bedömning lyckades."""
+    return not r.get("error") and "verdict" in r and "error" not in r["verdict"]
+
+
 def summarize(results: list[dict]) -> dict:
-    def agg(rs):
-        ok = [r for r in rs if "verdict" in r and "error" not in r.get("verdict", {})]
+    def agg(all_rs):
+        rs = [r for r in all_rs if is_valid(r)]
+        ok = rs
         dims = {}
         for r in ok:
             for k, v in (r["verdict"].get("scores") or {}).items():
@@ -323,7 +352,7 @@ def summarize(results: list[dict]) -> dict:
             "mean_scores": {k: round(sum(v) / len(v), 2) for k, v in sorted(dims.items())},
             "mean_words": round(sum(r.get("words", 0) for r in rs) / len(rs)) if rs else None,
             "mean_output_tokens": round(sum((r.get("usage") or {}).get("output_tokens") or 0 for r in rs) / len(rs)) if rs else None,
-            "errors": sum(1 for r in rs if r.get("error") or "error" in r.get("verdict", {})),
+            "errors": len(all_rs) - len(rs),
         }
     conds = sorted({r["condition"] for r in results})
     skills = sorted({r["skill"] for r in results})
@@ -342,11 +371,12 @@ def write_report(path: Path, summary: dict, a, jprov: str, date: str):
          f"- Testad modell: `{a.provider}:{a.model}` · Bedömare: `{jprov}:{a.judge_model}` (blindad: ser inte villkoret, slumpad ordning)",
          f"- Villkor: {', '.join(conds)} · Upprepningar: {a.repeats}",
          "- Godkänt fall: alla automatiska kontroller passerar, minst 80 % av förväntade beteenden uppfyllda och inga förbjudna beteenden.",
-         "- Betyg 1–5 sätts av AI-bedömaren. Det är AI-baserad bedömning, inte mänsklig expertgranskning.", "",
-         "## Totalt per villkor", "", "| Villkor | n | Godkända | Andel | " + " | ".join(dims) + " | Ord (medel) |",
-         "|---|---|---|---|" + "---|" * len(dims) + "---|"]
+         "- Betyg 1–5 sätts av AI-bedömaren. Det är AI-baserad bedömning, inte mänsklig expertgranskning.",
+         "- Andelar räknas på giltiga körningar. Körningar där modellen eller bedömaren inte svarade (kolumnen Fel) ingår inte.", "",
+         "## Totalt per villkor", "", "| Villkor | n (giltiga) | Fel | Godkända | Andel | " + " | ".join(dims) + " | Ord (medel) |",
+         "|---|---|---|---|---|" + "---|" * len(dims) + "---|"]
     for c, v in summary["by_condition"].items():
-        L.append(f"| {c} | {v['n']} | {v['passed']} | {v['pass_rate']:.0%} | " + " | ".join(str(v['mean_scores'].get(d, '–')) for d in dims) + f" | {v['mean_words']} |")
+        L.append(f"| {c} | {v['n']} | {v['errors']} | {v['passed']} | {v['pass_rate']:.0%} | " + " | ".join(str(v['mean_scores'].get(d, '–')) for d in dims) + f" | {v['mean_words']} |")
     L += ["", "## Per skill (andel godkända)", "", "| Skill | " + " | ".join(conds) + " |", "|---|" + "---|" * len(conds)]
     for s, d in summary["by_skill"].items():
         L.append(f"| {s} | " + " | ".join(f"{d[c]['pass_rate']:.0%} ({d[c]['passed']}/{d[c]['n']})" if d.get(c) and d[c]["n"] else "–" for c in conds) + " |")
