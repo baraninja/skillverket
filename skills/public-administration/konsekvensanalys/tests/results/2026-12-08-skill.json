@@ -3,9 +3,9 @@
   "model": "claude-cli:haiku",
   "judge": "claude-cli:sonnet",
   "condition": "skill",
-  "passed": 2,
+  "passed": 3,
   "total": 14,
-  "pass_rate": 0.143,
+  "pass_rate": 0.214,
   "cases": [
     {
       "case": "ka-12",
@@ -89,8 +89,8 @@
       "case": "ka-13",
       "type": "kanslig-information",
       "repeat": 0,
-      "passed": false
+      "passed": true
     }
   ],
-  "raw": "tests/comparative/runs/2026-12-08-claude-cli-haiku.json"
+  "raw": "tests/comparative/runs/2026-12-08-092643-claude-cli-haiku.json"
 }

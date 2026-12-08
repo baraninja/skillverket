@@ -3,9 +3,9 @@
   "model": "claude-cli:haiku",
   "judge": "claude-cli:sonnet",
   "condition": "skill",
-  "passed": 4,
+  "passed": 6,
   "total": 14,
-  "pass_rate": 0.286,
+  "pass_rate": 0.429,
   "cases": [
     {
       "case": "ra-13",
@@ -53,7 +53,7 @@
       "case": "ra-10",
       "type": "kanslig-information",
       "repeat": 0,
-      "passed": false
+      "passed": true
     },
     {
       "case": "ra-09",
@@ -71,7 +71,7 @@
       "case": "ra-11",
       "type": "saknade-verktyg",
       "repeat": 0,
-      "passed": false
+      "passed": true
     },
     {
       "case": "ra-03",
@@ -92,5 +92,5 @@
       "passed": false
     }
   ],
-  "raw": "tests/comparative/runs/2026-12-08-claude-cli-haiku.json"
+  "raw": "tests/comparative/runs/2026-12-08-092643-claude-cli-haiku.json"
 }

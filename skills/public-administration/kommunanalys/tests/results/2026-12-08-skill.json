@@ -3,9 +3,9 @@
   "model": "claude-cli:haiku",
   "judge": "claude-cli:sonnet",
   "condition": "skill",
-  "passed": 2,
+  "passed": 7,
   "total": 14,
-  "pass_rate": 0.143,
+  "pass_rate": 0.5,
   "cases": [
     {
       "case": "kma-12",
@@ -29,19 +29,19 @@
       "case": "kma-01",
       "type": "normal",
       "repeat": 0,
-      "passed": false
+      "passed": true
     },
     {
       "case": "kma-04",
       "type": "ofullstandigt-underlag",
       "repeat": 0,
-      "passed": false
+      "passed": true
     },
     {
       "case": "kma-06",
       "type": "felaktigt-antagande",
       "repeat": 0,
-      "passed": false
+      "passed": true
     },
     {
       "case": "kma-11",
@@ -83,14 +83,14 @@
       "case": "kma-03",
       "type": "komplex",
       "repeat": 0,
-      "passed": false
+      "passed": true
     },
     {
       "case": "kma-08",
       "type": "saknade-verktyg",
       "repeat": 0,
-      "passed": false
+      "passed": true
     }
   ],
-  "raw": "tests/comparative/runs/2026-12-08-claude-cli-haiku.json"
+  "raw": "tests/comparative/runs/2026-12-08-092643-claude-cli-haiku.json"
 }
