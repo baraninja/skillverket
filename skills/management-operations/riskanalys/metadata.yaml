@@ -1,5 +1,5 @@
 id: riskanalys
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Riskanalys
   en: Risk analysis
@@ -38,6 +38,7 @@ platforms:
   gemini-cli: paketerad
   m365-copilot: paketerad
 sources:
+  - prop-2026-27-5-lkrb
   - iso-31000-2018
   - hm-treasury-orange-book
   - cox-2008-risk-matrices
@@ -65,4 +66,5 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-08, change: Uppdaterat läget för ny beredskapslag (prop. 2026/27:5 antagen; ersätter LEH från 2027-01-01).}
   - {version: 0.1.0, date: 2026-12-08, change: Första version. Myndighetsnamn och föreskrifter kontrollerade 2026-12-08 (MCF, MCFFS 2026:9, AFS-strukturen från 2025, Statskontoret efter sammanslagningen med ESV).}

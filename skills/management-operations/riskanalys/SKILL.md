@@ -4,7 +4,7 @@ description: Genomför och granskar riskanalyser i offentlig verksamhet – risk
 license: CC-BY-4.0
 metadata:
   publisher: AI-verkstaden
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
