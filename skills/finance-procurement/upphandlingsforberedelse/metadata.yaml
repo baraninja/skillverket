@@ -1,0 +1,50 @@
+id: upphandlingsforberedelse
+version: 0.1.0
+name:
+  sv: Upphandlingsförberedelse
+  en: Procurement preparation
+summary:
+  sv: Förbereda offentlig upphandling – behovsanalys, värdeberäkning, val av förfarande enligt LOU, marknadsdialog, hållbarhet, risker, tidsplan och dokumentstruktur.
+  en: Prepare public procurement – needs analysis, contract value estimation, choice of procedure under the Swedish Public Procurement Act, market dialogue, sustainability, risks, timeline and tender document structure.
+category: finance-procurement
+tags: [upphandling, LOU, direktupphandling, tröskelvärden, upphandlingsplan, behovsanalys, marknadsdialog, RFI, ramavtal]
+audiences: [upphandlare, handlaggare, verksamhetsutvecklare, chefer, jurister, ekonomer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig ta fram en upphandlingsplan för skolskjuts.
+  - Får vi direktupphandla konsulttjänster för 600 000 kronor?
+  - Vilket förfarande passar när vi vill utveckla lösningen tillsammans med leverantörer?
+  - Skriv en RFI inför upphandling av trygghetslarm.
+inputs:
+  - Beskrivning av behovet och nuläget
+  - Volymer, budget och avtalstid
+  - Befintliga avtal och tidskritiska datum
+outputs:
+  - Upphandlingsplan
+  - Värdeberäkning med antaganden
+  - Förslag på förfarande och avtalsform med motivering
+  - RFI och plan för marknadsdialog
+  - Risk- och tidsplan, lista över juridiska kontrollfrågor
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [web_search]
+risk:
+  class: medel
+  notes: Felaktigt förfarandeval eller värdeberäkning kan leda till otillåten direktupphandling, överprövning och upphandlingsskadeavgift. Skillen ger inte bindande juridisk rådgivning; upphandlingsjurist granskar lagval, undantag och förfarande.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [lou-2016-1145, troskelvarden-2026-245, upphandlingsmyndigheten, upphandlingsmyndigheten-hallbarhetskriterier, osl-2009-400]
+upstream: []
+related: [kravspecifikation, anbudsutvardering, marknadsanalys, livscykelkostnad, avtalsuppfoljning, konsekvensbedomning-dataskydd, informationsklassning, riskanalys, beslutsunderlag]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

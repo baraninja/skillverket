@@ -1,0 +1,48 @@
+id: intern-kontroll
+version: 0.1.0
+name:
+  sv: Intern styrning och kontroll
+  en: Internal governance and control
+summary:
+  sv: Riskanalys, intern kontrollplan, kontrollaktiviteter, uppföljning och bedömning av intern kontroll i kommuner, regioner och statliga myndigheter.
+  en: Risk analysis, internal control plan, control activities, follow-up and assessment of internal control in Swedish municipalities, regions and government agencies.
+category: governance-compliance
+tags: [intern kontroll, internkontrollplan, intern styrning och kontroll, riskanalys, kontrollmoment, kommunallagen, Statskontoret, felaktiga utbetalningar]
+audiences: [ekonomer, chefer, kvalitetsutvecklare, verksamhetsutvecklare, handlaggare, politiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig ta fram socialnämndens internkontrollplan för nästa år.
+  - Formulera kontrollmoment för attest och inköp utanför avtal.
+  - Sammanfatta årets uppföljning av intern kontroll till nämnden.
+  - Hur skriver ledningen bedömningen av intern styrning och kontroll i årsredovisningen?
+inputs:
+  - Verksamhetsbeskrivning och processer
+  - Tidigare uppföljning, revisionsrapporter och avvikelser
+  - Organisationens riskmodell och reglemente
+outputs:
+  - Riskanalys
+  - Förslag till intern kontrollplan
+  - Uppföljningsrapport och förslag till bedömning
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [code_execution]
+risk:
+  class: medel
+  notes: Underlag för nämnders och myndighetsledningars bedömningar. Beslut fattas av nämnd, styrelse eller ledning. Utredning av misstänkta oegentligheter mot enskilda ingår inte.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [kommunallagen-2017-725, forordning-2007-603-isk, myndighetsforordningen-2007-515, forordning-2000-605-arsredovisning, statskontoret-intern-styrning-kontroll, skr-intern-kontroll, coso-internal-control-2013, iso-31000-2018]
+upstream: []
+related: [riskanalys, rotorsaksanalys, processkartlaggning, verksamhetsuppfoljning, tjansteskrivelse, regelefterlevnad, informationsklassning, avtalsuppfoljning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

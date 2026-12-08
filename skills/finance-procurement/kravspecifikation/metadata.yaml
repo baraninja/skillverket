@@ -1,0 +1,48 @@
+id: kravspecifikation
+version: 0.1.0
+name:
+  sv: Kravspecifikation
+  en: Requirements specification
+summary:
+  sv: Skriva och granska krav i offentlig upphandling – funktions- och tekniska krav, ska- och bör-krav, verifiering, tillgänglighet, informationssäkerhet, dataskydd och AI.
+  en: Write and review requirements in public procurement – functional and technical requirements, mandatory and award criteria, verification, accessibility, information security, data protection and AI.
+category: finance-procurement
+tags: [kravspecifikation, ska-krav, bör-krav, tilldelningskriterier, LOU 9 kap., tillgänglighet, EN 301 549, personuppgiftsbiträdesavtal, AI-förordningen]
+audiences: [upphandlare, handlaggare, verksamhetsutvecklare, digitaliseringsstrateger, informationssakerhetsspecialister, jurister]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Granska vår kravspecifikation och hitta otydliga eller varumärkesbundna krav.
+  - Skriv tillgänglighetskrav för en e-tjänsteplattform.
+  - Vilka krav ska vi ställa när vi köper ett AI-verktyg?
+  - Gör om våra bör-krav till utvärderingsbara tilldelningskriterier.
+inputs:
+  - Behovsanalys eller beskrivning av behovet
+  - Utkast till krav
+  - Informationsklassning och eventuell konsekvensbedömning
+outputs:
+  - Kravmatris med verifiering och uppföljning
+  - Granskningsrapport med förslag på formuleringar
+  - Lista över frågor som behöver granskas av specialister
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [web_search]
+risk:
+  class: medel
+  notes: Felaktiga krav kan leda till överprövning, uteblivna anbud eller bristande skydd för information och personuppgifter. Rättsliga bedömningar om dataskydd, tredjeland och AI-förordningen görs av jurist eller dataskyddsombud.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [lou-2016-1145, upphandlingsmyndigheten, upphandlingsmyndigheten-hallbarhetskriterier, en-301-549, dos-lagen-2018-1937, gdpr-2016-679, osl-2009-400, eu-ai-act-2024-1689, eu-ai-omnibus-2026-1744, esam-vagledningar, digg-imy-riktlinjer-generativ-ai, mcffs-2026-11-cybersakerhetsatgarder]
+upstream: []
+related: [upphandlingsforberedelse, anbudsutvardering, teknisk-kravstallning, informationsklassning, konsekvensbedomning-dataskydd, ai-riskbedomning, tillganglighetsgranskning, avtalsuppfoljning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

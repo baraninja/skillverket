@@ -1,0 +1,45 @@
+id: informationsklassning
+version: 0.1.0
+name:
+  sv: Informationsklassning
+  en: Information classification
+summary:
+  sv: Klassa informationsmängder efter konsekvenser vid brister i konfidentialitet, riktighet och tillgänglighet och koppla klassningen till skyddsåtgärder och riskanalys.
+  en: Classify information assets by the consequences of failures in confidentiality, integrity and availability, and link the classification to safeguards and risk analysis.
+category: governance-compliance
+tags: [informationsklassning, informationssäkerhet, KLASSA, konfidentialitet, riktighet, tillgänglighet, MCF, cybersäkerhetslagen, NIS 2]
+audiences: [informationssakerhetsspecialister, verksamhetsutvecklare, digitaliseringsstrateger, chefer, registratorer, upphandlare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp oss klassa informationen i vårt nya hemtjänstsystem.
+  - Granska vår informationsklassning för e-tjänsten.
+  - Vilka informationsmängder uppstår när vi använder en AI-tjänst och hur ska de klassas?
+inputs:
+  - Beskrivning av verksamhet, system och informationstyper
+  - Organisationens klassningsmodell, om den finns
+outputs:
+  - Inventering av informationsmängder med informationsägare
+  - Förslag på K-R-T-nivåer med motivering
+  - Förslag på skyddsåtgärder och öppna frågor
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: medel
+  notes: Felaktig klassning kan leda till otillräckligt skydd eller onödiga kostnader. Informationsägaren fastställer klassningen; status för äldre MSB-föreskrifter är osäker och anges med kontrolldatum.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [cybersakerhetslagen-2025-1506, mcffs-2026-11-cybersakerhetsatgarder, msbfs-2020-6-informationssakerhet, klassa-skr, osl-2009-400, gdpr-2016-679]
+upstream: []
+related: [riskanalys, sakerhetsgranskning, offentlighet-sekretess, konsekvensbedomning-dataskydd, kravspecifikation, informationshantering, processkartlaggning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

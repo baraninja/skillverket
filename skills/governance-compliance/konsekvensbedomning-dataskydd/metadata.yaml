@@ -1,0 +1,47 @@
+id: konsekvensbedomning-dataskydd
+version: 0.1.0
+name:
+  sv: Konsekvensbedömning avseende dataskydd (DPIA)
+  en: Data protection impact assessment (DPIA)
+summary:
+  sv: Stöd för konsekvensbedömning enligt artikel 35 GDPR – tröskelbedömning, systematisk beskrivning, nödvändighet och proportionalitet, risker, åtgärder och förhandssamråd – där den personuppgiftsansvariga gör bedömningen.
+  en: Support for data protection impact assessments under GDPR Article 35 – screening, systematic description, necessity and proportionality, risks, measures and prior consultation – with the controller making the assessment.
+category: governance-compliance
+tags: [DPIA, konsekvensbedömning, GDPR, dataskydd, artikel 35, förhandssamråd, IMY, dataskyddsombud, personuppgifter]
+audiences: [jurister, informationssakerhetsspecialister, digitaliseringsstrateger, verksamhetsutvecklare, handlaggare, projektledare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Krävs det en DPIA för vårt nya elevhälsosystem?
+  - Gör ett utkast till konsekvensbedömning för en AI-tjänst som sammanfattar ärenden.
+  - Hjälp mig formulera risker för de registrerade vid kameraövervakning av en skolgård.
+inputs:
+  - Beskrivning av behandlingen (ändamål, uppgiftskategorier, system, leverantörer)
+  - Befintliga avtal och säkerhetsbeskrivningar
+  - Organisationens riskmodell, om den finns
+outputs:
+  - Tröskelbedömning med motivering
+  - Utkast till konsekvensbedömning med risktabell och åtgärdsplan
+  - Frågor till dataskyddsombud och underlag för beslut om förhandssamråd
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [web_search]
+risk:
+  class: hog
+  notes: Berör personuppgifter, ofta känsliga, och rättsliga bedömningar. Skillen stödjer processen men den personuppgiftsansvariga gör bedömningen och fattar beslut efter råd från dataskyddsombudet. Verkliga personuppgifter ska inte användas i underlaget. Dokumenterad mänsklig granskning krävs före skarp användning.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [gdpr-2016-679, dataskyddslagen-2018-218, imy-konsekvensbedomning, wp248-dpia-riktlinjer, osl-2009-400, imy-gdpr-generativ-ai, digg-imy-riktlinjer-generativ-ai, eu-ai-act-2024-1689, eu-ai-omnibus-2026-1744, arkivlagen-1990-782]
+upstream: []
+related: [dataskyddsgranskning, ai-konsekvensbedomning, ai-riskbedomning, informationsklassning, offentlighet-sekretess, kravspecifikation, riskanalys]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}
