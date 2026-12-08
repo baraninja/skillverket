@@ -11,6 +11,7 @@ last_checked: '2026-12-08'
 next_check: '2027-06-08'
 supports_skills:
 - ai-agentutvardering
+- ai-anvandningsfall
 supports_claims:
 - UK AI Playbook anger tio principer för säker och ansvarsfull AI-användning i offentlig förvaltning, bl.a. mänsklig kontroll och att förstå AI:s begränsningar
 limitations: Brittisk kontext.

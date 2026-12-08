@@ -12,6 +12,7 @@ next_check: '2027-12-08'
 supports_skills:
 - ai-agentutvardering
 - riskanalys
+- ai-riskbedomning
 supports_claims:
 - Det finns en certifierbar ledningssystemstandard för AI (ISO/IEC 42001)
 limitations: Hänvisa endast till namn och nummer. ISO:s sida blockerar automatisk kontroll.

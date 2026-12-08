@@ -14,6 +14,7 @@ supports_skills:
 - aiv-security-reviewer
 - aiv-skill-importer
 - aiv-upstream-scout
+- promptdesign
 supports_claims:
 - Prompt injection är den främsta säkerhetsrisken för LLM-applikationer (LLM01:2025)
 - 2025-listan lade till bl.a. system prompt leakage och vector/embedding weaknesses

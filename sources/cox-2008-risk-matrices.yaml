@@ -11,6 +11,7 @@ last_checked: '2026-12-08'
 next_check: '2028-12-08'
 supports_skills:
 - riskanalys
+- ai-riskbedomning
 supports_claims:
 - Riskmatriser har dålig upplösning och kan placera kvantitativt mycket olika risker i samma ruta (range compression)
 - Riskmatriser kan rangordna risker felaktigt, och kategoriseringen av sannolikhet och konsekvens kräver subjektiva tolkningar

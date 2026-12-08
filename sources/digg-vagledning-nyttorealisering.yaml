@@ -12,6 +12,8 @@ next_check: '2027-02-08'
 supports_skills:
 - nyttorealisering
 - projektplanering
+- ai-anvandningsfall
+- automatiseringsanalys
 supports_claims:
 - Digg förvaltar Vägledning i nyttorealisering; version 3.0 publicerades 2022 med mallar för nyttorealiseringsplan, nyttoregister och förändringsunderlag
 - Arbetsprocessen omfattar att identifiera, specificera, planera, realisera och följa upp nyttor, sekventiellt eller iterativt

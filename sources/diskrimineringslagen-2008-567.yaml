@@ -12,6 +12,7 @@ next_check: '2027-06-08'
 supports_skills:
 - ai-agentutvardering
 - tillganglighetsgranskning
+- ai-riskbedomning
 supports_claims:
 - Diskrimineringsgrunderna är kön, könsöverskridande identitet eller uttryck, etnisk tillhörighet, religion eller annan trosuppfattning, funktionsnedsättning, sexuell läggning och ålder
 - Förbudet mot diskriminering omfattar bl.a. offentlig anställning och offentligt anställdas stöd, hjälp och service

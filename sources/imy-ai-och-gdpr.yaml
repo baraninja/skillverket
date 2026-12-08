@@ -11,6 +11,8 @@ last_checked: '2026-12-08'
 next_check: '2027-06-08'
 supports_skills:
 - ai-agentutvardering
+- ai-riskbedomning
+- automatiseringsanalys
 supports_claims:
 - IMY ger vägledning om rättslig grund, korrekthet och automatiserat beslutsfattande vid AI-användning
 - IMY har utsetts till marknadskontrollmyndighet för delar av AI-förordningen

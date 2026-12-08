@@ -13,6 +13,10 @@ supports_skills:
 - ai-agentutvardering
 - kravspecifikation
 - konsekvensbedomning-dataskydd
+- ai-riskbedomning
+- ai-anvandningsfall
+- automatiseringsanalys
+- promptdesign
 supports_claims:
 - Digg och IMY tog i januari 2025 fram nationella, icke bindande riktlinjer för generativ AI i offentlig förvaltning
 - Myndigheter bör bl.a. bedöma om automatiserat beslutsfattande och överföring till tredjeland förekommer

@@ -15,6 +15,10 @@ supports_skills:
 - konsekvensbedomning-dataskydd
 - aiv-public-sector-adapter
 - aiv-source-maintainer
+- ai-riskbedomning
+- ai-anvandningsfall
+- automatiseringsanalys
+- promptdesign
 supports_claims:
 - AI-omnibusen sköt upp tillämpningen av högriskkraven i AI-förordningen till december 2027 respektive augusti 2028
 - Omnibusen justerade också kravet på AI-kunnighet och införde nya förbud mot vissa skadliga generativa AI-praktiker
