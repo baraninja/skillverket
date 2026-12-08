@@ -1,0 +1,19 @@
+id: nist-ai-rmf-1-0
+title: Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST AI 100-1
+author_org: National Institute of Standards and Technology (NIST)
+url: https://doi.org/10.6028/NIST.AI.100-1
+type: standard
+normative_status: etablerad-praxis
+published: '2023-01-26'
+version: '1.0'
+license_or_reuse: US Government work – public domain i USA; fri att citera
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- ai-agentutvardering
+- riskanalys
+supports_claims:
+- 'NIST AI RMF organiserar AI-riskhantering i fyra funktioner: Govern, Map, Measure och Manage'
+- Pålitlig AI kännetecknas bl.a. av validitet, säkerhet, transparens, förklarbarhet, integritetsskydd och rättvisa
+limitations: Frivilligt amerikanskt ramverk; ingen rättslig verkan i Sverige.
+verification_status: verified

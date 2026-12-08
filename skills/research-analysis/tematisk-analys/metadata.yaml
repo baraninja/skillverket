@@ -1,0 +1,50 @@
+id: tematisk-analys
+version: 0.1.0
+name:
+  sv: Tematisk analys
+  en: Thematic analysis
+summary:
+  sv: Tematisk analys av intervjuer, fritextsvar, remissvar och dokument med kodbok, granskade teman, avvikande fall och spårbarhet från data till slutsats.
+  en: Thematic analysis of interviews, free-text survey answers, consultation responses and documents with codebook, reviewed themes, deviant cases and traceability from data to conclusions.
+category: research-analysis
+tags: [tematisk analys, kvalitativ analys, kodning, kodbok, intervjuer, fritextsvar, remissvar, reflexiv tematisk analys, framework-metoden]
+audiences: [utredare, analytiker, forskare, verksamhetsutvecklare, kvalitetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig hitta teman i de här tolv intervjuerna med hemtjänstpersonal.
+  - Sammanställ fritextsvaren från brukarenkäten till nämnden.
+  - Vilka invändningar återkommer i remissvaren?
+  - Ta fram en kodbok för vår utvärdering av samverkansmodellen.
+inputs:
+  - Analysfrågan och vem resultatet är till för
+  - Pseudonymiserat material (transkript, fritextsvar, remissvar, dokument) med id och rad- eller sidhänvisningar
+  - Eventuell förbestämd analysram eller kodbok
+outputs:
+  - Val och motivering av ansats
+  - Kodbok och tematisk karta
+  - Temabeskrivningar med antal, ordagranna citat och avvikande fall
+  - Spårbarhetstabell från data till slutsats
+  - Sammanfattning med begränsningar och granskningsbehov
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: medel
+  notes: Resultat kan påverka beslut. Risk för påhittade citat och övergeneralisering hanteras med krav på ordagranna citat med platsangivelse och räknade antal. Materialet kan innehålla personuppgifter; skillen kräver pseudonymisering och granskning av röjanderisk men gör inga rättsliga bedömningar.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [braun-clarke-2006, braun-clarke-2019, braun-clarke-2021, braun-clarke-2021-mattnad, braun-clarke-2022-bok, gale-2013-framework, brooks-2015-template-analysis, oconnor-joffe-2020, coreq-2007, srqr-2014, gdpr-2016-679, dataskyddslagen-2018-218, osl-2009-400, tf-1949-105, statsradsberedningen-svara-pa-remiss]
+upstream: []
+related: [intervjumetodik, enkatanalys, remissammanstallning, dokumentanalys, textklassificering, forskningsoversikt, konsekvensbedomning-dataskydd, offentlighet-sekretess, rapportskrivning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

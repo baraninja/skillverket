@@ -1,0 +1,17 @@
+id: promptfoo
+title: promptfoo – testning och red teaming av LLM-applikationer
+author_org: Promptfoo
+url: https://www.promptfoo.dev/docs/intro/
+type: verktyg
+normative_status: etablerad-praxis
+published: '2025'
+version: Löpande (öppen källkod)
+license_or_reuse: MIT License
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- ai-agentutvardering
+supports_claims:
+- promptfoo kan köra deklarativa testfall och automatiserad red teaming mot LLM-applikationer
+limitations: Verktyg; kommersiella tillägg finns. Ägarförhållanden och licens bör kontrolleras inför upphandling.
+verification_status: verified

@@ -1,0 +1,17 @@
+id: wasserstein-2019-beyond-p005
+title: Moving to a World Beyond 'p < 0.05'
+author_org: Wasserstein RL, Schirm AL, Lazar NA; The American Statistician 2019;73(sup1):1–19
+url: https://doi.org/10.1080/00031305.2019.1583913
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2019'
+version: ''
+license_or_reuse: Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord (open access)
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- statistisk-analys
+supports_claims:
+- Rapportera effektstorlekar och osäkerhetsintervall i stället för dikotoma signifikansbedömningar
+limitations: Ledare, inte officiellt ASA-uttalande.
+verification_status: partially-verified

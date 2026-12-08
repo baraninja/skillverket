@@ -1,0 +1,20 @@
+id: asa-p-values-2016
+title: 'The ASA Statement on p-Values: Context, Process, and Purpose'
+author_org: Wasserstein RL, Lazar NA; American Statistical Association; The American Statistician 2016;70(2):129–133
+url: https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf
+type: forskning-peer-reviewed
+normative_status: officiell-rekommendation
+published: '2016-03-07'
+version: ''
+license_or_reuse: Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord (fritt tillgänglig från ASA)
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- statistisk-analys
+- effektutvardering
+supports_claims:
+- Ett p-värde mäter inte sannolikheten att hypotesen är sann
+- Vetenskapliga slutsatser och beslut bör inte enbart baseras på om p-värdet passerar en tröskel
+- Statistisk signifikans säger inget om effektens storlek eller betydelse
+limitations: Uttalandet är ett ASA-styrelseuttalande; ASA-presidentens arbetsgrupp 2021 betonade att det inte innebär förbud mot signifikanstest.
+verification_status: verified

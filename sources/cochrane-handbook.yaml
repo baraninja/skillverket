@@ -1,0 +1,20 @@
+id: cochrane-handbook
+title: Cochrane Handbook for Systematic Reviews of Interventions
+author_org: Higgins JPT, Thomas J m.fl. (red.); Cochrane
+url: https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current
+type: metodhandbok
+normative_status: forskningsbaserad-metodik
+published: 2024-08
+version: Version 6.5 (augusti 2024)
+license_or_reuse: Copyright Cochrane/Wiley – fritt läsbar online, återge inte text; hänvisa till kapitel och version
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- forskningsoversikt
+- statistisk-analys
+supports_claims:
+- Cochrane Handbook är referensverket för systematiska översikter av interventioners effekter
+- Risk för bias i randomiserade studier bedöms med RoB 2
+- Metaanalys kräver tillräcklig klinisk och metodologisk homogenitet
+limitations: Inriktad på hälso- och sjukvårdsinterventioner. Kapitel 21 om kvalitativ evidenssyntes är borttaget och hänvisas till separat Cochrane–Campbell-handbok.
+verification_status: verified

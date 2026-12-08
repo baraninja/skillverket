@@ -1,0 +1,19 @@
+id: prisma-2020
+title: 'The PRISMA 2020 statement: an updated guideline for reporting systematic reviews'
+author_org: Page MJ, McKenzie JE, Bossuyt PM m.fl. (PRISMA-gruppen); BMJ 2021;372:n71
+url: https://www.prisma-statement.org/prisma-2020
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2021-03-29'
+version: PRISMA 2020 (27-punkters checklista, flödesschema)
+license_or_reuse: CC BY 4.0 (artikeln i BMJ); checklista och flödesschema får återanvändas med källangivelse
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- forskningsoversikt
+supports_claims:
+- PRISMA 2020 är rapporteringsriktlinjen för systematiska översikter och ersätter PRISMA 2009
+- En systematisk översikt ska redovisa sökstrategi, urvalsprocess och flödesschema så att den kan upprepas
+- PRISMA är en rapporteringsstandard, inte en metod för att genomföra översikten
+limitations: Rapporteringsriktlinje – säger inte hur översikten ska göras eller hur evidens ska graderas. Tillägg finns (PRISMA-S för sökning, PRISMA-ScR för scoping).
+verification_status: verified

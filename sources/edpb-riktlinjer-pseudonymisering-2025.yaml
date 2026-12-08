@@ -1,0 +1,18 @@
+id: edpb-riktlinjer-pseudonymisering-2025
+title: Guidelines 01/2025 on Pseudonymisation
+author_org: Europeiska dataskyddsstyrelsen (EDPB)
+url: https://www.edpb.europa.eu/our-work-tools/documents/public-consultations/2025/guidelines-012025-pseudonymisation_en
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2025-01-17'
+version: Version för offentligt samråd (samråd t.o.m. 2025-03-14)
+license_or_reuse: EU-dokument – fri återanvändning med källangivelse (beslut 2011/833/EU)
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- rojanderiskbedomning
+supports_claims:
+- Pseudonymiserade uppgifter är fortfarande personuppgifter för den som kan koppla dem till individen med tilläggsinformation
+- Pseudonymisering är en skyddsåtgärd som minskar risker men gör inte uppgifterna anonyma
+limitations: Ingen slutlig version kunde bekräftas 2026-12-08. EDPB har meddelat att arbetet med pseudonymisering och anonymisering omprövas efter EU-domstolens dom i C-413/23 P (EDPS mot SRB).
+verification_status: partially-verified

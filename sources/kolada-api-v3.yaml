@@ -1,0 +1,20 @@
+id: kolada-api-v3
+title: Kolada API v3 – öppet API för nyckeltal om kommuner, regioner och enheter
+author_org: RKA – Rådet för främjande av kommunala analyser
+url: https://api.kolada.se/v3/docs
+type: verktyg
+normative_status: etablerad-praxis
+published: '2025-04-04'
+version: v3 (OpenAPI 3.1, kontrollerat 2026-12-08); v2 svarar 410 Gone
+license_or_reuse: 'Fri användning utan avtal, även kommersiellt. Källangivelse "Källa: Kolada"; vid egen bearbetning får Kolada inte anges som källa. Tjänster får inte framställas som officiellt samarbete med RKA (villkor på https://kolada.se/om-oss/api/).'
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- kommunanalys
+supports_claims:
+- Kolada API version 3 släpptes 2025-04-04 med bas-URL https://api.kolada.se/v3; version 2 är avvecklad
+- API:t har ändpunkter för nyckeltal (kpi), kommuner och regioner (municipality), kommungrupper (municipality_groups), enheter (ou) och värden (data, oudata)
+- Kolada publicerar jämförelsegrupper 'Liknande kommuner' per verksamhetsområde (t.ex. äldreomsorg, grundskola, IFO, LSS, socioekonomi) och SKR:s kommungrupper som municipality_groups
+- Data kan revideras och nyckeltal tas bort utan förvarning
+limitations: Kontrollerat genom anrop mot openapi.json, kpi och municipality_groups 2026-12-08. Metodbeskrivningen för hur 'Liknande kommuner' tas fram har inte hittats i öppen dokumentation – kontrollera gruppens beskrivning i Kolada.
+verification_status: verified

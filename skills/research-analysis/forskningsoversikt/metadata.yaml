@@ -1,0 +1,48 @@
+id: forskningsoversikt
+version: 0.2.0
+name:
+  sv: Forskningsöversikt
+  en: Research review
+summary:
+  sv: Planera och genomföra narrativa, kartläggande och systematiska forskningsöversikter med spårbara källor, kvalitetsgranskning och evidenssyntes.
+  en: Plan and conduct narrative, scoping and systematic research reviews with traceable sources, critical appraisal and evidence synthesis.
+category: research-analysis
+tags: [litteraturöversikt, systematisk översikt, scoping review, PRISMA, GRADE, evidens, kunskapsläge]
+audiences: [utredare, analytiker, forskare, verksamhetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vad säger forskningen om förebyggande hembesök till äldre?
+  - Hjälp mig skriva ett protokoll för en scoping review om digitalt utanförskap.
+  - Granska och sammanfatta de här fem studierna om språkintroduktion.
+inputs:
+  - Frågan och beslutet som översikten ska stödja
+  - Tidsram och resurser
+  - Eventuella studier eller tidigare översikter
+outputs:
+  - Protokoll eller plan för översikten
+  - Söksträngar och sökdokumentation
+  - Studietabell, kvalitetsbedömning och syntes
+  - Sammanfattning med evidensstyrka och kunskapsluckor
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [web_search, literature_databases, code_execution]
+risk:
+  class: medel
+  notes: Underlag kan påverka beslut om insatser. Risk för påhittade referenser hanteras med verifieringsmärkning. Inga kliniska rekommendationer till individer.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [prisma-2020, prisma-scr, cochrane-handbook, jbi-manual, sbu-metodbok, grade, swim, rob2, robins-i, amstar2]
+upstream: []
+related: [tematisk-analys, faktagranskning, kallkritik, effektutvardering, beslutsunderlag, evidensgradering]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.2.0, date: 2026-12-08, change: Första pilotversion.}

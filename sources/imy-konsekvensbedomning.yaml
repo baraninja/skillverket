@@ -1,0 +1,19 @@
+id: imy-konsekvensbedomning
+title: Konsekvensbedömningar och förhandssamråd
+author_org: Integritetsskyddsmyndigheten (IMY)
+url: https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/konsekvensbedomning/
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2026'
+version: Löpande (inkl. IMY:s förteckning över när konsekvensbedömning krävs)
+license_or_reuse: Myndighetspublikation – upphovsrättsskyddad om inte annat anges; citera kortare avsnitt med källhänvisning (2 kap. 22 § URL), återge inte hela texter
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- ai-agentutvardering
+- konsekvensanalys
+- riskanalys
+supports_claims:
+- IMY:s förteckning anger när en konsekvensbedömning avseende dataskydd alltid krävs, t.ex. vid innovativ teknik i kombination med andra kriterier
+limitations: ''
+verification_status: verified

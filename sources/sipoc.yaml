@@ -1,0 +1,17 @@
+id: sipoc
+title: SIPOC (Suppliers, Inputs, Process, Outputs, Customers)
+author_org: Etablerad praxis inom Lean/Six Sigma (bl.a. ASQ)
+url: https://asq.org/quality-resources/sipoc
+type: etablerad-praxis
+normative_status: etablerad-praxis
+published: ''
+version: ''
+license_or_reuse: Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- processkartlaggning
+supports_claims:
+- SIPOC avgränsar en process på övergripande nivå innan detaljerad kartläggning
+limitations: Ingen normerande ursprungskälla; ASQ:s sida blockerar automatisk kontroll.
+verification_status: unverified

@@ -1,0 +1,18 @@
+id: nist-ai-600-1
+title: 'Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1)'
+author_org: National Institute of Standards and Technology (NIST)
+url: https://doi.org/10.6028/NIST.AI.600-1
+type: standard
+normative_status: etablerad-praxis
+published: '2024-07-26'
+version: NIST AI 600-1
+license_or_reuse: US Government work – public domain i USA; fri att citera
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- ai-agentutvardering
+supports_claims:
+- Generativ AI medför särskilda risker som konfabulering, informationsintegritet, informationssäkerhet och skadligt innehåll
+- Generativa AI-system bör testas med red teaming och förhandsutvärdering före driftsättning
+limitations: Frivillig profil; amerikansk politisk kontext kan påverka framtida revisioner.
+verification_status: verified

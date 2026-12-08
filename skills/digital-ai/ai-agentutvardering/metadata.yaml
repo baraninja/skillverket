@@ -1,0 +1,68 @@
+id: ai-agentutvardering
+version: 0.1.0
+name:
+  sv: AI-agentutvärdering
+  en: AI agent evaluation
+summary:
+  sv: Planera och genomföra utvärderingar av AI-assistenter, RAG-lösningar och AI-agenter med representativa testfall, baslinjer, säkerhets- och biastester, mänsklig bedömning och ärlig statistik.
+  en: Plan and run evaluations of AI assistants, RAG solutions and AI agents with representative test cases, baselines, security and bias testing, human grading and honest statistics.
+category: digital-ai
+tags: [AI-utvärdering, evals, testfall, promptinjektion, LLM som domare, RAG, AI-agenter, bias, regressionstest, AI-förordningen]
+audiences: [digitaliseringsstrateger, ai-utvecklare, verksamhetsutvecklare, informationssakerhetsspecialister, projektledare, upphandlare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig lägga upp en utvärdering av vår AI-chattbot inför beslut om permanent drift.
+  - Leverantören säger att assistenten svarar rätt i 95 % av fallen – hur granskar vi det?
+  - Ta fram testfall för promptinjektion och verktygsanvändning för vår AI-agent.
+  - Gör en bedömningsmall för handläggare som ska bedöma AI-svar blindat.
+inputs:
+  - Beskrivning av AI-lösningen, användningsfall och beslut som utvärderingen ska stödja
+  - Eventuella befintliga testresultat eller leverantörsuppgifter
+  - Eventuell åtkomst till testmiljö (för körning med verktyg)
+outputs:
+  - Utvärderingsplan med krav, godkännande- och stoppkriterier
+  - Testfallstabell med typiska fall, kantfall, fientliga fall, fall utanför syftet och gruppvarianter
+  - Bedömningsmall (rubrik) och kalibreringsrutin
+  - Resultatrapport med n, osäkerhetsintervall och begränsningar (eller tom mall om inget körts)
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [code_execution, web_search, inspect_ai, promptfoo, deepeval, ragas]
+risk:
+  class: medel
+  notes: Utvärderingar påverkar beslut om att införa AI i verksamhet som berör enskilda. Risker – påhittade resultat, överskattad säkerhet och tester med verkliga personuppgifter – hanteras med krav på att markera plan kontra resultat, redovisa osäkerhet och använda syntetiska data. Klassning enligt AI-förordningen och rättsliga bedömningar lämnas till jurist och andra skills.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources:
+  - nist-ai-rmf-1-0
+  - nist-ai-600-1
+  - owasp-llm-top10-2025
+  - owasp-agentic-top10-2026
+  - owasp-agentic-threats-mitigations
+  - eu-ai-act-2024-1689
+  - eu-ai-omnibus-2026-1744
+  - digg-imy-riktlinjer-generativ-ai
+  - imy-gdpr-generativ-ai
+  - imy-ai-och-gdpr
+  - uk-ai-playbook-2025
+  - gdpr-2016-679
+  - osl-2009-400
+  - diskrimineringslagen-2008-567
+  - zheng-2023-llm-as-judge
+  - miller-2024-error-bars-evals
+  - inspect-ai
+  - promptfoo
+  - regeringen-pm-digitaliseringsmyndigheten-2026
+upstream: []
+related: [ai-riskbedomning, ai-konsekvensbedomning, ai-anvandningsfall, agentdesign, promptdesign, rag-utvardering, konsekvensbedomning-dataskydd, sakerhetsgranskning, statistisk-analys, kravspecifikation, beslutsunderlag]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version. AI-förordningens tillämpningsdatum enligt förordning (EU) 2026/1744.}

@@ -1,0 +1,20 @@
+id: kolada-rka
+title: Kolada – databas med nyckeltal för kommuner och regioner
+author_org: RKA – Rådet för främjande av kommunala analyser
+url: https://www.kolada.se/
+type: verktyg
+normative_status: etablerad-praxis
+published: '2026'
+version: Löpande (öppet API v2/v3)
+license_or_reuse: 'Öppna data – fri användning med källangivelse ''Källa: Kolada (RKA)'''
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- kommunanalys
+- statistisk-analys
+- datakvalitetsgranskning
+supports_claims:
+- Kolada innehåller jämförbara nyckeltal för Sveriges kommuner och regioner
+- Saknade värden i Kolada betyder inte noll – de kan bero på sekretess eller bortfall
+limitations: Nyckeltalsdefinitioner ändras mellan år; kontrollera metadata per nyckeltal.
+verification_status: verified

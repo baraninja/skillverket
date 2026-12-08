@@ -1,0 +1,19 @@
+id: scb-pxwebapi-2
+title: PxWebApi 2 – SCB:s API för Statistikdatabasen
+author_org: SCB – Statistiska centralbyrån
+url: https://www.scb.se/vara-tjanster/oppna-data/pxwebapi/
+type: verktyg
+normative_status: etablerad-praxis
+published: 2025-10
+version: PxWebApi 2 (apiVersion 2.3.2 enligt /config 2026-12-08)
+license_or_reuse: 'Öppna data, CC0 enligt API:ts konfiguration; källangivelse "Källa: SCB"'
+last_checked: '2026-12-08'
+next_check: '2027-03-08'
+supports_skills:
+- kommunanalys
+supports_claims:
+- SCB släppte PxWebApi 2 i oktober 2025; version 1 fungerar till årsskiftet 2026/2027
+- PxWebApi 2 har en gräns på 150 000 dataceller per anrop och 30 anrop per 10 sekunder per IP-adress
+- API:t svarar på https://statistikdatabasen.scb.se/api/v2/ (även https://api.scb.se/OV0104/v2beta/api/v2/ svarade vid kontroll)
+limitations: Vilken bas-URL som är SCB:s långsiktigt officiella har inte bekräftats i skriftlig dokumentation; båda svarade 2026-12-08. v1 avvecklas runt årsskiftet 2026/2027 – skript mot v1 slutar fungera.
+verification_status: partially-verified

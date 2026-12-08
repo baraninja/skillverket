@@ -1,0 +1,33 @@
+id: gdpr-2016-679
+title: Förordning (EU) 2016/679 – allmän dataskyddsförordning (GDPR)
+author_org: Europaparlamentet och rådet
+url: https://eur-lex.europa.eu/eli/reg/2016/679/oj
+type: eu-rattsakt
+normative_status: rattsligt-krav
+published: '2016-04-27'
+version: Tillämplig sedan 2018-05-25
+license_or_reuse: EU-rättsakt – fri återanvändning med källangivelse (kommissionens beslut 2011/833/EU)
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- forskningsoversikt
+- tematisk-analys
+- datakvalitetsgranskning
+- statistisk-analys
+- effektutvardering
+- kommunanalys
+- konsekvensanalys
+- beslutsunderlag
+- riskanalys
+- processkartlaggning
+- forandringsledning
+- intressentanalys
+- malgruppsanpassning
+- workshopdesign
+- ai-agentutvardering
+supports_claims:
+- Personuppgifter ska behandlas lagligt, korrekt och öppet, för särskilda ändamål och inte i större omfattning än nödvändigt (artikel 5)
+- En konsekvensbedömning krävs när behandling sannolikt leder till hög risk för fysiska personers rättigheter (artikel 35)
+- Enskilda har rätt att inte bli föremål för enbart automatiserade beslut med rättsliga följder (artikel 22)
+limitations: Kommissionens digitala omnibus (förslag 2025) kan ändra GDPR – lagstiftningsprocessen pågick 2026-12-08.
+verification_status: verified

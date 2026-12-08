@@ -1,0 +1,19 @@
+id: grade-handbook
+title: GRADE Handbook – Handbook for grading the quality of evidence and the strength of recommendations
+author_org: Schünemann H, Brożek J, Guyatt G, Oxman A (red.); GRADE Working Group
+url: https://gdt.gradepro.org/app/handbook/handbook.html
+type: metodhandbok
+normative_status: forskningsbaserad-metodik
+published: '2013'
+version: Uppdaterad onlineversion (ursprungligen oktober 2013)
+license_or_reuse: Fritt tillgänglig; copyright GRADE Working Group – hänvisa
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- forskningsoversikt
+- effektutvardering
+supports_claims:
+- GRADE graderar evidensens tillförlitlighet i fyra nivåer (hög, måttlig, låg, mycket låg)
+- Tillförlitligheten sänks för risk för bias, inkonsistens, indirekthet, bristande precision och publiceringsbias
+limitations: Utvecklad för hälsoområdet; GRADE-CERQual krävs för kvalitativ evidens. Se även gradeworkinggroup.org för nyare artiklar.
+verification_status: verified

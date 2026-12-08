@@ -1,0 +1,17 @@
+id: scb-yrkesregistret
+title: Yrkesregistret med yrkesstatistik
+author_org: SCB – Statistiska centralbyrån
+url: https://www.scb.se/vara-tjanster/bestall-data-och-statistik/register/yrkesregistret/
+type: statistik
+normative_status: officiell-rekommendation
+published: '2024'
+version: Årlig; referensår 2023 publicerat 2024-12-19
+license_or_reuse: Officiell statistik – fri att använda med källangivelse; mikrodata kräver beställning och sekretessprövning
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- kompetensforsorjningsanalys
+supports_claims:
+- Yrkesregistret ger årlig registerbaserad statistik över de förvärvsarbetandes yrkesfördelning enligt SSYK, bl.a. efter sektor, ålder och kön
+limitations: Eftersläpning på 1–2 år. Yrkesuppgifter kan vara ofullständiga för vissa grupper.
+verification_status: verified

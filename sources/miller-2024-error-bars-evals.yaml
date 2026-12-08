@@ -1,0 +1,19 @@
+id: miller-2024-error-bars-evals
+title: 'Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations'
+author_org: Miller, E. (Anthropic)
+url: https://arxiv.org/abs/2411.00640
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2024-11-01'
+version: arXiv:2411.00640
+license_or_reuse: Hänvisa.
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- ai-agentutvardering
+supports_claims:
+- Utvärderingar av språkmodeller är experiment och bör redovisas med standardfel eller osäkerhetsintervall
+- Klustrade standardfel behövs när frågor hänger ihop, och versioner bör jämföras parvis på samma frågor
+- Styrkeberäkning (power analysis) bör användas för att planera testmängdens storlek
+limitations: Förtryck (preprint), inte sakkunniggranskad vid kontrolltillfället.
+verification_status: verified

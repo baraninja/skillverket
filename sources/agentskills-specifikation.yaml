@@ -1,0 +1,24 @@
+id: agentskills-specifikation
+title: Agent Skills – Specification
+author_org: Agent Skills (agentskills.io)
+url: https://agentskills.io/specification
+type: officiell-vagledning
+normative_status: etablerad-praxis
+published: '2025'
+version: Löpande (webbversion kontrollerad 2026-12-08)
+license_or_reuse: Hänvisa och beskriv med egna ord.
+last_checked: '2026-12-08'
+next_check: '2027-03-08'
+supports_skills:
+- aiv-skill-creator
+- aiv-upstream-scout
+- aiv-skill-importer
+- aiv-platform-exporter
+- aiv-marketplace-publisher
+supports_claims:
+- En skill är en mapp med minst SKILL.md med YAML-frontmatter; name (max 64 tecken, a–z, 0–9, bindestreck, = mappnamnet) och description (max 1 024 tecken) är obligatoriska
+- Valfria fält är license, compatibility, metadata (sträng till sträng) och allowed-tools (experimentellt)
+- Progressive disclosure – metadata laddas vid start, SKILL.md vid aktivering (under 5 000 token rekommenderas), resurser vid behov; SKILL.md bör hållas under 500 rader
+- Referensvalidering kan göras med skills-ref validate
+limitations: Specifikationen utvecklas; plattformarna kan ha egna tillägg och avvikelser. Kontrollera aktuell version före formatändringar.
+verification_status: verified

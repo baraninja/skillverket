@@ -1,0 +1,19 @@
+id: scb-befolkningsframskrivning-2026
+title: Sveriges framtida befolkning 2026–2070
+author_org: SCB – Statistiska centralbyrån
+url: https://www.scb.se/publikation/60112
+type: statistik
+normative_status: officiell-rekommendation
+published: '2026-04-16'
+version: 2026 års befolkningsframskrivning
+license_or_reuse: 'Myndighetspublikation – citera kortare avsnitt med källhänvisning; statistikdata öppna med källangivelse "Källa: SCB"'
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- prognosmetodik
+- svenska-datakallor
+supports_claims:
+- SCB gör en befolkningsframskrivning för riket varje år; en fördjupad analys med alternativa scenarier görs vart tredje år (nästa planerad 2027)
+- Framskrivningen bygger på antaganden om fruktsamhet, dödlighet och migration, bland annat att nuvarande migrationsregler gäller
+limitations: Riksnivå. Kommunala prognoser görs av kommunerna själva eller av konsulter (ofta med SCB:s eller andras modeller) och har andra antaganden.
+verification_status: verified

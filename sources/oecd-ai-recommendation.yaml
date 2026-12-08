@@ -1,0 +1,18 @@
+id: oecd-ai-recommendation
+title: Recommendation of the Council on Artificial Intelligence (OECD/LEGAL/0449)
+author_org: OECD
+url: https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2019-05-22'
+version: Reviderad 2024-05-03
+license_or_reuse: © OECD – citera med källhänvisning; kontrollera licens per publikation (många är CC BY 4.0 eller CC BY-NC-SA 3.0 IGO)
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- ai-agentutvardering
+supports_claims:
+- OECD:s AI-principer omfattar inkluderande tillväxt, mänskliga rättigheter, transparens, robusthet och ansvarsskyldighet
+- OECD:s definition av AI-system ligger till grund för definitionen i EU:s AI-förordning
+limitations: Icke bindande rekommendation.
+verification_status: verified

@@ -1,0 +1,17 @@
+id: inspect-ai
+title: Inspect – ramverk för utvärdering av stora språkmodeller och agenter
+author_org: UK AI Security Institute
+url: https://inspect.aisi.org.uk/
+type: verktyg
+normative_status: etablerad-praxis
+published: '2024'
+version: Löpande (öppen källkod)
+license_or_reuse: MIT License
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- ai-agentutvardering
+supports_claims:
+- Inspect kan användas för reproducerbara utvärderingar av LLM-agenter med uppgifter, lösare och bedömare (scorers)
+limitations: Verktyg, inte metodstandard.
+verification_status: verified

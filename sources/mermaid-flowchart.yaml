@@ -1,0 +1,18 @@
+id: mermaid-flowchart
+title: Mermaid – Flowcharts syntax
+author_org: Mermaid (öppen källkod, mermaid-js)
+url: https://mermaid.js.org/syntax/flowchart.html
+type: verktyg
+normative_status: etablerad-praxis
+published: null
+version: Löpande dokumentation
+license_or_reuse: Mermaid är MIT-licensierad
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- processkartlaggning
+supports_claims:
+- Mermaid är ett textbaserat diagramspråk där flödesscheman skrivs med flowchart, riktning (t.ex. LR) och grupperingar med subgraph
+- Mermaid-kod visas som diagram endast i verktyg som kan rendera Mermaid
+limitations: Saknar egentlig simbanetyp; subgraph används som approximation. Syntax kan ändras mellan versioner.
+verification_status: partially-verified

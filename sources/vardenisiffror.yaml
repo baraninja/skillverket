@@ -1,0 +1,17 @@
+id: vardenisiffror
+title: Vården i siffror
+author_org: SKR – Sveriges Kommuner och Regioner
+url: https://vardenisiffror.se/
+type: verktyg
+normative_status: etablerad-praxis
+published: '2026'
+version: Löpande
+license_or_reuse: 'Öppna data med källangivelse ''Källa: Vården i siffror (SKR)'''
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- kommunanalys
+supports_claims:
+- Vården i siffror redovisar jämförbara indikatorer för hälso- och sjukvård per region och enhet
+limitations: Indikatorer har olika önskvärd riktning; maskerade värden är inte noll.
+verification_status: verified

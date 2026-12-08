@@ -1,0 +1,17 @@
+id: bpmn-2-0-2
+title: Business Process Model and Notation (BPMN) Version 2.0.2
+author_org: Object Management Group (OMG)
+url: https://www.omg.org/spec/BPMN/2.0.2/
+type: standard
+normative_status: etablerad-praxis
+published: 2013-12
+version: 2.0.2 (även ISO/IEC 19510:2013)
+license_or_reuse: OMG-specifikation – fritt nedladdningsbar; copyright OMG, hänvisa
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- processkartlaggning
+supports_claims:
+- BPMN 2.0 är den etablerade notationen för processmodellering med händelser, aktiviteter, gateways och simbanor
+limitations: Notationen är omfattande – för verksamhetsdialog räcker ofta en delmängd.
+verification_status: verified

@@ -1,0 +1,17 @@
+id: dataportal-se
+title: Sveriges dataportal (dataportal.se)
+author_org: Myndigheten för digital förvaltning (Digg); från 2027-01-01 Digitaliseringsmyndigheten
+url: https://www.dataportal.se/
+type: verktyg
+normative_status: etablerad-praxis
+published: '2020'
+version: Löpande
+license_or_reuse: Licens anges per datamängd av respektive dataägare
+last_checked: '2026-12-08'
+next_check: '2027-02-08'
+supports_skills:
+- svenska-datakallor
+supports_claims:
+- Dataportal.se är Sveriges nationella portal för att hitta öppna och delade data, API:er och specifikationer från offentliga och andra organisationer
+limitations: Startsidan gick inte att läsa automatiskt; uppgifterna bygger på Digg-dokument och EU:s Interoperable Europe. Förvaltningen flyttar till Digitaliseringsmyndigheten 2027-01-01 – kontrollera länkar efter sammanslagningen.
+verification_status: partially-verified

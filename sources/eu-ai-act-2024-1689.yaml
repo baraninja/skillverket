@@ -1,0 +1,21 @@
+id: eu-ai-act-2024-1689
+title: Förordning (EU) 2024/1689 om harmoniserade regler för artificiell intelligens (AI-förordningen)
+author_org: Europaparlamentet och rådet
+url: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+type: eu-rattsakt
+normative_status: rattsligt-krav
+published: '2024-07-12'
+version: Ändrad genom förordning (EU) 2026/1744 (AI-omnibus)
+license_or_reuse: EU-rättsakt – fri återanvändning med källangivelse (kommissionens beslut 2011/833/EU)
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- ai-agentutvardering
+- riskanalys
+supports_claims:
+- AI-förordningen trädde i kraft den 1 augusti 2024
+- Förbjudna AI-praktiker och kravet på AI-kunnighet gäller från 2 februari 2025
+- Skyldigheter för AI-modeller för allmänna ändamål gäller från 2 augusti 2025
+- Efter AI-omnibusen gäller kraven för fristående högrisksystem (bilaga III) från 2 december 2027 och för högrisksystem i produkter (bilaga I) från 2 augusti 2028
+limitations: Datumen ändrades genom omnibusen 2026 – ange alltid källa och kontrollera konsoliderad version. Konsoliderad text saknar rättslig verkan; endast EUT gäller.
+verification_status: verified

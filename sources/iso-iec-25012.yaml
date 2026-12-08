@@ -1,0 +1,17 @@
+id: iso-iec-25012
+title: ISO/IEC 25012:2008 – Data quality model (SQuaRE)
+author_org: ISO/IEC JTC 1/SC 7
+url: https://www.iso.org/standard/35736.html
+type: standard
+normative_status: etablerad-praxis
+published: '2008'
+version: ISO/IEC 25012:2008
+license_or_reuse: Copyright ISO/IEC – hänvisa endast till namn och nummer; återge inte text, tabeller eller definitioner
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- datakvalitetsgranskning
+supports_claims:
+- ISO/IEC 25012 delar in datakvalitet i inneboende och systemberoende egenskaper
+limitations: Hänvisa endast till namn och nummer. Sidan blockerar automatisk kontroll.
+verification_status: partially-verified

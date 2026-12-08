@@ -1,0 +1,19 @@
+id: uk-analysis-function-guidance
+title: Analysis Function – Policy store (vägledning om diagram, osäkerhet, statistikpublicering)
+author_org: UK Government Analysis Function
+url: https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2025'
+version: Löpande
+license_or_reuse: Open Government Licence v3.0 (Crown copyright) – fri återanvändning med attribution
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- statistisk-analys
+- malgruppsanpassning
+supports_claims:
+- Diagram ska väljas efter budskapet och vara tillgängliga, med tydliga axlar och undvikande av vilseledande skalor
+- Osäkerhet i statistik bör kommuniceras tydligt till icke-specialister
+limitations: Brittisk kontext.
+verification_status: verified

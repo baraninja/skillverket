@@ -1,0 +1,17 @@
+id: rob2
+title: 'RoB 2: a revised tool for assessing risk of bias in randomised trials'
+author_org: Sterne JAC, Savović J, Page MJ m.fl. (BMJ 2019;366:l4898)
+url: https://www.riskofbias.info/
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2019'
+version: null
+license_or_reuse: Verktyget fritt tillgängligt; hänvisa.
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- forskningsoversikt
+supports_claims:
+- Risk för bias i randomiserade studier bedöms per domän.
+limitations: null
+verification_status: partially-verified

@@ -1,0 +1,17 @@
+id: scb-ssyk-2012
+title: Standard för svensk yrkesklassificering 2012 (SSYK 2012)
+author_org: SCB – Statistiska centralbyrån (i samarbete med Arbetsförmedlingen)
+url: https://scb.se/publikation/18597
+type: standard
+normative_status: officiell-rekommendation
+published: '2012'
+version: SSYK 2012 (ersätter SSYK 96)
+license_or_reuse: Offentlig publikation – fri att använda med källangivelse.
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- datakvalitetsgranskning
+supports_claims:
+- SSYK 2012 ersätter SSYK 96; yrkesstatistik redovisas enligt SSYK 2012 från registerår 2014, vilket ger brott i tidsserier över yrken.
+limitations: null
+verification_status: partially-verified

@@ -1,0 +1,17 @@
+id: goodman-bacon-2021
+title: Difference-in-differences with variation in treatment timing
+author_org: Goodman-Bacon, A., Journal of Econometrics 225(2), 254–277
+url: https://doi.org/10.1016/j.jeconom.2021.03.014
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: 2021-12
+version: null
+license_or_reuse: Hänvisa.
+last_checked: '2026-12-08'
+next_check: '2028-12-08'
+supports_skills:
+- effektutvardering
+supports_claims:
+- Tvåvägs fixa effekter-skattningen vid olika införandetidpunkter är ett vägt genomsnitt av alla tvågruppsjämförelser, där tidigt behandlade enheter används som kontroller för senare, vilket kan ge missvisande resultat när effekterna varierar över tid
+limitations: Metadata kontrollerad via Crossref; fulltext ej granskad i sin helhet.
+verification_status: partially-verified

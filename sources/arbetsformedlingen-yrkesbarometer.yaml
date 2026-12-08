@@ -1,0 +1,17 @@
+id: arbetsformedlingen-yrkesbarometer
+title: Yrkesbarometer – bedömning av jobbmöjligheter och rekryteringssituation per yrke
+author_org: Arbetsförmedlingen
+url: https://arbetsformedlingen.se/statistik/yrkes--och-kompetensanalyser/yrkesbarometer
+type: statistik
+normative_status: officiell-rekommendation
+published: '2026'
+version: Uppdateras två gånger per år (senast kontrollerad utgåva juni 2026)
+license_or_reuse: Öppna data via Arbetsförmedlingen/JobTech; ange källa
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- kompetensforsorjningsanalys
+supports_claims:
+- Arbetsförmedlingen bedömer per yrke och län jobbmöjligheter och rekryteringssituation i dag och på fem års sikt
+limitations: Bedömningarna bygger delvis på intervjuer och expertbedömningar; de är inte prognoser för enskild arbetsgivare.
+verification_status: verified

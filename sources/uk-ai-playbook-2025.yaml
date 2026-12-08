@@ -1,0 +1,17 @@
+id: uk-ai-playbook-2025
+title: Artificial Intelligence Playbook for the UK Government
+author_org: Government Digital Service (GDS)
+url: https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2025-02-10'
+version: 2025 (ersätter Generative AI Framework for HMG 2024)
+license_or_reuse: Open Government Licence v3.0 (Crown copyright) – fri återanvändning med attribution
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- ai-agentutvardering
+supports_claims:
+- UK AI Playbook anger tio principer för säker och ansvarsfull AI-användning i offentlig förvaltning, bl.a. mänsklig kontroll och att förstå AI:s begränsningar
+limitations: Brittisk kontext.
+verification_status: verified

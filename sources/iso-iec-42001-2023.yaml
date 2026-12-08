@@ -1,0 +1,18 @@
+id: iso-iec-42001-2023
+title: ISO/IEC 42001:2023 – Artificial intelligence – Management system
+author_org: ISO/IEC JTC 1/SC 42
+url: https://www.iso.org/standard/81230.html
+type: standard
+normative_status: etablerad-praxis
+published: 2023-12
+version: ISO/IEC 42001:2023
+license_or_reuse: Copyright ISO/IEC – hänvisa endast till namn och nummer; återge inte text, tabeller eller definitioner
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- ai-agentutvardering
+- riskanalys
+supports_claims:
+- Det finns en certifierbar ledningssystemstandard för AI (ISO/IEC 42001)
+limitations: Hänvisa endast till namn och nummer. ISO:s sida blockerar automatisk kontroll.
+verification_status: partially-verified

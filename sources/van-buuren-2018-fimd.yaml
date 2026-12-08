@@ -1,0 +1,20 @@
+id: van-buuren-2018-fimd
+title: Flexible Imputation of Missing Data (2nd edition)
+author_org: van Buuren S; Chapman & Hall/CRC
+url: https://stefvanbuuren.name/fimd/
+type: bok
+normative_status: forskningsbaserad-metodik
+published: '2018'
+version: 2:a upplagan
+license_or_reuse: Fritt läsbar online på författarens webbplats. Citera med källangivelse.
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- datakvalitetsgranskning
+- statistisk-analys
+supports_claims:
+- Bortfallsmekanismer klassificeras som MCAR, MAR och MNAR (efter Rubin), och mekanismen avgör vilka analyser som ger väntevärdesriktiga resultat.
+- Analys av enbart fullständiga fall (listwise deletion) kan ge snedvridna resultat om bortfallet inte är MCAR.
+- Multipel imputation är en etablerad metod vid MAR men kräver modellantaganden som ska redovisas.
+limitations: Metodbok; skillen använder den för begrepp och principer, inte för att genomföra imputation.
+verification_status: verified

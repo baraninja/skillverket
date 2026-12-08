@@ -1,0 +1,18 @@
+id: regeringen-remisser
+title: Remisser – regeringen.se (remissunderlag, remisslistor och publicerade remissvar)
+author_org: Regeringskansliet
+url: https://www.regeringen.se/remisser/
+type: statistik
+normative_status: etablerad-praxis
+published: '2026'
+version: Löpande
+license_or_reuse: Allmänna handlingar. Remissvar är skrivna av respektive remissinstans; citera med källhänvisning.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- remissvar
+- remissammanstallning
+supports_claims:
+- Regeringskansliet publicerar remissunderlag, remisslistor och inkomna remissvar på regeringen.se
+limitations: Äldre material omdirigeras till arkiv.regeringen.se. Att ett remissvar saknas på webbplatsen betyder inte att instansen inte svarade.
+verification_status: verified

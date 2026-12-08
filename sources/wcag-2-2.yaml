@@ -1,0 +1,18 @@
+id: wcag-2-2
+title: Web Content Accessibility Guidelines (WCAG) 2.2
+author_org: W3C (Web Accessibility Initiative)
+url: https://www.w3.org/TR/WCAG22/
+type: standard
+normative_status: etablerad-praxis
+published: '2023-10-05'
+version: W3C Recommendation (uppdaterad 2024-12)
+license_or_reuse: W3C Document License – fri att citera med källangivelse
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- malgruppsanpassning
+supports_claims:
+- WCAG 2.2 lägger till nio nya framgångskriterier jämfört med WCAG 2.1 (sex på nivå A/AA)
+- 'WCAG bygger på fyra principer: möjlig att uppfatta, hanterbar, begriplig och robust'
+limitations: Rättsligt krav uppstår via EN 301 549; WCAG 2.2 blir baslinje i EN 301 549 V4.1.1.
+verification_status: verified

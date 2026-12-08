@@ -1,0 +1,17 @@
+id: callaway-santanna-2021
+title: Difference-in-Differences with multiple time periods
+author_org: Callaway, B. & Sant'Anna, P. H. C., Journal of Econometrics 225(2), 200–230
+url: https://doi.org/10.1016/j.jeconom.2020.12.001
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: 2021-12
+version: null
+license_or_reuse: Hänvisa.
+last_checked: '2026-12-08'
+next_check: '2028-12-08'
+supports_skills:
+- effektutvardering
+supports_claims:
+- Vid stegvis införande (staggered adoption) med heterogena effekter bör effekter skattas per införandekohort och tidpunkt och sedan aggregeras, i stället för med en vanlig tvåvägs fixa effekter-regression
+limitations: Metadata kontrollerad via Crossref; fulltext ej granskad i sin helhet.
+verification_status: partially-verified

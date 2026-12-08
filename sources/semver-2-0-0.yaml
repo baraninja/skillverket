@@ -1,0 +1,20 @@
+id: semver-2-0-0
+title: Semantic Versioning 2.0.0
+author_org: semver.org (Tom Preston-Werner m.fl.)
+url: https://semver.org/spec/v2.0.0.html
+type: etablerad-praxis
+normative_status: etablerad-praxis
+published: '2013'
+version: 2.0.0
+license_or_reuse: CC BY 3.0
+last_checked: '2026-12-08'
+next_check: '2028-12-08'
+supports_skills:
+- aiv-marketplace-publisher
+- aiv-skill-creator
+- aiv-platform-exporter
+supports_claims:
+- MAJOR höjs vid bakåtinkompatibla ändringar, MINOR vid bakåtkompatibla tillägg, PATCH vid bakåtkompatibla rättelser
+- Förhandsversioner anges med bindestreck (t.ex. 1.0.0-rc.1) och rangordnas lägre än motsvarande normalversion
+limitations: Skrevs för programvarans publika API; AI-verkstaden tillämpar det på skills enligt docs/skillstandard.md avsnitt 9.
+verification_status: verified

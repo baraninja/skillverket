@@ -1,0 +1,17 @@
+id: dama-dmbok
+title: 'DAMA-DMBOK: Data Management Body of Knowledge'
+author_org: DAMA International
+url: https://dama.org/learning-resources/dama-data-management-body-of-knowledge-dmbok/
+type: metodhandbok
+normative_status: etablerad-praxis
+published: '2024'
+version: 2:a upplagan, reviderad (DMBOK2R)
+license_or_reuse: Copyright – återge inte text, endast hänvisa och sammanfatta med egna ord
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- datakvalitetsgranskning
+supports_claims:
+- Datakvalitetsdimensioner som fullständighet, korrekthet, aktualitet och konsistens används brett i datahanteringspraxis
+limitations: Det finns ingen enhetlig, standardiserad uppsättning 'DAMA-dimensioner' – listor varierar mellan DMBOK, DAMA UK 2013 och andra källor. Presentera dimensionerna som praxis, inte norm.
+verification_status: partially-verified

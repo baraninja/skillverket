@@ -1,0 +1,17 @@
+id: robins-i
+title: 'ROBINS-I: a tool for assessing risk of bias in non-randomised studies of interventions'
+author_org: Sterne JA, Hernán MA, Reeves BC m.fl. (BMJ 2016;355:i4919)
+url: https://www.riskofbias.info/
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2016'
+version: null
+license_or_reuse: Hänvisa.
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- forskningsoversikt
+supports_claims:
+- Icke-randomiserade effektstudier bedöms mot en tänkt målstudie med sju domäner.
+limitations: null
+verification_status: partially-verified
