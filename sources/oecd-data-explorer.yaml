@@ -1,0 +1,17 @@
+id: oecd-data-explorer
+title: OECD Data Explorer
+author_org: OECD
+url: https://data-explorer.oecd.org/
+type: statistik
+normative_status: officiell-rekommendation
+published: '2024'
+version: Ersatte OECD.Stat (stats.oecd.org stängdes 2024-07-01)
+license_or_reuse: Enligt OECD:s användarvillkor – ange källa
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- internationell-jamforelse
+supports_claims:
+- OECD:s statistik publiceras i OECD Data Explorer, som ersatte OECD.Stat 2024.
+limitations: Gamla stats.oecd.org-länkar fungerar inte. Metadata per dataset anger avvikelser i nationella definitioner.
+verification_status: partially-verified

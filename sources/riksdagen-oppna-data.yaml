@@ -1,0 +1,17 @@
+id: riksdagen-oppna-data
+title: Riksdagens öppna data
+author_org: Sveriges riksdag
+url: https://www.riksdagen.se/sv/dokument-och-lagar/riksdagens-oppna-data/
+type: verktyg
+normative_status: etablerad-praxis
+published: '2026'
+version: Löpande (API och dataset)
+license_or_reuse: Fri användning utan avgift eller licens; ange Sveriges riksdag som källa
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- lagstiftningsprocess
+supports_claims:
+- Riksdagen erbjuder öppna data via API och dataset om dokument (bl.a. propositioner, motioner, betänkanden, protokoll), ledamöter, voteringar, anföranden och kalender
+limitations: Dokumentstatus i öppna data kan släpa; kontrollera riksdagsbeslut och SFS-publicering i originalkällan.
+verification_status: verified

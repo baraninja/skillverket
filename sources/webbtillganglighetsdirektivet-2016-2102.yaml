@@ -11,6 +11,7 @@ last_checked: '2026-12-08'
 next_check: '2027-12-08'
 supports_skills:
 - malgruppsanpassning
+- tillganglighetsgranskning
 supports_claims:
 - Tillgänglighetskraven för offentliga webbplatser bygger på den harmoniserade standarden EN 301 549
 limitations: Genomförs i Sverige genom DOS-lagen.

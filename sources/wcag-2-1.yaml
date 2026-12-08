@@ -11,6 +11,7 @@ last_checked: '2026-12-08'
 next_check: '2027-12-08'
 supports_skills:
 - malgruppsanpassning
+- tillganglighetsgranskning
 supports_claims:
 - WCAG 2.1 nivå AA är den nivå som refereras i EN 301 549 V3.2.1
 limitations: Ersätts som baslinje av WCAG 2.2 när EN 301 549 V4.1.1 citerats i EUT.

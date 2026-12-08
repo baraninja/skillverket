@@ -11,6 +11,7 @@ last_checked: '2026-12-08'
 next_check: '2027-06-08'
 supports_skills:
 - informationsklassning
+- kravspecifikation
 supports_claims:
 - Verksamhetsutövaren ska värdera information utifrån vilken skyddsnivå den behöver avseende konfidentialitet, riktighet inklusive autenticitet, och tillgänglighet (3 kap. 11 §)
 - Verksamhetsutövaren ska själv fastställa antalet nivåer och kriterierna för konsekvensbedömning vid informationsklassning; enligt allmänna råd bör nivåerna vara identiska med eller kunna relateras till nivåerna i riskanalysen

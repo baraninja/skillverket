@@ -1,0 +1,18 @@
+id: pdf-ua-iso-14289
+title: ISO 14289 – PDF/UA (Universal Accessibility), del 1 och del 2
+author_org: ISO; PDF Association
+url: https://pdfa.org/iso-14289-2-pdfua-2/
+type: standard
+normative_status: etablerad-praxis
+published: '2024'
+version: ISO 14289-1 (PDF/UA-1, för PDF 1.7) och ISO 14289-2:2024 (PDF/UA-2, för PDF 2.0, publicerad mars 2024)
+license_or_reuse: Upphovsrättsskyddad standard – återge inte text, beskriv kraven med egna ord och hänvisa
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- tillganglighetsgranskning
+supports_claims:
+- PDF/UA är standarden för tillgängliga PDF-filer; PDF/UA-2 gäller PDF 2.0 och ersätter inte PDF/UA-1
+- Överensstämmelse med PDF/UA garanterar inte i sig att innehållet är tillgängligt
+limitations: Uppgifter från PDF Associations och ISO:s webbsidor; standardtexten har inte lästs.
+verification_status: partially-verified

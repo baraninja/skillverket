@@ -11,6 +11,7 @@ last_checked: '2026-12-08'
 next_check: '2027-06-08'
 supports_skills:
 - malgruppsanpassning
+- tillganglighetsgranskning
 supports_claims:
 - Digg är tillsynsmyndighet för DOS-lagen och ger stöd för tillgänglighetsredogörelser
 limitations: Digg slås ihop med PTS till Digitaliseringsmyndigheten 2027-01-01 – URL:er kan ändras.

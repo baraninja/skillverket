@@ -1,0 +1,18 @@
+id: grade-cerqual-2018
+title: 'Applying GRADE-CERQual to qualitative evidence synthesis findings: introduction to the series'
+author_org: Lewin S m.fl. (Implementation Science 13(Suppl 1):2)
+url: https://doi.org/10.1186/s13012-017-0688-3
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2018'
+version: Serie om sju artiklar
+license_or_reuse: CC BY 4.0 (öppen tillgång)
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- evidensgradering
+supports_claims:
+- GRADE-CERQual bedömer tilltro till fynd från kvalitativa evidenssynteser utifrån metodologiska begränsningar, koherens,
+  datas tillräcklighet och relevans, och redovisar dem i Summary of Qualitative Findings-tabeller.
+limitations: Författarna beskriver metoden som under utveckling; spridningsbias som femte komponent utreddes separat.
+verification_status: verified

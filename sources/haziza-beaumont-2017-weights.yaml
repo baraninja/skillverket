@@ -1,0 +1,18 @@
+id: haziza-beaumont-2017-weights
+title: 'Construction of Weights in Surveys: A Review'
+author_org: Haziza D, Beaumont J-F (Statistical Science 32(2))
+url: https://projecteuclid.org/euclid.ss/1494489812
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2017'
+version: null
+license_or_reuse: Förlagsartikel – sammanfatta med egna ord
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- enkatanalys
+supports_claims:
+- 'Vikter i urvalsundersökningar byggs i steg: designvikter, justering för bortfall och kalibrering mot kända totaler; vikterna
+  minskar bias bara om hjälpvariablerna hänger samman med både svarsbenägenhet och studievariabler.'
+limitations: Metadata kontrollerad via sökträff och citeringar, fulltext inte läst i dag.
+verification_status: partially-verified

@@ -1,0 +1,19 @@
+id: scb-rakenskapssammandrag
+title: Räkenskapssammandrag för kommuner och regioner (OE0107)
+author_org: SCB – Statistiska centralbyrån
+url: https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/rakenskapssammandrag-for-kommuner-och-regioner/
+type: statistik
+normative_status: etablerad-praxis
+published: '2026-03-03'
+version: Senaste publicering 2026-03-03 (preliminära uppgifter 2025); nästa 2027-03-02
+license_or_reuse: Öppna data – fri användning med källangivelse (SCB)
+last_checked: '2026-12-08'
+next_check: '2027-03-08'
+supports_skills:
+- kostnadsanalys
+- budgetanalys
+supports_claims:
+- Räkenskapssammandraget (RS) är officiell statistik som bygger på kommunernas och regionernas bokslut och innehåller resultat- och balansräkning samt kostnader per verksamhetsområde
+- RS-uppgifter ligger till grund för många kostnadsnyckeltal i Kolada
+limitations: Verksamhetsindelning och kostnadsfördelning görs av varje kommun och region, vilket påverkar jämförbarheten. Kvalitetsdeklarationen (scb.se/oe0107) bör läsas före jämförelser.
+verification_status: verified

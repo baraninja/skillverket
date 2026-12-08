@@ -1,0 +1,49 @@
+id: klarsprak
+version: 0.1.0
+name:
+  sv: Klarspråk
+  en: Plain language
+summary:
+  sv: Granska och skriva om texter från offentlig sektor till klarspråk enligt språklagen och Myndigheternas skrivregler, med spårbar ändringslista och utan att ändra det rättsliga innehållet.
+  en: Review and rewrite Swedish public sector texts in plain language according to the Language Act and the government writing guidelines, with a traceable change log and without altering legal content.
+category: communication-accessibility
+tags: [klarspråk, språklagen, skrivregler, myndighetsjargong, beslut, brev, webbtext, textgranskning]
+audiences: [kommunikatorer, handlaggare, utredare, jurister, administratorer, medarbetare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Kan du skriva om det här brevet på klarspråk?
+  - Granska vårt standardbeslut om avslag på parkeringstillstånd – vad gör det svårt att förstå?
+  - Vilka ord i den här webbtexten är myndighetsjargong?
+  - Hur ska vi skriva datum och klockslag enligt skrivreglerna?
+inputs:
+  - Texten som ska granskas eller skrivas om
+  - Mottagare, syfte och texttyp
+  - Organisationens egna skrivregler eller låsta formuleringar, om sådana finns
+outputs:
+  - Diagnos per textnivå
+  - Omskriven text
+  - Ändringslista med typ, motivering och markering för jurist eller kontroll
+  - Kontroll av att sakinnehållet är oförändrat
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [document_reading]
+risk:
+  class: lag
+  notes: Allmänt språkstöd. Omskrivning av beslut och föreskrifter kan ändra rättslig innebörd – hanteras genom att juridiska termer, frister och beslutsformuleringar inte ändras utan markering för jurist. Personuppgifter i beslut ska ersättas med platshållare.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [spraklagen-2009-600, myndigheternas-skrivregler, klarsprak-isof, sprakradet-spraklagen-i-praktiken-2023, forvaltningslagen-2017-900, sb-pm-2025-4-myndigheters-foreskrifter, mtm-lattlast]
+upstream: []
+related: [lattlast, malgruppsanpassning, tillganglighetsgranskning, tjansteskrivelse, rapportskrivning, ledningssammanfattning, rattsutredning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

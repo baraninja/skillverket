@@ -1,0 +1,48 @@
+id: workshopdesign
+version: 0.1.0
+name:
+  sv: Workshopdesign
+  en: Workshop design
+summary:
+  sv: Planera workshoppar för offentlig sektor med tydligt syfte, resultat och beslutsmandat, agenda minut för minut, deltagarfrämjande metoder, prioritering, tillgänglighet och uppföljning – fysiskt, digitalt eller hybrid.
+  en: Plan public sector workshops with clear purpose, outcomes and decision mandate, minute-by-minute agenda, participatory methods, prioritisation, accessibility and follow-up – in person, online or hybrid.
+category: collaboration-productivity
+tags: [workshop, facilitering, agenda, dubbeldiamanten, Liberating Structures, prioritering, medborgardialog, hybridmöte, psykologisk trygghet]
+audiences: [projektledare, verksamhetsutvecklare, chefer, utredare, hr-specialister, kommunikatorer, medarbetare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör en agenda för en halvdagsworkshop om vår verksamhetsplan.
+  - Hur kan vi låta alla komma till tals i en workshop med 40 deltagare?
+  - Planera en hybrid medborgardialog om den nya parken.
+  - Vilken prioriteringsmetod ska vi använda och vem beslutar egentligen?
+inputs:
+  - Syfte, fråga och beställare
+  - Deltagare, tid, plats och format
+  - Ramar och beslutsmandat
+outputs:
+  - Workshopplan med syfte, resultat och mandat
+  - Agenda minut för minut
+  - Facilitatorsmanus
+  - Dokumentationsmall och uppföljningsplan
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: Allmänt metodstöd. Risker är otydligt beslutsmandat, skenbar delaktighet och missad förhandlingsskyldighet enligt MBL – hanteras genom krav på uttalat mandat och hänvisning till HR och fackliga företrädare. Inga personuppgifter krävs.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [double-diamond, liberating-structures, kaner-facilitators-guide, iaf-core-competencies, edmondson-1999, diehl-stroebe-1987, oecd-citizen-participation-guidelines-2022, mbl-1976-580, kommunallagen-2017-725, barnkonventionen-lag-2018-1197]
+upstream: []
+related: [motesforberedelse, motessammanfattning, intressentanalys, prioriteringsmatris, forandringsledning, samverkansplanering, processkartlaggning, arbetsmiljoanalys]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

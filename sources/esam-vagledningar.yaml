@@ -12,6 +12,7 @@ next_check: '2027-12-08'
 supports_skills:
 - ai-agentutvardering
 - beslutsunderlag
+- kravspecifikation
 supports_claims:
 - eSam har publicerat rättsliga uttalanden om bl.a. molntjänster, röjande vid utkontraktering och AI i offentlig förvaltning
 limitations: Uttalandena är inte bindande; djuplänkar ändras – använd rotadressen.

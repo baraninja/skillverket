@@ -1,0 +1,18 @@
+id: axe-core
+title: axe-core – tillgänglighetsmotor för automatisk testning
+author_org: Deque Systems (öppen källkod)
+url: https://github.com/dequelabs/axe-core
+type: verktyg
+normative_status: etablerad-praxis
+published: null
+version: Löpande (ny minor-version var 3–5 månad)
+license_or_reuse: Mozilla Public License 2.0
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- tillganglighetsgranskning
+supports_claims:
+- axe-core har regler för WCAG 2.0, 2.1 och 2.2 på nivå A, AA och AAA samt god praxis
+- Leverantören anger att axe-core i genomsnitt hittar 57 procent av WCAG-problemen automatiskt
+limitations: 57-procentssiffran är leverantörens egen; mäter förekomster, inte typer av brister.
+verification_status: verified

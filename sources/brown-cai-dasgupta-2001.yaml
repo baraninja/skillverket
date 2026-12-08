@@ -1,0 +1,18 @@
+id: brown-cai-dasgupta-2001
+title: Interval Estimation for a Binomial Proportion
+author_org: Brown LD, Cai TT, DasGupta A (Statistical Science 16(2):101–133)
+url: https://doi.org/10.1214/ss/1009213286
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2001'
+version: null
+license_or_reuse: Förlagsartikel – sammanfatta med egna ord
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- enkatanalys
+supports_claims:
+- Det vanliga Wald-intervallet för andelar har oregelbunden täckning; Wilson- eller Jeffreys-intervall rekommenderas för små
+  urval och Agresti–Coull för större.
+limitations: Förutsätter sannolikhetsurval; säger inget om bortfallsfel.
+verification_status: verified

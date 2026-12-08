@@ -1,0 +1,49 @@
+id: malgruppsanpassning
+version: 0.1.0
+name:
+  sv: Målgruppsanpassning
+  en: Audience adaptation
+summary:
+  sv: Anpassa innehåll till förtroendevalda, invånare, professionella, media, barn, lättläst och andra språk med målgruppsanalys, kanalval och nivåsammanfattningar – och en trohetskontroll som säkrar att fakta och reservationer finns kvar.
+  en: Adapt content for elected officials, residents, professionals, media, children, easy-to-read and other languages through audience analysis, channel choice and layered summaries – with a fidelity check ensuring facts and caveats are preserved.
+category: communication-accessibility
+tags: [målgruppsanalys, kommunikation, sammanfattning, trohetskontroll, barn, lättläst, översättning, minoritetsspråk, kanalval]
+audiences: [kommunikatorer, utredare, handlaggare, analytiker, verksamhetsutvecklare, chefer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör om rapporten till en version för invånare och en för nämnden.
+  - Hur förklarar vi beslutet om ny skolskjutsregel för barn och föräldrar?
+  - Vilka målgrupper behöver vi nå med informationen om nya avfallsavgifter, och i vilka kanaler?
+  - Kontrollera att pressmeddelandet säger samma sak som utredningen.
+inputs:
+  - Källtext (rapport, beslut, utredning)
+  - Syfte och målgrupper
+  - Krav på språk, tillgänglighet eller kanaler
+outputs:
+  - Målgruppsanalys
+  - Nivåsammanfattningar
+  - Versioner per målgrupp med kanal och syfte
+  - Trohetskontroll av fakta, siffror och reservationer
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [document_reading]
+risk:
+  class: lag
+  notes: Allmänt kommunikationsstöd. Risker är förlorade reservationer, olika sanning för olika målgrupper och felaktiga översättningar – hanteras genom trohetskontroll, krav på samstämmighet och mänsklig granskning av översättningar. Personuppgifter ska avidentifieras.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [spraklagen-2009-600, minoritetslagen-2009-724, forvaltningslagen-2017-900, barnkonventionen-lag-2018-1197, mtm-lattlast, klarsprak-isof, myndigheternas-skrivregler, sprakradet-spraklagen-i-praktiken-2023, dos-lagen-2018-1937]
+upstream: []
+related: [klarsprak, lattlast, tillganglighetsgranskning, kommunikationsplanering, ledningssammanfattning, intressentanalys, barnkonsekvensanalys, presentationsdesign]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

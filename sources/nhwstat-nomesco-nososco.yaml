@@ -1,0 +1,17 @@
+id: nhwstat-nomesco-nososco
+title: Nordic Health and Welfare Statistics (NOMESCO-NOSOSCO)
+author_org: Nordiska hälsostatistikkommittén (NOMESCO) och Nordiska socialstatistikkommittén (NOSOSCO), sekretariat Nordregio
+url: https://nhwstat.org/database
+type: statistik
+normative_status: officiell-rekommendation
+published: null
+version: null
+license_or_reuse: Öppna data – ange källa
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- internationell-jamforelse
+supports_claims:
+- NOSOSCO tar fram jämförbar nordisk statistik om social trygghet och NOMESCO om hälsa och vård.
+limitations: Nationella definitioner och administrativa system skiljer sig; jämförbarheten varierar per indikator.
+verification_status: partially-verified

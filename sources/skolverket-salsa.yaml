@@ -1,0 +1,19 @@
+id: skolverket-salsa
+title: Salsa – en statistisk modell (Skolverkets arbetsverktyg för lokala sambandsanalyser)
+author_org: Skolverket
+url: https://www.skolverket.se/statistik-och-utvarderingar/statistik-om-forskola-och-skola/sok-statistik-om-forskola-skola-och-vuxenutbildning/salsa-en-statistisk-modell
+type: statistik
+normative_status: officiell-rekommendation
+published: '2025'
+version: Resultat för läsåret 2024/25
+license_or_reuse: Myndighetspublikation – citera kortare avsnitt med källhänvisning (2 kap. 22 § URL); statistiken får användas med källangivelse
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- skolresultatanalys
+supports_claims:
+- Salsa är en regressionsmodell som visar skolenheters slutbetygsresultat i årskurs 9 med hänsyn till föräldrarnas utbildningsnivå, andel nyinvandrade elever och andel pojkar
+- Skolverket anger att Salsa inte ska användas för att rangordna skolor
+- Skolenheter ingår bara om de har minst 15 elever i årskurs 9 och bakgrundsuppgifter för minst 75 procent av dem
+limitations: Modellen och dess bakgrundsvariabler har ändrats över tid; nytt betygssystem från 2028 kan påverka framtida jämförbarhet. Om Salsa publiceras för läsåret 2025/26 var inte kontrollerat.
+verification_status: verified

@@ -1,0 +1,18 @@
+id: gds-automatiska-verktyg-2017
+title: What we found when we tested tools on the world's least-accessible webpage
+author_org: Government Digital Service (GDS), Storbritannien – Accessibility blog (Mehmet Duran)
+url: https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/
+type: etablerad-praxis
+normative_status: etablerad-praxis
+published: '2017-02-24'
+version: ''
+license_or_reuse: Open Government Licence v3.0 (gov.uk-innehåll) – kontrollera vid återanvändning
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- tillganglighetsgranskning
+supports_claims:
+- I en test av tio automatiska verktyg på en sida med 143 avsiktliga brister hittade det bästa verktyget cirka 40 procent, och 29 procent hittades inte av något verktyg
+- Automatiska verktyg bör kombineras med manuell granskning, expertgranskning och användartest
+limitations: Testsidan var konstruerad och verktygen har utvecklats sedan 2017; siffrorna ska inte generaliseras.
+verification_status: verified
