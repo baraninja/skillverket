@@ -1,0 +1,17 @@
+bristfalligt-diagram.svg: 5 kritiska, 10 viktiga, 1 förbättringar.
+  [kritiskt] Kontrast 1,32:1 för text #FFFFFF på #F0E442 (krav 4,5:1) – 1 textelement, t.ex. "93,5".
+  [kritiskt] Kontrast 1,74:1 för text #C4C4C4 på #FFFFFF (krav 4,5:1) – 4 textelement, t.ex. "85 %".
+  [kritiskt] Kontrast 1,92:1 för text #BBBBBB på #FFFFFF (krav 4,5:1) – 1 textelement, t.ex. "Andel nöjda brukare, procent. ".
+  [kritiskt] Kontrast 2,17:1 för text #B0B0B0 på #FFFFFF (krav 4,5:1) – 6 textelement, t.ex. "Norra stadsdelen".
+  [kritiskt] Staplarna utgår från axelvärdet 85 i stället för 0 (trunkerad värdeaxel).
+  [viktigt] SVG:n saknar <title> (och aria-label).
+  [viktigt] Texterna "Norra stadsdelen" och "Östra stadsdelen" överlappar (ca 8 %).
+  [viktigt] Texterna "Östra stadsdelen" och "Södra stadsdelen" överlappar (ca 8 %).
+  [viktigt] Texterna "Södra stadsdelen" och "Västra stadsdelen" överlappar (ca 12 %).
+  [viktigt] Texterna "Västra stadsdelen" och "Centrala staden" överlappar (ca 9 %).
+  [viktigt] 5 textelement är mindre än 12 px vid avsedd storlek (minst 9,0 px), t.ex. "85 %".
+  [viktigt] Kontrast 3,40:1 för text #FFFFFF på #2CA02C (krav 4,5:1) – 2 textelement, t.ex. "91,2".
+  [viktigt] Färger som kan förväxlas vid nedsatt färgseende: #D62728/#2CA02C (deuteranopi, ΔE 7,3)
+  [viktigt] Grafiska objekt med låg kontrast mot bakgrunden: #F0E442 (1,32:1)
+  [viktigt] Ingen källangivelse hittades i grafiken.
+  [förbättring] SVG:n saknar <desc>.

@@ -1,0 +1,18 @@
+id: nngroup-service-blueprint-2017
+title: Service Blueprints – Definition
+author_org: Nielsen Norman Group (Sarah Gibbons)
+url: https://www.nngroup.com/articles/service-blueprints-definition/
+type: etablerad-praxis
+normative_status: etablerad-praxis
+published: '2017-08-27'
+version: granskad 2026-07-15
+license_or_reuse: Upphovsrättsskyddad – återge inte text, hänvisa och sammanfatta med egna ord.
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- visuella-diagram
+supports_claims:
+- En tjänstekarta (service blueprint) består av kundens handlingar, frontstage- och backstagehandlingar, stödprocesser och bevis
+- Interaktionslinjen, synlighetslinjen och den interna interaktionslinjen skiljer kundkontakt, det kunden ser och stödet bakom
+limitations: Artikeln placerar bevis längst ned; många läroböcker (efter Bitner m.fl.) placerar fysiska bevis överst, vilket skillen gör.
+verification_status: verified

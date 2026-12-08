@@ -1,0 +1,66 @@
+{
+ "typ": "intervall",
+ "designuttryck": "vetenskaplig",
+ "titel": "Skillnaderna i bemötande ryms ofta inom den statistiska osäkerheten",
+ "underrubrik": "Andel (%) av hemtjänsttagare 65+ som uppger att de alltid får ett bra bemötande, 2025, med osäkerhetsintervall.",
+ "kalla": "Källa: Kolada (RKA), nyckeltal U21466 och osäkerhetstal N21451; ursprungligen Socialstyrelsens brukarundersökning.",
+ "fotnot": "Intervallet är punktskattningen ± Koladas osäkerhetstal. Överlappande intervall betyder att skillnaden kan bero på slumpen.",
+ "format": {
+  "decimaler": 1,
+  "suffix": " %"
+ },
+ "data": {
+  "kategorier": [
+   "Uppsala",
+   "Linköping",
+   "Jönköping",
+   "Örebro",
+   "Västerås",
+   "Umeå"
+  ],
+  "serier": [
+   {
+    "namn": "2025",
+    "varden": [
+     63.0,
+     63.4,
+     71.9,
+     65.9,
+     66.4,
+     66.3
+    ],
+    "lo": [
+     60.2,
+     60.7,
+     69.3,
+     63.0,
+     63.6,
+     63.1
+    ],
+    "hi": [
+     65.8,
+     66.2,
+     74.5,
+     68.8,
+     69.3,
+     69.4
+    ],
+    "intervall_namn": "osäkerhetsintervall"
+   }
+  ],
+  "referens": {
+   "namn": "Riket",
+   "varde": 66.7
+  },
+  "markera": [
+   "Jönköping"
+  ],
+  "x_titel": "Andel (%)"
+ },
+ "datakalla": {
+  "api": "https://api.kolada.se/v3/data/kpi/U21466,N21451/municipality/0000,0380,0580,0680,1880,1980,2480/year/2025",
+  "hamtad": "2026-12-08",
+  "licens": "Fri användning med källangivelse 'Källa: Kolada'",
+  "bearbetning": "Intervall = värde ± osäkerhetstal."
+ }
+}

@@ -1,0 +1,18 @@
+# Demonstrationer för galleriet. SCB-data hämtad 2026-12-08 via PxWebApi (BefolkningNy); övriga uppgifter är fiktiva och märkta.
+demos:
+  - id: namndunderlag
+    title: Nämndunderlag om äldreomsorgens kapacitet (institutionell)
+    description: Stram nämndpresentation utan rörelse – länkad dagordning, budskapsrubriker, nyckeltal, linjediagram med SCB-data, jämförelse av alternativ, tabell och beslutsbild. Fiktiv Exempelkommun.
+    command: ["{python}", "scripts/bygg_presentation.py", "tests/demo/namndunderlag.json", "--out", "{out}/namndunderlag.pptx"]
+    outputs: [namndunderlag.pptx]
+    preview: namndunderlag.pptx
+    expression: institutionell
+    data_sources: [scb-pxwebapi-2]
+  - id: keynote
+    title: Tio och en halv miljon – keynote om befolkningen (cinematisk)
+    description: Mörk keynote med stora tal, avsnittsbilder, linje-, stapel- och ringdiagram, ikonkort, övergångar och animationer i följd.
+    command: ["{python}", "scripts/bygg_presentation.py", "tests/demo/keynote.json", "--out", "{out}/keynote.pptx"]
+    outputs: [keynote.pptx]
+    preview: keynote.pptx
+    expression: cinematisk
+    data_sources: [scb-pxwebapi-2]

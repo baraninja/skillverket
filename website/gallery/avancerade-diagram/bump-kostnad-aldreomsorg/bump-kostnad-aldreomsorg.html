@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jönköping har haft högst kostnad per äldre sedan 2023</title>
+<style>
+:root { --bg:#FFFFFF; --text:#16202A; --muted:#5B6B7A; --accent:#005A8D; --panel:#F1F4F7; --grid:#E3E4E5; --on-accent:#FFFFFF; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, Arial, sans-serif; line-height: 1.45; }
+main { max-width: 1048px; margin: 0 auto; padding: 24px; }
+.chart { position: relative; }
+.chart svg { width: 100%; height: auto; display: block; }
+.chart svg:focus { outline: none; }
+.chart svg:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.mark.is-focus { stroke: var(--text) !important; stroke-width: 2.5px !important; }
+.dim:not([opacity="0"]) { opacity: .08 !important; transition: opacity .2s; }
+.tip { position: absolute; pointer-events: none; background: var(--text); color: var(--bg); padding: 6px 9px; border-radius: 4px; font-size: 14px; max-width: 320px; box-shadow: 0 4px 14px rgba(0,0,0,.18); transform: translate(-50%, calc(-100% - 12px)); white-space: normal; z-index: 5; }
+.tip[hidden] { display: none; }
+.toggles, .player, .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+button { font: inherit; font-size: 14px; padding: 6px 12px; border-radius: 4px; border: 1px solid var(--muted); background: var(--bg); color: var(--text); cursor: pointer; min-height: 36px; }
+button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+button:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+input[type=range] { width: min(420px, 60vw); accent-color: var(--accent); }
+details { margin-top: 10px; border-top: 1px solid var(--grid); padding-top: 8px; }
+summary { cursor: pointer; font-weight: 600; padding: 6px 0; }
+table { border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; margin: 8px 0 16px; }
+th, td { border-bottom: 1px solid var(--grid); padding: 5px 10px; text-align: right; }
+th:first-child, thead th:first-child { text-align: left; }
+thead th { border-bottom: 2px solid var(--text); }
+.hint { color: var(--muted); font-size: 13px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+@media print { .toggles, .player, .actions, .hint { display: none; } details { display: block; } details > * { display: block; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<main>
+<div class="chart" id="chart"><svg viewBox="0 0 1000 620" width="1000" height="620" role="img" aria-labelledby="aivc-t aivc-d" font-family="&#x27;Segoe UI&#x27;, system-ui, Arial, sans-serif" style="--aiv-heading:&#x27;Segoe UI&#x27;, system-ui, Arial, sans-serif">
+<title id="aivc-t">Jönköping har haft högst kostnad per äldre sedan 2023</title>
+<desc id="aivc-d">Rangdiagram (bump chart): Jönköping har haft högst kostnad per äldre sedan 2023. Störst klättring: Linköping från plats 6 till 4; störst fall: Uppsala från plats 4 till 6. Källa: Kolada (RKA), nyckeltal N20007 (SCB:s räkenskapssammandrag).</desc>
+<defs><pattern id="aiv-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#DADBDD"/><line x1="0" y1="0" x2="0" y2="6" stroke="#B4B8BB" stroke-width="1.6"/></pattern></defs>
+<style>text { font-variant-numeric: tabular-nums; } .halo, text.mark { paint-order: stroke; stroke: #FFFFFF; stroke-width: 3px; stroke-linejoin: round; } </style>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="32" y="61" font-size="23" fill="#16202A" text-anchor="start" font-weight="700" font-family="var(--aiv-heading, inherit)">Jönköping har haft högst kostnad per äldre sedan 2023</text>
+<text x="32" y="88.58" font-size="14.5" fill="#5B6B7A" text-anchor="start">Rangordning efter kostnad för äldreomsorg per invånare 65+, sex kommuner, 2018–2025 (1 = högst kostnad).</text>
+<text x="32" y="596" font-size="11.5" fill="#5B6B7A" text-anchor="start" font-weight="700">Källa: Kolada (RKA), nyckeltal N20007 (SCB:s räkenskapssammandrag).</text>
+<text x="32" y="579.9" font-size="11.5" fill="#5B6B7A" text-anchor="start">Rang 1 = högst kostnad per invånare 65+.</text>
+<text x="132.77" y="122.57" font-size="12.5" fill="#5B6B7A" text-anchor="middle" font-weight="700">2018</text>
+<text x="237.69" y="122.57" font-size="12.5" fill="#5B6B7A" text-anchor="middle" font-weight="700">2019</text>
+<text x="342.61" y="122.57" font-size="12.5" fill="#5B6B7A" text-anchor="middle" font-weight="700">2020</text>
+<text x="447.54" y="122.57" font-size="12.5" fill="#5B6B7A" text-anchor="middle" font-weight="700">2021</text>
+<text x="552.46" y="122.57" font-size="12.5" fill="#5B6B7A" text-anchor="middle" font-weight="700">2022</text>
+<text x="657.39" y="122.57" font-size="12.5" fill="#5B6B7A" text-anchor="middle" font-weight="700">2023</text>
+<text x="762.31" y="122.57" font-size="12.5" fill="#5B6B7A" text-anchor="middle" font-weight="700">2024</text>
+<text x="867.23" y="122.57" font-size="12.5" fill="#5B6B7A" text-anchor="middle" font-weight="700">2025</text>
+<polyline points="132.77,380.11 237.69,539.8 342.61,539.8 447.54,539.8 552.46,539.8 657.39,459.95 762.31,539.8 867.23,539.8" fill="none" stroke="#DADBDD" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-series="Uppsala"/>
+<circle cx="132.77" cy="380.11" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Uppsala" data-key="Uppsala|2018" data-tip="Uppsala, 2018: rang 4 (58 048 kr)" class="mark"><title>Uppsala, 2018: rang 4 (58 048 kr)</title></circle>
+<circle cx="237.69" cy="539.8" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Uppsala" data-key="Uppsala|2019" data-tip="Uppsala, 2019: rang 6 (57 045 kr)" class="mark"><title>Uppsala, 2019: rang 6 (57 045 kr)</title></circle>
+<circle cx="342.61" cy="539.8" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Uppsala" data-key="Uppsala|2020" data-tip="Uppsala, 2020: rang 6 (58 483 kr)" class="mark"><title>Uppsala, 2020: rang 6 (58 483 kr)</title></circle>
+<circle cx="447.54" cy="539.8" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Uppsala" data-key="Uppsala|2021" data-tip="Uppsala, 2021: rang 6 (60 193 kr)" class="mark"><title>Uppsala, 2021: rang 6 (60 193 kr)</title></circle>
+<circle cx="552.46" cy="539.8" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Uppsala" data-key="Uppsala|2022" data-tip="Uppsala, 2022: rang 6 (63 038 kr)" class="mark"><title>Uppsala, 2022: rang 6 (63 038 kr)</title></circle>
+<circle cx="657.39" cy="459.95" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Uppsala" data-key="Uppsala|2023" data-tip="Uppsala, 2023: rang 5 (67 375 kr)" class="mark"><title>Uppsala, 2023: rang 5 (67 375 kr)</title></circle>
+<circle cx="762.31" cy="539.8" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Uppsala" data-key="Uppsala|2024" data-tip="Uppsala, 2024: rang 6 (68 709 kr)" class="mark"><title>Uppsala, 2024: rang 6 (68 709 kr)</title></circle>
+<circle cx="867.23" cy="539.8" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Uppsala" data-key="Uppsala|2025" data-tip="Uppsala, 2025: rang 6 (68 852 kr)" class="mark"><title>Uppsala, 2025: rang 6 (68 852 kr)</title></circle>
+<text x="116.77" y="384.11" font-size="12.5" fill="#5B6B7A" text-anchor="end" data-series="Uppsala">Uppsala</text>
+<text x="883.23" y="543.8" font-size="12.5" fill="#5B6B7A" text-anchor="start" data-series="Uppsala">Uppsala</text>
+<polyline points="132.77,140.57 237.69,140.57 342.61,220.42 447.54,300.26 552.46,300.26 657.39,300.26 762.31,300.26 867.23,300.26" fill="none" stroke="#DADBDD" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-series="Örebro"/>
+<circle cx="132.77" cy="140.57" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Örebro" data-key="Örebro|2018" data-tip="Örebro, 2018: rang 1 (65 525 kr)" class="mark"><title>Örebro, 2018: rang 1 (65 525 kr)</title></circle>
+<circle cx="237.69" cy="140.57" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Örebro" data-key="Örebro|2019" data-tip="Örebro, 2019: rang 1 (68 584 kr)" class="mark"><title>Örebro, 2019: rang 1 (68 584 kr)</title></circle>
+<circle cx="342.61" cy="220.42" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Örebro" data-key="Örebro|2020" data-tip="Örebro, 2020: rang 2 (67 501 kr)" class="mark"><title>Örebro, 2020: rang 2 (67 501 kr)</title></circle>
+<circle cx="447.54" cy="300.26" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Örebro" data-key="Örebro|2021" data-tip="Örebro, 2021: rang 3 (66 470 kr)" class="mark"><title>Örebro, 2021: rang 3 (66 470 kr)</title></circle>
+<circle cx="552.46" cy="300.26" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Örebro" data-key="Örebro|2022" data-tip="Örebro, 2022: rang 3 (69 599 kr)" class="mark"><title>Örebro, 2022: rang 3 (69 599 kr)</title></circle>
+<circle cx="657.39" cy="300.26" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Örebro" data-key="Örebro|2023" data-tip="Örebro, 2023: rang 3 (73 967 kr)" class="mark"><title>Örebro, 2023: rang 3 (73 967 kr)</title></circle>
+<circle cx="762.31" cy="300.26" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Örebro" data-key="Örebro|2024" data-tip="Örebro, 2024: rang 3 (76 047 kr)" class="mark"><title>Örebro, 2024: rang 3 (76 047 kr)</title></circle>
+<circle cx="867.23" cy="300.26" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Örebro" data-key="Örebro|2025" data-tip="Örebro, 2025: rang 3 (76 663 kr)" class="mark"><title>Örebro, 2025: rang 3 (76 663 kr)</title></circle>
+<text x="116.77" y="144.57" font-size="12.5" fill="#5B6B7A" text-anchor="end" data-series="Örebro">Örebro</text>
+<text x="883.23" y="304.26" font-size="12.5" fill="#5B6B7A" text-anchor="start" data-series="Örebro">Örebro</text>
+<polyline points="132.77,459.95 237.69,459.95 342.61,459.95 447.54,380.11 552.46,380.11 657.39,380.11 762.31,380.11 867.23,459.95" fill="none" stroke="#DADBDD" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-series="Västerås"/>
+<circle cx="132.77" cy="459.95" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Västerås" data-key="Västerås|2018" data-tip="Västerås, 2018: rang 5 (57 536 kr)" class="mark"><title>Västerås, 2018: rang 5 (57 536 kr)</title></circle>
+<circle cx="237.69" cy="459.95" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Västerås" data-key="Västerås|2019" data-tip="Västerås, 2019: rang 5 (57 351 kr)" class="mark"><title>Västerås, 2019: rang 5 (57 351 kr)</title></circle>
+<circle cx="342.61" cy="459.95" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Västerås" data-key="Västerås|2020" data-tip="Västerås, 2020: rang 5 (60 989 kr)" class="mark"><title>Västerås, 2020: rang 5 (60 989 kr)</title></circle>
+<circle cx="447.54" cy="380.11" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Västerås" data-key="Västerås|2021" data-tip="Västerås, 2021: rang 4 (64 314 kr)" class="mark"><title>Västerås, 2021: rang 4 (64 314 kr)</title></circle>
+<circle cx="552.46" cy="380.11" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Västerås" data-key="Västerås|2022" data-tip="Västerås, 2022: rang 4 (68 051 kr)" class="mark"><title>Västerås, 2022: rang 4 (68 051 kr)</title></circle>
+<circle cx="657.39" cy="380.11" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Västerås" data-key="Västerås|2023" data-tip="Västerås, 2023: rang 4 (68 394 kr)" class="mark"><title>Västerås, 2023: rang 4 (68 394 kr)</title></circle>
+<circle cx="762.31" cy="380.11" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Västerås" data-key="Västerås|2024" data-tip="Västerås, 2024: rang 4 (72 752 kr)" class="mark"><title>Västerås, 2024: rang 4 (72 752 kr)</title></circle>
+<circle cx="867.23" cy="459.95" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Västerås" data-key="Västerås|2025" data-tip="Västerås, 2025: rang 5 (72 748 kr)" class="mark"><title>Västerås, 2025: rang 5 (72 748 kr)</title></circle>
+<text x="116.77" y="463.95" font-size="12.5" fill="#5B6B7A" text-anchor="end" data-series="Västerås">Västerås</text>
+<text x="883.23" y="463.95" font-size="12.5" fill="#5B6B7A" text-anchor="start" data-series="Västerås">Västerås</text>
+<polyline points="132.77,300.26 237.69,300.26 342.61,300.26 447.54,140.57 552.46,140.57 657.39,220.42 762.31,220.42 867.23,220.42" fill="none" stroke="#DADBDD" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" data-series="Umeå"/>
+<circle cx="132.77" cy="300.26" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Umeå" data-key="Umeå|2018" data-tip="Umeå, 2018: rang 3 (62 730 kr)" class="mark"><title>Umeå, 2018: rang 3 (62 730 kr)</title></circle>
+<circle cx="237.69" cy="300.26" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Umeå" data-key="Umeå|2019" data-tip="Umeå, 2019: rang 3 (65 706 kr)" class="mark"><title>Umeå, 2019: rang 3 (65 706 kr)</title></circle>
+<circle cx="342.61" cy="300.26" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Umeå" data-key="Umeå|2020" data-tip="Umeå, 2020: rang 3 (66 726 kr)" class="mark"><title>Umeå, 2020: rang 3 (66 726 kr)</title></circle>
+<circle cx="447.54" cy="140.57" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Umeå" data-key="Umeå|2021" data-tip="Umeå, 2021: rang 1 (70 863 kr)" class="mark"><title>Umeå, 2021: rang 1 (70 863 kr)</title></circle>
+<circle cx="552.46" cy="140.57" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Umeå" data-key="Umeå|2022" data-tip="Umeå, 2022: rang 1 (72 609 kr)" class="mark"><title>Umeå, 2022: rang 1 (72 609 kr)</title></circle>
+<circle cx="657.39" cy="220.42" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Umeå" data-key="Umeå|2023" data-tip="Umeå, 2023: rang 2 (78 861 kr)" class="mark"><title>Umeå, 2023: rang 2 (78 861 kr)</title></circle>
+<circle cx="762.31" cy="220.42" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Umeå" data-key="Umeå|2024" data-tip="Umeå, 2024: rang 2 (79 313 kr)" class="mark"><title>Umeå, 2024: rang 2 (79 313 kr)</title></circle>
+<circle cx="867.23" cy="220.42" r="4" fill="#DADBDD" stroke="#FFFFFF" stroke-width="1.5" data-series="Umeå" data-key="Umeå|2025" data-tip="Umeå, 2025: rang 2 (76 992 kr)" class="mark"><title>Umeå, 2025: rang 2 (76 992 kr)</title></circle>
+<text x="116.77" y="304.26" font-size="12.5" fill="#5B6B7A" text-anchor="end" data-series="Umeå">Umeå</text>
+<text x="883.23" y="224.42" font-size="12.5" fill="#5B6B7A" text-anchor="start" data-series="Umeå">Umeå</text>
+<polyline points="132.77,539.8 237.69,380.11 342.61,380.11 447.54,459.95 552.46,459.95 657.39,539.8 762.31,459.95 867.23,380.11" fill="none" stroke="#0072B2" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" data-series="Linköping"/>
+<circle cx="132.77" cy="539.8" r="10" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5" data-series="Linköping" data-key="Linköping|2018" data-tip="Linköping, 2018: rang 6 (57 535 kr)" class="mark"><title>Linköping, 2018: rang 6 (57 535 kr)</title></circle>
+<text x="132.77" y="543.8" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="700">6</text>
+<circle cx="237.69" cy="380.11" r="10" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5" data-series="Linköping" data-key="Linköping|2019" data-tip="Linköping, 2019: rang 4 (59 863 kr)" class="mark"><title>Linköping, 2019: rang 4 (59 863 kr)</title></circle>
+<text x="237.69" y="384.11" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="700">4</text>
+<circle cx="342.61" cy="380.11" r="10" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5" data-series="Linköping" data-key="Linköping|2020" data-tip="Linköping, 2020: rang 4 (61 262 kr)" class="mark"><title>Linköping, 2020: rang 4 (61 262 kr)</title></circle>
+<text x="342.61" y="384.11" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="700">4</text>
+<circle cx="447.54" cy="459.95" r="10" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5" data-series="Linköping" data-key="Linköping|2021" data-tip="Linköping, 2021: rang 5 (64 094 kr)" class="mark"><title>Linköping, 2021: rang 5 (64 094 kr)</title></circle>
+<text x="447.54" y="463.95" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="700">5</text>
+<circle cx="552.46" cy="459.95" r="10" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5" data-series="Linköping" data-key="Linköping|2022" data-tip="Linköping, 2022: rang 5 (66 899 kr)" class="mark"><title>Linköping, 2022: rang 5 (66 899 kr)</title></circle>
+<text x="552.46" y="463.95" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="700">5</text>
+<circle cx="657.39" cy="539.8" r="10" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5" data-series="Linköping" data-key="Linköping|2023" data-tip="Linköping, 2023: rang 6 (64 331 kr)" class="mark"><title>Linköping, 2023: rang 6 (64 331 kr)</title></circle>
+<text x="657.39" y="543.8" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="700">6</text>
+<circle cx="762.31" cy="459.95" r="10" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5" data-series="Linköping" data-key="Linköping|2024" data-tip="Linköping, 2024: rang 5 (71 830 kr)" class="mark"><title>Linköping, 2024: rang 5 (71 830 kr)</title></circle>
+<text x="762.31" y="463.95" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="700">5</text>
+<circle cx="867.23" cy="380.11" r="10" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5" data-series="Linköping" data-key="Linköping|2025" data-tip="Linköping, 2025: rang 4 (75 036 kr)" class="mark"><title>Linköping, 2025: rang 4 (75 036 kr)</title></circle>
+<text x="867.23" y="384.11" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="700">4</text>
+<text x="116.77" y="543.8" font-size="12.5" fill="#16202A" text-anchor="end" font-weight="700" data-series="Linköping">Linköping</text>
+<text x="883.23" y="384.11" font-size="12.5" fill="#16202A" text-anchor="start" font-weight="700" data-series="Linköping">Linköping</text>
+<polyline points="132.77,220.42 237.69,220.42 342.61,140.57 447.54,220.42 552.46,220.42 657.39,140.57 762.31,140.57 867.23,140.57" fill="none" stroke="#C48700" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" data-series="Jönköping"/>
+<circle cx="132.77" cy="220.42" r="10" fill="#C48700" stroke="#FFFFFF" stroke-width="1.5" data-series="Jönköping" data-key="Jönköping|2018" data-tip="Jönköping, 2018: rang 2 (64 883 kr)" class="mark"><title>Jönköping, 2018: rang 2 (64 883 kr)</title></circle>
+<text x="132.77" y="224.42" font-size="10.5" fill="#1A1A1A" text-anchor="middle" font-weight="700">2</text>
+<circle cx="237.69" cy="220.42" r="10" fill="#C48700" stroke="#FFFFFF" stroke-width="1.5" data-series="Jönköping" data-key="Jönköping|2019" data-tip="Jönköping, 2019: rang 2 (66 421 kr)" class="mark"><title>Jönköping, 2019: rang 2 (66 421 kr)</title></circle>
+<text x="237.69" y="224.42" font-size="10.5" fill="#1A1A1A" text-anchor="middle" font-weight="700">2</text>
+<circle cx="342.61" cy="140.57" r="10" fill="#C48700" stroke="#FFFFFF" stroke-width="1.5" data-series="Jönköping" data-key="Jönköping|2020" data-tip="Jönköping, 2020: rang 1 (70 107 kr)" class="mark"><title>Jönköping, 2020: rang 1 (70 107 kr)</title></circle>
+<text x="342.61" y="144.57" font-size="10.5" fill="#1A1A1A" text-anchor="middle" font-weight="700">1</text>
+<circle cx="447.54" cy="220.42" r="10" fill="#C48700" stroke="#FFFFFF" stroke-width="1.5" data-series="Jönköping" data-key="Jönköping|2021" data-tip="Jönköping, 2021: rang 2 (68 692 kr)" class="mark"><title>Jönköping, 2021: rang 2 (68 692 kr)</title></circle>
+<text x="447.54" y="224.42" font-size="10.5" fill="#1A1A1A" text-anchor="middle" font-weight="700">2</text>
+<circle cx="552.46" cy="220.42" r="10" fill="#C48700" stroke="#FFFFFF" stroke-width="1.5" data-series="Jönköping" data-key="Jönköping|2022" data-tip="Jönköping, 2022: rang 2 (72 244 kr)" class="mark"><title>Jönköping, 2022: rang 2 (72 244 kr)</title></circle>
+<text x="552.46" y="224.42" font-size="10.5" fill="#1A1A1A" text-anchor="middle" font-weight="700">2</text>
+<circle cx="657.39" cy="140.57" r="10" fill="#C48700" stroke="#FFFFFF" stroke-width="1.5" data-series="Jönköping" data-key="Jönköping|2023" data-tip="Jönköping, 2023: rang 1 (79 662 kr)" class="mark"><title>Jönköping, 2023: rang 1 (79 662 kr)</title></circle>
+<text x="657.39" y="144.57" font-size="10.5" fill="#1A1A1A" text-anchor="middle" font-weight="700">1</text>
+<circle cx="762.31" cy="140.57" r="10" fill="#C48700" stroke="#FFFFFF" stroke-width="1.5" data-series="Jönköping" data-key="Jönköping|2024" data-tip="Jönköping, 2024: rang 1 (82 807 kr)" class="mark"><title>Jönköping, 2024: rang 1 (82 807 kr)</title></circle>
+<text x="762.31" y="144.57" font-size="10.5" fill="#1A1A1A" text-anchor="middle" font-weight="700">1</text>
+<circle cx="867.23" cy="140.57" r="10" fill="#C48700" stroke="#FFFFFF" stroke-width="1.5" data-series="Jönköping" data-key="Jönköping|2025" data-tip="Jönköping, 2025: rang 1 (84 719 kr)" class="mark"><title>Jönköping, 2025: rang 1 (84 719 kr)</title></circle>
+<text x="867.23" y="144.57" font-size="10.5" fill="#1A1A1A" text-anchor="middle" font-weight="700">1</text>
+<text x="116.77" y="224.42" font-size="12.5" fill="#16202A" text-anchor="end" font-weight="700" data-series="Jönköping">Jönköping</text>
+<text x="883.23" y="144.57" font-size="12.5" fill="#16202A" text-anchor="start" font-weight="700" data-series="Jönköping">Jönköping</text>
+</svg><div class="tip" id="tip" role="status" hidden></div></div>
+<div class="toggles" role="group" aria-label="Visa eller dölj serier"><button type="button" aria-pressed="true" data-toggle="Uppsala">Uppsala</button><button type="button" aria-pressed="true" data-toggle="Örebro">Örebro</button><button type="button" aria-pressed="true" data-toggle="Västerås">Västerås</button><button type="button" aria-pressed="true" data-toggle="Umeå">Umeå</button><button type="button" aria-pressed="true" data-toggle="Linköping">Linköping</button><button type="button" aria-pressed="true" data-toggle="Jönköping">Jönköping</button></div>
+<p class="sr" aria-live="polite" id="live"></p>
+
+<div class="actions"><button type="button" id="csv">Ladda ned data (CSV)</button><span class="hint">Tangentbord: Tabba till diagrammet och bläddra med piltangenterna. Esc döljer etiketten.</span></div>
+<details><summary>Beskrivning av diagrammet</summary><p>Rangdiagram (bump chart): Jönköping har haft högst kostnad per äldre sedan 2023. Störst klättring: Linköping från plats 6 till 4; störst fall: Uppsala från plats 4 till 6. Källa: Kolada (RKA), nyckeltal N20007 (SCB:s räkenskapssammandrag).</p></details>
+<details><summary>Datatabell</summary><div style="overflow-x:auto"><table><caption class="sr">Jönköping har haft högst kostnad per äldre sedan 2023</caption><thead><tr><th scope="col">Namn</th><th scope="col">Rang 2018</th><th scope="col">Rang 2019</th><th scope="col">Rang 2020</th><th scope="col">Rang 2021</th><th scope="col">Rang 2022</th><th scope="col">Rang 2023</th><th scope="col">Rang 2024</th><th scope="col">Rang 2025</th></tr></thead><tbody><tr><th scope="row">Uppsala</th><td>4</td><td>6</td><td>6</td><td>6</td><td>6</td><td>5</td><td>6</td><td>6</td></tr><tr><th scope="row">Linköping</th><td>6</td><td>4</td><td>4</td><td>5</td><td>5</td><td>6</td><td>5</td><td>4</td></tr><tr><th scope="row">Jönköping</th><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td><td>1</td><td>1</td><td>1</td></tr><tr><th scope="row">Örebro</th><td>1</td><td>1</td><td>2</td><td>3</td><td>3</td><td>3</td><td>3</td><td>3</td></tr><tr><th scope="row">Västerås</th><td>5</td><td>5</td><td>5</td><td>4</td><td>4</td><td>4</td><td>4</td><td>5</td></tr><tr><th scope="row">Umeå</th><td>3</td><td>3</td><td>3</td><td>1</td><td>1</td><td>2</td><td>2</td><td>2</td></tr></tbody></table></div><p class="hint">Källa: Kolada (RKA), nyckeltal N20007 (SCB:s räkenskapssammandrag).</p></details>
+</main>
+<script type="application/json" id="aiv-data">{"frames": [], "labels": [], "csv": [["Namn", "Rang 2018", "Rang 2019", "Rang 2020", "Rang 2021", "Rang 2022", "Rang 2023", "Rang 2024", "Rang 2025"], ["Uppsala", 4, 6, 6, 6, 6, 5, 6, 6], ["Linköping", 6, 4, 4, 5, 5, 6, 5, 4], ["Jönköping", 2, 2, 1, 2, 2, 1, 1, 1], ["Örebro", 1, 1, 2, 3, 3, 3, 3, 3], ["Västerås", 5, 5, 5, 4, 4, 4, 4, 5], ["Umeå", 3, 3, 3, 1, 1, 2, 2, 2]], "file": "diagramdata.csv"}</script>
+<script>
+(function () {
+  "use strict";
+  var D = JSON.parse(document.getElementById("aiv-data").textContent);
+  var chart = document.getElementById("chart"), tip = document.getElementById("tip"), live = document.getElementById("live");
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var hidden = {};
+  var idx = -1;
+  function svg() { return chart.querySelector("svg"); }
+  function marks() { return Array.prototype.filter.call(svg().querySelectorAll("[data-tip]"), function (e) { return !e.classList.contains("dim"); }); }
+  function place(el) {
+    var r = el.getBoundingClientRect(), c = chart.getBoundingClientRect();
+    tip.style.left = (r.left + r.width / 2 - c.left) + "px";
+    tip.style.top = (r.top - c.top) + "px";
+  }
+  function show(el) { tip.textContent = el.getAttribute("data-tip"); tip.hidden = false; place(el); }
+  function hide() { tip.hidden = true; }
+  function bind() {
+    var s = svg();
+    s.setAttribute("tabindex", "0");
+    s.addEventListener("pointerover", function (e) { var m = e.target.closest("[data-tip]"); if (m) show(m); });
+    s.addEventListener("pointerout", function (e) { if (e.target.closest("[data-tip]")) hide(); });
+    s.addEventListener("keydown", function (e) {
+      var ms = marks(); if (!ms.length) return;
+      var k = e.key;
+      if (k === "Escape") { hide(); return; }
+      if (["ArrowRight", "ArrowDown", "ArrowLeft", "ArrowUp", "Home", "End"].indexOf(k) < 0) return;
+      e.preventDefault();
+      if (idx >= 0 && ms[idx]) ms[idx].classList.remove("is-focus");
+      if (k === "Home") idx = 0; else if (k === "End") idx = ms.length - 1;
+      else idx = (idx + ((k === "ArrowRight" || k === "ArrowDown") ? 1 : -1) + ms.length) % ms.length;
+      ms[idx].classList.add("is-focus"); show(ms[idx]); live.textContent = ms[idx].getAttribute("data-tip");
+    });
+    s.addEventListener("blur", function () { hide(); });
+    applyHidden();
+  }
+  function applyHidden() {
+    Array.prototype.forEach.call(svg().querySelectorAll("[data-series]"), function (el) {
+      var off = hidden[el.getAttribute("data-series")] && !el.hasAttribute("data-legend");
+      el.classList.toggle("dim", !!off);
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll("[data-toggle]"), function (b) {
+    b.addEventListener("click", function () {
+      var s = b.getAttribute("data-toggle"); hidden[s] = !hidden[s];
+      b.setAttribute("aria-pressed", hidden[s] ? "false" : "true"); applyHidden();
+      live.textContent = s + (hidden[s] ? " dold" : " visas");
+    });
+  });
+  document.getElementById("csv").addEventListener("click", function () {
+    var txt = D.csv.map(function (r) { return r.map(function (v) { v = String(v); return /[";\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }).join(";"); }).join("\r\n");
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob(["\ufeff" + txt], { type: "text/csv;charset=utf-8" }));
+    a.download = D.file; document.body.appendChild(a); a.click(); a.remove();
+  });
+  // Animering mellan bildrutor: interpolerar element med samma data-key.
+  var NUM = ["x", "y", "width", "height", "cx", "cy", "r", "x1", "x2", "y1", "y2"];
+  function go(i) {
+    var tmp = document.createElement("div"); tmp.innerHTML = D.frames[i];
+    var next = tmp.querySelector("svg"), cur = svg();
+    document.getElementById("flabel").textContent = D.labels[i];
+    document.getElementById("frame").setAttribute("aria-valuetext", D.labels[i]);
+    live.textContent = "Visar " + D.labels[i];
+    var done = false;
+    function swap() { if (done) return; done = true; cur.replaceWith(next); idx = -1; bind(); }
+    if (reduce) { swap(); return; }
+    var pairs = [];
+    Array.prototype.forEach.call(next.querySelectorAll("[data-key]"), function (n) {
+      var o = cur.querySelector('[data-key="' + CSS.escape(n.getAttribute("data-key")) + '"]');
+      if (!o) return;
+      var a = {};
+      NUM.forEach(function (p) { if (n.hasAttribute(p) && o.hasAttribute(p)) a[p] = [parseFloat(o.getAttribute(p)), parseFloat(n.getAttribute(p))]; });
+      pairs.push([o, a]);
+    });
+    var t0 = null, dur = 650;
+    var fl = cur.querySelector("[data-frame-label]"); if (fl) fl.textContent = D.labels[i];
+    function step(ts) {
+      if (t0 === null) t0 = ts;
+      var k = Math.min(1, (ts - t0) / dur), e = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+      pairs.forEach(function (p) { for (var q in p[1]) p[0].setAttribute(q, p[1][q][0] + (p[1][q][1] - p[1][q][0]) * e); });
+      if (k < 1 && !done) requestAnimationFrame(step); else swap();
+    }
+    requestAnimationFrame(step);
+    setTimeout(swap, dur + 200);  // reserv om webbläsaren stryper animationsramar
+  }
+  if (D.frames.length) {
+    var range = document.getElementById("frame"), play = document.getElementById("play"), timer = null;
+    range.addEventListener("input", function () { go(+range.value); });
+    play.addEventListener("click", function () {
+      if (timer) { clearInterval(timer); timer = null; play.textContent = "▶ Spela"; return; }
+      play.textContent = "❚❚ Pausa";
+      timer = setInterval(function () {
+        var v = (+range.value + 1) % D.frames.length; range.value = v; go(v);
+        if (v === D.frames.length - 1) { clearInterval(timer); timer = null; play.textContent = "▶ Spela"; }
+      }, reduce ? 1600 : 1100);
+    });
+  }
+  bind();
+})();
+</script>
+</body>
+</html>

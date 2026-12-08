@@ -1,0 +1,66 @@
+{
+ "typ": "koroplet",
+ "niva": "lan",
+ "uttryck": "institutionell",
+ "format": "staende",
+ "titel": "Folkmängden minskade bara i Västernorrlands och Norrbottens län",
+ "undertitel": "Förändring av folkmängden 2015–2025 per län, procent.",
+ "variabel": "Befolkningsförändring 2015–2025",
+ "enhet": "%",
+ "matt": "forandring",
+ "klassning": {
+  "metod": "manuell",
+  "granser": [
+   0,
+   4,
+   8
+  ]
+ },
+ "farg": {
+  "farger": [
+   "#D9A962",
+   "#C7E3DF",
+   "#5AAE9F",
+   "#01665E"
+  ]
+ },
+ "legendtext": "Procent",
+ "referens": {
+  "varde": 7.7,
+  "etikett": "Riket"
+ },
+ "kalla": "Källa: SCB, Befolkningstäthet, folkmängd och landareal (tabell TAB628, BE0101), folkmängd 31 december. Egen beräkning.",
+ "anmarkningar": [
+  "Från 2025 tillför SCB en liten slumpmässig osäkerhet (Cell Key Method) för röjandeskydd."
+ ],
+ "metadata": {
+  "kalla_url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB628/data?lang=sv&valueCodes[Region]=*&valueCodes[Kon]=1+2&valueCodes[ContentsCode]=BE0101U1,BE0101U2&valueCodes[Tid]=2015,2020,2025&outputFormat=json-stat2",
+  "tabell": "TAB628 (BE0101 Befolkningsstatistik)",
+  "hamtad": "2026-12-08",
+  "licens": "CC0 (SCB öppna data)",
+  "berakning": "Förändring = (folkmängd 2025 / folkmängd 2015 − 1) × 100"
+ },
+ "data": {
+  "01": 11.4,
+  "03": 15.9,
+  "04": 5.9,
+  "05": 6.0,
+  "06": 6.3,
+  "07": 6.1,
+  "08": 3.3,
+  "09": 6.0,
+  "10": 0.2,
+  "12": 9.9,
+  "13": 9.9,
+  "14": 7.8,
+  "17": 2.6,
+  "18": 6.0,
+  "19": 6.2,
+  "20": 1.8,
+  "21": 0.6,
+  "22": -1.3,
+  "23": 4.2,
+  "24": 5.9,
+  "25": -0.3
+ }
+}

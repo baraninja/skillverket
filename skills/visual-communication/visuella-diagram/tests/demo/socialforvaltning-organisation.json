@@ -1,0 +1,27 @@
+{
+  "typ": "hierarki",
+  "titel": "Socialförvaltningens organisation",
+  "underrubrik": "Förvaltningsledning, stab och avdelningar med enheter. Exempelkommun, 2027.",
+  "kalla": "Fiktivt exempel (Exempelkommun) för demonstration. Inga personnamn används.",
+  "uttryck": "institutionell",
+  "nodbredd": 138,
+  "noder": [
+    {"id": "fc", "text": "Socialchef", "beskrivning": "Förvaltningsledning"},
+    {"id": "stab", "text": "Stab", "beskrivning": "Ekonomi, HR, kvalitet", "over": "fc", "typ": "stab"},
+    {"id": "ifo", "text": "Individ- och familjeomsorg", "over": "fc"},
+    {"id": "aldre", "text": "Äldreomsorg", "over": "fc"},
+    {"id": "lss", "text": "Funktionsstöd", "over": "fc"},
+    {"id": "ifo1", "text": "Barn och unga", "over": "ifo"},
+    {"id": "ifo2", "text": "Vuxen och missbruk", "over": "ifo"},
+    {"id": "ifo3", "text": "Ekonomiskt bistånd", "over": "ifo"},
+    {"id": "ifo4", "text": "Mottagning", "over": "ifo"},
+    {"id": "a1", "text": "Hemtjänst norr", "over": "aldre"},
+    {"id": "a2", "text": "Hemtjänst söder", "over": "aldre"},
+    {"id": "a3", "text": "Särskilt boende", "over": "aldre"},
+    {"id": "a4", "text": "Biståndshandläggning", "over": "aldre"},
+    {"id": "l1", "text": "Bostad med särskild service", "over": "lss"},
+    {"id": "l2", "text": "Daglig verksamhet", "over": "lss"},
+    {"id": "l3", "text": "Personlig assistans", "over": "lss"},
+    {"id": "l4", "text": "LSS-handläggning", "over": "lss"}
+  ]
+}

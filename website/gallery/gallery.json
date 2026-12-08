@@ -1,0 +1,1051 @@
+{
+ "generated": "2026-12-08",
+ "demos": [
+  {
+   "skill": "avancerade-diagram",
+   "skill_name": "Avancerad datavisualisering",
+   "category": "visual-communication",
+   "id": "beeswarm-hemtjanst-kommuner",
+   "title": "Nöjdhet med hemtjänsten i 289 kommuner – svärmdiagram",
+   "description": "En punkt per kommun med median, riket och tre markerade kommuner. Interaktiv HTML med verktygstips och tabell.",
+   "expression": "datadriven",
+   "data_sources": [
+    "kolada-api-v3"
+   ],
+   "files": [
+    "beeswarm-hemtjanst-kommuner.html"
+   ],
+   "previews": [
+    "forhand-beeswarm-hemtjanst-kommuner.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "avancerade-diagram",
+   "skill_name": "Avancerad datavisualisering",
+   "category": "visual-communication",
+   "id": "befolkningspyramid",
+   "title": "Befolkningspyramid 2025 med framskrivning 2040",
+   "description": "Andel av hela befolkningen per åldersgrupp och kön, framskrivningen som kontur. PNG via matplotlib (fungerar i Copilots kodmiljö) och PDF.",
+   "expression": "datadriven",
+   "data_sources": [
+    "scb-pxwebapi-2",
+    "scb-befolkningsframskrivning-2026"
+   ],
+   "files": [
+    "befolkningspyramid.png",
+    "befolkningspyramid.pdf"
+   ],
+   "previews": [
+    "forhand-befolkningspyramid.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "avancerade-diagram",
+   "skill_name": "Avancerad datavisualisering",
+   "category": "visual-communication",
+   "id": "befolkningspyramid-animerad",
+   "title": "Åldersstrukturen 2025–2070 – animerad pyramid",
+   "description": "Tio bildrutor med reglage och uppspelning, 2025 som kontur. Spelas bara på begäran och respekterar reducerad rörelse. Interaktiv HTML.",
+   "expression": "datadriven",
+   "data_sources": [
+    "scb-pxwebapi-2",
+    "scb-befolkningsframskrivning-2026"
+   ],
+   "files": [
+    "befolkningspyramid-animerad.html"
+   ],
+   "previews": [
+    "forhand-befolkningspyramid-animerad.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "avancerade-diagram",
+   "skill_name": "Avancerad datavisualisering",
+   "category": "visual-communication",
+   "id": "bump-kostnad-aldreomsorg",
+   "title": "Rangordning efter kostnad för äldreomsorg – rangdiagram",
+   "description": "Sex kommuner 2018–2025 med värden i verktygstipsen. Interaktiv HTML.",
+   "expression": "datadriven",
+   "data_sources": [
+    "kolada-api-v3"
+   ],
+   "files": [
+    "bump-kostnad-aldreomsorg.html"
+   ],
+   "previews": [
+    "forhand-bump-kostnad-aldreomsorg.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "avancerade-diagram",
+   "skill_name": "Avancerad datavisualisering",
+   "category": "visual-communication",
+   "id": "heatmap-doda-per-manad",
+   "title": "Döda per månad 2000–2025 – värmekarta",
+   "description": "Säsongsmönster och pandemiåren med annoteringar och klassad skala. SVG.",
+   "expression": "redaktionell",
+   "data_sources": [
+    "scb-pxwebapi-2"
+   ],
+   "files": [
+    "heatmap-doda-per-manad.svg"
+   ],
+   "previews": [
+    "forhand-heatmap-doda-per-manad.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "avancerade-diagram",
+   "skill_name": "Avancerad datavisualisering",
+   "category": "visual-communication",
+   "id": "intervall-bemotande",
+   "title": "Bemötande i hemtjänsten med osäkerhetsintervall",
+   "description": "Prickdiagram med Koladas felmarginal, riket som referenslinje och markerad kommun. PNG.",
+   "expression": "vetenskaplig",
+   "data_sources": [
+    "kolada-api-v3"
+   ],
+   "files": [
+    "intervall-bemotande.png"
+   ],
+   "previews": [
+    "forhand-intervall-bemotande.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "avancerade-diagram",
+   "skill_name": "Avancerad datavisualisering",
+   "category": "visual-communication",
+   "id": "kalender-exempelkommun",
+   "title": "Kalenderheatmap – ärenden per dag (fiktivt exempel)",
+   "description": "Exempelkommunens kontaktcenter dag för dag 2025, med ett saknat värde skrafferat. SVG.",
+   "expression": "pedagogisk",
+   "data_sources": [],
+   "files": [
+    "kalender-exempelkommun.svg"
+   ],
+   "previews": [
+    "forhand-kalender-exempelkommun.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "avancerade-diagram",
+   "skill_name": "Avancerad datavisualisering",
+   "category": "visual-communication",
+   "id": "linje-fodda-doda",
+   "title": "Födda och döda 2000–2025 – annoterat linjediagram",
+   "description": "Två serier med annoteringar och not om axelns utsnitt. Interaktiv HTML med serieväxling.",
+   "expression": "redaktionell",
+   "data_sources": [
+    "scb-pxwebapi-2"
+   ],
+   "files": [
+    "linje-fodda-doda.html"
+   ],
+   "previews": [
+    "forhand-linje-fodda-doda.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "avancerade-diagram",
+   "skill_name": "Avancerad datavisualisering",
+   "category": "visual-communication",
+   "id": "sankey-kommunernas-kostnader",
+   "title": "Kommunernas finansiering och kostnader 2025 – sankey",
+   "description": "Egen sankeylayout med tre led, balanskontroll per nod och färg per verksamhetsområde. SVG och interaktiv HTML.",
+   "expression": "institutionell",
+   "data_sources": [
+    "scb-pxwebapi-2",
+    "scb-rakenskapssammandrag"
+   ],
+   "files": [
+    "sankey-kommunernas-kostnader.svg",
+    "sankey-kommunernas-kostnader.html"
+   ],
+   "previews": [
+    "forhand-sankey-kommunernas-kostnader.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "avancerade-diagram",
+   "skill_name": "Avancerad datavisualisering",
+   "category": "visual-communication",
+   "id": "scenarier-migration",
+   "title": "Migrationsscenarier för Sveriges folkmängd",
+   "description": "Huvudalternativ och alternativ med hög och låg invandring; skillnaden mot huvudalternativet i etiketterna. PNG.",
+   "expression": "institutionell",
+   "data_sources": [
+    "scb-pxwebapi-2"
+   ],
+   "files": [
+    "scenarier-migration.png"
+   ],
+   "previews": [
+    "forhand-scenarier-migration.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "avancerade-diagram",
+   "skill_name": "Avancerad datavisualisering",
+   "category": "visual-communication",
+   "id": "slope-hemtjanst-nojdhet",
+   "title": "Nöjdhet med hemtjänsten 2019 och 2025 – lutningsdiagram",
+   "description": "Sex kommuner och riket, riket markerat. SVG.",
+   "expression": "datadriven",
+   "data_sources": [
+    "kolada-api-v3"
+   ],
+   "files": [
+    "slope-hemtjanst-nojdhet.svg"
+   ],
+   "previews": [
+    "forhand-slope-hemtjanst-nojdhet.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "avancerade-diagram",
+   "skill_name": "Avancerad datavisualisering",
+   "category": "visual-communication",
+   "id": "smamultiplar-nojdhet",
+   "title": "Nöjdhet med hemtjänsten 2018–2025 – småmultiplar",
+   "description": "Sex paneler med samma skala och riket som referens; glapp för år utan mätning. SVG.",
+   "expression": "datadriven",
+   "data_sources": [
+    "kolada-api-v3"
+   ],
+   "files": [
+    "smamultiplar-nojdhet.svg"
+   ],
+   "previews": [
+    "forhand-smamultiplar-nojdhet.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "avancerade-diagram",
+   "skill_name": "Avancerad datavisualisering",
+   "category": "visual-communication",
+   "id": "solfjader-befolkning",
+   "title": "Befolkningsframskrivning med osäkerhetsband – solfjäderdiagram",
+   "description": "Utfall 1990–2025, huvudalternativ med scenarioband från SCB:s alternativa antaganden och den nya framskrivningen som jämförelse. SVG och PDF.",
+   "expression": "vetenskaplig",
+   "data_sources": [
+    "scb-pxwebapi-2",
+    "scb-befolkningsframskrivning-2026"
+   ],
+   "files": [
+    "solfjader-befolkning.svg",
+    "solfjader-befolkning.pdf"
+   ],
+   "previews": [
+    "forhand-solfjader-befolkning.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "avancerade-diagram",
+   "skill_name": "Avancerad datavisualisering",
+   "category": "visual-communication",
+   "id": "treemap-nettokostnader",
+   "title": "Kommunernas nettokostnader per verksamhet – treemap",
+   "description": "Squarified treemap i två nivåer. Integritetskontrollen flaggar en negativ post och en grupp vars delar inte summerar. SVG.",
+   "expression": "datadriven",
+   "data_sources": [
+    "scb-pxwebapi-2",
+    "scb-rakenskapssammandrag"
+   ],
+   "files": [
+    "treemap-nettokostnader.svg"
+   ],
+   "previews": [
+    "forhand-treemap-nettokostnader.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "avancerade-diagram",
+   "skill_name": "Avancerad datavisualisering",
+   "category": "visual-communication",
+   "id": "vattenfall-exempelkommun",
+   "title": "Från budgeterat till faktiskt resultat – vattenfall (fiktivt exempel)",
+   "description": "Exempelkommunens resultatposter med kontroll av summan. SVG.",
+   "expression": "institutionell",
+   "data_sources": [],
+   "files": [
+    "vattenfall-exempelkommun.svg"
+   ],
+   "previews": [
+    "forhand-vattenfall-exempelkommun.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "dashboarddesign",
+   "skill_name": "Dashboards för verksamhetsuppföljning",
+   "category": "visual-communication",
+   "id": "aldreomsorg-kolada",
+   "title": "Verksamhetsuppföljning äldreomsorg (Kolada)",
+   "description": "Sex nyckeltal för sex kommuner och riket 2018–2025 – nöjdhet, väntetid, kontinuitet, kostnad och andel med hemtjänst – med fiktiva målnivåer, status med symbol och text, sparklines, diagram, tabell och kvalitetsnoter. Interaktiv HTML.",
+   "expression": "datadriven",
+   "data_sources": [
+    "kolada-api-v3"
+   ],
+   "files": [
+    "aldreomsorg-kolada.html"
+   ],
+   "previews": [
+    "forhand-aldreomsorg-kolada.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "dashboarddesign",
+   "skill_name": "Dashboards för verksamhetsuppföljning",
+   "category": "visual-communication",
+   "id": "exempelkommun-manadsuppfoljning",
+   "title": "Månadsuppföljning vård och omsorg (fiktivt exempel)",
+   "description": "Exempelkommunens fem enheter januari 2025–oktober 2026 – sjukfrånvaro, budgetavvikelse, timavlönade, kontinuitet, utförd tid och avvikelser – med jämförelse mot förra månaden, samma månad förra året och kommunen totalt. Interaktiv HTML.",
+   "expression": "pedagogisk",
+   "data_sources": [],
+   "files": [
+    "exempelkommun-manadsuppfoljning.html"
+   ],
+   "previews": [
+    "forhand-exempelkommun-manadsuppfoljning.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "dashboarddesign",
+   "skill_name": "Dashboards för verksamhetsuppföljning",
+   "category": "visual-communication",
+   "id": "grundskola-kolada",
+   "title": "Grundskolans resultat och kostnader (Kolada, CSV-indata)",
+   "description": "Behörighet, meritvärde och kostnad per elev för sex kommuner och riket 2019–2025, inläst från en separat CSV-fil i långt format. Interaktiv HTML.",
+   "expression": "institutionell",
+   "data_sources": [
+    "kolada-api-v3"
+   ],
+   "files": [
+    "grundskola-kolada.html"
+   ],
+   "previews": [
+    "forhand-grundskola-kolada.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "dokumentdesign",
+   "skill_name": "Dokumentdesign och rapportlayout i Word",
+   "category": "visual-communication",
+   "id": "beslutsunderlag-exempelkommun",
+   "title": "Visuellt beslutsunderlag – kvällsbemanning i hemtjänsten (fiktivt)",
+   "description": "Institutionell layout med omslag, innehållsförteckning, nyckeltal, beslutsruta, linjediagram, faktaruta, jämförelsetabell, stapeldiagram med markering, citat och noter. Word-dokument med formatmallar.",
+   "expression": "institutionell",
+   "data_sources": [],
+   "files": [
+    "beslutsunderlag-exempelkommun.docx"
+   ],
+   "previews": [],
+   "descriptions": {
+    "beslutsunderlag-exempelkommun.docx": "Word-dokument: 50 stycken, 2 tabeller, 2 bilder. Rubriker: Sammanfattning; Bakgrund; Alternativ; Kostnad per alternativ; Bedömning och rekommendation; Risker och osäkerheter; Konsekvenser; Noter"
+   },
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "dokumentdesign",
+   "skill_name": "Dokumentdesign och rapportlayout i Word",
+   "category": "visual-communication",
+   "id": "hemtjanst-kortrapport",
+   "title": "Kortrapport om hemtjänstens kostnad i sex kommuner (Kolada)",
+   "description": "Vetenskaplig layout byggd från ett Markdown-utkast – faktaruta, tabell med källrad, liggande stapeldiagram med riket markerat, citat och slutnoter. Verkliga nyckeltal N21006 och N21826.",
+   "expression": "vetenskaplig",
+   "data_sources": [
+    "kolada-api-v3"
+   ],
+   "files": [
+    "hemtjanst-kortrapport.docx"
+   ],
+   "previews": [],
+   "descriptions": {
+    "hemtjanst-kortrapport.docx": "Word-dokument: 30 stycken, 1 tabeller, 1 bilder. Rubriker: Sammanfattning; Kostnad per hemtjänsttagare; Beviljade timmar; Tolkning och förbehåll; Noter"
+   },
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "excel-rapport",
+   "skill_name": "Avancerade Excel-rapporter och Excel-dashboards",
+   "category": "visual-communication",
+   "id": "budget-exempelkommun",
+   "title": "Budgetuppföljning januari–oktober 2026 (fiktiv Exempelkommun)",
+   "description": "Utfall och budget per verksamhet och månad med summakolumn, härlett avvikelseblad som formel mellan bladen, regel för överskridanden och dashboard med verksamhetsval, cirkel- och stapeldiagram på summan för januari–oktober.",
+   "expression": "institutionell",
+   "data_sources": [],
+   "files": [
+    "budget-exempelkommun.xlsx"
+   ],
+   "previews": [],
+   "descriptions": {
+    "budget-exempelkommun.xlsx": "Excel-arbetsbok: Översikt (62×13, 4 diagram); Utfall (12×12, 1 diagram); Budget (12×12, 0 diagram); Avvikelse (13×12, 1 diagram); Data (101×4, 0 diagram); Om data (37×3, 0 diagram)"
+   },
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "excel-rapport",
+   "skill_name": "Avancerade Excel-rapporter och Excel-dashboards",
+   "category": "visual-communication",
+   "id": "hemtjanst-kolada",
+   "title": "Uppföljning av hemtjänsten i sex kommuner och riket 2019–2025 (Kolada)",
+   "description": "Arbetsbok med dashboard (kommunval, nyckeltalskort, linje-, kombinerat, stapel- och punktdiagram), tre rapportblad med formler, förändringskolumner, datastaplar, färgskala och jämförelse mot riket, datatabell och Om data med definitioner och kvalitetsnoter. Saknat värde visas som saknat.",
+   "expression": "datadriven",
+   "data_sources": [
+    "kolada-api-v3"
+   ],
+   "files": [
+    "hemtjanst-kolada.xlsx"
+   ],
+   "previews": [],
+   "descriptions": {
+    "hemtjanst-kolada.xlsx": "Excel-arbetsbok: Översikt (59×13, 4 diagram); Kostnad (17×10, 1 diagram); Täckning 80+ (16×9, 1 diagram); Timmar (17×9, 1 diagram); Data (148×7, 0 diagram); Om data (42×3, 0 diagram)"
+   },
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "grafisk-profil",
+   "skill_name": "Grafisk profil och designsystem",
+   "category": "visual-communication",
+   "id": "exempelkommun-pptx-tema",
+   "title": "PowerPoint-mall med Exempelkommuns tema",
+   "description": "16:9-mall där profilens färger och typsnitt är skrivna i Office-temat – titelbild, temafärger och typografi. Diagram som skapas i mallen får profilens palett.",
+   "expression": "institutionell",
+   "data_sources": [],
+   "files": [
+    "exempelkommun-mall.pptx"
+   ],
+   "previews": [
+    "forhand-exempelkommun-mall-01.png",
+    "forhand-exempelkommun-mall-02.png",
+    "forhand-exempelkommun-mall-03.png"
+   ],
+   "descriptions": {
+    "exempelkommun-mall.pptx": "PowerPoint: 3 bilder, 13.33×7.5 tum"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+  },
+  {
+   "skill": "grafisk-profil",
+   "skill_name": "Grafisk profil och designsystem",
+   "category": "visual-communication",
+   "id": "exempelkommun-stilguide",
+   "title": "Stilguide för den fiktiva profilen Exempelkommun",
+   "description": "HTML-stilguide med färger och användning, kontrasttabell (WCAG 2.2), palett med färgseendekontroll, sekventiell och divergerande skala, typografi, diagramexempel, logotypregler och tonalitet. Även CSS-variabler och matplotlib-stil.",
+   "expression": "institutionell",
+   "data_sources": [],
+   "files": [
+    "exempelkommun-stilguide.html",
+    "exempelkommun-tokens.css",
+    "exempelkommun-matplotlib.json",
+    "exempelkommun.mplstyle"
+   ],
+   "previews": [
+    "forhand-exempelkommun-stilguide.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "grafisk-profil",
+   "skill_name": "Grafisk profil och designsystem",
+   "category": "visual-communication",
+   "id": "exempelkommun-word-mall",
+   "title": "Word-mall med Exempelkommuns formatmallar",
+   "description": "Word-mall med tema, formatmallar för rubriker, brödtext, faktaruta och källrad, språk sv-SE och exempelinnehåll.",
+   "expression": "institutionell",
+   "data_sources": [],
+   "files": [
+    "exempelkommun-mall.docx"
+   ],
+   "previews": [],
+   "descriptions": {
+    "exempelkommun-mall.docx": "Word-dokument: 10 stycken, 0 tabeller, 0 bilder. Rubriker: Rubrik 1 – avsnitt; Rubrik 2 – underavsnitt; Rubrik 3 – del av underavsnitt"
+   },
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "infografik",
+   "skill_name": "Infografik, visuella sammanfattningar och illustration",
+   "category": "visual-communication",
+   "id": "befolkning-sverige-2025",
+   "title": "Sveriges befolkning 2025 – infografik",
+   "description": "A4-affisch med hjältetal, nyckeltal, piktogram (2 av 10 födda utomlands), åldersstaplar och linjediagram 2015–2025. SVG och redigerbar PPTX.",
+   "expression": "datadriven",
+   "data_sources": [
+    "scb-pxwebapi-2"
+   ],
+   "files": [
+    "befolkning-sverige-2025.svg",
+    "befolkning-sverige-2025.pptx"
+   ],
+   "previews": [
+    "forhand-befolkning-sverige-2025.png"
+   ],
+   "descriptions": {
+    "befolkning-sverige-2025.pptx": "PowerPoint: 1 bilder, 8.27×11.69 tum"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+  },
+  {
+   "skill": "infografik",
+   "skill_name": "Infografik, visuella sammanfattningar och illustration",
+   "category": "visual-communication",
+   "id": "bostadsbyggande-isometrisk",
+   "title": "Färdigställda bostäder 2018–2025 – isometrisk infografik",
+   "description": "A4 liggande med isometriska kubstaplar (1 kub = 5 000 bostäder), hjältetal för förändringen och nyckeltal per hustyp. SVG och PPTX.",
+   "expression": "illustrativ",
+   "data_sources": [
+    "scb-pxwebapi-2"
+   ],
+   "files": [
+    "bostadsbyggande-isometrisk.svg",
+    "bostadsbyggande-isometrisk.pptx"
+   ],
+   "previews": [
+    "forhand-bostadsbyggande-isometrisk.png"
+   ],
+   "descriptions": {
+    "bostadsbyggande-isometrisk.pptx": "PowerPoint: 1 bilder, 11.69×8.27 tum"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+  },
+  {
+   "skill": "infografik",
+   "skill_name": "Infografik, visuella sammanfattningar och illustration",
+   "category": "visual-communication",
+   "id": "lagstiftningskedjan-tidslinje",
+   "title": "Så blir en lag – tidslinje",
+   "description": "Pedagogisk 16:9-bild med lagstiftningskedjans steg, processen i riksdagen och en faktaruta. Tidplanen är ett påhittat exempel. SVG och PPTX.",
+   "expression": "pedagogisk",
+   "data_sources": [
+    "regeringen-lagstiftningskedjan",
+    "riksdagen-beslutar-om-lagar"
+   ],
+   "files": [
+    "lagstiftningskedjan-tidslinje.svg",
+    "lagstiftningskedjan-tidslinje.pptx"
+   ],
+   "previews": [
+    "forhand-lagstiftningskedjan-tidslinje.png"
+   ],
+   "descriptions": {
+    "lagstiftningskedjan-tidslinje.pptx": "PowerPoint: 1 bilder, 13.33×7.5 tum"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+  },
+  {
+   "skill": "kartvisualisering",
+   "skill_name": "Kartvisualisering",
+   "category": "visual-communication",
+   "id": "aldreboende-kolada",
+   "title": "Nöjdhet med äldreboendet per kommun 2024 (Kolada)",
+   "description": "Koroplet med naturliga brytpunkter, skyddat värde och saknade värden markerade, riket som referens. PNG via matplotlib (fungerar i Copilots kodmiljö).",
+   "expression": "institutionell",
+   "data_sources": [
+    "kolada-api-v3"
+   ],
+   "files": [
+    "aldreboende-kolada.png"
+   ],
+   "previews": [
+    "forhand-aldreboende-kolada.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "kartvisualisering",
+   "skill_name": "Kartvisualisering",
+   "category": "visual-communication",
+   "id": "befolkning-kommun",
+   "title": "Befolkningsförändring per kommun 2015–2025",
+   "description": "Koroplet med divergerande skala (minskning–ökning), manuella klassgränser, inzoomningar för storstadsområdena och etiketter. SVG.",
+   "expression": "datadriven",
+   "data_sources": [
+    "scb-pxwebapi-2"
+   ],
+   "files": [
+    "befolkning-kommun.svg"
+   ],
+   "previews": [
+    "forhand-befolkning-kommun.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "kartvisualisering",
+   "skill_name": "Kartvisualisering",
+   "category": "visual-communication",
+   "id": "befolkning-lan",
+   "title": "Befolkningsförändring per län 2015–2025",
+   "description": "Länskarta med rangordnat stapeldiagram och riket som referenslinje. SVG.",
+   "expression": "institutionell",
+   "data_sources": [
+    "scb-pxwebapi-2"
+   ],
+   "files": [
+    "befolkning-lan.svg"
+   ],
+   "previews": [
+    "forhand-befolkning-lan.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "kartvisualisering",
+   "skill_name": "Kartvisualisering",
+   "category": "visual-communication",
+   "id": "behorighet-smamultiplar",
+   "title": "Behörighet till yrkesprogram 2023–2025 – små multiplar",
+   "description": "Tre kommunkartor med samma klassgränser och riket per år. SVG.",
+   "expression": "datadriven",
+   "data_sources": [
+    "kolada-api-v3"
+   ],
+   "files": [
+    "behorighet-smamultiplar.svg"
+   ],
+   "previews": [
+    "forhand-behorighet-smamultiplar.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "kartvisualisering",
+   "skill_name": "Kartvisualisering",
+   "category": "visual-communication",
+   "id": "folkmangd-symboler",
+   "title": "Folkmängd per kommun 2025 – proportionella symboler",
+   "description": "Absoluta tal som cirklar (yta proportionell mot värdet) med inzoomningar. SVG.",
+   "expression": "datadriven",
+   "data_sources": [
+    "scb-pxwebapi-2"
+   ],
+   "files": [
+    "folkmangd-symboler.svg"
+   ],
+   "previews": [
+    "forhand-folkmangd-symboler.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "kartvisualisering",
+   "skill_name": "Kartvisualisering",
+   "category": "visual-communication",
+   "id": "pendling-flode",
+   "title": "Pendlingsströmmar i Skåne 2021",
+   "description": "Flödeskarta med de 40 största strömmarna, linjebredd efter antal och pil mot arbetsställekommunen. SVG.",
+   "expression": "datadriven",
+   "data_sources": [
+    "scb-pxwebapi-2"
+   ],
+   "files": [
+    "pendling-flode.svg"
+   ],
+   "previews": [
+    "forhand-pendling-flode.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "kartvisualisering",
+   "skill_name": "Kartvisualisering",
+   "category": "visual-communication",
+   "id": "tathet-interaktiv",
+   "title": "Befolkningstäthet per kommun 2025 – interaktiv karta",
+   "description": "Fristående HTML med verktygstips, sökfält, tangentbordsnavigering, klassmarkering och datatabell.",
+   "expression": "datadriven",
+   "data_sources": [
+    "scb-pxwebapi-2"
+   ],
+   "files": [
+    "tathet-interaktiv.html"
+   ],
+   "previews": [
+    "forhand-tathet-interaktiv.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "presentationsdesign",
+   "skill_name": "Presentationsdesign och visuell berättelse",
+   "category": "visual-communication",
+   "id": "keynote",
+   "title": "Tio och en halv miljon – keynote om befolkningen (cinematisk)",
+   "description": "Mörk keynote med stora tal, avsnittsbilder, linje-, stapel- och ringdiagram, ikonkort, övergångar och animationer i följd.",
+   "expression": "cinematisk",
+   "data_sources": [
+    "scb-pxwebapi-2"
+   ],
+   "files": [
+    "keynote.pptx"
+   ],
+   "previews": [
+    "forhand-keynote-01.png",
+    "forhand-keynote-02.png",
+    "forhand-keynote-03.png",
+    "forhand-keynote-04.png",
+    "forhand-keynote-05.png",
+    "forhand-keynote-06.png"
+   ],
+   "descriptions": {
+    "keynote.pptx": "PowerPoint: 11 bilder, 13.33×7.5 tum"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+  },
+  {
+   "skill": "presentationsdesign",
+   "skill_name": "Presentationsdesign och visuell berättelse",
+   "category": "visual-communication",
+   "id": "namndunderlag",
+   "title": "Nämndunderlag om äldreomsorgens kapacitet (institutionell)",
+   "description": "Stram nämndpresentation utan rörelse – länkad dagordning, budskapsrubriker, nyckeltal, linjediagram med SCB-data, jämförelse av alternativ, tabell och beslutsbild. Fiktiv Exempelkommun.",
+   "expression": "institutionell",
+   "data_sources": [
+    "scb-pxwebapi-2"
+   ],
+   "files": [
+    "namndunderlag.pptx"
+   ],
+   "previews": [
+    "forhand-namndunderlag-01.png",
+    "forhand-namndunderlag-02.png",
+    "forhand-namndunderlag-03.png",
+    "forhand-namndunderlag-04.png",
+    "forhand-namndunderlag-05.png",
+    "forhand-namndunderlag-06.png"
+   ],
+   "descriptions": {
+    "namndunderlag.pptx": "PowerPoint: 11 bilder, 13.33×7.5 tum"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+  },
+  {
+   "skill": "presentationsforbattring",
+   "skill_name": "Förbättring av befintliga presentationer",
+   "category": "visual-communication",
+   "id": "analys-innan",
+   "title": "Analys av en problematisk lägesrapport (fiktiv)",
+   "description": "Avsiktligt bristfällig presentation i 4:3 – punktvägg i tre nivåer, saknad rubrik, liten grå text, överlapp, form utanför bilden, bild och diagram utan alt-text, dold bild med malltext. Analysen ger en prioriterad åtgärdslista och ett specifikationsutkast.",
+   "expression": "institutionell",
+   "data_sources": [],
+   "files": [
+    "innan.pptx",
+    "analys-innan.md",
+    "analys-innan.json",
+    "forbattringsspec-utkast.json"
+   ],
+   "previews": [
+    "forhand-innan-01.png",
+    "forhand-innan-02.png",
+    "forhand-innan-03.png",
+    "forhand-innan-04.png",
+    "forhand-innan-05.png",
+    "forhand-innan-06.png"
+   ],
+   "descriptions": {
+    "innan.pptx": "PowerPoint: 7 bilder, 10.0×7.5 tum"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+  },
+  {
+   "skill": "presentationsforbattring",
+   "skill_name": "Förbättring av befintliga presentationer",
+   "category": "visual-communication",
+   "id": "automatiska-rattningar",
+   "title": "Säkra automatiska rättningar (fiktiv)",
+   "description": "Samma presentation efter forbattra_pptx.py – höjd teckenstorlek, ensade typsnitt, form flyttad in, kontrast rättad och tomma platshållare borttagna – med ändringslogg och ny analys.",
+   "expression": "institutionell",
+   "data_sources": [],
+   "files": [
+    "efter-automatiskt.pptx",
+    "andringar.md",
+    "analys-efter.md"
+   ],
+   "previews": [
+    "forhand-efter-automatiskt-01.png",
+    "forhand-efter-automatiskt-02.png",
+    "forhand-efter-automatiskt-03.png",
+    "forhand-efter-automatiskt-04.png",
+    "forhand-efter-automatiskt-05.png",
+    "forhand-efter-automatiskt-06.png"
+   ],
+   "descriptions": {
+    "efter-automatiskt.pptx": "PowerPoint: 7 bilder, 10.0×7.5 tum"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+  },
+  {
+   "skill": "visuell-granskning",
+   "skill_name": "Visuell kvalitetsgranskning",
+   "category": "visual-communication",
+   "id": "bristfallig-presentation",
+   "title": "Granskning av en avsiktligt bristfällig presentation",
+   "description": "Sex bilder med inplanterade fel – saknad rubrik, textvägg i versaler, trunkerad axel, rött/grönt, överlappande text, låg kontrast, cirkeldiagram som summerar till 104 %, tabell utan rubrikrad och en siffra som avviker från källunderlaget. Rapporten visar förhandsvisningen (approximativ) av varje bild bredvid prioriterade fynd med åtgärder. Fiktiva siffror.\n",
+   "expression": "datadriven",
+   "data_sources": [],
+   "files": [
+    "bristfallig.pptx",
+    "granskning.html",
+    "granskning.json",
+    "granskning.md"
+   ],
+   "previews": [
+    "forhand-granskning.png",
+    "forhand-bristfallig-01.png",
+    "forhand-bristfallig-02.png",
+    "forhand-bristfallig-03.png",
+    "forhand-bristfallig-04.png",
+    "forhand-bristfallig-05.png",
+    "forhand-bristfallig-06.png"
+   ],
+   "descriptions": {
+    "bristfallig.pptx": "PowerPoint: 6 bilder, 13.33×7.5 tum"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+  },
+  {
+   "skill": "visuell-granskning",
+   "skill_name": "Visuell kvalitetsgranskning",
+   "category": "visual-communication",
+   "id": "bristfalligt-svg-diagram",
+   "title": "Granskning av ett bristfälligt SVG-diagram",
+   "description": "Stapeldiagram med trunkerad värdeaxel (börjar på 85 %), ljusgrå axel- och kategoritext, överlappande kategorietiketter, vit text på gult, rött/grönt, liten text och saknad title, desc och källa. Rapporten markerar fynden direkt i grafiken. Fiktiva värden.\n",
+   "expression": "datadriven",
+   "data_sources": [],
+   "files": [
+    "svg-granskning.html",
+    "svg-granskning.json",
+    "svg-granskning.md"
+   ],
+   "previews": [
+    "forhand-svg-granskning.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "visuella-diagram",
+   "skill_name": "Visuella processkartor, organisationsscheman och systemdiagram",
+   "category": "visual-communication",
+   "id": "arendesystem-gantt",
+   "title": "Införande av ärendehanteringssystem – Gantt-schema",
+   "description": "Tidplan med svenska månader, grupper, beroenden, milstolpar, beslutspunkt och lägesdatum. SVG, Mermaid och PPTX.",
+   "expression": "institutionell",
+   "data_sources": [],
+   "files": [
+    "arendesystem-gantt.svg",
+    "arendesystem-gantt.mmd",
+    "arendesystem-gantt.pptx"
+   ],
+   "previews": [
+    "forhand-arendesystem-gantt.png"
+   ],
+   "descriptions": {
+    "arendesystem-gantt.pptx": "PowerPoint: 1 bilder, 13.33×7.5 tum"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+  },
+  {
+   "skill": "visuella-diagram",
+   "skill_name": "Visuella processkartor, organisationsscheman och systemdiagram",
+   "category": "visual-communication",
+   "id": "bygglov-simbana",
+   "title": "Ansökan om bygglov – processkarta med simbanor",
+   "description": "Fem simbanor, beslutspunkter, återkoppling till sökanden och automatisk ortogonal dragning. SVG, draw.io, Mermaid och PPTX med kopplade kopplingslinjer.",
+   "expression": "institutionell",
+   "data_sources": [
+    "bpmn-2-0-2"
+   ],
+   "files": [
+    "bygglov-simbana.svg",
+    "bygglov-simbana.drawio",
+    "bygglov-simbana.mmd",
+    "bygglov-simbana.pptx"
+   ],
+   "previews": [
+    "forhand-bygglov-simbana.png"
+   ],
+   "descriptions": {
+    "bygglov-simbana.pptx": "PowerPoint: 1 bilder, 26.13×9.51 tum"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+  },
+  {
+   "skill": "visuella-diagram",
+   "skill_name": "Visuella processkartor, organisationsscheman och systemdiagram",
+   "category": "visual-communication",
+   "id": "forsorjningsstod-tjanstekarta",
+   "title": "Försörjningsstöd via e-tjänst – tjänstekarta",
+   "description": "Service blueprint med fem steg, interaktions-, synlighets- och intern interaktionslinje, bevis och stödsystem. SVG, draw.io och PPTX.",
+   "expression": "institutionell",
+   "data_sources": [],
+   "files": [
+    "forsorjningsstod-tjanstekarta.svg",
+    "forsorjningsstod-tjanstekarta.drawio",
+    "forsorjningsstod-tjanstekarta.pptx"
+   ],
+   "previews": [
+    "forhand-forsorjningsstod-tjanstekarta.png"
+   ],
+   "descriptions": {
+    "forsorjningsstod-tjanstekarta.pptx": "PowerPoint: 1 bilder, 13.33×7.5 tum"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+  },
+  {
+   "skill": "visuella-diagram",
+   "skill_name": "Visuella processkartor, organisationsscheman och systemdiagram",
+   "category": "visual-communication",
+   "id": "socialforvaltning-organisation",
+   "title": "Socialförvaltningens organisation – organisationsschema",
+   "description": "Hierarki med stabsfunktion och staplade enheter under varje avdelning, utan personnamn. SVG, draw.io, Mermaid och PPTX.",
+   "expression": "institutionell",
+   "data_sources": [],
+   "files": [
+    "socialforvaltning-organisation.svg",
+    "socialforvaltning-organisation.drawio",
+    "socialforvaltning-organisation.mmd",
+    "socialforvaltning-organisation.pptx"
+   ],
+   "previews": [
+    "forhand-socialforvaltning-organisation.png"
+   ],
+   "descriptions": {
+    "socialforvaltning-organisation.pptx": "PowerPoint: 1 bilder, 13.33×7.5 tum"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+  },
+  {
+   "skill": "webbpresentation",
+   "skill_name": "Webbpresentationer och scrollytelling",
+   "category": "visual-communication",
+   "id": "keynote",
+   "title": "Tio och en halv miljon – keynote i webbläsaren (cinematisk)",
+   "description": "Fristående HTML-bildspel med räknande tal, linje-, stapel- och liggande diagram från data, nyckeltal, process, översikt (O), talarvy med timer (S) och utskrift till PDF.",
+   "expression": "cinematisk",
+   "data_sources": [
+    "scb-pxwebapi-2"
+   ],
+   "files": [
+    "keynote.html"
+   ],
+   "previews": [
+    "forhand-keynote.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "webbpresentation",
+   "skill_name": "Webbpresentationer och scrollytelling",
+   "category": "visual-communication",
+   "id": "scrollytelling",
+   "title": "Tio miljoner – och sedan? Scrollytelling om befolkningen (redaktionell)",
+   "description": "Datastory där linjediagrammet 1968–2024 växer fram i fem steg och länsdiagrammet markerar grupper i tur och ordning medan läsaren rullar; stort tal, källor och metod.",
+   "expression": "redaktionell",
+   "data_sources": [
+    "scb-pxwebapi-2"
+   ],
+   "files": [
+    "scrollytelling.html"
+   ],
+   "previews": [
+    "forhand-scrollytelling.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  }
+ ]
+}

@@ -4,7 +4,7 @@ description: Gör jämförande analyser av kommuner och regioner – val av jäm
 license: CC-BY-4.0
 metadata:
   publisher: AI-verkstaden
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -87,6 +87,10 @@ Minst 3–5 år när det finns. Kontrollera tidsseriebrott (ändrade definitione
 ### 8. Undvik missvisande rankningar
 
 Redovisa värden, inte bara placeringar. Var särskilt försiktig vid små tal, små kommuner, små skillnader, självrapporterade enkätdata och ändrade definitioner. Se `references/metodik.md` avsnitt 5.
+
+## Visuell produktion
+
+Jämförelser mellan kommuner kan visas på karta med `kartvisualisering`. Den matchar kommunkoder, kontrollerar täckningen och ritar koropletkartor från SCB:s öppna gränser. Diagram görs med `avancerade-diagram` och uppföljningsvyer med `dashboarddesign`.
 
 ## Leverans
 

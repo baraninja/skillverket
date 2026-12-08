@@ -1,0 +1,24 @@
+# matplotlib-stil för Exempelkommun (AI-verkstaden, grafisk-profil)
+font.family: sans-serif
+font.sans-serif: Arial, Helvetica, Segoe UI, DejaVu Sans
+font.size: 10
+text.color: 1B242C
+axes.labelcolor: 1B242C
+axes.edgecolor: 55626B
+axes.facecolor: FFFFFF
+figure.facecolor: FFFFFF
+axes.grid: True
+axes.grid.axis: y
+grid.color: DCE2E5
+grid.linewidth: 0.8
+axes.spines.top: False
+axes.spines.right: False
+axes.titlesize: 13
+axes.titleweight: bold
+axes.titlelocation: left
+xtick.color: 55626B
+ytick.color: 55626B
+legend.frameon: False
+savefig.dpi: 200
+savefig.bbox: tight
+axes.prop_cycle: cycler('color', ['1D4E5F', 'E3A72F', '5A9BB0', '9C3D1E', '7C6FA8', '6B8F3A'])

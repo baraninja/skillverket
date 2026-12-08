@@ -4,7 +4,7 @@ description: Bevakar och söker efter nya externa skills och projekt som är rel
 license: CC-BY-4.0
 metadata:
   publisher: AI-verkstaden
-  version: 0.1.0
+  version: 0.2.0
   language: sv
 ---
 
@@ -52,6 +52,14 @@ Passar inte:
 5. **Klassa preliminärt** med registrets värden: `direkt-ateranvandbar`, `ateranvandbar-efter-anpassning`, `metodreferens`, `teknisk-referens`, `olamplig`, `ej-tillaten-licens`, `otillrackligt-verifierad`. Se `references/klassning.md`.
 6. **Registrera.** Skriv poster enligt `templates/kandidatpost.json` och `schemas/upstream.schema.json`. Lägg prioriterade fynd i backlogg-tabellen i `docs/research/upstream-inventering.md` (nummer, källa, licens, berörda skills, nästa steg). Validera: `.venv/bin/python -m tooling.aiv validate` (kontrollerar upstream-schemat).
 7. **Rapportera** kortfattat: nya kandidater, licensläge, säkerhetsfynd, vilka roadmap-id:n de överlappar, och vad som kräver licens- eller säkerhetsgranskning innan någon använder dem.
+
+## Bevakning av visuella projekt och Office-funktionalitet
+
+Utöver ordinarie bevakning (`tooling/aiv/watch.py`):
+- Visuella och Office-relaterade repos i `registry/upstream.json` (kategori presentationer, diagram, kartor, dataviz) – se `docs/research/upstream-visuell-office.md` och `docs/research/upstream-visuell-grafik.md`.
+- Licensbyten i dokumentskills (t.ex. anthropics/skills pptx/docx/xlsx blev Apache-2.0 först från commit 2c5958e, 2026-11-06 – äldre kopior är proprietära).
+- Microsofts dokumentation för skills i Copilot Chat, PowerPoint, Excel, Word, Cowork, Agent Builder och app-manifest (`docs/research/office-copilot.md`): manifestversioner, filtyper per yta, gränser och licenskrav. Ändringar uppdaterar `registry/platform-profiles.yaml` först efter granskning.
+- Geodata från SCB (Digitala gränser, kodlistor) – ny indelning eller kod kräver att `aiv geodata` körs om.
 
 ## Utan verktyg
 

@@ -1,0 +1,20 @@
+id: microsoft-copilot-powerpoint
+title: Create a new presentation with Copilot in PowerPoint
+author_org: Microsoft
+url: https://support.microsoft.com/en-us/copilot-powerpoint
+type: verktyg
+normative_status: etablerad-praxis
+published: null
+version: Last updated October 2026 (kontrollerad 2026-12-08)
+license_or_reuse: Microsofts dokumentation – hänvisa, återge inte.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- presentationsdesign
+- presentationsforbattring
+supports_claims:
+- Copilot i PowerPoint skapar presentationer från en prompt eller ett Word-dokument och kan ställa följdfrågor om målgrupp, längd, mall och bilder
+- Copilot bygger på layouterna i den mall användaren valt och tillämpar ett valt Brand Kit
+- Animationer, övergångar och talaranteckningar nämns inte som Copilot-förmågor på sidan
+limitations: Förmågor ändras ofta och rullas ut stegvis. Se docs/research/office-copilot.md.
+verification_status: verified

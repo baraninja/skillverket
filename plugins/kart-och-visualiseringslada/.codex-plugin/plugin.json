@@ -1,0 +1,16 @@
+{
+  "name": "kart-och-visualiseringslada",
+  "version": "0.1.0",
+  "description": "Kommunkartor, avancerade diagram, dashboards och Excel-rapporter byggda på verifierade data – med kodmatchning, röjandekontroll och granskning.",
+  "author": {
+    "name": "AI-verkstaden"
+  },
+  "license": "CC-BY-4.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AI-verkstaden: Kart- och visualiseringslådan",
+    "shortDescription": "Kommunkartor, avancerade diagram, dashboards och Excel-rapporter byggda på verifierade data – med kodmatchning, röjandekontroll och granskning.",
+    "developerName": "AI-verkstaden",
+    "category": "Productivity"
+  }
+}

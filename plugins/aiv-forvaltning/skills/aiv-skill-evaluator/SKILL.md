@@ -4,7 +4,7 @@ description: Utvärderar skills i AI-verkstaden funktionellt och jämförande �
 license: CC-BY-4.0
 metadata:
   publisher: AI-verkstaden
-  version: 0.1.0
+  version: 0.2.0
   language: sv
 ---
 
@@ -50,6 +50,15 @@ Passar inte:
    Leverantörer: `claude-cli`, `anthropic` (`ANTHROPIC_API_KEY`), `openai` (`OPENAI_API_KEY`). Villkoret `upstream` kräver `--upstream-file` och att licensen tillåter att filen används (`aiv-license-reviewer`). `--cases` begränsar till enskilda fall för felsökning.
 6. **Analys.** Läs rapporten och råfilen i `tests/comparative/runs/`. Jämför per villkor, skill och testfallstyp. Läs ett urval svar i fall som misslyckades – var det skillen, testfallet eller bedömaren? Se `references/analys.md`.
 7. **Status.** `--save` skriver `tests/results/<datum>-<villkor>.json` (villkoret `skill-refs`, annars `skill`). Om andelen godkända är ≥ 0,8 får du föreslå status `funktionellt-testad` i `metadata.yaml` med changelog-rad; förvaltaren godkänner. Validera.
+
+## Visuella skills
+
+Textbaserade testfall räcker inte för produktionsskills. Komplettera med:
+1. **Filproduktion:** kör `aiv demos --skill <id>` – alla demos ska ge sina filer utan fel (`website/gallery/<id>/*/logg.txt`).
+2. **Strukturkontroller:** `pytest -q tests/skills` (skripttester) och `visuell-granskning`-skripten på resultaten (överlapp, utanför ytan, teckenstorlek, kontrast, alt-text, siffror mot källa, kartintegritet).
+3. **Rendering och inspektion:** rendera (Chrome för SVG/HTML, `shared/scripts/pptx_forhandsvisning.py` för pptx) och bedöm med rubriken i `docs/testmetodik.md` (visuell kvalitet). Redigerbarhet kontrolleras genom att öppna filen med python-pptx/python-docx/openpyxl och se att diagram och former är native-objekt.
+4. **Jämförelse:** villkoren baseline, generisk, skill och skill-refs körs med `aiv eval`; för produktionsuppgifter bedömer domaren den levererade specifikationen eller koden mot rubriken. Plattformsspecifika implementationer jämförs genom att köra samma uppgift med CLI- och M365-utgåvans SKILL.md.
+Ange aldrig att något är verifierat i en plattform utan protokoll – rendering lokalt är inte ett plattformstest.
 
 ## Utan verktyg
 

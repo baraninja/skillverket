@@ -1,0 +1,323 @@
+{
+  "fil": "bristfalligt-diagram.svg",
+  "verktyg": "granska_svg.py",
+  "viewBox": [
+    0.0,
+    0.0,
+    640.0,
+    400.0
+  ],
+  "sammanfattning": {
+    "kritiskt": 5,
+    "viktigt": 10,
+    "förbättring": 1
+  },
+  "fynd": [
+    {
+      "prioritet": "kritiskt",
+      "kategori": "kontrast",
+      "element": "93,5",
+      "problem": "Kontrast 1,32:1 för text #FFFFFF på #F0E442 (krav 4,5:1) – 1 textelement, t.ex. \"93,5\".",
+      "atgard": "Mörka texten (t.ex. #595959 eller mörkare på vitt) eller byt bakgrund.",
+      "kriterium": "WCAG 2.2 1.4.3",
+      "bbox": [
+        372.4,
+        193.6,
+        395.6,
+        205.6
+      ],
+      "matvarde": {
+        "kontrast": 1.32
+      },
+      "id": "S001"
+    },
+    {
+      "prioritet": "kritiskt",
+      "kategori": "kontrast",
+      "element": "85 %",
+      "problem": "Kontrast 1,74:1 för text #C4C4C4 på #FFFFFF (krav 4,5:1) – 4 textelement, t.ex. \"85 %\".",
+      "atgard": "Mörka texten (t.ex. #595959 eller mörkare på vitt) eller byt bakgrund.",
+      "kriterium": "WCAG 2.2 1.4.3",
+      "bbox": [
+        31.7,
+        335.4,
+        52.0,
+        346.4
+      ],
+      "matvarde": {
+        "kontrast": 1.74
+      },
+      "id": "S002"
+    },
+    {
+      "prioritet": "kritiskt",
+      "kategori": "kontrast",
+      "element": "Andel nöjda brukare, procent. ",
+      "problem": "Kontrast 1,92:1 för text #BBBBBB på #FFFFFF (krav 4,5:1) – 1 textelement, t.ex. \"Andel nöjda brukare, procent. \".",
+      "atgard": "Mörka texten (t.ex. #595959 eller mörkare på vitt) eller byt bakgrund.",
+      "kriterium": "WCAG 2.2 1.4.3",
+      "bbox": [
+        60.0,
+        383.0,
+        256.9,
+        392.0
+      ],
+      "matvarde": {
+        "kontrast": 1.92
+      },
+      "id": "S003"
+    },
+    {
+      "prioritet": "kritiskt",
+      "kategori": "kontrast",
+      "element": "Norra stadsdelen",
+      "problem": "Kontrast 2,17:1 för text #B0B0B0 på #FFFFFF (krav 4,5:1) – 6 textelement, t.ex. \"Norra stadsdelen\".",
+      "atgard": "Mörka texten (t.ex. #595959 eller mörkare på vitt) eller byt bakgrund.",
+      "kriterium": "WCAG 2.2 1.4.3",
+      "bbox": [
+        50.8,
+        348.6,
+        153.2,
+        360.6
+      ],
+      "matvarde": {
+        "kontrast": 2.17
+      },
+      "id": "S004"
+    },
+    {
+      "prioritet": "kritiskt",
+      "kategori": "diagram",
+      "element": null,
+      "problem": "Staplarna utgår från axelvärdet 85 i stället för 0 (trunkerad värdeaxel).",
+      "atgard": "Börja värdeaxeln på noll i stapeldiagram, eller byt till punkt-/linjediagram med tydligt markerad axelbrytning.",
+      "kriterium": "UK Analysis Function: Data visualisation: charts",
+      "matvarde": {
+        "axel_min": 85.0
+      },
+      "id": "S005"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "tillgänglighet",
+      "element": null,
+      "problem": "SVG:n saknar <title> (och aria-label).",
+      "atgard": "Lägg till <title> som första barn med en kort beskrivning, och role=\"img\" + aria-labelledby.",
+      "kriterium": "WCAG 2.2 1.1.1",
+      "id": "S006"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "geometri",
+      "element": "Norra stadsdelen / Östra stadsdelen",
+      "problem": "Texterna \"Norra stadsdelen\" och \"Östra stadsdelen\" överlappar (ca 8 %).",
+      "atgard": "Flytta etiketterna, förkorta dem, rotera kategorietiketter eller byt till liggande staplar.",
+      "bbox": [
+        50.8,
+        348.6,
+        247.2,
+        360.6
+      ],
+      "id": "S007"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "geometri",
+      "element": "Östra stadsdelen / Södra stadsdelen",
+      "problem": "Texterna \"Östra stadsdelen\" och \"Södra stadsdelen\" överlappar (ca 8 %).",
+      "atgard": "Flytta etiketterna, förkorta dem, rotera kategorietiketter eller byt till liggande staplar.",
+      "bbox": [
+        144.8,
+        348.6,
+        341.2,
+        360.6
+      ],
+      "id": "S008"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "geometri",
+      "element": "Södra stadsdelen / Västra stadsdelen",
+      "problem": "Texterna \"Södra stadsdelen\" och \"Västra stadsdelen\" överlappar (ca 12 %).",
+      "atgard": "Flytta etiketterna, förkorta dem, rotera kategorietiketter eller byt till liggande staplar.",
+      "bbox": [
+        238.8,
+        348.6,
+        438.7,
+        360.6
+      ],
+      "id": "S009"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "geometri",
+      "element": "Västra stadsdelen / Centrala staden",
+      "problem": "Texterna \"Västra stadsdelen\" och \"Centrala staden\" överlappar (ca 9 %).",
+      "atgard": "Flytta etiketterna, förkorta dem, rotera kategorietiketter eller byt till liggande staplar.",
+      "bbox": [
+        329.3,
+        348.6,
+        525.7,
+        360.6
+      ],
+      "id": "S010"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "typografi",
+      "element": null,
+      "problem": "5 textelement är mindre än 12 px vid avsedd storlek (minst 9,0 px), t.ex. \"85 %\".",
+      "atgard": "Öka teckenstorleken; diagramtext bör vara minst 12 px (gärna 14 px) vid publicerad storlek.",
+      "matvarde": {
+        "min_px": 9.0
+      },
+      "id": "S011"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "kontrast",
+      "element": "91,2",
+      "problem": "Kontrast 3,40:1 för text #FFFFFF på #2CA02C (krav 4,5:1) – 2 textelement, t.ex. \"91,2\".",
+      "atgard": "Mörka texten (t.ex. #595959 eller mörkare på vitt) eller byt bakgrund.",
+      "kriterium": "WCAG 2.2 1.4.3",
+      "bbox": [
+        184.4,
+        235.0,
+        207.6,
+        247.0
+      ],
+      "matvarde": {
+        "kontrast": 3.4
+      },
+      "id": "S012"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "tillgänglighet",
+      "element": null,
+      "problem": "Färger som kan förväxlas vid nedsatt färgseende: #D62728/#2CA02C (deuteranopi, ΔE 7,3)",
+      "atgard": "Byt till en färgblindsäker palett (t.ex. Okabe–Ito) och komplettera med direktetiketter.",
+      "kriterium": "WCAG 2.2 1.4.1",
+      "id": "S013"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "kontrast",
+      "element": null,
+      "problem": "Grafiska objekt med låg kontrast mot bakgrunden: #F0E442 (1,32:1)",
+      "atgard": "Grafiska objekt som bär information behöver minst 3:1 mot bakgrunden, eller en mörkare kontur.",
+      "kriterium": "WCAG 2.2 1.4.11",
+      "id": "S014"
+    },
+    {
+      "prioritet": "viktigt",
+      "kategori": "statistik",
+      "element": null,
+      "problem": "Ingen källangivelse hittades i grafiken.",
+      "atgard": "Lägg till en källrad (producent, tabell, år/uttagsdatum) nederst.",
+      "id": "S015"
+    },
+    {
+      "prioritet": "förbättring",
+      "kategori": "tillgänglighet",
+      "element": null,
+      "problem": "SVG:n saknar <desc>.",
+      "atgard": "Lägg till <desc> med diagrammets huvudbudskap och var data finns (eller en datatabell bredvid).",
+      "kriterium": "WCAG 2.2 1.1.1",
+      "id": "S016"
+    }
+  ],
+  "siffror": [
+    {
+      "text": "85 %",
+      "varde": 85.0,
+      "visat_varde": 85.0,
+      "enhet": "%",
+      "typ": "värde",
+      "plats": "text \"85 %\"",
+      "sammanhang": "85 %"
+    },
+    {
+      "text": "90 %",
+      "varde": 90.0,
+      "visat_varde": 90.0,
+      "enhet": "%",
+      "typ": "värde",
+      "plats": "text \"90 %\"",
+      "sammanhang": "90 %"
+    },
+    {
+      "text": "95 %",
+      "varde": 95.0,
+      "visat_varde": 95.0,
+      "enhet": "%",
+      "typ": "värde",
+      "plats": "text \"95 %\"",
+      "sammanhang": "95 %"
+    },
+    {
+      "text": "100 %",
+      "varde": 100.0,
+      "visat_varde": 100.0,
+      "enhet": "%",
+      "typ": "värde",
+      "plats": "text \"100 %\"",
+      "sammanhang": "100 %"
+    },
+    {
+      "text": "88,4",
+      "varde": 88.4,
+      "visat_varde": 88.4,
+      "enhet": "",
+      "typ": "värde",
+      "plats": "text \"88,4\"",
+      "sammanhang": "88,4"
+    },
+    {
+      "text": "91,2",
+      "varde": 91.2,
+      "visat_varde": 91.2,
+      "enhet": "",
+      "typ": "värde",
+      "plats": "text \"91,2\"",
+      "sammanhang": "91,2"
+    },
+    {
+      "text": "86,9",
+      "varde": 86.9,
+      "visat_varde": 86.9,
+      "enhet": "",
+      "typ": "värde",
+      "plats": "text \"86,9\"",
+      "sammanhang": "86,9"
+    },
+    {
+      "text": "93,5",
+      "varde": 93.5,
+      "visat_varde": 93.5,
+      "enhet": "",
+      "typ": "värde",
+      "plats": "text \"93,5\"",
+      "sammanhang": "93,5"
+    },
+    {
+      "text": "90,1",
+      "varde": 90.1,
+      "visat_varde": 90.1,
+      "enhet": "",
+      "typ": "värde",
+      "plats": "text \"90,1\"",
+      "sammanhang": "90,1"
+    },
+    {
+      "text": "89,0",
+      "varde": 89.0,
+      "visat_varde": 89.0,
+      "enhet": "",
+      "typ": "värde",
+      "plats": "text \"89,0\"",
+      "sammanhang": "89,0"
+    }
+  ],
+  "antal_textelement": 18
+}

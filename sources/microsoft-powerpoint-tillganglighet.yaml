@@ -1,0 +1,21 @@
+id: microsoft-powerpoint-tillganglighet
+title: Make your PowerPoint presentations accessible to people with disabilities
+author_org: Microsoft
+url: https://support.microsoft.com/en-us/office/make-your-powerpoint-presentations-accessible-to-people-with-disabilities-6f7772b2-2f33-4bd2-8ca7-dae3b2b3ef25
+type: officiell-vagledning
+normative_status: etablerad-praxis
+published: null
+version: Kontrollerad 2026-12-08 (sidan saknar datum)
+license_or_reuse: Microsofts dokumentation – hänvisa, återge inte.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- presentationsdesign
+- presentationsforbattring
+supports_claims:
+- Varje bild ska ha en unik, beskrivande rubrik; rubriker kan döljas utanför bilden men finnas kvar för skärmläsare
+- Skärmläsare läser objekten i den ordning de lades till; läsordningen kontrolleras i markeringsfönstret
+- Bilder och diagram behöver alt-text på en eller två korta meningar
+- Rekommenderar 18 pt eller större text, sans serif-typsnitt och gott om luft, samt att köra Tillgänglighetskontrollen
+limitations: Anger inget numeriskt kontrastkrav – använd WCAG 2.2 (4.5:1 respektive 3:1).
+verification_status: verified

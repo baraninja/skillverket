@@ -12,6 +12,7 @@ next_check: '2027-03-08'
 supports_skills:
 - kostnadsanalys
 - budgetanalys
+- avancerade-diagram
 supports_claims:
 - Räkenskapssammandraget (RS) är officiell statistik som bygger på kommunernas och regionernas bokslut och innehåller resultat- och balansräkning samt kostnader per verksamhetsområde
 - RS-uppgifter ligger till grund för många kostnadsnyckeltal i Kolada

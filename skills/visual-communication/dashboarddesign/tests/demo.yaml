@@ -1,0 +1,27 @@
+# Demonstrationer för galleriet. Kolada-data hämtade 2026-12-08 via api.kolada.se/v3 (anrop och licens i varje
+# specifikations 'datakalla'). Exempelkommun är fiktiv och tydligt märkt.
+demos:
+  - id: aldreomsorg-kolada
+    title: Verksamhetsuppföljning äldreomsorg (Kolada)
+    description: Sex nyckeltal för sex kommuner och riket 2018–2025 – nöjdhet, väntetid, kontinuitet, kostnad och andel med hemtjänst – med fiktiva målnivåer, status med symbol och text, sparklines, diagram, tabell och kvalitetsnoter. Interaktiv HTML.
+    command: ["{python}", "scripts/bygg_dashboard.py", "tests/demo/aldreomsorg-kolada.json", "--out", "{out}/aldreomsorg-kolada.html"]
+    outputs: [aldreomsorg-kolada.html]
+    preview: aldreomsorg-kolada.html
+    expression: datadriven
+    data_sources: [kolada-api-v3]
+  - id: exempelkommun-manadsuppfoljning
+    title: Månadsuppföljning vård och omsorg (fiktivt exempel)
+    description: Exempelkommunens fem enheter januari 2025–oktober 2026 – sjukfrånvaro, budgetavvikelse, timavlönade, kontinuitet, utförd tid och avvikelser – med jämförelse mot förra månaden, samma månad förra året och kommunen totalt. Interaktiv HTML.
+    command: ["{python}", "scripts/bygg_dashboard.py", "tests/demo/exempelkommun-manadsuppfoljning.json", "--out", "{out}/exempelkommun-manadsuppfoljning.html"]
+    outputs: [exempelkommun-manadsuppfoljning.html]
+    preview: exempelkommun-manadsuppfoljning.html
+    expression: pedagogisk
+    data_sources: []
+  - id: grundskola-kolada
+    title: Grundskolans resultat och kostnader (Kolada, CSV-indata)
+    description: Behörighet, meritvärde och kostnad per elev för sex kommuner och riket 2019–2025, inläst från en separat CSV-fil i långt format. Interaktiv HTML.
+    command: ["{python}", "scripts/bygg_dashboard.py", "tests/demo/grundskola-kolada.json", "--out", "{out}/grundskola-kolada.html"]
+    outputs: [grundskola-kolada.html]
+    preview: grundskola-kolada.html
+    expression: institutionell
+    data_sources: [kolada-api-v3]

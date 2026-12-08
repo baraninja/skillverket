@@ -56,6 +56,23 @@ En skill kan ingå i flera plugins. Innehållet kopieras vid bygget och duplicer
 - Taxonomin (kategorier, målgrupper, statusar) ligger i ett register och läses av valideringen och webbplatsen.
 - Bygget tar några sekunder för hela biblioteket. Kostnaden växer linjärt med antalet skills.
 
+## Plattformsutgåvor och delade resurser (fas 2)
+
+Varje skill har en källa men kan ha flera utgåvor (ADR-0008):
+
+```text
+skills/<kat>/<id>/SKILL.md ── plattformsblock (::: plattform cli|m365) filtreras per grupp
+                 platforms/<grupp>/  ── filer som bara ingår i gruppens utgåva
+shared/scripts, shared/assets ──── delade filer (shared_files), t.ex. aiv_design.py, geodata
+registry/platform-profiles.yaml ── filtyper och gränser per grupp + distributionsformer
+        │
+        ├─ build/<kanal>/cli/skills/<id>/  → plugins/ (Claude Code, Codex, Gemini CLI)
+        └─ build/<kanal>/m365/skills/<id>/ → dist/…/m365/<id>.zip
+                                            dist/…/packages/m365-agent-builder|m365-app|m365-plugin/
+```
+
+Demonstrationer (`tests/demo.yaml`) körs i det byggda CLI-paketet av `aiv demos` (galleriet `website/gallery/`) och av `pytest` (`tests/skills/`), som kontrollerar att filerna går att öppna.
+
 ## Verktyg
 
 | Modul | Ansvar |
@@ -69,3 +86,7 @@ En skill kan ingå i flera plugins. Innehållet kopieras vid bygget och duplicer
 | `tooling/aiv/website.py` | Statisk webbplats |
 | `tooling/aiv/evaluate.py` | Funktionella och jämförande modelltester |
 | `tooling/aiv/watch.py` | Bevakning av upstream, länkar och källor |
+| `tooling/aiv/profiles.py` | Exportprofiler per plattformsgrupp: filurval, filtyper och gränser (ADR-0008) |
+| `tooling/aiv/m365check.py` | Kontroll av M365-app-paket, valfritt mot Microsofts JSON-scheman |
+| `tooling/aiv/geodata.py` | Genererar `shared/assets/geodata` från SCB:s öppna gränser och kodlistor |
+| `tooling/aiv/demos.py` | Kör skillsens demonstrationer och renderar galleriet |

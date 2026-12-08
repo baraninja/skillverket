@@ -12,6 +12,7 @@ next_check: '2027-03-08'
 supports_skills:
 - statistikvisualisering
 - svenska-datakallor
+- kartvisualisering
 supports_claims:
 - Lantmäteriet tillhandahåller exakta kommun-, läns- och riksgränser som GeoPackage i SWEREF 99 TM (EPSG:3006), både aktuella och som årgångar tillbaka till 1971
 - Nedladdning kräver behörighet via Geotorget (Basic-autentisering mot dl1.lantmateriet.se)

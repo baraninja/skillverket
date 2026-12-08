@@ -1,0 +1,115 @@
+{
+ "typ": "bump",
+ "designuttryck": "datadriven",
+ "titel": "Jönköping har haft högst kostnad per äldre sedan 2023",
+ "underrubrik": "Rangordning efter kostnad för äldreomsorg per invånare 65+, sex kommuner, 2018–2025 (1 = högst kostnad).",
+ "kalla": "Källa: Kolada (RKA), nyckeltal N20007 (SCB:s räkenskapssammandrag).",
+ "format": {
+  "decimaler": 0,
+  "suffix": " kr"
+ },
+ "data": {
+  "perioder": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "rang1_betyder": "högst kostnad per invånare 65+",
+  "serier": [
+   {
+    "namn": "Uppsala",
+    "varden": [
+     58048,
+     57045,
+     58483,
+     60193,
+     63038,
+     67375,
+     68709,
+     68852
+    ],
+    "markera": false
+   },
+   {
+    "namn": "Linköping",
+    "varden": [
+     57535,
+     59863,
+     61262,
+     64094,
+     66899,
+     64331,
+     71830,
+     75036
+    ],
+    "markera": true
+   },
+   {
+    "namn": "Jönköping",
+    "varden": [
+     64883,
+     66421,
+     70107,
+     68692,
+     72244,
+     79662,
+     82807,
+     84719
+    ],
+    "markera": true
+   },
+   {
+    "namn": "Örebro",
+    "varden": [
+     65525,
+     68584,
+     67501,
+     66470,
+     69599,
+     73967,
+     76047,
+     76663
+    ],
+    "markera": false
+   },
+   {
+    "namn": "Västerås",
+    "varden": [
+     57536,
+     57351,
+     60989,
+     64314,
+     68051,
+     68394,
+     72752,
+     72748
+    ],
+    "markera": false
+   },
+   {
+    "namn": "Umeå",
+    "varden": [
+     62730,
+     65706,
+     66726,
+     70863,
+     72609,
+     78861,
+     79313,
+     76992
+    ],
+    "markera": false
+   }
+  ]
+ },
+ "datakalla": {
+  "api": "https://api.kolada.se/v3/data/kpi/N20007/municipality/0380,0580,0680,1880,1980,2480",
+  "hamtad": "2026-12-08",
+  "licens": "Fri användning med källangivelse 'Källa: Kolada'"
+ }
+}

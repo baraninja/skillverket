@@ -1,0 +1,87 @@
+id: visuell-granskning
+version: 0.1.0
+name:
+  sv: Visuell kvalitetsgranskning
+  en: Visual quality review
+summary:
+  sv: Granskar presentationer, diagram, kartor, dokument, dashboards och infografik – layout, typografi, kontrast, tillgänglighet, konsekvens, grafisk profil, statistisk korrekthet och siffror mot källan – med skript, rendering och prioriterade åtgärder.
+  en: Reviews presentations, charts, maps, documents, dashboards and infographics – layout, typography, contrast, accessibility, consistency, brand, statistical correctness and figures against sources – with scripts, rendering and prioritised fixes.
+category: visual-communication
+tags: [granskning, kvalitetsgranskning, presentation, PowerPoint, diagram, kontrast, WCAG, alt-text, läsordning, färgblindhet, grafisk profil, trunkerad axel, siffror, faktakontroll, förhandsvisning, SVG]
+audiences: [kommunikatorer, analytiker, utredare, statistiker, formgivare, chefer, verksamhetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Granska presentationen till socialnämnden innan jag skickar den – vad behöver rättas?
+  - Är diagrammen i bildspelet vilseledande eller otillgängliga?
+  - Stämmer siffrorna i presentationen med vår underlagstabell?
+  - Följer bilderna vår grafiska profil? Här är profilfilen.
+  - Kolla den här SVG-grafen innan den publiceras på webben.
+  - Gör en sista visuell kontroll av årsredovisningens diagram.
+inputs:
+  - Materialet (pptx, svg, docx, html, pdf eller skärmbilder)
+  - Mottagare och kanal (möte, webb, tryck)
+  - Valfritt – grafisk profil (JSON) och källunderlag för siffrorna (CSV eller JSON)
+outputs:
+  - Prioriterade fynd (kritiskt, viktigt, förbättring) med bild/element, åtgärd och kriterium
+  - JSON-rapport och Markdown/HTML-rapport med förhandsvisningar
+  - Sifferavstämning mot källunderlag
+  - Approximativa förhandsvisningar av pptx (SVG/PNG) i CLI
+output_formats: [md, html, svg, png, text]
+environments:
+  cli:
+    mode: full
+    produces: [md, html, svg, png, text]
+    requires: [Python 3.10+, python-pptx (pptx), python-docx (docx), headless Chrome för PNG (valfritt, AIV_CHROME)]
+    fallback: Utan Chrome skrivs SVG-förhandsvisningar och HTML-rapport; utan python-pptx granskas SVG, HTML och text.
+  m365-chat:
+    mode: skript
+    produces: [md, html, text]
+    requires: [Kodtolken med python-pptx och python-docx]
+    fallback: Manuell granskning med checklistorna utifrån skärmbilder och beskrivning.
+    notes: Ingen webbläsare i sandlådan – strukturella kontroller utan rendering; användaren ombeds om skärmbilder för helhetsintrycket.
+  m365-agent:
+    mode: skript
+    produces: [md, html, text]
+    requires: [Kodtolken aktiverad i agenten]
+    fallback: Manuell granskning med checklistorna.
+  m365-cowork:
+    mode: skript
+    produces: [md, html, text]
+    requires: [Cowork med kodkörning]
+    fallback: Manuell granskning med checklistorna.
+  m365-powerpoint:
+    mode: instruktion
+    produces: [text]
+    requires: [Copilot i PowerPoint]
+    fallback: Checklistan för presentationer gås igenom tillsammans med användaren.
+    notes: Använder den inbyggda @Review Presentation och PowerPoints tillgänglighetskontroll tillsammans med skillens checklista; mätningar görs med skripten i Chat eller Cowork.
+  begransad:
+    mode: rad
+    produces: [text, md]
+    fallback: Granskning utifrån beskrivning eller inklistrad text med checklistorna; inga mätningar påstås vara gjorda.
+shared_files:
+  - scripts/aiv_design.py
+  - scripts/pptx_forhandsvisning.py
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: medel
+  notes: Granskningen påverkar beslutsunderlag och publicerat material. Fel som missas (eller falska larm) kan leda till vilseledande eller otillgängligt material. Skillen skiljer på skriptkontroll, visuell inspektion och bedömning, hittar aldrig på rätta värden, märker förhandsvisningen som approximativ och hänvisar formell tillgänglighetsgranskning, faktagranskning och röjandekontroll till respektive skill. Skripten läser bara lokala filer, gör inga nätverksanrop och raderar inget.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [wcag-2-2, en-301-549, dos-lagen-2018-1937, digg-digital-tillganglighet, pdf-ua-iso-14289, uk-analysis-function-guidance, uk-af-data-visualisation-charts, uk-af-colours-in-charts, uk-af-communicating-uncertainty, uk-af-building-dashboards, uk-af-testing-dashboards, okabe-ito-2008-cud, machado-2009-cvd-simulation, harrower-brewer-2003, lantmateriet-kommun-lan-rike, scb-digitala-granser, scb-rojandekontroll-handbok, myndigheternas-skrivregler]
+upstream: []
+related: [tillganglighetsgranskning, statistikvisualisering, faktagranskning, rojanderiskbedomning, presentationsdesign, presentationsforbattring, avancerade-diagram, kartvisualisering, dashboarddesign, infografik, dokumentdesign, grafisk-profil, visuella-diagram, webbpresentation]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med granska_pptx.py, granska_svg.py, siffror.py, kontrast.py, delad pptx-förhandsvisning, checklistor per materialtyp och demos.}

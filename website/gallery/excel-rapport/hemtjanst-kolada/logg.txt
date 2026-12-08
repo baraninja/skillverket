@@ -1,0 +1,7 @@
+Skrev /var/folders/vz/mxhyx6c54_9309vpy_hbmr6w0000gn/T/aiv-demo-excel-rapport-tx6q3er0/out/hemtjanst-kolada.xlsx
+  blad: Översikt, Kostnad, Täckning 80+, Timmar, Data, Om data
+  147 datarader, 3 rapportblad, 7 diagram, 15 namngivna områden
+  Formlerna räknas ut när filen öppnas i Excel. Pivottabeller och utsnitt skapas i Excel – se bladet Om data.
+VARNING  1 saknade värden i datat – de visas som tomma celler (inte noll).
+VARNING  Täckning 80+: färgskala används – kontrollera att texten är läsbar på de mörkaste cellerna.
+VARNING  Punktdiagrammet saknar punktetiketter med kommunnamn (stöds inte av openpyxl) – lägg till dem i Excel via Dataetiketter > Värde från celler.

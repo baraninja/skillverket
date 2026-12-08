@@ -1,0 +1,104 @@
+{
+  "titel": "Bostadsbyggandet har halverats på två år",
+  "underrubrik": "Färdigställda lägenheter i nybyggda hus, hela riket, 2018–2025",
+  "uttryck": "illustrativ",
+  "format": "a4-liggande",
+  "rubrikstil": "band",
+  "kalla": "SCB, Bostadsbyggande: tabell TAB2538 (färdigställda lägenheter i nybyggda hus efter region och hustyp, år 1938–2025, uppdaterad 2026-05-11). Hämtat via SCB:s PxWebApi 2026-12-08.",
+  "fotnot": "Summor och förändring är beräknade av AI-verkstaden från SCB:s tal (se 'berakningar' i specifikationen).",
+  "avsandare": "AI-verkstaden – demo",
+  "hamtat": "2026-12-08",
+  "data_url": [
+    "https://statistikdatabasen.scb.se/api/v2/tables/TAB2538/data?lang=sv"
+  ],
+  "berakningar": {
+    "totalt_per_ar": "flerbostadshus + småhus: 2018 42 844 + 12 032 = 54 876; 2019 45 446 + 10 213 = 55 659; 2020 38 906 + 11 573 = 50 479; 2021 39 705 + 10 384 = 50 089; 2022 41 258 + 12 760 = 54 018; 2023 53 383 + 12 212 = 65 595; 2024 38 851 + 6 624 = 45 475; 2025 25 792 + 5 567 = 31 359",
+    "forandring_2023_2025": "(31 359 − 65 595) / 65 595 = −52,2 %"
+  },
+  "moduler": [
+    {
+      "typ": "isometrisk",
+      "bredd": 8,
+      "stil": "kuber",
+      "enhet_per_kub": 5000,
+      "enhet": "lägenheter",
+      "rubrik": "Färdigställda lägenheter per år",
+      "underrubrik": "Flerbostadshus och småhus sammantaget",
+      "markera": [
+        "2023",
+        "2025"
+      ],
+      "hojd": 150,
+      "data": [
+        {
+          "etikett": "2018",
+          "varde": 54876
+        },
+        {
+          "etikett": "2019",
+          "varde": 55659
+        },
+        {
+          "etikett": "2020",
+          "varde": 50479
+        },
+        {
+          "etikett": "2021",
+          "varde": 50089
+        },
+        {
+          "etikett": "2022",
+          "varde": 54018
+        },
+        {
+          "etikett": "2023",
+          "varde": 65595
+        },
+        {
+          "etikett": "2024",
+          "varde": 45475
+        },
+        {
+          "etikett": "2025",
+          "varde": 31359
+        }
+      ]
+    },
+    {
+      "typ": "kolumn",
+      "bredd": 4,
+      "moduler": [
+        {
+          "typ": "hero",
+          "stil": "panel",
+          "varde": "−52 %",
+          "etikett": "färre färdigställda lägenheter 2025 än 2023 (från 65 595 till 31 359)",
+          "storlek": 0.72
+        },
+        {
+          "typ": "nyckeltal",
+          "per_rad": 2,
+          "kort_lista": [
+            {
+              "varde": 25792,
+              "etikett": "lägenheter i flerbostadshus 2025",
+              "ikon": "flerbostadshus"
+            },
+            {
+              "varde": 5567,
+              "etikett": "lägenheter i småhus 2025",
+              "ikon": "hus",
+              "farg": "accent2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "profil": {
+    "name": "Demo – mörkare accent för kontrast",
+    "colors": {
+      "primary": "#C9502E"
+    }
+  }
+}

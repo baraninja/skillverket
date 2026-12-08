@@ -97,7 +97,7 @@ editions:
     licence_sv: Microsoft 365-prenumeration med Copilot Chat räcker för agenten. Kunskap från SharePoint eller inbäddade filer kräver licens eller betalning per användning.
     costs_sv: Ingen extra kostnad för skills; vissa kapabiliteter debiteras via Copilot Credits.
     permissions_sv: Som personlig skill. Användare som agenten delas med ser skillens instruktioner.
-    package: packages/m365-agent-builder/<paket>.zip
+    package: packages/m365-agent-builder/<paket>-agent-builder.zip
     status_basis: officiell
   - id: m365-declarative-agent
     platform: m365-copilot

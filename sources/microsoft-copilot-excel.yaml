@@ -1,0 +1,19 @@
+id: microsoft-copilot-excel
+title: Get started with Copilot in Excel
+author_org: Microsoft
+url: https://support.microsoft.com/en-us/office/agent-mode-in-excel-a2fd6fe4-97ac-416b-b89a-22f4d1357c7a
+type: verktyg
+normative_status: etablerad-praxis
+published: null
+version: Kontrollerad 2026-12-08 (sidan saknar datum)
+license_or_reuse: Microsofts dokumentation – hänvisa, återge inte.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- dashboarddesign
+- excel-rapport
+supports_claims:
+- Copilot i Excel kan skapa och redigera diagram, pivottabeller och former med länk till källdata, villkorsstyrd formatering, formler över flera blad och dashboards från grunden
+- Utsnitt (slicers) nämns inte som en dokumenterad Copilot-förmåga
+limitations: Förmågor och plattformsstöd ändras ofta; redigeringsläget rullas fortfarande ut på iPad och iPhone. Se docs/research/office-copilot.md.
+verification_status: verified

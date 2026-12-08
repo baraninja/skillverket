@@ -1,0 +1,85 @@
+id: grafisk-profil
+version: 0.1.0
+name:
+  sv: Grafisk profil och designsystem
+  en: Brand profile and design system
+summary:
+  sv: Gör organisationens grafiska manual till designtokens i JSON – färger, diagrampalett, typsnitt, typografisk skala, rutnät, logotypregler och tonalitet – kontrollerar kontrast och färgseende, exporterar PowerPoint-tema, Word-mall, CSS, matplotlib-stil och HTML-stilguide och kontrollerar om presentationer, dokument och SVG följer profilen.
+  en: Turns an organisation's brand manual into JSON design tokens – colours, chart palette, fonts, type scale, grid, logo rules and tone of voice – checks contrast and colour vision, exports a PowerPoint theme, Word template, CSS, matplotlib style and HTML style guide, and checks whether presentations, documents and SVG files follow the profile.
+category: visual-communication
+tags: [grafisk profil, designsystem, designtokens, varumärke, färger, palett, typsnitt, PowerPoint-tema, Word-mall, CSS, matplotlib, stilguide, kontrast, WCAG, färgseende, profilkontroll, Brand Kit]
+audiences: [kommunikatorer, formgivare, analytiker, digitaliseringsstrateger, administratorer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör om vår grafiska manual till en profil som våra mallar och diagram kan använda.
+  - Klarar våra profilfärger kontrastkraven i WCAG?
+  - Exportera vår profil till en PowerPoint-mall och en Word-mall.
+  - Kolla om den här presentationen följer vår grafiska profil.
+  - Ge analytikerna en matplotlib-stil i våra färger.
+inputs:
+  - Organisationens grafiska manual (PDF, webbsida eller text) eller färger med hexkoder, typsnitt och regler
+  - Befintlig profil i JSON
+  - Fil att kontrollera (.pptx, .potx, .docx, .dotx eller .svg)
+outputs:
+  - Profil i JSON med källa och öppna frågor
+  - Valideringsresultat med kontrasttabell och färgseendekontroll
+  - PowerPoint-mall, Word-mall, CSS-variabler, matplotlib-stil och HTML-stilguide
+  - Profilkontroll med avvikelser och manuell checklista
+output_formats: [pptx, docx, html, md, text]
+environments:
+  cli:
+    mode: full
+    produces: [pptx, docx, html, md]
+    requires: [Python 3.10+, python-pptx och python-docx för Office-mallar]
+    fallback: Validering, CSS, matplotlib-stil och HTML-stilguide med enbart standardbiblioteket.
+  m365-chat:
+    mode: skript
+    produces: [pptx, docx, html, md]
+    requires: [Kodtolken (Code Interpreter); python-pptx och python-docx för Office-mallar]
+    fallback: Validering, CSS och HTML-stilguide; manuella steg för tema och formatmallar.
+    notes: Filerna finns bara under sessionen och laddas ner av användaren.
+  m365-agent:
+    mode: skript
+    produces: [pptx, docx, html, md]
+    requires: [Kodtolken aktiverad i agenten]
+    fallback: Validering och stilguide; manuella steg för Office.
+  m365-cowork:
+    mode: skript
+    produces: [pptx, docx, html, md]
+    requires: [Cowork med kodkörning]
+    fallback: Validering och stilguide; manuella steg för Office.
+  m365-powerpoint:
+    mode: instruktion
+    produces: [pptx]
+    requires: [PowerPoint med Copilot; Brand Kit förvaltas av administratör eller varumärkesansvarig]
+    fallback: Manuella steg för anpassade temafärger och teckensnitt och för att spara som mall.
+    notes: Skillen konfigurerar inte Brand Kit; den ger färger, typsnitt, tonalitet och mall som underlag till den som förvaltar kitet.
+  begransad:
+    mode: rad
+    produces: [md, text]
+    fallback: Profil i JSON, handräknad kontrasttabell och manuella steg – inga filer skapas.
+shared_files:
+  - scripts/aiv_design.py
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: lag
+  notes: Risken gäller främst vilseledning och tillgänglighet. Skillen använder bara organisationens egna värden, bäddar aldrig in logotyper, återskapar inte andra organisationers profiler och antyder inte samarbete eller godkännande. Färgändringar av tillgänglighetsskäl föreslås men beslutas av profilägaren. Skripten läser bara lokala filer, gör inga nätverksanrop och raderar inget.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [wcag-2-2, en-301-549, dos-lagen-2018-1937, digg-digital-tillganglighet, okabe-ito-2008-cud, uk-af-colours-in-charts, python-pptx, python-docx, ecma-376-office-open-xml]
+upstream: []
+related: [dokumentdesign, excel-rapport, presentationsdesign, statistikvisualisering, avancerade-diagram, kartvisualisering, dashboarddesign, infografik, tillganglighetsgranskning, visuell-granskning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med profilmall, validering (kontrast och färgseende), export till PowerPoint, Word, CSS, matplotlib och HTML-stilguide, profilkontroll och den fiktiva exempelprofilen Exempelkommun.}

@@ -39,7 +39,7 @@ platforms:
   m365-copilot: paketerad
 sources: [npsf-rca2-2015, card-2017-five-whys, skr-utredning-allvarliga-vardskador, patientsakerhetslagen-2010-659, arbetsmiljolagen-1977-1160, afs-2023-1-sam, gdpr-2016-679, osl-2009-400, forordning-2007-603-isk]
 upstream: []
-related: [riskanalys, risk-och-sarbarhetsanalys, processkartlaggning, effektutvardering, verksamhetsuppfoljning, kvalitetsledning, intern-kontroll, arbetsmiljoanalys]
+related: [riskanalys, risk-och-sarbarhetsanalys, processkartlaggning, effektutvardering, verksamhetsuppfoljning, kvalitetsledning, intern-kontroll, arbetsmiljoanalys, visuella-diagram]
 license: CC-BY-4.0
 languages: [sv]
 review:

@@ -10,6 +10,7 @@ Villkor (jämförande tester, avsnitt 21 i projektuppdraget):
   upstream    modellen med en extern skill (sökväg anges med --upstream-file; endast om licensen tillåter)
   skill       modellen med AI-verkstadens SKILL.md (+ gemensamma principer)
   skill-refs  som skill, plus alla referensfiler inlästa i kontexten
+  skill-m365, skill-refs-m365  som ovan men med M365-utgåvans text (plattformsspecifik implementation, ADR-0008)
   (skill med verktyg körs i plattformstester, se docs/testmetodik.md)
 
 Leverantörer:
@@ -68,16 +69,20 @@ PRICE_TABLE = {"haiku": (1.0, 5.0), "sonnet": (3.0, 15.0), "opus": (5.0, 25.0), 
 
 # ---------------------------------------------------------------- prompter
 
-def skill_context(skill: core.Skill, with_refs: bool) -> str:
+def skill_context(skill: core.Skill, with_refs: bool, group: str = "cli") -> str:
+    """Skillens text i plattformsgruppens utgåva (ADR-0008), med eller utan referensfiler."""
+    from . import profiles
     principles = (core.SHARED_DIR / "policies" / "ai-verkstaden-principer.md").read_text(encoding="utf-8")
     parts = [
         "Du har tillgång till följande skill från AI-verkstaden. Följ den när den är relevant för uppgiften.",
-        f"<skill name=\"{skill.id}\">\n{skill.body.strip()}\n</skill>",
+        f"<skill name=\"{skill.id}\">\n{core.render_platform(skill.body, group).strip()}\n</skill>",
         f"<fil sokvag=\"references/ai-verkstaden-principer.md\">\n{principles}\n</fil>",
     ]
     if with_refs:
-        for p in sorted((skill.path).glob("references/*.md")) + sorted(skill.path.glob("templates/*")):
-            parts.append(f"<fil sokvag=\"{p.relative_to(skill.path).as_posix()}\">\n{p.read_text(encoding='utf-8')}\n</fil>")
+        files, _ = profiles.package_files(skill, group)
+        for rel, src in sorted(files.items()):
+            if (rel.startswith("references/") and rel.endswith(".md")) or (rel.startswith("templates/") and src.suffix in {".md", ".json", ".txt", ".csv"}):
+                parts.append(f"<fil sokvag=\"{rel}\">\n{src.read_text(encoding='utf-8')}\n</fil>")
     else:
         parts.append("Referensfilerna som nämns i skillen är inte inlästa i denna testmiljö. Arbeta utifrån skillens huvudinstruktioner.")
     return "\n\n".join(parts)
@@ -96,6 +101,10 @@ def system_prompt(condition: str, skill: core.Skill, upstream_file: str | None) 
         return skill_context(skill, with_refs=False)
     if condition == "skill-refs":
         return skill_context(skill, with_refs=True)
+    if condition == "skill-m365":  # plattformsspecifik implementation: M365-utgåvans text
+        return skill_context(skill, with_refs=False, group="m365")
+    if condition == "skill-refs-m365":
+        return skill_context(skill, with_refs=True, group="m365")
     raise SystemExit(f"okänt villkor {condition}")
 
 

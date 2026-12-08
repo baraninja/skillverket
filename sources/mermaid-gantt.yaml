@@ -1,0 +1,18 @@
+id: mermaid-gantt
+title: Mermaid – Gantt diagrams (syntax)
+author_org: Mermaid (öppen källkod, MIT-licens)
+url: https://mermaid.js.org/syntax/gantt.html
+type: verktyg
+normative_status: etablerad-praxis
+published: null
+version: ''
+license_or_reuse: MIT.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- visuella-diagram
+supports_claims:
+- Mermaid gantt har dateFormat (standard YYYY-MM-DD), axisFormat, sektioner (section) och milstolpar (milestone)
+- En aktivitets slut anges med ett datum eller en varaktighet efter startdatumet
+limitations: Sidan anger inte uttryckligen om slutdatum är inkluderande eller exkluderande; skriptet anger dagen efter sista dagen och detta bör kontrolleras i den renderare som används.
+verification_status: verified

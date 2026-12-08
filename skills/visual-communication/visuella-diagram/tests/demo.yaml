@@ -1,0 +1,34 @@
+# Demonstrationer för galleriet. Alla scenarier är fiktiva (Exempelkommun) och innehåller inga personuppgifter.
+demos:
+  - id: bygglov-simbana
+    title: Ansökan om bygglov – processkarta med simbanor
+    description: Fem simbanor, beslutspunkter, återkoppling till sökanden och automatisk ortogonal dragning. SVG, draw.io, Mermaid och PPTX med kopplade kopplingslinjer.
+    command: ["{python}", "scripts/diagram.py", "tests/demo/bygglov-simbana.json", "--out", "{out}/bygglov-simbana.svg", "--drawio", "{out}/bygglov-simbana.drawio", "--mermaid", "{out}/bygglov-simbana.mmd", "--pptx", "{out}/bygglov-simbana.pptx", "--pptx-format", "exakt"]
+    outputs: [bygglov-simbana.svg, bygglov-simbana.drawio, bygglov-simbana.mmd, bygglov-simbana.pptx]
+    preview: bygglov-simbana.svg
+    expression: institutionell
+    data_sources: [bpmn-2-0-2]
+  - id: forsorjningsstod-tjanstekarta
+    title: Försörjningsstöd via e-tjänst – tjänstekarta
+    description: Service blueprint med fem steg, interaktions-, synlighets- och intern interaktionslinje, bevis och stödsystem. SVG, draw.io och PPTX.
+    command: ["{python}", "scripts/diagram.py", "tests/demo/forsorjningsstod-tjanstekarta.json", "--out", "{out}/forsorjningsstod-tjanstekarta.svg", "--drawio", "{out}/forsorjningsstod-tjanstekarta.drawio", "--pptx", "{out}/forsorjningsstod-tjanstekarta.pptx"]
+    outputs: [forsorjningsstod-tjanstekarta.svg, forsorjningsstod-tjanstekarta.drawio, forsorjningsstod-tjanstekarta.pptx]
+    preview: forsorjningsstod-tjanstekarta.svg
+    expression: institutionell
+    data_sources: []
+  - id: arendesystem-gantt
+    title: Införande av ärendehanteringssystem – Gantt-schema
+    description: Tidplan med svenska månader, grupper, beroenden, milstolpar, beslutspunkt och lägesdatum. SVG, Mermaid och PPTX.
+    command: ["{python}", "scripts/diagram.py", "tests/demo/arendesystem-gantt.json", "--out", "{out}/arendesystem-gantt.svg", "--mermaid", "{out}/arendesystem-gantt.mmd", "--pptx", "{out}/arendesystem-gantt.pptx"]
+    outputs: [arendesystem-gantt.svg, arendesystem-gantt.mmd, arendesystem-gantt.pptx]
+    preview: arendesystem-gantt.svg
+    expression: institutionell
+    data_sources: []
+  - id: socialforvaltning-organisation
+    title: Socialförvaltningens organisation – organisationsschema
+    description: Hierarki med stabsfunktion och staplade enheter under varje avdelning, utan personnamn. SVG, draw.io, Mermaid och PPTX.
+    command: ["{python}", "scripts/diagram.py", "tests/demo/socialforvaltning-organisation.json", "--out", "{out}/socialforvaltning-organisation.svg", "--drawio", "{out}/socialforvaltning-organisation.drawio", "--mermaid", "{out}/socialforvaltning-organisation.mmd", "--pptx", "{out}/socialforvaltning-organisation.pptx"]
+    outputs: [socialforvaltning-organisation.svg, socialforvaltning-organisation.drawio, socialforvaltning-organisation.mmd, socialforvaltning-organisation.pptx]
+    preview: socialforvaltning-organisation.svg
+    expression: institutionell
+    data_sources: []

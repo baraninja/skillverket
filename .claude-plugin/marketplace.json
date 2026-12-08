@@ -154,6 +154,19 @@
       ]
     },
     {
+      "name": "visual-communication",
+      "source": "./plugins/visual-communication",
+      "description": "Presentationer, infografik, kartor, avancerade diagram, dashboards, dokumentdesign, grafisk profil och visuell kvalitetsgranskning – med redigerbara filer och plattformsanpassad produktion.",
+      "category": "public-sector",
+      "tags": [
+        "offentlig-sektor",
+        "kommun",
+        "region",
+        "myndighet",
+        "visual-communication"
+      ]
+    },
+    {
       "name": "aiv-forvaltning",
       "source": "./plugins/aiv-forvaltning",
       "description": "Interna skills för att utveckla, granska, testa och publicera AI-verkstaden. Visas inte i den publika katalogen som verksamhetsskills.",
@@ -271,6 +284,33 @@
         "verksamhetsutvecklare",
         "projektledare",
         "kvalitetsutvecklare"
+      ]
+    },
+    {
+      "name": "visuella-verkstaden",
+      "source": "./plugins/visuella-verkstaden",
+      "description": "Presentationer, infografik, diagram, dokumentdesign och grafisk profil – med redigerbara filer och visuell kvalitetsgranskning.",
+      "category": "collection",
+      "tags": [
+        "offentlig-sektor",
+        "verktygslada",
+        "kommunikatorer",
+        "formgivare",
+        "utredare",
+        "chefer"
+      ]
+    },
+    {
+      "name": "kart-och-visualiseringslada",
+      "source": "./plugins/kart-och-visualiseringslada",
+      "description": "Kommunkartor, avancerade diagram, dashboards och Excel-rapporter byggda på verifierade data – med kodmatchning, röjandekontroll och granskning.",
+      "category": "collection",
+      "tags": [
+        "offentlig-sektor",
+        "verktygslada",
+        "analytiker",
+        "statistiker",
+        "verksamhetsutvecklare"
       ]
     }
   ]

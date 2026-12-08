@@ -13,6 +13,7 @@ supports_skills:
 - statistikvisualisering
 - svenska-datakallor
 - nyckeltalsanalys
+- kartvisualisering
 supports_claims:
 - SCB tillhandahåller kommun- och länsgränser i SWEREF 99 TM som ArcView-shape och MapInfo TAB utan kostnad under CC0
 - Gränserna är förenklade och anpassade för tematisering av statistik; SCB anger att de inte är lämpliga för analyser och hänvisar till Lantmäteriet för exakta gränser

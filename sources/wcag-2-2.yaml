@@ -15,6 +15,11 @@ supports_skills:
 - rapportskrivning
 - tillganglighetsgranskning
 - lattlast
+- kartvisualisering
+- dokumentdesign
+- grafisk-profil
+- excel-rapport
+- visuell-granskning
 supports_claims:
 - WCAG 2.2 lägger till nio nya framgångskriterier jämfört med WCAG 2.1 (sex på nivå A/AA)
 - 'WCAG bygger på fyra principer: möjlig att uppfatta, hanterbar, begriplig och robust'

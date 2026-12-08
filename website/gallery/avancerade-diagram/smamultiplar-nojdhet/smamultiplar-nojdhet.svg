@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 680" width="1100" height="680" role="img" aria-labelledby="aiv-t aiv-d" font-family="&#x27;Segoe UI&#x27;, system-ui, Arial, sans-serif" style="--aiv-heading:&#x27;Segoe UI&#x27;, system-ui, Arial, sans-serif">
+<title id="aiv-t">Nöjdheten med hemtjänsten har sjunkit i alla sex kommunerna</title>
+<desc id="aiv-d">Småmultiplar med 6 paneler och samma skala: Nöjdheten med hemtjänsten har sjunkit i alla sex kommunerna. Senaste värde högst i Jönköping (89 %) och lägst i Örebro (83 %). Källa: Kolada (RKA), nyckeltal U21468.</desc>
+<defs><pattern id="aiv-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#DADBDD"/><line x1="0" y1="0" x2="0" y2="6" stroke="#B4B8BB" stroke-width="1.6"/></pattern></defs>
+<style>text { font-variant-numeric: tabular-nums; } .halo, text.mark { paint-order: stroke; stroke: #FFFFFF; stroke-width: 3px; stroke-linejoin: round; } </style>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="32" y="61" font-size="23" fill="#16202A" text-anchor="start" font-weight="700" font-family="var(--aiv-heading, inherit)">Nöjdheten med hemtjänsten har sjunkit i alla sex kommunerna</text>
+<text x="32" y="88.58" font-size="14.5" fill="#5B6B7A" text-anchor="start">Andel (%) av hemtjänsttagare 65+ som är mycket eller ganska nöjda, 2018–2025. Streckad linje: riket.</text>
+<line x1="32" y1="110.58" x2="50" y2="110.58" stroke="#005A8D" stroke-width="2.5" data-series="Värde"/>
+<text x="56" y="114.58" font-size="12.5" fill="#16202A" text-anchor="start" data-series="Värde" data-legend="1">Värde</text>
+<line x1="115.5" y1="110.58" x2="133.5" y2="110.58" stroke="#B4B8BB" stroke-width="2.2" stroke-dasharray="5 3" data-series="Riket"/>
+<text x="139.5" y="114.58" font-size="12.5" fill="#16202A" text-anchor="start" data-series="Riket" data-legend="1">Riket</text>
+<text x="32" y="656" font-size="11.5" fill="#5B6B7A" text-anchor="start" font-weight="700">Källa: Kolada (RKA), nyckeltal U21468.</text>
+<text x="32" y="639.9" font-size="11.5" fill="#5B6B7A" text-anchor="start">Alla paneler har samma skala. Axeln börjar vid 80 %.</text>
+<text x="32" y="623.8" font-size="11.5" fill="#5B6B7A" text-anchor="start">Ingen mätning 2021 (glapp i linjen).</text>
+<text x="61" y="148.57" font-size="13" fill="#16202A" text-anchor="start" font-weight="700">Uppsala</text>
+<text x="379.33" y="148.57" font-size="13" fill="#005A8D" text-anchor="end" font-weight="700">84 %</text>
+<line x1="61" y1="338.14" x2="379.33" y2="338.14" stroke="#E3E4E5" stroke-width="1"/>
+<text x="55" y="342.14" font-size="11.5" fill="#5B6B7A" text-anchor="end">80</text>
+<line x1="61" y1="278.28" x2="379.33" y2="278.28" stroke="#E3E4E5" stroke-width="1"/>
+<text x="55" y="282.28" font-size="11.5" fill="#5B6B7A" text-anchor="end">85</text>
+<line x1="61" y1="218.43" x2="379.33" y2="218.43" stroke="#E3E4E5" stroke-width="1"/>
+<text x="55" y="222.43" font-size="11.5" fill="#5B6B7A" text-anchor="end">90</text>
+<line x1="61" y1="158.57" x2="379.33" y2="158.57" stroke="#E3E4E5" stroke-width="1"/>
+<text x="55" y="162.57" font-size="11.5" fill="#5B6B7A" text-anchor="end">95</text>
+<polyline points="61,242.37 106.48,242.37 151.95,242.37" fill="none" stroke="#B4B8BB" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" data-series="Riket"/>
+<polyline points="242.9,266.31 288.38,266.31 333.86,282.11 379.33,278.88" fill="none" stroke="#B4B8BB" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" data-series="Riket"/>
+<polygon points="61,266.31 106.48,266.31 151.95,278.28 151.95,338.14 61,338.14" fill="#005A8D" opacity="0.12"/>
+<polyline points="61,266.31 106.48,266.31 151.95,278.28" fill="none" stroke="#005A8D" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="242.9,326.17 288.38,314.2 333.86,331.79 379.33,293.85 379.33,338.14 242.9,338.14" fill="#005A8D" opacity="0.12"/>
+<polyline points="242.9,326.17 288.38,314.2 333.86,331.79 379.33,293.85" fill="none" stroke="#005A8D" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="61" cy="266.31" r="2.4" fill="#005A8D" opacity="0" data-key="Uppsala|2018" data-tip="Uppsala, 2018: 86 %" class="mark"><title>Uppsala, 2018: 86 %</title></circle>
+<circle cx="106.48" cy="266.31" r="2.4" fill="#005A8D" opacity="0" data-key="Uppsala|2019" data-tip="Uppsala, 2019: 86 %" class="mark"><title>Uppsala, 2019: 86 %</title></circle>
+<circle cx="151.95" cy="278.28" r="2.4" fill="#005A8D" opacity="0" data-key="Uppsala|2020" data-tip="Uppsala, 2020: 85 %" class="mark"><title>Uppsala, 2020: 85 %</title></circle>
+<circle cx="242.9" cy="326.17" r="2.4" fill="#005A8D" opacity="0" data-key="Uppsala|2022" data-tip="Uppsala, 2022: 81 %" class="mark"><title>Uppsala, 2022: 81 %</title></circle>
+<circle cx="288.38" cy="314.2" r="2.4" fill="#005A8D" opacity="0" data-key="Uppsala|2023" data-tip="Uppsala, 2023: 82 %" class="mark"><title>Uppsala, 2023: 82 %</title></circle>
+<circle cx="333.86" cy="331.79" r="2.4" fill="#005A8D" opacity="0" data-key="Uppsala|2024" data-tip="Uppsala, 2024: 81 %" class="mark"><title>Uppsala, 2024: 81 %</title></circle>
+<circle cx="379.33" cy="293.85" r="2.4" fill="#005A8D" data-key="Uppsala|2025" data-tip="Uppsala, 2025: 84 %" class="mark"><title>Uppsala, 2025: 84 %</title></circle>
+<text x="405.33" y="148.57" font-size="13" fill="#16202A" text-anchor="start" font-weight="700">Linköping</text>
+<text x="723.67" y="148.57" font-size="13" fill="#005A8D" text-anchor="end" font-weight="700">83 %</text>
+<line x1="405.33" y1="338.14" x2="723.67" y2="338.14" stroke="#E3E4E5" stroke-width="1"/>
+<line x1="405.33" y1="278.28" x2="723.67" y2="278.28" stroke="#E3E4E5" stroke-width="1"/>
+<line x1="405.33" y1="218.43" x2="723.67" y2="218.43" stroke="#E3E4E5" stroke-width="1"/>
+<line x1="405.33" y1="158.57" x2="723.67" y2="158.57" stroke="#E3E4E5" stroke-width="1"/>
+<polyline points="405.33,242.37 450.81,242.37 496.29,242.37" fill="none" stroke="#B4B8BB" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" data-series="Riket"/>
+<polyline points="587.24,266.31 632.71,266.31 678.19,282.11 723.67,278.88" fill="none" stroke="#B4B8BB" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" data-series="Riket"/>
+<polygon points="405.33,242.37 450.81,242.37 496.29,254.34 496.29,338.14 405.33,338.14" fill="#005A8D" opacity="0.12"/>
+<polyline points="405.33,242.37 450.81,242.37 496.29,254.34" fill="none" stroke="#005A8D" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="587.24,254.34 632.71,266.31 678.19,329.76 723.67,298.75 723.67,338.14 587.24,338.14" fill="#005A8D" opacity="0.12"/>
+<polyline points="587.24,254.34 632.71,266.31 678.19,329.76 723.67,298.75" fill="none" stroke="#005A8D" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="405.33" cy="242.37" r="2.4" fill="#005A8D" opacity="0" data-key="Linköping|2018" data-tip="Linköping, 2018: 88 %" class="mark"><title>Linköping, 2018: 88 %</title></circle>
+<circle cx="450.81" cy="242.37" r="2.4" fill="#005A8D" opacity="0" data-key="Linköping|2019" data-tip="Linköping, 2019: 88 %" class="mark"><title>Linköping, 2019: 88 %</title></circle>
+<circle cx="496.29" cy="254.34" r="2.4" fill="#005A8D" opacity="0" data-key="Linköping|2020" data-tip="Linköping, 2020: 87 %" class="mark"><title>Linköping, 2020: 87 %</title></circle>
+<circle cx="587.24" cy="254.34" r="2.4" fill="#005A8D" opacity="0" data-key="Linköping|2022" data-tip="Linköping, 2022: 87 %" class="mark"><title>Linköping, 2022: 87 %</title></circle>
+<circle cx="632.71" cy="266.31" r="2.4" fill="#005A8D" opacity="0" data-key="Linköping|2023" data-tip="Linköping, 2023: 86 %" class="mark"><title>Linköping, 2023: 86 %</title></circle>
+<circle cx="678.19" cy="329.76" r="2.4" fill="#005A8D" opacity="0" data-key="Linköping|2024" data-tip="Linköping, 2024: 81 %" class="mark"><title>Linköping, 2024: 81 %</title></circle>
+<circle cx="723.67" cy="298.75" r="2.4" fill="#005A8D" data-key="Linköping|2025" data-tip="Linköping, 2025: 83 %" class="mark"><title>Linköping, 2025: 83 %</title></circle>
+<text x="749.67" y="148.57" font-size="13" fill="#16202A" text-anchor="start" font-weight="700">Jönköping</text>
+<text x="1068" y="148.57" font-size="13" fill="#005A8D" text-anchor="end" font-weight="700">89 %</text>
+<line x1="749.67" y1="338.14" x2="1068" y2="338.14" stroke="#E3E4E5" stroke-width="1"/>
+<line x1="749.67" y1="278.28" x2="1068" y2="278.28" stroke="#E3E4E5" stroke-width="1"/>
+<line x1="749.67" y1="218.43" x2="1068" y2="218.43" stroke="#E3E4E5" stroke-width="1"/>
+<line x1="749.67" y1="158.57" x2="1068" y2="158.57" stroke="#E3E4E5" stroke-width="1"/>
+<polyline points="749.67,242.37 795.14,242.37 840.62,242.37" fill="none" stroke="#B4B8BB" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" data-series="Riket"/>
+<polyline points="931.57,266.31 977.05,266.31 1022.52,282.11 1068,278.88" fill="none" stroke="#B4B8BB" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" data-series="Riket"/>
+<polygon points="749.67,206.46 795.14,182.52 840.62,182.52 840.62,338.14 749.67,338.14" fill="#005A8D" opacity="0.12"/>
+<polyline points="749.67,206.46 795.14,182.52 840.62,182.52" fill="none" stroke="#005A8D" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="931.57,218.43 977.05,230.4 1022.52,231.84 1068,232.08 1068,338.14 931.57,338.14" fill="#005A8D" opacity="0.12"/>
+<polyline points="931.57,218.43 977.05,230.4 1022.52,231.84 1068,232.08" fill="none" stroke="#005A8D" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="749.67" cy="206.46" r="2.4" fill="#005A8D" opacity="0" data-key="Jönköping|2018" data-tip="Jönköping, 2018: 91 %" class="mark"><title>Jönköping, 2018: 91 %</title></circle>
+<circle cx="795.14" cy="182.52" r="2.4" fill="#005A8D" opacity="0" data-key="Jönköping|2019" data-tip="Jönköping, 2019: 93 %" class="mark"><title>Jönköping, 2019: 93 %</title></circle>
+<circle cx="840.62" cy="182.52" r="2.4" fill="#005A8D" opacity="0" data-key="Jönköping|2020" data-tip="Jönköping, 2020: 93 %" class="mark"><title>Jönköping, 2020: 93 %</title></circle>
+<circle cx="931.57" cy="218.43" r="2.4" fill="#005A8D" opacity="0" data-key="Jönköping|2022" data-tip="Jönköping, 2022: 90 %" class="mark"><title>Jönköping, 2022: 90 %</title></circle>
+<circle cx="977.05" cy="230.4" r="2.4" fill="#005A8D" opacity="0" data-key="Jönköping|2023" data-tip="Jönköping, 2023: 89 %" class="mark"><title>Jönköping, 2023: 89 %</title></circle>
+<circle cx="1022.52" cy="231.84" r="2.4" fill="#005A8D" opacity="0" data-key="Jönköping|2024" data-tip="Jönköping, 2024: 89 %" class="mark"><title>Jönköping, 2024: 89 %</title></circle>
+<circle cx="1068" cy="232.08" r="2.4" fill="#005A8D" data-key="Jönköping|2025" data-tip="Jönköping, 2025: 89 %" class="mark"><title>Jönköping, 2025: 89 %</title></circle>
+<text x="61" y="384.14" font-size="13" fill="#16202A" text-anchor="start" font-weight="700">Örebro</text>
+<text x="379.33" y="384.14" font-size="13" fill="#005A8D" text-anchor="end" font-weight="700">83 %</text>
+<line x1="61" y1="573.7" x2="379.33" y2="573.7" stroke="#E3E4E5" stroke-width="1"/>
+<text x="55" y="577.7" font-size="11.5" fill="#5B6B7A" text-anchor="end">80</text>
+<line x1="61" y1="513.85" x2="379.33" y2="513.85" stroke="#E3E4E5" stroke-width="1"/>
+<text x="55" y="517.85" font-size="11.5" fill="#5B6B7A" text-anchor="end">85</text>
+<line x1="61" y1="453.99" x2="379.33" y2="453.99" stroke="#E3E4E5" stroke-width="1"/>
+<text x="55" y="457.99" font-size="11.5" fill="#5B6B7A" text-anchor="end">90</text>
+<line x1="61" y1="394.14" x2="379.33" y2="394.14" stroke="#E3E4E5" stroke-width="1"/>
+<text x="55" y="398.14" font-size="11.5" fill="#5B6B7A" text-anchor="end">95</text>
+<polyline points="61,477.93 106.48,477.93 151.95,477.93" fill="none" stroke="#B4B8BB" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" data-series="Riket"/>
+<polyline points="242.9,501.87 288.38,501.87 333.86,517.68 379.33,514.44" fill="none" stroke="#B4B8BB" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" data-series="Riket"/>
+<polygon points="61,465.96 106.48,453.99 151.95,442.02 151.95,573.7 61,573.7" fill="#005A8D" opacity="0.12"/>
+<polyline points="61,465.96 106.48,453.99 151.95,442.02" fill="none" stroke="#005A8D" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="242.9,477.93 288.38,489.9 333.86,532.64 379.33,543.53 379.33,573.7 242.9,573.7" fill="#005A8D" opacity="0.12"/>
+<polyline points="242.9,477.93 288.38,489.9 333.86,532.64 379.33,543.53" fill="none" stroke="#005A8D" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="61" cy="465.96" r="2.4" fill="#005A8D" opacity="0" data-key="Örebro|2018" data-tip="Örebro, 2018: 89 %" class="mark"><title>Örebro, 2018: 89 %</title></circle>
+<circle cx="106.48" cy="453.99" r="2.4" fill="#005A8D" opacity="0" data-key="Örebro|2019" data-tip="Örebro, 2019: 90 %" class="mark"><title>Örebro, 2019: 90 %</title></circle>
+<circle cx="151.95" cy="442.02" r="2.4" fill="#005A8D" opacity="0" data-key="Örebro|2020" data-tip="Örebro, 2020: 91 %" class="mark"><title>Örebro, 2020: 91 %</title></circle>
+<circle cx="242.9" cy="477.93" r="2.4" fill="#005A8D" opacity="0" data-key="Örebro|2022" data-tip="Örebro, 2022: 88 %" class="mark"><title>Örebro, 2022: 88 %</title></circle>
+<circle cx="288.38" cy="489.9" r="2.4" fill="#005A8D" opacity="0" data-key="Örebro|2023" data-tip="Örebro, 2023: 87 %" class="mark"><title>Örebro, 2023: 87 %</title></circle>
+<circle cx="333.86" cy="532.64" r="2.4" fill="#005A8D" opacity="0" data-key="Örebro|2024" data-tip="Örebro, 2024: 83 %" class="mark"><title>Örebro, 2024: 83 %</title></circle>
+<circle cx="379.33" cy="543.53" r="2.4" fill="#005A8D" data-key="Örebro|2025" data-tip="Örebro, 2025: 83 %" class="mark"><title>Örebro, 2025: 83 %</title></circle>
+<text x="61" y="589.7" font-size="11.5" fill="#5B6B7A" text-anchor="start">2018</text>
+<text x="379.33" y="589.7" font-size="11.5" fill="#5B6B7A" text-anchor="end">2025</text>
+<text x="405.33" y="384.14" font-size="13" fill="#16202A" text-anchor="start" font-weight="700">Västerås</text>
+<text x="723.67" y="384.14" font-size="13" fill="#005A8D" text-anchor="end" font-weight="700">84 %</text>
+<line x1="405.33" y1="573.7" x2="723.67" y2="573.7" stroke="#E3E4E5" stroke-width="1"/>
+<line x1="405.33" y1="513.85" x2="723.67" y2="513.85" stroke="#E3E4E5" stroke-width="1"/>
+<line x1="405.33" y1="453.99" x2="723.67" y2="453.99" stroke="#E3E4E5" stroke-width="1"/>
+<line x1="405.33" y1="394.14" x2="723.67" y2="394.14" stroke="#E3E4E5" stroke-width="1"/>
+<polyline points="405.33,477.93 450.81,477.93 496.29,477.93" fill="none" stroke="#B4B8BB" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" data-series="Riket"/>
+<polyline points="587.24,501.87 632.71,501.87 678.19,517.68 723.67,514.44" fill="none" stroke="#B4B8BB" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" data-series="Riket"/>
+<polygon points="405.33,477.93 450.81,465.96 496.29,477.93 496.29,573.7 405.33,573.7" fill="#005A8D" opacity="0.12"/>
+<polyline points="405.33,477.93 450.81,465.96 496.29,477.93" fill="none" stroke="#005A8D" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="587.24,513.85 632.71,561.73 678.19,553.71 723.67,526.3 723.67,573.7 587.24,573.7" fill="#005A8D" opacity="0.12"/>
+<polyline points="587.24,513.85 632.71,561.73 678.19,553.71 723.67,526.3" fill="none" stroke="#005A8D" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="405.33" cy="477.93" r="2.4" fill="#005A8D" opacity="0" data-key="Västerås|2018" data-tip="Västerås, 2018: 88 %" class="mark"><title>Västerås, 2018: 88 %</title></circle>
+<circle cx="450.81" cy="465.96" r="2.4" fill="#005A8D" opacity="0" data-key="Västerås|2019" data-tip="Västerås, 2019: 89 %" class="mark"><title>Västerås, 2019: 89 %</title></circle>
+<circle cx="496.29" cy="477.93" r="2.4" fill="#005A8D" opacity="0" data-key="Västerås|2020" data-tip="Västerås, 2020: 88 %" class="mark"><title>Västerås, 2020: 88 %</title></circle>
+<circle cx="587.24" cy="513.85" r="2.4" fill="#005A8D" opacity="0" data-key="Västerås|2022" data-tip="Västerås, 2022: 85 %" class="mark"><title>Västerås, 2022: 85 %</title></circle>
+<circle cx="632.71" cy="561.73" r="2.4" fill="#005A8D" opacity="0" data-key="Västerås|2023" data-tip="Västerås, 2023: 81 %" class="mark"><title>Västerås, 2023: 81 %</title></circle>
+<circle cx="678.19" cy="553.71" r="2.4" fill="#005A8D" opacity="0" data-key="Västerås|2024" data-tip="Västerås, 2024: 82 %" class="mark"><title>Västerås, 2024: 82 %</title></circle>
+<circle cx="723.67" cy="526.3" r="2.4" fill="#005A8D" data-key="Västerås|2025" data-tip="Västerås, 2025: 84 %" class="mark"><title>Västerås, 2025: 84 %</title></circle>
+<text x="405.33" y="589.7" font-size="11.5" fill="#5B6B7A" text-anchor="start">2018</text>
+<text x="723.67" y="589.7" font-size="11.5" fill="#5B6B7A" text-anchor="end">2025</text>
+<text x="749.67" y="384.14" font-size="13" fill="#16202A" text-anchor="start" font-weight="700">Umeå</text>
+<text x="1068" y="384.14" font-size="13" fill="#005A8D" text-anchor="end" font-weight="700">85 %</text>
+<line x1="749.67" y1="573.7" x2="1068" y2="573.7" stroke="#E3E4E5" stroke-width="1"/>
+<line x1="749.67" y1="513.85" x2="1068" y2="513.85" stroke="#E3E4E5" stroke-width="1"/>
+<line x1="749.67" y1="453.99" x2="1068" y2="453.99" stroke="#E3E4E5" stroke-width="1"/>
+<line x1="749.67" y1="394.14" x2="1068" y2="394.14" stroke="#E3E4E5" stroke-width="1"/>
+<polyline points="749.67,477.93 795.14,477.93 840.62,477.93" fill="none" stroke="#B4B8BB" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" data-series="Riket"/>
+<polyline points="931.57,501.87 977.05,501.87 1022.52,517.68 1068,514.44" fill="none" stroke="#B4B8BB" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" data-series="Riket"/>
+<polygon points="749.67,406.11 795.14,430.05 840.62,418.08 840.62,573.7 749.67,573.7" fill="#005A8D" opacity="0.12"/>
+<polyline points="749.67,406.11 795.14,430.05 840.62,418.08" fill="none" stroke="#005A8D" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="931.57,465.96 977.05,453.99 1022.52,495.41 1068,516.6 1068,573.7 931.57,573.7" fill="#005A8D" opacity="0.12"/>
+<polyline points="931.57,465.96 977.05,453.99 1022.52,495.41 1068,516.6" fill="none" stroke="#005A8D" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="749.67" cy="406.11" r="2.4" fill="#005A8D" opacity="0" data-key="Umeå|2018" data-tip="Umeå, 2018: 94 %" class="mark"><title>Umeå, 2018: 94 %</title></circle>
+<circle cx="795.14" cy="430.05" r="2.4" fill="#005A8D" opacity="0" data-key="Umeå|2019" data-tip="Umeå, 2019: 92 %" class="mark"><title>Umeå, 2019: 92 %</title></circle>
+<circle cx="840.62" cy="418.08" r="2.4" fill="#005A8D" opacity="0" data-key="Umeå|2020" data-tip="Umeå, 2020: 93 %" class="mark"><title>Umeå, 2020: 93 %</title></circle>
+<circle cx="931.57" cy="465.96" r="2.4" fill="#005A8D" opacity="0" data-key="Umeå|2022" data-tip="Umeå, 2022: 89 %" class="mark"><title>Umeå, 2022: 89 %</title></circle>
+<circle cx="977.05" cy="453.99" r="2.4" fill="#005A8D" opacity="0" data-key="Umeå|2023" data-tip="Umeå, 2023: 90 %" class="mark"><title>Umeå, 2023: 90 %</title></circle>
+<circle cx="1022.52" cy="495.41" r="2.4" fill="#005A8D" opacity="0" data-key="Umeå|2024" data-tip="Umeå, 2024: 87 %" class="mark"><title>Umeå, 2024: 87 %</title></circle>
+<circle cx="1068" cy="516.6" r="2.4" fill="#005A8D" data-key="Umeå|2025" data-tip="Umeå, 2025: 85 %" class="mark"><title>Umeå, 2025: 85 %</title></circle>
+<text x="749.67" y="589.7" font-size="11.5" fill="#5B6B7A" text-anchor="start">2018</text>
+<text x="1068" y="589.7" font-size="11.5" fill="#5B6B7A" text-anchor="end">2025</text>
+</svg>

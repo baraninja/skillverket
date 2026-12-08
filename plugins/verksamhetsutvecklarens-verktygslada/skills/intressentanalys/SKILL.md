@@ -4,7 +4,7 @@ description: Genomför intressentanalyser för offentlig sektor – identifierar
 license: CC-BY-4.0
 metadata:
   publisher: AI-verkstaden
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -79,6 +79,10 @@ Hur och när uppdateras analysen? Hur återkopplas det till dem som deltagit vad
 | Medborgardialog eller samråd | IAP2-nivå per grupp, OECD:s riktlinjer för medborgardelaktighet |
 | Samverkan mellan huvudmän | Mandat- och ansvarsanalys per organisation, överenskommelser |
 | Beslut som berör barn | Intressentanalys + `barnkonsekvensanalys` |
+
+## Visuell produktion
+
+Intressentkartan (påverkan och intresse) och ekosystemkartor kan ritas som redigerbara diagram med `visuella-diagram`.
 
 ## Leverans
 

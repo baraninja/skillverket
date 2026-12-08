@@ -4,7 +4,7 @@ description: Stödjer skrivandet av rapporter i offentlig verksamhet – disposi
 license: CC-BY-4.0
 metadata:
   publisher: AI-verkstaden
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -73,6 +73,10 @@ Gå igenom `references/kvalitetskriterier.md`. Vid granskning av ett befintligt 
 ### 6. Tillgänglighet och publicering
 
 Rapporter som publiceras digitalt ska vara tillgängliga enligt lagen (2018:1937) om tillgänglighet till digital offentlig service. I Word: använd formatmallar för rubriker, alternativtext för bilder, riktiga tabeller med rubrikrader, tillräcklig kontrast och läsordning. Kontrollera PDF-exporten (taggad PDF). Detaljerad granskning: `tillganglighetsgranskning`.
+
+## Visuell produktion
+
+Den här skillen handlar om innehåll och struktur. Layout och produktion av ett Word-dokument, med formatmallar, innehållsförteckning, figurtexter och faktarutor, görs med `dokumentdesign`.
 
 ## Leverans
 

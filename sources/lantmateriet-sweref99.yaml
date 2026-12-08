@@ -1,0 +1,18 @@
+id: lantmateriet-sweref99
+title: SWEREF 99, projektioner
+author_org: Lantmäteriet
+url: https://www.lantmateriet.se/sv/geodata/gps-geodesi-och-swepos/referenssystem/tvadimensionella-system/sweref-99-projektioner/
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: null
+version: null
+license_or_reuse: Offentlig webbsida – hänvisa och sammanfatta med egna ord.
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- kartvisualisering
+supports_claims:
+- SWEREF 99 TM är en transversal Mercatorprojektion (Gauss konforma projektion) med medelmeridian 15° Ö, skalfaktor 0,9996 och 500 000 m tillägg österut
+- SWEREF 99 TM är avsedd för tillämpningar på nationell nivå där hela landet ska kunna avbildas skarvlöst i en projektion
+limitations: Sidan anger inget publiceringsdatum. EPSG-koden 3006 anges inte på sidan utan kommer från EPSG-registret och SCB:s länsfil.
+verification_status: verified

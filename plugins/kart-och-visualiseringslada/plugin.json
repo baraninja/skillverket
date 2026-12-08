@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kart-och-visualiseringslada",
+  "version": "0.1.0",
+  "description": "Kommunkartor, avancerade diagram, dashboards och Excel-rapporter byggda på verifierade data – med kodmatchning, röjandekontroll och granskning.",
+  "author": {
+    "name": "AI-verkstaden"
+  },
+  "homepage": "https://github.com/baraninja/ai-verkstaden",
+  "repository": "https://github.com/baraninja/ai-verkstaden",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "offentlig-sektor",
+    "verktygslada",
+    "analytiker",
+    "statistiker",
+    "verksamhetsutvecklare"
+  ]
+}

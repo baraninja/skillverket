@@ -230,7 +230,7 @@ def build_m365_packages(bundles: list[dict], m365_root: Path, records: dict, pk:
                 "Skills:", *[f"- `{sid}` – {records[sid]['name']['sv']} ({records[sid]['version']})" for sid in part], "",
                 "Paketet följer Microsofts dokumenterade format men har inte provats i en Microsoft 365-miljö av AI-verkstaden.", ""]),
                 encoding="utf-8")
-            deterministic_zip(ab, pk / "m365-agent-builder" / f"{pid}.zip", prefix=None)
+            deterministic_zip(ab, pk / "m365-agent-builder" / f"{pid}-agent-builder.zip", prefix=None)
             # 2. Deklarativ agent (app-paket)
             da = work / "agent" / pid
             (da / "skills").mkdir(parents=True)
@@ -250,7 +250,7 @@ def build_m365_packages(bundles: list[dict], m365_root: Path, records: dict, pk:
                 {"copilotAgents": {"declarativeAgents": [{"id": agent_id, "file": "declarativeAgent.json"}]}}))
             deterministic_zip(da, pk / "m365-app" / f"{pid}-agent.zip", prefix=None)
             index.append({"id": pid, "bundle": b["id"], "kind": b["kind"], "skills": part,
-                          "agent_builder": f"packages/m365-agent-builder/{pid}.zip", "declarative_agent": f"packages/m365-app/{pid}-agent.zip"})
+                          "agent_builder": f"packages/m365-agent-builder/{pid}-agent-builder.zip", "declarative_agent": f"packages/m365-app/{pid}-agent.zip"})
         # 3. Plugin-app-paket (Cowork, Chat-plugins och organisationsdistribution till PowerPoint/Excel) – hela paketet
         pl = work / "plugin" / b["id"]
         (pl / "skills").mkdir(parents=True)

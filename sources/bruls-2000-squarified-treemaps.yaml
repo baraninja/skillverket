@@ -1,0 +1,17 @@
+id: bruls-2000-squarified-treemaps
+title: Squarified Treemaps
+author_org: Mark Bruls, Kees Huizing och Jarke J. van Wijk (Eindhoven University of Technology)
+url: https://doi.org/10.1007/978-3-7091-6783-0_4
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2000'
+version: 'I: Data Visualization 2000 (Eurographics), Springer Vienna, s. 33–42'
+license_or_reuse: Upphovsrättsskyddad artikel – algoritmen beskrivs med egna ord och implementeras i egen kod.
+last_checked: '2026-12-08'
+next_check: '2028-12-08'
+supports_skills:
+- avancerade-diagram
+supports_claims:
+- Squarified-algoritmen delar in en rektangel i delrektanglar med area proportionell mot värdet och strävar efter sidförhållanden nära 1, vilket gör ytorna lättare att jämföra än i klassisk slice-and-dice
+limitations: Metadata kontrollerade via Crossref (DOI); själva artikeltexten lästes inte i sin helhet. Areajämförelser är svårare än längdjämförelser – treemaps passar för många delar av en helhet, inte för exakta jämförelser.
+verification_status: partially-verified

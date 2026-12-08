@@ -1,0 +1,86 @@
+id: presentationsdesign
+version: 0.1.0
+name:
+  sv: Presentationsdesign och visuell berättelse
+  en: Presentation design and visual storytelling
+summary:
+  sv: Från underlag och syfte till storyline, budskapsrubriker och en färdig, redigerbar PowerPoint i 16:9 – med riktiga former, inbyggda diagram, tabeller, ikoner, talarmanus, källrader, länkad dagordning, övergångar och animationer – i nio designuttryck från stram nämndpresentation till keynote.
+  en: From brief and purpose to storyline, message titles and a finished, editable 16:9 PowerPoint – with native shapes, charts, tables, icons, speaker notes, source lines, linked agenda, transitions and animations – in nine design expressions from austere committee decks to keynotes.
+category: visual-communication
+tags: [presentation, PowerPoint, pptx, bildspel, keynote, storyline, budskapsrubrik, SCQA, pyramidprincipen, talarmanus, nämndpresentation, dagordning, animation, övergång, diagram, designuttryck, grafisk profil, tillgänglighet]
+audiences: [handlaggare, utredare, chefer, kommunikatorer, analytiker, pedagoger, politiker, formgivare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör en presentation till socialnämnden av utredningen om hemtjänstens kapacitet – tio minuter, de ska fatta beslut.
+  - Gör om den här rapporten till ett bildspel för en konferens. Det får gärna vara spektakulärt.
+  - Bygg en utbildning på 45 minuter om den nya delegationsordningen, med övningar.
+  - Skriv talarmanus till bilderna och föreslå var animationer gör nytta.
+  - Jag är i PowerPoint – hjälp Copilot att bygga presentationen enligt vår mall.
+  - Ge mig en bildplan med budskapsrubriker för lägesrapporten.
+inputs:
+  - Underlag (rapport, tjänsteskrivelse, PM, data, anteckningar)
+  - Syfte, mottagare, tid, lokal och format
+  - Mall, Brand Kit eller grafisk profil (valfritt)
+outputs:
+  - Storyline och bildplan med budskapsrubriker
+  - Redigerbar PowerPoint (.pptx) i 16:9 med inbyggda diagram, tabeller, talarmanus och källor
+  - JSON-specifikation som kan byggas om
+  - Talarmanus, tidsplan och frågeberedskap
+output_formats: [pptx, md, text]
+environments:
+  cli:
+    mode: full
+    produces: [pptx, md]
+    requires: [Python 3.10+, python-pptx]
+    fallback: Bildplan och specifikation som text om python-pptx saknas.
+  m365-chat:
+    mode: skript
+    produces: [pptx, md]
+    requires: [Kodtolken (Code Interpreter) med python-pptx]
+    fallback: Bildplan, text per bild och specifikation (rad).
+    notes: Filen finns bara under sessionen och måste laddas ner.
+  m365-agent:
+    mode: skript
+    produces: [pptx, md]
+    requires: [Kodtolken aktiverad i agenten]
+    fallback: Bildplan, text per bild och specifikation.
+  m365-cowork:
+    mode: skript
+    produces: [pptx, md]
+    requires: [Cowork med kodkörning]
+    fallback: Bildplan, text per bild och specifikation.
+  m365-powerpoint:
+    mode: instruktion
+    produces: [pptx]
+    requires: [Copilot i PowerPoint, organisationens mall eller Brand Kit som användaren väljer]
+    fallback: Storyline, bildplan och prompter per bild; användaren lägger själv till övergångar, animationer och talaranteckningar.
+    notes: Animationer, övergångar och talaranteckningar är inte dokumenterade Copilot-förmågor; skillen ger manuella steg.
+  begransad:
+    mode: rad
+    produces: [text, md]
+    fallback: Storyline, bildplan i tabell, text per bild, talarmanus, diagramförslag med data och källa samt färdig specifikation – ingen fil skapas.
+shared_files:
+  - scripts/aiv_design.py
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: medel
+  notes: Presentationer används i beslutsunderlag och offentliga sammanhang; förenklade siffror, felaktiga rubriker eller påhittade värden kan vilseleda. Skillen kräver att alla siffror och citat kommer ur underlaget med källa, markerar luckor och rekommenderar mänsklig granskning. Talaranteckningar kan bli allmän handling. Skripten läser bara lokala filer, gör inga nätverksanrop och raderar inget.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [wcag-2-2, en-301-549, dos-lagen-2018-1937, digg-digital-tillganglighet, myndigheternas-skrivregler, klarsprak-isof, spraklagen-2009-600, tf-1949-105, microsoft-powerpoint-tillganglighet, microsoft-copilot-powerpoint, microsoft-copilot-powerpoint-skills, python-pptx, ecma-376-office-open-xml, uk-af-colours-in-charts, scb-pxwebapi-2]
+upstream: []
+related: [presentationsforbattring, webbpresentation, grafisk-profil, statistikvisualisering, rapportskrivning, ledningssammanfattning, tjansteskrivelse, beslutsunderlag, klarsprak, malgruppsanpassning, tillganglighetsgranskning, visuell-granskning, infografik, dokumentdesign]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med storyline-metod, nio designuttryck, layoutbibliotek, skript för redigerbar pptx (inbyggda diagram, tabeller, ikoner, talarmanus, länkad dagordning, övergångar och animationer) och demos med SCB-data.}

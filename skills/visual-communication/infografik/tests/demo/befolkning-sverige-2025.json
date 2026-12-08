@@ -1,0 +1,48 @@
+{
+  "titel": "Befolkningen i Sverige 2025",
+  "overrubrik": "Statistik i korthet",
+  "underrubrik": "Folkmängd den 31 december 2025 efter kön, ålder och födelseland",
+  "uttryck": "datadriven",
+  "format": "a4-staende",
+  "kalla": "SCB, Befolkningsstatistik: tabellerna TAB6667 (folkmängd efter ålder och kön 2025), TAB6642 (efter födelseland 2025) och BefolkningNy (folkmängd 2015–2024). Hämtat via SCB:s PxWebApi 2026-12-08.",
+  "fotnot": "Andelar och summor är beräknade av AI-verkstaden från SCB:s tal (se 'berakningar' i specifikationen). Åldersgrupperna summerar till 5 personer färre än totalen i SCB:s tabell.",
+  "avsandare": "AI-verkstaden – demo",
+  "hamtat": "2026-12-08",
+  "data_url": [
+    "https://statistikdatabasen.scb.se/api/v2/tables/TAB6667/data?lang=sv",
+    "https://statistikdatabasen.scb.se/api/v2/tables/TAB6642/data?lang=sv",
+    "https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101A/BefolkningNy"
+  ],
+  "berakningar": {
+    "fodda_utomlands": "10 605 529 − 8 394 893 (födda i Sverige) = 2 210 636",
+    "andel_fodda_utomlands": "2 210 636 / 10 605 529 = 20,8 %",
+    "80_ar_och_aldre": "576 688 + 104 285 + 2 988 = 683 961",
+    "okning_2025": "10 605 529 − 10 587 710 = 17 819"
+  },
+  "moduler": [
+    {"typ": "hero", "bredd": 12, "varde": 10605529, "enhet": "invånare", "etikett": "bodde i Sverige vid utgången av 2025",
+     "kontext": "Det är 17 819 fler än ett år tidigare.", "ikon": "personer"},
+    {"typ": "nyckeltal", "bredd": 12, "per_rad": 3, "kort_lista": [
+      {"varde": 5274950, "etikett": "kvinnor", "ikon": "person"},
+      {"varde": 5330576, "etikett": "män", "ikon": "person"},
+      {"varde": 683961, "etikett": "personer är 80 år eller äldre", "ikon": "aldre", "farg": "accent2"}
+    ]},
+    {"typ": "piktogram", "bredd": 12, "andel": 20.8, "av": 10, "ikon": "person", "stor_text": "2 av 10",
+     "etikett": "invånare är födda utanför Sverige (2 210 636 personer)",
+     "avrundning_text": "Avrundat från 20,8 procent."},
+    {"typ": "stapel", "bredd": 6, "rubrik": "Folkmängd efter ålder", "underrubrik": "Antal personer, tioårsgrupper",
+     "kompakt": true, "kompakt_decimaler": 2, "markera": ["30–39 år"], "data": [
+      {"etikett": "0–9 år", "varde": 1120924}, {"etikett": "10–19 år", "varde": 1258829},
+      {"etikett": "20–29 år", "varde": 1220842}, {"etikett": "30–39 år", "varde": 1502353},
+      {"etikett": "40–49 år", "varde": 1306137}, {"etikett": "50–59 år", "varde": 1330631},
+      {"etikett": "60–69 år", "varde": 1180426}, {"etikett": "70–79 år", "varde": 1001421},
+      {"etikett": "80–89 år", "varde": 576688}, {"etikett": "90–99 år", "varde": 104285},
+      {"etikett": "100 år–", "varde": 2988}]},
+    {"typ": "linje", "bredd": 6, "rubrik": "Folkmängd 2015–2025", "underrubrik": "Antal invånare den 31 december",
+     "kompakt": true, "kompakt_decimaler": 2, "y_fran_noll": false, "axel_decimaler": 1, "data": [
+      {"x": "2015", "y": 9851017}, {"x": "2016", "y": 9995153}, {"x": "2017", "y": 10120242},
+      {"x": "2018", "y": 10230185}, {"x": "2019", "y": 10327589}, {"x": "2020", "y": 10379295},
+      {"x": "2021", "y": 10452326}, {"x": "2022", "y": 10521556}, {"x": "2023", "y": 10551707},
+      {"x": "2024", "y": 10587710}, {"x": "2025", "y": 10605529}]}
+  ]
+}

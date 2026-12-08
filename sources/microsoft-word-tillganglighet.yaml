@@ -1,0 +1,21 @@
+id: microsoft-word-tillganglighet
+title: Make your Word documents accessible to people with disabilities
+author_org: Microsoft
+url: https://support.microsoft.com/en-us/office/make-your-word-documents-accessible-to-people-with-disabilities-d9bf3683-87ac-47ea-b91a-78dcacb3c66d
+type: verktyg
+normative_status: etablerad-praxis
+published: null
+version: Kontrollerad 2026-12-08 (sidan saknar datum)
+license_or_reuse: Microsofts dokumentation – hänvisa, återge inte.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- dokumentdesign
+supports_claims:
+- Använd inbyggda format för titel, underrubrik och rubriker i logisk ordning utan att hoppa över nivåer
+- Använd enkla datatabeller med rubrikrad och utan delade, sammanslagna eller nästlade celler
+- Alla visuella element (bilder, diagram, SmartArt, former) ska ha alternativtext
+- Förmedla inte information enbart med färg och använd tillräcklig kontrast
+- Lägg inte viktig information enbart i sidhuvud eller sidfot
+limitations: Sidan tar inte upp dokumentets titelegenskap, språkinställning eller tomma stycken; de kontrollerna bygger på WCAG 2.2 och EN 301 549.
+verification_status: verified

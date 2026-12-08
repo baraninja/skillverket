@@ -1,0 +1,6 @@
+aktivitet;start;slut;beroende;kommentar
+Förstudie;2027-01-11;2027-02-19;;
+Upphandling;2027-02-01;2027-04-30;Förstudie;Får börja först när förstudien är klar enligt styrgruppen
+Implementering;2027-05-03;2027-09-30;Upphandling;
+Utbildning;2027-09-01;2027-08-15;Implementering;
+Driftstart;2027-10-01;;Utbildning;milstolpe

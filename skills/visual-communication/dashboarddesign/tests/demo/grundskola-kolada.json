@@ -1,0 +1,53 @@
+{
+ "titel": "Grundskolans resultat och kostnader",
+ "underrubrik": "Elever folkbokförda i kommunen, sex kommuner och riket, 2019–2025",
+ "organisation": "Demonstration med öppna data",
+ "designuttryck": "institutionell",
+ "kalla": "Källa: Kolada (RKA). Ursprungligen Skolverket och SCB.",
+ "uppdatering": "Årligen. Betygsdata publiceras på hösten, kostnader på våren året efter.",
+ "hamtad": "2026-12-08",
+ "enhetsnamn": "Kommun",
+ "periodnamn": "Läsår/år",
+ "jamforelse": "Riket",
+ "standardenhet": "Västerås",
+ "data_fil": "grundskola-kolada.csv",
+ "matt": [
+  {
+   "id": "N15428",
+   "namn": "Behöriga till yrkesprogram",
+   "enhet": "%",
+   "decimaler": 1,
+   "riktning": "hogre_battre",
+   "mal": 90,
+   "beskrivning": "Andel elever i åk 9 som är behöriga till ett yrkesprogram (hemkommun).",
+   "kvalitet": "Påverkas av elevsammansättning, bland annat andelen nyinvandrade elever."
+  },
+  {
+   "id": "N15507",
+   "namn": "Meritvärde åk 9",
+   "enhet": "poäng",
+   "decimaler": 0,
+   "riktning": "hogre_battre",
+   "beskrivning": "Genomsnittligt meritvärde (17 ämnen) för elever i åk 9 (hemkommun).",
+   "kvalitet": "Betyg före prövning. Inget mål angivet – jämför med riket och över tid."
+  },
+  {
+   "id": "N15006",
+   "namn": "Kostnad per elev",
+   "enhet": "kr",
+   "decimaler": 0,
+   "riktning": "ingen",
+   "beskrivning": "Kostnad för grundskola åk 1–9 per elev (hemkommun), löpande priser.",
+   "kvalitet": "Löpande priser. Kostnad är ett sammanhangsmått och ska läsas tillsammans med resultaten."
+  }
+ ],
+ "noter": [
+  "Målnivån för behörighet är ett fiktivt exempel för demonstrationen.",
+  "Saknade värden visas som '..'."
+ ],
+ "datakalla": {
+  "api": "https://api.kolada.se/v3/data/kpi/N15428,N15507,N15006/municipality/0000,0380,0580,0680,1880,1980,2480/year/2019,2020,2021,2022,2023,2024,2025",
+  "hamtad": "2026-12-08",
+  "licens": "Fri användning med källangivelse 'Källa: Kolada'"
+ }
+}

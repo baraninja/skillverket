@@ -1,0 +1,95 @@
+id: avancerade-diagram
+version: 0.1.0
+name:
+  sv: Avancerad datavisualisering
+  en: Advanced data visualisation
+summary:
+  sv: Avancerade, publiceringsklara diagram från en JSON-specifikation – sankey, treemap, värmekarta, kalender, befolkningspyramid, solfjäder, scenarier, osäkerhetsintervall, lutnings-, svärm- och rangdiagram, småmultiplar, vattenfall och annoterade linjer – som SVG, fristående interaktiv HTML, PNG och PDF, med integritetskontroller, svensk sifferformatering, tillgängliga färger och alt-text.
+  en: Advanced, publication-ready charts from a JSON specification – sankey, treemap, heatmap, calendar, population pyramid, fan chart, scenarios, confidence intervals, slope, beeswarm and bump charts, small multiples, waterfall and annotated lines – as SVG, self-contained interactive HTML, PNG and PDF, with integrity checks, Swedish number formatting, accessible colours and alt text.
+category: visual-communication
+tags: [diagram, datavisualisering, sankey, treemap, heatmap, värmekarta, kalenderheatmap, befolkningspyramid, solfjäderdiagram, fan chart, prognos, osäkerhet, konfidensintervall, scenarier, slope chart, beeswarm, bump chart, småmultiplar, vattenfall, interaktivt diagram, SVG, tillgänglighet, alt-text]
+audiences: [analytiker, statistiker, utredare, kommunikatorer, formgivare, ekonomer, verksamhetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör ett sankeydiagram över hur kommunens intäkter fördelas på verksamheterna.
+  - Rita en befolkningspyramid för 2025 med framskrivningen för 2040 som kontur.
+  - Visa SCB:s befolkningsframskrivning med osäkerhetsband – det ska till kommunfullmäktige.
+  - Jag vill visa spridningen mellan alla kommuner i nöjdhet med hemtjänsten och var vi ligger.
+  - Gör ett interaktivt diagram till intranätet med tabell och nedladdning.
+  - Hur har vår rangordning bland jämförelsekommunerna ändrats sedan 2018?
+inputs:
+  - Data i tabellform (CSV, Excel, JSON eller inklistrat) med enhet, år och källa
+  - Budskap, mottagare och kanal (tryck, bildspel, webb)
+  - Eventuellt osäkerhetsintervall, scenarier med antaganden, referensvärde och grafisk profil
+outputs:
+  - Diagram som SVG, interaktiv HTML, PNG och/eller PDF med rubrik, källa och direktetiketter
+  - Integritetskontroll med anmärkningar
+  - Alt-text, datatabell och CSV (HTML)
+  - Färdig JSON-specifikation som kan köras om
+output_formats: [svg, html, png, pdf, csv, md, text]
+environments:
+  cli:
+    mode: full
+    produces: [svg, html, png, pdf, csv]
+    requires: [Python 3.10+, matplotlib för PNG och PDF, headless webbläsare för förhandsgranskning]
+    fallback: SVG och HTML med enbart standardbiblioteket.
+  m365-chat:
+    mode: skript
+    produces: [png, pdf, html, md]
+    requires: [Kodtolken (Code Interpreter) med matplotlib]
+    fallback: Specifikation, alt-text, tabell och manuella integritetskontroller som text (rad).
+    notes: SVG tillåts inte som paketfil men kan genereras; filerna laddas ner under sessionen.
+  m365-agent:
+    mode: skript
+    produces: [png, pdf, html, md]
+    requires: [Kodtolken aktiverad i agenten]
+    fallback: Specifikation, alt-text och tabell som text.
+  m365-cowork:
+    mode: skript
+    produces: [png, pdf, html, md]
+    requires: [Cowork med kodkörning]
+    fallback: Specifikation, alt-text och tabell som text.
+  m365-powerpoint:
+    mode: instruktion
+    produces: [pptx]
+    requires: [Färdig diagrambild (PNG) från Copilot Chat, Cowork eller CLI]
+    fallback: Diagramval, rubrik, alt-text och källrad för en bild som användaren infogar.
+  m365-excel:
+    mode: instruktion
+    produces: [xlsx]
+    requires: [Excel för Microsoft 365 med Copilot]
+    fallback: Inbyggda diagram (vattenfall, treemap, felstaplar, färgskala) enligt skillens anvisningar; övriga typer via skriptet.
+  m365-word:
+    mode: instruktion
+    produces: [docx]
+    requires: [Färdig diagrambild (PNG)]
+    fallback: Bildtext med källa och alt-text.
+  begransad:
+    mode: rad
+    produces: [text, md]
+    fallback: Diagramval, färdig specifikation, färger, alt-text, tabell och integritetskontroller räknade för hand – inget diagram ritas.
+shared_files:
+  - scripts/aiv_design.py
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: medel
+  notes: Diagram påverkar hur skillnader, prognoser och osäkerhet uppfattas i beslutsunderlag. Skillen kontrollerar summor, nollpunkt och andelar, kräver att osäkerhet och antaganden visas och att rubriken stöds av data, men budskap och tolkning ska granskas av en människa. Skripten läser bara lokala filer, gör inga nätverksanrop och raderar inget.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [uk-af-data-visualisation-charts, uk-af-colours-in-charts, uk-af-communicating-uncertainty, uk-analysis-function-guidance, okabe-ito-2008-cud, bruls-2000-squarified-treemaps, britton-1998-fan-chart, wcag-2-2, dos-lagen-2018-1937, mdn-prefers-reduced-motion, myndigheternas-skrivregler, scb-pxwebapi-2, scb-befolkningsframskrivning-2026, scb-rakenskapssammandrag, kolada-api-v3, kolada-rka, socialstyrelsen-vad-tycker-de-aldre]
+upstream: []
+related: [statistikvisualisering, dashboarddesign, kartvisualisering, presentationsdesign, excel-rapport, grafisk-profil, infografik, visuella-diagram, prognosmetodik, nyckeltalsanalys, tillganglighetsgranskning, webbpresentation, rojanderiskbedomning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med 14 diagramtyper, SVG/HTML/PNG/PDF, integritetskontroller, alt-text och demos med SCB- och Kolada-data.}

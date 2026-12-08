@@ -1,0 +1,1825 @@
+{
+ "titel": "Verksamhetsuppföljning äldreomsorg",
+ "underrubrik": "Sex jämförbara kommuner och riket, 2018–2025",
+ "organisation": "Demonstration med öppna data",
+ "designuttryck": "datadriven",
+ "kalla": "Källa: Kolada (RKA). Nyckeltalen kommer ursprungligen från Socialstyrelsen och SCB.",
+ "uppdatering": "Årligen. Kolada publicerar brukarundersökningen under hösten och kostnadsnyckeltal under våren året efter.",
+ "hamtad": "2026-12-08",
+ "enhetsnamn": "Kommun",
+ "periodnamn": "År",
+ "jamforelse": "Riket",
+ "standardenhet": "Jönköping",
+ "matt": [
+  {
+   "id": "U21468",
+   "namn": "Nöjdhet hemtjänst",
+   "kort": "Nöjda med hemtjänsten",
+   "enhet": "%",
+   "decimaler": 0,
+   "riktning": "hogre_battre",
+   "mal": 90,
+   "beskrivning": "Andel 65+ med hemtjänst som är mycket eller ganska nöjda sammantaget.",
+   "kvalitet": "Enkät (Socialstyrelsen). Ingen mätning 2021. Från 2024 redovisas decimaler och ny viktning – jämför över tid med försiktighet."
+  },
+  {
+   "id": "U23471",
+   "namn": "Nöjdhet särskilt boende",
+   "kort": "Nöjda med äldreboendet",
+   "enhet": "%",
+   "decimaler": 0,
+   "riktning": "hogre_battre",
+   "mal": 85,
+   "beskrivning": "Andel 65+ i särskilt boende som är mycket eller ganska nöjda med sitt äldreboende.",
+   "kvalitet": "Enkät (Socialstyrelsen). Ingen mätning 2021. Små kommuner kan ha få svarande."
+  },
+  {
+   "id": "U23401",
+   "namn": "Väntetid särskilt boende",
+   "kort": "Väntetid till särskilt boende",
+   "enhet": "dagar",
+   "decimaler": 0,
+   "riktning": "lagre_battre",
+   "mal": 60,
+   "beskrivning": "Medelantal dagar från ansökan till första erbjudna inflyttningsdatum.",
+   "kvalitet": "Medelvärde som påverkas starkt av enstaka långa väntetider. Uppgift för riket saknas i Kolada."
+  },
+  {
+   "id": "U21401",
+   "namn": "Personalkontinuitet",
+   "kort": "Personal per hemtjänsttagare (14 dagar)",
+   "enhet": "personer",
+   "decimaler": 0,
+   "riktning": "lagre_battre",
+   "mal": 15,
+   "beskrivning": "Antal olika personal som en hemtjänsttagare med minst två besök dagligen möter under 14 dagar.",
+   "kvalitet": "Mätningen upphörde efter 2024. Uppgift för riket saknas. Flera år saknas för vissa kommuner."
+  },
+  {
+   "id": "N20007",
+   "namn": "Kostnad äldreomsorg",
+   "kort": "Kostnad äldreomsorg per invånare 65+",
+   "enhet": "kr",
+   "decimaler": 0,
+   "riktning": "ingen",
+   "beskrivning": "Kostnad för äldreomsorg (SoL/HSL) per invånare 65+ i löpande priser.",
+   "kvalitet": "Löpande priser – inte justerat för pris- och löneutveckling. Kostnad är ett sammanhangsmått, inte ett mål i sig."
+  },
+  {
+   "id": "N21701",
+   "namn": "Andel 65+ med hemtjänst",
+   "kort": "Invånare 65+ med hemtjänst",
+   "enhet": "%",
+   "decimaler": 1,
+   "riktning": "ingen",
+   "beskrivning": "Andel invånare 65+ med hemtjänst i ordinärt boende.",
+   "kvalitet": "Beräkningen ändrades 2021 (median i stället för månadssnitt) – tidsseriebrott. Linköpings kraftiga minskning 2021 bör kontrolleras mot kommunens egen redovisning."
+  }
+ ],
+ "data": [
+  {
+   "enhet": "Riket",
+   "period": "2018",
+   "matt": "N20007",
+   "varde": 62046.29
+  },
+  {
+   "enhet": "Riket",
+   "period": "2019",
+   "matt": "N20007",
+   "varde": 62642.66
+  },
+  {
+   "enhet": "Riket",
+   "period": "2020",
+   "matt": "N20007",
+   "varde": 64781.64
+  },
+  {
+   "enhet": "Riket",
+   "period": "2021",
+   "matt": "N20007",
+   "varde": 65508.81
+  },
+  {
+   "enhet": "Riket",
+   "period": "2022",
+   "matt": "N20007",
+   "varde": 68293.94
+  },
+  {
+   "enhet": "Riket",
+   "period": "2023",
+   "matt": "N20007",
+   "varde": 72519.79
+  },
+  {
+   "enhet": "Riket",
+   "period": "2024",
+   "matt": "N20007",
+   "varde": 75268.54
+  },
+  {
+   "enhet": "Riket",
+   "period": "2025",
+   "matt": "N20007",
+   "varde": 75729.56
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2018",
+   "matt": "N20007",
+   "varde": 58047.71
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2019",
+   "matt": "N20007",
+   "varde": 57044.81
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2020",
+   "matt": "N20007",
+   "varde": 58483.47
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2021",
+   "matt": "N20007",
+   "varde": 60192.76
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2022",
+   "matt": "N20007",
+   "varde": 63038.16
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2023",
+   "matt": "N20007",
+   "varde": 67375.12
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2024",
+   "matt": "N20007",
+   "varde": 68709.41
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2025",
+   "matt": "N20007",
+   "varde": 68852.45
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2018",
+   "matt": "N20007",
+   "varde": 57535.29
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2019",
+   "matt": "N20007",
+   "varde": 59863.47
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2020",
+   "matt": "N20007",
+   "varde": 61261.67
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2021",
+   "matt": "N20007",
+   "varde": 64094.34
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2022",
+   "matt": "N20007",
+   "varde": 66899.38
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2023",
+   "matt": "N20007",
+   "varde": 64330.94
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2024",
+   "matt": "N20007",
+   "varde": 71830.21
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2025",
+   "matt": "N20007",
+   "varde": 75035.82
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2018",
+   "matt": "N20007",
+   "varde": 64883.38
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2019",
+   "matt": "N20007",
+   "varde": 66421.31
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2020",
+   "matt": "N20007",
+   "varde": 70106.57
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2021",
+   "matt": "N20007",
+   "varde": 68692.12
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2022",
+   "matt": "N20007",
+   "varde": 72243.79
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2023",
+   "matt": "N20007",
+   "varde": 79662.07
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2024",
+   "matt": "N20007",
+   "varde": 82806.87
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2025",
+   "matt": "N20007",
+   "varde": 84718.96
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2018",
+   "matt": "N20007",
+   "varde": 65525.36
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2019",
+   "matt": "N20007",
+   "varde": 68583.69
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2020",
+   "matt": "N20007",
+   "varde": 67501.46
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2021",
+   "matt": "N20007",
+   "varde": 66470.34
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2022",
+   "matt": "N20007",
+   "varde": 69598.53
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2023",
+   "matt": "N20007",
+   "varde": 73967.47
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2024",
+   "matt": "N20007",
+   "varde": 76047.04
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2025",
+   "matt": "N20007",
+   "varde": 76663.35
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2018",
+   "matt": "N20007",
+   "varde": 57536.39
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2019",
+   "matt": "N20007",
+   "varde": 57351.01
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2020",
+   "matt": "N20007",
+   "varde": 60989.37
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2021",
+   "matt": "N20007",
+   "varde": 64314.26
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2022",
+   "matt": "N20007",
+   "varde": 68051.37
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2023",
+   "matt": "N20007",
+   "varde": 68393.87
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2024",
+   "matt": "N20007",
+   "varde": 72751.84
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2025",
+   "matt": "N20007",
+   "varde": 72747.75
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2018",
+   "matt": "N20007",
+   "varde": 62730.32
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2019",
+   "matt": "N20007",
+   "varde": 65706.13
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2020",
+   "matt": "N20007",
+   "varde": 66725.9
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2021",
+   "matt": "N20007",
+   "varde": 70863.32
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2022",
+   "matt": "N20007",
+   "varde": 72608.73
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2023",
+   "matt": "N20007",
+   "varde": 78860.66
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2024",
+   "matt": "N20007",
+   "varde": 79312.6
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2025",
+   "matt": "N20007",
+   "varde": 76991.99
+  },
+  {
+   "enhet": "Riket",
+   "period": "2018",
+   "matt": "N21701",
+   "varde": 7.39
+  },
+  {
+   "enhet": "Riket",
+   "period": "2019",
+   "matt": "N21701",
+   "varde": 7.44
+  },
+  {
+   "enhet": "Riket",
+   "period": "2020",
+   "matt": "N21701",
+   "varde": 7.12
+  },
+  {
+   "enhet": "Riket",
+   "period": "2021",
+   "matt": "N21701",
+   "varde": 6.85
+  },
+  {
+   "enhet": "Riket",
+   "period": "2022",
+   "matt": "N21701",
+   "varde": 6.89
+  },
+  {
+   "enhet": "Riket",
+   "period": "2023",
+   "matt": "N21701",
+   "varde": 6.9
+  },
+  {
+   "enhet": "Riket",
+   "period": "2024",
+   "matt": "N21701",
+   "varde": 6.86
+  },
+  {
+   "enhet": "Riket",
+   "period": "2025",
+   "matt": "N21701",
+   "varde": 6.84
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2018",
+   "matt": "N21701",
+   "varde": 6.54
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2019",
+   "matt": "N21701",
+   "varde": 6.69
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2020",
+   "matt": "N21701",
+   "varde": 6.29
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2021",
+   "matt": "N21701",
+   "varde": 4.94
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2022",
+   "matt": "N21701",
+   "varde": 6.41
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2023",
+   "matt": "N21701",
+   "varde": 6.34
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2024",
+   "matt": "N21701",
+   "varde": 6.17
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2025",
+   "matt": "N21701",
+   "varde": 6.18
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2018",
+   "matt": "N21701",
+   "varde": 6.08
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2019",
+   "matt": "N21701",
+   "varde": 6.09
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2020",
+   "matt": "N21701",
+   "varde": 5.85
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2021",
+   "matt": "N21701",
+   "varde": 2.04
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2022",
+   "matt": "N21701",
+   "varde": 2.98
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2023",
+   "matt": "N21701",
+   "varde": 2.71
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2024",
+   "matt": "N21701",
+   "varde": 2.64
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2025",
+   "matt": "N21701",
+   "varde": 2.53
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2018",
+   "matt": "N21701",
+   "varde": 8.24
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2019",
+   "matt": "N21701",
+   "varde": 8.05
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2020",
+   "matt": "N21701",
+   "varde": 7.48
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2021",
+   "matt": "N21701",
+   "varde": 7.26
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2022",
+   "matt": "N21701",
+   "varde": 6.9
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2023",
+   "matt": "N21701",
+   "varde": 6.95
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2024",
+   "matt": "N21701",
+   "varde": 6.93
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2025",
+   "matt": "N21701",
+   "varde": 7.12
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2018",
+   "matt": "N21701",
+   "varde": 6.52
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2019",
+   "matt": "N21701",
+   "varde": 6.41
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2020",
+   "matt": "N21701",
+   "varde": 7.09
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2021",
+   "matt": "N21701",
+   "varde": 6.92
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2022",
+   "matt": "N21701",
+   "varde": 7.1
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2023",
+   "matt": "N21701",
+   "varde": 7.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2024",
+   "matt": "N21701",
+   "varde": 6.96
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2025",
+   "matt": "N21701",
+   "varde": 6.74
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2018",
+   "matt": "N21701",
+   "varde": 7.54
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2019",
+   "matt": "N21701",
+   "varde": 7.45
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2020",
+   "matt": "N21701",
+   "varde": 7.1
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2021",
+   "matt": "N21701",
+   "varde": 6.99
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2022",
+   "matt": "N21701",
+   "varde": 7.03
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2023",
+   "matt": "N21701",
+   "varde": 6.71
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2024",
+   "matt": "N21701",
+   "varde": 6.85
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2025",
+   "matt": "N21701",
+   "varde": 6.61
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2018",
+   "matt": "N21701",
+   "varde": 8.66
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2019",
+   "matt": "N21701",
+   "varde": 9.02
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2020",
+   "matt": "N21701",
+   "varde": 8.62
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2021",
+   "matt": "N21701",
+   "varde": 8.27
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2022",
+   "matt": "N21701",
+   "varde": 8.22
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2023",
+   "matt": "N21701",
+   "varde": 8.43
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2024",
+   "matt": "N21701",
+   "varde": 8.07
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2025",
+   "matt": "N21701",
+   "varde": 7.44
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2018",
+   "matt": "U21401",
+   "varde": 18.0
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2019",
+   "matt": "U21401",
+   "varde": 12.34
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2020",
+   "matt": "U21401",
+   "varde": 11.53
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2021",
+   "matt": "U21401",
+   "varde": 11.5
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2022",
+   "matt": "U21401",
+   "varde": 18.0
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2023",
+   "matt": "U21401",
+   "varde": 17.0
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2024",
+   "matt": "U21401",
+   "varde": 16.0
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2018",
+   "matt": "U21401",
+   "varde": 12.0
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2019",
+   "matt": "U21401",
+   "varde": 10.8
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2020",
+   "matt": "U21401",
+   "varde": 11.7
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2022",
+   "matt": "U21401",
+   "varde": 11.0
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2023",
+   "matt": "U21401",
+   "varde": 19.0
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2024",
+   "matt": "U21401",
+   "varde": 19.0
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2018",
+   "matt": "U21401",
+   "varde": 16.0
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2019",
+   "matt": "U21401",
+   "varde": 16.0
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2020",
+   "matt": "U21401",
+   "varde": 17.0
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2023",
+   "matt": "U21401",
+   "varde": 11.0
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2024",
+   "matt": "U21401",
+   "varde": 17.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2018",
+   "matt": "U21401",
+   "varde": 16.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2019",
+   "matt": "U21401",
+   "varde": 18.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2020",
+   "matt": "U21401",
+   "varde": 18.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2021",
+   "matt": "U21401",
+   "varde": 22.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2022",
+   "matt": "U21401",
+   "varde": 22.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2023",
+   "matt": "U21401",
+   "varde": 17.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2024",
+   "matt": "U21401",
+   "varde": 16.0
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2018",
+   "matt": "U21401",
+   "varde": 14.0
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2019",
+   "matt": "U21401",
+   "varde": 15.0
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2021",
+   "matt": "U21401",
+   "varde": 15.0
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2022",
+   "matt": "U21401",
+   "varde": 15.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2018",
+   "matt": "U21401",
+   "varde": 13.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2019",
+   "matt": "U21401",
+   "varde": 13.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2020",
+   "matt": "U21401",
+   "varde": 11.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2021",
+   "matt": "U21401",
+   "varde": 11.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2022",
+   "matt": "U21401",
+   "varde": 14.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2024",
+   "matt": "U21401",
+   "varde": 13.0
+  },
+  {
+   "enhet": "Riket",
+   "period": "2018",
+   "matt": "U21468",
+   "varde": 88.0
+  },
+  {
+   "enhet": "Riket",
+   "period": "2019",
+   "matt": "U21468",
+   "varde": 88.0
+  },
+  {
+   "enhet": "Riket",
+   "period": "2020",
+   "matt": "U21468",
+   "varde": 88.0
+  },
+  {
+   "enhet": "Riket",
+   "period": "2022",
+   "matt": "U21468",
+   "varde": 86.0
+  },
+  {
+   "enhet": "Riket",
+   "period": "2023",
+   "matt": "U21468",
+   "varde": 86.0
+  },
+  {
+   "enhet": "Riket",
+   "period": "2024",
+   "matt": "U21468",
+   "varde": 84.68
+  },
+  {
+   "enhet": "Riket",
+   "period": "2025",
+   "matt": "U21468",
+   "varde": 84.95
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2018",
+   "matt": "U21468",
+   "varde": 86.0
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2019",
+   "matt": "U21468",
+   "varde": 86.0
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2020",
+   "matt": "U21468",
+   "varde": 85.0
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2022",
+   "matt": "U21468",
+   "varde": 81.0
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2023",
+   "matt": "U21468",
+   "varde": 82.0
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2024",
+   "matt": "U21468",
+   "varde": 80.53
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2025",
+   "matt": "U21468",
+   "varde": 83.7
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2018",
+   "matt": "U21468",
+   "varde": 88.0
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2019",
+   "matt": "U21468",
+   "varde": 88.0
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2020",
+   "matt": "U21468",
+   "varde": 87.0
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2022",
+   "matt": "U21468",
+   "varde": 87.0
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2023",
+   "matt": "U21468",
+   "varde": 86.0
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2024",
+   "matt": "U21468",
+   "varde": 80.7
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2025",
+   "matt": "U21468",
+   "varde": 83.29
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2018",
+   "matt": "U21468",
+   "varde": 91.0
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2019",
+   "matt": "U21468",
+   "varde": 93.0
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2020",
+   "matt": "U21468",
+   "varde": 93.0
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2022",
+   "matt": "U21468",
+   "varde": 90.0
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2023",
+   "matt": "U21468",
+   "varde": 89.0
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2024",
+   "matt": "U21468",
+   "varde": 88.88
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2025",
+   "matt": "U21468",
+   "varde": 88.86
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2018",
+   "matt": "U21468",
+   "varde": 89.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2019",
+   "matt": "U21468",
+   "varde": 90.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2020",
+   "matt": "U21468",
+   "varde": 91.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2022",
+   "matt": "U21468",
+   "varde": 88.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2023",
+   "matt": "U21468",
+   "varde": 87.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2024",
+   "matt": "U21468",
+   "varde": 83.43
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2025",
+   "matt": "U21468",
+   "varde": 82.52
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2018",
+   "matt": "U21468",
+   "varde": 88.0
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2019",
+   "matt": "U21468",
+   "varde": 89.0
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2020",
+   "matt": "U21468",
+   "varde": 88.0
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2022",
+   "matt": "U21468",
+   "varde": 85.0
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2023",
+   "matt": "U21468",
+   "varde": 81.0
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2024",
+   "matt": "U21468",
+   "varde": 81.67
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2025",
+   "matt": "U21468",
+   "varde": 83.96
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2018",
+   "matt": "U21468",
+   "varde": 94.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2019",
+   "matt": "U21468",
+   "varde": 92.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2020",
+   "matt": "U21468",
+   "varde": 93.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2022",
+   "matt": "U21468",
+   "varde": 89.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2023",
+   "matt": "U21468",
+   "varde": 90.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2024",
+   "matt": "U21468",
+   "varde": 86.54
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2025",
+   "matt": "U21468",
+   "varde": 84.77
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2018",
+   "matt": "U23401",
+   "varde": 49.0
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2019",
+   "matt": "U23401",
+   "varde": 33.0
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2020",
+   "matt": "U23401",
+   "varde": 35.0
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2021",
+   "matt": "U23401",
+   "varde": 21.0
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2022",
+   "matt": "U23401",
+   "varde": 34.0
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2023",
+   "matt": "U23401",
+   "varde": 57.4
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2024",
+   "matt": "U23401",
+   "varde": 28.5
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2025",
+   "matt": "U23401",
+   "varde": 40.55
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2018",
+   "matt": "U23401",
+   "varde": 43.0
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2019",
+   "matt": "U23401",
+   "varde": 72.0
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2020",
+   "matt": "U23401",
+   "varde": 58.0
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2021",
+   "matt": "U23401",
+   "varde": 53.0
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2022",
+   "matt": "U23401",
+   "varde": 53.0
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2023",
+   "matt": "U23401",
+   "varde": 69.0
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2024",
+   "matt": "U23401",
+   "varde": 63.0
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2025",
+   "matt": "U23401",
+   "varde": 82.8
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2018",
+   "matt": "U23401",
+   "varde": 20.0
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2019",
+   "matt": "U23401",
+   "varde": 39.0
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2020",
+   "matt": "U23401",
+   "varde": 42.0
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2023",
+   "matt": "U23401",
+   "varde": 86.0
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2025",
+   "matt": "U23401",
+   "varde": 75.19
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2018",
+   "matt": "U23401",
+   "varde": 66.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2019",
+   "matt": "U23401",
+   "varde": 40.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2020",
+   "matt": "U23401",
+   "varde": 83.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2021",
+   "matt": "U23401",
+   "varde": 33.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2022",
+   "matt": "U23401",
+   "varde": 94.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2023",
+   "matt": "U23401",
+   "varde": 32.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2024",
+   "matt": "U23401",
+   "varde": 31.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2025",
+   "matt": "U23401",
+   "varde": 67.29
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2018",
+   "matt": "U23401",
+   "varde": 70.0
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2019",
+   "matt": "U23401",
+   "varde": 69.0
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2020",
+   "matt": "U23401",
+   "varde": 66.0
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2021",
+   "matt": "U23401",
+   "varde": 46.0
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2022",
+   "matt": "U23401",
+   "varde": 54.0
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2023",
+   "matt": "U23401",
+   "varde": 49.0
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2024",
+   "matt": "U23401",
+   "varde": 65.0
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2025",
+   "matt": "U23401",
+   "varde": 67.47
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2018",
+   "matt": "U23401",
+   "varde": 51.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2019",
+   "matt": "U23401",
+   "varde": 41.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2020",
+   "matt": "U23401",
+   "varde": 69.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2021",
+   "matt": "U23401",
+   "varde": 38.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2022",
+   "matt": "U23401",
+   "varde": 22.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2024",
+   "matt": "U23401",
+   "varde": 49.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2025",
+   "matt": "U23401",
+   "varde": 77.17
+  },
+  {
+   "enhet": "Riket",
+   "period": "2018",
+   "matt": "U23471",
+   "varde": 81.0
+  },
+  {
+   "enhet": "Riket",
+   "period": "2019",
+   "matt": "U23471",
+   "varde": 81.0
+  },
+  {
+   "enhet": "Riket",
+   "period": "2020",
+   "matt": "U23471",
+   "varde": 81.0
+  },
+  {
+   "enhet": "Riket",
+   "period": "2022",
+   "matt": "U23471",
+   "varde": 77.0
+  },
+  {
+   "enhet": "Riket",
+   "period": "2023",
+   "matt": "U23471",
+   "varde": 78.0
+  },
+  {
+   "enhet": "Riket",
+   "period": "2024",
+   "matt": "U23471",
+   "varde": 78.86
+  },
+  {
+   "enhet": "Riket",
+   "period": "2025",
+   "matt": "U23471",
+   "varde": 78.86
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2018",
+   "matt": "U23471",
+   "varde": 78.0
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2019",
+   "matt": "U23471",
+   "varde": 74.0
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2020",
+   "matt": "U23471",
+   "varde": 76.0
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2022",
+   "matt": "U23471",
+   "varde": 72.0
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2023",
+   "matt": "U23471",
+   "varde": 74.0
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2024",
+   "matt": "U23471",
+   "varde": 72.53
+  },
+  {
+   "enhet": "Uppsala",
+   "period": "2025",
+   "matt": "U23471",
+   "varde": 76.05
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2018",
+   "matt": "U23471",
+   "varde": 81.0
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2019",
+   "matt": "U23471",
+   "varde": 81.0
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2020",
+   "matt": "U23471",
+   "varde": 78.0
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2022",
+   "matt": "U23471",
+   "varde": 80.0
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2023",
+   "matt": "U23471",
+   "varde": 80.0
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2024",
+   "matt": "U23471",
+   "varde": 75.77
+  },
+  {
+   "enhet": "Linköping",
+   "period": "2025",
+   "matt": "U23471",
+   "varde": 78.86
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2018",
+   "matt": "U23471",
+   "varde": 85.0
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2019",
+   "matt": "U23471",
+   "varde": 82.0
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2020",
+   "matt": "U23471",
+   "varde": 83.0
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2022",
+   "matt": "U23471",
+   "varde": 76.0
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2023",
+   "matt": "U23471",
+   "varde": 77.0
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2024",
+   "matt": "U23471",
+   "varde": 80.61
+  },
+  {
+   "enhet": "Jönköping",
+   "period": "2025",
+   "matt": "U23471",
+   "varde": 81.09
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2018",
+   "matt": "U23471",
+   "varde": 83.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2019",
+   "matt": "U23471",
+   "varde": 81.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2020",
+   "matt": "U23471",
+   "varde": 84.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2022",
+   "matt": "U23471",
+   "varde": 77.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2023",
+   "matt": "U23471",
+   "varde": 80.0
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2024",
+   "matt": "U23471",
+   "varde": 78.35
+  },
+  {
+   "enhet": "Örebro",
+   "period": "2025",
+   "matt": "U23471",
+   "varde": 79.47
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2018",
+   "matt": "U23471",
+   "varde": 77.0
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2019",
+   "matt": "U23471",
+   "varde": 79.0
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2020",
+   "matt": "U23471",
+   "varde": 77.0
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2022",
+   "matt": "U23471",
+   "varde": 78.0
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2023",
+   "matt": "U23471",
+   "varde": 76.0
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2024",
+   "matt": "U23471",
+   "varde": 79.96
+  },
+  {
+   "enhet": "Västerås",
+   "period": "2025",
+   "matt": "U23471",
+   "varde": 79.96
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2018",
+   "matt": "U23471",
+   "varde": 82.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2019",
+   "matt": "U23471",
+   "varde": 81.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2020",
+   "matt": "U23471",
+   "varde": 82.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2022",
+   "matt": "U23471",
+   "varde": 69.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2023",
+   "matt": "U23471",
+   "varde": 69.0
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2024",
+   "matt": "U23471",
+   "varde": 72.07
+  },
+  {
+   "enhet": "Umeå",
+   "period": "2025",
+   "matt": "U23471",
+   "varde": 72.99
+  }
+ ],
+ "noter": [
+  "Saknade värden visas som '..' och räknas aldrig som noll.",
+  "Målnivåerna är fiktiva exempel för demonstrationen – de är inte beslutade av någon kommun.",
+  "Brukarundersökningen genomfördes inte 2021."
+ ],
+ "datakalla": {
+  "api": "https://api.kolada.se/v3/data/kpi/U21468,U23471,U21401,U23401,N20007,N21701/municipality/0000,0380,0580,0680,1880,1980,2480/year/2018,2019,2020,2021,2022,2023,2024,2025",
+  "hamtad": "2026-12-08",
+  "licens": "Fri användning med källangivelse 'Källa: Kolada'; Kolada får inte anges som källa för egen bearbetning (målnivåer och status är egen bearbetning)."
+ }
+}

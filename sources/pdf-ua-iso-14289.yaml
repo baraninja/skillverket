@@ -11,6 +11,8 @@ last_checked: '2026-12-08'
 next_check: '2027-12-08'
 supports_skills:
 - tillganglighetsgranskning
+- dokumentdesign
+- visuell-granskning
 supports_claims:
 - PDF/UA är standarden för tillgängliga PDF-filer; PDF/UA-2 gäller PDF 2.0 och ersätter inte PDF/UA-1
 - Överensstämmelse med PDF/UA garanterar inte i sig att innehållet är tillgängligt

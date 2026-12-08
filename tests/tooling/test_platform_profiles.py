@@ -114,5 +114,5 @@ def test_m365_org_packages(tmp_path):
     z = zipfile.ZipFile(tmp_path / "pk" / "m365-app" / "test-agent.zip")
     da = json.loads(z.read("declarativeAgent.json"))
     assert len(da["agent_skills"]) == 2 and len(da["instructions"]) < 8000
-    ab = zipfile.ZipFile(tmp_path / "pk" / "m365-agent-builder" / "test.zip")
+    ab = zipfile.ZipFile(tmp_path / "pk" / "m365-agent-builder" / "test-agent-builder.zip")
     assert {"forskningsoversikt.zip", "klarsprak.zip", "agent-instruktioner.txt", "LASMIG.md"} <= set(ab.namelist())

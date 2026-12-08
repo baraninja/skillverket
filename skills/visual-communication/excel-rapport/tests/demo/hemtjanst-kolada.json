@@ -1,0 +1,294 @@
+{
+  "title": "Uppföljning av hemtjänsten i äldreomsorgen",
+  "subtitle": "Sex kommuner och riket 2019–2025 – kostnad, täckning och beviljade timmar",
+  "expression": "datadriven",
+  "keywords": [
+    "hemtjänst",
+    "äldreomsorg",
+    "Kolada",
+    "uppföljning"
+  ],
+  "source": {
+    "name": "Kolada (RKA), nyckeltal N21006, N21704 och N21826",
+    "url": "https://api.kolada.se/v3/data/kpi/N21006,N21704,N21826/municipality/0380,1980,1880,0580,0581,0680,0000/year/2019,2020,2021,2022,2023,2024,2025",
+    "retrieved": "2026-12-08",
+    "terms": "Fri användning. Vid egen bearbetning anges 'Egen bearbetning av data från Kolada'. Inte ett samarbete med RKA.",
+    "citation": "Källa: Kolada (RKA). Tabeller och diagram: egen bearbetning."
+  },
+  "data": {
+    "csv": "hemtjanst-kolada.csv",
+    "sheet": "Data",
+    "table": "tblData",
+    "types": {
+      "Kommunkod": "text",
+      "År": "int",
+      "Värde": "number",
+      "Nyckeltal-id": "text",
+      "Status": "text"
+    },
+    "formats": {
+      "Värde": "tal1"
+    },
+    "names": {
+      "d_kod": "Kommunkod",
+      "d_kommun": "Kommun",
+      "d_ar": "År",
+      "d_kpi": "Nyckeltal-id",
+      "d_varde": "Värde"
+    }
+  },
+  "sheets": [
+    {
+      "name": "Kostnad",
+      "title": "Kostnad hemtjänst äldreomsorg, kronor per hemtjänsttagare",
+      "subtitle": "Kolada N21006. Löpande priser.",
+      "rows": {
+        "field": "Kommun",
+        "label": "Kommun",
+        "order": [
+          "Jönköping",
+          "Linköping",
+          "Norrköping",
+          "Uppsala",
+          "Västerås",
+          "Örebro",
+          "Riket"
+        ]
+      },
+      "columns": {
+        "field": "År"
+      },
+      "value": "Värde",
+      "filters": {
+        "Nyckeltal-id": "N21006"
+      },
+      "agg": "average",
+      "number_format": "heltal",
+      "change": [
+        "prev",
+        "first"
+      ],
+      "compare_row": "Riket",
+      "conditional": {
+        "type": "data_bar",
+        "compare_highlight": true
+      },
+      "notes": [
+        "Linköpings värden från 2021 är betydligt högre än före 2021 och än övriga kommuner. Kontrollera mot Kolada och kommunens egen redovisning innan de används.",
+        "Kolada: måttet bör användas med försiktighet vid jämförelser på grund av lokala skillnader i biståndsbedömning och ambitionsnivå."
+      ],
+      "chart": {
+        "type": "line",
+        "title": "Kostnad per hemtjänsttagare, kronor",
+        "y_title": "kronor",
+        "rows": [
+          "Jönköping",
+          "Norrköping",
+          "Uppsala",
+          "Västerås",
+          "Örebro",
+          "Riket"
+        ]
+      }
+    },
+    {
+      "name": "Täckning 80+",
+      "title": "Invånare 80 år och äldre med hemtjänst i ordinärt boende, andel (%)",
+      "subtitle": "Kolada N21704.",
+      "rows": {
+        "field": "Kommun",
+        "label": "Kommun",
+        "order": [
+          "Jönköping",
+          "Linköping",
+          "Norrköping",
+          "Uppsala",
+          "Västerås",
+          "Örebro",
+          "Riket"
+        ]
+      },
+      "columns": {
+        "field": "År"
+      },
+      "value": "Värde",
+      "filters": {
+        "Nyckeltal-id": "N21704"
+      },
+      "number_format": "tal1",
+      "change": [
+        "prev"
+      ],
+      "change_type": "absolut",
+      "compare_row": "Riket",
+      "conditional": {
+        "type": "color_scale"
+      },
+      "notes": [
+        "Förändring i procentenheter."
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Andel 80+ med hemtjänst, senaste året (%)"
+      }
+    },
+    {
+      "name": "Timmar",
+      "title": "Beviljade hemtjänsttimmar per hemtjänsttagare och månad, 65+ (timregistrerade)",
+      "subtitle": "Kolada N21826.",
+      "rows": {
+        "field": "Kommun",
+        "label": "Kommun",
+        "order": [
+          "Jönköping",
+          "Linköping",
+          "Norrköping",
+          "Uppsala",
+          "Västerås",
+          "Örebro",
+          "Riket"
+        ]
+      },
+      "columns": {
+        "field": "År"
+      },
+      "value": "Värde",
+      "filters": {
+        "Nyckeltal-id": "N21826"
+      },
+      "number_format": "tal1",
+      "change": [
+        "prev"
+      ],
+      "compare_row": "Riket",
+      "conditional": {
+        "compare_highlight": true
+      },
+      "notes": [
+        "Norrköping saknar värde för 2025 i Kolada (status Missing).",
+        "Celler med fet stil och tonad bakgrund ligger över riket samma år."
+      ],
+      "chart": {
+        "type": "column",
+        "title": "Beviljade timmar per hemtjänsttagare och månad",
+        "y_title": "timmar",
+        "rows": [
+          "Jönköping",
+          "Uppsala",
+          "Örebro",
+          "Riket"
+        ]
+      }
+    }
+  ],
+  "dashboard": {
+    "name": "Översikt",
+    "title": "Hemtjänsten i äldreomsorgen 2019–2025",
+    "subtitle": "Välj kommun för att se nyckeltal och utveckling jämfört med riket",
+    "selector": {
+      "matrix": "Kostnad",
+      "label": "Kommun",
+      "default": "Uppsala"
+    },
+    "compare_row": "Riket",
+    "kpis": [
+      {
+        "label": "Kostnad per hemtjänsttagare, kr",
+        "matrix": "Kostnad"
+      },
+      {
+        "label": "Andel 80+ med hemtjänst, %",
+        "matrix": "Täckning 80+"
+      },
+      {
+        "label": "Beviljade timmar per månad",
+        "matrix": "Timmar"
+      },
+      {
+        "label": "Kostnad per hemtjänsttagare, kr – riket",
+        "matrix": "Kostnad",
+        "row": "Riket"
+      }
+    ],
+    "charts": [
+      {
+        "type": "line",
+        "title": "Kostnad per hemtjänsttagare – vald kommun och riket",
+        "y_title": "kronor",
+        "series": [
+          {
+            "matrix": "Kostnad",
+            "row": "selected"
+          },
+          {
+            "matrix": "Kostnad",
+            "row": "Riket"
+          }
+        ]
+      },
+      {
+        "type": "combo",
+        "title": "Andel 80+ med hemtjänst (staplar) och beviljade timmar (linje)",
+        "y_title": "procent",
+        "y2_title": "timmar per månad",
+        "bars": [
+          {
+            "matrix": "Täckning 80+",
+            "row": "selected"
+          }
+        ],
+        "lines": [
+          {
+            "matrix": "Timmar",
+            "row": "selected"
+          }
+        ]
+      },
+      {
+        "type": "bar",
+        "title": "Andel 80+ med hemtjänst, senaste året (%)",
+        "matrix": "Täckning 80+"
+      },
+      {
+        "type": "scatter",
+        "title": "Täckning 80+ och beviljade timmar, senaste året",
+        "x": {
+          "matrix": "Täckning 80+"
+        },
+        "y": {
+          "matrix": "Timmar"
+        },
+        "x_title": "andel 80+ med hemtjänst (%)",
+        "y_title": "timmar per hemtjänsttagare och månad"
+      }
+    ]
+  },
+  "definitions": [
+    {
+      "term": "N21006",
+      "definition": "Kostnad hemtjänst äldreomsorg, kr/hemtjänsttagare: bruttokostnad minus interna intäkter och försäljning till andra kommuner och regioner, dividerat med antal personer 65+ med beviljad hemtjänst i ordinärt boende.",
+      "source": "Kolada"
+    },
+    {
+      "term": "N21704",
+      "definition": "Antal personer 80+ med hemtjänst i ordinärt boende dividerat med antal invånare 80+ den 31/12.",
+      "source": "Kolada"
+    },
+    {
+      "term": "N21826",
+      "definition": "Antal beviljade hemtjänsttimmar per månad till personer 65+ i ordinärt boende dividerat med antal personer med hemtjänst, bland timregistrerade.",
+      "source": "Kolada"
+    },
+    {
+      "term": "Riket",
+      "definition": "Kolada-värde för hela Sverige (kod 0000)."
+    }
+  ],
+  "quality_notes": [
+    "Tidsseriebrott 2020/2021: antal hemtjänsttagare avser fram till 2020 ett snitt av årets månader och från 2021 en kommunindividuell median (Koladas definition). Jämför förändringar över brottet med försiktighet.",
+    "Personer med hemtjänstbeslut som endast omfattar trygghetslarm, matdistribution, avlösning eller ledsagning ingår inte.",
+    "Linköpings kostnad per hemtjänsttagare är från 2021 betydligt högre än tidigare år och än övriga kommuner (2025: 789 847 kr). Orsaken är inte utredd här.",
+    "Norrköping saknar värde för N21826 år 2025.",
+    "Ovägt medelvärde är ett enkelt medelvärde av kommunerna i tabellen, inte ett befolkningsviktat värde."
+  ]
+}

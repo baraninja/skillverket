@@ -17,6 +17,7 @@ supports_skills:
 - statistisk-analys
 - kompetensforsorjningsanalys
 - sjukfranvaroanalys
+- kartvisualisering
 supports_claims:
 - Statistik som redovisas i tabeller kan röja uppgifter om enskilda, särskilt vid små celler, dominanta uppgiftslämnare och länkade tabeller.
 - Skyddsmetoder omfattar bland annat undertryckning av celler, sammanslagning av kategorier och störningsmetoder.

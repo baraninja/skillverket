@@ -1,0 +1,123 @@
+{
+ "typ": "smamultiplar",
+ "designuttryck": "datadriven",
+ "titel": "Nöjdheten med hemtjänsten har sjunkit i alla sex kommunerna",
+ "underrubrik": "Andel (%) av hemtjänsttagare 65+ som är mycket eller ganska nöjda, 2018–2025. Streckad linje: riket.",
+ "kalla": "Källa: Kolada (RKA), nyckeltal U21468.",
+ "fotnot": "Ingen mätning 2021 (glapp i linjen).",
+ "format": {
+  "decimaler": 0,
+  "suffix": " %"
+ },
+ "data": {
+  "x": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "kolumner": 3,
+  "paneler": [
+   {
+    "namn": "Uppsala",
+    "varden": [
+     86.0,
+     86.0,
+     85.0,
+     null,
+     81.0,
+     82.0,
+     80.53,
+     83.7
+    ]
+   },
+   {
+    "namn": "Linköping",
+    "varden": [
+     88.0,
+     88.0,
+     87.0,
+     null,
+     87.0,
+     86.0,
+     80.7,
+     83.29
+    ]
+   },
+   {
+    "namn": "Jönköping",
+    "varden": [
+     91.0,
+     93.0,
+     93.0,
+     null,
+     90.0,
+     89.0,
+     88.88,
+     88.86
+    ]
+   },
+   {
+    "namn": "Örebro",
+    "varden": [
+     89.0,
+     90.0,
+     91.0,
+     null,
+     88.0,
+     87.0,
+     83.43,
+     82.52
+    ]
+   },
+   {
+    "namn": "Västerås",
+    "varden": [
+     88.0,
+     89.0,
+     88.0,
+     null,
+     85.0,
+     81.0,
+     81.67,
+     83.96
+    ]
+   },
+   {
+    "namn": "Umeå",
+    "varden": [
+     94.0,
+     92.0,
+     93.0,
+     null,
+     89.0,
+     90.0,
+     86.54,
+     84.77
+    ]
+   }
+  ],
+  "referens": {
+   "namn": "Riket",
+   "varden": [
+    88.0,
+    88.0,
+    88.0,
+    null,
+    86.0,
+    86.0,
+    84.68,
+    84.95
+   ]
+  }
+ },
+ "datakalla": {
+  "api": "https://api.kolada.se/v3/data/kpi/U21468/municipality/0000,0380,0580,0680,1880,1980,2480",
+  "hamtad": "2026-12-08",
+  "licens": "Fri användning med källangivelse 'Källa: Kolada'"
+ }
+}

@@ -1,0 +1,28 @@
+# Demonstrationer för galleriet. Allt material är avsiktligt bristfälligt och fiktivt ("Exempelkommun").
+demos:
+  - id: bristfallig-presentation
+    title: Granskning av en avsiktligt bristfällig presentation
+    description: >
+      Sex bilder med inplanterade fel – saknad rubrik, textvägg i versaler, trunkerad axel, rött/grönt,
+      överlappande text, låg kontrast, cirkeldiagram som summerar till 104 %, tabell utan rubrikrad och en siffra
+      som avviker från källunderlaget. Rapporten visar förhandsvisningen (approximativ) av varje bild bredvid
+      prioriterade fynd med åtgärder. Fiktiva siffror.
+    command: ["{python}", "tests/demo/bristfallig_presentation.py", "--out", "{out}"]
+    outputs: [bristfallig.pptx, granskning.html, granskning.json, granskning.md]
+    preview: [granskning.html, bristfallig.pptx]
+    viewport: [1500, 2200]
+    expression: datadriven
+    data_sources: []
+  - id: bristfalligt-svg-diagram
+    title: Granskning av ett bristfälligt SVG-diagram
+    description: >
+      Stapeldiagram med trunkerad värdeaxel (börjar på 85 %), ljusgrå axel- och kategoritext, överlappande
+      kategorietiketter, vit text på gult, rött/grönt, liten text och saknad title, desc och källa. Rapporten
+      markerar fynden direkt i grafiken. Fiktiva värden.
+    command: ["{python}", "scripts/granska_svg.py", "tests/demo/bristfalligt-diagram.svg", "--json", "{out}/svg-granskning.json",
+              "--md", "{out}/svg-granskning.md", "--html", "{out}/svg-granskning.html"]
+    outputs: [svg-granskning.html, svg-granskning.json, svg-granskning.md]
+    preview: svg-granskning.html
+    viewport: [1600, 1000]
+    expression: datadriven
+    data_sources: []

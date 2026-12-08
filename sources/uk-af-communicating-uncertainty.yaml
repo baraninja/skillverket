@@ -1,0 +1,20 @@
+id: uk-af-communicating-uncertainty
+title: Communicating quality, uncertainty and change
+author_org: UK Government Analysis Function (Data Quality Hub, ONS)
+url: https://analysisfunction.civilservice.gov.uk/policy-store/communicating-quality-uncertainty-and-change/
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2018-12-17'
+version: Under översyn enligt sidan (kontrollerad 2026-12-08)
+license_or_reuse: Open Government Licence v3.0 (Crown copyright) – fri återanvändning med attribution
+last_checked: '2026-12-08'
+next_check: '2027-12-08'
+supports_skills:
+- avancerade-diagram
+- dashboarddesign
+supports_claims:
+- Osäkerhet bör synas i rubriken och visas med intervall (övre och nedre gräns) kring skattningar
+- Solfjäderdiagram kan visa intervall för möjliga framskrivningar; textur och färg kan skilja osäkra värden från säkra
+- Märk osäkerhet och volatilitet där den uppstår och använd ordet skattning när det är en skattning
+limitations: Brittisk kontext; sidan anger att den inte är uppdaterad för tillgänglighetslagstiftning.
+verification_status: verified

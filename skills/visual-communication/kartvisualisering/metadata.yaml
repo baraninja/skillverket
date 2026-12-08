@@ -1,0 +1,95 @@
+id: kartvisualisering
+version: 0.1.0
+name:
+  sv: Kartvisualisering
+  en: Thematic maps of Swedish municipalities and counties
+summary:
+  sv: Tematiska kartor över Sveriges kommuner och län – koropleter, små multiplar, proportionella symboler, flöden och interaktiva HTML-kartor – med kodmatchning, klassindelning, hantering av skyddade värden och integritetsgranskning, byggda på SCB:s gränser i SWEREF 99 TM.
+  en: Thematic maps of Swedish municipalities and counties – choropleths, small multiples, proportional symbols, flow maps and interactive HTML maps – with code matching, classification, handling of suppressed values and integrity checks, built on Statistics Sweden boundaries in SWEREF 99 TM.
+category: visual-communication
+tags: [karta, kartor, koroplet, kommunkarta, länskarta, tematisk karta, klassindelning, Jenks, kvantiler, SWEREF 99 TM, SCB, Kolada, små multiplar, flödeskarta, pendling, proportionella symboler, interaktiv karta, röjanderisk, kodmatchning]
+audiences: [analytiker, statistiker, utredare, kommunikatorer, formgivare, verksamhetsutvecklare, chefer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör en karta över befolkningsförändringen per kommun de senaste tio åren.
+  - Visa Koladas nyckeltal för nöjdhet med äldreboendet på en kommunkarta till nämnden.
+  - Jag har en Excelfil med värden per kommun – kan du göra en karta? Vissa koder har tappat nollan.
+  - Rita pendlingsströmmarna mellan kommunerna i Skåne.
+  - Vilken klassindelning ska jag välja för den här kartan, och hur visar jag sekretessmarkerade värden?
+  - Gör en interaktiv karta till intranätet med tabell som alternativ.
+inputs:
+  - Tabell med värden per kommun eller län (CSV, Excel eller inklistrat), helst med koder
+  - Mått, år, enhet och källa (tabell-id eller nyckeltal)
+  - Budskap och mottagare; eventuellt referensvärde (riket, mål) och grafisk profil
+outputs:
+  - Kodmatchningsrapport och matchad tabell (CSV)
+  - Klassindelning med antal per klass
+  - Karta som SVG, interaktiv HTML, PNG eller PDF med teckenförklaring, källa och projektion
+  - Integritetsgranskning och metodnot med alt-text
+output_formats: [svg, html, png, pdf, csv, md, text]
+environments:
+  cli:
+    mode: full
+    produces: [svg, html, png, pdf, csv, md]
+    requires: [Python 3.10+, matplotlib för PNG/PDF, openpyxl eller pandas för Excel, headless webbläsare för förhandsgranskning]
+    fallback: SVG och HTML med enbart standardbiblioteket; CSV i stället för Excel.
+  m365-chat:
+    mode: skript
+    produces: [png, html, csv, md]
+    requires: [Kodtolken (Code Interpreter) med matplotlib och openpyxl]
+    fallback: Klassindelning, teckenförklaring och tabell som text (rad).
+    notes: SVG tillåts inte som paketfil men kan genereras; PNG och HTML levereras som nedladdningsbara filer under sessionen.
+  m365-agent:
+    mode: skript
+    produces: [png, html, csv, md]
+    requires: [Kodtolken aktiverad i agenten]
+    fallback: Klassindelning, teckenförklaring och tabell som text.
+  m365-cowork:
+    mode: skript
+    produces: [png, html, csv, md]
+    requires: [Cowork med kodkörning]
+    fallback: Klassindelning, teckenförklaring och tabell som text.
+  m365-excel:
+    mode: instruktion
+    produces: [xlsx]
+    requires: [Excel för Microsoft 365 med kartdiagram och internetanslutning (Bing-geokodning)]
+    fallback: Förbered data med koder för skriptkartan i Copilot Chat eller Cowork.
+    notes: Fyllt kartdiagram matchar på namn och kan matcha fel; skillen beskriver begränsningarna och rekommenderar skriptkartan när kartan ska vara exakt.
+  m365-powerpoint:
+    mode: instruktion
+    produces: [pptx]
+    requires: [Färdig kartbild (PNG) från Copilot Chat, Cowork eller CLI]
+    fallback: Rubrik, alt-text och talarstöd för en karta som användaren infogar.
+  begransad:
+    mode: rad
+    produces: [text, md]
+    fallback: Kodmatchningsplan, klassgränser beräknade på givna värden, färger, teckenförklaringstext, tabell och färdig specifikation – ingen karta ritas.
+shared_files:
+  - scripts/aiv_design.py
+  - assets/geodata/kommuner.json
+  - assets/geodata/lan.json
+  - assets/geodata/omradeskoder.csv
+  - assets/geodata/kodandringar.csv
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: medel
+  notes: Kartor påverkar hur skillnader mellan kommuner uppfattas i beslutsunderlag; klassindelning och normalisering kan överdriva eller dölja skillnader. Skillen kräver kodmatchning utan gissningar, synliga skyddade och saknade värden, källa och mänsklig granskning av budskapet. Små tal kan röja enskilda – formell röjandekontroll görs med rojanderiskbedomning. Skripten läser bara lokala filer, gör inga nätverksanrop och raderar inget.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [scb-digitala-granser, scb-lan-och-kommuner, scb-deso-regso, lantmateriet-kommun-lan-rike, lantmateriet-sweref99, kolada-api-v3, kolada-rka, scb-pxwebapi-2, harrower-brewer-2003, fisher-1958, battersby-2014-web-mercator, scb-skyddsmetoder-rojandekontroll, scb-rojandekontroll-handbok, wcag-2-2]
+upstream: []
+related: [statistikvisualisering, rojanderiskbedomning, svenska-datakallor, kommunanalys, nyckeltalsanalys, datakvalitetsgranskning, tillganglighetsgranskning, demografisk-analys]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med skript för kodmatchning, klassindelning, kartritning (SVG, HTML, PNG, PDF) och kartgranskning samt demos med SCB- och Kolada-data.}

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stilguide – Exempelkommun</title>
+<style>
+/* Designtokens för Exempelkommun – genererade av AI-verkstadens grafisk-profil. */
+:root {
+  --color-primary: #1D4E5F;
+  --color-secondary: #9C3D1E;
+  --color-accent: #E3A72F;
+  --color-text: #1B242C;
+  --color-muted: #55626B;
+  --color-background: #FFFFFF;
+  --color-panel: #EEF2F3;
+  --color-link: #1D4E5F;
+  --color-on-primary: #FFFFFF;
+  --palette-1: #1D4E5F;
+  --palette-2: #E3A72F;
+  --palette-3: #5A9BB0;
+  --palette-4: #9C3D1E;
+  --palette-5: #7C6FA8;
+  --palette-6: #6B8F3A;
+  --seq-1: #E4F2F7;
+  --seq-2: #B7DCE9;
+  --seq-3: #8AC6DB;
+  --seq-4: #5DB1CE;
+  --seq-5: #3897B8;
+  --seq-6: #2B738C;
+  --seq-7: #1D4E5F;
+  --div-1: #9C3D1E;
+  --div-2: #B97963;
+  --div-3: #D6B5A7;
+  --div-4: #F3F1EC;
+  --div-5: #ACBBBD;
+  --div-6: #64848E;
+  --div-7: #1D4E5F;
+  --font-heading: Georgia, 'Times New Roman', serif;
+  --font-body: Arial, 'Helvetica Neue', Helvetica, sans-serif;
+  --fs-h1: 2.75rem;
+  --fs-h2: 1.75rem;
+  --fs-h3: 1.25rem;
+  --fs-body: 1.062rem;
+  --fs-small: 0.875rem;
+  --grid-columns: 12;
+  --chart-grid: #DCE2E5;
+  --chart-axis: #55626B;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: var(--font-body); color: var(--color-text); background: var(--color-background);
+  font-size: var(--fs-body); line-height: 1.55; }
+header.hero { background: var(--color-primary); color: #FFFFFF; padding: 56px 0 44px; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 40px; }
+.hero h1 { font-family: var(--font-heading); font-size: var(--fs-h1); margin: 0 0 8px; line-height: 1.1; }
+.hero p { margin: 0; max-width: 60ch; opacity: .92; }
+.badge { display: inline-block; margin-top: 18px !important; padding: 4px 12px; border: 1.5px solid currentColor;
+  font-size: var(--fs-small); letter-spacing: .04em; text-transform: uppercase; }
+nav.toc { border-bottom: 1px solid var(--chart-grid); background: var(--color-panel); }
+nav.toc ol { display: flex; flex-wrap: wrap; gap: 6px 28px; list-style: none; margin: 0; padding: 14px 0; font-size: var(--fs-small); }
+nav.toc a { color: var(--color-link); }
+section { padding: 48px 0 8px; }
+h2 { font-family: var(--font-heading); font-size: var(--fs-h2); color: var(--color-primary); margin: 0 0 6px; }
+h2 + .lead { color: var(--color-muted); margin: 0 0 24px; max-width: 70ch; }
+h3 { font-family: var(--font-heading); font-size: var(--fs-h3); margin: 28px 0 10px; }
+.mono { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .85em; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 22px; }
+.swatch { margin: 0; border: 1px solid var(--chart-grid); background: var(--color-background); }
+.chip { height: 120px; padding: 14px; display: flex; flex-direction: column; justify-content: space-between; font-weight: 700; }
+.swatch figcaption { padding: 12px 14px; font-size: var(--fs-small); color: var(--color-muted); line-height: 1.45; }
+.swatch figcaption strong { color: var(--color-text); }
+.pal { display: grid; grid-template-columns: 90px 42px 42px 1fr; align-items: center; gap: 8px; margin-bottom: 8px; }
+.pchip { height: 42px; } .pchip.sim { height: 42px; }
+.pal-head { display: grid; grid-template-columns: 90px 42px 42px 1fr; gap: 8px; font-size: 12px; color: var(--color-muted); margin-bottom: 6px; }
+.scale { display: grid; grid-template-columns: repeat(7, 1fr); height: 46px; margin-bottom: 6px; border: 1px solid var(--chart-grid); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+.type-row { display: grid; grid-template-columns: 190px 1fr; gap: 24px; padding: 16px 0; border-top: 1px solid var(--chart-grid); align-items: baseline; }
+.type-meta { font-size: var(--fs-small); color: var(--color-muted); }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.kpi { border-top: 4px solid var(--color-primary); background: var(--color-panel); padding: 18px 20px; }
+.kpi .v { font-family: var(--font-heading); font-size: 44px; font-weight: 700; color: var(--color-primary); line-height: 1; }
+.kpi .l { font-size: var(--fs-small); color: var(--color-text); margin-top: 8px; }
+.fact { background: var(--color-panel); border-left: 6px solid var(--color-primary); padding: 18px 22px; }
+.fact h4 { margin: 0 0 6px; font-family: var(--font-heading); color: var(--color-primary); font-size: var(--fs-h3); }
+blockquote { margin: 0; padding: 4px 0 4px 22px; border-left: 4px solid var(--color-accent);
+  font-family: var(--font-heading); font-size: var(--fs-h3); color: var(--color-primary); font-style: italic; }
+.btn { display: inline-block; background: var(--color-primary); color: #FFFFFF; padding: 10px 18px; text-decoration: none; font-weight: 700; }
+.mark { background: var(--color-accent); color: #1B242C; padding: 0 4px; }
+.chart { width: 100%; max-width: 560px; font-family: var(--font-body); }
+.logo-demo { display: flex; gap: 40px; align-items: center; }
+.clear { position: relative; padding: 28px; border: 1.5px dashed var(--color-secondary); }
+.clear .ph { width: 180px; height: 64px; border: 1.5px solid var(--color-muted); display: grid; place-items: center;
+  color: var(--color-muted); font-size: var(--fs-small); background: repeating-linear-gradient(45deg, transparent 0 8px, var(--color-panel) 8px 16px); }
+.clear span { position: absolute; font-size: 11px; color: var(--color-secondary); }
+.dodont { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.dodont > div { padding: 18px 22px; border-top: 5px solid; background: var(--color-panel); }
+.dodont .do { border-color: var(--color-primary); } .dodont .dont { border-color: var(--color-secondary); }
+.dodont h3 { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: var(--fs-small); }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--chart-grid); }
+th { border-bottom: 2px solid var(--color-text); }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.dot { display: inline-block; width: 12px; height: 12px; margin-right: 6px; vertical-align: -1px; border: 1px solid #0003; }
+.bad { color: var(--color-secondary); }
+ul.issues li { margin-bottom: 6px; }
+footer { margin-top: 56px; padding: 26px 0 40px; border-top: 1px solid var(--chart-grid); color: var(--color-muted); font-size: var(--fs-small); }
+@media (max-width: 800px) { .two, .dodont, .cards { grid-template-columns: 1fr; } .type-row { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<h1>Stilguide – Exempelkommun</h1>
+<p>FIKTIV demoprofil för AI-verkstaden. Färger, typsnittsval och regler är påhittade och liknar inte någon verklig organisations grafiska profil.</p>
+<p class="badge">Fiktiv profil – endast för demonstration</p>
+</div></header>
+<nav class="toc" aria-label="Innehåll"><div class="wrap"><ol>
+<li><a href="#farger">Färger</a></li><li><a href="#diagram">Diagramfärger</a></li><li><a href="#typografi">Typografi</a></li>
+<li><a href="#komponenter">Komponenter</a></li><li><a href="#logotyp">Logotyp</a></li><li><a href="#ton">Ton</a></li>
+<li><a href="#gor">Gör och gör inte</a></li><li><a href="#kontrast">Kontrastkontroll</a></li></ol></div></nav>
+<main class="wrap">
+<section id="farger"><h2>Färger</h2>
+<p class="lead">Varje färg visas med kontrast mot bakgrunden enligt WCAG 2.2. Text kräver 4,5:1 (stor text 3:1), grafiska objekt 3:1.</p>
+<div class="swatches"><figure class="swatch"><div class="chip" style="background:#1D4E5F;color:#FFFFFF"><span>primary</span><span class="mono">#1D4E5F</span></div><figcaption><strong>Primär – rubriker, nyckeltal, markerad serie</strong><br>Mot bakgrund 9,1:1 – text: AAA, klarar 3:1 som grafik.<br>Text på färgen: vit (9,1:1)</figcaption></figure><figure class="swatch"><div class="chip" style="background:#9C3D1E;color:#FFFFFF"><span>secondary</span><span class="mono">#9C3D1E</span></div><figcaption><strong>Sekundär – kompletterande markering</strong><br>Mot bakgrund 6,77:1 – text: AA, klarar 3:1 som grafik.<br>Text på färgen: vit (6,77:1)</figcaption></figure><figure class="swatch"><div class="chip" style="background:#E3A72F;color:#1B242C"><span>accent</span><span class="mono">#E3A72F</span></div><figcaption><strong>Accent – ytor och tunna markeringar</strong><br>Mot bakgrund 2,14:1 – text: underkänd, under 3:1 som grafik.<br>Text på färgen: mörk (7,37:1)</figcaption></figure><figure class="swatch"><div class="chip" style="background:#1B242C;color:#FFFFFF"><span>text</span><span class="mono">#1B242C</span></div><figcaption><strong>Text – brödtext</strong><br>Mot bakgrund 15,73:1 – text: AAA, klarar 3:1 som grafik.<br>Text på färgen: vit (15,73:1)</figcaption></figure><figure class="swatch"><div class="chip" style="background:#55626B;color:#FFFFFF"><span>muted</span><span class="mono">#55626B</span></div><figcaption><strong>Dämpad – källor, fotnoter</strong><br>Mot bakgrund 6,28:1 – text: AA, klarar 3:1 som grafik.<br>Text på färgen: vit (6,28:1)</figcaption></figure><figure class="swatch"><div class="chip" style="background:#FFFFFF;color:#1B242C"><span>background</span><span class="mono">#FFFFFF</span></div><figcaption><strong>Bakgrund</strong><br>Bakgrundsfärg – används inte för text eller grafik.<br>Brödtext på färgen: 15,73:1 (AAA)</figcaption></figure><figure class="swatch"><div class="chip" style="background:#EEF2F3;color:#1B242C"><span>panel</span><span class="mono">#EEF2F3</span></div><figcaption><strong>Panel – faktarutor och kort</strong><br>Bakgrundsfärg – används inte för text eller grafik.<br>Brödtext på färgen: 13,95:1 (AAA)</figcaption></figure><figure class="swatch"><div class="chip" style="background:#1D4E5F;color:#FFFFFF"><span>link</span><span class="mono">#1D4E5F</span></div><figcaption><strong>Länk</strong><br>Mot bakgrund 9,1:1 – text: AAA, klarar 3:1 som grafik.<br>Text på färgen: vit (9,1:1)</figcaption></figure></div></section>
+<section id="diagram"><h2>Diagramfärger</h2>
+<p class="lead">Kategoriska färger i användningsordning, med simulering av de vanligaste formerna av nedsatt färgseende. Använd direktetiketter så att färgen aldrig är enda bäraren av information.</p>
+<div class="two"><div><div class="pal-head"><span>Färg</span><span>Deutan</span><span>Protan</span><span>Ordning och kod</span></div><div class="pal"><div class="pchip" style="background:#1D4E5F"></div><div class="pchip sim" style="background:#404060" title="deuteranopi"></div><div class="pchip sim" style="background:#48485F" title="protanopi"></div><span class="mono">1. #1D4E5F</span></div><div class="pal"><div class="pchip" style="background:#E3A72F"></div><div class="pchip sim" style="background:#B9B92E" title="deuteranopi"></div><div class="pchip sim" style="background:#AEAE2F" title="protanopi"></div><span class="mono">2. #E3A72F</span></div><div class="pal"><div class="pchip" style="background:#5A9BB0"></div><div class="pchip sim" style="background:#8888B1" title="deuteranopi"></div><div class="pchip sim" style="background:#9494B0" title="protanopi"></div><span class="mono">3. #5A9BB0</span></div><div class="pal"><div class="pchip" style="background:#9C3D1E"></div><div class="pchip sim" style="background:#59591C" title="deuteranopi"></div><div class="pchip sim" style="background:#48481E" title="protanopi"></div><span class="mono">4. #9C3D1E</span></div><div class="pal"><div class="pchip" style="background:#7C6FA8"></div><div class="pchip sim" style="background:#7373A8" title="deuteranopi"></div><div class="pchip sim" style="background:#7070A8" title="protanopi"></div><span class="mono">5. #7C6FA8</span></div><div class="pal"><div class="pchip" style="background:#6B8F3A"></div><div class="pchip sim" style="background:#84843B" title="deuteranopi"></div><div class="pchip sim" style="background:#8B8B3A" title="protanopi"></div><span class="mono">6. #6B8F3A</span></div>
+<h3>Sekventiell skala</h3><div class="scale"><div style="background:#E4F2F7" title="#E4F2F7"></div><div style="background:#B7DCE9" title="#B7DCE9"></div><div style="background:#8AC6DB" title="#8AC6DB"></div><div style="background:#5DB1CE" title="#5DB1CE"></div><div style="background:#3897B8" title="#3897B8"></div><div style="background:#2B738C" title="#2B738C"></div><div style="background:#1D4E5F" title="#1D4E5F"></div></div>
+<h3>Divergerande skala</h3><div class="scale"><div style="background:#9C3D1E" title="#9C3D1E"></div><div style="background:#B97963" title="#B97963"></div><div style="background:#D6B5A7" title="#D6B5A7"></div><div style="background:#F3F1EC" title="#F3F1EC"></div><div style="background:#ACBBBD" title="#ACBBBD"></div><div style="background:#64848E" title="#64848E"></div><div style="background:#1D4E5F" title="#1D4E5F"></div></div></div>
+<div><h3 style="margin-top:0">Exempel: en serie i fokus</h3><svg viewBox="0 0 560 230" role="img" aria-labelledby="dtitle ddesc" class="chart"><title id="dtitle">Exempeldiagram med påhittade värden</title><desc id="ddesc">Liggande stapeldiagram med fem områden. Område C är markerat med 81. Övriga: A 62, B 48, D 55, E 39. Påhittade värden.</desc><text x="0" y="16" font-weight="700" fill="#1B242C" style="font-family:var(--font-heading)">Område C har högst andel</text><line x1="110.0" y1="28" x2="110.0" y2="224" stroke="#DCE2E5"/><text x="110.0" y="238" font-size="11" text-anchor="middle" fill="#55626B">0</text><line x1="207.5" y1="28" x2="207.5" y2="224" stroke="#DCE2E5"/><text x="207.5" y="238" font-size="11" text-anchor="middle" fill="#55626B">25</text><line x1="305.0" y1="28" x2="305.0" y2="224" stroke="#DCE2E5"/><text x="305.0" y="238" font-size="11" text-anchor="middle" fill="#55626B">50</text><line x1="402.5" y1="28" x2="402.5" y2="224" stroke="#DCE2E5"/><text x="402.5" y="238" font-size="11" text-anchor="middle" fill="#55626B">75</text><line x1="500.0" y1="28" x2="500.0" y2="224" stroke="#DCE2E5"/><text x="500.0" y="238" font-size="11" text-anchor="middle" fill="#55626B">100</text><text x="100" y="51.7" font-size="13" text-anchor="end" fill="#1B242C">Område A</text><rect x="110" y="34" width="241.8" height="26" fill="#B9C4C9"/><text x="357.8" y="51.7" font-size="13" font-weight="400" fill="#1B242C">62 %</text><text x="100" y="89.7" font-size="13" text-anchor="end" fill="#1B242C">Område B</text><rect x="110" y="72" width="187.2" height="26" fill="#B9C4C9"/><text x="303.2" y="89.7" font-size="13" font-weight="400" fill="#1B242C">48 %</text><text x="100" y="127.7" font-size="13" text-anchor="end" fill="#1B242C">Område C</text><rect x="110" y="110" width="315.9" height="26" fill="#1D4E5F"/><text x="431.9" y="127.7" font-size="13" font-weight="700" fill="#1B242C">81 %</text><text x="100" y="165.7" font-size="13" text-anchor="end" fill="#1B242C">Område D</text><rect x="110" y="148" width="214.5" height="26" fill="#B9C4C9"/><text x="330.5" y="165.7" font-size="13" font-weight="400" fill="#1B242C">55 %</text><text x="100" y="203.7" font-size="13" text-anchor="end" fill="#1B242C">Område E</text><rect x="110" y="186" width="152.1" height="26" fill="#B9C4C9"/><text x="268.1" y="203.7" font-size="13" font-weight="400" fill="#1B242C">39 %</text></svg>
+<p style="font-size:var(--fs-small);color:var(--color-muted)">Källa: påhittade värden för illustration.</p></div></div></section>
+<section id="typografi"><h2>Typografi</h2>
+<p class="lead">Rubriker: Georgia. Brödtext: Arial. Webb: <span class="mono">Arial, &#x27;Helvetica Neue&#x27;, Helvetica, sans-serif</span>.</p>
+<div class="type-row"><div class="type-meta">Rubrik 1<br><span class="mono">44 px · Word 18 pt</span></div><div style="font-family:var(--font-heading);font-size:44px;font-weight:700;line-height:1.25">Så fördelas resurserna mellan områdena</div></div><div class="type-row"><div class="type-meta">Rubrik 2<br><span class="mono">28 px · Word 14 pt</span></div><div style="font-family:var(--font-heading);font-size:28px;font-weight:700;line-height:1.25">Så fördelas resurserna mellan områdena</div></div><div class="type-row"><div class="type-meta">Rubrik 3<br><span class="mono">20 px · Word 12 pt</span></div><div style="font-family:var(--font-heading);font-size:20px;font-weight:700;line-height:1.25">Så fördelas resurserna mellan områdena</div></div><div class="type-row"><div class="type-meta">Brödtext<br><span class="mono">17 px · Word 10,5 pt</span></div><div style="font-family:var(--font-body);font-size:17px;font-weight:400;line-height:1.25">Brödtexten ska vara lätt att läsa på skärm och papper, med 50–75 tecken per rad.</div></div><div class="type-row"><div class="type-meta">Liten text, källa<br><span class="mono">14 px · Word 8,5 pt</span></div><div style="font-family:var(--font-body);font-size:14px;font-weight:400;line-height:1.25">Brödtexten ska vara lätt att läsa på skärm och papper, med 50–75 tecken per rad.</div></div></section>
+<section id="komponenter"><h2>Komponenter</h2>
+<p class="lead">Byggstenar som återkommer i rapporter, presentationer och webb.</p>
+<div class="cards"><div class="kpi"><div class="v">74 %</div><div class="l">Nyckeltal med etikett under – påhittat värde</div></div>
+<div class="fact"><h4>Faktaruta</h4>Tonad panel med kantlinje i primärfärg. För definitioner och korta fakta.</div>
+<div><blockquote>Ett framhävt citat bär en tanke, inte en siffra.</blockquote>
+<p style="margin-top:22px"><a class="btn" href="#komponenter">Primär knapp</a> &nbsp; <span class="mark">markering</span></p></div></div></section>
+<section id="logotyp"><h2>Logotyp</h2>
+<p class="lead">Stilguiden innehåller ingen logotyp. Rutan nedan är en platshållare som visar regler för placering och frizon.</p>
+<div class="logo-demo"><div class="clear"><span style="top:6px;left:8px">frizon</span><div class="ph">Logotyp (platshållare)</div></div>
+<ul><li><strong>Placering:</strong> Övre vänstra hörnet på omslag och titelbild; liten i sidfoten på övriga sidor</li>
+<li><strong>Frizon:</strong> Frizon minst lika stor som höjden på symbolens bas runt om</li>
+<li><strong>Minsta bredd:</strong> 22 mm</li>
+<li>Förvräng, rotera eller färglägg aldrig om logotypen</li><li>Ingen logotyp på fotografier utan lugn yta</li></ul></div></section>
+<section id="ton"><h2>Ton</h2><p class="lead">Saklig, nära och lugn. Klarspråk med du-tilltal i extern kommunikation.</p>
+<div class="two"><div><h3>Använd</h3><ul><li>aktiva verb</li><li>konkreta exempel</li><li>siffror med källa</li></ul></div>
+<div><h3>Undvik</h3><ul><li>förkortningar utan förklaring</li><li>versaler för betoning</li><li>utropstecken</li></ul></div></div></section>
+<section id="gor"><h2>Gör och gör inte</h2>
+<div class="dodont"><div class="do"><h3>Gör</h3><ul><li>Petrol för rubriker, nyckeltal och den serie som berättelsen handlar om</li><li>Ockra som markeringsfärg bakom mörk text eller som tunn linje</li><li>Gott om vityta och vänsterställd text</li></ul></div><div class="dont"><h3>Gör inte</h3><ul><li>Ockra som textfärg på vit bakgrund (kontrast 2,1:1)</li><li>Fler än sex färger i samma diagram</li><li>Rost och petrol som enda skillnad mellan två serier utan direktetiketter</li></ul></div></div></section>
+<section id="kontrast"><h2>Kontrastkontroll</h2>
+<p class="lead">Resultat från <span class="mono">profil.py validera</span>. Underkända par får inte användas för text.</p>
+<table><thead><tr><th>Förgrund</th><th>Färg</th><th>Bakgrund</th><th class="num">Kontrast</th><th class="num">Krav</th><th>Resultat</th></tr></thead>
+<tbody><tr><td>text</td><td><span class="dot" style="background:#1B242C"></span>#1B242C</td><td>background</td><td class="num">15,73:1</td><td class="num">4,5:1 (text)</td><td>Godkänd</td></tr><tr><td>muted</td><td><span class="dot" style="background:#55626B"></span>#55626B</td><td>background</td><td class="num">6,28:1</td><td class="num">4,5:1 (text)</td><td>Godkänd</td></tr><tr><td>link</td><td><span class="dot" style="background:#1D4E5F"></span>#1D4E5F</td><td>background</td><td class="num">9,1:1</td><td class="num">4,5:1 (text)</td><td>Godkänd</td></tr><tr><td>primary</td><td><span class="dot" style="background:#1D4E5F"></span>#1D4E5F</td><td>background</td><td class="num">9,1:1</td><td class="num">4,5:1 (text)</td><td>Godkänd</td></tr><tr><td>secondary</td><td><span class="dot" style="background:#9C3D1E"></span>#9C3D1E</td><td>background</td><td class="num">6,77:1</td><td class="num">4,5:1 (text)</td><td>Godkänd</td></tr><tr><td>text</td><td><span class="dot" style="background:#1B242C"></span>#1B242C</td><td>panel</td><td class="num">13,95:1</td><td class="num">4,5:1 (text)</td><td>Godkänd</td></tr><tr><td>muted</td><td><span class="dot" style="background:#55626B"></span>#55626B</td><td>panel</td><td class="num">5,57:1</td><td class="num">4,5:1 (text)</td><td>Godkänd</td></tr><tr><td>text på primary</td><td><span class="dot" style="background:#FFFFFF"></span>#FFFFFF</td><td>primary</td><td class="num">9,1:1</td><td class="num">4,5:1 (text)</td><td>Godkänd</td></tr><tr><td>text på secondary</td><td><span class="dot" style="background:#FFFFFF"></span>#FFFFFF</td><td>secondary</td><td class="num">6,77:1</td><td class="num">4,5:1 (text)</td><td>Godkänd</td></tr><tr><td>text på accent</td><td><span class="dot" style="background:#1B242C"></span>#1B242C</td><td>accent</td><td class="num">7,37:1</td><td class="num">4,5:1 (text)</td><td>Godkänd</td></tr><tr><td>accent</td><td><span class="dot" style="background:#E3A72F"></span>#E3A72F</td><td>background</td><td class="num">2,14:1</td><td class="num">3,0:1 (grafik)</td><td><strong class=bad>Underkänd</strong></td></tr><tr><td>palette[0]</td><td><span class="dot" style="background:#1D4E5F"></span>#1D4E5F</td><td>background</td><td class="num">9,1:1</td><td class="num">3,0:1 (grafik)</td><td>Godkänd</td></tr><tr><td>palette[1]</td><td><span class="dot" style="background:#E3A72F"></span>#E3A72F</td><td>background</td><td class="num">2,14:1</td><td class="num">3,0:1 (grafik)</td><td><strong class=bad>Underkänd</strong></td></tr><tr><td>palette[2]</td><td><span class="dot" style="background:#5A9BB0"></span>#5A9BB0</td><td>background</td><td class="num">3,11:1</td><td class="num">3,0:1 (grafik)</td><td>Godkänd</td></tr><tr><td>palette[3]</td><td><span class="dot" style="background:#9C3D1E"></span>#9C3D1E</td><td>background</td><td class="num">6,77:1</td><td class="num">3,0:1 (grafik)</td><td>Godkänd</td></tr><tr><td>palette[4]</td><td><span class="dot" style="background:#7C6FA8"></span>#7C6FA8</td><td>background</td><td class="num">4,47:1</td><td class="num">3,0:1 (grafik)</td><td>Godkänd</td></tr><tr><td>palette[5]</td><td><span class="dot" style="background:#6B8F3A"></span>#6B8F3A</td><td>background</td><td class="num">3,74:1</td><td class="num">3,0:1 (grafik)</td><td>Godkänd</td></tr></tbody></table>
+<h3>Anmärkningar</h3><ul class="issues"><li>colors.accent mot background: 2.14:1 – under 3:1 för grafiska objekt (WCAG 2.2, 1.4.11). Använd som yta bakom mörk text, med kontur eller i kombination med en mörkare färg.</li><li>palette[1] #E3A72F mot background: 2.14:1 – under 3:1 för diagramobjekt. Lägg till kontur eller direktetiketter, eller byt ton.</li></ul></section>
+</main>
+<footer><div class="wrap">Genererad av AI-verkstadens skill grafisk-profil. Profilens källa: Påhittad demoprofil – ingen verklig grafisk manual · 2026-12-08 · AI-verkstaden (exempel).
+Version 1.0. Kontrollera alltid mot organisationens egen grafiska manual.</div></footer>
+</body>
+</html>

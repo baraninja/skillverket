@@ -1,0 +1,39 @@
+# AI-verkstaden: Kart- och visualiseringslådan
+
+Kommunkartor, avancerade diagram, dashboards och Excel-rapporter byggda på verifierade data – med kodmatchning, röjandekontroll och granskning.
+
+Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+
+## Skills
+
+- `kartvisualisering` – Gör tematiska kartor över Sveriges kommuner och län för offentlig sektor – koropletkartor, små multiplar över år, proportionella symboler, flödeskartor (pendlin…
+- `avancerade-diagram` – Gör avancerade, publiceringsklara diagram för offentlig sektor från en JSON-specifikation – sankey, treemap, värmekarta och kalenderheatmap, befolkningspyramid…
+- `dashboarddesign` – Utformar och bygger dashboards för verksamhetsuppföljning i kommuner, regioner och myndigheter – från syfte, målgrupp och urval av nyckeltal till layout (översi…
+- `excel-rapport` – Bygger avancerade Excel-rapporter och Excel-dashboards för uppföljning i offentlig sektor – data som Excel-tabell, rapportblad med formler (inte inskrivna tal),…
+- `statistikvisualisering` – Hjälper till att välja och utforma diagram och tabeller för statistik i offentlig sektor – diagramtyp efter budskap (jämförelse, utveckling över tid, fördelning…
+- `svenska-datakallor` – Vägvisare till svenska offentliga datakällor – SCB:s Statistikdatabas och API, Kolada, Socialstyrelsen, Skolverket, Försäkringskassan, Arbetsförmedlingen, Vårde…
+- `rojanderiskbedomning` – Stöd för röjandekontroll av statistik (statistical disclosure control) innan tabeller, diagram, kartor eller mikrodata lämnas ut eller publiceras – små celler o…
+- `visuell-granskning` – Visuell kvalitetsgranskning av presentationer, diagram, kartor, dokument, dashboards och infografik innan de lämnas ut. Kontrollerar layout och grid, typografi,…
+
+## Installation
+
+Claude Code:
+
+```
+/plugin install kart-och-visualiseringslada --marketplace baraninja/ai-verkstaden
+```
+
+Codex:
+
+```
+codex plugin marketplace add baraninja/ai-verkstaden
+codex plugin add kart-och-visualiseringslada@ai-verkstaden
+```
+
+Gemini CLI:
+
+```
+gemini skills install https://github.com/baraninja/ai-verkstaden.git --path plugins/kart-och-visualiseringslada/skills
+```
+
+Övriga plattformar och detaljer: `docs/installation.md`.

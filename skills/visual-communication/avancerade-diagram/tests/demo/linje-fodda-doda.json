@@ -1,0 +1,136 @@
+{
+ "typ": "linje",
+ "designuttryck": "redaktionell",
+ "titel": "Antalet födda har minskat varje år sedan 2021",
+ "underrubrik": "Levande födda och döda per år i Sverige 2000–2025, antal.",
+ "kalla": "Källa: SCB, Födda och döda per månad (TAB4392, TAB6654), egen bearbetning.",
+ "format": {
+  "decimaler": 0
+ },
+ "data": {
+  "x": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "y_noll": false,
+  "serier": [
+   {
+    "namn": "Födda",
+    "varden": [
+     90441,
+     91466,
+     95815,
+     99157,
+     100928,
+     101346,
+     105913,
+     107421,
+     109301,
+     111801,
+     115641,
+     111770,
+     113177,
+     113593,
+     114907,
+     114870,
+     117425,
+     115416,
+     115832,
+     114523,
+     113077,
+     114263,
+     104734,
+     100051,
+     98451,
+     97483
+    ],
+    "markera": true
+   },
+   {
+    "namn": "Döda",
+    "varden": [
+     93078,
+     93333,
+     94608,
+     92546,
+     90186,
+     91504,
+     91018,
+     91591,
+     91337,
+     89960,
+     90442,
+     89886,
+     91916,
+     90382,
+     88954,
+     90816,
+     90796,
+     91775,
+     91937,
+     88504,
+     97870,
+     91669,
+     94462,
+     94105,
+     91019,
+     91919
+    ],
+    "markera": true
+   }
+  ],
+  "annoteringar": [
+   {
+    "x": 2021,
+    "serie": "Födda",
+    "text": "2021: 114 263 födda",
+    "placering": "ovan"
+   },
+   {
+    "x": 2020,
+    "serie": "Döda",
+    "text": "2020: covid-19",
+    "placering": "ovan"
+   }
+  ]
+ },
+ "datakalla": {
+  "tabeller": [
+   {
+    "tabell": "TAB4392",
+    "uppdaterad": "2025-02-21T07:00:00Z"
+   },
+   {
+    "tabell": "TAB6654",
+    "uppdaterad": "2026-02-24T07:00:00Z"
+   }
+  ],
+  "hamtad": "2026-12-08",
+  "licens": "SCB öppna data (CC0)",
+  "bearbetning": "Månader och kön summerade per år."
+ }
+}

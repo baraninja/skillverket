@@ -1,0 +1,106 @@
+{
+  "typ": "gantt",
+  "titel": "Införande av nytt ärendehanteringssystem 2027",
+  "underrubrik": "Tidplan med beroenden och milstolpar. Exempelkommun, kommunledningsförvaltningen.",
+  "kalla": "Fiktivt exempel (Exempelkommun) för demonstration. Datum och aktiviteter är påhittade.",
+  "uttryck": "institutionell",
+  "idag": "2027-03-15",
+  "aktiviteter": [
+    {
+      "id": "behov",
+      "text": "Behovsanalys och kravarbete",
+      "start": "2027-01-11",
+      "slut": "2027-02-26",
+      "grupp": "Förberedelse",
+      "ansvar": "Projektledare"
+    },
+    {
+      "id": "upph",
+      "text": "Upphandling (avrop från ramavtal)",
+      "start": "2027-03-01",
+      "slut": "2027-04-30",
+      "grupp": "Förberedelse",
+      "beroende": [
+        "behov"
+      ]
+    },
+    {
+      "id": "dpia",
+      "text": "Konsekvensbedömning avseende dataskydd",
+      "start": "2027-02-01",
+      "slut": "2027-03-19",
+      "grupp": "Förberedelse"
+    },
+    {
+      "id": "avtal",
+      "text": "Avtal tecknat",
+      "start": "2027-05-07",
+      "milstolpe": true,
+      "grupp": "Förberedelse",
+      "beroende": [
+        "upph"
+      ]
+    },
+    {
+      "id": "konf",
+      "text": "Konfiguration och integrationer",
+      "start": "2027-05-10",
+      "slut": "2027-08-27",
+      "grupp": "Genomförande",
+      "beroende": [
+        "avtal"
+      ]
+    },
+    {
+      "id": "migr",
+      "text": "Migrering av pågående ärenden",
+      "start": "2027-08-16",
+      "slut": "2027-09-24",
+      "grupp": "Genomförande",
+      "beroende": [
+        "konf"
+      ]
+    },
+    {
+      "id": "test",
+      "text": "Acceptanstest",
+      "start": "2027-08-30",
+      "slut": "2027-09-24",
+      "grupp": "Genomförande",
+      "beroende": [
+        "konf"
+      ]
+    },
+    {
+      "id": "utb",
+      "text": "Utbildning av handläggare",
+      "start": "2027-09-13",
+      "slut": "2027-10-15",
+      "grupp": "Införande"
+    },
+    {
+      "id": "drift",
+      "text": "Driftstart",
+      "start": "2027-10-18",
+      "milstolpe": true,
+      "grupp": "Införande",
+      "beroende": [
+        "test",
+        "migr"
+      ]
+    },
+    {
+      "id": "forv",
+      "text": "Förvaltning och uppföljning",
+      "start": "2027-10-18",
+      "slut": "2027-12-17",
+      "grupp": "Införande"
+    }
+  ],
+  "milstolpar": [
+    {
+      "text": "Beslut i kommunstyrelsen",
+      "datum": "2027-04-14"
+    }
+  ]
+}

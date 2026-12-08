@@ -1,0 +1,85 @@
+id: dokumentdesign
+version: 0.1.0
+name:
+  sv: Dokumentdesign och rapportlayout i Word
+  en: Document design and report layout in Word
+summary:
+  sv: Professionell och tillgänglig layout för rapporter, visuella beslutsunderlag och Word-mallar – formatmallar, omslag, innehållsförteckning, faktarutor, beslutsrutor, nyckeltal, tabeller och diagram med källor och alt-text – byggd från JSON eller Markdown, med organisationens mall eller grafiska profil, och med strukturgranskning av färdiga dokument.
+  en: Professional, accessible layout for reports, visual decision documents and Word templates – styles, cover, table of contents, fact boxes, decision boxes, key figures, tables and charts with sources and alt text – built from JSON or Markdown, with the organisation's template or brand profile, plus structural review of finished documents.
+category: visual-communication
+tags: [Word, docx, rapportlayout, dokumentdesign, beslutsunderlag, formatmallar, Word-mall, faktaruta, beslutsruta, nyckeltal, tabeller, diagram, alt-text, tillgänglighet, innehållsförteckning, presentation till dokument]
+audiences: [utredare, handlaggare, kommunikatorer, formgivare, analytiker, chefer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör ett visuellt beslutsunderlag i Word av den här texten, med nyckeltal och förslag till beslut på första sidan.
+  - Ge rapporten en professionell layout med innehållsförteckning, numrerade rubriker och figurnummer.
+  - Bygg en Word-mall med våra färger och typsnitt.
+  - Gör om presentationen från workshopen till ett sammanfattande dokument.
+  - Granska om det här Word-dokumentet är tillgängligt innan vi publicerar det.
+inputs:
+  - Färdig eller nästan färdig text (Markdown, Word eller inklistrad) eller en JSON-specifikation
+  - Data till tabeller och diagram med källa och datum
+  - Organisationens Word-mall (.dotx/.docx) eller grafisk profil (JSON), om sådan finns
+outputs:
+  - Word-dokument (.docx) med formatmallar, omslag, innehållsförteckning, figurer, tabeller, källor och alt-text
+  - Granskningsrapport för struktur och tillgänglighet
+  - Disposition med formatmallar och färdig specifikation när kodkörning saknas
+output_formats: [docx, md, text]
+environments:
+  cli:
+    mode: full
+    produces: [docx, md]
+    requires: [Python 3.10+, python-docx, matplotlib för diagram, lxml]
+    fallback: Utan matplotlib ersätts diagram av datatabeller; utan python-docx levereras specifikation och disposition.
+  m365-chat:
+    mode: skript
+    produces: [docx, md]
+    requires: [Kodtolken (Code Interpreter) med python-docx och matplotlib]
+    fallback: Disposition med formatmallar, rutornas text, tabeller i Markdown, alt-texter och specifikation (rad).
+    notes: Filen finns bara under sessionen och laddas ner av användaren.
+  m365-agent:
+    mode: skript
+    produces: [docx, md]
+    requires: [Kodtolken aktiverad i agenten]
+    fallback: Disposition och specifikation som text.
+  m365-cowork:
+    mode: skript
+    produces: [docx, md]
+    requires: [Cowork med kodkörning]
+    fallback: Disposition och specifikation som text.
+    notes: Cowork kan spara filen i OneDrive eller SharePoint.
+  m365-word:
+    mode: instruktion
+    produces: [docx]
+    requires: [Copilot i Word (Edit with Copilot)]
+    fallback: Manuella steg för formatmallar, beskrivningstexter, innehållsförteckning och hjälpmedelskontroll.
+    notes: Egna skills är inte dokumenterade i Word. Skillen körs i Copilot Chat, agent eller Cowork och ger färdiga uppmaningar som användaren ger Copilot i Word samt manuella steg; den styr inte Word direkt.
+  begransad:
+    mode: rad
+    produces: [md, text]
+    fallback: Disposition med formatmall per block, texter till rutor, tabeller i Markdown, alt-texter och färdig specifikation – ingen fil skapas.
+shared_files:
+  - scripts/aiv_design.py
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: lag
+  notes: Skillen ändrar form, inte sakinnehåll, men layout kan framhäva eller dölja uppgifter i beslutsunderlag. Den hittar inte på siffror, behåller att-satser ordagrant, kräver källrader och markerar fiktiva exempel. Granskningsskriptet kontrollerar struktur, inte innehåll eller full tillgänglighet. Skripten läser bara lokala filer, gör inga nätverksanrop och raderar inget. Ingen logotyp läggs in och ingen annan organisations profil återskapas.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [wcag-2-2, en-301-549, dos-lagen-2018-1937, digg-digital-tillganglighet, pdf-ua-iso-14289, myndigheternas-skrivregler, microsoft-word-tillganglighet, microsoft-edit-with-copilot-word, python-docx, ecma-376-office-open-xml, uk-af-colours-in-charts, kolada-api-v3, kolada-rka]
+upstream: []
+related: [rapportskrivning, beslutsunderlag, tjansteskrivelse, grafisk-profil, statistikvisualisering, avancerade-diagram, presentationsdesign, tillganglighetsgranskning, klarsprak, excel-rapport, visuell-granskning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med skript för att bygga Word-dokument från JSON eller Markdown (formatmallar, rutor, nyckeltal, tabeller, diagram, noter, mall och profil) och för strukturgranskning, samt demos med fiktivt beslutsunderlag och Kolada-data.}

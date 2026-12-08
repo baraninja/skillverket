@@ -100,6 +100,18 @@ def compat_md(records: list[dict]) -> str:
          "| Skill | " + " | ".join(tax["platforms"][p]["sv"] for p in plats) + " |", "|---|" + "---|" * len(plats)]
     for r in sorted(records, key=lambda r: r["id"]):
         L.append(f"| `{r['id']}` | " + " | ".join(r["platforms"].get(p, "ej-stodd") for p in plats) + " |")
+    envs = list(tax.get("environments", {}))
+    with_env = [r for r in records if r.get("environments")]
+    if with_env:
+        modes = {k: v["sv"] for k, v in tax.get("environment_modes", {}).items()}
+        L += ["", "## Funktionsnivå per miljö", "",
+              "Vad skillen är byggd för att göra i varje miljö (ADR-0008): `rad` = råd och struktur, `instruktion` = styr programmets egna "
+              "funktioner, `skript` = kör medföljande skript i sandlåda, `full` = full produktion med lokala bibliotek. Funktionsnivån är "
+              "en designuppgift – inte ett belägg för att funktionen är provad i plattformen (se statusen ovan).", "",
+              "| Skill | " + " | ".join(tax["environments"][e]["sv"] for e in envs) + " |", "|---|" + "---|" * len(envs)]
+        for r in sorted(with_env, key=lambda r: r["id"]):
+            L.append(f"| `{r['id']}` | " + " | ".join((r["environments"].get(e) or {}).get("mode", "–") for e in envs) + " |")
+        L += ["", "Nivåer: " + "; ".join(f"`{k}` = {v}" for k, v in modes.items()) + "."]
     return "\n".join(L) + "\n"
 
 

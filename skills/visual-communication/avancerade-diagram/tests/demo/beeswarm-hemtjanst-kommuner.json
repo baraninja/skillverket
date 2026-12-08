@@ -1,0 +1,1187 @@
+{
+ "typ": "beeswarm",
+ "designuttryck": "datadriven",
+ "titel": "Stor spridning mellan kommunerna i nöjdhet med hemtjänsten",
+ "underrubrik": "Andel (%) av hemtjänsttagare 65+ som är mycket eller ganska nöjda, 2025. Varje punkt är en kommun (289 kommuner med uppgift).",
+ "kalla": "Källa: Kolada (RKA), nyckeltal U21468; ursprungligen Socialstyrelsens brukarundersökning.",
+ "fotnot": "Små kommuner har få svarande och därmed större osäkerhet – extremvärden bör tolkas försiktigt.",
+ "format": {
+  "decimaler": 0,
+  "suffix": " %"
+ },
+ "data": {
+  "punkter": [
+   {
+    "namn": "Ale",
+    "varde": 85.8
+   },
+   {
+    "namn": "Alingsås",
+    "varde": 88.7
+   },
+   {
+    "namn": "Alvesta",
+    "varde": 84.4
+   },
+   {
+    "namn": "Aneby",
+    "varde": 98.4
+   },
+   {
+    "namn": "Arboga",
+    "varde": 83.0
+   },
+   {
+    "namn": "Arjeplog",
+    "varde": 96.9
+   },
+   {
+    "namn": "Arvidsjaur",
+    "varde": 93.4
+   },
+   {
+    "namn": "Arvika",
+    "varde": 90.6
+   },
+   {
+    "namn": "Askersund",
+    "varde": 90.7
+   },
+   {
+    "namn": "Avesta",
+    "varde": 86.3
+   },
+   {
+    "namn": "Bengtsfors",
+    "varde": 97.1
+   },
+   {
+    "namn": "Berg",
+    "varde": 92.5
+   },
+   {
+    "namn": "Bjurholm",
+    "varde": 96.2
+   },
+   {
+    "namn": "Bjuv",
+    "varde": 89.0
+   },
+   {
+    "namn": "Boden",
+    "varde": 83.1
+   },
+   {
+    "namn": "Bollebygd",
+    "varde": 83.0
+   },
+   {
+    "namn": "Bollnäs",
+    "varde": 89.8
+   },
+   {
+    "namn": "Borgholm",
+    "varde": 97.1
+   },
+   {
+    "namn": "Borlänge",
+    "varde": 77.2
+   },
+   {
+    "namn": "Borås",
+    "varde": 86.0
+   },
+   {
+    "namn": "Botkyrka",
+    "varde": 69.6
+   },
+   {
+    "namn": "Boxholm",
+    "varde": 96.7
+   },
+   {
+    "namn": "Bromölla",
+    "varde": 90.1
+   },
+   {
+    "namn": "Bräcke",
+    "varde": 90.9
+   },
+   {
+    "namn": "Burlöv",
+    "varde": 72.3
+   },
+   {
+    "namn": "Båstad",
+    "varde": 85.2
+   },
+   {
+    "namn": "Dals-Ed",
+    "varde": 92.6
+   },
+   {
+    "namn": "Danderyd",
+    "varde": 85.0
+   },
+   {
+    "namn": "Degerfors",
+    "varde": 89.0
+   },
+   {
+    "namn": "Dorotea",
+    "varde": 73.9
+   },
+   {
+    "namn": "Eda",
+    "varde": 90.5
+   },
+   {
+    "namn": "Ekerö",
+    "varde": 90.7
+   },
+   {
+    "namn": "Eksjö",
+    "varde": 86.9
+   },
+   {
+    "namn": "Emmaboda",
+    "varde": 92.9
+   },
+   {
+    "namn": "Enköping",
+    "varde": 78.1
+   },
+   {
+    "namn": "Eskilstuna",
+    "varde": 82.1
+   },
+   {
+    "namn": "Eslöv",
+    "varde": 86.6
+   },
+   {
+    "namn": "Essunga",
+    "varde": 92.2
+   },
+   {
+    "namn": "Fagersta",
+    "varde": 88.9
+   },
+   {
+    "namn": "Falkenberg",
+    "varde": 87.6
+   },
+   {
+    "namn": "Falköping",
+    "varde": 85.8
+   },
+   {
+    "namn": "Falun",
+    "varde": 89.4
+   },
+   {
+    "namn": "Filipstad",
+    "varde": 90.2
+   },
+   {
+    "namn": "Finspång",
+    "varde": 89.2
+   },
+   {
+    "namn": "Flen",
+    "varde": 85.1
+   },
+   {
+    "namn": "Forshaga",
+    "varde": 91.1
+   },
+   {
+    "namn": "Färgelanda",
+    "varde": 94.3
+   },
+   {
+    "namn": "Gagnef",
+    "varde": 91.0
+   },
+   {
+    "namn": "Gislaved",
+    "varde": 91.5
+   },
+   {
+    "namn": "Gnesta",
+    "varde": 84.1
+   },
+   {
+    "namn": "Gnosjö",
+    "varde": 94.0
+   },
+   {
+    "namn": "Gotland",
+    "varde": 87.8
+   },
+   {
+    "namn": "Grums",
+    "varde": 92.1
+   },
+   {
+    "namn": "Grästorp",
+    "varde": 94.1
+   },
+   {
+    "namn": "Gullspång",
+    "varde": 91.0
+   },
+   {
+    "namn": "Gävle",
+    "varde": 85.2
+   },
+   {
+    "namn": "Göteborg",
+    "varde": 77.5
+   },
+   {
+    "namn": "Götene",
+    "varde": 91.4
+   },
+   {
+    "namn": "Habo",
+    "varde": 95.3
+   },
+   {
+    "namn": "Hagfors",
+    "varde": 94.9
+   },
+   {
+    "namn": "Hallsberg",
+    "varde": 79.4
+   },
+   {
+    "namn": "Hallstahammar",
+    "varde": 85.5
+   },
+   {
+    "namn": "Halmstad",
+    "varde": 89.5
+   },
+   {
+    "namn": "Hammarö",
+    "varde": 91.1
+   },
+   {
+    "namn": "Haninge",
+    "varde": 76.5
+   },
+   {
+    "namn": "Haparanda",
+    "varde": 96.0
+   },
+   {
+    "namn": "Heby",
+    "varde": 92.7
+   },
+   {
+    "namn": "Hedemora",
+    "varde": 85.1
+   },
+   {
+    "namn": "Helsingborg",
+    "varde": 81.5
+   },
+   {
+    "namn": "Herrljunga",
+    "varde": 82.8
+   },
+   {
+    "namn": "Hjo",
+    "varde": 80.3
+   },
+   {
+    "namn": "Hofors",
+    "varde": 87.8
+   },
+   {
+    "namn": "Huddinge",
+    "varde": 79.7
+   },
+   {
+    "namn": "Hudiksvall",
+    "varde": 88.3
+   },
+   {
+    "namn": "Hultsfred",
+    "varde": 89.7
+   },
+   {
+    "namn": "Hylte",
+    "varde": 85.9
+   },
+   {
+    "namn": "Hällefors",
+    "varde": 98.6
+   },
+   {
+    "namn": "Härjedalen",
+    "varde": 91.9
+   },
+   {
+    "namn": "Härnösand",
+    "varde": 81.2
+   },
+   {
+    "namn": "Härryda",
+    "varde": 90.4
+   },
+   {
+    "namn": "Hässleholm",
+    "varde": 89.0
+   },
+   {
+    "namn": "Håbo",
+    "varde": 74.6
+   },
+   {
+    "namn": "Höganäs",
+    "varde": 79.1
+   },
+   {
+    "namn": "Högsby",
+    "varde": 95.2
+   },
+   {
+    "namn": "Hörby",
+    "varde": 86.6
+   },
+   {
+    "namn": "Höör",
+    "varde": 93.1
+   },
+   {
+    "namn": "Jokkmokk",
+    "varde": 90.7
+   },
+   {
+    "namn": "Järfälla",
+    "varde": 79.8
+   },
+   {
+    "namn": "Jönköping",
+    "varde": 88.9
+   },
+   {
+    "namn": "Kalix",
+    "varde": 86.4
+   },
+   {
+    "namn": "Kalmar",
+    "varde": 88.7
+   },
+   {
+    "namn": "Karlsborg",
+    "varde": 95.1
+   },
+   {
+    "namn": "Karlshamn",
+    "varde": 89.1
+   },
+   {
+    "namn": "Karlskoga",
+    "varde": 85.3
+   },
+   {
+    "namn": "Karlskrona",
+    "varde": 89.2
+   },
+   {
+    "namn": "Karlstad",
+    "varde": 85.3
+   },
+   {
+    "namn": "Katrineholm",
+    "varde": 85.6
+   },
+   {
+    "namn": "Kil",
+    "varde": 84.2
+   },
+   {
+    "namn": "Kinda",
+    "varde": 88.0
+   },
+   {
+    "namn": "Kiruna",
+    "varde": 79.7
+   },
+   {
+    "namn": "Klippan",
+    "varde": 89.5
+   },
+   {
+    "namn": "Knivsta",
+    "varde": 78.8
+   },
+   {
+    "namn": "Kramfors",
+    "varde": 83.9
+   },
+   {
+    "namn": "Kristianstad",
+    "varde": 86.2
+   },
+   {
+    "namn": "Kristinehamn",
+    "varde": 88.0
+   },
+   {
+    "namn": "Krokom",
+    "varde": 94.0
+   },
+   {
+    "namn": "Kumla",
+    "varde": 83.8
+   },
+   {
+    "namn": "Kungsbacka",
+    "varde": 87.7
+   },
+   {
+    "namn": "Kungsör",
+    "varde": 88.6
+   },
+   {
+    "namn": "Kungälv",
+    "varde": 84.9
+   },
+   {
+    "namn": "Kävlinge",
+    "varde": 90.4
+   },
+   {
+    "namn": "Köping",
+    "varde": 80.8
+   },
+   {
+    "namn": "Laholm",
+    "varde": 90.0
+   },
+   {
+    "namn": "Landskrona",
+    "varde": 82.4
+   },
+   {
+    "namn": "Laxå",
+    "varde": 92.3
+   },
+   {
+    "namn": "Lekeberg",
+    "varde": 84.0
+   },
+   {
+    "namn": "Leksand",
+    "varde": 84.4
+   },
+   {
+    "namn": "Lerum",
+    "varde": 91.7
+   },
+   {
+    "namn": "Lessebo",
+    "varde": 74.1
+   },
+   {
+    "namn": "Lidingö",
+    "varde": 82.0
+   },
+   {
+    "namn": "Lidköping",
+    "varde": 90.1
+   },
+   {
+    "namn": "Lilla Edet",
+    "varde": 92.9
+   },
+   {
+    "namn": "Lindesberg",
+    "varde": 89.3
+   },
+   {
+    "namn": "Linköping",
+    "varde": 83.3
+   },
+   {
+    "namn": "Ljungby",
+    "varde": 93.8
+   },
+   {
+    "namn": "Ljusdal",
+    "varde": 90.1
+   },
+   {
+    "namn": "Ljusnarsberg",
+    "varde": 85.1
+   },
+   {
+    "namn": "Lomma",
+    "varde": 74.0
+   },
+   {
+    "namn": "Ludvika",
+    "varde": 83.0
+   },
+   {
+    "namn": "Luleå",
+    "varde": 80.6
+   },
+   {
+    "namn": "Lund",
+    "varde": 85.2
+   },
+   {
+    "namn": "Lycksele",
+    "varde": 89.8
+   },
+   {
+    "namn": "Lysekil",
+    "varde": 82.4
+   },
+   {
+    "namn": "Malmö",
+    "varde": 77.4
+   },
+   {
+    "namn": "Malung-Sälen",
+    "varde": 89.3
+   },
+   {
+    "namn": "Malå",
+    "varde": 95.3
+   },
+   {
+    "namn": "Mariestad",
+    "varde": 90.7
+   },
+   {
+    "namn": "Mark",
+    "varde": 88.6
+   },
+   {
+    "namn": "Markaryd",
+    "varde": 89.1
+   },
+   {
+    "namn": "Mellerud",
+    "varde": 97.1
+   },
+   {
+    "namn": "Mjölby",
+    "varde": 86.0
+   },
+   {
+    "namn": "Mora",
+    "varde": 89.7
+   },
+   {
+    "namn": "Motala",
+    "varde": 87.8
+   },
+   {
+    "namn": "Mullsjö",
+    "varde": 87.5
+   },
+   {
+    "namn": "Munkedal",
+    "varde": 82.8
+   },
+   {
+    "namn": "Munkfors",
+    "varde": 92.5
+   },
+   {
+    "namn": "Mölndal",
+    "varde": 84.7
+   },
+   {
+    "namn": "Mönsterås",
+    "varde": 92.7
+   },
+   {
+    "namn": "Mörbylånga",
+    "varde": 87.5
+   },
+   {
+    "namn": "Nacka",
+    "varde": 85.6
+   },
+   {
+    "namn": "Nora",
+    "varde": 95.5
+   },
+   {
+    "namn": "Norberg",
+    "varde": 77.3
+   },
+   {
+    "namn": "Nordanstig",
+    "varde": 74.5
+   },
+   {
+    "namn": "Nordmaling",
+    "varde": 89.2
+   },
+   {
+    "namn": "Norrköping",
+    "varde": 79.4
+   },
+   {
+    "namn": "Norrtälje",
+    "varde": 86.6
+   },
+   {
+    "namn": "Norsjö",
+    "varde": 97.9
+   },
+   {
+    "namn": "Nybro",
+    "varde": 93.6
+   },
+   {
+    "namn": "Nykvarn",
+    "varde": 86.0
+   },
+   {
+    "namn": "Nyköping",
+    "varde": 83.2
+   },
+   {
+    "namn": "Nynäshamn",
+    "varde": 80.8
+   },
+   {
+    "namn": "Nässjö",
+    "varde": 88.8
+   },
+   {
+    "namn": "Ockelbo",
+    "varde": 94.8
+   },
+   {
+    "namn": "Olofström",
+    "varde": 92.8
+   },
+   {
+    "namn": "Orsa",
+    "varde": 91.0
+   },
+   {
+    "namn": "Orust",
+    "varde": 92.5
+   },
+   {
+    "namn": "Osby",
+    "varde": 92.9
+   },
+   {
+    "namn": "Oskarshamn",
+    "varde": 88.9
+   },
+   {
+    "namn": "Ovanåker",
+    "varde": 89.3
+   },
+   {
+    "namn": "Oxelösund",
+    "varde": 69.7
+   },
+   {
+    "namn": "Pajala",
+    "varde": 88.2
+   },
+   {
+    "namn": "Partille",
+    "varde": 80.4
+   },
+   {
+    "namn": "Perstorp",
+    "varde": 77.0
+   },
+   {
+    "namn": "Piteå",
+    "varde": 86.9
+   },
+   {
+    "namn": "Ragunda",
+    "varde": 93.7
+   },
+   {
+    "namn": "Robertsfors",
+    "varde": 95.2
+   },
+   {
+    "namn": "Ronneby",
+    "varde": 89.2
+   },
+   {
+    "namn": "Rättvik",
+    "varde": 92.2
+   },
+   {
+    "namn": "Sala",
+    "varde": 94.9
+   },
+   {
+    "namn": "Salem",
+    "varde": 85.1
+   },
+   {
+    "namn": "Sandviken",
+    "varde": 83.1
+   },
+   {
+    "namn": "Sigtuna",
+    "varde": 76.8
+   },
+   {
+    "namn": "Simrishamn",
+    "varde": 92.7
+   },
+   {
+    "namn": "Sjöbo",
+    "varde": 88.5
+   },
+   {
+    "namn": "Skara",
+    "varde": 89.2
+   },
+   {
+    "namn": "Skellefteå",
+    "varde": 88.3
+   },
+   {
+    "namn": "Skinnskatteberg",
+    "varde": 91.7
+   },
+   {
+    "namn": "Skurup",
+    "varde": 78.4
+   },
+   {
+    "namn": "Skövde",
+    "varde": 86.2
+   },
+   {
+    "namn": "Smedjebacken",
+    "varde": 87.5
+   },
+   {
+    "namn": "Sollefteå",
+    "varde": 82.8
+   },
+   {
+    "namn": "Sollentuna",
+    "varde": 83.1
+   },
+   {
+    "namn": "Solna",
+    "varde": 81.6
+   },
+   {
+    "namn": "Sorsele",
+    "varde": 97.1
+   },
+   {
+    "namn": "Sotenäs",
+    "varde": 87.9
+   },
+   {
+    "namn": "Staffanstorp",
+    "varde": 77.5
+   },
+   {
+    "namn": "Stenungsund",
+    "varde": 87.5
+   },
+   {
+    "namn": "Stockholm",
+    "varde": 81.8
+   },
+   {
+    "namn": "Storfors",
+    "varde": 90.6
+   },
+   {
+    "namn": "Storuman",
+    "varde": 92.7
+   },
+   {
+    "namn": "Strängnäs",
+    "varde": 59.1
+   },
+   {
+    "namn": "Strömstad",
+    "varde": 88.7
+   },
+   {
+    "namn": "Strömsund",
+    "varde": 89.6
+   },
+   {
+    "namn": "Sundbyberg",
+    "varde": 81.7
+   },
+   {
+    "namn": "Sundsvall",
+    "varde": 84.5
+   },
+   {
+    "namn": "Sunne",
+    "varde": 89.2
+   },
+   {
+    "namn": "Surahammar",
+    "varde": 90.6
+   },
+   {
+    "namn": "Svalöv",
+    "varde": 76.8
+   },
+   {
+    "namn": "Svedala",
+    "varde": 89.9
+   },
+   {
+    "namn": "Svenljunga",
+    "varde": 88.6
+   },
+   {
+    "namn": "Säffle",
+    "varde": 84.1
+   },
+   {
+    "namn": "Säter",
+    "varde": 94.8
+   },
+   {
+    "namn": "Sävsjö",
+    "varde": 89.6
+   },
+   {
+    "namn": "Söderhamn",
+    "varde": 87.5
+   },
+   {
+    "namn": "Söderköping",
+    "varde": 82.3
+   },
+   {
+    "namn": "Södertälje",
+    "varde": 77.3
+   },
+   {
+    "namn": "Sölvesborg",
+    "varde": 87.5
+   },
+   {
+    "namn": "Tanum",
+    "varde": 91.0
+   },
+   {
+    "namn": "Tibro",
+    "varde": 87.5
+   },
+   {
+    "namn": "Tidaholm",
+    "varde": 89.4
+   },
+   {
+    "namn": "Tierp",
+    "varde": 86.8
+   },
+   {
+    "namn": "Timrå",
+    "varde": 83.0
+   },
+   {
+    "namn": "Tingsryd",
+    "varde": 94.6
+   },
+   {
+    "namn": "Tjörn",
+    "varde": 82.3
+   },
+   {
+    "namn": "Tomelilla",
+    "varde": 84.4
+   },
+   {
+    "namn": "Torsby",
+    "varde": 94.7
+   },
+   {
+    "namn": "Torsås",
+    "varde": 91.2
+   },
+   {
+    "namn": "Tranemo",
+    "varde": 84.9
+   },
+   {
+    "namn": "Tranås",
+    "varde": 92.2
+   },
+   {
+    "namn": "Trelleborg",
+    "varde": 84.6
+   },
+   {
+    "namn": "Trollhättan",
+    "varde": 81.3
+   },
+   {
+    "namn": "Trosa",
+    "varde": 91.8
+   },
+   {
+    "namn": "Tyresö",
+    "varde": 81.4
+   },
+   {
+    "namn": "Täby",
+    "varde": 83.3
+   },
+   {
+    "namn": "Töreboda",
+    "varde": 90.6
+   },
+   {
+    "namn": "Uddevalla",
+    "varde": 86.8
+   },
+   {
+    "namn": "Ulricehamn",
+    "varde": 92.3
+   },
+   {
+    "namn": "Umeå",
+    "varde": 84.8
+   },
+   {
+    "namn": "Upplands Väsby",
+    "varde": 72.3
+   },
+   {
+    "namn": "Upplands-Bro",
+    "varde": 75.5
+   },
+   {
+    "namn": "Uppsala",
+    "varde": 83.7
+   },
+   {
+    "namn": "Uppvidinge",
+    "varde": 88.2
+   },
+   {
+    "namn": "Vadstena",
+    "varde": 92.4
+   },
+   {
+    "namn": "Vaggeryd",
+    "varde": 89.9
+   },
+   {
+    "namn": "Valdemarsvik",
+    "varde": 92.9
+   },
+   {
+    "namn": "Vallentuna",
+    "varde": 88.0
+   },
+   {
+    "namn": "Vansbro",
+    "varde": 88.5
+   },
+   {
+    "namn": "Vara",
+    "varde": 93.0
+   },
+   {
+    "namn": "Varberg",
+    "varde": 91.9
+   },
+   {
+    "namn": "Vaxholm",
+    "varde": 96.6
+   },
+   {
+    "namn": "Vellinge",
+    "varde": 83.3
+   },
+   {
+    "namn": "Vetlanda",
+    "varde": 92.1
+   },
+   {
+    "namn": "Vilhelmina",
+    "varde": 90.3
+   },
+   {
+    "namn": "Vimmerby",
+    "varde": 88.4
+   },
+   {
+    "namn": "Vindeln",
+    "varde": 97.8
+   },
+   {
+    "namn": "Vingåker",
+    "varde": 80.6
+   },
+   {
+    "namn": "Vänersborg",
+    "varde": 88.0
+   },
+   {
+    "namn": "Vännäs",
+    "varde": 86.6
+   },
+   {
+    "namn": "Värmdö",
+    "varde": 75.6
+   },
+   {
+    "namn": "Värnamo",
+    "varde": 82.3
+   },
+   {
+    "namn": "Västervik",
+    "varde": 87.4
+   },
+   {
+    "namn": "Västerås",
+    "varde": 84.0
+   },
+   {
+    "namn": "Växjö",
+    "varde": 86.3
+   },
+   {
+    "namn": "Vårgårda",
+    "varde": 86.9
+   },
+   {
+    "namn": "Ydre",
+    "varde": 84.6
+   },
+   {
+    "namn": "Ystad",
+    "varde": 84.0
+   },
+   {
+    "namn": "Älmhult",
+    "varde": 80.7
+   },
+   {
+    "namn": "Älvdalen",
+    "varde": 94.3
+   },
+   {
+    "namn": "Älvkarleby",
+    "varde": 87.9
+   },
+   {
+    "namn": "Älvsbyn",
+    "varde": 89.9
+   },
+   {
+    "namn": "Ängelholm",
+    "varde": 89.6
+   },
+   {
+    "namn": "Åmål",
+    "varde": 84.6
+   },
+   {
+    "namn": "Ånge",
+    "varde": 92.9
+   },
+   {
+    "namn": "Åre",
+    "varde": 91.6
+   },
+   {
+    "namn": "Årjäng",
+    "varde": 94.4
+   },
+   {
+    "namn": "Åsele",
+    "varde": 92.3
+   },
+   {
+    "namn": "Åstorp",
+    "varde": 80.8
+   },
+   {
+    "namn": "Åtvidaberg",
+    "varde": 94.4
+   },
+   {
+    "namn": "Öckerö",
+    "varde": 91.9
+   },
+   {
+    "namn": "Ödeshög",
+    "varde": 92.9
+   },
+   {
+    "namn": "Örebro",
+    "varde": 82.5
+   },
+   {
+    "namn": "Örkelljunga",
+    "varde": 95.2
+   },
+   {
+    "namn": "Örnsköldsvik",
+    "varde": 85.8
+   },
+   {
+    "namn": "Östersund",
+    "varde": 86.0
+   },
+   {
+    "namn": "Österåker",
+    "varde": 86.6
+   },
+   {
+    "namn": "Östhammar",
+    "varde": 82.2
+   },
+   {
+    "namn": "Östra Göinge",
+    "varde": 90.8
+   },
+   {
+    "namn": "Överkalix",
+    "varde": 84.4
+   },
+   {
+    "namn": "Övertorneå",
+    "varde": 81.8
+   }
+  ],
+  "markera": [
+   "Uppsala",
+   "Jönköping",
+   "Örebro"
+  ],
+  "referens": {
+   "namn": "Riket",
+   "varde": 85.0
+  },
+  "x_titel": "Andel nöjda (%)"
+ },
+ "datakalla": {
+  "api": "https://api.kolada.se/v3/data/kpi/U21468/year/2025",
+  "hamtad": "2026-12-08",
+  "licens": "Fri användning med källangivelse 'Källa: Kolada'"
+ }
+}

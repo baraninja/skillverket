@@ -11,7 +11,7 @@ Alla paket byggs automatiskt från samma källa som övriga plattformar (ADR-000
 | Paket | Sökväg i `dist/stable/packages/` | Används för | Installeras av |
 |---|---|---|---|
 | Personlig skill | `m365/<skill>-<version>.zip` | Copilot Chat (Ladda upp skill), Copilot i PowerPoint (+ → Välj skills → Lägg till) och Excel | Användaren |
-| Agent Builder | `m365-agent-builder/<paket>.zip` | En zip med en skill-zip per skill (högst 8), färdiga agentinstruktioner och en guide | Användaren eller agentägaren |
+| Agent Builder | `m365-agent-builder/<paket>-agent-builder.zip` | En zip med en skill-zip per skill (högst 8), färdiga agentinstruktioner och en guide | Användaren eller agentägaren |
 | Deklarativ agent | `m365-app/<paket>-agent.zip` | App-paket med `manifest.json`, `declarativeAgent.json` (v1.9, `agent_skills`), ikoner och skills. Högst 8 skills | Administratören, eller användaren via sidladdning om policyn tillåter |
 | Plugin-app-paket | `m365-plugin/<paket>-plugin.zip` | App-paket med `agentSkills` (manifest 1.28). Når Copilot Chat, Cowork, PowerPoint och Excel | Administratören |
 

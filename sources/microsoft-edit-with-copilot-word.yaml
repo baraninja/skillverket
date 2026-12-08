@@ -1,0 +1,18 @@
+id: microsoft-edit-with-copilot-word
+title: Edit content and rewrite (Edit with Copilot in Word)
+author_org: Microsoft
+url: https://support.microsoft.com/en-us/word/edit-with-copilot-in-word
+type: verktyg
+normative_status: etablerad-praxis
+published: null
+version: Kontrollerad 2026-12-08 (sidan saknar datum)
+license_or_reuse: Microsofts dokumentation – hänvisa, återge inte.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- dokumentdesign
+supports_claims:
+- Copilot i Word kan skapa, förfina, formatera, sammanfatta och omorganisera innehåll direkt i dokumentet, omvandla text till tabell och infoga en genererad bild
+- Sidan nämner inte skills eller mallar
+limitations: Egna skills i Word är inte dokumenterade (docs/research/office-copilot.md avsnitt 1.4).
+verification_status: verified

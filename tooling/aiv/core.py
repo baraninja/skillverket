@@ -139,7 +139,7 @@ class Skill:
             return self.path.as_posix()
 
     def files(self) -> list[Path]:
-        return sorted(p for p in self.path.rglob("*") if p.is_file() and not p.name.startswith("."))
+        return sorted(p for p in self.path.rglob("*") if p.is_file() and not p.name.startswith(".") and "__pycache__" not in p.parts)
 
     def group_files(self, group: str) -> dict[str, Path]:
         """Filer i gruppens utgåva före profilfiltrering: relativ sökväg i paketet -> källfil."""

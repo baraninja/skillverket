@@ -2,7 +2,7 @@
 
 # Katalog
 
-83 skills i den stabila kanalen.
+95 skills i den stabila kanalen.
 
 ## Utredning och analys
 
@@ -32,9 +32,9 @@
 | Nyckeltalsanalys och benchmarking | `nyckeltalsanalys` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 12 |
 | Prognosmetodik | `prognosmetodik` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 12 |
 | Röjandekontroll av statistik | `rojanderiskbedomning` | 0.1.0 | Strukturellt verifierad | 1–3 | hog | 14 |
-| Statistikvisualisering och diagramval | `statistikvisualisering` | 0.1.0 | Strukturellt verifierad | 1–3 | lag | 12 |
+| Statistikvisualisering och diagramval | `statistikvisualisering` | 0.1.1 | Strukturellt verifierad | 1–3 | lag | 12 |
 | Statistisk analys | `statistisk-analys` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 14 |
-| Svenska offentliga datakällor | `svenska-datakallor` | 0.1.0 | Strukturellt verifierad | 1–3 | lag | 12 |
+| Svenska offentliga datakällor | `svenska-datakallor` | 0.1.1 | Strukturellt verifierad | 1–3 | lag | 12 |
 
 ## Offentlig förvaltning och styrning
 
@@ -43,25 +43,25 @@
 | Barnkonsekvensanalys – prövning av barnets bästa | `barnkonsekvensanalys` | 0.1.0 | Strukturellt verifierad | 1–3 | hog | 14 |
 | Beslutsunderlag | `beslutsunderlag` | 0.1.0 | Strukturellt verifierad | 1–2 | medel | 13 |
 | Jämställdhetsanalys | `jamstalldhetsanalys` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 11 |
-| Kommunanalys | `kommunanalys` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 14 |
+| Kommunanalys | `kommunanalys` | 0.1.1 | Strukturellt verifierad | 1–3 | medel | 14 |
 | Konsekvensanalys | `konsekvensanalys` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 14 |
 | Lagstiftningskedjor och SOU-analys | `lagstiftningsprocess` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 11 |
 | Remissammanställning och remissanalys | `remissammanstallning` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 12 |
 | Remissvar | `remissvar` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 12 |
 | Tjänsteskrivelse och nämndunderlag | `tjansteskrivelse` | 0.1.0 | Strukturellt verifierad | 1–2 | medel | 12 |
 | Verksamhetsplanering | `verksamhetsplanering` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 10 |
-| Verksamhetsuppföljning | `verksamhetsuppfoljning` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 12 |
+| Verksamhetsuppföljning | `verksamhetsuppfoljning` | 0.1.1 | Strukturellt verifierad | 1–3 | medel | 12 |
 
 ## Ledning och verksamhetsutveckling
 
 | Skill | Id | Version | Status | Nivå | Risk | Testfall |
 |---|---|---|---|---|---|---|
 | Förändringsledning | `forandringsledning` | 0.1.0 | Strukturellt verifierad | 1–2 | medel | 14 |
-| Intressentanalys | `intressentanalys` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 14 |
+| Intressentanalys | `intressentanalys` | 0.1.1 | Strukturellt verifierad | 1–2 | lag | 14 |
 | Nyttorealisering | `nyttorealisering` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 11 |
 | Prioritering och prioriteringsmatriser | `prioriteringsmatris` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 11 |
-| Processkartläggning | `processkartlaggning` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 14 |
-| Projektplanering | `projektplanering` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 11 |
+| Processkartläggning | `processkartlaggning` | 0.1.1 | Strukturellt verifierad | 1–2 | lag | 14 |
+| Projektplanering | `projektplanering` | 0.1.1 | Strukturellt verifierad | 1–2 | lag | 11 |
 | Riskanalys | `riskanalys` | 0.1.1 | Strukturellt verifierad | 1–2 | medel | 14 |
 | Rotorsaksanalys | `rotorsaksanalys` | 0.1.0 | Strukturellt verifierad | 1–2 | medel | 12 |
 
@@ -74,8 +74,8 @@
 | Ledningssammanfattning | `ledningssammanfattning` | 0.1.0 | Strukturellt verifierad | 2–2 | lag | 11 |
 | Lättläst svenska | `lattlast` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 11 |
 | Målgruppsanpassning | `malgruppsanpassning` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 14 |
-| Rapportskrivning | `rapportskrivning` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 11 |
-| Tillgänglighetsgranskning | `tillganglighetsgranskning` | 0.1.0 | Strukturellt verifierad | 2–3 | lag | 14 |
+| Rapportskrivning | `rapportskrivning` | 0.1.1 | Strukturellt verifierad | 1–2 | lag | 11 |
+| Tillgänglighetsgranskning | `tillganglighetsgranskning` | 0.1.1 | Strukturellt verifierad | 2–3 | lag | 14 |
 
 ## HR och kompetensförsörjning
 
@@ -121,7 +121,7 @@
 | Skill | Id | Version | Status | Nivå | Risk | Testfall |
 |---|---|---|---|---|---|---|
 | Mötessammanfattning och beslutslogg | `motessammanfattning` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 12 |
-| Workshopdesign | `workshopdesign` | 0.1.0 | Strukturellt verifierad | 1–1 | lag | 14 |
+| Workshopdesign | `workshopdesign` | 0.1.1 | Strukturellt verifierad | 1–1 | lag | 14 |
 
 ## Välfärd och samhällsservice
 
@@ -130,6 +130,23 @@
 | Analys av skolresultat | `skolresultatanalys` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 13 |
 | Risk- och sårbarhetsanalys | `risk-och-sarbarhetsanalys` | 0.1.0 | Strukturellt verifierad | 1–2 | hog | 14 |
 | Verksamhetsanalys i äldreomsorgen | `aldreomsorgsanalys` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 12 |
+
+## Visuell kommunikation och design
+
+| Skill | Id | Version | Status | Nivå | Risk | Testfall |
+|---|---|---|---|---|---|---|
+| Avancerad datavisualisering | `avancerade-diagram` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 14 |
+| Avancerade Excel-rapporter och Excel-dashboards | `excel-rapport` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 13 |
+| Dashboards för verksamhetsuppföljning | `dashboarddesign` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 14 |
+| Dokumentdesign och rapportlayout i Word | `dokumentdesign` | 0.1.0 | Strukturellt verifierad | 2–3 | lag | 13 |
+| Förbättring av befintliga presentationer | `presentationsforbattring` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 13 |
+| Grafisk profil och designsystem | `grafisk-profil` | 0.1.0 | Strukturellt verifierad | 2–3 | lag | 13 |
+| Infografik, visuella sammanfattningar och illustration | `infografik` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 13 |
+| Kartvisualisering | `kartvisualisering` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 14 |
+| Presentationsdesign och visuell berättelse | `presentationsdesign` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 14 |
+| Visuell kvalitetsgranskning | `visuell-granskning` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 14 |
+| Visuella processkartor, organisationsscheman och systemdiagram | `visuella-diagram` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 14 |
+| Webbpresentationer och scrollytelling | `webbpresentation` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 13 |
 
 ## Förvaltning av AI-verkstaden (intern)
 
@@ -140,9 +157,9 @@
 | Importera extern skill (förvaltning) | `aiv-skill-importer` | 0.1.0 | Strukturellt verifierad | 2–4 | medel | 10 |
 | Källförvaltning (förvaltning) | `aiv-source-maintainer` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 10 |
 | Licensgranskning (förvaltning) | `aiv-license-reviewer` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 10 |
-| Plattformsexport (förvaltning) | `aiv-platform-exporter` | 0.1.0 | Strukturellt verifierad | 2–3 | lag | 10 |
-| Releaseförberedelse (förvaltning) | `aiv-marketplace-publisher` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 10 |
-| Skapa skill (förvaltning) | `aiv-skill-creator` | 0.1.0 | Strukturellt verifierad | 2–4 | lag | 10 |
+| Plattformsexport (förvaltning) | `aiv-platform-exporter` | 0.2.0 | Strukturellt verifierad | 2–3 | lag | 10 |
+| Releaseförberedelse (förvaltning) | `aiv-marketplace-publisher` | 0.2.0 | Strukturellt verifierad | 2–3 | medel | 10 |
+| Skapa skill (förvaltning) | `aiv-skill-creator` | 0.2.0 | Strukturellt verifierad | 2–4 | lag | 10 |
 | Säkerhetsgranskning (förvaltning) | `aiv-security-reviewer` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 10 |
-| Upstream-bevakning (förvaltning) | `aiv-upstream-scout` | 0.1.0 | Strukturellt verifierad | 2–3 | lag | 10 |
-| Utvärdera skill (förvaltning) | `aiv-skill-evaluator` | 0.1.0 | Strukturellt verifierad | 2–4 | medel | 10 |
+| Upstream-bevakning (förvaltning) | `aiv-upstream-scout` | 0.2.0 | Strukturellt verifierad | 2–3 | lag | 10 |
+| Utvärdera skill (förvaltning) | `aiv-skill-evaluator` | 0.2.0 | Strukturellt verifierad | 2–4 | medel | 10 |

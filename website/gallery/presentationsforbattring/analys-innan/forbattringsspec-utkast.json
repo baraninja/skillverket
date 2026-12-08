@@ -1,0 +1,87 @@
+{
+  "titel": "Lägesrapport digitalisering (fiktiv)",
+  "uttryck": "institutionell",
+  "motion": "ingen",
+  "_kalla": "Utkast från innan.pptx – skrivet av analysera_pptx.py. Granska varje bild ('_att_gora').",
+  "bilder": [
+    {
+      "rubrik": "Lägesrapport",
+      "layout": "titel",
+      "underrubrik": "Digitaliseringsprogrammet, Exempelkommun (FIKTIVT EXEMPEL) – oktober 2026"
+    },
+    {
+      "rubrik": "Bakgrund",
+      "layout": "punkter",
+      "punkter": [
+        "Programmet startade 2024 efter beslut i kommunstyrelsen",
+        "Styrgrupp med alla förvaltningschefer",
+        "Fem delprojekt",
+        "Uppföljning sker kvartalsvis till kommunstyrelsen och programmet ska utvärderas 2027"
+      ],
+      "anteckningar": "Flyttat från bilden: Budget 12 mnkr över tre år • Varav 4 mnkr för e-tjänster och 3 mnkr för infrastruktur och resten för förvaltning • Möten varannan månad • E-tjänster • Digital post • Ny intranätplattform • Automatisering av ekonomiadministration • Kompetenslyft för medarbetare",
+      "_att_gora": "Skriv om rubriken till en budskapsrubrik. 8 punkter flyttades till talarmanus – dela bilden eller välj en visuell layout (process, kort, jämförelse)."
+    },
+    {
+      "rubrik": "RUBRIK SAKNAS (bild 3)",
+      "layout": "punkter",
+      "punkter": [
+        "Status per delprojekt",
+        "E-tjänster: 14 av 20 planerade e-tjänster är i drift. Två är försenade på grund av leverantörsbyte.",
+        "Digital post: anslutning klar för fyra förvaltningar, övriga under 2027.",
+        "Intranät: upphandling avbruten, ny upphandling startar i januari.",
+        "Ekonomi: robot för leverantörsfakturor i drift sedan juni.",
+        "Kompetens: 310 medarbetare har gått grundutbildningen."
+      ],
+      "anteckningar": "Flyttat från bilden: Risk: Budgeten för intranätet kan överskridas med upp till 1,5 mnkr om den nya upphandlingen drar ut på tiden. • OBS! Se bilaga 3",
+      "_att_gora": "Skriv om rubriken till en budskapsrubrik. 2 punkter flyttades till talarmanus – dela bilden eller välj en visuell layout (process, kort, jämförelse). Korta punkterna till högst 8–10 ord var."
+    },
+    {
+      "rubrik": "Kompetens",
+      "layout": "punkter",
+      "punkter": [
+        "Medarbetarna har tagit emot utbildningen väl och fler vill gå vidare.",
+        "Enkät: 86 procent av deltagarna tyckte att utbildningen var användbar (fiktiv uppgift)."
+      ],
+      "_att_gora": "Skriv om rubriken till en budskapsrubrik."
+    },
+    {
+      "rubrik": "Ekonomi",
+      "layout": "diagram",
+      "diagram": {
+        "typ": "stapel",
+        "kategorier": [
+          "2024",
+          "2025",
+          "2026 (prognos)"
+        ],
+        "serier": [
+          {
+            "namn": "Budget",
+            "varden": [
+              4.0,
+              4.0,
+              4.0
+            ]
+          },
+          {
+            "namn": "Utfall",
+            "varden": [
+              3.1,
+              4.4,
+              4.9
+            ]
+          }
+        ]
+      },
+      "slutsats": "SKRIV VAD DIAGRAMMET VISAR",
+      "kalla": "ANGE KÄLLA",
+      "_att_gora": "Skriv om rubriken till en budskapsrubrik. Kontrollera diagramtyp, markera det viktigaste värdet och ange källa."
+    },
+    {
+      "rubrik": "Frågor?",
+      "layout": "punkter",
+      "punkter": [],
+      "_att_gora": "Skriv om rubriken till en budskapsrubrik."
+    }
+  ]
+}

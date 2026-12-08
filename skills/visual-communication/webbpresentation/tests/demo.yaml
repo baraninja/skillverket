@@ -1,0 +1,18 @@
+# Demonstrationer för galleriet. SCB-data hämtad 2026-12-08 via PxWebApi (BefolkningNy); källor i varje specifikation.
+demos:
+  - id: keynote
+    title: Tio och en halv miljon – keynote i webbläsaren (cinematisk)
+    description: Fristående HTML-bildspel med räknande tal, linje-, stapel- och liggande diagram från data, nyckeltal, process, översikt (O), talarvy med timer (S) och utskrift till PDF.
+    command: ["{python}", "scripts/bygg_webbpresentation.py", "tests/demo/keynote.json", "--out", "{out}/keynote.html"]
+    outputs: [keynote.html]
+    preview: keynote.html
+    expression: cinematisk
+    data_sources: [scb-pxwebapi-2]
+  - id: scrollytelling
+    title: Tio miljoner – och sedan? Scrollytelling om befolkningen (redaktionell)
+    description: Datastory där linjediagrammet 1968–2024 växer fram i fem steg och länsdiagrammet markerar grupper i tur och ordning medan läsaren rullar; stort tal, källor och metod.
+    command: ["{python}", "scripts/bygg_webbpresentation.py", "tests/demo/scrollytelling.json", "--out", "{out}/scrollytelling.html"]
+    outputs: [scrollytelling.html]
+    preview: scrollytelling.html
+    expression: redaktionell
+    data_sources: [scb-pxwebapi-2]

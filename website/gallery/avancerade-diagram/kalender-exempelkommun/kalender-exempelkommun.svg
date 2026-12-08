@@ -1,0 +1,419 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 380" width="1100" height="380" role="img" aria-labelledby="aiv-t aiv-d" font-family="Verdana, &#x27;Segoe UI&#x27;, sans-serif" style="--aiv-heading:Verdana, &#x27;Segoe UI&#x27;, sans-serif">
+<title id="aiv-t">Exempelkommun: flest samtal till kontaktcenter på måndagar</title>
+<desc id="aiv-d">Kalenderheatmap för 2025: Exempelkommun: flest samtal till kontaktcenter på måndagar. Högst värde 144 den 2025-01-20. Högst genomsnitt på måndagar, lägst på söndagar. Källa: Fiktiva siffror för Exempelkommun (demonstration).</desc>
+<defs><pattern id="aiv-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#DBDDDF"/><line x1="0" y1="0" x2="0" y2="6" stroke="#B7BBBF" stroke-width="1.6"/></pattern></defs>
+<style>text { font-variant-numeric: tabular-nums; } .halo, text.mark { paint-order: stroke; stroke: #FFFFFF; stroke-width: 3px; stroke-linejoin: round; } </style>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="32" y="61" font-size="23" fill="#1E2A38" text-anchor="start" font-weight="700" font-family="var(--aiv-heading, inherit)">Exempelkommun: flest samtal till kontaktcenter på måndagar</text>
+<text x="32" y="88.58" font-size="14.5" fill="#51606F" text-anchor="start">FIKTIVT EXEMPEL. Antal inkommande ärenden per dag 2025.</text>
+<text x="32" y="356" font-size="11.5" fill="#51606F" text-anchor="start" font-weight="700">Källa: Fiktiva siffror för Exempelkommun (demonstration).</text>
+<text x="32" y="339.9" font-size="11.5" fill="#51606F" text-anchor="start">12 mars saknas på grund av ett systemfel (fiktivt exempel på saknat värde).</text>
+<text x="58" y="149.09" font-size="11.5" fill="#51606F" text-anchor="end">mån</text>
+<text x="58" y="183.16" font-size="11.5" fill="#51606F" text-anchor="end">ons</text>
+<text x="58" y="217.22" font-size="11.5" fill="#51606F" text-anchor="end">fre</text>
+<text x="58" y="251.28" font-size="11.5" fill="#51606F" text-anchor="end">sön</text>
+<text x="67" y="128.57" font-size="11.5" fill="#51606F" text-anchor="start">jan</text>
+<rect x="67" y="171.64" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-01-01" data-tip="ons 1 jan: 6" class="mark"><title>ons 1 jan: 6</title></rect>
+<rect x="67" y="188.67" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-01-02" data-tip="tor 2 jan: 107" class="mark"><title>tor 2 jan: 107</title></rect>
+<rect x="67" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-01-03" data-tip="fre 3 jan: 98" class="mark"><title>fre 3 jan: 98</title></rect>
+<rect x="67" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-01-04" data-tip="lör 4 jan: 22" class="mark"><title>lör 4 jan: 22</title></rect>
+<rect x="67" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-01-05" data-tip="sön 5 jan: 16" class="mark"><title>sön 5 jan: 16</title></rect>
+<rect x="84.03" y="137.57" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-01-06" data-tip="mån 6 jan: 15" class="mark"><title>mån 6 jan: 15</title></rect>
+<rect x="84.03" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-01-07" data-tip="tis 7 jan: 119" class="mark"><title>tis 7 jan: 119</title></rect>
+<rect x="84.03" y="171.64" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-01-08" data-tip="ons 8 jan: 115" class="mark"><title>ons 8 jan: 115</title></rect>
+<rect x="84.03" y="188.67" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-01-09" data-tip="tor 9 jan: 113" class="mark"><title>tor 9 jan: 113</title></rect>
+<rect x="84.03" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-01-10" data-tip="fre 10 jan: 94" class="mark"><title>fre 10 jan: 94</title></rect>
+<rect x="84.03" y="222.74" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-01-11" data-tip="lör 11 jan: 28" class="mark"><title>lör 11 jan: 28</title></rect>
+<rect x="84.03" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-01-12" data-tip="sön 12 jan: 12" class="mark"><title>sön 12 jan: 12</title></rect>
+<rect x="101.06" y="137.57" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-01-13" data-tip="mån 13 jan: 138" class="mark"><title>mån 13 jan: 138</title></rect>
+<rect x="101.06" y="154.61" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-01-14" data-tip="tis 14 jan: 126" class="mark"><title>tis 14 jan: 126</title></rect>
+<rect x="101.06" y="171.64" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-01-15" data-tip="ons 15 jan: 110" class="mark"><title>ons 15 jan: 110</title></rect>
+<rect x="101.06" y="188.67" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-01-16" data-tip="tor 16 jan: 109" class="mark"><title>tor 16 jan: 109</title></rect>
+<rect x="101.06" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-01-17" data-tip="fre 17 jan: 100" class="mark"><title>fre 17 jan: 100</title></rect>
+<rect x="101.06" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-01-18" data-tip="lör 18 jan: 23" class="mark"><title>lör 18 jan: 23</title></rect>
+<rect x="101.06" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-01-19" data-tip="sön 19 jan: 18" class="mark"><title>sön 19 jan: 18</title></rect>
+<rect x="118.1" y="137.57" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-01-20" data-tip="mån 20 jan: 144" class="mark"><title>mån 20 jan: 144</title></rect>
+<rect x="118.1" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-01-21" data-tip="tis 21 jan: 121" class="mark"><title>tis 21 jan: 121</title></rect>
+<rect x="118.1" y="171.64" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-01-22" data-tip="ons 22 jan: 116" class="mark"><title>ons 22 jan: 116</title></rect>
+<rect x="118.1" y="188.67" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-01-23" data-tip="tor 23 jan: 103" class="mark"><title>tor 23 jan: 103</title></rect>
+<rect x="118.1" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-01-24" data-tip="fre 24 jan: 94" class="mark"><title>fre 24 jan: 94</title></rect>
+<rect x="118.1" y="222.74" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-01-25" data-tip="lör 25 jan: 29" class="mark"><title>lör 25 jan: 29</title></rect>
+<rect x="118.1" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-01-26" data-tip="sön 26 jan: 12" class="mark"><title>sön 26 jan: 12</title></rect>
+<rect x="135.13" y="137.57" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-01-27" data-tip="mån 27 jan: 139" class="mark"><title>mån 27 jan: 139</title></rect>
+<rect x="135.13" y="154.61" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-01-28" data-tip="tis 28 jan: 126" class="mark"><title>tis 28 jan: 126</title></rect>
+<rect x="135.13" y="171.64" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-01-29" data-tip="ons 29 jan: 111" class="mark"><title>ons 29 jan: 111</title></rect>
+<rect x="135.13" y="188.67" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-01-30" data-tip="tor 30 jan: 109" class="mark"><title>tor 30 jan: 109</title></rect>
+<rect x="135.13" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-01-31" data-tip="fre 31 jan: 100" class="mark"><title>fre 31 jan: 100</title></rect>
+<text x="135.13" y="128.57" font-size="11.5" fill="#51606F" text-anchor="start">feb</text>
+<line x1="134.13" y1="134.57" x2="134.13" y2="257.8" stroke="#9A9FA5" stroke-width="0.8" opacity="0.5"/>
+<rect x="135.13" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-02-01" data-tip="lör 1 feb: 24" class="mark"><title>lör 1 feb: 24</title></rect>
+<rect x="135.13" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-02-02" data-tip="sön 2 feb: 18" class="mark"><title>sön 2 feb: 18</title></rect>
+<rect x="152.16" y="137.57" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-02-03" data-tip="mån 3 feb: 133" class="mark"><title>mån 3 feb: 133</title></rect>
+<rect x="152.16" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-02-04" data-tip="tis 4 feb: 121" class="mark"><title>tis 4 feb: 121</title></rect>
+<rect x="152.16" y="171.64" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-02-05" data-tip="ons 5 feb: 116" class="mark"><title>ons 5 feb: 116</title></rect>
+<rect x="152.16" y="188.67" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-02-06" data-tip="tor 6 feb: 103" class="mark"><title>tor 6 feb: 103</title></rect>
+<rect x="152.16" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-02-07" data-tip="fre 7 feb: 95" class="mark"><title>fre 7 feb: 95</title></rect>
+<rect x="152.16" y="222.74" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-02-08" data-tip="lör 8 feb: 30" class="mark"><title>lör 8 feb: 30</title></rect>
+<rect x="152.16" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-02-09" data-tip="sön 9 feb: 13" class="mark"><title>sön 9 feb: 13</title></rect>
+<rect x="169.19" y="137.57" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-02-10" data-tip="mån 10 feb: 138" class="mark"><title>mån 10 feb: 138</title></rect>
+<rect x="169.19" y="154.61" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-02-11" data-tip="tis 11 feb: 126" class="mark"><title>tis 11 feb: 126</title></rect>
+<rect x="169.19" y="171.64" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-02-12" data-tip="ons 12 feb: 111" class="mark"><title>ons 12 feb: 111</title></rect>
+<rect x="169.19" y="188.67" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-02-13" data-tip="tor 13 feb: 109" class="mark"><title>tor 13 feb: 109</title></rect>
+<rect x="169.19" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-02-14" data-tip="fre 14 feb: 89" class="mark"><title>fre 14 feb: 89</title></rect>
+<rect x="169.19" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-02-15" data-tip="lör 15 feb: 24" class="mark"><title>lör 15 feb: 24</title></rect>
+<rect x="169.19" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-02-16" data-tip="sön 16 feb: 19" class="mark"><title>sön 16 feb: 19</title></rect>
+<rect x="186.22" y="137.57" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-02-17" data-tip="mån 17 feb: 132" class="mark"><title>mån 17 feb: 132</title></rect>
+<rect x="186.22" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-02-18" data-tip="tis 18 feb: 120" class="mark"><title>tis 18 feb: 120</title></rect>
+<rect x="186.22" y="171.64" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-02-19" data-tip="ons 19 feb: 116" class="mark"><title>ons 19 feb: 116</title></rect>
+<rect x="186.22" y="188.67" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-02-20" data-tip="tor 20 feb: 103" class="mark"><title>tor 20 feb: 103</title></rect>
+<rect x="186.22" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-02-21" data-tip="fre 21 feb: 94" class="mark"><title>fre 21 feb: 94</title></rect>
+<rect x="186.22" y="222.74" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-02-22" data-tip="lör 22 feb: 30" class="mark"><title>lör 22 feb: 30</title></rect>
+<rect x="186.22" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-02-23" data-tip="sön 23 feb: 14" class="mark"><title>sön 23 feb: 14</title></rect>
+<rect x="203.26" y="137.57" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-02-24" data-tip="mån 24 feb: 137" class="mark"><title>mån 24 feb: 137</title></rect>
+<rect x="203.26" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-02-25" data-tip="tis 25 feb: 113" class="mark"><title>tis 25 feb: 113</title></rect>
+<rect x="203.26" y="171.64" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-02-26" data-tip="ons 26 feb: 109" class="mark"><title>ons 26 feb: 109</title></rect>
+<rect x="203.26" y="188.67" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-02-27" data-tip="tor 27 feb: 107" class="mark"><title>tor 27 feb: 107</title></rect>
+<rect x="203.26" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-02-28" data-tip="fre 28 feb: 88" class="mark"><title>fre 28 feb: 88</title></rect>
+<text x="203.26" y="128.57" font-size="11.5" fill="#51606F" text-anchor="start">mar</text>
+<line x1="202.26" y1="134.57" x2="202.26" y2="257.8" stroke="#9A9FA5" stroke-width="0.8" opacity="0.5"/>
+<rect x="203.26" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-03-01" data-tip="lör 1 mar: 25" class="mark"><title>lör 1 mar: 25</title></rect>
+<rect x="203.26" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-03-02" data-tip="sön 2 mar: 20" class="mark"><title>sön 2 mar: 20</title></rect>
+<rect x="220.29" y="137.57" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-03-03" data-tip="mån 3 mar: 130" class="mark"><title>mån 3 mar: 130</title></rect>
+<rect x="220.29" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-03-04" data-tip="tis 4 mar: 118" class="mark"><title>tis 4 mar: 118</title></rect>
+<rect x="220.29" y="171.64" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-03-05" data-tip="ons 5 mar: 114" class="mark"><title>ons 5 mar: 114</title></rect>
+<rect x="220.29" y="188.67" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-03-06" data-tip="tor 6 mar: 101" class="mark"><title>tor 6 mar: 101</title></rect>
+<rect x="220.29" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-03-07" data-tip="fre 7 mar: 93" class="mark"><title>fre 7 mar: 93</title></rect>
+<rect x="220.29" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-03-08" data-tip="lör 8 mar: 20" class="mark"><title>lör 8 mar: 20</title></rect>
+<rect x="220.29" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-03-09" data-tip="sön 9 mar: 15" class="mark"><title>sön 9 mar: 15</title></rect>
+<rect x="237.32" y="137.57" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-03-10" data-tip="mån 10 mar: 134" class="mark"><title>mån 10 mar: 134</title></rect>
+<rect x="237.32" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-03-11" data-tip="tis 11 mar: 111" class="mark"><title>tis 11 mar: 111</title></rect>
+<rect x="237.32" y="171.64" width="15.03" height="15.03" fill="url(#aiv-hatch)" rx="1.5" data-tip="2025-03-12: uppgift saknas" class="mark"><title>2025-03-12: uppgift saknas</title></rect>
+<rect x="237.32" y="188.67" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-03-13" data-tip="tor 13 mar: 105" class="mark"><title>tor 13 mar: 105</title></rect>
+<rect x="237.32" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-03-14" data-tip="fre 14 mar: 86" class="mark"><title>fre 14 mar: 86</title></rect>
+<rect x="237.32" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-03-15" data-tip="lör 15 mar: 25" class="mark"><title>lör 15 mar: 25</title></rect>
+<rect x="237.32" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-03-16" data-tip="sön 16 mar: 20" class="mark"><title>sön 16 mar: 20</title></rect>
+<rect x="254.35" y="137.57" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-03-17" data-tip="mån 17 mar: 127" class="mark"><title>mån 17 mar: 127</title></rect>
+<rect x="254.35" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-03-18" data-tip="tis 18 mar: 115" class="mark"><title>tis 18 mar: 115</title></rect>
+<rect x="254.35" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-03-19" data-tip="ons 19 mar: 100" class="mark"><title>ons 19 mar: 100</title></rect>
+<rect x="254.35" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-03-20" data-tip="tor 20 mar: 99" class="mark"><title>tor 20 mar: 99</title></rect>
+<rect x="254.35" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-03-21" data-tip="fre 21 mar: 91" class="mark"><title>fre 21 mar: 91</title></rect>
+<rect x="254.35" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-03-22" data-tip="lör 22 mar: 20" class="mark"><title>lör 22 mar: 20</title></rect>
+<rect x="254.35" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-03-23" data-tip="sön 23 mar: 15" class="mark"><title>sön 23 mar: 15</title></rect>
+<rect x="271.39" y="137.57" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-03-24" data-tip="mån 24 mar: 131" class="mark"><title>mån 24 mar: 131</title></rect>
+<rect x="271.39" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-03-25" data-tip="tis 25 mar: 108" class="mark"><title>tis 25 mar: 108</title></rect>
+<rect x="271.39" y="171.64" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-03-26" data-tip="ons 26 mar: 105" class="mark"><title>ons 26 mar: 105</title></rect>
+<rect x="271.39" y="188.67" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-03-27" data-tip="tor 27 mar: 103" class="mark"><title>tor 27 mar: 103</title></rect>
+<rect x="271.39" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-03-28" data-tip="fre 28 mar: 84" class="mark"><title>fre 28 mar: 84</title></rect>
+<rect x="271.39" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-03-29" data-tip="lör 29 mar: 25" class="mark"><title>lör 29 mar: 25</title></rect>
+<rect x="271.39" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-03-30" data-tip="sön 30 mar: 10" class="mark"><title>sön 30 mar: 10</title></rect>
+<rect x="288.42" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-03-31" data-tip="mån 31 mar: 123" class="mark"><title>mån 31 mar: 123</title></rect>
+<text x="288.42" y="128.57" font-size="11.5" fill="#51606F" text-anchor="start">apr</text>
+<line x1="287.42" y1="134.57" x2="287.42" y2="257.8" stroke="#9A9FA5" stroke-width="0.8" opacity="0.5"/>
+<rect x="288.42" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-04-01" data-tip="tis 1 apr: 112" class="mark"><title>tis 1 apr: 112</title></rect>
+<rect x="288.42" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-04-02" data-tip="ons 2 apr: 98" class="mark"><title>ons 2 apr: 98</title></rect>
+<rect x="288.42" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-04-03" data-tip="tor 3 apr: 96" class="mark"><title>tor 3 apr: 96</title></rect>
+<rect x="288.42" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-04-04" data-tip="fre 4 apr: 88" class="mark"><title>fre 4 apr: 88</title></rect>
+<rect x="288.42" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-04-05" data-tip="lör 5 apr: 20" class="mark"><title>lör 5 apr: 20</title></rect>
+<rect x="288.42" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-04-06" data-tip="sön 6 apr: 15" class="mark"><title>sön 6 apr: 15</title></rect>
+<rect x="305.45" y="137.57" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-04-07" data-tip="mån 7 apr: 127" class="mark"><title>mån 7 apr: 127</title></rect>
+<rect x="305.45" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-04-08" data-tip="tis 8 apr: 105" class="mark"><title>tis 8 apr: 105</title></rect>
+<rect x="305.45" y="171.64" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-04-09" data-tip="ons 9 apr: 101" class="mark"><title>ons 9 apr: 101</title></rect>
+<rect x="305.45" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-04-10" data-tip="tor 10 apr: 89" class="mark"><title>tor 10 apr: 89</title></rect>
+<rect x="305.45" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-04-11" data-tip="fre 11 apr: 82" class="mark"><title>fre 11 apr: 82</title></rect>
+<rect x="305.45" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-04-12" data-tip="lör 12 apr: 25" class="mark"><title>lör 12 apr: 25</title></rect>
+<rect x="305.45" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-04-13" data-tip="sön 13 apr: 10" class="mark"><title>sön 13 apr: 10</title></rect>
+<rect x="322.48" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-04-14" data-tip="mån 14 apr: 119" class="mark"><title>mån 14 apr: 119</title></rect>
+<rect x="322.48" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-04-15" data-tip="tis 15 apr: 109" class="mark"><title>tis 15 apr: 109</title></rect>
+<rect x="322.48" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-04-16" data-tip="ons 16 apr: 94" class="mark"><title>ons 16 apr: 94</title></rect>
+<rect x="322.48" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-04-17" data-tip="tor 17 apr: 93" class="mark"><title>tor 17 apr: 93</title></rect>
+<rect x="322.48" y="205.7" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-04-18" data-tip="fre 18 apr: 14" class="mark"><title>fre 18 apr: 14</title></rect>
+<rect x="322.48" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-04-19" data-tip="lör 19 apr: 20" class="mark"><title>lör 19 apr: 20</title></rect>
+<rect x="322.48" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-04-20" data-tip="sön 20 apr: 16" class="mark"><title>sön 20 apr: 16</title></rect>
+<rect x="339.51" y="137.57" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-04-21" data-tip="mån 21 apr: 4" class="mark"><title>mån 21 apr: 4</title></rect>
+<rect x="339.51" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-04-22" data-tip="tis 22 apr: 101" class="mark"><title>tis 22 apr: 101</title></rect>
+<rect x="339.51" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-04-23" data-tip="ons 23 apr: 98" class="mark"><title>ons 23 apr: 98</title></rect>
+<rect x="339.51" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-04-24" data-tip="tor 24 apr: 86" class="mark"><title>tor 24 apr: 86</title></rect>
+<rect x="339.51" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-04-25" data-tip="fre 25 apr: 79" class="mark"><title>fre 25 apr: 79</title></rect>
+<rect x="339.51" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-04-26" data-tip="lör 26 apr: 25" class="mark"><title>lör 26 apr: 25</title></rect>
+<rect x="339.51" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-04-27" data-tip="sön 27 apr: 11" class="mark"><title>sön 27 apr: 11</title></rect>
+<rect x="356.55" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-04-28" data-tip="mån 28 apr: 115" class="mark"><title>mån 28 apr: 115</title></rect>
+<rect x="356.55" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-04-29" data-tip="tis 29 apr: 105" class="mark"><title>tis 29 apr: 105</title></rect>
+<rect x="356.55" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-04-30" data-tip="ons 30 apr: 91" class="mark"><title>ons 30 apr: 91</title></rect>
+<text x="356.55" y="128.57" font-size="11.5" fill="#51606F" text-anchor="start">maj</text>
+<line x1="355.55" y1="134.57" x2="355.55" y2="257.8" stroke="#9A9FA5" stroke-width="0.8" opacity="0.5"/>
+<rect x="356.55" y="188.67" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-05-01" data-tip="tor 1 maj: 11" class="mark"><title>tor 1 maj: 11</title></rect>
+<rect x="356.55" y="205.7" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-05-02" data-tip="fre 2 maj: 72" class="mark"><title>fre 2 maj: 72</title></rect>
+<rect x="356.55" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-05-03" data-tip="lör 3 maj: 20" class="mark"><title>lör 3 maj: 20</title></rect>
+<rect x="356.55" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-05-04" data-tip="sön 4 maj: 16" class="mark"><title>sön 4 maj: 16</title></rect>
+<rect x="373.58" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-05-05" data-tip="mån 5 maj: 108" class="mark"><title>mån 5 maj: 108</title></rect>
+<rect x="373.58" y="154.61" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-05-06" data-tip="tis 6 maj: 98" class="mark"><title>tis 6 maj: 98</title></rect>
+<rect x="373.58" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-05-07" data-tip="ons 7 maj: 95" class="mark"><title>ons 7 maj: 95</title></rect>
+<rect x="373.58" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-05-08" data-tip="tor 8 maj: 83" class="mark"><title>tor 8 maj: 83</title></rect>
+<rect x="373.58" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-05-09" data-tip="fre 9 maj: 77" class="mark"><title>fre 9 maj: 77</title></rect>
+<rect x="373.58" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-05-10" data-tip="lör 10 maj: 25" class="mark"><title>lör 10 maj: 25</title></rect>
+<rect x="373.58" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-05-11" data-tip="sön 11 maj: 11" class="mark"><title>sön 11 maj: 11</title></rect>
+<rect x="390.61" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-05-12" data-tip="mån 12 maj: 111" class="mark"><title>mån 12 maj: 111</title></rect>
+<rect x="390.61" y="154.61" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-05-13" data-tip="tis 13 maj: 91" class="mark"><title>tis 13 maj: 91</title></rect>
+<rect x="390.61" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-05-14" data-tip="ons 14 maj: 88" class="mark"><title>ons 14 maj: 88</title></rect>
+<rect x="390.61" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-05-15" data-tip="tor 15 maj: 87" class="mark"><title>tor 15 maj: 87</title></rect>
+<rect x="390.61" y="205.7" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-05-16" data-tip="fre 16 maj: 70" class="mark"><title>fre 16 maj: 70</title></rect>
+<rect x="390.61" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-05-17" data-tip="lör 17 maj: 20" class="mark"><title>lör 17 maj: 20</title></rect>
+<rect x="390.61" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-05-18" data-tip="sön 18 maj: 17" class="mark"><title>sön 18 maj: 17</title></rect>
+<rect x="407.64" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-05-19" data-tip="mån 19 maj: 104" class="mark"><title>mån 19 maj: 104</title></rect>
+<rect x="407.64" y="154.61" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-05-20" data-tip="tis 20 maj: 95" class="mark"><title>tis 20 maj: 95</title></rect>
+<rect x="407.64" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-05-21" data-tip="ons 21 maj: 92" class="mark"><title>ons 21 maj: 92</title></rect>
+<rect x="407.64" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-05-22" data-tip="tor 22 maj: 81" class="mark"><title>tor 22 maj: 81</title></rect>
+<rect x="407.64" y="205.7" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-05-23" data-tip="fre 23 maj: 75" class="mark"><title>fre 23 maj: 75</title></rect>
+<rect x="407.64" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-05-24" data-tip="lör 24 maj: 15" class="mark"><title>lör 24 maj: 15</title></rect>
+<rect x="407.64" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-05-25" data-tip="sön 25 maj: 11" class="mark"><title>sön 25 maj: 11</title></rect>
+<rect x="424.67" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-05-26" data-tip="mån 26 maj: 108" class="mark"><title>mån 26 maj: 108</title></rect>
+<rect x="424.67" y="154.61" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-05-27" data-tip="tis 27 maj: 88" class="mark"><title>tis 27 maj: 88</title></rect>
+<rect x="424.67" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-05-28" data-tip="ons 28 maj: 86" class="mark"><title>ons 28 maj: 86</title></rect>
+<rect x="424.67" y="188.67" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-05-29" data-tip="tor 29 maj: 12" class="mark"><title>tor 29 maj: 12</title></rect>
+<rect x="424.67" y="205.7" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-05-30" data-tip="fre 30 maj: 68" class="mark"><title>fre 30 maj: 68</title></rect>
+<rect x="424.67" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-05-31" data-tip="lör 31 maj: 20" class="mark"><title>lör 31 maj: 20</title></rect>
+<text x="424.67" y="128.57" font-size="11.5" fill="#51606F" text-anchor="start">jun</text>
+<line x1="423.67" y1="134.57" x2="423.67" y2="257.8" stroke="#9A9FA5" stroke-width="0.8" opacity="0.5"/>
+<rect x="424.67" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-06-01" data-tip="sön 1 jun: 17" class="mark"><title>sön 1 jun: 17</title></rect>
+<rect x="441.71" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-06-02" data-tip="mån 2 jun: 101" class="mark"><title>mån 2 jun: 101</title></rect>
+<rect x="441.71" y="154.61" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-06-03" data-tip="tis 3 jun: 93" class="mark"><title>tis 3 jun: 93</title></rect>
+<rect x="441.71" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-06-04" data-tip="ons 4 jun: 79" class="mark"><title>ons 4 jun: 79</title></rect>
+<rect x="441.71" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-06-05" data-tip="tor 5 jun: 79" class="mark"><title>tor 5 jun: 79</title></rect>
+<rect x="441.71" y="205.7" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-06-06" data-tip="fre 6 jun: 11" class="mark"><title>fre 6 jun: 11</title></rect>
+<rect x="441.71" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-06-07" data-tip="lör 7 jun: 15" class="mark"><title>lör 7 jun: 15</title></rect>
+<rect x="441.71" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-06-08" data-tip="sön 8 jun: 12" class="mark"><title>sön 8 jun: 12</title></rect>
+<rect x="458.74" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-06-09" data-tip="mån 9 jun: 105" class="mark"><title>mån 9 jun: 105</title></rect>
+<rect x="458.74" y="154.61" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-06-10" data-tip="tis 10 jun: 86" class="mark"><title>tis 10 jun: 86</title></rect>
+<rect x="458.74" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-06-11" data-tip="ons 11 jun: 84" class="mark"><title>ons 11 jun: 84</title></rect>
+<rect x="458.74" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-06-12" data-tip="tor 12 jun: 83" class="mark"><title>tor 12 jun: 83</title></rect>
+<rect x="458.74" y="205.7" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-06-13" data-tip="fre 13 jun: 67" class="mark"><title>fre 13 jun: 67</title></rect>
+<rect x="458.74" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-06-14" data-tip="lör 14 jun: 21" class="mark"><title>lör 14 jun: 21</title></rect>
+<rect x="458.74" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-06-15" data-tip="sön 15 jun: 7" class="mark"><title>sön 15 jun: 7</title></rect>
+<rect x="475.77" y="137.57" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-06-16" data-tip="mån 16 jun: 99" class="mark"><title>mån 16 jun: 99</title></rect>
+<rect x="475.77" y="154.61" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-06-17" data-tip="tis 17 jun: 91" class="mark"><title>tis 17 jun: 91</title></rect>
+<rect x="475.77" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-06-18" data-tip="ons 18 jun: 78" class="mark"><title>ons 18 jun: 78</title></rect>
+<rect x="475.77" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-06-19" data-tip="tor 19 jun: 77" class="mark"><title>tor 19 jun: 77</title></rect>
+<rect x="475.77" y="205.7" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-06-20" data-tip="fre 20 jun: 12" class="mark"><title>fre 20 jun: 12</title></rect>
+<rect x="475.77" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-06-21" data-tip="lör 21 jun: 15" class="mark"><title>lör 21 jun: 15</title></rect>
+<rect x="475.77" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-06-22" data-tip="sön 22 jun: 13" class="mark"><title>sön 22 jun: 13</title></rect>
+<rect x="492.8" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-06-23" data-tip="mån 23 jun: 104" class="mark"><title>mån 23 jun: 104</title></rect>
+<rect x="492.8" y="154.61" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-06-24" data-tip="tis 24 jun: 85" class="mark"><title>tis 24 jun: 85</title></rect>
+<rect x="492.8" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-06-25" data-tip="ons 25 jun: 83" class="mark"><title>ons 25 jun: 83</title></rect>
+<rect x="492.8" y="188.67" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-06-26" data-tip="tor 26 jun: 72" class="mark"><title>tor 26 jun: 72</title></rect>
+<rect x="492.8" y="205.7" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-06-27" data-tip="fre 27 jun: 66" class="mark"><title>fre 27 jun: 66</title></rect>
+<rect x="492.8" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-06-28" data-tip="lör 28 jun: 21" class="mark"><title>lör 28 jun: 21</title></rect>
+<rect x="492.8" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-06-29" data-tip="sön 29 jun: 8" class="mark"><title>sön 29 jun: 8</title></rect>
+<rect x="509.84" y="137.57" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-06-30" data-tip="mån 30 jun: 98" class="mark"><title>mån 30 jun: 98</title></rect>
+<text x="509.84" y="128.57" font-size="11.5" fill="#51606F" text-anchor="start">jul</text>
+<line x1="508.84" y1="134.57" x2="508.84" y2="257.8" stroke="#9A9FA5" stroke-width="0.8" opacity="0.5"/>
+<rect x="509.84" y="154.61" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-07-01" data-tip="tis 1 jul: 57" class="mark"><title>tis 1 jul: 57</title></rect>
+<rect x="509.84" y="171.64" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-07-02" data-tip="ons 2 jul: 47" class="mark"><title>ons 2 jul: 47</title></rect>
+<rect x="509.84" y="188.67" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-07-03" data-tip="tor 3 jul: 48" class="mark"><title>tor 3 jul: 48</title></rect>
+<rect x="509.84" y="205.7" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-07-04" data-tip="fre 4 jul: 46" class="mark"><title>fre 4 jul: 46</title></rect>
+<rect x="509.84" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-07-05" data-tip="lör 5 jul: 9" class="mark"><title>lör 5 jul: 9</title></rect>
+<rect x="509.84" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-07-06" data-tip="sön 6 jul: 9" class="mark"><title>sön 6 jul: 9</title></rect>
+<rect x="526.87" y="137.57" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-07-07" data-tip="mån 7 jul: 55" class="mark"><title>mån 7 jul: 55</title></rect>
+<rect x="526.87" y="154.61" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-07-08" data-tip="tis 8 jul: 52" class="mark"><title>tis 8 jul: 52</title></rect>
+<rect x="526.87" y="171.64" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-07-09" data-tip="ons 9 jul: 52" class="mark"><title>ons 9 jul: 52</title></rect>
+<rect x="526.87" y="188.67" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-07-10" data-tip="tor 10 jul: 43" class="mark"><title>tor 10 jul: 43</title></rect>
+<rect x="526.87" y="205.7" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-07-11" data-tip="fre 11 jul: 41" class="mark"><title>fre 11 jul: 41</title></rect>
+<rect x="526.87" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-07-12" data-tip="lör 12 jul: 15" class="mark"><title>lör 12 jul: 15</title></rect>
+<rect x="526.87" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-07-13" data-tip="sön 13 jul: 4" class="mark"><title>sön 13 jul: 4</title></rect>
+<rect x="543.9" y="137.57" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-07-14" data-tip="mån 14 jul: 61" class="mark"><title>mån 14 jul: 61</title></rect>
+<rect x="543.9" y="154.61" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-07-15" data-tip="tis 15 jul: 58" class="mark"><title>tis 15 jul: 58</title></rect>
+<rect x="543.9" y="171.64" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-07-16" data-tip="ons 16 jul: 47" class="mark"><title>ons 16 jul: 47</title></rect>
+<rect x="543.9" y="188.67" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-07-17" data-tip="tor 17 jul: 49" class="mark"><title>tor 17 jul: 49</title></rect>
+<rect x="543.9" y="205.7" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-07-18" data-tip="fre 18 jul: 36" class="mark"><title>fre 18 jul: 36</title></rect>
+<rect x="543.9" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-07-19" data-tip="lör 19 jul: 10" class="mark"><title>lör 19 jul: 10</title></rect>
+<rect x="543.9" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-07-20" data-tip="sön 20 jul: 10" class="mark"><title>sön 20 jul: 10</title></rect>
+<rect x="560.93" y="137.57" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-07-21" data-tip="mån 21 jul: 56" class="mark"><title>mån 21 jul: 56</title></rect>
+<rect x="560.93" y="154.61" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-07-22" data-tip="tis 22 jul: 53" class="mark"><title>tis 22 jul: 53</title></rect>
+<rect x="560.93" y="171.64" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-07-23" data-tip="ons 23 jul: 53" class="mark"><title>ons 23 jul: 53</title></rect>
+<rect x="560.93" y="188.67" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-07-24" data-tip="tor 24 jul: 44" class="mark"><title>tor 24 jul: 44</title></rect>
+<rect x="560.93" y="205.7" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-07-25" data-tip="fre 25 jul: 42" class="mark"><title>fre 25 jul: 42</title></rect>
+<rect x="560.93" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-07-26" data-tip="lör 26 jul: 16" class="mark"><title>lör 26 jul: 16</title></rect>
+<rect x="560.93" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-07-27" data-tip="sön 27 jul: 5" class="mark"><title>sön 27 jul: 5</title></rect>
+<rect x="577.96" y="137.57" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-07-28" data-tip="mån 28 jul: 62" class="mark"><title>mån 28 jul: 62</title></rect>
+<rect x="577.96" y="154.61" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-07-29" data-tip="tis 29 jul: 48" class="mark"><title>tis 29 jul: 48</title></rect>
+<rect x="577.96" y="171.64" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-07-30" data-tip="ons 30 jul: 49" class="mark"><title>ons 30 jul: 49</title></rect>
+<rect x="577.96" y="188.67" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-07-31" data-tip="tor 31 jul: 50" class="mark"><title>tor 31 jul: 50</title></rect>
+<text x="577.96" y="128.57" font-size="11.5" fill="#51606F" text-anchor="start">aug</text>
+<line x1="576.96" y1="134.57" x2="576.96" y2="257.8" stroke="#9A9FA5" stroke-width="0.8" opacity="0.5"/>
+<rect x="577.96" y="205.7" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-08-01" data-tip="fre 1 aug: 63" class="mark"><title>fre 1 aug: 63</title></rect>
+<rect x="577.96" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-08-02" data-tip="lör 2 aug: 18" class="mark"><title>lör 2 aug: 18</title></rect>
+<rect x="577.96" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-08-03" data-tip="sön 3 aug: 16" class="mark"><title>sön 3 aug: 16</title></rect>
+<rect x="595" y="137.57" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-08-04" data-tip="mån 4 aug: 95" class="mark"><title>mån 4 aug: 95</title></rect>
+<rect x="595" y="154.61" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-08-05" data-tip="tis 5 aug: 87" class="mark"><title>tis 5 aug: 87</title></rect>
+<rect x="595" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-08-06" data-tip="ons 6 aug: 86" class="mark"><title>ons 6 aug: 86</title></rect>
+<rect x="595" y="188.67" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-08-07" data-tip="tor 7 aug: 74" class="mark"><title>tor 7 aug: 74</title></rect>
+<rect x="595" y="205.7" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-08-08" data-tip="fre 8 aug: 69" class="mark"><title>fre 8 aug: 69</title></rect>
+<rect x="595" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-08-09" data-tip="lör 9 aug: 13" class="mark"><title>lör 9 aug: 13</title></rect>
+<rect x="595" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-08-10" data-tip="sön 10 aug: 11" class="mark"><title>sön 10 aug: 11</title></rect>
+<rect x="612.03" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-08-11" data-tip="mån 11 aug: 102" class="mark"><title>mån 11 aug: 102</title></rect>
+<rect x="612.03" y="154.61" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-08-12" data-tip="tis 12 aug: 83" class="mark"><title>tis 12 aug: 83</title></rect>
+<rect x="612.03" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-08-13" data-tip="ons 13 aug: 81" class="mark"><title>ons 13 aug: 81</title></rect>
+<rect x="612.03" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-08-14" data-tip="tor 14 aug: 81" class="mark"><title>tor 14 aug: 81</title></rect>
+<rect x="612.03" y="205.7" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-08-15" data-tip="fre 15 aug: 65" class="mark"><title>fre 15 aug: 65</title></rect>
+<rect x="612.03" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-08-16" data-tip="lör 16 aug: 20" class="mark"><title>lör 16 aug: 20</title></rect>
+<rect x="612.03" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-08-17" data-tip="sön 17 aug: 17" class="mark"><title>sön 17 aug: 17</title></rect>
+<rect x="629.06" y="137.57" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-08-18" data-tip="mån 18 aug: 98" class="mark"><title>mån 18 aug: 98</title></rect>
+<rect x="629.06" y="154.61" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-08-19" data-tip="tis 19 aug: 90" class="mark"><title>tis 19 aug: 90</title></rect>
+<rect x="629.06" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-08-20" data-tip="ons 20 aug: 77" class="mark"><title>ons 20 aug: 77</title></rect>
+<rect x="629.06" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-08-21" data-tip="tor 21 aug: 77" class="mark"><title>tor 21 aug: 77</title></rect>
+<rect x="629.06" y="205.7" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-08-22" data-tip="fre 22 aug: 72" class="mark"><title>fre 22 aug: 72</title></rect>
+<rect x="629.06" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-08-23" data-tip="lör 23 aug: 15" class="mark"><title>lör 23 aug: 15</title></rect>
+<rect x="629.06" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-08-24" data-tip="sön 24 aug: 12" class="mark"><title>sön 24 aug: 12</title></rect>
+<rect x="646.09" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-08-25" data-tip="mån 25 aug: 105" class="mark"><title>mån 25 aug: 105</title></rect>
+<rect x="646.09" y="154.61" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-08-26" data-tip="tis 26 aug: 86" class="mark"><title>tis 26 aug: 86</title></rect>
+<rect x="646.09" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-08-27" data-tip="ons 27 aug: 85" class="mark"><title>ons 27 aug: 85</title></rect>
+<rect x="646.09" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-08-28" data-tip="tor 28 aug: 84" class="mark"><title>tor 28 aug: 84</title></rect>
+<rect x="646.09" y="205.7" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-08-29" data-tip="fre 29 aug: 68" class="mark"><title>fre 29 aug: 68</title></rect>
+<rect x="646.09" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-08-30" data-tip="lör 30 aug: 21" class="mark"><title>lör 30 aug: 21</title></rect>
+<rect x="646.09" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-08-31" data-tip="sön 31 aug: 7" class="mark"><title>sön 31 aug: 7</title></rect>
+<text x="663.12" y="128.57" font-size="11.5" fill="#51606F" text-anchor="start">sep</text>
+<line x1="662.12" y1="134.57" x2="662.12" y2="257.8" stroke="#9A9FA5" stroke-width="0.8" opacity="0.5"/>
+<rect x="663.12" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-09-01" data-tip="mån 1 sep: 102" class="mark"><title>mån 1 sep: 102</title></rect>
+<rect x="663.12" y="154.61" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-09-02" data-tip="tis 2 sep: 94" class="mark"><title>tis 2 sep: 94</title></rect>
+<rect x="663.12" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-09-03" data-tip="ons 3 sep: 81" class="mark"><title>ons 3 sep: 81</title></rect>
+<rect x="663.12" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-09-04" data-tip="tor 4 sep: 81" class="mark"><title>tor 4 sep: 81</title></rect>
+<rect x="663.12" y="205.7" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-09-05" data-tip="fre 5 sep: 75" class="mark"><title>fre 5 sep: 75</title></rect>
+<rect x="663.12" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-09-06" data-tip="lör 6 sep: 16" class="mark"><title>lör 6 sep: 16</title></rect>
+<rect x="663.12" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-09-07" data-tip="sön 7 sep: 13" class="mark"><title>sön 7 sep: 13</title></rect>
+<rect x="680.16" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-09-08" data-tip="mån 8 sep: 110" class="mark"><title>mån 8 sep: 110</title></rect>
+<rect x="680.16" y="154.61" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-09-09" data-tip="tis 9 sep: 91" class="mark"><title>tis 9 sep: 91</title></rect>
+<rect x="680.16" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-09-10" data-tip="ons 10 sep: 89" class="mark"><title>ons 10 sep: 89</title></rect>
+<rect x="680.16" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-09-11" data-tip="tor 11 sep: 77" class="mark"><title>tor 11 sep: 77</title></rect>
+<rect x="680.16" y="205.7" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-09-12" data-tip="fre 12 sep: 72" class="mark"><title>fre 12 sep: 72</title></rect>
+<rect x="680.16" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-09-13" data-tip="lör 13 sep: 23" class="mark"><title>lör 13 sep: 23</title></rect>
+<rect x="680.16" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-09-14" data-tip="sön 14 sep: 9" class="mark"><title>sön 14 sep: 9</title></rect>
+<rect x="697.19" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-09-15" data-tip="mån 15 sep: 107" class="mark"><title>mån 15 sep: 107</title></rect>
+<rect x="697.19" y="154.61" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-09-16" data-tip="tis 16 sep: 99" class="mark"><title>tis 16 sep: 99</title></rect>
+<rect x="697.19" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-09-17" data-tip="ons 17 sep: 85" class="mark"><title>ons 17 sep: 85</title></rect>
+<rect x="697.19" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-09-18" data-tip="tor 18 sep: 85" class="mark"><title>tor 18 sep: 85</title></rect>
+<rect x="697.19" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-09-19" data-tip="fre 19 sep: 79" class="mark"><title>fre 19 sep: 79</title></rect>
+<rect x="697.19" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-09-20" data-tip="lör 20 sep: 18" class="mark"><title>lör 20 sep: 18</title></rect>
+<rect x="697.19" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-09-21" data-tip="sön 21 sep: 15" class="mark"><title>sön 21 sep: 15</title></rect>
+<rect x="714.22" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-09-22" data-tip="mån 22 sep: 104" class="mark"><title>mån 22 sep: 104</title></rect>
+<rect x="714.22" y="154.61" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-09-23" data-tip="tis 23 sep: 96" class="mark"><title>tis 23 sep: 96</title></rect>
+<rect x="714.22" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-09-24" data-tip="ons 24 sep: 93" class="mark"><title>ons 24 sep: 93</title></rect>
+<rect x="714.22" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-09-25" data-tip="tor 25 sep: 82" class="mark"><title>tor 25 sep: 82</title></rect>
+<rect x="714.22" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-09-26" data-tip="fre 26 sep: 76" class="mark"><title>fre 26 sep: 76</title></rect>
+<rect x="714.22" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-09-27" data-tip="lör 27 sep: 25" class="mark"><title>lör 27 sep: 25</title></rect>
+<rect x="714.22" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-09-28" data-tip="sön 28 sep: 10" class="mark"><title>sön 28 sep: 10</title></rect>
+<rect x="731.25" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-09-29" data-tip="mån 29 sep: 113" class="mark"><title>mån 29 sep: 113</title></rect>
+<rect x="731.25" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-09-30" data-tip="tis 30 sep: 104" class="mark"><title>tis 30 sep: 104</title></rect>
+<text x="731.25" y="128.57" font-size="11.5" fill="#51606F" text-anchor="start">okt</text>
+<line x1="730.25" y1="134.57" x2="730.25" y2="257.8" stroke="#9A9FA5" stroke-width="0.8" opacity="0.5"/>
+<rect x="731.25" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-10-01" data-tip="ons 1 okt: 90" class="mark"><title>ons 1 okt: 90</title></rect>
+<rect x="731.25" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-10-02" data-tip="tor 2 okt: 90" class="mark"><title>tor 2 okt: 90</title></rect>
+<rect x="731.25" y="205.7" width="15.03" height="15.03" fill="#66AFA6" rx="1.5" data-key="2025-10-03" data-tip="fre 3 okt: 73" class="mark"><title>fre 3 okt: 73</title></rect>
+<rect x="731.25" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-10-04" data-tip="lör 4 okt: 20" class="mark"><title>lör 4 okt: 20</title></rect>
+<rect x="731.25" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-10-05" data-tip="sön 5 okt: 16" class="mark"><title>sön 5 okt: 16</title></rect>
+<rect x="748.29" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-10-06" data-tip="mån 6 okt: 110" class="mark"><title>mån 6 okt: 110</title></rect>
+<rect x="748.29" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-10-07" data-tip="tis 7 okt: 101" class="mark"><title>tis 7 okt: 101</title></rect>
+<rect x="748.29" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-10-08" data-tip="ons 8 okt: 98" class="mark"><title>ons 8 okt: 98</title></rect>
+<rect x="748.29" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-10-09" data-tip="tor 9 okt: 87" class="mark"><title>tor 9 okt: 87</title></rect>
+<rect x="748.29" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-10-10" data-tip="fre 10 okt: 80" class="mark"><title>fre 10 okt: 80</title></rect>
+<rect x="748.29" y="222.74" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-10-11" data-tip="lör 11 okt: 27" class="mark"><title>lör 11 okt: 27</title></rect>
+<rect x="748.29" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-10-12" data-tip="sön 12 okt: 12" class="mark"><title>sön 12 okt: 12</title></rect>
+<rect x="765.32" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-10-13" data-tip="mån 13 okt: 119" class="mark"><title>mån 13 okt: 119</title></rect>
+<rect x="765.32" y="154.61" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-10-14" data-tip="tis 14 okt: 98" class="mark"><title>tis 14 okt: 98</title></rect>
+<rect x="765.32" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-10-15" data-tip="ons 15 okt: 95" class="mark"><title>ons 15 okt: 95</title></rect>
+<rect x="765.32" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-10-16" data-tip="tor 16 okt: 95" class="mark"><title>tor 16 okt: 95</title></rect>
+<rect x="765.32" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-10-17" data-tip="fre 17 okt: 77" class="mark"><title>fre 17 okt: 77</title></rect>
+<rect x="765.32" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-10-18" data-tip="lör 18 okt: 22" class="mark"><title>lör 18 okt: 22</title></rect>
+<rect x="765.32" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-10-19" data-tip="sön 19 okt: 18" class="mark"><title>sön 19 okt: 18</title></rect>
+<rect x="782.35" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-10-20" data-tip="mån 20 okt: 116" class="mark"><title>mån 20 okt: 116</title></rect>
+<rect x="782.35" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-10-21" data-tip="tis 21 okt: 106" class="mark"><title>tis 21 okt: 106</title></rect>
+<rect x="782.35" y="171.64" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-10-22" data-tip="ons 22 okt: 104" class="mark"><title>ons 22 okt: 104</title></rect>
+<rect x="782.35" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-10-23" data-tip="tor 23 okt: 92" class="mark"><title>tor 23 okt: 92</title></rect>
+<rect x="782.35" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-10-24" data-tip="fre 24 okt: 85" class="mark"><title>fre 24 okt: 85</title></rect>
+<rect x="782.35" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-10-25" data-tip="lör 25 okt: 18" class="mark"><title>lör 25 okt: 18</title></rect>
+<rect x="782.35" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-10-26" data-tip="sön 26 okt: 13" class="mark"><title>sön 26 okt: 13</title></rect>
+<rect x="799.38" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-10-27" data-tip="mån 27 okt: 125" class="mark"><title>mån 27 okt: 125</title></rect>
+<rect x="799.38" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-10-28" data-tip="tis 28 okt: 104" class="mark"><title>tis 28 okt: 104</title></rect>
+<rect x="799.38" y="171.64" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-10-29" data-tip="ons 29 okt: 101" class="mark"><title>ons 29 okt: 101</title></rect>
+<rect x="799.38" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-10-30" data-tip="tor 30 okt: 100" class="mark"><title>tor 30 okt: 100</title></rect>
+<rect x="799.38" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-10-31" data-tip="fre 31 okt: 82" class="mark"><title>fre 31 okt: 82</title></rect>
+<text x="799.38" y="128.57" font-size="11.5" fill="#51606F" text-anchor="start">nov</text>
+<line x1="798.38" y1="134.57" x2="798.38" y2="257.8" stroke="#9A9FA5" stroke-width="0.8" opacity="0.5"/>
+<rect x="799.38" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-11-01" data-tip="lör 1 nov: 24" class="mark"><title>lör 1 nov: 24</title></rect>
+<rect x="799.38" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-11-02" data-tip="sön 2 nov: 20" class="mark"><title>sön 2 nov: 20</title></rect>
+<rect x="816.41" y="137.57" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-11-03" data-tip="mån 3 nov: 122" class="mark"><title>mån 3 nov: 122</title></rect>
+<rect x="816.41" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-11-04" data-tip="tis 4 nov: 112" class="mark"><title>tis 4 nov: 112</title></rect>
+<rect x="816.41" y="171.64" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-11-05" data-tip="ons 5 nov: 98" class="mark"><title>ons 5 nov: 98</title></rect>
+<rect x="816.41" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-11-06" data-tip="tor 6 nov: 97" class="mark"><title>tor 6 nov: 97</title></rect>
+<rect x="816.41" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-11-07" data-tip="fre 7 nov: 89" class="mark"><title>fre 7 nov: 89</title></rect>
+<rect x="816.41" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-11-08" data-tip="lör 8 nov: 19" class="mark"><title>lör 8 nov: 19</title></rect>
+<rect x="816.41" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-11-09" data-tip="sön 9 nov: 15" class="mark"><title>sön 9 nov: 15</title></rect>
+<rect x="833.45" y="137.57" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-11-10" data-tip="mån 10 nov: 131" class="mark"><title>mån 10 nov: 131</title></rect>
+<rect x="833.45" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-11-11" data-tip="tis 11 nov: 109" class="mark"><title>tis 11 nov: 109</title></rect>
+<rect x="833.45" y="171.64" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-11-12" data-tip="ons 12 nov: 106" class="mark"><title>ons 12 nov: 106</title></rect>
+<rect x="833.45" y="188.67" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-11-13" data-tip="tor 13 nov: 104" class="mark"><title>tor 13 nov: 104</title></rect>
+<rect x="833.45" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-11-14" data-tip="fre 14 nov: 86" class="mark"><title>fre 14 nov: 86</title></rect>
+<rect x="833.45" y="222.74" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-11-15" data-tip="lör 15 nov: 26" class="mark"><title>lör 15 nov: 26</title></rect>
+<rect x="833.45" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-11-16" data-tip="sön 16 nov: 10" class="mark"><title>sön 16 nov: 10</title></rect>
+<rect x="850.48" y="137.57" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-11-17" data-tip="mån 17 nov: 128" class="mark"><title>mån 17 nov: 128</title></rect>
+<rect x="850.48" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-11-18" data-tip="tis 18 nov: 117" class="mark"><title>tis 18 nov: 117</title></rect>
+<rect x="850.48" y="171.64" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-11-19" data-tip="ons 19 nov: 102" class="mark"><title>ons 19 nov: 102</title></rect>
+<rect x="850.48" y="188.67" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-11-20" data-tip="tor 20 nov: 101" class="mark"><title>tor 20 nov: 101</title></rect>
+<rect x="850.48" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-11-21" data-tip="fre 21 nov: 93" class="mark"><title>fre 21 nov: 93</title></rect>
+<rect x="850.48" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-11-22" data-tip="lör 22 nov: 21" class="mark"><title>lör 22 nov: 21</title></rect>
+<rect x="850.48" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-11-23" data-tip="sön 23 nov: 17" class="mark"><title>sön 23 nov: 17</title></rect>
+<rect x="867.51" y="137.57" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-11-24" data-tip="mån 24 nov: 136" class="mark"><title>mån 24 nov: 136</title></rect>
+<rect x="867.51" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-11-25" data-tip="tis 25 nov: 114" class="mark"><title>tis 25 nov: 114</title></rect>
+<rect x="867.51" y="171.64" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-11-26" data-tip="ons 26 nov: 110" class="mark"><title>ons 26 nov: 110</title></rect>
+<rect x="867.51" y="188.67" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-11-27" data-tip="tor 27 nov: 98" class="mark"><title>tor 27 nov: 98</title></rect>
+<rect x="867.51" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-11-28" data-tip="fre 28 nov: 90" class="mark"><title>fre 28 nov: 90</title></rect>
+<rect x="867.51" y="222.74" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-11-29" data-tip="lör 29 nov: 28" class="mark"><title>lör 29 nov: 28</title></rect>
+<rect x="867.51" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-11-30" data-tip="sön 30 nov: 12" class="mark"><title>sön 30 nov: 12</title></rect>
+<text x="884.54" y="128.57" font-size="11.5" fill="#51606F" text-anchor="start">dec</text>
+<line x1="883.54" y1="134.57" x2="883.54" y2="257.8" stroke="#9A9FA5" stroke-width="0.8" opacity="0.5"/>
+<rect x="884.54" y="137.57" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-12-01" data-tip="mån 1 dec: 133" class="mark"><title>mån 1 dec: 133</title></rect>
+<rect x="884.54" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-12-02" data-tip="tis 2 dec: 121" class="mark"><title>tis 2 dec: 121</title></rect>
+<rect x="884.54" y="171.64" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-12-03" data-tip="ons 3 dec: 107" class="mark"><title>ons 3 dec: 107</title></rect>
+<rect x="884.54" y="188.67" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-12-04" data-tip="tor 4 dec: 105" class="mark"><title>tor 4 dec: 105</title></rect>
+<rect x="884.54" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-12-05" data-tip="fre 5 dec: 97" class="mark"><title>fre 5 dec: 97</title></rect>
+<rect x="884.54" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-12-06" data-tip="lör 6 dec: 23" class="mark"><title>lör 6 dec: 23</title></rect>
+<rect x="884.54" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-12-07" data-tip="sön 7 dec: 18" class="mark"><title>sön 7 dec: 18</title></rect>
+<rect x="901.57" y="137.57" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-12-08" data-tip="mån 8 dec: 130" class="mark"><title>mån 8 dec: 130</title></rect>
+<rect x="901.57" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-12-09" data-tip="tis 9 dec: 118" class="mark"><title>tis 9 dec: 118</title></rect>
+<rect x="901.57" y="171.64" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-12-10" data-tip="ons 10 dec: 114" class="mark"><title>ons 10 dec: 114</title></rect>
+<rect x="901.57" y="188.67" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-12-11" data-tip="tor 11 dec: 101" class="mark"><title>tor 11 dec: 101</title></rect>
+<rect x="901.57" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-12-12" data-tip="fre 12 dec: 93" class="mark"><title>fre 12 dec: 93</title></rect>
+<rect x="901.57" y="222.74" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-12-13" data-tip="lör 13 dec: 29" class="mark"><title>lör 13 dec: 29</title></rect>
+<rect x="901.57" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-12-14" data-tip="sön 14 dec: 13" class="mark"><title>sön 14 dec: 13</title></rect>
+<rect x="918.61" y="137.57" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-12-15" data-tip="mån 15 dec: 137" class="mark"><title>mån 15 dec: 137</title></rect>
+<rect x="918.61" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-12-16" data-tip="tis 16 dec: 125" class="mark"><title>tis 16 dec: 125</title></rect>
+<rect x="918.61" y="171.64" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-12-17" data-tip="ons 17 dec: 110" class="mark"><title>ons 17 dec: 110</title></rect>
+<rect x="918.61" y="188.67" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-12-18" data-tip="tor 18 dec: 109" class="mark"><title>tor 18 dec: 109</title></rect>
+<rect x="918.61" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-12-19" data-tip="fre 19 dec: 89" class="mark"><title>fre 19 dec: 89</title></rect>
+<rect x="918.61" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-12-20" data-tip="lör 20 dec: 25" class="mark"><title>lör 20 dec: 25</title></rect>
+<rect x="918.61" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-12-21" data-tip="sön 21 dec: 19" class="mark"><title>sön 21 dec: 19</title></rect>
+<rect x="935.64" y="137.57" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-12-22" data-tip="mån 22 dec: 133" class="mark"><title>mån 22 dec: 133</title></rect>
+<rect x="935.64" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-12-23" data-tip="tis 23 dec: 121" class="mark"><title>tis 23 dec: 121</title></rect>
+<rect x="935.64" y="171.64" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-12-24" data-tip="ons 24 dec: 14" class="mark"><title>ons 24 dec: 14</title></rect>
+<rect x="935.64" y="188.67" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-12-25" data-tip="tor 25 dec: 8" class="mark"><title>tor 25 dec: 8</title></rect>
+<rect x="935.64" y="205.7" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-12-26" data-tip="fre 26 dec: 12" class="mark"><title>fre 26 dec: 12</title></rect>
+<rect x="935.64" y="222.74" width="15.03" height="15.03" fill="#A6D0CB" rx="1.5" data-key="2025-12-27" data-tip="lör 27 dec: 31" class="mark"><title>lör 27 dec: 31</title></rect>
+<rect x="935.64" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-12-28" data-tip="sön 28 dec: 14" class="mark"><title>sön 28 dec: 14</title></rect>
+<rect x="952.67" y="137.57" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-12-29" data-tip="mån 29 dec: 140" class="mark"><title>mån 29 dec: 140</title></rect>
+<rect x="952.67" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-12-30" data-tip="tis 30 dec: 117" class="mark"><title>tis 30 dec: 117</title></rect>
+<rect x="952.67" y="171.64" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-12-31" data-tip="ons 31 dec: 10" class="mark"><title>ons 31 dec: 10</title></rect>
+<text x="66" y="281.8" font-size="11.5" fill="#51606F" text-anchor="start" font-weight="700">Ärenden per dag</text>
+<rect x="66" y="289.8" width="44" height="11" fill="#E6F2F0"/>
+<rect x="112" y="289.8" width="44" height="11" fill="#A6D0CB"/>
+<rect x="158" y="289.8" width="44" height="11" fill="#66AFA6"/>
+<rect x="204" y="289.8" width="44" height="11" fill="#268D81"/>
+<rect x="250" y="289.8" width="44" height="11" fill="#006D60"/>
+<rect x="296" y="289.8" width="44" height="11" fill="#004F46"/>
+<text x="65" y="314.8" font-size="11" fill="#51606F" text-anchor="middle">0</text>
+<text x="111" y="314.8" font-size="11" fill="#51606F" text-anchor="middle">25</text>
+<text x="157" y="314.8" font-size="11" fill="#51606F" text-anchor="middle">50</text>
+<text x="203" y="314.8" font-size="11" fill="#51606F" text-anchor="middle">75</text>
+<text x="249" y="314.8" font-size="11" fill="#51606F" text-anchor="middle">100</text>
+<text x="295" y="314.8" font-size="11" fill="#51606F" text-anchor="middle">125</text>
+<text x="341" y="314.8" font-size="11" fill="#51606F" text-anchor="middle">150</text>
+<rect x="360" y="289.8" width="16" height="11" fill="url(#aiv-hatch)"/>
+<text x="382" y="299.8" font-size="11.5" fill="#51606F" text-anchor="start">Uppgift saknas</text>
+</svg>

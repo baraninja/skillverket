@@ -80,9 +80,32 @@ def _lighten_hls(h: str, l_target: float) -> str:
     return rgb_to_hex((r * 255, g * 255, b * 255))
 
 
-def sequential(n: int, base: str = "#1F4E79", light: float = 0.93, dark: float | None = None) -> list[str]:
+def sequential(n: int, base: str = "#1F4E79", light: float = 0.93, dark: float | None = None,
+               method: str = "hls") -> list[str]:
     """n steg i en enfärgad skala från ljust till mörkt, jämnt fördelade i ljushet.
-    Lämplig för koropletkartor och heatmaps (värden med en riktning)."""
+    Lämplig för koropletkartor och heatmaps (värden med en riktning).
+
+    method="hls" (standard) behåller mättnaden i alla steg. method="mix" blandar basfärgen mot vitt
+    i den ljusa änden och mot svart i den mörka; det ger dämpade ljusa steg (som i tryckta
+    statistikkartor) och undviker skarpa, mättade mellantoner. light anger då andelen vitt i det
+    ljusaste steget (0–1) och dark andelen svart i det mörkaste (standard 0,35)."""
+    if method == "mix":
+        if n == 1:
+            return [base]
+        w = light if light < 1 else 0.9
+        k = 0.35 if dark is None else dark
+        lo, hi = mix(base, "#FFFFFF", w), mix(base, "#000000", k)
+        ramp = [mix(lo, base, i / 60) for i in range(60)] + [mix(base, hi, i / 40) for i in range(41)]
+
+        def lstar(h):  # CIE L* ur relativ luminans – jämna steg i upplevd ljushet
+            y = relative_luminance(h)
+            return 116 * (y ** (1 / 3) if y > 0.008856 else 7.787 * y + 16 / 116) - 16
+        ls = [lstar(c) for c in ramp]
+        out = []
+        for i in range(n):
+            target = ls[0] + (ls[-1] - ls[0]) * i / (n - 1)
+            out.append(min(zip(ramp, ls), key=lambda cl: abs(cl[1] - target))[0])
+        return out
     r, g, b = (c / 255 for c in hex_to_rgb(base))
     _, l_base, _ = colorsys.rgb_to_hls(r, g, b)
     dark = min(l_base, 0.32) if dark is None else dark
@@ -116,6 +139,53 @@ def simulate_cvd(h: str, kind: str = "deutan") -> str:
     r, g, b = hex_to_rgb(h)
     out = [m[i][0] * r + m[i][1] * g + m[i][2] * b for i in range(3)]
     return rgb_to_hex(out)
+
+
+# Machado, Oliveira & Fernandes (2009), svårighetsgrad 1,0. Tillämpas på linjärt RGB.
+_MACHADO = {
+    "deutan": ((0.367322, 0.860646, -0.227968), (0.280085, 0.672501, 0.047413), (-0.011820, 0.042940, 0.968881)),
+    "protan": ((0.152286, 1.052583, -0.204868), (0.114503, 0.786281, 0.099216), (-0.003882, -0.048116, 1.051998)),
+    "tritan": ((1.255528, -0.076749, -0.178779), (-0.078411, 0.930809, 0.147602), (0.004733, 0.691367, 0.303900)),
+}
+
+
+def _lin(c: float) -> float:
+    return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
+
+
+def _lab_from_linear(rgb) -> tuple[float, float, float]:
+    r, g, b = rgb
+    x = (0.4124 * r + 0.3576 * g + 0.1805 * b) / 0.95047
+    y = 0.2126 * r + 0.7152 * g + 0.0722 * b
+    z = (0.0193 * r + 0.1192 * g + 0.9505 * b) / 1.08883
+    f = (lambda t: t ** (1 / 3) if t > 0.008856 else 7.787 * t + 16 / 116)
+    return 116 * f(y) - 16, 500 * (f(x) - f(y)), 200 * (f(y) - f(z))
+
+
+def cvd_delta_e(a: str, b: str, kind: str | None = "deutan") -> float:
+    """Färgskillnad (CIE76 ΔE i Lab) mellan två färger efter simulering av nedsatt färgseende
+    (Machado m.fl. 2009, i linjärt RGB). kind=None ger skillnaden vid normalt färgseende.
+    Tumregel: ΔE under cirka 10–12 är svårt att skilja i diagram."""
+    def sim(h):
+        lin = [_lin(c / 255) for c in hex_to_rgb(h)]
+        if kind is None:
+            return lin
+        m = _MACHADO[kind]
+        return [max(0.0, min(1.0, sum(m[i][j] * lin[j] for j in range(3)))) for i in range(3)]
+    return math.dist(_lab_from_linear(sim(a)), _lab_from_linear(sim(b)))
+
+
+def confusable_pairs(colors: list[str], min_delta_e: float = 12.0,
+                     kinds: tuple[str, ...] = ("deutan", "protan")) -> list[tuple[str, str, str, float]]:
+    """Färgpar som riskerar att förväxlas: (färg1, färg2, typ, ΔE) där ΔE < min_delta_e.
+    Noggrannare än distinguishable(); den äldre funktionen finns kvar för bakåtkompatibilitet."""
+    out = []
+    for i in range(len(colors)):
+        for j in range(i + 1, len(colors)):
+            worst = min(((cvd_delta_e(colors[i], colors[j], k), k) for k in kinds), key=lambda t: t[0])
+            if worst[0] < min_delta_e:
+                out.append((colors[i], colors[j], worst[1], round(worst[0], 1)))
+    return out
 
 
 def distinguishable(colors: list[str], min_delta: float = 12.0, kind: str = "deutan") -> list[tuple[str, str]]:
@@ -203,7 +273,7 @@ EXPRESSIONS: dict[str, dict] = {
 def theme(expression: str = "institutionell", profile: dict | None = None) -> dict:
     """Designtokens för ett uttryck, eventuellt överlagrade med en grafisk profil (se grafisk-profil).
 
-    Profilens fält: colors.primary/secondary/text/background/accent, fonts.heading/body/web,
+    Profilens fält: colors.primary/secondary/text/muted/background/panel, fonts.heading/body/web,
     och valfritt palette (kategorisk), sequential_base.
     """
     if expression not in EXPRESSIONS:
@@ -219,6 +289,7 @@ def theme(expression: str = "institutionell", profile: dict | None = None) -> di
         t["text"] = c.get("text", t["text"])
         t["bg"] = c.get("background", t["bg"])
         t["panel"] = c.get("panel", t["panel"])
+        t["muted"] = c.get("muted", t["muted"])
         f = profile.get("fonts", {})
         t["font_heading"] = f.get("heading", t["font_heading"])
         t["font_body"] = f.get("body", t["font_body"])
@@ -281,7 +352,8 @@ def wrap(text: str, width_pt: float, size_pt: float, font: str = "Calibri", bold
     lines: list[str] = []
     for para in str(text).split("\n"):
         cur = ""
-        for word in para.split():
+        # Dela bara på vanliga mellanslag: hårda mellanslag (t.ex. i "10 605 529") ska inte brytas.
+        for word in (w for w in para.replace("\t", " ").split(" ") if w):
             cand = f"{cur} {word}".strip()
             if text_width_pt(cand, size_pt, font, bold) <= width_pt or not cur:
                 cur = cand

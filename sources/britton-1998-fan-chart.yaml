@@ -1,0 +1,17 @@
+id: britton-1998-fan-chart
+title: 'The Inflation Report projections: understanding the fan chart'
+author_org: Erik Britton, Paul Fisher och John Whitley, Bank of England
+url: https://www.bankofengland.co.uk/quarterly-bulletin/1998/q1/the-inflation-report-projections-understanding-the-fan-chart
+type: metodhandbok
+normative_status: etablerad-praxis
+published: '1998-03-01'
+version: Bank of England Quarterly Bulletin 1998 Q1
+license_or_reuse: Upphovsrättsskyddad publikation – hänvisa, återge inte.
+last_checked: '2026-12-08'
+next_check: '2028-12-08'
+supports_skills:
+- avancerade-diagram
+supports_claims:
+- Bank of England införde solfjäderdiagrammet (fan chart) för att visa en prognos som en sannolikhetsfördelning med band kring en central bana i stället för en enda linje
+limitations: Kontrollerat via sidans sammanfattning; detaljer om bandens sannolikheter har inte lästs i fulltext. Ett band av scenarier (t.ex. SCB:s alternativa antaganden) är inte ett sannolikhetsintervall och ska märkas så.
+verification_status: partially-verified

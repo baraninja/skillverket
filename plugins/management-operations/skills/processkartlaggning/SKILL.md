@@ -4,7 +4,7 @@ description: Kartlägger och analyserar verksamhetsprocesser i offentlig sektor 
 license: CC-BY-4.0
 metadata:
   publisher: AI-verkstaden
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -89,6 +89,10 @@ Samla förslagen i en förbättringslogg (mall: `templates/forbattringslogg.md`)
 | Processen ska in i ett IT-system eller automatiseras | Detaljerad kartläggning, BPMN 2.0 som valfri notation |
 | Många varianter av samma ärende | Huvudflöde plus variant- och avvikelsetabell |
 | Kort tid, behöver gemensam bild | En workshop med post-it-flöde, dokumenterat som tabell |
+
+## Visuell produktion
+
+Den här skillen beskriver metoden. Ska kartan bli ett professionellt, redigerbart diagram, till exempel en simbana i draw.io, Mermaid, SVG eller PowerPoint-former, används produktionsskillen `visuella-diagram`.
 
 ## Leverans
 

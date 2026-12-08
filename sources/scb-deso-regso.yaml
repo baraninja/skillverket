@@ -12,6 +12,7 @@ next_check: '2027-06-08'
 supports_skills:
 - statistikvisualisering
 - svenska-datakallor
+- kartvisualisering
 supports_claims:
 - SCB införde 2025 nya versioner av DeSO och RegSO; statistik från och med 2025 redovisas enligt DeSO 2025/RegSO 2025 och äldre årgångar räknas inte om
 - DeSO och RegSO följer läns- och kommungränserna

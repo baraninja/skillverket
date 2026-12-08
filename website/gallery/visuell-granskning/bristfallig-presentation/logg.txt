@@ -1,0 +1,16 @@
+Klart: 6 bilder → /var/folders/vz/mxhyx6c54_9309vpy_hbmr6w0000gn/T/aiv-demo-visuell-granskning-875xz2j4/out/forhandsvisning/ (SVG, index.html, forhandsvisning.json)
+Obs: Förhandsvisning (approximativ) – inte PowerPoints egen rendering.
+bristfallig.pptx: 6 bilder granskade – 7 kritiska, 14 viktiga, 13 förbättringar.
+  [kritiskt] bild alla: Befolkning hela kommunen 2025: underlaget anger 41 822, presentationen visar "40 855" (bild 6, Tabell befolkning (tabellrad 5)); "41 228" (bild 6, Tabell befolkning (tabellrad 5)); "+0,9 %" (bild 6, Tabell befolkning (tabellrad 5)).
+  [kritiskt] bild 1: Kontrast 1,67:1 mellan text #C8C8C8 och bakgrund #FFFFFF (krav 3,0:1 för stor text) – "Exempelkommun – fiktiva siffror för demo".
+  [kritiskt] bild 3: Värdeaxeln börjar på 89 i ett stapel-/ytdiagram (trunkerad axel).
+  [kritiskt] bild 4: Texter överlappar (ca 34 % av den mindre textytan).
+  [kritiskt] bild 4: Kontrast 1,44:1 mellan text #FFFFFF och bakgrund #FFD166 (krav 3,0:1 för stor text) – "Kostnaden per invånare: 52 400 kr (+3,4 ".
+  [kritiskt] bild 5: Kontrast 1,32:1 mellan text #FFFFFF och bakgrund #F0E442 (krav 3,0:1 för stor text) – "Totalt 2,9 mdkr".
+  [kritiskt] bild 5: Andelarna i cirkeldiagrammet summerar till 104,0 %.
+  [viktigt] bild alla: 15 tal saknar motsvarighet i källunderlaget, t.ex. "12 %" (bild 4, Påstående B), "+3,4 procentenheter" (bild 4, Kort utanför), "2,9 mdkr" (bild 5, Gul platta), "12 345" (bild 6, Tabell befolkning (tabellrad 2)).
+  [viktigt] bild 2: Bilden saknar rubrik i rubrikplatshållaren.
+  [viktigt] bild 2: Mycket text på bilden (219 ord).
+  [viktigt] bild 3: Diagram saknar alternativtext.
+  [viktigt] bild 3: Seriefärger som kan förväxlas vid nedsatt färgseende: #D62728/#2CA02C (deuteranopi, ΔE 7,3)
+  … och 22 till (se rapporten).

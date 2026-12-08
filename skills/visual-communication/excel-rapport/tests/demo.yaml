@@ -1,0 +1,18 @@
+# Demonstrationer för galleriet. Hemtjänstrapporten bygger på verkliga nyckeltal ur Kolada, hämtade 2026-12-08
+# via Kolada API v3 (källa, adress och villkor finns i specifikationen och i arbetsbokens blad Om data).
+# Budgetuppföljningen är fiktiv (Exempelkommun).
+demos:
+  - id: hemtjanst-kolada
+    title: Uppföljning av hemtjänsten i sex kommuner och riket 2019–2025 (Kolada)
+    description: Arbetsbok med dashboard (kommunval, nyckeltalskort, linje-, kombinerat, stapel- och punktdiagram), tre rapportblad med formler, förändringskolumner, datastaplar, färgskala och jämförelse mot riket, datatabell och Om data med definitioner och kvalitetsnoter. Saknat värde visas som saknat.
+    command: ["{python}", "scripts/bygg_excel.py", "tests/demo/hemtjanst-kolada.json", "--ut", "{out}/hemtjanst-kolada.xlsx"]
+    outputs: [hemtjanst-kolada.xlsx]
+    expression: datadriven
+    data_sources: [kolada-api-v3]
+  - id: budget-exempelkommun
+    title: Budgetuppföljning januari–oktober 2026 (fiktiv Exempelkommun)
+    description: Utfall och budget per verksamhet och månad med summakolumn, härlett avvikelseblad som formel mellan bladen, regel för överskridanden och dashboard med verksamhetsval, cirkel- och stapeldiagram på summan för januari–oktober.
+    command: ["{python}", "scripts/bygg_excel.py", "tests/demo/budget-exempelkommun.json", "--ut", "{out}/budget-exempelkommun.xlsx"]
+    outputs: [budget-exempelkommun.xlsx]
+    expression: institutionell
+    data_sources: []

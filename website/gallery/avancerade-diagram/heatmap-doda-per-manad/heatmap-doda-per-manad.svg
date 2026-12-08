@@ -1,0 +1,372 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 640" width="1100" height="640" role="img" aria-labelledby="aiv-t aiv-d" font-family="Georgia, &#x27;Iowan Old Style&#x27;, serif" style="--aiv-heading:Georgia, &#x27;Iowan Old Style&#x27;, serif">
+<title id="aiv-t">Vintern är dödligast – och pandemin syns tydligt 2020–2021</title>
+<desc id="aiv-d">Värmekarta (heatmap): Vintern är dödligast – och pandemin syns tydligt 2020–2021. 12 rader × 26 kolumner. Högst 10 555 (April, 2020), lägst 6 609 (Juni, 2021). Källa: SCB, Födda och döda per månad (TAB4392, TAB6654), egen bearbetning.</desc>
+<defs><pattern id="aiv-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#DAD8D4"/><line x1="0" y1="0" x2="0" y2="6" stroke="#B4B3B0" stroke-width="1.6"/></pattern></defs>
+<style>text { font-variant-numeric: tabular-nums; } .halo, text.mark { paint-order: stroke; stroke: #FFFDF8; stroke-width: 3px; stroke-linejoin: round; } </style>
+<rect width="100%" height="100%" fill="#FFFDF8"/>
+<text x="32" y="61" font-size="23" fill="#161616" text-anchor="start" font-weight="700" font-family="var(--aiv-heading, inherit)">Vintern är dödligast – och pandemin syns tydligt 2020–2021</text>
+<text x="32" y="88.58" font-size="14.5" fill="#5E5A54" text-anchor="start">Antal döda per månad i Sverige 2000–2025.</text>
+<text x="32" y="616" font-size="11.5" fill="#5E5A54" text-anchor="start" font-weight="700">Källa: SCB, Födda och döda per månad (TAB4392, TAB6654), egen bearbetning.</text>
+<text x="32" y="599.9" font-size="11.5" fill="#5E5A54" text-anchor="start">Antal, inte dödstal per invånare – befolkningen har vuxit under perioden. Februari har färre dagar.</text>
+<text x="124.24" y="127.57" font-size="11.5" fill="#5E5A54" text-anchor="middle">2000</text>
+<text x="198.26" y="127.57" font-size="11.5" fill="#5E5A54" text-anchor="middle">2002</text>
+<text x="272.28" y="127.57" font-size="11.5" fill="#5E5A54" text-anchor="middle">2004</text>
+<text x="346.3" y="127.57" font-size="11.5" fill="#5E5A54" text-anchor="middle">2006</text>
+<text x="420.32" y="127.57" font-size="11.5" fill="#5E5A54" text-anchor="middle">2008</text>
+<text x="494.34" y="127.57" font-size="11.5" fill="#5E5A54" text-anchor="middle">2010</text>
+<text x="568.36" y="127.57" font-size="11.5" fill="#5E5A54" text-anchor="middle">2012</text>
+<text x="642.38" y="127.57" font-size="11.5" fill="#5E5A54" text-anchor="middle">2014</text>
+<text x="716.4" y="127.57" font-size="11.5" fill="#5E5A54" text-anchor="middle">2016</text>
+<text x="790.42" y="127.57" font-size="11.5" fill="#5E5A54" text-anchor="middle">2018</text>
+<text x="864.44" y="127.57" font-size="11.5" fill="#5E5A54" text-anchor="middle">2020</text>
+<text x="938.46" y="127.57" font-size="11.5" fill="#5E5A54" text-anchor="middle">2022</text>
+<text x="1012.48" y="127.57" font-size="11.5" fill="#5E5A54" text-anchor="middle">2024</text>
+<text x="95.74" y="156.46" font-size="12" fill="#161616" text-anchor="end">Januari</text>
+<rect x="106.24" y="137.07" width="36.01" height="30.77" fill="#9E1519" data-key="Januari|2000" data-tip="Januari, 2000: 9 822" class="mark"><title>Januari, 2000: 9 822</title></rect>
+<rect x="143.25" y="137.07" width="36.01" height="30.77" fill="#CB7A7A" data-key="Januari|2001" data-tip="Januari, 2001: 8 274" class="mark"><title>Januari, 2001: 8 274</title></rect>
+<rect x="180.26" y="137.07" width="36.01" height="30.77" fill="#CB7A7A" data-key="Januari|2002" data-tip="Januari, 2002: 8 471" class="mark"><title>Januari, 2002: 8 471</title></rect>
+<rect x="217.27" y="137.07" width="36.01" height="30.77" fill="#AF3134" data-key="Januari|2003" data-tip="Januari, 2003: 9 317" class="mark"><title>Januari, 2003: 9 317</title></rect>
+<rect x="254.28" y="137.07" width="36.01" height="30.77" fill="#BD5657" data-key="Januari|2004" data-tip="Januari, 2004: 8 708" class="mark"><title>Januari, 2004: 8 708</title></rect>
+<rect x="291.29" y="137.07" width="36.01" height="30.77" fill="#CB7A7A" data-key="Januari|2005" data-tip="Januari, 2005: 8 217" class="mark"><title>Januari, 2005: 8 217</title></rect>
+<rect x="328.3" y="137.07" width="36.01" height="30.77" fill="#CB7A7A" data-key="Januari|2006" data-tip="Januari, 2006: 8 417" class="mark"><title>Januari, 2006: 8 417</title></rect>
+<rect x="365.31" y="137.07" width="36.01" height="30.77" fill="#CB7A7A" data-key="Januari|2007" data-tip="Januari, 2007: 8 431" class="mark"><title>Januari, 2007: 8 431</title></rect>
+<rect x="402.32" y="137.07" width="36.01" height="30.77" fill="#CB7A7A" data-key="Januari|2008" data-tip="Januari, 2008: 8 363" class="mark"><title>Januari, 2008: 8 363</title></rect>
+<rect x="439.33" y="137.07" width="36.01" height="30.77" fill="#AF3134" data-key="Januari|2009" data-tip="Januari, 2009: 9 395" class="mark"><title>Januari, 2009: 9 395</title></rect>
+<rect x="476.34" y="137.07" width="36.01" height="30.77" fill="#BD5657" data-key="Januari|2010" data-tip="Januari, 2010: 8 552" class="mark"><title>Januari, 2010: 8 552</title></rect>
+<rect x="513.35" y="137.07" width="36.01" height="30.77" fill="#BD5657" data-key="Januari|2011" data-tip="Januari, 2011: 8 634" class="mark"><title>Januari, 2011: 8 634</title></rect>
+<rect x="550.36" y="137.07" width="36.01" height="30.77" fill="#CB7A7A" data-key="Januari|2012" data-tip="Januari, 2012: 8 432" class="mark"><title>Januari, 2012: 8 432</title></rect>
+<rect x="587.37" y="137.07" width="36.01" height="30.77" fill="#BD5657" data-key="Januari|2013" data-tip="Januari, 2013: 8 789" class="mark"><title>Januari, 2013: 8 789</title></rect>
+<rect x="624.38" y="137.07" width="36.01" height="30.77" fill="#CB7A7A" data-key="Januari|2014" data-tip="Januari, 2014: 8 103" class="mark"><title>Januari, 2014: 8 103</title></rect>
+<rect x="661.39" y="137.07" width="36.01" height="30.77" fill="#BD5657" data-key="Januari|2015" data-tip="Januari, 2015: 8 665" class="mark"><title>Januari, 2015: 8 665</title></rect>
+<rect x="698.4" y="137.07" width="36.01" height="30.77" fill="#BD5657" data-key="Januari|2016" data-tip="Januari, 2016: 8 689" class="mark"><title>Januari, 2016: 8 689</title></rect>
+<rect x="735.41" y="137.07" width="36.01" height="30.77" fill="#AF3134" data-key="Januari|2017" data-tip="Januari, 2017: 9 282" class="mark"><title>Januari, 2017: 9 282</title></rect>
+<rect x="772.42" y="137.07" width="36.01" height="30.77" fill="#BD5657" data-key="Januari|2018" data-tip="Januari, 2018: 8 803" class="mark"><title>Januari, 2018: 8 803</title></rect>
+<rect x="809.43" y="137.07" width="36.01" height="30.77" fill="#CB7A7A" data-key="Januari|2019" data-tip="Januari, 2019: 8 372" class="mark"><title>Januari, 2019: 8 372</title></rect>
+<rect x="846.44" y="137.07" width="36.01" height="30.77" fill="#CB7A7A" data-key="Januari|2020" data-tip="Januari, 2020: 8 348" class="mark"><title>Januari, 2020: 8 348</title></rect>
+<rect x="883.45" y="137.07" width="36.01" height="30.77" fill="#841215" data-key="Januari|2021" data-tip="Januari, 2021: 10 180" class="mark"><title>Januari, 2021: 10 180</title></rect>
+<rect x="920.46" y="137.07" width="36.01" height="30.77" fill="#AF3134" data-key="Januari|2022" data-tip="Januari, 2022: 9 187" class="mark"><title>Januari, 2022: 9 187</title></rect>
+<rect x="957.47" y="137.07" width="36.01" height="30.77" fill="#9E1519" data-key="Januari|2023" data-tip="Januari, 2023: 9 519" class="mark"><title>Januari, 2023: 9 519</title></rect>
+<rect x="994.48" y="137.07" width="36.01" height="30.77" fill="#BD5657" data-key="Januari|2024" data-tip="Januari, 2024: 8 985" class="mark"><title>Januari, 2024: 8 985</title></rect>
+<rect x="1031.49" y="137.07" width="36.01" height="30.77" fill="#BD5657" data-key="Januari|2025" data-tip="Januari, 2025: 8 720" class="mark"><title>Januari, 2025: 8 720</title></rect>
+<text x="95.74" y="188.23" font-size="12" fill="#161616" text-anchor="end">Februari</text>
+<rect x="106.24" y="168.84" width="36.01" height="30.77" fill="#CB7A7A" data-key="Februari|2000" data-tip="Februari, 2000: 8 181" class="mark"><title>Februari, 2000: 8 181</title></rect>
+<rect x="143.25" y="168.84" width="36.01" height="30.77" fill="#E8C2BF" data-key="Februari|2001" data-tip="Februari, 2001: 7 471" class="mark"><title>Februari, 2001: 7 471</title></rect>
+<rect x="180.26" y="168.84" width="36.01" height="30.77" fill="#E8C2BF" data-key="Februari|2002" data-tip="Februari, 2002: 7 447" class="mark"><title>Februari, 2002: 7 447</title></rect>
+<rect x="217.27" y="168.84" width="36.01" height="30.77" fill="#DA9E9D" data-key="Februari|2003" data-tip="Februari, 2003: 7 609" class="mark"><title>Februari, 2003: 7 609</title></rect>
+<rect x="254.28" y="168.84" width="36.01" height="30.77" fill="#E8C2BF" data-key="Februari|2004" data-tip="Februari, 2004: 7 363" class="mark"><title>Februari, 2004: 7 363</title></rect>
+<rect x="291.29" y="168.84" width="36.01" height="30.77" fill="#DA9E9D" data-key="Februari|2005" data-tip="Februari, 2005: 7 868" class="mark"><title>Februari, 2005: 7 868</title></rect>
+<rect x="328.3" y="168.84" width="36.01" height="30.77" fill="#E8C2BF" data-key="Februari|2006" data-tip="Februari, 2006: 7 358" class="mark"><title>Februari, 2006: 7 358</title></rect>
+<rect x="365.31" y="168.84" width="36.01" height="30.77" fill="#DA9E9D" data-key="Februari|2007" data-tip="Februari, 2007: 7 686" class="mark"><title>Februari, 2007: 7 686</title></rect>
+<rect x="402.32" y="168.84" width="36.01" height="30.77" fill="#DA9E9D" data-key="Februari|2008" data-tip="Februari, 2008: 7 551" class="mark"><title>Februari, 2008: 7 551</title></rect>
+<rect x="439.33" y="168.84" width="36.01" height="30.77" fill="#DA9E9D" data-key="Februari|2009" data-tip="Februari, 2009: 7 912" class="mark"><title>Februari, 2009: 7 912</title></rect>
+<rect x="476.34" y="168.84" width="36.01" height="30.77" fill="#E8C2BF" data-key="Februari|2010" data-tip="Februari, 2010: 7 313" class="mark"><title>Februari, 2010: 7 313</title></rect>
+<rect x="513.35" y="168.84" width="36.01" height="30.77" fill="#E8C2BF" data-key="Februari|2011" data-tip="Februari, 2011: 7 270" class="mark"><title>Februari, 2011: 7 270</title></rect>
+<rect x="550.36" y="168.84" width="36.01" height="30.77" fill="#CB7A7A" data-key="Februari|2012" data-tip="Februari, 2012: 8 384" class="mark"><title>Februari, 2012: 8 384</title></rect>
+<rect x="587.37" y="168.84" width="36.01" height="30.77" fill="#DA9E9D" data-key="Februari|2013" data-tip="Februari, 2013: 7 932" class="mark"><title>Februari, 2013: 7 932</title></rect>
+<rect x="624.38" y="168.84" width="36.01" height="30.77" fill="#E8C2BF" data-key="Februari|2014" data-tip="Februari, 2014: 7 407" class="mark"><title>Februari, 2014: 7 407</title></rect>
+<rect x="661.39" y="168.84" width="36.01" height="30.77" fill="#CB7A7A" data-key="Februari|2015" data-tip="Februari, 2015: 8 092" class="mark"><title>Februari, 2015: 8 092</title></rect>
+<rect x="698.4" y="168.84" width="36.01" height="30.77" fill="#DA9E9D" data-key="Februari|2016" data-tip="Februari, 2016: 7 811" class="mark"><title>Februari, 2016: 7 811</title></rect>
+<rect x="735.41" y="168.84" width="36.01" height="30.77" fill="#CB7A7A" data-key="Februari|2017" data-tip="Februari, 2017: 8 025" class="mark"><title>Februari, 2017: 8 025</title></rect>
+<rect x="772.42" y="168.84" width="36.01" height="30.77" fill="#CB7A7A" data-key="Februari|2018" data-tip="Februari, 2018: 8 337" class="mark"><title>Februari, 2018: 8 337</title></rect>
+<rect x="809.43" y="168.84" width="36.01" height="30.77" fill="#E8C2BF" data-key="Februari|2019" data-tip="Februari, 2019: 7 487" class="mark"><title>Februari, 2019: 7 487</title></rect>
+<rect x="846.44" y="168.84" width="36.01" height="30.77" fill="#DA9E9D" data-key="Februari|2020" data-tip="Februari, 2020: 7 541" class="mark"><title>Februari, 2020: 7 541</title></rect>
+<rect x="883.45" y="168.84" width="36.01" height="30.77" fill="#DA9E9D" data-key="Februari|2021" data-tip="Februari, 2021: 7 558" class="mark"><title>Februari, 2021: 7 558</title></rect>
+<rect x="920.46" y="168.84" width="36.01" height="30.77" fill="#CB7A7A" data-key="Februari|2022" data-tip="Februari, 2022: 8 227" class="mark"><title>Februari, 2022: 8 227</title></rect>
+<rect x="957.47" y="168.84" width="36.01" height="30.77" fill="#E8C2BF" data-key="Februari|2023" data-tip="Februari, 2023: 7 284" class="mark"><title>Februari, 2023: 7 284</title></rect>
+<rect x="994.48" y="168.84" width="36.01" height="30.77" fill="#DA9E9D" data-key="Februari|2024" data-tip="Februari, 2024: 7 600" class="mark"><title>Februari, 2024: 7 600</title></rect>
+<rect x="1031.49" y="168.84" width="36.01" height="30.77" fill="#DA9E9D" data-key="Februari|2025" data-tip="Februari, 2025: 7 764" class="mark"><title>Februari, 2025: 7 764</title></rect>
+<text x="95.74" y="220" font-size="12" fill="#161616" text-anchor="end">Mars</text>
+<rect x="106.24" y="200.61" width="36.01" height="30.77" fill="#CB7A7A" data-key="Mars|2000" data-tip="Mars, 2000: 8 073" class="mark"><title>Mars, 2000: 8 073</title></rect>
+<rect x="143.25" y="200.61" width="36.01" height="30.77" fill="#CB7A7A" data-key="Mars|2001" data-tip="Mars, 2001: 8 313" class="mark"><title>Mars, 2001: 8 313</title></rect>
+<rect x="180.26" y="200.61" width="36.01" height="30.77" fill="#AF3134" data-key="Mars|2002" data-tip="Mars, 2002: 9 010" class="mark"><title>Mars, 2002: 9 010</title></rect>
+<rect x="217.27" y="200.61" width="36.01" height="30.77" fill="#CB7A7A" data-key="Mars|2003" data-tip="Mars, 2003: 8 304" class="mark"><title>Mars, 2003: 8 304</title></rect>
+<rect x="254.28" y="200.61" width="36.01" height="30.77" fill="#DA9E9D" data-key="Mars|2004" data-tip="Mars, 2004: 7 860" class="mark"><title>Mars, 2004: 7 860</title></rect>
+<rect x="291.29" y="200.61" width="36.01" height="30.77" fill="#AF3134" data-key="Mars|2005" data-tip="Mars, 2005: 9 333" class="mark"><title>Mars, 2005: 9 333</title></rect>
+<rect x="328.3" y="200.61" width="36.01" height="30.77" fill="#CB7A7A" data-key="Mars|2006" data-tip="Mars, 2006: 8 177" class="mark"><title>Mars, 2006: 8 177</title></rect>
+<rect x="365.31" y="200.61" width="36.01" height="30.77" fill="#BD5657" data-key="Mars|2007" data-tip="Mars, 2007: 8 736" class="mark"><title>Mars, 2007: 8 736</title></rect>
+<rect x="402.32" y="200.61" width="36.01" height="30.77" fill="#CB7A7A" data-key="Mars|2008" data-tip="Mars, 2008: 8 366" class="mark"><title>Mars, 2008: 8 366</title></rect>
+<rect x="439.33" y="200.61" width="36.01" height="30.77" fill="#CB7A7A" data-key="Mars|2009" data-tip="Mars, 2009: 8 023" class="mark"><title>Mars, 2009: 8 023</title></rect>
+<rect x="476.34" y="200.61" width="36.01" height="30.77" fill="#CB7A7A" data-key="Mars|2010" data-tip="Mars, 2010: 8 064" class="mark"><title>Mars, 2010: 8 064</title></rect>
+<rect x="513.35" y="200.61" width="36.01" height="30.77" fill="#CB7A7A" data-key="Mars|2011" data-tip="Mars, 2011: 8 139" class="mark"><title>Mars, 2011: 8 139</title></rect>
+<rect x="550.36" y="200.61" width="36.01" height="30.77" fill="#BD5657" data-key="Mars|2012" data-tip="Mars, 2012: 8 753" class="mark"><title>Mars, 2012: 8 753</title></rect>
+<rect x="587.37" y="200.61" width="36.01" height="30.77" fill="#BD5657" data-key="Mars|2013" data-tip="Mars, 2013: 8 565" class="mark"><title>Mars, 2013: 8 565</title></rect>
+<rect x="624.38" y="200.61" width="36.01" height="30.77" fill="#DA9E9D" data-key="Mars|2014" data-tip="Mars, 2014: 7 688" class="mark"><title>Mars, 2014: 7 688</title></rect>
+<rect x="661.39" y="200.61" width="36.01" height="30.77" fill="#BD5657" data-key="Mars|2015" data-tip="Mars, 2015: 8 666" class="mark"><title>Mars, 2015: 8 666</title></rect>
+<rect x="698.4" y="200.61" width="36.01" height="30.77" fill="#CB7A7A" data-key="Mars|2016" data-tip="Mars, 2016: 8 163" class="mark"><title>Mars, 2016: 8 163</title></rect>
+<rect x="735.41" y="200.61" width="36.01" height="30.77" fill="#CB7A7A" data-key="Mars|2017" data-tip="Mars, 2017: 8 248" class="mark"><title>Mars, 2017: 8 248</title></rect>
+<rect x="772.42" y="200.61" width="36.01" height="30.77" fill="#AF3134" data-key="Mars|2018" data-tip="Mars, 2018: 9 437" class="mark"><title>Mars, 2018: 9 437</title></rect>
+<rect x="809.43" y="200.61" width="36.01" height="30.77" fill="#DA9E9D" data-key="Mars|2019" data-tip="Mars, 2019: 7 791" class="mark"><title>Mars, 2019: 7 791</title></rect>
+<rect x="846.44" y="200.61" width="36.01" height="30.77" fill="#BD5657" data-key="Mars|2020" data-tip="Mars, 2020: 8 557" class="mark"><title>Mars, 2020: 8 557</title></rect>
+<rect x="883.45" y="200.61" width="36.01" height="30.77" fill="#DA9E9D" data-key="Mars|2021" data-tip="Mars, 2021: 7 809" class="mark"><title>Mars, 2021: 7 809</title></rect>
+<rect x="920.46" y="200.61" width="36.01" height="30.77" fill="#CB7A7A" data-key="Mars|2022" data-tip="Mars, 2022: 8 052" class="mark"><title>Mars, 2022: 8 052</title></rect>
+<rect x="957.47" y="200.61" width="36.01" height="30.77" fill="#CB7A7A" data-key="Mars|2023" data-tip="Mars, 2023: 8 153" class="mark"><title>Mars, 2023: 8 153</title></rect>
+<rect x="994.48" y="200.61" width="36.01" height="30.77" fill="#DA9E9D" data-key="Mars|2024" data-tip="Mars, 2024: 7 657" class="mark"><title>Mars, 2024: 7 657</title></rect>
+<rect x="1031.49" y="200.61" width="36.01" height="30.77" fill="#CB7A7A" data-key="Mars|2025" data-tip="Mars, 2025: 8 348" class="mark"><title>Mars, 2025: 8 348</title></rect>
+<text x="95.74" y="251.77" font-size="12" fill="#161616" text-anchor="end">April</text>
+<rect x="106.24" y="232.38" width="36.01" height="30.77" fill="#DA9E9D" data-key="April|2000" data-tip="April, 2000: 7 506" class="mark"><title>April, 2000: 7 506</title></rect>
+<rect x="143.25" y="232.38" width="36.01" height="30.77" fill="#DA9E9D" data-key="April|2001" data-tip="April, 2001: 7 970" class="mark"><title>April, 2001: 7 970</title></rect>
+<rect x="180.26" y="232.38" width="36.01" height="30.77" fill="#CB7A7A" data-key="April|2002" data-tip="April, 2002: 8 148" class="mark"><title>April, 2002: 8 148</title></rect>
+<rect x="217.27" y="232.38" width="36.01" height="30.77" fill="#DA9E9D" data-key="April|2003" data-tip="April, 2003: 7 699" class="mark"><title>April, 2003: 7 699</title></rect>
+<rect x="254.28" y="232.38" width="36.01" height="30.77" fill="#E8C2BF" data-key="April|2004" data-tip="April, 2004: 7 249" class="mark"><title>April, 2004: 7 249</title></rect>
+<rect x="291.29" y="232.38" width="36.01" height="30.77" fill="#DA9E9D" data-key="April|2005" data-tip="April, 2005: 7 968" class="mark"><title>April, 2005: 7 968</title></rect>
+<rect x="328.3" y="232.38" width="36.01" height="30.77" fill="#E8C2BF" data-key="April|2006" data-tip="April, 2006: 7 387" class="mark"><title>April, 2006: 7 387</title></rect>
+<rect x="365.31" y="232.38" width="36.01" height="30.77" fill="#DA9E9D" data-key="April|2007" data-tip="April, 2007: 7 792" class="mark"><title>April, 2007: 7 792</title></rect>
+<rect x="402.32" y="232.38" width="36.01" height="30.77" fill="#DA9E9D" data-key="April|2008" data-tip="April, 2008: 7 842" class="mark"><title>April, 2008: 7 842</title></rect>
+<rect x="439.33" y="232.38" width="36.01" height="30.77" fill="#E8C2BF" data-key="April|2009" data-tip="April, 2009: 7 353" class="mark"><title>April, 2009: 7 353</title></rect>
+<rect x="476.34" y="232.38" width="36.01" height="30.77" fill="#DA9E9D" data-key="April|2010" data-tip="April, 2010: 7 505" class="mark"><title>April, 2010: 7 505</title></rect>
+<rect x="513.35" y="232.38" width="36.01" height="30.77" fill="#DA9E9D" data-key="April|2011" data-tip="April, 2011: 7 515" class="mark"><title>April, 2011: 7 515</title></rect>
+<rect x="550.36" y="232.38" width="36.01" height="30.77" fill="#DA9E9D" data-key="April|2012" data-tip="April, 2012: 7 707" class="mark"><title>April, 2012: 7 707</title></rect>
+<rect x="587.37" y="232.38" width="36.01" height="30.77" fill="#DA9E9D" data-key="April|2013" data-tip="April, 2013: 7 908" class="mark"><title>April, 2013: 7 908</title></rect>
+<rect x="624.38" y="232.38" width="36.01" height="30.77" fill="#E8C2BF" data-key="April|2014" data-tip="April, 2014: 7 212" class="mark"><title>April, 2014: 7 212</title></rect>
+<rect x="661.39" y="232.38" width="36.01" height="30.77" fill="#DA9E9D" data-key="April|2015" data-tip="April, 2015: 7 731" class="mark"><title>April, 2015: 7 731</title></rect>
+<rect x="698.4" y="232.38" width="36.01" height="30.77" fill="#DA9E9D" data-key="April|2016" data-tip="April, 2016: 7 545" class="mark"><title>April, 2016: 7 545</title></rect>
+<rect x="735.41" y="232.38" width="36.01" height="30.77" fill="#DA9E9D" data-key="April|2017" data-tip="April, 2017: 7 731" class="mark"><title>April, 2017: 7 731</title></rect>
+<rect x="772.42" y="232.38" width="36.01" height="30.77" fill="#DA9E9D" data-key="April|2018" data-tip="April, 2018: 7 797" class="mark"><title>April, 2018: 7 797</title></rect>
+<rect x="809.43" y="232.38" width="36.01" height="30.77" fill="#E8C2BF" data-key="April|2019" data-tip="April, 2019: 7 373" class="mark"><title>April, 2019: 7 373</title></rect>
+<rect x="846.44" y="232.38" width="36.01" height="30.77" fill="#6B0E11" data-key="April|2020" data-tip="April, 2020: 10 555" class="mark"><title>April, 2020: 10 555</title></rect>
+<rect x="883.45" y="232.38" width="36.01" height="30.77" fill="#E8C2BF" data-key="April|2021" data-tip="April, 2021: 7 316" class="mark"><title>April, 2021: 7 316</title></rect>
+<rect x="920.46" y="232.38" width="36.01" height="30.77" fill="#E8C2BF" data-key="April|2022" data-tip="April, 2022: 7 313" class="mark"><title>April, 2022: 7 313</title></rect>
+<rect x="957.47" y="232.38" width="36.01" height="30.77" fill="#DA9E9D" data-key="April|2023" data-tip="April, 2023: 7 685" class="mark"><title>April, 2023: 7 685</title></rect>
+<rect x="994.48" y="232.38" width="36.01" height="30.77" fill="#E8C2BF" data-key="April|2024" data-tip="April, 2024: 7 238" class="mark"><title>April, 2024: 7 238</title></rect>
+<rect x="1031.49" y="232.38" width="36.01" height="30.77" fill="#DA9E9D" data-key="April|2025" data-tip="April, 2025: 7 680" class="mark"><title>April, 2025: 7 680</title></rect>
+<text x="95.74" y="283.53" font-size="12" fill="#161616" text-anchor="end">Maj</text>
+<rect x="106.24" y="264.15" width="36.01" height="30.77" fill="#E8C2BF" data-key="Maj|2000" data-tip="Maj, 2000: 7 493" class="mark"><title>Maj, 2000: 7 493</title></rect>
+<rect x="143.25" y="264.15" width="36.01" height="30.77" fill="#DA9E9D" data-key="Maj|2001" data-tip="Maj, 2001: 7 900" class="mark"><title>Maj, 2001: 7 900</title></rect>
+<rect x="180.26" y="264.15" width="36.01" height="30.77" fill="#DA9E9D" data-key="Maj|2002" data-tip="Maj, 2002: 7 569" class="mark"><title>Maj, 2002: 7 569</title></rect>
+<rect x="217.27" y="264.15" width="36.01" height="30.77" fill="#E8C2BF" data-key="Maj|2003" data-tip="Maj, 2003: 7 271" class="mark"><title>Maj, 2003: 7 271</title></rect>
+<rect x="254.28" y="264.15" width="36.01" height="30.77" fill="#E8C2BF" data-key="Maj|2004" data-tip="Maj, 2004: 7 426" class="mark"><title>Maj, 2004: 7 426</title></rect>
+<rect x="291.29" y="264.15" width="36.01" height="30.77" fill="#E8C2BF" data-key="Maj|2005" data-tip="Maj, 2005: 7 430" class="mark"><title>Maj, 2005: 7 430</title></rect>
+<rect x="328.3" y="264.15" width="36.01" height="30.77" fill="#E8C2BF" data-key="Maj|2006" data-tip="Maj, 2006: 7 389" class="mark"><title>Maj, 2006: 7 389</title></rect>
+<rect x="365.31" y="264.15" width="36.01" height="30.77" fill="#E8C2BF" data-key="Maj|2007" data-tip="Maj, 2007: 7 251" class="mark"><title>Maj, 2007: 7 251</title></rect>
+<rect x="402.32" y="264.15" width="36.01" height="30.77" fill="#E8C2BF" data-key="Maj|2008" data-tip="Maj, 2008: 7 403" class="mark"><title>Maj, 2008: 7 403</title></rect>
+<rect x="439.33" y="264.15" width="36.01" height="30.77" fill="#E8C2BF" data-key="Maj|2009" data-tip="Maj, 2009: 7 346" class="mark"><title>Maj, 2009: 7 346</title></rect>
+<rect x="476.34" y="264.15" width="36.01" height="30.77" fill="#E8C2BF" data-key="Maj|2010" data-tip="Maj, 2010: 7 302" class="mark"><title>Maj, 2010: 7 302</title></rect>
+<rect x="513.35" y="264.15" width="36.01" height="30.77" fill="#E8C2BF" data-key="Maj|2011" data-tip="Maj, 2011: 7 306" class="mark"><title>Maj, 2011: 7 306</title></rect>
+<rect x="550.36" y="264.15" width="36.01" height="30.77" fill="#E8C2BF" data-key="Maj|2012" data-tip="Maj, 2012: 7 452" class="mark"><title>Maj, 2012: 7 452</title></rect>
+<rect x="587.37" y="264.15" width="36.01" height="30.77" fill="#E8C2BF" data-key="Maj|2013" data-tip="Maj, 2013: 7 196" class="mark"><title>Maj, 2013: 7 196</title></rect>
+<rect x="624.38" y="264.15" width="36.01" height="30.77" fill="#E8C2BF" data-key="Maj|2014" data-tip="Maj, 2014: 7 387" class="mark"><title>Maj, 2014: 7 387</title></rect>
+<rect x="661.39" y="264.15" width="36.01" height="30.77" fill="#E8C2BF" data-key="Maj|2015" data-tip="Maj, 2015: 7 351" class="mark"><title>Maj, 2015: 7 351</title></rect>
+<rect x="698.4" y="264.15" width="36.01" height="30.77" fill="#E8C2BF" data-key="Maj|2016" data-tip="Maj, 2016: 7 134" class="mark"><title>Maj, 2016: 7 134</title></rect>
+<rect x="735.41" y="264.15" width="36.01" height="30.77" fill="#E8C2BF" data-key="Maj|2017" data-tip="Maj, 2017: 7 488" class="mark"><title>Maj, 2017: 7 488</title></rect>
+<rect x="772.42" y="264.15" width="36.01" height="30.77" fill="#F6E6E2" data-key="Maj|2018" data-tip="Maj, 2018: 6 953" class="mark"><title>Maj, 2018: 6 953</title></rect>
+<rect x="809.43" y="264.15" width="36.01" height="30.77" fill="#E8C2BF" data-key="Maj|2019" data-tip="Maj, 2019: 7 147" class="mark"><title>Maj, 2019: 7 147</title></rect>
+<rect x="846.44" y="264.15" width="36.01" height="30.77" fill="#BD5657" data-key="Maj|2020" data-tip="Maj, 2020: 8 921" class="mark"><title>Maj, 2020: 8 921</title></rect>
+<rect x="883.45" y="264.15" width="36.01" height="30.77" fill="#E8C2BF" data-key="Maj|2021" data-tip="Maj, 2021: 7 265" class="mark"><title>Maj, 2021: 7 265</title></rect>
+<rect x="920.46" y="264.15" width="36.01" height="30.77" fill="#E8C2BF" data-key="Maj|2022" data-tip="Maj, 2022: 7 323" class="mark"><title>Maj, 2022: 7 323</title></rect>
+<rect x="957.47" y="264.15" width="36.01" height="30.77" fill="#E8C2BF" data-key="Maj|2023" data-tip="Maj, 2023: 7 302" class="mark"><title>Maj, 2023: 7 302</title></rect>
+<rect x="994.48" y="264.15" width="36.01" height="30.77" fill="#E8C2BF" data-key="Maj|2024" data-tip="Maj, 2024: 7 157" class="mark"><title>Maj, 2024: 7 157</title></rect>
+<rect x="1031.49" y="264.15" width="36.01" height="30.77" fill="#DA9E9D" data-key="Maj|2025" data-tip="Maj, 2025: 7 563" class="mark"><title>Maj, 2025: 7 563</title></rect>
+<text x="95.74" y="315.3" font-size="12" fill="#161616" text-anchor="end">Juni</text>
+<rect x="106.24" y="295.92" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juni|2000" data-tip="Juni, 2000: 7 032" class="mark"><title>Juni, 2000: 7 032</title></rect>
+<rect x="143.25" y="295.92" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juni|2001" data-tip="Juni, 2001: 7 471" class="mark"><title>Juni, 2001: 7 471</title></rect>
+<rect x="180.26" y="295.92" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juni|2002" data-tip="Juni, 2002: 7 054" class="mark"><title>Juni, 2002: 7 054</title></rect>
+<rect x="217.27" y="295.92" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juni|2003" data-tip="Juni, 2003: 6 879" class="mark"><title>Juni, 2003: 6 879</title></rect>
+<rect x="254.28" y="295.92" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juni|2004" data-tip="Juni, 2004: 6 976" class="mark"><title>Juni, 2004: 6 976</title></rect>
+<rect x="291.29" y="295.92" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juni|2005" data-tip="Juni, 2005: 7 142" class="mark"><title>Juni, 2005: 7 142</title></rect>
+<rect x="328.3" y="295.92" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juni|2006" data-tip="Juni, 2006: 7 156" class="mark"><title>Juni, 2006: 7 156</title></rect>
+<rect x="365.31" y="295.92" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juni|2007" data-tip="Juni, 2007: 7 059" class="mark"><title>Juni, 2007: 7 059</title></rect>
+<rect x="402.32" y="295.92" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juni|2008" data-tip="Juni, 2008: 7 072" class="mark"><title>Juni, 2008: 7 072</title></rect>
+<rect x="439.33" y="295.92" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juni|2009" data-tip="Juni, 2009: 6 814" class="mark"><title>Juni, 2009: 6 814</title></rect>
+<rect x="476.34" y="295.92" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juni|2010" data-tip="Juni, 2010: 6 854" class="mark"><title>Juni, 2010: 6 854</title></rect>
+<rect x="513.35" y="295.92" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juni|2011" data-tip="Juni, 2011: 6 709" class="mark"><title>Juni, 2011: 6 709</title></rect>
+<rect x="550.36" y="295.92" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juni|2012" data-tip="Juni, 2012: 6 790" class="mark"><title>Juni, 2012: 6 790</title></rect>
+<rect x="587.37" y="295.92" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juni|2013" data-tip="Juni, 2013: 6 836" class="mark"><title>Juni, 2013: 6 836</title></rect>
+<rect x="624.38" y="295.92" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juni|2014" data-tip="Juni, 2014: 6 816" class="mark"><title>Juni, 2014: 6 816</title></rect>
+<rect x="661.39" y="295.92" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juni|2015" data-tip="Juni, 2015: 6 846" class="mark"><title>Juni, 2015: 6 846</title></rect>
+<rect x="698.4" y="295.92" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juni|2016" data-tip="Juni, 2016: 6 703" class="mark"><title>Juni, 2016: 6 703</title></rect>
+<rect x="735.41" y="295.92" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juni|2017" data-tip="Juni, 2017: 6 837" class="mark"><title>Juni, 2017: 6 837</title></rect>
+<rect x="772.42" y="295.92" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juni|2018" data-tip="Juni, 2018: 6 663" class="mark"><title>Juni, 2018: 6 663</title></rect>
+<rect x="809.43" y="295.92" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juni|2019" data-tip="Juni, 2019: 6 634" class="mark"><title>Juni, 2019: 6 634</title></rect>
+<rect x="846.44" y="295.92" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juni|2020" data-tip="Juni, 2020: 7 440" class="mark"><title>Juni, 2020: 7 440</title></rect>
+<rect x="883.45" y="295.92" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juni|2021" data-tip="Juni, 2021: 6 609" class="mark"><title>Juni, 2021: 6 609</title></rect>
+<rect x="920.46" y="295.92" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juni|2022" data-tip="Juni, 2022: 7 033" class="mark"><title>Juni, 2022: 7 033</title></rect>
+<rect x="957.47" y="295.92" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juni|2023" data-tip="Juni, 2023: 6 948" class="mark"><title>Juni, 2023: 6 948</title></rect>
+<rect x="994.48" y="295.92" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juni|2024" data-tip="Juni, 2024: 6 900" class="mark"><title>Juni, 2024: 6 900</title></rect>
+<rect x="1031.49" y="295.92" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juni|2025" data-tip="Juni, 2025: 6 861" class="mark"><title>Juni, 2025: 6 861</title></rect>
+<text x="95.74" y="347.07" font-size="12" fill="#161616" text-anchor="end">Juli</text>
+<rect x="106.24" y="327.69" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juli|2000" data-tip="Juli, 2000: 7 461" class="mark"><title>Juli, 2000: 7 461</title></rect>
+<rect x="143.25" y="327.69" width="36.01" height="30.77" fill="#DA9E9D" data-key="Juli|2001" data-tip="Juli, 2001: 7 643" class="mark"><title>Juli, 2001: 7 643</title></rect>
+<rect x="180.26" y="327.69" width="36.01" height="30.77" fill="#DA9E9D" data-key="Juli|2002" data-tip="Juli, 2002: 7 531" class="mark"><title>Juli, 2002: 7 531</title></rect>
+<rect x="217.27" y="327.69" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juli|2003" data-tip="Juli, 2003: 7 456" class="mark"><title>Juli, 2003: 7 456</title></rect>
+<rect x="254.28" y="327.69" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juli|2004" data-tip="Juli, 2004: 7 170" class="mark"><title>Juli, 2004: 7 170</title></rect>
+<rect x="291.29" y="327.69" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juli|2005" data-tip="Juli, 2005: 7 186" class="mark"><title>Juli, 2005: 7 186</title></rect>
+<rect x="328.3" y="327.69" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juli|2006" data-tip="Juli, 2006: 7 384" class="mark"><title>Juli, 2006: 7 384</title></rect>
+<rect x="365.31" y="327.69" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juli|2007" data-tip="Juli, 2007: 7 201" class="mark"><title>Juli, 2007: 7 201</title></rect>
+<rect x="402.32" y="327.69" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juli|2008" data-tip="Juli, 2008: 7 334" class="mark"><title>Juli, 2008: 7 334</title></rect>
+<rect x="439.33" y="327.69" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juli|2009" data-tip="Juli, 2009: 6 922" class="mark"><title>Juli, 2009: 6 922</title></rect>
+<rect x="476.34" y="327.69" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juli|2010" data-tip="Juli, 2010: 7 254" class="mark"><title>Juli, 2010: 7 254</title></rect>
+<rect x="513.35" y="327.69" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juli|2011" data-tip="Juli, 2011: 7 190" class="mark"><title>Juli, 2011: 7 190</title></rect>
+<rect x="550.36" y="327.69" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juli|2012" data-tip="Juli, 2012: 7 172" class="mark"><title>Juli, 2012: 7 172</title></rect>
+<rect x="587.37" y="327.69" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juli|2013" data-tip="Juli, 2013: 6 931" class="mark"><title>Juli, 2013: 6 931</title></rect>
+<rect x="624.38" y="327.69" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juli|2014" data-tip="Juli, 2014: 7 383" class="mark"><title>Juli, 2014: 7 383</title></rect>
+<rect x="661.39" y="327.69" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juli|2015" data-tip="Juli, 2015: 7 120" class="mark"><title>Juli, 2015: 7 120</title></rect>
+<rect x="698.4" y="327.69" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juli|2016" data-tip="Juli, 2016: 7 231" class="mark"><title>Juli, 2016: 7 231</title></rect>
+<rect x="735.41" y="327.69" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juli|2017" data-tip="Juli, 2017: 6 927" class="mark"><title>Juli, 2017: 6 927</title></rect>
+<rect x="772.42" y="327.69" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juli|2018" data-tip="Juli, 2018: 7 468" class="mark"><title>Juli, 2018: 7 468</title></rect>
+<rect x="809.43" y="327.69" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juli|2019" data-tip="Juli, 2019: 6 944" class="mark"><title>Juli, 2019: 6 944</title></rect>
+<rect x="846.44" y="327.69" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juli|2020" data-tip="Juli, 2020: 7 080" class="mark"><title>Juli, 2020: 7 080</title></rect>
+<rect x="883.45" y="327.69" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juli|2021" data-tip="Juli, 2021: 7 021" class="mark"><title>Juli, 2021: 7 021</title></rect>
+<rect x="920.46" y="327.69" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juli|2022" data-tip="Juli, 2022: 7 366" class="mark"><title>Juli, 2022: 7 366</title></rect>
+<rect x="957.47" y="327.69" width="36.01" height="30.77" fill="#F6E6E2" data-key="Juli|2023" data-tip="Juli, 2023: 6 943" class="mark"><title>Juli, 2023: 6 943</title></rect>
+<rect x="994.48" y="327.69" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juli|2024" data-tip="Juli, 2024: 7 205" class="mark"><title>Juli, 2024: 7 205</title></rect>
+<rect x="1031.49" y="327.69" width="36.01" height="30.77" fill="#E8C2BF" data-key="Juli|2025" data-tip="Juli, 2025: 7 216" class="mark"><title>Juli, 2025: 7 216</title></rect>
+<text x="95.74" y="378.84" font-size="12" fill="#161616" text-anchor="end">Augusti</text>
+<rect x="106.24" y="359.46" width="36.01" height="30.77" fill="#E8C2BF" data-key="Augusti|2000" data-tip="Augusti, 2000: 7 256" class="mark"><title>Augusti, 2000: 7 256</title></rect>
+<rect x="143.25" y="359.46" width="36.01" height="30.77" fill="#E8C2BF" data-key="Augusti|2001" data-tip="Augusti, 2001: 7 320" class="mark"><title>Augusti, 2001: 7 320</title></rect>
+<rect x="180.26" y="359.46" width="36.01" height="30.77" fill="#DA9E9D" data-key="Augusti|2002" data-tip="Augusti, 2002: 7 610" class="mark"><title>Augusti, 2002: 7 610</title></rect>
+<rect x="217.27" y="359.46" width="36.01" height="30.77" fill="#E8C2BF" data-key="Augusti|2003" data-tip="Augusti, 2003: 7 266" class="mark"><title>Augusti, 2003: 7 266</title></rect>
+<rect x="254.28" y="359.46" width="36.01" height="30.77" fill="#E8C2BF" data-key="Augusti|2004" data-tip="Augusti, 2004: 7 208" class="mark"><title>Augusti, 2004: 7 208</title></rect>
+<rect x="291.29" y="359.46" width="36.01" height="30.77" fill="#E8C2BF" data-key="Augusti|2005" data-tip="Augusti, 2005: 7 112" class="mark"><title>Augusti, 2005: 7 112</title></rect>
+<rect x="328.3" y="359.46" width="36.01" height="30.77" fill="#E8C2BF" data-key="Augusti|2006" data-tip="Augusti, 2006: 7 316" class="mark"><title>Augusti, 2006: 7 316</title></rect>
+<rect x="365.31" y="359.46" width="36.01" height="30.77" fill="#E8C2BF" data-key="Augusti|2007" data-tip="Augusti, 2007: 7 002" class="mark"><title>Augusti, 2007: 7 002</title></rect>
+<rect x="402.32" y="359.46" width="36.01" height="30.77" fill="#E8C2BF" data-key="Augusti|2008" data-tip="Augusti, 2008: 7 039" class="mark"><title>Augusti, 2008: 7 039</title></rect>
+<rect x="439.33" y="359.46" width="36.01" height="30.77" fill="#F6E6E2" data-key="Augusti|2009" data-tip="Augusti, 2009: 6 792" class="mark"><title>Augusti, 2009: 6 792</title></rect>
+<rect x="476.34" y="359.46" width="36.01" height="30.77" fill="#E8C2BF" data-key="Augusti|2010" data-tip="Augusti, 2010: 7 010" class="mark"><title>Augusti, 2010: 7 010</title></rect>
+<rect x="513.35" y="359.46" width="36.01" height="30.77" fill="#E8C2BF" data-key="Augusti|2011" data-tip="Augusti, 2011: 7 019" class="mark"><title>Augusti, 2011: 7 019</title></rect>
+<rect x="550.36" y="359.46" width="36.01" height="30.77" fill="#E8C2BF" data-key="Augusti|2012" data-tip="Augusti, 2012: 7 070" class="mark"><title>Augusti, 2012: 7 070</title></rect>
+<rect x="587.37" y="359.46" width="36.01" height="30.77" fill="#F6E6E2" data-key="Augusti|2013" data-tip="Augusti, 2013: 6 934" class="mark"><title>Augusti, 2013: 6 934</title></rect>
+<rect x="624.38" y="359.46" width="36.01" height="30.77" fill="#E8C2BF" data-key="Augusti|2014" data-tip="Augusti, 2014: 7 195" class="mark"><title>Augusti, 2014: 7 195</title></rect>
+<rect x="661.39" y="359.46" width="36.01" height="30.77" fill="#F6E6E2" data-key="Augusti|2015" data-tip="Augusti, 2015: 6 814" class="mark"><title>Augusti, 2015: 6 814</title></rect>
+<rect x="698.4" y="359.46" width="36.01" height="30.77" fill="#E8C2BF" data-key="Augusti|2016" data-tip="Augusti, 2016: 7 157" class="mark"><title>Augusti, 2016: 7 157</title></rect>
+<rect x="735.41" y="359.46" width="36.01" height="30.77" fill="#F6E6E2" data-key="Augusti|2017" data-tip="Augusti, 2017: 6 996" class="mark"><title>Augusti, 2017: 6 996</title></rect>
+<rect x="772.42" y="359.46" width="36.01" height="30.77" fill="#F6E6E2" data-key="Augusti|2018" data-tip="Augusti, 2018: 6 971" class="mark"><title>Augusti, 2018: 6 971</title></rect>
+<rect x="809.43" y="359.46" width="36.01" height="30.77" fill="#E8C2BF" data-key="Augusti|2019" data-tip="Augusti, 2019: 7 031" class="mark"><title>Augusti, 2019: 7 031</title></rect>
+<rect x="846.44" y="359.46" width="36.01" height="30.77" fill="#F6E6E2" data-key="Augusti|2020" data-tip="Augusti, 2020: 6 968" class="mark"><title>Augusti, 2020: 6 968</title></rect>
+<rect x="883.45" y="359.46" width="36.01" height="30.77" fill="#E8C2BF" data-key="Augusti|2021" data-tip="Augusti, 2021: 7 035" class="mark"><title>Augusti, 2021: 7 035</title></rect>
+<rect x="920.46" y="359.46" width="36.01" height="30.77" fill="#DA9E9D" data-key="Augusti|2022" data-tip="Augusti, 2022: 7 568" class="mark"><title>Augusti, 2022: 7 568</title></rect>
+<rect x="957.47" y="359.46" width="36.01" height="30.77" fill="#F6E6E2" data-key="Augusti|2023" data-tip="Augusti, 2023: 6 993" class="mark"><title>Augusti, 2023: 6 993</title></rect>
+<rect x="994.48" y="359.46" width="36.01" height="30.77" fill="#E8C2BF" data-key="Augusti|2024" data-tip="Augusti, 2024: 7 307" class="mark"><title>Augusti, 2024: 7 307</title></rect>
+<rect x="1031.49" y="359.46" width="36.01" height="30.77" fill="#E8C2BF" data-key="Augusti|2025" data-tip="Augusti, 2025: 7 075" class="mark"><title>Augusti, 2025: 7 075</title></rect>
+<text x="95.74" y="410.61" font-size="12" fill="#161616" text-anchor="end">September</text>
+<rect x="106.24" y="391.22" width="36.01" height="30.77" fill="#E8C2BF" data-key="September|2000" data-tip="September, 2000: 7 209" class="mark"><title>September, 2000: 7 209</title></rect>
+<rect x="143.25" y="391.22" width="36.01" height="30.77" fill="#E8C2BF" data-key="September|2001" data-tip="September, 2001: 7 282" class="mark"><title>September, 2001: 7 282</title></rect>
+<rect x="180.26" y="391.22" width="36.01" height="30.77" fill="#E8C2BF" data-key="September|2002" data-tip="September, 2002: 7 181" class="mark"><title>September, 2002: 7 181</title></rect>
+<rect x="217.27" y="391.22" width="36.01" height="30.77" fill="#E8C2BF" data-key="September|2003" data-tip="September, 2003: 7 222" class="mark"><title>September, 2003: 7 222</title></rect>
+<rect x="254.28" y="391.22" width="36.01" height="30.77" fill="#F6E6E2" data-key="September|2004" data-tip="September, 2004: 6 999" class="mark"><title>September, 2004: 6 999</title></rect>
+<rect x="291.29" y="391.22" width="36.01" height="30.77" fill="#F6E6E2" data-key="September|2005" data-tip="September, 2005: 6 892" class="mark"><title>September, 2005: 6 892</title></rect>
+<rect x="328.3" y="391.22" width="36.01" height="30.77" fill="#E8C2BF" data-key="September|2006" data-tip="September, 2006: 7 186" class="mark"><title>September, 2006: 7 186</title></rect>
+<rect x="365.31" y="391.22" width="36.01" height="30.77" fill="#E8C2BF" data-key="September|2007" data-tip="September, 2007: 7 178" class="mark"><title>September, 2007: 7 178</title></rect>
+<rect x="402.32" y="391.22" width="36.01" height="30.77" fill="#E8C2BF" data-key="September|2008" data-tip="September, 2008: 7 122" class="mark"><title>September, 2008: 7 122</title></rect>
+<rect x="439.33" y="391.22" width="36.01" height="30.77" fill="#F6E6E2" data-key="September|2009" data-tip="September, 2009: 6 707" class="mark"><title>September, 2009: 6 707</title></rect>
+<rect x="476.34" y="391.22" width="36.01" height="30.77" fill="#E8C2BF" data-key="September|2010" data-tip="September, 2010: 7 082" class="mark"><title>September, 2010: 7 082</title></rect>
+<rect x="513.35" y="391.22" width="36.01" height="30.77" fill="#E8C2BF" data-key="September|2011" data-tip="September, 2011: 7 101" class="mark"><title>September, 2011: 7 101</title></rect>
+<rect x="550.36" y="391.22" width="36.01" height="30.77" fill="#F6E6E2" data-key="September|2012" data-tip="September, 2012: 6 937" class="mark"><title>September, 2012: 6 937</title></rect>
+<rect x="587.37" y="391.22" width="36.01" height="30.77" fill="#F6E6E2" data-key="September|2013" data-tip="September, 2013: 6 842" class="mark"><title>September, 2013: 6 842</title></rect>
+<rect x="624.38" y="391.22" width="36.01" height="30.77" fill="#F6E6E2" data-key="September|2014" data-tip="September, 2014: 6 990" class="mark"><title>September, 2014: 6 990</title></rect>
+<rect x="661.39" y="391.22" width="36.01" height="30.77" fill="#E8C2BF" data-key="September|2015" data-tip="September, 2015: 7 006" class="mark"><title>September, 2015: 7 006</title></rect>
+<rect x="698.4" y="391.22" width="36.01" height="30.77" fill="#F6E6E2" data-key="September|2016" data-tip="September, 2016: 6 871" class="mark"><title>September, 2016: 6 871</title></rect>
+<rect x="735.41" y="391.22" width="36.01" height="30.77" fill="#F6E6E2" data-key="September|2017" data-tip="September, 2017: 6 913" class="mark"><title>September, 2017: 6 913</title></rect>
+<rect x="772.42" y="391.22" width="36.01" height="30.77" fill="#F6E6E2" data-key="September|2018" data-tip="September, 2018: 6 952" class="mark"><title>September, 2018: 6 952</title></rect>
+<rect x="809.43" y="391.22" width="36.01" height="30.77" fill="#F6E6E2" data-key="September|2019" data-tip="September, 2019: 6 855" class="mark"><title>September, 2019: 6 855</title></rect>
+<rect x="846.44" y="391.22" width="36.01" height="30.77" fill="#F6E6E2" data-key="September|2020" data-tip="September, 2020: 6 772" class="mark"><title>September, 2020: 6 772</title></rect>
+<rect x="883.45" y="391.22" width="36.01" height="30.77" fill="#E8C2BF" data-key="September|2021" data-tip="September, 2021: 7 161" class="mark"><title>September, 2021: 7 161</title></rect>
+<rect x="920.46" y="391.22" width="36.01" height="30.77" fill="#E8C2BF" data-key="September|2022" data-tip="September, 2022: 7 387" class="mark"><title>September, 2022: 7 387</title></rect>
+<rect x="957.47" y="391.22" width="36.01" height="30.77" fill="#E8C2BF" data-key="September|2023" data-tip="September, 2023: 7 053" class="mark"><title>September, 2023: 7 053</title></rect>
+<rect x="994.48" y="391.22" width="36.01" height="30.77" fill="#E8C2BF" data-key="September|2024" data-tip="September, 2024: 7 167" class="mark"><title>September, 2024: 7 167</title></rect>
+<rect x="1031.49" y="391.22" width="36.01" height="30.77" fill="#E8C2BF" data-key="September|2025" data-tip="September, 2025: 7 093" class="mark"><title>September, 2025: 7 093</title></rect>
+<text x="95.74" y="442.38" font-size="12" fill="#161616" text-anchor="end">Oktober</text>
+<rect x="106.24" y="422.99" width="36.01" height="30.77" fill="#E8C2BF" data-key="Oktober|2000" data-tip="Oktober, 2000: 7 437" class="mark"><title>Oktober, 2000: 7 437</title></rect>
+<rect x="143.25" y="422.99" width="36.01" height="30.77" fill="#DA9E9D" data-key="Oktober|2001" data-tip="Oktober, 2001: 7 583" class="mark"><title>Oktober, 2001: 7 583</title></rect>
+<rect x="180.26" y="422.99" width="36.01" height="30.77" fill="#CB7A7A" data-key="Oktober|2002" data-tip="Oktober, 2002: 8 070" class="mark"><title>Oktober, 2002: 8 070</title></rect>
+<rect x="217.27" y="422.99" width="36.01" height="30.77" fill="#DA9E9D" data-key="Oktober|2003" data-tip="Oktober, 2003: 7 641" class="mark"><title>Oktober, 2003: 7 641</title></rect>
+<rect x="254.28" y="422.99" width="36.01" height="30.77" fill="#E8C2BF" data-key="Oktober|2004" data-tip="Oktober, 2004: 7 494" class="mark"><title>Oktober, 2004: 7 494</title></rect>
+<rect x="291.29" y="422.99" width="36.01" height="30.77" fill="#E8C2BF" data-key="Oktober|2005" data-tip="Oktober, 2005: 7 147" class="mark"><title>Oktober, 2005: 7 147</title></rect>
+<rect x="328.3" y="422.99" width="36.01" height="30.77" fill="#DA9E9D" data-key="Oktober|2006" data-tip="Oktober, 2006: 7 540" class="mark"><title>Oktober, 2006: 7 540</title></rect>
+<rect x="365.31" y="422.99" width="36.01" height="30.77" fill="#DA9E9D" data-key="Oktober|2007" data-tip="Oktober, 2007: 7 503" class="mark"><title>Oktober, 2007: 7 503</title></rect>
+<rect x="402.32" y="422.99" width="36.01" height="30.77" fill="#E8C2BF" data-key="Oktober|2008" data-tip="Oktober, 2008: 7 379" class="mark"><title>Oktober, 2008: 7 379</title></rect>
+<rect x="439.33" y="422.99" width="36.01" height="30.77" fill="#E8C2BF" data-key="Oktober|2009" data-tip="Oktober, 2009: 7 435" class="mark"><title>Oktober, 2009: 7 435</title></rect>
+<rect x="476.34" y="422.99" width="36.01" height="30.77" fill="#E8C2BF" data-key="Oktober|2010" data-tip="Oktober, 2010: 7 454" class="mark"><title>Oktober, 2010: 7 454</title></rect>
+<rect x="513.35" y="422.99" width="36.01" height="30.77" fill="#DA9E9D" data-key="Oktober|2011" data-tip="Oktober, 2011: 7 612" class="mark"><title>Oktober, 2011: 7 612</title></rect>
+<rect x="550.36" y="422.99" width="36.01" height="30.77" fill="#E8C2BF" data-key="Oktober|2012" data-tip="Oktober, 2012: 7 484" class="mark"><title>Oktober, 2012: 7 484</title></rect>
+<rect x="587.37" y="422.99" width="36.01" height="30.77" fill="#E8C2BF" data-key="Oktober|2013" data-tip="Oktober, 2013: 7 278" class="mark"><title>Oktober, 2013: 7 278</title></rect>
+<rect x="624.38" y="422.99" width="36.01" height="30.77" fill="#E8C2BF" data-key="Oktober|2014" data-tip="Oktober, 2014: 7 453" class="mark"><title>Oktober, 2014: 7 453</title></rect>
+<rect x="661.39" y="422.99" width="36.01" height="30.77" fill="#E8C2BF" data-key="Oktober|2015" data-tip="Oktober, 2015: 7 239" class="mark"><title>Oktober, 2015: 7 239</title></rect>
+<rect x="698.4" y="422.99" width="36.01" height="30.77" fill="#E8C2BF" data-key="Oktober|2016" data-tip="Oktober, 2016: 7 484" class="mark"><title>Oktober, 2016: 7 484</title></rect>
+<rect x="735.41" y="422.99" width="36.01" height="30.77" fill="#DA9E9D" data-key="Oktober|2017" data-tip="Oktober, 2017: 7 587" class="mark"><title>Oktober, 2017: 7 587</title></rect>
+<rect x="772.42" y="422.99" width="36.01" height="30.77" fill="#E8C2BF" data-key="Oktober|2018" data-tip="Oktober, 2018: 7 440" class="mark"><title>Oktober, 2018: 7 440</title></rect>
+<rect x="809.43" y="422.99" width="36.01" height="30.77" fill="#DA9E9D" data-key="Oktober|2019" data-tip="Oktober, 2019: 7 536" class="mark"><title>Oktober, 2019: 7 536</title></rect>
+<rect x="846.44" y="422.99" width="36.01" height="30.77" fill="#E8C2BF" data-key="Oktober|2020" data-tip="Oktober, 2020: 7 281" class="mark"><title>Oktober, 2020: 7 281</title></rect>
+<rect x="883.45" y="422.99" width="36.01" height="30.77" fill="#DA9E9D" data-key="Oktober|2021" data-tip="Oktober, 2021: 7 541" class="mark"><title>Oktober, 2021: 7 541</title></rect>
+<rect x="920.46" y="422.99" width="36.01" height="30.77" fill="#DA9E9D" data-key="Oktober|2022" data-tip="Oktober, 2022: 7 593" class="mark"><title>Oktober, 2022: 7 593</title></rect>
+<rect x="957.47" y="422.99" width="36.01" height="30.77" fill="#CB7A7A" data-key="Oktober|2023" data-tip="Oktober, 2023: 8 016" class="mark"><title>Oktober, 2023: 8 016</title></rect>
+<rect x="994.48" y="422.99" width="36.01" height="30.77" fill="#DA9E9D" data-key="Oktober|2024" data-tip="Oktober, 2024: 7 836" class="mark"><title>Oktober, 2024: 7 836</title></rect>
+<rect x="1031.49" y="422.99" width="36.01" height="30.77" fill="#DA9E9D" data-key="Oktober|2025" data-tip="Oktober, 2025: 7 630" class="mark"><title>Oktober, 2025: 7 630</title></rect>
+<text x="95.74" y="474.15" font-size="12" fill="#161616" text-anchor="end">November</text>
+<rect x="106.24" y="454.76" width="36.01" height="30.77" fill="#E8C2BF" data-key="November|2000" data-tip="November, 2000: 7 449" class="mark"><title>November, 2000: 7 449</title></rect>
+<rect x="143.25" y="454.76" width="36.01" height="30.77" fill="#DA9E9D" data-key="November|2001" data-tip="November, 2001: 7 705" class="mark"><title>November, 2001: 7 705</title></rect>
+<rect x="180.26" y="454.76" width="36.01" height="30.77" fill="#DA9E9D" data-key="November|2002" data-tip="November, 2002: 7 720" class="mark"><title>November, 2002: 7 720</title></rect>
+<rect x="217.27" y="454.76" width="36.01" height="30.77" fill="#E8C2BF" data-key="November|2003" data-tip="November, 2003: 7 387" class="mark"><title>November, 2003: 7 387</title></rect>
+<rect x="254.28" y="454.76" width="36.01" height="30.77" fill="#E8C2BF" data-key="November|2004" data-tip="November, 2004: 7 435" class="mark"><title>November, 2004: 7 435</title></rect>
+<rect x="291.29" y="454.76" width="36.01" height="30.77" fill="#E8C2BF" data-key="November|2005" data-tip="November, 2005: 7 143" class="mark"><title>November, 2005: 7 143</title></rect>
+<rect x="328.3" y="454.76" width="36.01" height="30.77" fill="#DA9E9D" data-key="November|2006" data-tip="November, 2006: 7 622" class="mark"><title>November, 2006: 7 622</title></rect>
+<rect x="365.31" y="454.76" width="36.01" height="30.77" fill="#E8C2BF" data-key="November|2007" data-tip="November, 2007: 7 476" class="mark"><title>November, 2007: 7 476</title></rect>
+<rect x="402.32" y="454.76" width="36.01" height="30.77" fill="#E8C2BF" data-key="November|2008" data-tip="November, 2008: 7 443" class="mark"><title>November, 2008: 7 443</title></rect>
+<rect x="439.33" y="454.76" width="36.01" height="30.77" fill="#E8C2BF" data-key="November|2009" data-tip="November, 2009: 7 386" class="mark"><title>November, 2009: 7 386</title></rect>
+<rect x="476.34" y="454.76" width="36.01" height="30.77" fill="#E8C2BF" data-key="November|2010" data-tip="November, 2010: 7 450" class="mark"><title>November, 2010: 7 450</title></rect>
+<rect x="513.35" y="454.76" width="36.01" height="30.77" fill="#E8C2BF" data-key="November|2011" data-tip="November, 2011: 7 191" class="mark"><title>November, 2011: 7 191</title></rect>
+<rect x="550.36" y="454.76" width="36.01" height="30.77" fill="#E8C2BF" data-key="November|2012" data-tip="November, 2012: 7 296" class="mark"><title>November, 2012: 7 296</title></rect>
+<rect x="587.37" y="454.76" width="36.01" height="30.77" fill="#E8C2BF" data-key="November|2013" data-tip="November, 2013: 7 238" class="mark"><title>November, 2013: 7 238</title></rect>
+<rect x="624.38" y="454.76" width="36.01" height="30.77" fill="#E8C2BF" data-key="November|2014" data-tip="November, 2014: 7 252" class="mark"><title>November, 2014: 7 252</title></rect>
+<rect x="661.39" y="454.76" width="36.01" height="30.77" fill="#E8C2BF" data-key="November|2015" data-tip="November, 2015: 7 343" class="mark"><title>November, 2015: 7 343</title></rect>
+<rect x="698.4" y="454.76" width="36.01" height="30.77" fill="#DA9E9D" data-key="November|2016" data-tip="November, 2016: 7 550" class="mark"><title>November, 2016: 7 550</title></rect>
+<rect x="735.41" y="454.76" width="36.01" height="30.77" fill="#E8C2BF" data-key="November|2017" data-tip="November, 2017: 7 482" class="mark"><title>November, 2017: 7 482</title></rect>
+<rect x="772.42" y="454.76" width="36.01" height="30.77" fill="#E8C2BF" data-key="November|2018" data-tip="November, 2018: 7 102" class="mark"><title>November, 2018: 7 102</title></rect>
+<rect x="809.43" y="454.76" width="36.01" height="30.77" fill="#E8C2BF" data-key="November|2019" data-tip="November, 2019: 7 438" class="mark"><title>November, 2019: 7 438</title></rect>
+<rect x="846.44" y="454.76" width="36.01" height="30.77" fill="#CB7A7A" data-key="November|2020" data-tip="November, 2020: 8 220" class="mark"><title>November, 2020: 8 220</title></rect>
+<rect x="883.45" y="454.76" width="36.01" height="30.77" fill="#DA9E9D" data-key="November|2021" data-tip="November, 2021: 7 632" class="mark"><title>November, 2021: 7 632</title></rect>
+<rect x="920.46" y="454.76" width="36.01" height="30.77" fill="#DA9E9D" data-key="November|2022" data-tip="November, 2022: 7 618" class="mark"><title>November, 2022: 7 618</title></rect>
+<rect x="957.47" y="454.76" width="36.01" height="30.77" fill="#BD5657" data-key="November|2023" data-tip="November, 2023: 8 658" class="mark"><title>November, 2023: 8 658</title></rect>
+<rect x="994.48" y="454.76" width="36.01" height="30.77" fill="#DA9E9D" data-key="November|2024" data-tip="November, 2024: 7 715" class="mark"><title>November, 2024: 7 715</title></rect>
+<rect x="1031.49" y="454.76" width="36.01" height="30.77" fill="#DA9E9D" data-key="November|2025" data-tip="November, 2025: 7 695" class="mark"><title>November, 2025: 7 695</title></rect>
+<text x="95.74" y="505.92" font-size="12" fill="#161616" text-anchor="end">December</text>
+<rect x="106.24" y="486.53" width="36.01" height="30.77" fill="#CB7A7A" data-key="December|2000" data-tip="December, 2000: 8 159" class="mark"><title>December, 2000: 8 159</title></rect>
+<rect x="143.25" y="486.53" width="36.01" height="30.77" fill="#CB7A7A" data-key="December|2001" data-tip="December, 2001: 8 401" class="mark"><title>December, 2001: 8 401</title></rect>
+<rect x="180.26" y="486.53" width="36.01" height="30.77" fill="#BD5657" data-key="December|2002" data-tip="December, 2002: 8 797" class="mark"><title>December, 2002: 8 797</title></rect>
+<rect x="217.27" y="486.53" width="36.01" height="30.77" fill="#CB7A7A" data-key="December|2003" data-tip="December, 2003: 8 495" class="mark"><title>December, 2003: 8 495</title></rect>
+<rect x="254.28" y="486.53" width="36.01" height="30.77" fill="#CB7A7A" data-key="December|2004" data-tip="December, 2004: 8 298" class="mark"><title>December, 2004: 8 298</title></rect>
+<rect x="291.29" y="486.53" width="36.01" height="30.77" fill="#CB7A7A" data-key="December|2005" data-tip="December, 2005: 8 066" class="mark"><title>December, 2005: 8 066</title></rect>
+<rect x="328.3" y="486.53" width="36.01" height="30.77" fill="#CB7A7A" data-key="December|2006" data-tip="December, 2006: 8 086" class="mark"><title>December, 2006: 8 086</title></rect>
+<rect x="365.31" y="486.53" width="36.01" height="30.77" fill="#CB7A7A" data-key="December|2007" data-tip="December, 2007: 8 276" class="mark"><title>December, 2007: 8 276</title></rect>
+<rect x="402.32" y="486.53" width="36.01" height="30.77" fill="#CB7A7A" data-key="December|2008" data-tip="December, 2008: 8 423" class="mark"><title>December, 2008: 8 423</title></rect>
+<rect x="439.33" y="486.53" width="36.01" height="30.77" fill="#DA9E9D" data-key="December|2009" data-tip="December, 2009: 7 875" class="mark"><title>December, 2009: 7 875</title></rect>
+<rect x="476.34" y="486.53" width="36.01" height="30.77" fill="#BD5657" data-key="December|2010" data-tip="December, 2010: 8 602" class="mark"><title>December, 2010: 8 602</title></rect>
+<rect x="513.35" y="486.53" width="36.01" height="30.77" fill="#CB7A7A" data-key="December|2011" data-tip="December, 2011: 8 200" class="mark"><title>December, 2011: 8 200</title></rect>
+<rect x="550.36" y="486.53" width="36.01" height="30.77" fill="#CB7A7A" data-key="December|2012" data-tip="December, 2012: 8 439" class="mark"><title>December, 2012: 8 439</title></rect>
+<rect x="587.37" y="486.53" width="36.01" height="30.77" fill="#DA9E9D" data-key="December|2013" data-tip="December, 2013: 7 933" class="mark"><title>December, 2013: 7 933</title></rect>
+<rect x="624.38" y="486.53" width="36.01" height="30.77" fill="#CB7A7A" data-key="December|2014" data-tip="December, 2014: 8 068" class="mark"><title>December, 2014: 8 068</title></rect>
+<rect x="661.39" y="486.53" width="36.01" height="30.77" fill="#DA9E9D" data-key="December|2015" data-tip="December, 2015: 7 943" class="mark"><title>December, 2015: 7 943</title></rect>
+<rect x="698.4" y="486.53" width="36.01" height="30.77" fill="#CB7A7A" data-key="December|2016" data-tip="December, 2016: 8 458" class="mark"><title>December, 2016: 8 458</title></rect>
+<rect x="735.41" y="486.53" width="36.01" height="30.77" fill="#CB7A7A" data-key="December|2017" data-tip="December, 2017: 8 259" class="mark"><title>December, 2017: 8 259</title></rect>
+<rect x="772.42" y="486.53" width="36.01" height="30.77" fill="#CB7A7A" data-key="December|2018" data-tip="December, 2018: 8 014" class="mark"><title>December, 2018: 8 014</title></rect>
+<rect x="809.43" y="486.53" width="36.01" height="30.77" fill="#DA9E9D" data-key="December|2019" data-tip="December, 2019: 7 896" class="mark"><title>December, 2019: 7 896</title></rect>
+<rect x="846.44" y="486.53" width="36.01" height="30.77" fill="#841215" data-key="December|2020" data-tip="December, 2020: 10 187" class="mark"><title>December, 2020: 10 187</title></rect>
+<rect x="883.45" y="486.53" width="36.01" height="30.77" fill="#BD5657" data-key="December|2021" data-tip="December, 2021: 8 542" class="mark"><title>December, 2021: 8 542</title></rect>
+<rect x="920.46" y="486.53" width="36.01" height="30.77" fill="#9E1519" data-key="December|2022" data-tip="December, 2022: 9 795" class="mark"><title>December, 2022: 9 795</title></rect>
+<rect x="957.47" y="486.53" width="36.01" height="30.77" fill="#9E1519" data-key="December|2023" data-tip="December, 2023: 9 551" class="mark"><title>December, 2023: 9 551</title></rect>
+<rect x="994.48" y="486.53" width="36.01" height="30.77" fill="#CB7A7A" data-key="December|2024" data-tip="December, 2024: 8 252" class="mark"><title>December, 2024: 8 252</title></rect>
+<rect x="1031.49" y="486.53" width="36.01" height="30.77" fill="#CB7A7A" data-key="December|2025" data-tip="December, 2025: 8 274" class="mark"><title>December, 2025: 8 274</title></rect>
+<rect x="844.94" y="230.88" width="39.01" height="33.77" fill="none" stroke="#161616" stroke-width="2.2"/>
+<text x="837.94" y="251.77" font-size="12" fill="#161616" text-anchor="end" font-weight="700" class="halo">April 2020: covid-19</text>
+<rect x="844.94" y="485.03" width="39.01" height="33.77" fill="none" stroke="#161616" stroke-width="2.2"/>
+<text x="837.94" y="505.92" font-size="12" fill="#161616" text-anchor="end" font-weight="700" class="halo">December 2020</text>
+<text x="105.74" y="539.8" font-size="11.5" fill="#5E5A54" text-anchor="start" font-weight="700">Antal döda</text>
+<rect x="105.74" y="547.8" width="44" height="11" fill="#F6E6E2"/>
+<rect x="151.74" y="547.8" width="44" height="11" fill="#E8C2BF"/>
+<rect x="197.74" y="547.8" width="44" height="11" fill="#DA9E9D"/>
+<rect x="243.74" y="547.8" width="44" height="11" fill="#CB7A7A"/>
+<rect x="289.74" y="547.8" width="44" height="11" fill="#BD5657"/>
+<rect x="335.74" y="547.8" width="44" height="11" fill="#AF3134"/>
+<rect x="381.74" y="547.8" width="44" height="11" fill="#9E1519"/>
+<rect x="427.74" y="547.8" width="44" height="11" fill="#841215"/>
+<rect x="473.74" y="547.8" width="44" height="11" fill="#6B0E11"/>
+<text x="104.74" y="572.8" font-size="11" fill="#5E5A54" text-anchor="middle">6 500</text>
+<text x="150.74" y="572.8" font-size="11" fill="#5E5A54" text-anchor="middle">7 000</text>
+<text x="196.74" y="572.8" font-size="11" fill="#5E5A54" text-anchor="middle">7 500</text>
+<text x="242.74" y="572.8" font-size="11" fill="#5E5A54" text-anchor="middle">8 000</text>
+<text x="288.74" y="572.8" font-size="11" fill="#5E5A54" text-anchor="middle">8 500</text>
+<text x="334.74" y="572.8" font-size="11" fill="#5E5A54" text-anchor="middle">9 000</text>
+<text x="380.74" y="572.8" font-size="11" fill="#5E5A54" text-anchor="middle">9 500</text>
+<text x="426.74" y="572.8" font-size="11" fill="#5E5A54" text-anchor="middle">10 000</text>
+<text x="472.74" y="572.8" font-size="11" fill="#5E5A54" text-anchor="middle">10 500</text>
+<text x="518.74" y="572.8" font-size="11" fill="#5E5A54" text-anchor="middle">11 000</text>
+</svg>
