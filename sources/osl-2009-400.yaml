@@ -10,6 +10,8 @@ license_or_reuse: Författningstext – fri att återge (1 kap. 9 § upphovsrät
 last_checked: '2026-12-08'
 next_check: '2027-06-08'
 supports_skills:
+- svenska-datakallor
+- rojanderiskbedomning
 - forskningsoversikt
 - tematisk-analys
 - datakvalitetsgranskning
@@ -29,6 +31,9 @@ supports_skills:
 - informationsklassning
 - upphandlingsforberedelse
 - konsekvensbedomning-dataskydd
+- remissammanstallning
+- tjansteskrivelse
+- barnkonsekvensanalys
 supports_claims:
 - Sekretess hindrar inte att uppgifter lämnas till en leverantör som endast tekniskt bearbetar eller lagrar dem för myndighetens räkning, under förutsättningar i 10 kap. 2 a § OSL – relevant vid bedömning
   av externa AI-tjänster

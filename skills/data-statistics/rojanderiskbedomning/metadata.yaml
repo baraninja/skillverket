@@ -1,0 +1,49 @@
+id: rojanderiskbedomning
+version: 0.1.0
+name:
+  sv: Röjandekontroll av statistik
+  en: Statistical disclosure control
+summary:
+  sv: Upptäcka och minska risken att tabeller, diagram, kartor och mikrodata röjer uppgifter om enskilda, och dokumentera kontrollen som underlag för sekretess- och dataskyddsbeslut.
+  en: Detect and reduce the risk that tables, charts, maps and microdata disclose information about individuals, and document the check as a basis for confidentiality and data protection decisions.
+category: data-statistics
+tags: [röjandekontroll, små tal, statistiksekretess, sekretessmarkering, anonymisering, pseudonymisering, undertryckning, OSL, GDPR]
+audiences: [statistiker, analytiker, utredare, jurister, verksamhetsutvecklare]
+sectors: [kommun, region, stat]
+domains: [socialtjänst, hälso- och sjukvård, skola, personal]
+example_prompts:
+  - Kan vi publicera tabellen över LSS-insatser per kön i vår lilla kommun?
+  - Vilka celler måste döljas och hur undviker vi att de kan räknas fram?
+  - Är våra pseudonymiserade data anonyma?
+inputs:
+  - Tabellstruktur och cellstorlekar (helst utan personuppgifter)
+  - Uppgifter om publicering, mottagare och andra publiceringar
+  - Organisationens regler för röjandekontroll om sådana finns
+outputs:
+  - Riskbedömning per tabell eller variabel
+  - Föreslagna skyddsåtgärder med informationsförlust
+  - Kontrollprotokoll
+  - Frågor till jurist och dataskyddsombud
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [code_execution]
+risk:
+  class: hog
+  notes: Berör sekretess och personuppgifter, ofta känsliga (hälsa, socialtjänst). Skillen ger metodstöd och gör ingen sekretessprövning eller dataskyddsbedömning; användaren uppmanas att inte dela mikrodata. Kräver dokumenterad mänsklig granskning före skarp användning.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [osl-2009-400, lag-2001-99-officiell-statistik, scb-rojandekontroll-handbok, hundepool-sdc-handbook-2, gdpr-2016-679, art29-wp216-anonymisering, edpb-riktlinjer-pseudonymisering-2025, eu-domstolen-c-413-23-p-srb, socialstyrelsen-statistikdatabas]
+upstream: []
+related: [offentlighet-sekretess, konsekvensbedomning-dataskydd, dataskyddsgranskning, informationsklassning, statistikvisualisering, kartvisualisering, svenska-datakallor, datakvalitetsgranskning, medarbetarundersokning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

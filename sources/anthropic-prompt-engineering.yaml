@@ -1,0 +1,18 @@
+id: anthropic-prompt-engineering
+title: Prompt engineering overview och Prompting best practices (Claude-dokumentationen)
+author_org: Anthropic
+url: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+type: metodhandbok
+normative_status: etablerad-praxis
+published: null
+version: Löpande uppdaterad webbdokumentation (kontrollerad 2026-12-08)
+license_or_reuse: Leverantörsdokumentation – upphovsrättsskyddad; hänvisa och beskriv med egna ord
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- promptdesign
+supports_claims:
+- Promptarbete förutsätter tydliga framgångskriterier och ett sätt att testa mot dem
+- Tekniker som tydlighet, exempel, strukturerande taggar, rollangivelse och uppdelning i steg beskrivs som vedertagna
+limitations: Leverantörsspecifik teknisk referens, inte oberoende forskning. Adressen flyttades från docs.anthropic.com till platform.claude.com; kan ändras igen.
+verification_status: verified

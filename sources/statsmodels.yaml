@@ -10,6 +10,7 @@ license_or_reuse: BSD 3-Clause.
 last_checked: '2026-12-08'
 next_check: '2027-06-08'
 supports_skills:
+- prognosmetodik
 - statistisk-analys
 supports_claims:
 - statsmodels tillhandahåller linjär och logistisk regression (OLS, GLM, Logit), robusta standardfel, diagnostik och korrektion för multipla test.

@@ -1,0 +1,48 @@
+id: prognosmetodik
+version: 0.1.0
+name:
+  sv: Prognosmetodik
+  en: Forecasting methods
+summary:
+  sv: Göra, granska och kommunicera prognoser och framskrivningar för planering i offentlig sektor med referensprognoser, utvärdering av träffsäkerhet, öppna antaganden och redovisad osäkerhet.
+  en: Produce, review and communicate forecasts and projections for public sector planning with benchmark forecasts, accuracy evaluation, transparent assumptions and stated uncertainty.
+category: data-statistics
+tags: [prognos, framskrivning, befolkningsprognos, tidsserier, exponentiell utjämning, ARIMA, scenario, prognosintervall, träffsäkerhet]
+audiences: [analytiker, statistiker, utredare, ekonomer, verksamhetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hur gör vi en prognos för antalet förskolebarn de kommande fem åren?
+  - Granska konsultens elevprognos – är den rimlig?
+  - Vilket mått ska vi använda för att utvärdera våra tidigare prognoser?
+inputs:
+  - Tidsserier och befolkningsprognoser
+  - Syfte, horisont och beslut
+  - Kända planer och antaganden (bostadsbyggande, beslut)
+outputs:
+  - Metodval med motivering och referensprognos
+  - Prognos med intervall eller scenarier (när beräkning gjorts)
+  - Dokumentation av antaganden och justeringar
+  - Granskningsfynd för befintliga prognoser
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [code_execution]
+risk:
+  class: medel
+  notes: Prognoser påverkar budget, investeringar och resursfördelning. Risk för falsk precision och oberäknade värden hanteras med krav på faktisk beräkning, intervall och mänsklig granskning före beslut.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [hyndman-fpp3, scb-befolkningsframskrivning-2026, statsmodels, uk-aqua-book-2025, uk-analysis-function-guidance, skr, kommunallagen-2017-725]
+upstream: []
+related: [statistisk-analys, demografisk-analys, scenarioanalys, omvarldsanalys, budgetanalys, kanslighetsanalys, datakvalitetsgranskning, statistikvisualisering, svenska-datakallor, resursplanering, trendanalys]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

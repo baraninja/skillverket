@@ -10,6 +10,9 @@ license_or_reuse: 'Fri användning utan avtal, även kommersiellt. Källangivels
 last_checked: '2026-12-08'
 next_check: '2027-06-08'
 supports_skills:
+- statistikvisualisering
+- svenska-datakallor
+- nyckeltalsanalys
 - kommunanalys
 supports_claims:
 - Kolada API version 3 släpptes 2025-04-04 med bas-URL https://api.kolada.se/v3; version 2 är avvecklad

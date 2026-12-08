@@ -10,6 +10,7 @@ license_or_reuse: 'Öppna data, CC0 enligt API:ts konfiguration; källangivelse 
 last_checked: '2026-12-08'
 next_check: '2027-03-08'
 supports_skills:
+- svenska-datakallor
 - kommunanalys
 supports_claims:
 - SCB släppte PxWebApi 2 i oktober 2025; version 1 fungerar till årsskiftet 2026/2027

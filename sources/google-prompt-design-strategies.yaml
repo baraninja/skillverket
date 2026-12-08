@@ -1,0 +1,17 @@
+id: google-prompt-design-strategies
+title: Prompt design strategies (Gemini-dokumentationen)
+author_org: Google
+url: https://aistudio.google.com/docs/prompting-strategies
+type: metodhandbok
+normative_status: etablerad-praxis
+published: null
+version: Löpande uppdaterad webbdokumentation (kontrollerad 2026-12-08)
+license_or_reuse: Leverantörsdokumentation – hänvisa och beskriv med egna ord
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- promptdesign
+supports_claims:
+- Tydliga instruktioner, exempel, kontext, uppdelning i komponenter och iteration är vedertagna tekniker för promptdesign
+limitations: Leverantörsspecifik teknisk referens. Adressen flyttades från ai.google.dev till aistudio.google.com.
+verification_status: verified

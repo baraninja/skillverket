@@ -1,0 +1,18 @@
+id: openai-prompt-engineering
+title: Prompt engineering (OpenAI API-dokumentation)
+author_org: OpenAI
+url: https://developers.openai.com/api/docs/guides/prompt-engineering
+type: metodhandbok
+normative_status: etablerad-praxis
+published: null
+version: Löpande uppdaterad webbdokumentation (kontrollerad 2026-12-08)
+license_or_reuse: Leverantörsdokumentation – upphovsrättsskyddad; hänvisa och beskriv med egna ord
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- promptdesign
+supports_claims:
+- Meddelanderoller, tydlig formatering med Markdown eller XML, exempel (few-shot) och relevant kontext är vedertagna tekniker
+- Prompter bör versionshanteras och testas när modellen byts
+limitations: Leverantörsspecifik teknisk referens. Adressen flyttades från platform.openai.com till developers.openai.com.
+verification_status: verified

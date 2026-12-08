@@ -1,0 +1,49 @@
+id: statistikvisualisering
+version: 0.1.0
+name:
+  sv: Statistikvisualisering och diagramval
+  en: Statistical visualisation and chart choice
+summary:
+  sv: Välja, utforma och granska diagram och tabeller för statistik så att budskapet är tydligt, siffrorna inte förvrängs och alla kan ta del av dem.
+  en: Choose, design and review charts and tables for statistics so the message is clear, figures are not distorted and everyone can access them.
+category: data-statistics
+tags: [diagram, datavisualisering, tabeller, tillgänglighet, alt-text, färgblindhet, sifferformatering, osäkerhet]
+audiences: [analytiker, statistiker, utredare, kommunikatorer, verksamhetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vilket diagram ska jag använda för att visa utvecklingen av sjukfrånvaron jämfört med riket?
+  - Granska diagrammen i vårt nämndunderlag – är något vilseledande?
+  - Skriv alt-text och en datatabell till det här diagrammet.
+inputs:
+  - Data eller tabell och budskap
+  - Mottagare och publiceringskanal
+  - Befintliga diagram att granska (bild eller beskrivning)
+outputs:
+  - Rekommenderad diagramtyp med motivering
+  - Diagramspecifikation med rubriker, axlar, färger, källa och fotnoter
+  - Alt-text och datatabell
+  - Granskningsfynd i prioritetsordning
+  - Valfri kod (matplotlib, plotly), märkt som körd eller inte körd
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [code_execution]
+risk:
+  class: lag
+  notes: Allmänt metodstöd. Risk för vilseledande framställning och röjande av små tal hanteras med granskningslista och hänvisning till rojanderiskbedomning.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [uk-analysis-function-guidance, uk-af-colours-in-charts, wcag-2-2, myndigheternas-skrivregler, dos-lagen-2018-1937, spraklagen-2009-600, kolada-api-v3]
+upstream: []
+related: [statistisk-analys, kartvisualisering, tillganglighetsgranskning, presentationsdesign, rojanderiskbedomning, malgruppsanpassning, visuell-kommunikation, nyckeltalsanalys, prognosmetodik]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

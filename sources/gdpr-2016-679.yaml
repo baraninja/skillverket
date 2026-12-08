@@ -10,6 +10,7 @@ license_or_reuse: EU-rättsakt – fri återanvändning med källangivelse (komm
 last_checked: '2026-12-08'
 next_check: '2027-06-08'
 supports_skills:
+- rojanderiskbedomning
 - forskningsoversikt
 - tematisk-analys
 - datakvalitetsgranskning
@@ -28,6 +29,8 @@ supports_skills:
 - konsekvensbedomning-dataskydd
 - kravspecifikation
 - offentlighet-sekretess
+- remissammanstallning
+- barnkonsekvensanalys
 supports_claims:
 - Personuppgifter ska behandlas lagligt, korrekt och öppet, för särskilda ändamål och inte i större omfattning än nödvändigt (artikel 5)
 - En konsekvensbedömning krävs när behandling sannolikt leder till hög risk för fysiska personers rättigheter (artikel 35)

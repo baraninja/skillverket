@@ -1,0 +1,19 @@
+id: microsoft-prompt-engineering-techniques
+title: Prompt engineering techniques (Microsoft Foundry, Microsoft Learn)
+author_org: Microsoft
+url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/prompt-engineering
+type: metodhandbok
+normative_status: etablerad-praxis
+published: '2026-05-13'
+version: Sidan daterad 2026-05-13
+license_or_reuse: Leverantörsdokumentation – hänvisa och beskriv med egna ord
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- promptdesign
+supports_claims:
+- Sidan beskriver instruktioner, primärt innehåll, exempel, tydlig syntax, uppdelning av uppgiften och förankring i källmaterial
+- Microsoft anger att en välfungerande prompt i ett scenario inte säkert generaliserar och att svaren ändå måste valideras
+- Att ge modellen en utväg (t.ex. svara "hittades inte") kan minska påhittade svar
+limitations: Leverantörsspecifik teknisk referens; Microsoft anger själv att teknikerna inte rekommenderas oförändrade för resonerande modeller.
+verification_status: verified

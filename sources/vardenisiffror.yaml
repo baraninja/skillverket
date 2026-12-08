@@ -10,6 +10,8 @@ license_or_reuse: 'Öppna data med källangivelse ''Källa: Vården i siffror (S
 last_checked: '2026-12-08'
 next_check: '2027-12-08'
 supports_skills:
+- svenska-datakallor
+- nyckeltalsanalys
 - kommunanalys
 supports_claims:
 - Vården i siffror redovisar jämförbara indikatorer för hälso- och sjukvård per region och enhet
