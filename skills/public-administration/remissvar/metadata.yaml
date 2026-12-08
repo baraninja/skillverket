@@ -1,0 +1,49 @@
+id: remissvar
+version: 0.1.0
+name:
+  sv: Remissvar
+  en: Consultation responses
+summary:
+  sv: Skriva tydliga remissvar med disposition efter remissunderlaget, ställningstaganden som organisationen själv fastställer, konkreta konsekvenser och en hållbar beslutsprocess.
+  en: Draft clear consultation responses structured after the proposal, with positions decided by the organisation itself, concrete consequences and a sound decision process.
+category: public-administration
+tags: [remiss, remissvar, remissyttrande, yttrande, betänkande, SOU, Ds, tillstyrker, avstyrker, Statsrådsberedningen]
+audiences: [utredare, handlaggare, jurister, chefer, politiker, administratorer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vi har fått ett betänkande på remiss – hjälp mig göra en disposition och ett utkast till yttrande.
+  - Hur skriver vi att myndigheten inte har några synpunkter?
+  - Granska vårt utkast till remissvar mot Statsrådsberedningens råd.
+inputs:
+  - Remissunderlaget (betänkande, promemoria) och missivet
+  - Svarande organisation och vilka delar som berör den
+  - Beslutade eller angivna ståndpunkter, policyer och tidigare yttranden
+  - Beslutsväg och svarsdatum
+outputs:
+  - Utkast till remissvar med platshållare för ej beslutade ställningstaganden
+  - Förslagstabell (internt arbetsdokument)
+  - Underlag för och emot per förslag
+  - Tidsplan och beslutsväg
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [web_search, document_reading]
+risk:
+  class: medel
+  notes: Utkastet kan uppfattas som organisationens officiella ståndpunkt. Hanteras genom platshållare för alla ställningstaganden som användaren inte har angett och krav på beslut av behörig instans.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [sb-pm-2021-1-svara-pa-remiss-rev-2026, regeringen-remisser, regeringsformen-1974-152, kommunallagen-2017-725, tf-1949-105, myndigheternas-skrivregler, klarsprak-isof, dos-lagen-2018-1937, finansieringsprincipen]
+upstream: []
+related: [remissammanstallning, tjansteskrivelse, lagstiftningsprocess, konsekvensanalys, beslutsunderlag, klarsprak, barnkonsekvensanalys]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version. Bygger på SB PM 2021:1 (rev. 2026).}

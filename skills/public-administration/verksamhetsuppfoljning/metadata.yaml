@@ -1,0 +1,47 @@
+id: verksamhetsuppfoljning
+version: 0.1.0
+name:
+  sv: Verksamhetsuppföljning
+  en: Performance monitoring
+summary:
+  sv: Följa upp mål och verksamhet med resultatkedja, få och relevanta mått, ärlig analys av utfall, kvalitativ och dialogbaserad uppföljning och rapportering i delårsrapport, årsredovisning och verksamhetsberättelse.
+  en: Monitor goals and operations using results chains, few relevant indicators, honest analysis of outcomes, qualitative and dialogue-based follow-up, and reporting in interim and annual reports.
+category: public-administration
+tags: [uppföljning, måluppfyllelse, indikatorer, målvärden, resultatkedja, delårsrapport, årsredovisning, verksamhetsberättelse, tillitsbaserad styrning, verksamhetsdialog]
+audiences: [analytiker, verksamhetsutvecklare, chefer, kvalitetsutvecklare, ekonomer, politiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör en uppföljningsplan för fullmäktiges beslut om ökad kontinuitet i hemtjänsten.
+  - Skriv analysen av måluppfyllelsen till delårsrapporten utifrån de här utfallen.
+  - Vi har för många indikatorer – hjälp oss att rensa.
+inputs:
+  - Mål, beslut eller satsning som ska följas upp
+  - Utfall, datakällor och tidigare rapporter
+  - Rapportformat och tidsplan
+outputs:
+  - Uppföljningsplan med resultatkedja och mått
+  - Analys av måluppfyllelse per mål
+  - Förslag på kvalitativ och dialogbaserad uppföljning
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [code_execution, mcp, web_search]
+risk:
+  class: medel
+  notes: Felaktiga analyser kan påverka resursfördelning och ansvarsutkrävande. Hanteras med krav på källor, redovisning av osäkerhet, förbud mot orsakspåståenden utan grund och fastställande av bedömningar av ansvarig chef.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [kommunallagen-2017-725, lag-2018-597-kommunal-bokforing-redovisning, forordning-2000-605-arsredovisning, myndighetsforordningen-2007-515, sou-2018-47-tillitsdelegationen, statskontoret, kolada-rka, skr-kommungruppsindelning-2023, hm-treasury-magenta-book-2020, jamstalldhetsintegrering]
+upstream: []
+related: [indikatorutveckling, effektutvardering, nyckeltalsanalys, kommunanalys, budgetanalys, verksamhetsplanering, strategisk-planering, socialtjanstuppfoljning, tematisk-analys, statistisk-analys, barnkonsekvensanalys]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}
