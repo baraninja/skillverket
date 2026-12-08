@@ -11,6 +11,7 @@ last_checked: '2026-12-08'
 next_check: '2027-12-08'
 supports_skills:
 - datakvalitetsgranskning
+- kompetensforsorjningsanalys
 supports_claims:
 - SSYK 2012 ersätter SSYK 96; yrkesstatistik redovisas enligt SSYK 2012 från registerår 2014, vilket ger brott i tidsserier över yrken.
 limitations: null

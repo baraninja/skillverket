@@ -1,0 +1,48 @@
+id: kompetensforsorjningsanalys
+version: 0.1.0
+name:
+  sv: Kompetensförsörjningsanalys
+  en: Strategic workforce planning
+summary:
+  sv: Analysera nuläge, framtida behov och gap i kompetensförsörjningen och ta fram strategier och scenarier – med aggregerade data och tydliga antaganden.
+  en: Analyse current workforce, future needs and gaps, and develop strategies and scenarios for workforce supply – using aggregated data and explicit assumptions.
+category: hr-workforce
+tags: [kompetensförsörjning, personalförsörjning, pensionsavgångar, rekryteringsbehov, bristyrken, gapanalys, personalprognos]
+audiences: [hr-specialister, chefer, analytiker, utredare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig ta fram en kompetensförsörjningsplan för äldreomsorgen 2027–2031.
+  - Hur många undersköterskor behöver vi rekrytera de närmaste fem åren?
+  - Vilka strategier passar när vi har många pensionsavgångar och hög deltid?
+inputs:
+  - Aggregerade personaluppgifter (antal, ålder i intervall, sysselsättningsgrad, avgångar)
+  - Befolkningsprognos och kända verksamhetsförändringar
+  - Tidshorisont och vilket beslut analysen ska stödja
+outputs:
+  - Nulägesbeskrivning och projektion av utbud
+  - Behovsbedömning och gapanalys med intervall
+  - Strategier och handlingsplan med uppföljningsmått
+  - Scenarier och känslighetsanalys
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [code_execution, web_search, kolada_mcp, scb_mcp, skr_personalstatistik_mcp]
+risk:
+  class: medel
+  notes: Underlag påverkar resurser och indirekt anställdas förhållanden. Arbetar endast med aggregerade uppgifter; inga bedömningar av enskilda medarbetare och ingen hantering av hälsouppgifter.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [skr-valfardens-kompetensforsorjning-2024, arbetsformedlingen-yrkesbarometer, scb-yrkesregistret, scb-ssyk-2012, kolada-rka, scb-befolkningsframskrivning-2026, forordning-2000-605-arsredovisning, mbl-1976-580, afs-2023-1-sam, afs-2023-2-osa, diskrimineringslagen-2008-567, gdpr-2016-679, eu-ai-act-2024-1689, scb-rojandekontroll-handbok]
+upstream: []
+related: [kompetenskartlaggning, personalomsattningsanalys, bemanningsanalys, demografisk-analys, prognosmetodik, scenarioanalys, arbetsgivarattraktivitet, utbildningsbehovsanalys, sjukfranvaroanalys, rekryteringsprofil, arbetsmiljoanalys, rojanderiskbedomning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

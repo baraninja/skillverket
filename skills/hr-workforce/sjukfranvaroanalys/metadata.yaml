@@ -1,0 +1,48 @@
+id: sjukfranvaroanalys
+version: 0.1.0
+name:
+  sv: Sjukfrånvaroanalys
+  en: Sickness absence analysis
+summary:
+  sv: Mäta, redovisa och analysera sjukfrånvaro på gruppnivå enligt lagkraven för årsredovisning, med jämförelser, orsaksanalys kopplad till arbetsmiljön och åtgärder – utan individdata.
+  en: Measure, report and analyse sickness absence at group level in line with statutory annual-report requirements, with benchmarks, work-environment root-cause analysis and actions – without individual data.
+category: hr-workforce
+tags: [sjukfrånvaro, korttidsfrånvaro, långtidssjukfrånvaro, årsredovisning, personalbokslut, OSA, arbetsmiljö, frisknärvaro]
+audiences: [hr-specialister, chefer, analytiker, ekonomer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vad måste vara med om sjukfrånvaro i kommunens årsredovisning?
+  - Sjukfrånvaron i hemtjänsten har ökat – hjälp mig analysera varför på gruppnivå.
+  - Gör en tabell över sjukfrånvaron per förvaltning utan att röja enskilda.
+inputs:
+  - Aggregerade sjukfrånvarouppgifter per grupp och period
+  - Uppgifter om arbetsmiljön på gruppnivå (medarbetarenkät, tillbud, bemanning)
+  - Syfte (årsredovisning, uppföljning, fördjupad analys)
+outputs:
+  - Tabeller med lagstadgade och kompletterande mått
+  - Trend- och jämförelseanalys med angivna begränsningar
+  - Orsaksanalys som hypoteser med belägg
+  - Åtgärdsförslag kopplade till systematiskt arbetsmiljöarbete
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, kolada_mcp, forsakringskassan_mcp, skr_personalstatistik_mcp]
+risk:
+  class: hog
+  notes: Sjukfrånvaro för identifierbara personer är uppgifter om hälsa (art. 9 GDPR) och kan omfattas av sekretess. Skillen arbetar bara med aggregerade uppgifter, tillämpar regeln om högst tio anställda per grupp och hanterar inte individärenden eller rehabilitering. Kräver dokumenterad mänsklig granskning före skarp användning.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [lag-2018-597-kommunal-bokforing-redovisning, forordning-2000-605-arsredovisning, afs-2023-1-sam, afs-2023-2-osa, arbetsmiljolagen-1977-1160, forsakringskassan-statistik-sjuk, kolada-rka, skr-valfardens-kompetensforsorjning-2024, suntarbetsliv, prevent, gdpr-2016-679, osl-2009-400, scb-rojandekontroll-handbok, eu-ai-act-2024-1689]
+upstream: []
+related: [arbetsmiljoanalys, medarbetarundersokning, kompetensforsorjningsanalys, bemanningsanalys, personalomsattningsanalys, rojanderiskbedomning, verksamhetsuppfoljning, statistikvisualisering]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

@@ -1,0 +1,48 @@
+id: kostnadsnyttoanalys
+version: 0.1.0
+name:
+  sv: Kostnadsnyttoanalys
+  en: Cost-benefit analysis
+summary:
+  sv: Planera och genomföra samhällsekonomiska kostnadsnyttoanalyser, kostnadseffektivitets- och multikriterieanalyser med nollalternativ, diskontering, känslighetsanalys och fördelningseffekter – utan falsk precision.
+  en: Plan and carry out social cost-benefit, cost-effectiveness and multi-criteria analyses with a counterfactual, discounting, sensitivity analysis and distributional effects – without false precision.
+category: finance-procurement
+tags: [kostnadsnyttoanalys, samhällsekonomisk analys, CBA, nettonuvärde, diskontering, ASEK, kostnadseffektivitet, multikriterieanalys]
+audiences: [ekonomer, utredare, analytiker, verksamhetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Är det samhällsekonomiskt lönsamt att bygga ut gång- och cykelvägarna till skolorna?
+  - Granska den här konsultkalkylen för ett nytt badhus.
+  - Ska vi använda kostnadsnyttoanalys eller multikriterieanalys för att jämföra alternativen?
+inputs:
+  - Problem, mål och beslut som analysen ska stödja
+  - Alternativ och uppgifter om kostnader och effekter
+  - Eventuell befintlig kalkyl
+outputs:
+  - Metodval och analysupplägg
+  - Effektmatris och kalkyl med källor
+  - Känslighetsanalys med brytpunkter
+  - Fördelningsanalys och samlad bedömning
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [code_execution, web_search, kolada_mcp]
+risk:
+  class: medel
+  notes: Underlag för beslut om resurser. Risk för inaktuella kalkylvärden och falsk precision hanteras genom källkrav, intervall och krav på beräkning med verktyg.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [trafikverket-asek, naturvardsverket-samhallsekonomisk-konsekvensanalys, hm-treasury-green-book-2026, hm-treasury-mcda-2024, dclg-mca-manual-2009, hm-treasury-magenta-book-2020, statskontoret-konsekvensutredning, forordning-2024-183-konsekvensutredningar, tillvaxtverket-utvardering, kommunallagen-2017-725]
+upstream: []
+related: [investeringsbedomning, livscykelkostnad, kanslighetsanalys, konsekvensanalys, beslutsunderlag, effektutvardering, kostnadsanalys, budgetanalys, barnkonsekvensanalys, jamstalldhetsanalys, prioriteringsmatris]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

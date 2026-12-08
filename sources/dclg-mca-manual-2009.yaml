@@ -11,6 +11,7 @@ last_checked: '2026-12-08'
 next_check: '2027-12-08'
 supports_skills:
 - prioriteringsmatris
+- kostnadsnyttoanalys
 supports_claims:
 - MCA-processen omfattar mål, alternativ, kriterier, poängsättning, viktning, sammanvägning, känslighetsanalys och återkoppling
 - Vikter i en linjär additiv modell ska spegla avvägningen mellan skalornas spännvidd (swing weighting), inte kriteriernas allmänna betydelse
