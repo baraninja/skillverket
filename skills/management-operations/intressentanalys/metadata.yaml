@@ -1,0 +1,48 @@
+id: intressentanalys
+version: 0.1.0
+name:
+  sv: Intressentanalys
+  en: Stakeholder analysis
+summary:
+  sv: Identifiera och analysera intressenter, mandat, målkonflikter och lämplig delaktighet i offentlig sektor – med särskild hänsyn till grupper som sällan hörs, likabehandling och demokratiskt ansvar.
+  en: Identify and analyse stakeholders, decision mandates, goal conflicts and appropriate participation in the public sector, with particular attention to seldom-heard groups, equal treatment and democratic accountability.
+category: management-operations
+tags: [intressentanalys, intressentkarta, intressentregister, makt/intresse-matris, salience, delaktighet, medborgardialog, samråd, IAP2, OECD, samverkan, civilsamhälle, IOP]
+audiences: [verksamhetsutvecklare, projektledare, utredare, chefer, kommunikatorer, handlaggare, politiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör en intressentanalys inför vår nya översiktsplan och föreslå hur vi ska planera dialogen.
+  - Vilka berörs av beslutet att lägga ner skolan, och hur når vi de som sällan hörs?
+  - Ta fram ett intressentregister och en engagemangsplan för vårt samverkansprojekt med regionen.
+  - Hur använder vi makt/intresse-matrisen utan att barnens perspektiv försvinner?
+inputs:
+  - Frågan, beslutet eller projektet och syftet med analysen
+  - Kända aktörer, tidigare yttranden, remisslistor eller dialogunderlag
+  - Uppgifter om beslutsordning och delegation
+outputs:
+  - Intressentregister med intressen, behov, inflytande, berördhet och källor
+  - Analys av mandat, grupper som sällan hörs, rättsliga krav på samråd och målkonflikter
+  - Delaktighets- och engagemangsplan med nivåer, metoder och återkoppling
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [web_search]
+risk:
+  class: lag
+  notes: Allmänt metodstöd. Skillen tar inte fram politiska påverkansstrategier, profilerar inte privatpersoner och avgör inte målkonflikter. Register blir normalt allmänna handlingar – personuppgifter minimeras.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [bryson-2004, reed-2009, mendelow-1981, mitchell-agle-wood-1997, iap2-spectrum, oecd-citizen-participation-guidelines-2022, oecd-open-government-recommendation, regeringsformen-1974-152, kommunallagen-2017-725, myndighetsforordningen-2007-515, forvaltningslagen-2017-900, minoritetslagen-2009-724, barnkonventionen-lag-2018-1197, barnombudsmannen-verktyg, lag-2017-612-utskrivning, ideburna-overenskommelse-iop, lag-2022-900-ideburna, tf-1949-105, osl-2009-400, gdpr-2016-679]
+upstream: []
+related: [kommunikationsplanering, samverkansplanering, barnkonsekvensanalys, jamstalldhetsanalys, konsekvensanalys, workshopdesign, forandringsledning, projektplanering, remissammanstallning, beslutsunderlag, lagstiftningsprocess, processkartlaggning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}
