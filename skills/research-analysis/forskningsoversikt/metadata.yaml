@@ -36,7 +36,7 @@ platforms:
   codex: paketerad
   gemini-cli: paketerad
   m365-copilot: paketerad
-sources: [prisma-2020, prisma-scr, cochrane-handbook, jbi-manual, sbu-metodbok, grade, swim, rob2, robins-i, amstar2]
+sources: [prisma-2020, prisma-scr, cochrane-handbook, jbi-manual-evidence-synthesis, sbu-metodbok, grade-handbook, swim, rob2, robins-i, amstar2]
 upstream: []
 related: [tematisk-analys, faktagranskning, kallkritik, effektutvardering, beslutsunderlag, evidensgradering]
 license: CC-BY-4.0
