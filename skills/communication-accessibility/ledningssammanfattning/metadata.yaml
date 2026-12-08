@@ -1,0 +1,44 @@
+id: ledningssammanfattning
+version: 0.1.0
+name:
+  sv: Ledningssammanfattning
+  en: Executive summary
+summary:
+  sv: Skriv sammanfattningar på en sida för ledning och förtroendevalda med slutsatsen först, beslut, fakta, alternativ, risker och bevarade förbehåll.
+  en: Write one-page executive summaries for management and elected officials with the conclusion first, decision, facts, options, risks and preserved caveats.
+category: communication-accessibility
+tags: [ledningssammanfattning, executive summary, sammanfattning, PM, BLUF, nämnd, ledningsgrupp, styrgrupp]
+audiences: [utredare, analytiker, chefer, projektledare, handlaggare, kommunikatorer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör en sammanfattning på en sida av utredningen till nämnden.
+  - Korta ner den här rapporten till det viktigaste för ledningsgruppen.
+  - Granska om min sammanfattning stämmer med rapporten.
+inputs:
+  - Originalunderlaget (rapport, utredning, analys)
+  - Mottagare och syfte
+outputs:
+  - Ledningssammanfattning på högst en sida
+  - Trohetsnot med kontrollerade siffror och förbehåll
+capability:
+  base: 2
+  enhanced: 2
+risk:
+  class: lag
+  notes: Risk för förvanskning vid förkortning hanteras med trohetschecklista, sifferkontroll och krav på godkännande av underlagets författare.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [myndigheternas-skrivregler, klarsprak-isof, spraklagen-2009-600, regeringsformen-1974-152]
+upstream: []
+related: [rapportskrivning, beslutsunderlag, tjansteskrivelse, motessammanfattning, malgruppsanpassning, klarsprak, lattlast, presentationsdesign, faktagranskning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

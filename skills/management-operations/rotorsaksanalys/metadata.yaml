@@ -1,0 +1,49 @@
+id: rotorsaksanalys
+version: 0.1.0
+name:
+  sv: Rotorsaksanalys
+  en: Root cause analysis
+summary:
+  sv: Analysera varför händelser och återkommande problem uppstår, med systemperspektiv, hypotesprövning och åtgärder rangordnade efter styrka.
+  en: Analyse why incidents and recurring problems occur, with a systems perspective, hypothesis testing and actions ranked by strength.
+category: management-operations
+tags: [rotorsaksanalys, händelseanalys, avvikelse, 5 varför, fiskbensdiagram, Ishikawa, lex Maria, lex Sarah, åtgärdshierarki]
+audiences: [kvalitetsutvecklare, verksamhetsutvecklare, chefer, utredare, handlaggare]
+sectors: [kommun, region, stat]
+domains: [vård och omsorg, socialtjänst, IT-drift, handläggning]
+example_prompts:
+  - Vi har haft flera avvikelser om läkemedel i hemtjänsten – varför händer det?
+  - Hjälp mig lägga upp en händelseanalys efter en allvarlig händelse.
+  - Är utbildning en tillräcklig åtgärd efter den här avvikelsen?
+inputs:
+  - Beskrivning av händelsen eller problemet (avidentifierad)
+  - Avvikelserapporter, loggar eller andra data
+  - Befintliga rutiner
+outputs:
+  - Problemformulering och förlopp
+  - Orsaksanalys med evidensstatus
+  - Åtgärdsplan med styrka, ansvar och mått
+  - Utkast till rapport
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [code_execution]
+risk:
+  class: medel
+  notes: Underlag kan påverka åtgärder och uppfattningar om enskilda medarbetare. Systemperspektiv, avidentifiering och avgränsning mot disciplinära och rättsliga bedömningar. Vård- och omsorgshändelser kan innehålla känsliga personuppgifter – skillen instruerar att de tas bort.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [npsf-rca2-2015, card-2017-five-whys, skr-utredning-allvarliga-vardskador, patientsakerhetslagen-2010-659, arbetsmiljolagen-1977-1160, afs-2023-1-sam, gdpr-2016-679, osl-2009-400, forordning-2007-603-isk]
+upstream: []
+related: [riskanalys, risk-och-sarbarhetsanalys, processkartlaggning, effektutvardering, verksamhetsuppfoljning, kvalitetsledning, intern-kontroll, arbetsmiljoanalys]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

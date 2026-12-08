@@ -1,0 +1,47 @@
+id: prioriteringsmatris
+version: 0.1.0
+name:
+  sv: Prioritering och prioriteringsmatriser
+  en: Prioritisation and prioritisation matrices
+summary:
+  sv: Transparent prioritering med matriser, MoSCoW, kriteriebaserad poängsättning och multikriterieanalys, med känslighetsanalys och utan falsk precision.
+  en: Transparent prioritisation with matrices, MoSCoW, criteria-based scoring and multi-criteria analysis, with sensitivity analysis and no false precision.
+category: management-operations
+tags: [prioritering, prioriteringsmatris, MCDA, multikriterieanalys, MoSCoW, viktning, känslighetsanalys, bedömningsmodell]
+audiences: [chefer, verksamhetsutvecklare, projektledare, utredare, analytiker, politiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig prioritera mellan våra utvecklingsförslag inför verksamhetsplanen.
+  - Granska vår poängmodell för prioritering av investeringar.
+  - Hur gör vi en multikriterieanalys?
+inputs:
+  - Alternativen som ska prioriteras och underlag om dem
+  - Mål, ramar och beslutsfattare
+  - Eventuella befintliga kriterier eller modeller
+outputs:
+  - Kriterier, skalor och förslag till vikter
+  - Bedömningsmatris med motiveringar
+  - Känslighetsanalys och grupperad rangordning
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [code_execution]
+risk:
+  class: medel
+  notes: Underlaget kan styra resursfördelning. Värderingsfrågor lämnas till beslutsfattare, falsk precision motverkas med känslighetsanalys och grupperad redovisning. Ingen prioritering av enskilda personer.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [dclg-mca-manual-2009, hm-treasury-mcda-2024, hm-treasury-green-book-2026, prop-1996-97-60-prioriteringar, regeringsformen-1974-152, kommunallagen-2017-725, tf-1949-105]
+upstream: []
+related: [portfoljstyrning, kostnadsnyttoanalys, riskanalys, beslutsunderlag, anbudsutvardering, kanslighetsanalys, nyttorealisering, projektplanering, workshopdesign, ledningssammanfattning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

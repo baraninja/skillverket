@@ -1,0 +1,46 @@
+id: rapportskrivning
+version: 0.1.0
+name:
+  sv: Rapportskrivning
+  en: Report writing
+summary:
+  sv: Strukturera, skriva och granska rapporter med tydlig åtskillnad mellan resultat, tolkning och rekommendation, enligt Myndigheternas skrivregler och klarspråk.
+  en: Structure, write and review reports that separate results, interpretation and recommendations, following Swedish government writing guidelines and plain language.
+category: communication-accessibility
+tags: [rapport, rapportskrivning, disposition, argumentation, slutsatser, klarspråk, Myndigheternas skrivregler, kortrapport, PM]
+audiences: [utredare, analytiker, handlaggare, projektledare, verksamhetsutvecklare, forskare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig med disposition för en uppföljningsrapport.
+  - Granska mitt rapportutkast – hänger slutsatserna ihop med resultaten?
+  - Gör om den här rapporten till en kortrapport.
+inputs:
+  - Uppdrag, syfte och läsare
+  - Resultat och underlag
+  - Utkast att granska, organisationens mall
+outputs:
+  - Disposition och skrivplan
+  - Utkast till kapitel med markerade luckor
+  - Granskningskommentarer i prioritetsordning
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: Allmänt skrivstöd. Risk för påhittade resultat och för starka slutsatser hanteras genom markerade luckor och spårbarhet från slutsats till resultat.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [myndigheternas-skrivregler, klarsprak-isof, spraklagen-2009-600, dos-lagen-2018-1937, wcag-2-2, en-301-549, tf-1949-105, osl-2009-400, regeringsformen-1974-152]
+upstream: []
+related: [ledningssammanfattning, utredningsmetodik, statistisk-analys, tematisk-analys, forskningsoversikt, beslutsunderlag, tjansteskrivelse, tillganglighetsgranskning, statistikvisualisering, klarsprak, malgruppsanpassning, lattlast, effektutvardering]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}
