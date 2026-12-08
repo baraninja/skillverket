@@ -40,7 +40,11 @@ SCRIPT_RISKS = [
     ("hemkatalog eller credentials", re.compile(r"(~/\.ssh|\.aws/credentials|\.netrc|id_rsa)"), "error"),
 ]
 
-TEXT_SUFFIXES = {".md", ".yaml", ".yml", ".json", ".txt", ".py", ".sh", ".js", ".ts", ".csv", ".html"}
+TEXT_SUFFIXES = {".md", ".yaml", ".yml", ".json", ".txt", ".py", ".sh", ".js", ".ts", ".csv", ".html", ".svg", ".css", ".geojson",
+                 ".drawio", ".mmd", ".xml", ".tsv"}
+
+SVG_ACTIVE = re.compile(r"<script|\son[a-z]+\s*=|javascript:", re.I)
+EXTERNAL_RESOURCE = re.compile(r"(?:src|href)\s*=\s*[\"']https?://|@import\s+url\(\s*[\"']?https?://|url\(\s*[\"']?https?://", re.I)
 
 
 @dataclass
@@ -70,6 +74,10 @@ def scan_text(rel: str, text: str, is_fixture: bool, is_script: bool) -> list[Fi
             if len(m.group(1).strip()) > 0:
                 out.append(Finding("warning", rel, "HTML-kommentar (dold text för läsare) – kontrollera innehållet"))
                 break
+    if rel.endswith(".svg") and SVG_ACTIVE.search(text):
+        out.append(Finding("error", rel, "SVG innehåller skript eller händelsehanterare"))
+    if rel.endswith((".html", ".svg", ".css")) and EXTERNAL_RESOURCE.search(text):
+        out.append(Finding("warning", rel, "hämtar extern resurs (CDN, typsnitt eller bild) – mallar ska vara fristående"))
     if is_script:
         for label, pat, sev in SCRIPT_RISKS:
             if pat.search(text):

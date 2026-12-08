@@ -144,7 +144,7 @@ items:
   priority: 2
 - id: kartvisualisering
   sv: Kartografisk visualisering
-  category: data-statistics
+  category: visual-communication
   wave: 5
   priority: 3
 - id: databearbetning
@@ -334,7 +334,7 @@ items:
   priority: 2
 - id: presentationsdesign
   sv: Presentationer
-  category: communication-accessibility
+  category: visual-communication
   wave: 4
   priority: 2
 - id: lattlast
@@ -354,7 +354,7 @@ items:
   priority: 3
 - id: visuell-kommunikation
   sv: Visuell kommunikation
-  category: communication-accessibility
+  category: visual-communication
   wave: 5
   priority: 3
 - id: kompetensforsorjningsanalys
@@ -727,3 +727,103 @@ items:
   category: maintainers
   wave: 3
   priority: 1
+- id: presentationsforbattring
+  sv: Förbättring av befintliga presentationer
+  category: visual-communication
+  wave: 4
+  priority: 1
+- id: webbpresentation
+  sv: Webbpresentationer och scrollytelling
+  category: visual-communication
+  wave: 4
+  priority: 2
+- id: infografik
+  sv: Infografik, visuella sammanfattningar och illustration
+  category: visual-communication
+  wave: 4
+  priority: 1
+- id: visuella-diagram
+  sv: Visuella processkartor, organisationsscheman och systemdiagram
+  category: visual-communication
+  wave: 4
+  priority: 1
+- id: avancerade-diagram
+  sv: Avancerad datavisualisering
+  category: visual-communication
+  wave: 4
+  priority: 1
+- id: dashboarddesign
+  sv: Dashboards för verksamhetsuppföljning
+  category: visual-communication
+  wave: 4
+  priority: 1
+- id: dokumentdesign
+  sv: Dokumentdesign och rapportlayout
+  category: visual-communication
+  wave: 4
+  priority: 1
+- id: excel-rapport
+  sv: Avancerade Excel-rapporter och Excel-dashboards
+  category: visual-communication
+  wave: 4
+  priority: 1
+- id: grafisk-profil
+  sv: Grafisk profil och designsystem
+  category: visual-communication
+  wave: 4
+  priority: 2
+- id: visuell-granskning
+  sv: Visuell kvalitetsgranskning
+  category: visual-communication
+  wave: 4
+  priority: 1
+- id: deso-regso-kartor
+  sv: Kartor på DeSO- och RegSO-nivå
+  category: visual-communication
+  wave: 5
+  priority: 2
+- id: tillganglighetskartor
+  sv: Tillgänglighets- och restidskartor
+  category: visual-communication
+  wave: 5
+  priority: 3
+- id: animerade-kartor
+  sv: Animerade kartor och tidsserier på karta
+  category: visual-communication
+  wave: 5
+  priority: 3
+- id: interaktiva-simuleringar
+  sv: Interaktiva simuleringar och utforskande modeller
+  category: visual-communication
+  wave: 5
+  priority: 3
+- id: visuellt-workshopmaterial
+  sv: Visuellt workshop- och mötesmaterial
+  category: visual-communication
+  wave: 5
+  priority: 2
+- id: interaktivt-utbildningsmaterial
+  sv: Interaktivt utbildningsmaterial
+  category: visual-communication
+  wave: 5
+  priority: 2
+- id: powerbi-rapportdesign
+  sv: Rapportdesign i Power BI
+  category: visual-communication
+  wave: 5
+  priority: 3
+- id: affisch-och-trycksaksdesign
+  sv: Affischer och trycksaker
+  category: visual-communication
+  wave: 5
+  priority: 3
+- id: ikon-och-illustrationsbibliotek
+  sv: Ikoner och illustrationer för offentlig sektor
+  category: visual-communication
+  wave: 5
+  priority: 3
+- id: visuell-kommunikationsstrategi
+  sv: Visuell identitet i kommunikationsplanering
+  category: visual-communication
+  wave: 5
+  priority: 3

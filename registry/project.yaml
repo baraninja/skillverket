@@ -6,3 +6,15 @@ github_repo: baraninja/ai-verkstaden   # ändras om repositoryt flyttas till en 
 default_branch: main
 website_url: null          # sätts när webbplatsen driftsätts (kräver godkännande)
 owner_name: AI-verkstaden (förvaltningsgrupp under bildande)
+# Microsoft 365 app-paket (deklarativ agent och plugin med skills). Manifestet kräver https-adresser till webbplats,
+# integritetspolicy och användarvillkor. En organisation som distribuerar paketen ska byta till egna adresser
+# (se docs/m365-organisationsdistribution.md). Id:n härleds deterministiskt (UUID5) från paketnamnet.
+m365_app:
+  manifest_version: "1.28"
+  declarative_agent_version: "v1.9"
+  developer_name: AI-verkstaden
+  website_url: https://github.com/baraninja/ai-verkstaden
+  privacy_url: https://github.com/baraninja/ai-verkstaden/blob/main/docs/integritet.md
+  terms_url: https://github.com/baraninja/ai-verkstaden/blob/main/docs/villkor.md
+  accent_color: "#1F4E79"
+  max_skills_per_agent: 8

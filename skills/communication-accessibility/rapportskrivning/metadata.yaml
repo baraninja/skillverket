@@ -1,5 +1,5 @@
 id: rapportskrivning
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Rapportskrivning
   en: Report writing
@@ -36,11 +36,12 @@ platforms:
   m365-copilot: paketerad
 sources: [myndigheternas-skrivregler, klarsprak-isof, spraklagen-2009-600, dos-lagen-2018-1937, wcag-2-2, en-301-549, tf-1949-105, osl-2009-400, regeringsformen-1974-152]
 upstream: []
-related: [ledningssammanfattning, utredningsmetodik, statistisk-analys, tematisk-analys, forskningsoversikt, beslutsunderlag, tjansteskrivelse, tillganglighetsgranskning, statistikvisualisering, klarsprak, malgruppsanpassning, lattlast, effektutvardering]
+related: [ledningssammanfattning, utredningsmetodik, statistisk-analys, tematisk-analys, forskningsoversikt, beslutsunderlag, tjansteskrivelse, tillganglighetsgranskning, statistikvisualisering, klarsprak, malgruppsanpassning, lattlast, effektutvardering, dokumentdesign, visuell-granskning]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-08, change: Hänvisningar till de visuella produktionsskillsen.}
   - {version: 0.1.0, date: 2026-12-08, change: Första version.}

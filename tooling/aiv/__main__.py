@@ -5,9 +5,11 @@ import sys
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
-    if argv and argv[0] == "eval":  # eval har egna flaggor
-        from .evaluate import main as emain
-        return emain(argv[1:])
+    passthrough = {"eval": "evaluate", "geodata": "geodata", "m365-check": "m365check", "demos": "demos"}
+    if argv and argv[0] in passthrough:  # kommandon med egna flaggor
+        import importlib
+        mod = importlib.import_module(f".{passthrough[argv[0]]}", __package__)
+        return mod.main(argv[1:])
     p = argparse.ArgumentParser(prog="aiv", description="AI-verkstadens bygg- och kvalitetsverktyg")
     sub = p.add_subparsers(dest="cmd", required=True)
     sub.add_parser("validate", help="Strukturell validering av skills, källor och register")
@@ -18,6 +20,9 @@ def main(argv=None):
     e = sub.add_parser("eval", help="Funktionella och jämförande tester")
     e.add_argument("args", nargs=argparse.REMAINDER)
     sub.add_parser("check-reproducible", help="Bygg två gånger och jämför kontrollsummor")
+    sub.add_parser("geodata", help="Generera svenska geodata i shared/assets/geodata från SCB:s filer")
+    sub.add_parser("m365-check", help="Validera M365-app-paket (mot Microsofts scheman om de anges)")
+    sub.add_parser("demos", help="Kör skillsens demonstrationer och rendera förhandsvisningar till galleriet")
     a = p.parse_args(argv)
 
     if a.cmd == "validate":

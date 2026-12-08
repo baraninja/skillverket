@@ -4,7 +4,7 @@ description: Stödjer uppföljning av mål och verksamhet i kommuner, regioner o
 license: CC-BY-4.0
 metadata:
   publisher: AI-verkstaden
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -77,6 +77,10 @@ För varje mål (fördjupning i `references/metodik.md` avsnitt 3):
 ### 7. Föreslå dialog och lärande
 
 Uppföljning blir användbar när resultaten diskuteras: verksamhetsdialoger mellan nämnd, förvaltning och enheter, lärande uppföljningsmöten med medarbetare, återkoppling till brukare. Tillitsbaserade arbetssätt betonar att uppföljning ska vara relevant för verksamheten och inte skapa onödig administration. Se `references/metodik.md` avsnitt 4.
+
+## Visuell produktion
+
+Uppföljningen kan presenteras som interaktiv dashboard med `dashboarddesign`, eller som Excel-rapport med native-diagram med `excel-rapport`.
 
 ## Leverans
 

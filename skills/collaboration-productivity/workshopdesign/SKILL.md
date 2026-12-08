@@ -4,7 +4,7 @@ description: Planerar och designar workshoppar för offentlig sektor – syfte, 
 license: CC-BY-4.0
 metadata:
   publisher: AI-verkstaden
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -106,6 +106,10 @@ Se `references/digitalt-och-hybrid.md`. Hybrid är svårast: planera för att di
 - Dokumentera resultat, inte bara aktiviteter: beslut eller rekommendationer, prioriteringar med underlag, frågor som inte löstes, ansvariga och tidpunkter.
 - Bestäm hur deltagarna får återkoppling på vad som hände med deras bidrag. Utebliven återkoppling är det vanligaste skälet till att deltagare tappar förtroende för workshoppar och dialoger.
 - Dokumentation hos en myndighet kan bli allmän handling. Tänk på det när du väljer vad som skrivs ned.
+
+## Visuell produktion
+
+Visuellt material till en workshop, som presentation, arbetsblad, processkarta eller sammanfattande infografik, kan produceras med `presentationsdesign`, `visuella-diagram` och `infografik`.
 
 ## Leverans
 

@@ -1,0 +1,24 @@
+id: scb-lan-och-kommuner
+title: Län och kommuner – koder, namn och indelningsändringar
+author_org: SCB – Statistiska centralbyrån
+url: https://www.scb.se/hitta-statistik/regional-statistik-och-kartor/regionala-indelningar/lan-och-kommuner/
+type: statistik
+normative_status: officiell-rekommendation
+published: '2026-01-01'
+version: 'Län och kommuner 2026 (kommunlankod-2026.xlsx); Kommuner med kopplingar till andra indelningar 2026-01-01 (knkopplingar_2026.xlsx); Ändringar i kommunindelningen efter 1974 (kommunandringar_20230829.pdf)'
+license_or_reuse: 'Öppna data från SCB, CC0; rekommenderad källangivelse "Källa: SCB" (villkor: https://www.scb.se/vara-tjanster/oppna-data/)'
+last_checked: '2026-12-08'
+next_check: '2027-01-15'
+supports_skills:
+- svenska-datakallor
+- statistikvisualisering
+- nyckeltalsanalys
+supports_claims:
+- SCB förtecknar regionala indelningar och fastställer koder för län och kommuner; Sverige har 21 län och 290 kommuner (2026)
+- Kommunkoden har fyra siffror där de två första är länskoden
+- Knivsta (0330) utbröts ur Uppsala kommun 2003-01-01
+- Heby kommun överfördes 2007-01-01 från Västmanlands län till Uppsala län och fick kod 0331 i stället för 1917
+- Länskoderna ändrades vid bildandet av Skåne län (1997) och Västra Götalands län (1998); SCB publicerar kodnycklar för båda
+- Lidingö utvidgades 2011-01-01 med Storholmen från Vaxholm (ingen kodändring)
+limitations: 'Kodlistan gäller indelningen 1 januari respektive år. SCB:s "Kommunändringar 1974-idag (xlsx)" är en äldre .xls (senast sparad 2014) – använd PDF:en från 2023-08-29 för senare ändringar. REGINA (SCB:s uttagssystem) har indelningar från 1952 men har inte kontrollerats här.'
+verification_status: verified

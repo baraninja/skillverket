@@ -1,5 +1,5 @@
 id: aiv-platform-exporter
-version: 0.1.0
+version: 0.2.0
 name:
   sv: Plattformsexport (förvaltning)
   en: Platform exporter (maintainers)
@@ -43,4 +43,5 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.2.0, date: 2026-12-08, change: "Plattformsutgåvor per grupp (ADR-0008), M365-organisationspaket, m365-check och demos."}
   - {version: 0.1.0, date: 2026-12-08, change: Första version.}

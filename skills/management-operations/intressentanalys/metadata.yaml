@@ -1,5 +1,5 @@
 id: intressentanalys
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Intressentanalys
   en: Stakeholder analysis
@@ -38,11 +38,12 @@ platforms:
   m365-copilot: paketerad
 sources: [bryson-2004, reed-2009, mendelow-1981, mitchell-agle-wood-1997, iap2-spectrum, oecd-citizen-participation-guidelines-2022, oecd-open-government-recommendation, regeringsformen-1974-152, kommunallagen-2017-725, myndighetsforordningen-2007-515, forvaltningslagen-2017-900, minoritetslagen-2009-724, barnkonventionen-lag-2018-1197, barnombudsmannen-verktyg, lag-2017-612-utskrivning, ideburna-overenskommelse-iop, lag-2022-900-ideburna, tf-1949-105, osl-2009-400, gdpr-2016-679]
 upstream: []
-related: [kommunikationsplanering, samverkansplanering, barnkonsekvensanalys, jamstalldhetsanalys, konsekvensanalys, workshopdesign, forandringsledning, projektplanering, remissammanstallning, beslutsunderlag, lagstiftningsprocess, processkartlaggning]
+related: [kommunikationsplanering, samverkansplanering, barnkonsekvensanalys, jamstalldhetsanalys, konsekvensanalys, workshopdesign, forandringsledning, projektplanering, remissammanstallning, beslutsunderlag, lagstiftningsprocess, processkartlaggning, visuella-diagram]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-08, change: Hänvisningar till de visuella produktionsskillsen.}
   - {version: 0.1.0, date: 2026-12-08, change: Första version.}

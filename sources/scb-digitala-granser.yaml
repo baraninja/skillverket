@@ -1,0 +1,22 @@
+id: scb-digitala-granser
+title: Digitala gränser – län, kommuner och LA-regioner (koordinatfiler i SWEREF 99 TM)
+author_org: SCB – Statistiska centralbyrån
+url: https://www.scb.se/hitta-statistik/regional-statistik-och-kartor/regionala-indelningar/digitala-granser/
+type: statistik
+normative_status: officiell-rekommendation
+published: '2026-02-25'
+version: 'shape_svenska_260225.zip (Kommun_Sweref99TM: shapefil 2023-05-16, 290 kommuner; Lan_Sweref99TM_region: 2013-11-28, 21 län; LAomraden_2024)'
+license_or_reuse: 'CC0 enligt SCB:s sida för Digitala gränser. Källangivelse krävs inte men rekommenderas: "Källa: SCB" (https://www.scb.se/hitta-statistik/regional-statistik-och-kartor/regionala-indelningar/digitala-granser/)'
+last_checked: '2026-12-08'
+next_check: '2027-03-08'
+supports_skills:
+- statistikvisualisering
+- svenska-datakallor
+- nyckeltalsanalys
+supports_claims:
+- SCB tillhandahåller kommun- och länsgränser i SWEREF 99 TM som ArcView-shape och MapInfo TAB utan kostnad under CC0
+- Gränserna är förenklade och anpassade för tematisering av statistik; SCB anger att de inte är lämpliga för analyser och hänvisar till Lantmäteriet för exakta gränser
+- Kommunfilen har 290 polygoner med fälten KnKod (4 tecken) och KnNamn; länsfilen har 21 polygoner med fälten LnKod (2 tecken) och LnNamn
+- Koder och kommunnamn i kommunfilen stämmer med SCB:s förteckning över län och kommuner 2026-01-01
+limitations: 'Förenklade gränser, bara aktuell indelning (inga årgångar). Länsfilen är från 2013 och kommunfilen från 2023; kontrollera mot SCB:s kodlista vid varje indelningsändring. dbf saknar .cpg – teckenkodning är Windows-1252/Latin-1. Kommunfilens .prj saknar EPSG-kod (GRS 80, TM 15°E, k=0,9996, FE 500000 = SWEREF 99 TM/EPSG:3006 till parametrarna); länsfilens .prj anger EPSG 3006. LnNamn är genitivform utan "län" (t.ex. "Stockholms"). Nedladdnings-URL:en innehåller ett datum och byts när SCB uppdaterar.'
+verification_status: verified

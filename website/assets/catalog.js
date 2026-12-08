@@ -44,7 +44,8 @@
     var f = {
       category: checked("category"), audience: checked("audience"), platform: checked("platform"),
       level: checked("level"), status: checked("status"), risk: checked("risk"), license: checked("license"),
-      standalone: checked("standalone").length > 0, nodeps: checked("nodeps").length > 0
+      standalone: checked("standalone").length > 0, nodeps: checked("nodeps").length > 0,
+      format: checked("format"), office: checked("office"), install: checked("install"), noadmin: checked("noadmin").length > 0
     };
     var shown = [];
     skills.forEach(function (s) {
@@ -58,7 +59,11 @@
         (!f.risk.length || f.risk.indexOf(s.risk["class"]) !== -1) &&
         (!f.license.length || f.license.indexOf(s.license) !== -1) &&
         (!f.standalone || s.standalone) &&
-        (!f.nodeps || !(s.external_dependencies || []).length);
+        (!f.nodeps || !(s.external_dependencies || []).length) &&
+        (!f.format.length || f.format.some(function (x) { return (s.output_formats || []).indexOf(x) !== -1; })) &&
+        (!f.office.length || f.office.every(function (x) { return (s.office || []).indexOf(x) !== -1; })) &&
+        (!f.install.length || f.install.every(function (x) { return (s.install_forms || []).indexOf(x) !== -1; })) &&
+        (!f.noadmin || s.no_admin);
       if (ok) shown.push({ s: s, sc: sc });
     });
     var sort = sortSel.value;
@@ -73,9 +78,10 @@
     document.getElementById("empty").hidden = shown.length !== 0;
     var params = new URLSearchParams();
     if (q.value) params.set("q", q.value);
-    ["category", "audience", "platform", "level", "status", "risk", "license"].forEach(function (k) { f[k].forEach(function (v) { params.append(k, v); }); });
+    ["category", "audience", "platform", "level", "status", "risk", "license", "format", "office", "install"].forEach(function (k) { f[k].forEach(function (v) { params.append(k, v); }); });
     if (f.standalone) params.set("standalone", "1");
     if (f.nodeps) params.set("nodeps", "1");
+    if (f.noadmin) params.set("noadmin", "1");
     if (sort !== "relevance") params.set("sort", sort);
     var qs = params.toString();
     history.replaceState(null, "", qs ? "?" + qs : location.pathname);
@@ -85,7 +91,7 @@
   var init = new URLSearchParams(location.search);
   if (init.get("q")) q.value = init.get("q");
   if (init.get("sort")) sortSel.value = init.get("sort");
-  ["category", "audience", "platform", "level", "status", "risk", "license", "standalone", "nodeps"].forEach(function (k) {
+  ["category", "audience", "platform", "level", "status", "risk", "license", "standalone", "nodeps", "format", "office", "install", "noadmin"].forEach(function (k) {
     init.getAll(k).forEach(function (v) {
       var el = form.querySelector('input[name="' + k + '"][value="' + CSS.escape(v) + '"]');
       if (el) el.checked = true;
@@ -123,6 +129,20 @@
         if (e.key === "End") n = tabs[tabs.length - 1];
         if (n) { e.preventDefault(); select(n); n.focus(); }
       });
+    });
+  });
+})();
+
+// Galleri: filtrera på filformat
+(function () {
+  var form = document.getElementById("gallery-filter");
+  if (!form) return;
+  var items = document.querySelectorAll("#gallery .demo");
+  form.addEventListener("change", function () {
+    var on = Array.prototype.map.call(form.querySelectorAll("input:checked"), function (i) { return i.value; });
+    Array.prototype.forEach.call(items, function (li) {
+      var kinds = (li.getAttribute("data-kinds") || "").split(" ");
+      li.hidden = on.length > 0 && !on.some(function (k) { return kinds.indexOf(k) !== -1; });
     });
   });
 })();

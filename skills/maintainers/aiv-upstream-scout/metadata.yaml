@@ -1,5 +1,5 @@
 id: aiv-upstream-scout
-version: 0.1.0
+version: 0.2.0
 name:
   sv: Upstream-bevakning (förvaltning)
   en: Upstream scout (maintainers)
@@ -43,4 +43,5 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.2.0, date: 2026-12-08, change: "Bevakning av visuella projekt, licensbyten i dokumentskills, Microsofts Office-dokumentation och SCB:s geodata."}
   - {version: 0.1.0, date: 2026-12-08, change: Första version.}

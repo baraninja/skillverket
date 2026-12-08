@@ -107,18 +107,35 @@ def render_sources_md(skill: core.Skill) -> str:
     return "\n".join(lines) + "\n"
 
 
-def normalized_package(skill: core.Skill, dest_root: Path) -> Path:
-    """Skapar en plattformsneutral Agent Skills-mapp: SKILL.md + resurser + injicerade filer."""
+def render_skill_md(skill: core.Skill, group: str | None) -> str:
+    """SKILL.md för en utgåva: plattformsblock filtrerade och, för M365, Office-taggar i metadata (ADR-0008)."""
+    from . import profiles
+    raw = (skill.path / "SKILL.md").read_text(encoding="utf-8")
+    m = core.FRONTMATTER_RE.match(raw)
+    fm_text, body = m.group(1), m.group(2)
+    if group == "m365":
+        tag_map = profiles.group_profile("m365").get("office_tags") or {}
+        envs = skill.meta.get("environments") or {}
+        tags = [tag for env, tag in tag_map.items() if (envs.get(env) or {}).get("mode", "ej-stodd") != "ej-stodd"]
+        if tags and "metadata:" in fm_text and "\n  tags:" not in fm_text:
+            fm_text = fm_text.replace("metadata:\n", f"metadata:\n  tags: {', '.join(tags)}\n", 1)
+    return f"---\n{fm_text}\n---\n{core.render_platform(body, group)}"
+
+
+def normalized_package(skill: core.Skill, dest_root: Path, group: str = "cli") -> Path:
+    """Skapar en Agent Skills-mapp för en plattformsgrupp: SKILL.md + resurser + injicerade filer."""
+    from . import profiles
     dest = dest_root / skill.id
     if dest.exists():
         shutil.rmtree(dest)
-    for p in skill.files():
-        rel = p.relative_to(skill.path)
-        if rel.parts[0] in EXCLUDE_TOP:
-            continue
+    files, _excluded = profiles.package_files(skill, group)
+    for rel, src in sorted(files.items()):
         out = dest / rel
         out.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(p, out)
+        if rel == "SKILL.md":
+            out.write_text(render_skill_md(skill, group), encoding="utf-8")
+        else:
+            shutil.copyfile(src, out)
     refs = dest / "references"
     refs.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(core.SHARED_DIR / "policies" / "ai-verkstaden-principer.md", refs / "ai-verkstaden-principer.md")
@@ -165,7 +182,7 @@ def tree_hash(d: Path) -> str:
 
 # ---------------------------------------------------------------- register
 
-def skill_record(s: core.Skill, pkg_dir: Path, zip_path: Path) -> dict:
+def skill_record(s: core.Skill, pkg_dir: Path, zip_path: Path, pkgs: dict | None = None) -> dict:
     m = s.meta
     tax = core.taxonomy()
     cat = next((c for c in tax["categories"] if c["id"] == m["category"]), {})
@@ -207,6 +224,10 @@ def skill_record(s: core.Skill, pkg_dir: Path, zip_path: Path) -> dict:
             "functional_cases": len(cases.get("cases", [])),
             "latest_result": {k: res.get(k) for k in ("date", "model", "pass_rate", "passed", "total", "condition")} if res else None,
         },
+        "output_formats": m.get("output_formats", []),
+        "environments": m.get("environments", {}),
+        "integrations": m.get("integrations", []),
+        "editions": {g: sorted(p.relative_to(d).as_posix() for p in d.rglob("*") if p.is_file()) for g, d in (pkgs or {}).items()},
         "changelog": m.get("changelog", []),
         "updated": (m.get("changelog") or [{}])[0].get("date"),
         "path": s.rel(),
@@ -282,18 +303,21 @@ def build(channel: str = "stable", only: str | None = None) -> int:
     out = DIST_DIR / channel
     if out.exists():
         shutil.rmtree(out)
-    pkg_root = BUILD_DIR / channel / "skills"
-    if pkg_root.exists():
-        shutil.rmtree(pkg_root)
+    roots = {g: BUILD_DIR / channel / g / "skills" for g in core.PLATFORM_GROUPS}
+    for r in roots.values():
+        if r.exists():
+            shutil.rmtree(r)
     records = []
     for s in skills:
-        pkg = normalized_package(s, pkg_root)
+        groups = s.supported_groups() or ["cli"]
+        pkgs = {g: normalized_package(s, roots[g], g) for g in groups}
+        main = pkgs.get("cli") or pkgs[groups[0]]
         z = out / "skills" / f"{s.id}-{s.meta['version']}.zip"
-        deterministic_zip(pkg, z, prefix=s.id)
-        records.append(skill_record(s, pkg, z))
+        deterministic_zip(main, z, prefix=s.id)
+        records.append(skill_record(s, main, z, pkgs))
     write_registries(records, out / "registry", channel)
     if only in (None, "packages"):
-        platforms.export_all(skills, records, pkg_root, out, channel)
+        platforms.export_all(skills, records, roots, out, channel)
     write_checksums(out)
     if channel == "stable" and only is None:
         from . import docsgen

@@ -55,3 +55,15 @@ collections:
     description_sv: Processer, rotorsaker, workshops, intressenter, projekt och nyttorealisering.
     audiences: [verksamhetsutvecklare, projektledare, kvalitetsutvecklare]
     skills: [processkartlaggning, rotorsaksanalys, workshopdesign, intressentanalys, projektplanering, nyttorealisering, forandringsledning, motessammanfattning]
+  - id: visuella-verkstaden
+    sv: Visuella verkstaden
+    en: The visual workshop
+    description_sv: Presentationer, infografik, diagram, dokumentdesign och grafisk profil – med redigerbara filer och visuell kvalitetsgranskning.
+    audiences: [kommunikatorer, formgivare, utredare, chefer]
+    skills: [presentationsdesign, presentationsforbattring, webbpresentation, infografik, visuella-diagram, dokumentdesign, grafisk-profil, visuell-granskning]
+  - id: kart-och-visualiseringslada
+    sv: Kart- och visualiseringslådan
+    en: Maps and data visualisation toolbox
+    description_sv: Kommunkartor, avancerade diagram, dashboards och Excel-rapporter byggda på verifierade data – med kodmatchning, röjandekontroll och granskning.
+    audiences: [analytiker, statistiker, verksamhetsutvecklare]
+    skills: [kartvisualisering, avancerade-diagram, dashboarddesign, excel-rapport, statistikvisualisering, svenska-datakallor, rojanderiskbedomning, visuell-granskning]

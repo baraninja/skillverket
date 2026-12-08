@@ -1,3 +1,8 @@
+# Mall för metadata.yaml
+
+Kopiera blocket till `metadata.yaml` i den nya skillmappen och fyll i.
+
+```yaml
 # Mall för metadata.yaml. Ersätt alla <...>. Schema: schemas/skill-metadata.schema.json
 id: <skill-id>
 version: 0.1.0
@@ -40,3 +45,4 @@ review:
   human_review: null            # sätts aldrig av AI
 changelog:
   - {version: 0.1.0, date: <ÅÅÅÅ-MM-DD>, change: Första version.}
+```

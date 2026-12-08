@@ -1,5 +1,5 @@
 id: projektplanering
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Projektplanering
   en: Project planning
@@ -36,11 +36,12 @@ platforms:
   m365-copilot: paketerad
 sources: [kommunallagen-2017-725, myndighetsforordningen-2007-515, lou-2016-1145, upphandlingsmyndigheten, mbl-1976-580, afs-2023-1-sam, gdpr-2016-679, dos-lagen-2018-1937, spraklagen-2009-600, digg-vagledning-nyttorealisering]
 upstream: []
-related: [nyttorealisering, prioriteringsmatris, portfoljstyrning, riskanalys, kommunikationsplanering, upphandlingsforberedelse, kravspecifikation, projektutvardering, forandringsledning, resursplanering, beslutsunderlag]
+related: [nyttorealisering, prioriteringsmatris, portfoljstyrning, riskanalys, kommunikationsplanering, upphandlingsforberedelse, kravspecifikation, projektutvardering, forandringsledning, resursplanering, beslutsunderlag, visuella-diagram, excel-rapport]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-08, change: Hänvisningar till de visuella produktionsskillsen.}
   - {version: 0.1.0, date: 2026-12-08, change: Första version.}

@@ -47,6 +47,10 @@ categories:
     sv: Välfärd och samhällsservice
     en: Welfare & Public Services
     description_sv: Verksamhetsnära metodstöd för vård, omsorg, skola, socialtjänst, arbetsmarknad, samhällsplanering och krisberedskap.
+  - id: visual-communication
+    sv: Visuell kommunikation och design
+    en: Visual Communication & Design
+    description_sv: Presentationer, infografik, kartor, avancerade diagram, dashboards, dokumentdesign, grafisk profil och visuell kvalitetsgranskning – med redigerbara filer och plattformsanpassad produktion.
   - id: maintainers
     sv: Förvaltning av AI-verkstaden (intern)
     en: Maintaining AI-verkstaden (internal)
@@ -74,6 +78,8 @@ audiences:
   forskare: Forskare
   ai-utvecklare: AI-utvecklare
   politiker: Förtroendevalda
+  formgivare: Formgivare och grafiska designer
+  pedagoger: Pedagoger och utbildare
   medarbetare: Alla medarbetare
 
 sectors:
@@ -141,3 +147,42 @@ platforms:
   codex: {sv: OpenAI Codex, vendor: OpenAI}
   gemini-cli: {sv: Gemini CLI, vendor: Google}
   m365-copilot: {sv: Microsoft 365 Copilot, vendor: Microsoft}
+
+# Utdataformat (filter i katalogen). Anger vilka filer eller format en skill kan producera.
+output_formats:
+  text: {sv: Text och struktur}
+  md: {sv: Markdown}
+  pptx: {sv: PowerPoint (pptx)}
+  docx: {sv: Word (docx)}
+  xlsx: {sv: Excel (xlsx)}
+  pdf: {sv: PDF}
+  svg: {sv: SVG (vektorgrafik)}
+  png: {sv: PNG (bild)}
+  html: {sv: HTML (webbsida, interaktiv)}
+  geojson: {sv: GeoJSON (geodata)}
+  mermaid: {sv: Mermaid (diagramtext)}
+  drawio: {sv: draw.io / diagrams.net (redigerbart diagram)}
+  csv: {sv: CSV (tabell)}
+
+# Plattformsgrupper för export (ADR-0008). CLI-plattformarna delar pluginmappar och därmed paket.
+platform_groups:
+  cli: {sv: CLI-miljöer (Claude Code, Codex, Gemini CLI), platforms: [claude-code, codex, gemini-cli]}
+  m365: {sv: Microsoft 365 Copilot, platforms: [m365-copilot]}
+
+# Funktionsnivåer per miljö (ADR-0008). Beskriver vad skillen gör i en viss miljö – inte metodisk komplexitet och inte belägg.
+environment_modes:
+  rad: {sv: Råd och struktur, description_sv: Ger metodstöd, struktur, text och specifikationer men producerar inga filer.}
+  instruktion: {sv: Styr programmets funktioner, description_sv: Instruerar värdprogrammet (t.ex. Copilot i PowerPoint) att använda sina egna funktioner; resultatet beror på programmet.}
+  skript: {sv: Skript i sandlåda, description_sv: Kör medföljande skript i värdens kodmiljö (utan nätverk) och levererar filer.}
+  full: {sv: Full produktion, description_sv: Kör skript med lokala bibliotek, läser och skriver filer och kan rendera och granska resultatet.}
+
+# Miljöer som funktionsnivåer anges för.
+environments:
+  cli: {sv: CLI-agent (Claude Code, Codex, Gemini CLI), group: cli}
+  m365-chat: {sv: Copilot Chat (personlig skill), group: m365}
+  m365-agent: {sv: Agent i Agent Builder eller app-paket, group: m365}
+  m365-cowork: {sv: Copilot Cowork, group: m365}
+  m365-powerpoint: {sv: Copilot i PowerPoint, group: m365}
+  m365-excel: {sv: Copilot i Excel, group: m365}
+  m365-word: {sv: Copilot i Word, group: m365}
+  begransad: {sv: Chatt utan kodkörning eller filer, group: null}

@@ -26,6 +26,10 @@ INJECTED_FILES = {
 }
 
 FRONTMATTER_RE = re.compile(r"\A---\n(.*?)\n---\n(.*)\Z", re.S)
+PLATFORM_GROUPS = ("cli", "m365")
+BLOCK_OPEN_RE = re.compile(r"^::: plattform ((?:[a-z0-9-]+ ?)+)\s*$")
+BLOCK_CLOSE = ":::"
+PLATFORM_DIR = "platforms"
 
 
 class _Loader(yaml.SafeLoader):
@@ -62,6 +66,41 @@ def taxonomy() -> dict:
 def collections() -> dict:
     p = REGISTRY_DIR / "collections.yaml"
     return load_yaml(p) if p.exists() else {"collections": []}
+
+
+def platform_blocks(text: str) -> tuple[list[tuple[int, int, list[str]]], list[str]]:
+    """Hittar plattformsblock (ADR-0008). Returnerar (block, fel) där block = (startrad, slutrad, grupper)."""
+    blocks, errors, open_at, groups = [], [], None, []
+    for i, line in enumerate(text.split("\n")):
+        m = BLOCK_OPEN_RE.match(line)
+        if m:
+            if open_at is not None:
+                errors.append(f"rad {i + 1}: plattformsblock kan inte nästlas (öppnat på rad {open_at + 1})")
+                continue
+            open_at, groups = i, m.group(1).split()
+            unknown = [g for g in groups if g not in PLATFORM_GROUPS]
+            if unknown:
+                errors.append(f"rad {i + 1}: okänd plattformsgrupp {unknown} (tillåtna: {list(PLATFORM_GROUPS)})")
+        elif line.strip() == BLOCK_CLOSE and open_at is not None:
+            blocks.append((open_at, i, groups))
+            open_at = None
+    if open_at is not None:
+        errors.append(f"rad {open_at + 1}: plattformsblocket stängs aldrig med ':::'")
+    return blocks, errors
+
+
+def render_platform(text: str, group: str | None) -> str:
+    """Tar fram texten för en plattformsgrupp. group=None ger källtexten utan markörer och med alla block."""
+    lines = text.split("\n")
+    blocks, _ = platform_blocks(text)
+    drop: set[int] = set()
+    for start, end, groups in blocks:
+        drop.update({start, end})
+        if group is not None and group not in groups:
+            drop.update(range(start, end + 1))
+    out = [ln for i, ln in enumerate(lines) if i not in drop]
+    rendered = "\n".join(out)
+    return re.sub(r"\n{3,}", "\n\n", rendered)
 
 
 def parse_skill_md(path: Path) -> tuple[dict, str]:
@@ -101,6 +140,36 @@ class Skill:
 
     def files(self) -> list[Path]:
         return sorted(p for p in self.path.rglob("*") if p.is_file() and not p.name.startswith("."))
+
+    def group_files(self, group: str) -> dict[str, Path]:
+        """Filer i gruppens utgåva före profilfiltrering: relativ sökväg i paketet -> källfil."""
+        out: dict[str, Path] = {}
+        for p in self.files():
+            rel = p.relative_to(self.path)
+            if rel.parts[0] in {"tests", "metadata.yaml", "README.md", PLATFORM_DIR}:
+                continue
+            out[rel.as_posix()] = p
+        for f in self.meta.get("shared_files", []):
+            src = SHARED_DIR / f
+            if src.exists():
+                out[f] = src
+        pdir = self.path / PLATFORM_DIR / group
+        if pdir.exists():
+            for p in sorted(pdir.rglob("*")):
+                if p.is_file() and not p.name.startswith("."):
+                    out[p.relative_to(pdir).as_posix()] = p
+        return out
+
+    def supported_groups(self) -> list[str]:
+        """Plattformsgrupper där minst en plattform inte är ej-stodd."""
+        plats = self.meta.get("platforms") or {}
+        groups = taxonomy().get("platform_groups", {})
+        res = []
+        for g in PLATFORM_GROUPS:
+            members = groups.get(g, {}).get("platforms", [])
+            if any(plats.get(m, "ej-stodd") != "ej-stodd" for m in members):
+                res.append(g)
+        return res
 
 
 def discover_skills() -> list[Skill]:

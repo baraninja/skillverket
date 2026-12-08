@@ -35,3 +35,31 @@ Kör alltid `--provider dry-run` först. Det uppskattar antal anrop, token och k
 - Testfallen är skrivna av samma projekt som skillsen och kan gynna skill-villkoret. Externa testfall från verksamheten behövs.
 - AI-bedömare har kända snedvridningar (längd, position, självpreferens). Därför används en annan modell, blindning, binära kriterier och mänskliga stickprov.
 - Små urval per skill ger stor osäkerhet. Rapportera n och undvik att dra slutsatser från enstaka fall.
+
+## Visuell utvärdering (fas 2)
+
+Produktionsskills, som presentationer, kartor, infografik, diagram och dokument, testas på fyra nivåer. Nivåerna hålls isär i rapporteringen.
+
+| Nivå | Vad som prövas | Verktyg | Belägg |
+|---|---|---|---|
+| 1. Filproduktion | Skripten producerar giltiga filer från en specifikation | `aiv demos`, `pytest tests/skills` | Galleriets `logg.txt`, testresultat |
+| 2. Struktur och redigerbarhet | Native-objekt (diagram, former, tabeller och formatmallar), inga element utanför ytan och inga överlapp, teckenstorlek, kontrast, alt-text, läsordning, kartintegritet (alla 290 kommuner, matchning på kod, klasser som täcker data) och siffror mot källa | Skripten i `visuell-granskning`, `kartvisualisering/scripts/kartgranskning.py`, python-pptx, python-docx och openpyxl | Granskningsrapporter i JSON |
+| 3. Rendering och visuell bedömning | Hierarki, typografi, grid, färg, luft och om resultatet håller professionell nivå | Rendering med Chrome eller pptx-förhandsrenderaren, därefter bedömning efter rubriken nedan | Förhandsbilder och bedömning |
+| 4. Modelljämförelse | Om modellen med skill producerar bättre specifikationer och resultat än utan | `aiv eval` med villkoren baseline, generisk, skill och skill-refs | `tests/comparative/runs/` |
+
+**Rubrik för visuell kvalitet** (0–2 poäng per kriterium):
+
+1. Budskap: rubriken säger slutsatsen och det viktigaste syns först.
+2. Hierarki och läsordning.
+3. Typografi: högst två typsnitt, konsekvent skala och inga för små texter.
+4. Grid och linjering: konsekventa marginaler och avstånd.
+5. Färg och kontrast: WCAG 2.2, ingen information enbart via färg.
+6. Dataintegritet: korrekta skalor, nollpunkter och klassgränser, osäkerhet redovisas.
+7. Källa och metod synliga.
+8. Redigerbarhet: native-objekt och strukturerade format.
+9. Tillgänglighet: alt-text, datatabell och rörelse som går att stänga av.
+10. Uttryck: resultatet passar valt designuttryck och målgrupp.
+
+Ett resultat räknas som godkänt vid minst 15 av 20 poäng och inga 0 på kriterierna 5, 6 eller 7.
+
+Lokal rendering är inget plattformstest. Att en pptx ser rätt ut i förhandsrenderaren visar inte hur Copilot i PowerPoint beter sig. Plattformsstatus höjs bara med ett ifyllt protokoll.

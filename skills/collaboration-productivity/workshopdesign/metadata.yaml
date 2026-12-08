@@ -1,5 +1,5 @@
 id: workshopdesign
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Workshopdesign
   en: Workshop design
@@ -38,11 +38,12 @@ platforms:
   m365-copilot: paketerad
 sources: [double-diamond, liberating-structures, kaner-facilitators-guide, iaf-core-competencies, edmondson-1999, diehl-stroebe-1987, oecd-citizen-participation-guidelines-2022, mbl-1976-580, kommunallagen-2017-725, barnkonventionen-lag-2018-1197]
 upstream: []
-related: [motesforberedelse, motessammanfattning, intressentanalys, prioriteringsmatris, forandringsledning, samverkansplanering, processkartlaggning, arbetsmiljoanalys]
+related: [motesforberedelse, motessammanfattning, intressentanalys, prioriteringsmatris, forandringsledning, samverkansplanering, processkartlaggning, arbetsmiljoanalys, presentationsdesign, visuella-diagram, infografik]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-08, change: Hänvisningar till de visuella produktionsskillsen.}
   - {version: 0.1.0, date: 2026-12-08, change: Första version.}

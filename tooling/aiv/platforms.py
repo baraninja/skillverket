@@ -24,7 +24,7 @@ import shutil
 from pathlib import Path
 
 from . import core
-from .build import deterministic_zip
+from .build import build_date, deterministic_zip
 
 E = html.escape
 AGENT_PLUGINS_SCHEMA = "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json"
@@ -111,40 +111,180 @@ def build_plugin_dir(d: dict, pkg_root: Path, dest: Path, version: str, proj: di
     (dest / "README.md").write_text("\n".join(lines), encoding="utf-8")
 
 
-def m365_check(pkg: Path) -> list[str]:
-    problems = []
-    skill_md = (pkg / "SKILL.md").read_text(encoding="utf-8")
-    if len(skill_md) > M365_MAX_SKILL_CHARS:
-        problems.append(f"SKILL.md är {len(skill_md)} tecken (> {M365_MAX_SKILL_CHARS})")
-    files = [p for p in pkg.rglob("*") if p.is_file()]
-    companions = [p for p in files if p.name != "SKILL.md"]
-    if len(companions) > M365_MAX_COMPANION_FILES:
-        problems.append(f"{len(companions)} kompletterande filer (> {M365_MAX_COMPANION_FILES}, gräns för Copilot Cowork)")
-    if sum(p.stat().st_size for p in files) > M365_MAX_TOTAL:
-        problems.append("totalstorlek över 10 MB")
-    for p in files:
-        rel = p.relative_to(pkg)
-        if len(rel.parts) > M365_MAX_DEPTH:
-            problems.append(f"{rel} ligger djupare än {M365_MAX_DEPTH} nivåer")
-        if p.suffix.lower() not in M365_ALLOWED:
-            problems.append(f"{rel}: filtypen {p.suffix} tillåts inte")
-        if p.read_bytes()[:3] == b"\xef\xbb\xbf":
-            problems.append(f"{rel}: UTF-8 med BOM")
-    return problems
+# ---------------------------------------------------------------- Microsoft 365: ikoner, manifest och paket
+
+def _png(width: int, height: int, pixel) -> bytes:
+    """Minimal deterministisk PNG-kodare (RGBA). pixel(x, y) -> (r, g, b, a)."""
+    import struct
+    import zlib
+    raw = b"".join(b"\x00" + bytes(c for x in range(width) for c in pixel(x, y)) for y in range(height))
+
+    def chunk(tag, data):
+        return struct.pack(">I", len(data)) + tag + data + struct.pack(">I", zlib.crc32(tag + data) & 0xFFFFFFFF)
+    return (b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", width, height, 8, 6, 0, 0, 0))
+            + chunk(b"IDAT", zlib.compress(raw, 9)) + chunk(b"IEND", b""))
 
 
-def export_all(skills: list[core.Skill], records: list[dict], pkg_root: Path, out: Path, channel: str):
+def _glyph(x: float, y: float) -> bool:
+    """Enkel symbol: tre staplar av olika höjd (verkstad/analys) i enhetskvadraten."""
+    bars = [(0.22, 0.36, 0.55), (0.42, 0.56, 0.35), (0.62, 0.76, 0.20)]
+    return any(x0 <= x <= x1 and top <= y <= 0.78 for x0, x1, top in bars)
+
+
+def icon_color(accent: str) -> bytes:
+    r, g, b = (int(accent.lstrip("#")[i:i + 2], 16) for i in (0, 2, 4))
+    return _png(192, 192, lambda x, y: (255, 255, 255, 255) if _glyph(x / 192, y / 192) else (r, g, b, 255))
+
+
+def icon_outline() -> bytes:
+    """32×32, vit symbol på transparent bakgrund (krav för outline-ikonen)."""
+    return _png(32, 32, lambda x, y: (255, 255, 255, 255) if _glyph((x + 0.5) / 32, (y + 0.5) / 32) else (255, 255, 255, 0))
+
+
+def _uuid(name: str) -> str:
+    import uuid
+    return str(uuid.uuid5(uuid.NAMESPACE_URL, f"https://github.com/{project()['github_repo']}/m365/{name}"))
+
+
+def m365_bundles(defs: list[dict], m365_ids: set[str], records: dict) -> list[dict]:
+    """Paket för M365: en per verktygslåda och kategori (endast publika), plus Office-paketet.
+    Agent Builder och deklarativa agenter tar högst 8 skills – större paket delas i delar."""
+    cfg = project()["m365_app"]
+    limit = cfg["max_skills_per_agent"]
+    out = []
+    for d in defs:
+        if d["internal"]:
+            continue
+        members = [s for s in d["skills"] if s in m365_ids]
+        if members:
+            out.append({"id": d["name"], "display": d["display"], "description": d["description"], "skills": members, "kind": d["kind"]})
+    office = sorted(sid for sid in m365_ids if not records[sid]["internal"] and any(
+        (records[sid]["environments"].get(e) or {}).get("mode", "ej-stodd") != "ej-stodd" for e in ("m365-powerpoint", "m365-excel", "m365-word")))
+    if office:
+        out.append({"id": "office-paketet", "display": "AI-verkstaden: Office-paketet", "kind": "office",
+                    "description": "Skills som kan användas i Copilot i PowerPoint, Excel och Word.", "skills": office})
+    for b in out:
+        sk = b["skills"]
+        b["parts"] = [sk[i:i + limit] for i in range(0, len(sk), limit)]
+    return out
+
+
+def _short(text: str, n: int) -> str:
+    return text if len(text) <= n else text[: n - 1].rstrip() + "…"
+
+
+def agent_instructions(display: str, skills: list[str], records: dict) -> str:
+    lines = [f"Du är {display}, en assistent för medarbetare i svensk offentlig sektor.",
+             "Använd skillsen nedan när frågan passar och följ deras instruktioner, särskilt om källor, osäkerhet, "
+             "personuppgifter och mänsklig granskning. Hitta aldrig på siffror, källor eller geografiska uppgifter. "
+             "Säg tydligt när något behöver kontrolleras av en människa.", "", "Skills:"]
+    for sid in skills:
+        lines.append(f"- {sid}: {_short(records[sid]['summary']['sv'], 220)}")
+    lines += ["", "Svara på svenska om användaren inte skriver på ett annat språk."]
+    text = "\n".join(lines)
+    return _short(text, 7900)  # deklarativa agenter: högst 8 000 tecken
+
+
+def _manifest(name: str, short: str, full: str, desc_short: str, desc_full: str, version: str, extra: dict) -> dict:
+    cfg = project()["m365_app"]
+    mv = cfg["manifest_version"]
+    return {
+        "$schema": f"https://developer.microsoft.com/json-schemas/teams/v{mv}/MicrosoftTeams.schema.json",
+        "manifestVersion": mv, "version": version, "id": _uuid(name),
+        "developer": {"name": cfg["developer_name"], "websiteUrl": cfg["website_url"], "privacyUrl": cfg["privacy_url"],
+                      "termsOfUseUrl": cfg["terms_url"]},
+        "name": {"short": _short(short, 30), "full": _short(full, 100)},
+        "description": {"short": _short(desc_short, 80), "full": _short(desc_full, 4000)},
+        "icons": {"color": "color.png", "outline": "outline.png"}, "accentColor": cfg["accent_color"], **extra,
+    }
+
+
+def _write_icons(d: Path):
+    (d / "color.png").write_bytes(icon_color(project()["m365_app"]["accent_color"]))
+    (d / "outline.png").write_bytes(icon_outline())
+
+
+def build_m365_packages(bundles: list[dict], m365_root: Path, records: dict, pk: Path, work: Path, version: str) -> list[dict]:
+    from .build import deterministic_zip
+    cfg = project()["m365_app"]
+    index = []
+    for b in bundles:
+        multi = len(b["parts"]) > 1
+        for i, part in enumerate(b["parts"], 1):
+            pid = f"{b['id']}-del{i}" if multi else b["id"]
+            disp = f"{b['display']} ({i}/{len(b['parts'])})" if multi else b["display"]
+            disp_short = disp.replace("AI-verkstaden: ", "")
+            # 1. Agent Builder: zip med en skill-zip per skill + instruktioner
+            ab = work / "agent-builder" / pid
+            ab.mkdir(parents=True)
+            for sid in part:
+                deterministic_zip(m365_root / sid, ab / f"{sid}.zip", prefix=None)
+            instr = agent_instructions(disp_short, part, records)
+            (ab / "agent-instruktioner.txt").write_text(instr + "\n", encoding="utf-8")
+            (ab / "LASMIG.md").write_text("\n".join([
+                f"# {disp} – paket för Agent Builder", "",
+                "1. Öppna Microsoft 365 Copilot och välj **Skapa agent** (Agent Builder).",
+                f"2. Ge agenten ett namn, till exempel ”{disp_short}”, och klistra in texten i `agent-instruktioner.txt` som instruktioner.",
+                f"3. Under **Konfigurera → Skills**: ladda upp zip-filerna i mappen ({len(part)} st, högst {cfg['max_skills_per_agent']} per agent).",
+                "4. Prova agenten och dela den med kollegor.", "",
+                "Skills:", *[f"- `{sid}` – {records[sid]['name']['sv']} ({records[sid]['version']})" for sid in part], "",
+                "Paketet följer Microsofts dokumenterade format men har inte provats i en Microsoft 365-miljö av AI-verkstaden.", ""]),
+                encoding="utf-8")
+            deterministic_zip(ab, pk / "m365-agent-builder" / f"{pid}.zip", prefix=None)
+            # 2. Deklarativ agent (app-paket)
+            da = work / "agent" / pid
+            (da / "skills").mkdir(parents=True)
+            for sid in part:
+                shutil.copytree(m365_root / sid, da / "skills" / sid)
+            _write_icons(da)
+            agent_id = pid.replace("-", "")[:60]
+            write_json(da / "declarativeAgent.json", {
+                "$schema": f"https://developer.microsoft.com/json-schemas/copilot/declarative-agent/{cfg['declarative_agent_version']}/schema.json",
+                "version": cfg["declarative_agent_version"], "name": _short(disp_short, 100),
+                "description": _short(b["description"], 1000), "instructions": instr,
+                "capabilities": [{"name": "CodeInterpreter"}],
+                "agent_skills": [{"folder": f"./skills/{sid}"} for sid in part],
+            })
+            write_json(da / "manifest.json", _manifest(
+                f"agent/{pid}", disp_short, f"AI-verkstaden – {disp_short}", _short(b["description"], 80), b["description"], version,
+                {"copilotAgents": {"declarativeAgents": [{"id": agent_id, "file": "declarativeAgent.json"}]}}))
+            deterministic_zip(da, pk / "m365-app" / f"{pid}-agent.zip", prefix=None)
+            index.append({"id": pid, "bundle": b["id"], "kind": b["kind"], "skills": part,
+                          "agent_builder": f"packages/m365-agent-builder/{pid}.zip", "declarative_agent": f"packages/m365-app/{pid}-agent.zip"})
+        # 3. Plugin-app-paket (Cowork, Chat-plugins och organisationsdistribution till PowerPoint/Excel) – hela paketet
+        pl = work / "plugin" / b["id"]
+        (pl / "skills").mkdir(parents=True)
+        for sid in b["skills"]:
+            shutil.copytree(m365_root / sid, pl / "skills" / sid)
+        _write_icons(pl)
+        dshort = b["display"].replace("AI-verkstaden: ", "")
+        write_json(pl / "manifest.json", _manifest(
+            f"plugin/{b['id']}", dshort, f"AI-verkstaden – {dshort}", _short(b["description"], 80), b["description"], version,
+            {"agentSkills": [{"folder": f"./skills/{sid}"} for sid in b["skills"]]}))
+        deterministic_zip(pl, pk / "m365-plugin" / f"{b['id']}-plugin.zip", prefix=None)
+        for it in index:
+            if it["bundle"] == b["id"]:
+                it["plugin"] = f"packages/m365-plugin/{b['id']}-plugin.zip"
+        if not any(it["bundle"] == b["id"] for it in index):
+            index.append({"id": b["id"], "bundle": b["id"], "kind": b["kind"], "skills": b["skills"], "plugin": f"packages/m365-plugin/{b['id']}-plugin.zip"})
+    return index
+
+
+def export_all(skills: list[core.Skill], records: list[dict], roots: dict, out: Path, channel: str):
+    from . import profiles
     proj = project()
     version = proj["version"]
-    defs = plugin_defs(skills)
     rec_by_id = {r["id"]: r for r in records}
+    cli_skills = [s for s in skills if "cli" in (s.supported_groups() or ["cli"])]
+    m365_skills = [s for s in skills if "m365" in s.supported_groups()]
+    defs = plugin_defs(cli_skills)
 
-    # 1. Plugin-mappar. Stabil kanal skrivs till plugins/ i repo-roten (installeras från git).
+    # 1. Plugin-mappar (CLI-utgåvan). Stabil kanal skrivs till plugins/ i repo-roten (installeras från git).
     plugins_root = core.ROOT / "plugins" if channel == "stable" else out / "plugins"
     if plugins_root.exists():
         shutil.rmtree(plugins_root)
     for d in defs:
-        build_plugin_dir(d, pkg_root, plugins_root / d["name"], version, proj)
+        build_plugin_dir(d, roots["cli"], plugins_root / d["name"], version, proj)
     rel_root = plugins_root.relative_to(core.ROOT).as_posix() if channel == "stable" else None
 
     # 2. Marketplace-manifest (endast stabil kanal i repo-roten).
@@ -171,25 +311,38 @@ def export_all(skills: list[core.Skill], records: list[dict], pkg_root: Path, ou
             } for d in defs],
         })
 
-    # 3. Release-paket
+    # 3. Release-paket: Gemini och samlingar (CLI), personliga M365-zippar och organisationspaket.
     pk = out / "packages"
     for d in defs:
         deterministic_zip(plugins_root / d["name"], pk / "gemini" / f"{d['name']}-{version}.zip")
         if d["kind"] == "collection":
             deterministic_zip(plugins_root / d["name"] / "skills", pk / "collections" / f"{d['name']}.zip")
     m365_report = {}
-    for s in skills:
-        pkg = pkg_root / s.id
+    for s in m365_skills:
+        pkg = roots["m365"] / s.id
         deterministic_zip(pkg, pk / "m365" / f"{s.id}-{s.meta['version']}.zip", prefix=None)
-        m365_report[s.id] = m365_check(pkg)
+        files = {p.relative_to(pkg).as_posix(): p.stat().st_size for p in pkg.rglob("*") if p.is_file()}
+        problems = profiles.check_package("m365", files, (pkg / "SKILL.md").read_text(encoding="utf-8"))
+        if any((pkg / r).read_bytes()[:3] == b"\xef\xbb\xbf" for r in files):
+            problems.append("fil med UTF-8 BOM")
+        _, excluded = profiles.package_files(s, "m365")
+        m365_report[s.id] = {"problems": problems, "excluded": excluded}
+    work = out / "_m365_work"
+    m365_ids = {s.id for s in m365_skills if not m365_report[s.id]["problems"]}
+    bundles = m365_bundles(plugin_defs(m365_skills), m365_ids, rec_by_id)
+    index = build_m365_packages(bundles, roots["m365"], rec_by_id, pk, work, version)
+    shutil.rmtree(work)
+    write_json(out / "registry" / "m365-packages.json", {"generated": build_date(), "version": version, "packages": index})
     write_json(out / "registry" / "export-report.json", {
         "plugins": [{k: d[k] for k in ("name", "kind", "skills", "internal")} for d in defs],
-        "m365_constraints": {k: v for k, v in sorted(m365_report.items())},
+        "m365": {k: v for k, v in sorted(m365_report.items())},
     })
-    bad = {k: v for k, v in m365_report.items() if v}
+    bad = {k: v["problems"] for k, v in m365_report.items() if v["problems"]}
     for k, v in bad.items():
         print(f"M365-VARNING {k}: {'; '.join(v)}")
-    print(f"Exporterade {len(defs)} plugins, {len(skills)} M365-paket ({len(bad)} med varningar)")
+    print(f"Exporterade {len(defs)} plugins, {len(m365_skills)} M365-skills ({len(bad)} med varningar), "
+          f"{len(index)} M365-organisationspaket")
+    return bad
 
 
 # ---------------------------------------------------------------- installationsinstruktioner (webb)

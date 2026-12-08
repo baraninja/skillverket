@@ -4,7 +4,7 @@ description: Bygger och kontrollerar AI-verkstadens plattformspaket – python -
 license: CC-BY-4.0
 metadata:
   publisher: AI-verkstaden
-  version: 0.1.0
+  version: 0.2.0
   language: sv
 ---
 
@@ -49,7 +49,11 @@ Passar inte:
    claude plugin validate .claude-plugin/marketplace.json --strict
    claude plugin validate plugins/<plugin> --strict
    ```
-   Läs `M365-VARNING` i byggutdata och `dist/stable/registry/export-report.json` (`m365_constraints`).
+   Läs `M365-VARNING` i byggutdata och `dist/stable/registry/export-report.json` (`m365`: problem och uteslutna filer per skill).
+   Kontrollera Microsoft 365-app-paketen (deklarativ agent och plugin), helst mot Microsofts JSON-scheman:
+   ```bash
+   AIV_MS_SCHEMAS=/mapp/med/teams-1.28.json-och-da-1.9.json .venv/bin/python -m tooling.aiv m365-check
+   ```
 4. **Synk med källan** (samma som CI):
    ```bash
    git status --porcelain -- plugins .claude-plugin .agents UPSTREAM_SOURCES.md THIRD_PARTY_NOTICES.md docs/katalog.md docs/kompatibilitet.md
@@ -59,6 +63,14 @@ Passar inte:
 6. **Verktygstester:** `.venv/bin/python -m pytest -q tests/tooling`.
 7. **Plattformstest (manuellt).** Kopiera mallen för plattformen ur `docs/plattformstester/`, välj minst tre fall ur skillens `tests/cases.yaml` (ett `normal`, ett `utanfor-syfte`, ett `saknade-verktyg` eller `promptinjektion`) och lämna till testaren. Statusen höjs först när protokollet är ifyllt.
 
+## Plattformsutgåvor (ADR-0008)
+
+- Varje skill exporteras per plattformsgrupp: `cli` (Claude Code, Codex, Gemini CLI – delar pluginmappar) och `m365`. Utgåvan består av SKILL.md med plattformsblocken filtrerade (`::: plattform cli` … `:::`), filer i `platforms/<grupp>/` och delade filer från `shared/` (`shared_files`).
+- Gränser och filtyper står i `registry/platform-profiles.yaml` och tillämpas vid export – inte i källträdet. M365-utgåvan innehåller bara `.md .txt .csv .json .xml .html .py .js` (snittet av vad Copilot Chat och PowerPoint/Excel accepterar); andra filer utesluts automatiskt och valideringen underkänner M365-text som hänvisar till dem.
+- M365-organisationspaket byggs från verktygslådor, kategorier och Office-paketet: `packages/m365-agent-builder/` (högst 8 skill-zippar + instruktioner), `packages/m365-app/` (deklarativ agent, `declarativeAgent.json` v1.9) och `packages/m365-plugin/` (manifest 1.28 med `agentSkills`). Förteckning: `registry/m365-packages.json`. Guide: `docs/m365-organisationsdistribution.md`.
+- Office-taggar (`powerpoint`, `excel`, `word`) läggs automatiskt i M365-utgåvans frontmatter utifrån `environments`.
+- Demonstrationer: `.venv/bin/python -m tooling.aiv demos [--skill id]` kör `tests/demo.yaml` i det byggda CLI-paketet och renderar förhandsvisningar till `website/gallery/`.
+
 ## Felsökning
 
 | Symptom | Trolig orsak | Åtgärd |
@@ -67,7 +79,8 @@ Passar inte:
 | `UTESLUTEN <id>` | Valideringsfel i skillen | Rätta felet i skillen |
 | `M365-VARNING … tecken` | SKILL.md över 20 000 tecken | Flytta innehåll till `references/` |
 | `M365-VARNING … kompletterande filer` | Fler än 20 filer i paketet | Slå ihop referenser/mallar |
-| `filtypen .svg tillåts inte` | Otillåten filtyp för Copilot | Byt format (t.ex. .png) eller ta bort |
+| `(m365) hänvisar till X, som utesluts` | M365-texten nämner en fil som inte får följa med (t.ex. .svg) | Lägg hänvisningen i ett `::: plattform cli`-block och ge M365 ett alternativ |
+| `m365-check` rapporterar schemafel | Manifestet följer inte Microsofts schema | Rätta generatorn i `tooling/aiv/platforms.py` (kräver uppdrag) |
 | `check-reproducible` skiljer | Icke-deterministisk utdata | Hitta filen i diffen; rätta generatorn (kräver uppdrag) |
 | `claude plugin validate` varnar för okänt fält | Plattformens schema har ändrats | Kontrollera i `docs/research/plattformar.md` och rapportera; ändra inte manifestet för hand |
 
