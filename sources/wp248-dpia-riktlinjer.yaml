@@ -1,0 +1,19 @@
+id: wp248-dpia-riktlinjer
+title: Guidelines on Data Protection Impact Assessment (DPIA) and determining whether processing is "likely to result in a high risk" (WP248 rev.01)
+author_org: Artikel 29-gruppen; godkända av Europeiska dataskyddsstyrelsen (EDPB)
+url: https://www.edpb.europa.eu/endorsed-wp29-guidelines_en
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2017-10-04'
+version: rev.01 (antagen 2017-04-04, reviderad 2017-10-04), godkänd av EDPB 2018-05-25
+license_or_reuse: EU-dokument – återanvändning med källangivelse
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- konsekvensbedomning-dataskydd
+supports_claims:
+- Riktlinjerna anger nio kriterier för att bedöma om behandling sannolikt leder till hög risk; att två kriterier är uppfyllda talar i regel för att konsekvensbedömning krävs
+- En konsekvensbedömning ska göras före behandlingen och ses över löpande
+- EDPB har 2026 tagit fram en gemensam DPIA-mall som hänvisar till WP248 rev.01
+limitations: Godkännandet av EDPB bekräftades via EDPB:s generella förteckning, inte via en rad som namnger WP248. Status för EDPB:s DPIA-mall 2026 (version 1.0, offentligt samråd) bör kontrolleras.
+verification_status: partially-verified

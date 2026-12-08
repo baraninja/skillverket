@@ -11,6 +11,7 @@ last_checked: '2026-12-08'
 next_check: '2027-06-08'
 supports_skills:
 - riskanalys
+- intern-kontroll
 supports_claims:
 - Statskontoret har tagit över ESV:s stöd om intern styrning och kontroll och internrevision i staten
 limitations: Om ESV:s äldre vägledningar (t.ex. ESV 2016:31-serien) fortfarande gäller oförändrat är inte bekräftat.

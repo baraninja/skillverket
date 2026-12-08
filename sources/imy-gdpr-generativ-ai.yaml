@@ -11,6 +11,7 @@ last_checked: '2026-12-08'
 next_check: '2027-06-08'
 supports_skills:
 - ai-agentutvardering
+- konsekvensbedomning-dataskydd
 supports_claims:
 - Användning av generativ AI med personuppgifter kräver rättslig grund, ändamålsbegränsning och ofta en konsekvensbedömning
 limitations: ''

@@ -11,6 +11,7 @@ last_checked: '2026-12-08'
 next_check: '2027-12-08'
 supports_skills:
 - riskanalys
+- intern-kontroll
 supports_claims:
 - 'Riskhantering beskrivs som en iterativ process: kontext, riskidentifiering, riskanalys, riskvärdering och riskbehandling, med kommunikation och uppföljning'
 limitations: Hänvisa endast till namn och nummer. ISO:s sida blockerar automatisk kontroll. ISO/TC 262 arbetar med revision – kontrollera status.

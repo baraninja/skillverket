@@ -13,6 +13,7 @@ supports_skills:
 - ai-agentutvardering
 - konsekvensanalys
 - riskanalys
+- konsekvensbedomning-dataskydd
 supports_claims:
 - IMY:s förteckning anger när en konsekvensbedömning avseende dataskydd alltid krävs, t.ex. vid innovativ teknik i kombination med andra kriterier
 limitations: ''

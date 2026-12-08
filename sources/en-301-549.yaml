@@ -11,6 +11,7 @@ last_checked: '2026-12-08'
 next_check: '2027-06-08'
 supports_skills:
 - malgruppsanpassning
+- kravspecifikation
 supports_claims:
 - EN 301 549 är den harmoniserade standarden för tillgänglighet i IKT och grunden för DOS-lagens krav
 - Version 4.1.1 flyttar webbaslinjen från WCAG 2.1 till WCAG 2.2

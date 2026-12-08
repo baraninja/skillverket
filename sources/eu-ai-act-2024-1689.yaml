@@ -10,8 +10,11 @@ license_or_reuse: EU-rättsakt – fri återanvändning med källangivelse (komm
 last_checked: '2026-12-08'
 next_check: '2027-06-08'
 supports_skills:
+- konsekvensanalys
 - ai-agentutvardering
 - riskanalys
+- kravspecifikation
+- konsekvensbedomning-dataskydd
 supports_claims:
 - AI-förordningen trädde i kraft den 1 augusti 2024
 - Förbjudna AI-praktiker och kravet på AI-kunnighet gäller från 2 februari 2025
