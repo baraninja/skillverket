@@ -59,7 +59,7 @@ def test_version_mismatch(skill_copy):
 
 def test_status_requires_evidence(skill_copy):
     p = skill_copy / "metadata.yaml"
-    p.write_text(p.read_text(encoding="utf-8").replace("status: strukturellt-verifierad", "status: manskligt-metodgranskad"), encoding="utf-8")
+    p.write_text(re.sub(r"(?m)^status: .*$", "status: manskligt-metodgranskad", p.read_text(encoding="utf-8")), encoding="utf-8")
     errs = errors_for(skill_copy)
     assert any("testresultat" in e for e in errs)
     assert any("ai_method_review" in e for e in errs)
