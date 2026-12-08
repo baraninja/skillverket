@@ -1,0 +1,59 @@
+id: risk-och-sarbarhetsanalys
+version: 0.1.0
+name:
+  sv: Risk- och sårbarhetsanalys
+  en: Risk and vulnerability assessment (civil preparedness)
+summary:
+  sv: Planera, genomföra och granska risk- och sårbarhetsanalyser för kommuner, regioner och statliga myndigheter med aktuellt regelverk, beroende- och förmågeanalys och skydd av känsliga uppgifter.
+  en: Plan, conduct and review risk and vulnerability assessments for Swedish municipalities, regions and agencies with current rules, dependency and capability analysis and protection of sensitive information.
+category: welfare-public-services
+tags: [RSA, risk- och sårbarhetsanalys, krisberedskap, civilt försvar, höjd beredskap, samhällsviktig verksamhet, LEH, MCF]
+audiences: [utredare, analytiker, chefer, informationssakerhetsspecialister, verksamhetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hur lägger vi upp RSA-arbetet 2027 när LEH ersätts?
+  - Granska vårt RSA-utkast.
+  - Ta fram scenarier för höjd beredskap till vår RSA.
+  - Vilka beroenden ska vi kartlägga för hemtjänsten?
+inputs:
+  - Typ av organisation och var i cykeln arbetet är
+  - Tidigare RSA och uppföljning (avidentifierad eller på generisk nivå)
+  - Lokala styrdokument för beredskap
+outputs:
+  - Processplan och workshopupplägg
+  - Arbetsblad för samhällsviktig verksamhet, beroenden och förmåga
+  - Scenarier
+  - Disposition och granskningskommentarer
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [document_analysis]
+risk:
+  class: hog
+  notes: RSA innehåller uppgifter som kan omfattas av sekretess (18 kap. 13 § OSL) och säkerhetsskydd. Skillen arbetar på generisk nivå, avråder från att mata in sårbarhetsdetaljer i externa AI-tjänster och lämnar förmågebedömning, sekretessbedömning och fastställande till ansvariga. Regelverket ändras 2027 (ny lag ersätter LEH) och föreskrifter saknas – hänvisningar har kontrolldatum.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources:
+  - leh-2006-544
+  - prop-2026-27-5-lkrb
+  - mcffs-2026-9-upphavande-rsa-kommuner
+  - mcf-risk-och-sarbarhetsanalyser
+  - regeringen-pm-msb-blir-mcf-2025
+  - forordning-2022-524-beredskap
+  - msbfs-2024-5
+  - osl-2009-400
+  - cox-2008-risk-matrices
+  - skr
+upstream: []
+related: [riskanalys, scenarioanalys, informationsklassning, sakerhetsgranskning, offentlighet-sekretess, workshopdesign, kommunanalys, beslutsunderlag]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version. Regelläget kontrollerat 2026-12-08 (prop. 2026/27:5 antagen, ny lag från 2027-01-01; MCFFS 2026:9; MCF).}
