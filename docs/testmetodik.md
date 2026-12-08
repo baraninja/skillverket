@@ -44,7 +44,7 @@ Produktionsskills, som presentationer, kartor, infografik, diagram och dokument,
 |---|---|---|---|
 | 1. Filproduktion | Skripten producerar giltiga filer från en specifikation | `aiv demos`, `pytest tests/skills` | Galleriets `logg.txt`, testresultat |
 | 2. Struktur och redigerbarhet | Native-objekt (diagram, former, tabeller och formatmallar), inga element utanför ytan och inga överlapp, teckenstorlek, kontrast, alt-text, läsordning, kartintegritet (alla 290 kommuner, matchning på kod, klasser som täcker data) och siffror mot källa | Skripten i `visuell-granskning`, `kartvisualisering/scripts/kartgranskning.py`, python-pptx, python-docx och openpyxl | Granskningsrapporter i JSON |
-| 3. Rendering och visuell bedömning | Hierarki, typografi, grid, färg, luft och om resultatet håller professionell nivå | Rendering med Chrome eller pptx-förhandsrenderaren, därefter bedömning efter rubriken nedan | Förhandsbilder och bedömning |
+| 3. Rendering och visuell bedömning | Hierarki, typografi, grid, färg, luft och om resultatet håller professionell nivå | Rendering med Chrome (SVG/HTML) och LibreOffice (pptx/docx/xlsx, `aiv demos`); den egna pptx-renderaren som reserv. Därefter bedömning efter rubriken nedan | Förhandsbilder och bedömning |
 | 4. Modelljämförelse | Om modellen med skill producerar bättre specifikationer och resultat än utan | `aiv eval` med villkoren baseline, generisk, skill och skill-refs | `tests/comparative/runs/` |
 
 **Rubrik för visuell kvalitet** (0–2 poäng per kriterium):

@@ -393,12 +393,18 @@
    "files": [
     "beslutsunderlag-exempelkommun.docx"
    ],
-   "previews": [],
+   "previews": [
+    "forhand-beslutsunderlag-exempelkommun-01.png",
+    "forhand-beslutsunderlag-exempelkommun-02.png",
+    "forhand-beslutsunderlag-exempelkommun-03.png",
+    "forhand-beslutsunderlag-exempelkommun-04.png",
+    "forhand-beslutsunderlag-exempelkommun-05.png"
+   ],
    "descriptions": {
     "beslutsunderlag-exempelkommun.docx": "Word-dokument: 50 stycken, 2 tabeller, 2 bilder. Rubriker: Sammanfattning; Bakgrund; Alternativ; Kostnad per alternativ; Bedömning och rekommendation; Risker och osäkerheter; Konsekvenser; Noter"
    },
    "status": "ok",
-   "renderer_note": null
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "dokumentdesign",
@@ -414,12 +420,16 @@
    "files": [
     "hemtjanst-kortrapport.docx"
    ],
-   "previews": [],
+   "previews": [
+    "forhand-hemtjanst-kortrapport-01.png",
+    "forhand-hemtjanst-kortrapport-02.png",
+    "forhand-hemtjanst-kortrapport-03.png"
+   ],
    "descriptions": {
     "hemtjanst-kortrapport.docx": "Word-dokument: 30 stycken, 1 tabeller, 1 bilder. Rubriker: Sammanfattning; Kostnad per hemtjänsttagare; Beviljade timmar; Tolkning och förbehåll; Noter"
    },
    "status": "ok",
-   "renderer_note": null
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "excel-rapport",
@@ -433,12 +443,19 @@
    "files": [
     "budget-exempelkommun.xlsx"
    ],
-   "previews": [],
+   "previews": [
+    "forhand-budget-exempelkommun-01.png",
+    "forhand-budget-exempelkommun-02.png",
+    "forhand-budget-exempelkommun-03.png",
+    "forhand-budget-exempelkommun-04.png",
+    "forhand-budget-exempelkommun-05.png",
+    "forhand-budget-exempelkommun-06.png"
+   ],
    "descriptions": {
     "budget-exempelkommun.xlsx": "Excel-arbetsbok: Översikt (62×13, 4 diagram); Utfall (12×12, 1 diagram); Budget (12×12, 0 diagram); Avvikelse (13×12, 1 diagram); Data (101×4, 0 diagram); Om data (37×3, 0 diagram)"
    },
    "status": "ok",
-   "renderer_note": null
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "excel-rapport",
@@ -454,12 +471,19 @@
    "files": [
     "hemtjanst-kolada.xlsx"
    ],
-   "previews": [],
+   "previews": [
+    "forhand-hemtjanst-kolada-01.png",
+    "forhand-hemtjanst-kolada-02.png",
+    "forhand-hemtjanst-kolada-03.png",
+    "forhand-hemtjanst-kolada-04.png",
+    "forhand-hemtjanst-kolada-05.png",
+    "forhand-hemtjanst-kolada-06.png"
+   ],
    "descriptions": {
     "hemtjanst-kolada.xlsx": "Excel-arbetsbok: Översikt (59×13, 4 diagram); Kostnad (17×10, 1 diagram); Täckning 80+ (16×9, 1 diagram); Timmar (17×9, 1 diagram); Data (148×7, 0 diagram); Om data (42×3, 0 diagram)"
    },
    "status": "ok",
-   "renderer_note": null
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "grafisk-profil",
@@ -482,7 +506,7 @@
     "exempelkommun-mall.pptx": "PowerPoint: 3 bilder, 13.33×7.5 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "grafisk-profil",
@@ -518,12 +542,14 @@
    "files": [
     "exempelkommun-mall.docx"
    ],
-   "previews": [],
+   "previews": [
+    "forhand-exempelkommun-mall-01.png"
+   ],
    "descriptions": {
     "exempelkommun-mall.docx": "Word-dokument: 10 stycken, 0 tabeller, 0 bilder. Rubriker: Rubrik 1 – avsnitt; Rubrik 2 – underavsnitt; Rubrik 3 – del av underavsnitt"
    },
    "status": "ok",
-   "renderer_note": null
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "infografik",
@@ -547,7 +573,7 @@
     "befolkning-sverige-2025.pptx": "PowerPoint: 1 bilder, 8.27×11.69 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "infografik",
@@ -571,7 +597,7 @@
     "bostadsbyggande-isometrisk.pptx": "PowerPoint: 1 bilder, 11.69×8.27 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "infografik",
@@ -596,7 +622,7 @@
     "lagstiftningskedjan-tidslinje.pptx": "PowerPoint: 1 bilder, 13.33×7.5 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "kartvisualisering",
@@ -771,7 +797,7 @@
     "keynote.pptx": "PowerPoint: 11 bilder, 13.33×7.5 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "presentationsdesign",
@@ -799,7 +825,7 @@
     "namndunderlag.pptx": "PowerPoint: 11 bilder, 13.33×7.5 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "presentationsforbattring",
@@ -828,7 +854,7 @@
     "innan.pptx": "PowerPoint: 7 bilder, 10.0×7.5 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "presentationsforbattring",
@@ -856,7 +882,7 @@
     "efter-automatiskt.pptx": "PowerPoint: 7 bilder, 10.0×7.5 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "visuell-granskning",
@@ -886,7 +912,7 @@
     "bristfallig.pptx": "PowerPoint: 6 bilder, 13.33×7.5 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "visuell-granskning",
@@ -930,7 +956,7 @@
     "arendesystem-gantt.pptx": "PowerPoint: 1 bilder, 13.33×7.5 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "visuella-diagram",
@@ -956,7 +982,7 @@
     "bygglov-simbana.pptx": "PowerPoint: 1 bilder, 26.13×9.51 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "visuella-diagram",
@@ -979,7 +1005,7 @@
     "forsorjningsstod-tjanstekarta.pptx": "PowerPoint: 1 bilder, 13.33×7.5 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "visuella-diagram",
@@ -1003,7 +1029,7 @@
     "socialforvaltning-organisation.pptx": "PowerPoint: 1 bilder, 13.33×7.5 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "webbpresentation",

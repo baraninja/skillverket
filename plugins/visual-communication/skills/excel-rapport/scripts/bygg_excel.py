@@ -54,6 +54,26 @@ FMT = {"heltal": "#,##0", "tal1": "#,##0.0", "tal2": "#,##0.00", "procent": "0.0
        "andel": '0.0', "forandring": '"▲ "+0.0 %;"▼ "-0.0 %;0.0 %'}
 
 
+def chart_title(text: str, width_cm: float = 16):
+    """Diagramrubrik med teckenstorlek anpassad till bredden, så att den inte klipps (Excel och LibreOffice radbryter inte alltid)."""
+    from openpyxl.chart.text import RichText, Text
+    from openpyxl.chart.title import Title
+    from openpyxl.drawing.text import CharacterProperties, Paragraph, ParagraphProperties, RegularTextRun
+    # ungefär 0,21 cm per tecken vid 12 pt; krymp till minst 9 pt
+    size = max(9, min(13, int(12 * width_cm / max(1, len(text) * 0.21 + 1))))
+    cp = CharacterProperties(sz=size * 100, b=True)
+    para = Paragraph(pPr=ParagraphProperties(defRPr=cp), r=[RegularTextRun(rPr=cp, t=text)])
+    return Title(tx=Text(rich=RichText(p=[para])), overlay=False)
+
+
+def labels(**on):
+    """Dataetiketter med alla flaggor uttryckligen satta – utelämnade flaggor tolkas olika av Excel och LibreOffice."""
+    from openpyxl.chart.label import DataLabelList
+    flags = dict(showLegendKey=False, showVal=False, showCatName=False, showSerName=False, showPercent=False, showBubbleSize=False)
+    flags.update(on)
+    return DataLabelList(**flags)
+
+
 def hx(h: str) -> str:
     return h.lstrip("#").upper()
 
@@ -403,7 +423,7 @@ class XL:
 
     # ---------------------------------------------------------- diagram
     def _style_chart(self, ch, title, y_title=None, x_title=None, y_fmt=None, legend="b"):
-        ch.title = title
+        ch.title = chart_title(title, 16) if title else None
         ch.style = 2
         ch.height = 7.5
         ch.width = 16
@@ -497,8 +517,7 @@ class XL:
                     s.dPt.append(dp)
                 ch.x_axis.scaling.orientation = "maxMin"
                 self._style_chart(ch, title, spec.get("y_title"), None, y_fmt, legend=None)
-                s.dLbls = DataLabelList()
-                s.dLbls.showVal = True
+                s.dLbls = labels(showVal=True)
                 s.dLbls.numFmt = y_fmt
             else:
                 from openpyxl.chart.marker import DataPoint
@@ -507,12 +526,8 @@ class XL:
                     dp.graphicalProperties.solidFill = self.palette[i % len(self.palette)]
                     dp.graphicalProperties.line.solidFill = "FFFFFF"
                     s.dPt.append(dp)
-                s.dLbls = DataLabelList()
-                s.dLbls.showPercent = True
-                s.dLbls.showCatName = True
-                s.dLbls.showVal = False
-                s.dLbls.showLeaderLines = True
-                ch.title = title
+                s.dLbls = labels(showPercent=True, showCatName=True, showLeaderLines=True)
+                ch.title = chart_title(title, 12)
                 ch.height, ch.width = 9, 12
                 ch.legend = None
                 if len(info["rows"]) > 6:
@@ -668,12 +683,19 @@ class XL:
             ws.conditional_formatting.add(f"C{hr + 1}:{get_column_letter(col)}{hr + len(periods)}",
                                           FormulaRule(formula=[f"ISNA(C{hr + 1})"], font=Font(color=self.c["missing"])))
         # diagram
+        # Bredden räknas från kolumnerna B–G (vänster) och H–M (höger) så att diagrammen inte överlappar.
+        def cols_cm(first, last):
+            # Excel: teckenbredd w ≈ (w * 7 + 5) px vid Calibri 11, 96 dpi
+            return sum(((ws.column_dimensions[get_column_letter(c)].width or 8.43) * 7 + 5) / 96 * 2.54 for c in range(first, last + 1))
+        chart_w = min(cols_cm(2, 7), cols_cm(8, 13)) - 0.3
         for k, chs in enumerate(d.get("charts", [])):
             anchor = f"{'B' if k % 2 == 0 else 'H'}{chart_row + (k // 2) * 18}"
             ch = self._dash_chart(chs, ws, hr, periods or [], series_cols, sel_cell)
             if ch is not None:
-                ch.width = 15.8
+                ch.width = chart_w
                 ch.height = 8.6
+                if chs.get("title"):
+                    ch.title = chart_title(chs["title"], chart_w)
                 ws.add_chart(ch, anchor)
         ws.freeze_panes = "A7" if sel else None
         self._print(ws, landscape=True)
@@ -738,7 +760,7 @@ class XL:
             mx, my = self.matrices[chs["x"]["matrix"]], self.matrices[chs["y"]["matrix"]]
             sc = ScatterChart()
             sc.style = 2
-            sc.title = chs["title"]
+            sc.title = chart_title(chs["title"], 15.8)
             xs = Reference(mx["ws"], min_col=mx["last_col"], min_row=mx["first_row"], max_row=mx["last_row"])
             ys = Reference(my["ws"], min_col=my["last_col"], min_row=my["first_row"], max_row=my["last_row"])
             s = Series(ys, xs, title=chs.get("series_title", "Kommuner"))
@@ -747,9 +769,7 @@ class XL:
             s.marker.graphicalProperties = GraphicalProperties(solidFill=self.c["accent"])
             s.marker.graphicalProperties.line.solidFill = self.c["accent"]
             s.graphicalProperties.line.noFill = True
-            s.dLbls = DataLabelList()
-            s.dLbls.showVal = False
-            s.dLbls.showSerName = False
+            s.dLbls = None
             sc.series.append(s)
             sc.x_axis.title = chs.get("x_title")
             sc.y_axis.title = chs.get("y_title")

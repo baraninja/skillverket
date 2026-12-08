@@ -6,8 +6,10 @@ och beskrivs i website/gallery/gallery.json, som webbplatsen läser.
 
 Förhandsvisningar:
 - .svg och .html renderas till PNG med headless Chrome (om Chrome finns; sökväg via AIV_CHROME).
-- .pptx renderas med shared/scripts/pptx_forhandsvisning.py (approximativ rendering) och därefter Chrome.
-- .png kopieras. .docx och .xlsx får ingen bild, men en strukturbeskrivning.
+- .pptx, .docx och .xlsx renderas med LibreOffice (headless, till PDF) och pypdfium2 (PDF till PNG) om de finns
+  (sökväg via AIV_SOFFICE). Annars renderas .pptx med shared/scripts/pptx_forhandsvisning.py (approximativ) och
+  .docx/.xlsx får bara en strukturbeskrivning. LibreOffice är en oberoende rendering – inte PowerPoints, Words eller Excels.
+- .png kopieras.
 Inga nätverksanrop görs av körningen; skript som försöker nå nätet bryter mot skillstandarden.
 """
 from __future__ import annotations
@@ -46,6 +48,44 @@ def screenshot(src: Path, png: Path, size: tuple[int, int] = (1600, 900)) -> boo
     return png.exists() and png.stat().st_size > 0
 
 
+def soffice() -> str | None:
+    c = os.environ.get("AIV_SOFFICE")
+    if c and Path(c).exists():
+        return c
+    for c in (shutil.which("soffice"), "/Applications/LibreOffice.app/Contents/MacOS/soffice"):
+        if c and Path(c).exists():
+            return c
+    return None
+
+
+def office_preview(file: Path, dest: Path, max_pages: int = 6) -> list[str]:
+    """Renderar en Office-fil via LibreOffice (PDF) och pypdfium2 (PNG). Tom lista om verktygen saknas."""
+    exe = soffice()
+    try:
+        import pypdfium2 as pdfium
+    except ImportError:
+        return []
+    if not exe:
+        return []
+    out = []
+    with tempfile.TemporaryDirectory() as td:
+        prof = Path(td) / "profil"
+        subprocess.run([exe, f"-env:UserInstallation={prof.as_uri()}", "--headless", "--convert-to", "pdf", "--outdir", td, str(file)],
+                       capture_output=True, timeout=300)
+        pdf = Path(td) / (file.stem + ".pdf")
+        if not pdf.exists():
+            return []
+        doc = pdfium.PdfDocument(str(pdf))
+        for i in range(min(len(doc), max_pages)):
+            page = doc[i]
+            scale = 1600 / page.get_width() if page.get_width() > page.get_height() else 1100 / page.get_width()
+            target = dest / f"forhand-{file.stem}-{i + 1:02d}.png"
+            page.render(scale=scale).to_pil().save(target)
+            out.append(target.name)
+        doc.close()
+    return out
+
+
 def svg_size(path: Path) -> tuple[int, int]:
     head = path.read_text(encoding="utf-8", errors="ignore")[:2000]
     w = re.search(r'<svg[^>]*\swidth="([\d.]+)', head)
@@ -77,6 +117,8 @@ def preview(file: Path, dest: Path, viewport: tuple[int, int]) -> list[str]:
         target = dest / f"forhand-{file.stem}.png"
         if screenshot(file, target, viewport):
             out.append(target.name)
+    elif suf in {".pptx", ".docx", ".xlsx"} and (lo := office_preview(file, dest)):
+        out += lo
     elif suf == ".pptx":
         renderer = core.SHARED_DIR / "scripts" / "pptx_forhandsvisning.py"
         if renderer.exists():
@@ -114,6 +156,14 @@ def describe(file: Path) -> str | None:
     return None
 
 
+def renderer_note(files: list[str]) -> str | None:
+    if not any(f.endswith((".pptx", ".docx", ".xlsx")) for f in files):
+        return None
+    if soffice():
+        return "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
+    return "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+
+
 def run_skill(s: core.Skill, cli_pkg: Path, only: str | None = None) -> list[dict]:
     spec = core.load_yaml(s.path / "tests" / "demo.yaml") or {}
     entries = []
@@ -147,7 +197,10 @@ def run_skill(s: core.Skill, cli_pkg: Path, only: str | None = None) -> list[dic
                     log += f"\n[saknas: {name}]"
         previews, descriptions = [], {}
         vp = tuple(demo.get("viewport", [1600, 900]))
-        for name in ([demo["preview"]] if isinstance(demo.get("preview"), str) else demo.get("preview", [])):
+        wanted = [demo["preview"]] if isinstance(demo.get("preview"), str) else demo.get("preview")
+        if wanted is None:  # utan angiven förhandsvisning: rendera Office-filerna om LibreOffice finns
+            wanted = [f for f in files if f.endswith((".docx", ".xlsx"))] if soffice() else []
+        for name in wanted:
             if (dest / name).exists():
                 previews += preview(dest / name, dest, vp)
         for f in files:
@@ -162,7 +215,7 @@ def run_skill(s: core.Skill, cli_pkg: Path, only: str | None = None) -> list[dic
             "title": demo.get("title", demo["id"]), "description": demo.get("description", ""),
             "expression": demo.get("expression"), "data_sources": demo.get("data_sources", []),
             "files": files, "previews": previews, "descriptions": descriptions, "status": status,
-            "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints." if any(f.endswith(".pptx") for f in files) else None,
+            "renderer_note": renderer_note(files),
         })
     return entries
 

@@ -60,7 +60,7 @@ Passar inte:
 ## Galleri och distributionspaket
 
 - Kör `aiv demos` före release så att galleriet (`website/gallery/`) speglar aktuella skript; checka in resultaten. Demos med status `fel` stoppar releasen.
-- Kontrollera att varje demo anger datakälla eller är märkt som fiktiv, och att förhandsvisningar av pptx är märkta som approximativa.
+- Kontrollera att varje demo anger datakälla eller är märkt som fiktiv, och att förhandsbilder av Office-filer anger renderaren (LibreOffice, eller AI-verkstadens approximativa pptx-renderare om LibreOffice saknas).
 - Kör `aiv m365-check` (med Microsofts scheman om möjligt) och bifoga resultatet i releaseanteckningen. Organisationspaket publiceras bara som filer i release-utkastet – ingen uppladdning till någon tenant utan uttryckligt godkännande.
 
 ## Utan verktyg

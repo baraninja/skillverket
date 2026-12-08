@@ -351,7 +351,7 @@ def gallery_page(demos: list[dict]) -> str:
 <p class="lead">{len(ok)} verkliga resultat som skillsens skript har producerat: presentationer, kartor, infografik, diagram, dashboards och dokument.
 Alla filer går att ladda ner och redigera.</p>
 <p><small>Siffror i exemplen kommer från offentliga källor, som anges i varje fil, eller är tydligt märkta som fiktiva. Förhandsbilder av
-PowerPoint-filer ritas av AI-verkstadens egen förhandsrenderare och kan skilja sig något från PowerPoint.</small></p>
+PowerPoint-, Word- och Excel-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office. Varje kort anger hur bilden är framtagen.</small></p>
 <form class="filters inline" id="gallery-filter" aria-label="Filtrera galleriet"><fieldset><legend>Filformat</legend>{chips}</fieldset></form>
 <ul class="gallery" id="gallery">{gallery_cards(ok, "../")}</ul>"""
 
