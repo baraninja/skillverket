@@ -26,7 +26,7 @@ jobs:
       - name: Säkerhetsskanning
         run: python -m tooling.aiv scan
       - name: Tester av verktygen och skillskripten
-        run: python -m pytest -q tests
+        run: python -m pytest -q
       - name: Bygg (stabil kanal)
         run: python -m tooling.aiv build
       - name: Genererade filer är i synk med källan
