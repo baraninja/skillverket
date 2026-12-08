@@ -69,7 +69,13 @@ Ingen form är provad i en riktig Microsoft 365-tenant. Status för M365 är dä
 - `aiv m365-check`: 53 app-paket kontrollerade mot Microsofts scheman (teams 1.28 och deklarativ agent v1.9), 0 fel. Ett negativt test bekräftade att kontrollen fångar fel.
 - `aiv check-reproducible`: 335 filer med identiska kontrollsummor.
 - **Galleriet:** 47 demos och 42 förhandsbilder (`website/gallery/`, webbplatsens sida *Galleri*). Jag har granskat alla bilder visuellt. Stickprov på siffror (SCB-presentationen: 34 %, 146 000, "tre gånger") stämmer mot underlaget.
-- **Jämförande modellutvärdering** av kartvisualisering, presentationsdesign och visuell-granskning med villkoren baseline, skill och skill-m365: se `docs/testresultat/2026-12-08-visuella-skills.md`. Ingen status har höjts på grund av den.
+- **Jämförande modellutvärdering** (`docs/testresultat/2026-12-08-visuella-skills.md`)
+  - Upplägg: kartvisualisering, presentationsdesign och visuell-granskning, 42 körningar per villkor, en upprepning. Haiku är testad modell och Sonnet är blindad bedömare. Körningarna gjordes utan verktyg.
+  - Andel godkända: baseline 7 %, skill 33 %, skill-m365 40 %.
+  - Medelbetyg (1–5): baseline 2,7–3,2, med skill 3,5–3,9.
+  - Tolkning: skillsen ger en tydlig förbättring. Den absoluta andelen godkända är ändå låg. Det beror på att kriterierna är strikta och att produktionsskillsens styrka, skripten, inte kan användas när testet körs utan verktyg. Fallen av typen *saknade-verktyg* och *samverkan* misslyckades under alla villkor och bör ses över, både testfallen och skilltexten.
+  - M365-utgåvan presterar i nivå med CLI-utgåvan. Det tyder på att plattformsfiltreringen inte tar bort något väsentligt.
+  - Urvalet är litet och bedömningen är gjord av AI. Ingen status har höjts på grund av utvärderingen.
 
 ## 7. Upstream och licensavvägningar
 
