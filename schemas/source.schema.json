@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI-verkstaden method source (sources/<id>.yaml)",
+  "type": "object",
+  "required": ["id", "title", "author_org", "type", "normative_status", "last_checked", "verification_status"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+    "title": {"type": "string"},
+    "author_org": {"type": "string"},
+    "url": {"type": ["string", "null"]},
+    "type": {"enum": ["lag", "forordning", "foreskrift", "eu-rattsakt", "officiell-vagledning", "standard", "forskning-peer-reviewed", "metodhandbok", "etablerad-praxis", "verktyg", "statistik", "bok"]},
+    "normative_status": {"enum": ["rattsligt-krav", "officiell-rekommendation", "forskningsbaserad-metodik", "etablerad-praxis", "ai-verkstadens-rekommendation"]},
+    "published": {"type": ["string", "integer", "null"]},
+    "version": {"type": ["string", "null"]},
+    "license_or_reuse": {"type": ["string", "null"]},
+    "last_checked": {"type": "string"},
+    "next_check": {"type": ["string", "null"]},
+    "supports_skills": {"type": "array", "items": {"type": "string"}},
+    "supports_claims": {"type": "array", "items": {"type": "string"}},
+    "limitations": {"type": ["string", "null"]},
+    "verification_status": {"enum": ["verified", "partially-verified", "unverified"]},
+    "upstream_commit": {"type": ["string", "null"]}
+  }
+}

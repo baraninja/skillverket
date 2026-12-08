@@ -1,0 +1,19 @@
+name: Felrapport
+description: Rapportera fel i en skill eller i verktygen
+labels: [fel]
+body:
+  - type: markdown
+    attributes: {value: "Klistra inte in personuppgifter eller sekretessbelagd information. Säkerhetsbrister rapporteras enligt SECURITY.md."}
+  - type: input
+    id: skill
+    attributes: {label: Skill (id) och version}
+  - type: dropdown
+    id: plattform
+    attributes: {label: Plattform, options: [Claude Code, Codex, Gemini CLI, Microsoft 365 Copilot, Annan]}
+  - type: textarea
+    id: vad
+    attributes: {label: Vad frågade du och vad blev fel?}
+    validations: {required: true}
+  - type: textarea
+    id: forvantat
+    attributes: {label: Vad förväntade du dig?}

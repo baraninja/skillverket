@@ -1,0 +1,14 @@
+name: Ny eller ändrad källa
+description: Föreslå en metodkälla eller rapportera en inaktuell källa
+labels: [kalla]
+body:
+  - type: input
+    id: titel
+    attributes: {label: Titel och utgivare}
+    validations: {required: true}
+  - type: input
+    id: url
+    attributes: {label: URL}
+  - type: textarea
+    id: varfor
+    attributes: {label: Vilka skills och påståenden stöder källan, eller vad har ändrats?}

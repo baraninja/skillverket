@@ -1,0 +1,8 @@
+# Projektinställningar som byggsystemet använder.
+name: ai-verkstaden
+display_name: AI-verkstaden
+version: 0.1.0            # marketplace-version (semver). Höjs vid varje release.
+github_repo: baraninja/ai-verkstaden   # ändras om repositoryt flyttas till en organisation
+default_branch: main
+website_url: null          # sätts när webbplatsen driftsätts (kräver godkännande)
+owner_name: AI-verkstaden (förvaltningsgrupp under bildande)

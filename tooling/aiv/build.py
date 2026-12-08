@@ -1,0 +1,325 @@
+"""Bygger normaliserade skillpaket, maskinläsbara register, plattformsexporter och webbplats.
+
+Allt genereras från skills/, sources/ och registry/*.yaml. Bygget är deterministiskt:
+samma källträd ger byte-identiska paket (fasta tidsstämplar, sorterad ordning).
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import os
+import shutil
+import subprocess
+import tempfile
+import zipfile
+from pathlib import Path
+
+from . import core
+from .validate import Report, validate_skill, planned_ids
+
+BUILD_DIR = core.ROOT / "build"
+DIST_DIR = core.ROOT / "dist"
+EXCLUDE_TOP = {"tests", "metadata.yaml", "README.md"}
+ZIP_EPOCH = (1980, 1, 1, 0, 0, 0)
+STATUS_STABLE_MIN = "strukturellt-verifierad"
+LICENSE_FILES = {"CC-BY-4.0": "CC-BY-4.0.txt", "Apache-2.0": "Apache-2.0.txt", "MIT": "MIT.txt"}
+
+
+def build_date() -> str:
+    """Datum för bygget: SOURCE_DATE_EPOCH, annars senaste commit, annars fast datum."""
+    if os.environ.get("SOURCE_DATE_EPOCH"):
+        import datetime as dt
+        return dt.datetime.fromtimestamp(int(os.environ["SOURCE_DATE_EPOCH"]), dt.UTC).date().isoformat()
+    try:
+        out = subprocess.run(["git", "log", "-1", "--format=%cs"], cwd=core.ROOT, capture_output=True, text=True, check=True)
+        if out.stdout.strip():
+            return out.stdout.strip()
+    except Exception:  # noqa: BLE001
+        pass
+    return "1970-01-01"
+
+
+# ---------------------------------------------------------------- urval
+
+def select_skills(channel: str) -> tuple[list[core.Skill], dict[str, list[str]]]:
+    """Väljer skills för en kanal. Stabil kanal: strukturellt verifierade utan valideringsfel."""
+    skills = core.discover_skills()
+    ids = {s.id for s in skills}
+    planned = planned_ids()
+    selected, problems = [], {}
+    for s in skills:
+        rep = Report()
+        validate_skill(s, rep, ids, planned)
+        st = s.meta.get("status", "kandidat")
+        if st in {"avvecklad", "kandidat"}:
+            continue
+        if channel == "stable":
+            if rep.errors:
+                problems[s.id] = rep.errors
+                continue
+            if core.status_rank(st) < core.status_rank(STATUS_STABLE_MIN) and st != "behover-uppdateras":
+                continue
+        selected.append(s)
+    return selected, problems
+
+
+# ---------------------------------------------------------------- normaliserat paket
+
+def render_sources_md(skill: core.Skill) -> str:
+    srcs = core.sources()
+    labels = {
+        "rattsligt-krav": "Rättsliga krav",
+        "officiell-rekommendation": "Officiella rekommendationer och vägledningar",
+        "forskningsbaserad-metodik": "Forskningsbaserad metodik",
+        "etablerad-praxis": "Etablerad praxis",
+        "ai-verkstadens-rekommendation": "AI-verkstadens rekommendationer",
+    }
+    groups: dict[str, list[dict]] = {k: [] for k in labels}
+    for sid in skill.meta.get("sources", []):
+        if sid in srcs:
+            groups.setdefault(srcs[sid].get("normative_status", "etablerad-praxis"), []).append(srcs[sid])
+    lines = [
+        f"# Källor för {skill.meta['name']['sv']}",
+        "",
+        "Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.",
+        "Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.",
+        "",
+    ]
+    for key, label in labels.items():
+        items = groups.get(key) or []
+        if not items:
+            continue
+        lines += [f"## {label}", ""]
+        for src in items:
+            year = f" ({src['published']})" if src.get("published") else ""
+            ver = f", {src['version']}" if src.get("version") else ""
+            url = f" – {src['url']}" if src.get("url") else ""
+            lines.append(f"- **{src['title']}**{ver}. {src['author_org']}{year}{url}")
+            claims = src.get("supports_claims") or []
+            for c in claims[:3]:
+                lines.append(f"  - Stöder: {c}")
+            if src.get("limitations"):
+                lines.append(f"  - Begränsning: {src['limitations']}")
+            if src.get("verification_status") != "verified":
+                lines.append(f"  - Verifieringsstatus: {src.get('verification_status')} – kontrollera uppgiften.")
+        lines.append("")
+    lines.append(f"Senast genererad: {build_date()}.")
+    return "\n".join(lines) + "\n"
+
+
+def normalized_package(skill: core.Skill, dest_root: Path) -> Path:
+    """Skapar en plattformsneutral Agent Skills-mapp: SKILL.md + resurser + injicerade filer."""
+    dest = dest_root / skill.id
+    if dest.exists():
+        shutil.rmtree(dest)
+    for p in skill.files():
+        rel = p.relative_to(skill.path)
+        if rel.parts[0] in EXCLUDE_TOP:
+            continue
+        out = dest / rel
+        out.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(p, out)
+    refs = dest / "references"
+    refs.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(core.SHARED_DIR / "policies" / "ai-verkstaden-principer.md", refs / "ai-verkstaden-principer.md")
+    (refs / "kallor.md").write_text(render_sources_md(skill), encoding="utf-8")
+    lic = skill.meta.get("license", "CC-BY-4.0")
+    lic_file = core.ROOT / "LICENSES" / LICENSE_FILES.get(lic, "CC-BY-4.0.txt")
+    notice = (
+        f"{skill.meta['name']['sv']} ({skill.id}) version {skill.meta['version']}\n"
+        f"Del av AI-verkstaden. Licens: {lic}.\n"
+        "Källkod och ändringshistorik: se projektets repository.\n"
+    )
+    for u in skill.meta.get("upstream", []):
+        if u.get("relation") == "adapted":
+            notice += f"Innehåller material bearbetat från {u['repo']} ({u['path']} @ {u['commit'][:12]}), licens {u['license']}.\n"
+    notice += "\n" + "=" * 72 + "\n\n"
+    (dest / "LICENSE.txt").write_text(notice + lic_file.read_text(encoding="utf-8"), encoding="utf-8")
+    return dest
+
+
+def deterministic_zip(src_dir: Path, zip_path: Path, prefix: str | None = None):
+    """ZIP med sorterade poster, fast tidsstämpel och fasta rättigheter."""
+    zip_path.parent.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+        for p in sorted(src_dir.rglob("*")):
+            if not p.is_file():
+                continue
+            rel = p.relative_to(src_dir).as_posix()
+            arc = f"{prefix}/{rel}" if prefix else rel
+            info = zipfile.ZipInfo(arc, date_time=ZIP_EPOCH)
+            info.external_attr = 0o644 << 16
+            info.compress_type = zipfile.ZIP_DEFLATED
+            z.writestr(info, p.read_bytes())
+
+
+def tree_hash(d: Path) -> str:
+    h = hashlib.sha256()
+    for p in sorted(d.rglob("*")):
+        if p.is_file():
+            h.update(p.relative_to(d).as_posix().encode())
+            h.update(b"\0")
+            h.update(p.read_bytes())
+    return h.hexdigest()
+
+
+# ---------------------------------------------------------------- register
+
+def skill_record(s: core.Skill, pkg_dir: Path, zip_path: Path) -> dict:
+    m = s.meta
+    tax = core.taxonomy()
+    cat = next((c for c in tax["categories"] if c["id"] == m["category"]), {})
+    res = None
+    rd = s.path / "tests" / "results"
+    if rd.exists() and list(rd.glob("*.json")):
+        res = json.loads(sorted(rd.glob("*.json"))[-1].read_text(encoding="utf-8"))
+    cases = core.load_yaml(s.path / "tests" / "cases.yaml") if (s.path / "tests" / "cases.yaml").exists() else {"cases": []}
+    return {
+        "id": s.id,
+        "version": m["version"],
+        "name": m["name"],
+        "summary": m["summary"],
+        "description": s.frontmatter.get("description", ""),
+        "category": m["category"],
+        "category_name": {"sv": cat.get("sv"), "en": cat.get("en")},
+        "tags": m.get("tags", []),
+        "audiences": m.get("audiences", []),
+        "sectors": m.get("sectors", []),
+        "domains": m.get("domains", []),
+        "example_prompts": m.get("example_prompts", []),
+        "inputs": m.get("inputs", []),
+        "outputs": m.get("outputs", []),
+        "languages": m.get("languages", ["sv"]),
+        "capability": m.get("capability", {}),
+        "standalone": m.get("capability", {}).get("base", 1) <= 2,
+        "external_dependencies": sorted(set(m.get("capability", {}).get("required_tools", []))),
+        "risk": m.get("risk", {}),
+        "status": m.get("status"),
+        "platforms": m.get("platforms", {}),
+        "sources": m.get("sources", []),
+        "upstream": m.get("upstream", []),
+        "related": m.get("related", []),
+        "depends_on": m.get("depends_on", []),
+        "license": m.get("license"),
+        "internal": s.internal,
+        "review": m.get("review") or {},
+        "tests": {
+            "functional_cases": len(cases.get("cases", [])),
+            "latest_result": {k: res.get(k) for k in ("date", "model", "pass_rate", "passed", "total", "condition")} if res else None,
+        },
+        "changelog": m.get("changelog", []),
+        "updated": (m.get("changelog") or [{}])[0].get("date"),
+        "path": s.rel(),
+        "package": {
+            "zip": f"skills/{zip_path.name}",
+            "sha256": core.sha256_file(zip_path),
+            "tree_sha256": tree_hash(pkg_dir),
+            "files": sorted(p.relative_to(pkg_dir).as_posix() for p in pkg_dir.rglob("*") if p.is_file()),
+        },
+    }
+
+
+def write_registries(records: list[dict], out: Path, channel: str):
+    date = build_date()
+    tax = core.taxonomy()
+    public = [r for r in records if not r["internal"]]
+    core.dump_json({"schema": "ai-verkstaden/catalog/v1", "generated": date, "channel": channel, "count": len(records), "skills": records}, out / "catalog.json")
+    core.dump_json({"generated": date, "taxonomy": tax}, out / "taxonomy.json")
+    for cat in tax["categories"]:
+        core.dump_json({"generated": date, "category": cat, "skills": [r["id"] for r in records if r["category"] == cat["id"]]}, out / "categories" / f"{cat['id']}.json")
+    for plat in tax["platforms"]:
+        core.dump_json({"generated": date, "platform": plat, "skills": [
+            {"id": r["id"], "version": r["version"], "status": r["platforms"].get(plat, "ej-stodd")} for r in records]}, out / "platforms" / f"{plat}.json")
+    comp = {"generated": date, "platforms": list(tax["platforms"]), "matrix": {r["id"]: r["platforms"] for r in records}}
+    core.dump_json(comp, out / "compatibility.json")
+    ids = {r["id"] for r in records}
+    cols = []
+    for c in core.collections()["collections"]:
+        cols.append({**c, "skills": [s for s in c["skills"] if s in ids], "missing": [s for s in c["skills"] if s not in ids]})
+    core.dump_json({"generated": date, "collections": cols}, out / "collections.json")
+    srcs = core.sources()
+    used: dict[str, list[str]] = {}
+    for r in records:
+        for sid in r["sources"]:
+            used.setdefault(sid, []).append(r["id"])
+    core.dump_json({"generated": date, "sources": [{**v, "used_by": sorted(used.get(k, []))} for k, v in sorted(srcs.items())]}, out / "sources.json")
+    lic: dict[str, list[str]] = {}
+    for r in records:
+        lic.setdefault(r["license"], []).append(r["id"])
+    upstream_path = core.REGISTRY_DIR / "upstream.json"
+    upstream = json.loads(upstream_path.read_text(encoding="utf-8")) if upstream_path.exists() else {"repositories": []}
+    core.dump_json({
+        "generated": date,
+        "own_content": {"license": "CC-BY-4.0", "status": "föreslagen – ej beslutad", "skills_by_license": lic},
+        "tooling": {"license": "Apache-2.0", "status": "föreslagen – ej beslutad"},
+        "upstream": [{"id": u.get("id"), "license_spdx": u.get("license_spdx"), "classification": u.get("classification")} for u in upstream.get("repositories", [])],
+    }, out / "licenses.json")
+    core.dump_json({"generated": date, "versions": {r["id"]: {"version": r["version"], "sha256": r["package"]["sha256"]} for r in records}}, out / "versions.json")
+    roadmap = core.load_yaml(core.REGISTRY_DIR / "roadmap.yaml")
+    items = []
+    for it in roadmap["items"]:
+        items.append({**it, "implemented": it["id"] in ids})
+    core.dump_json({"generated": date, "items": items}, out / "roadmap.json")
+    core.dump_json({"generated": date, "count": len(public), "skills": [{k: r[k] for k in ("id", "version", "name", "summary", "category", "status", "platforms")} for r in public]}, out / "index.json")
+
+
+def write_checksums(root: Path):
+    lines = []
+    for p in sorted(root.rglob("*")):
+        if p.is_file() and p.name != "SHA256SUMS":
+            lines.append(f"{core.sha256_file(p)}  {p.relative_to(root).as_posix()}")
+    (root / "SHA256SUMS").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+# ---------------------------------------------------------------- huvudflöde
+
+def build(channel: str = "stable", only: str | None = None) -> int:
+    from . import platforms, website
+
+    skills, problems = select_skills(channel)
+    for sid, errs in problems.items():
+        print(f"UTESLUTEN {sid}: {len(errs)} valideringsfel (första: {errs[0]})")
+    out = DIST_DIR / channel
+    if out.exists():
+        shutil.rmtree(out)
+    pkg_root = BUILD_DIR / channel / "skills"
+    if pkg_root.exists():
+        shutil.rmtree(pkg_root)
+    records = []
+    for s in skills:
+        pkg = normalized_package(s, pkg_root)
+        z = out / "skills" / f"{s.id}-{s.meta['version']}.zip"
+        deterministic_zip(pkg, z, prefix=s.id)
+        records.append(skill_record(s, pkg, z))
+    write_registries(records, out / "registry", channel)
+    if only in (None, "packages"):
+        platforms.export_all(skills, records, pkg_root, out, channel)
+    write_checksums(out)
+    if channel == "stable" and only is None:
+        from . import docsgen
+        docsgen.generate(skills, records)
+    if only in (None, "website") and channel == "stable":
+        website.build_site(records, out)
+    print(f"Byggde {len(records)} skills till {out.relative_to(core.ROOT)} (kanal: {channel})")
+    return 0
+
+
+def check_reproducible() -> int:
+    """Bygger två gånger i separata kataloger och jämför SHA256SUMS."""
+    global DIST_DIR, BUILD_DIR
+    sums = []
+    orig = (DIST_DIR, BUILD_DIR)
+    for i in range(2):
+        tmp = Path(tempfile.mkdtemp(prefix=f"aiv-repro-{i}-"))
+        DIST_DIR, BUILD_DIR = tmp / "dist", tmp / "build"
+        build("stable", only="packages")
+        sums.append((DIST_DIR / "stable" / "SHA256SUMS").read_text(encoding="utf-8"))
+        shutil.rmtree(tmp)
+    DIST_DIR, BUILD_DIR = orig
+    if sums[0] == sums[1]:
+        print(f"Reproducerbart: {len(sums[0].splitlines())} filer med identiska kontrollsummor")
+        return 0
+    import difflib
+    print("EJ reproducerbart:")
+    print("".join(difflib.unified_diff(sums[0].splitlines(True), sums[1].splitlines(True))))
+    return 1

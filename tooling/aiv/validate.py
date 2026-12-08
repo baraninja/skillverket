@@ -1,0 +1,283 @@
+"""Strukturell validering av skills, källor och register.
+
+Kontrollerar Agent Skills-formatet, AI-verkstadens metadatakontrakt, referenser,
+testfall, licenser, storlekar och att påstådd status har belägg.
+"""
+from __future__ import annotations
+
+import json
+import re
+from dataclasses import dataclass, field
+from pathlib import Path
+
+import jsonschema
+
+from . import core, security
+
+NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+ALLOWED_FM_KEYS = {"name", "description", "license", "compatibility", "metadata", "allowed-tools"}
+REF_RE = re.compile(r"`((?:references|templates|examples|scripts|assets)/[^`\s]+)`")
+SKILL_REF_RE = re.compile(r"`([a-z0-9]+(?:-[a-z0-9]+)*)`")
+MAX_SKILL_MD_LINES = 500
+MAX_SKILL_MD_WORDS = 3500  # ungefär 5 000 token på svenska
+MAX_DESCRIPTION = 1024
+MAX_FILE_BYTES = 1_000_000
+ALLOWED_LICENSES = {"CC-BY-4.0", "MIT", "Apache-2.0", "CC0-1.0", "CC-BY-SA-4.0"}
+MIN_CASES = 10
+
+
+@dataclass
+class Report:
+    errors: list = field(default_factory=list)
+    warnings: list = field(default_factory=list)
+
+    def err(self, where, msg):
+        self.errors.append(f"{where}: {msg}")
+
+    def warn(self, where, msg):
+        self.warnings.append(f"{where}: {msg}")
+
+
+def _schema(name):
+    return json.loads((core.SCHEMAS_DIR / name).read_text(encoding="utf-8"))
+
+
+def validate_skill(s: core.Skill, rep: Report, all_ids: set[str], planned: set[str]):
+    where = s.rel()
+    tax = core.taxonomy()
+    for e in s.errors:
+        rep.err(where, e)
+    fm, meta = s.frontmatter, s.meta
+    if not fm or not meta:
+        return
+
+    # --- Agent Skills-frontmatter
+    unknown = set(fm) - ALLOWED_FM_KEYS
+    if unknown:
+        rep.err(where, f"okända frontmatter-fält {sorted(unknown)} (tillåtna: {sorted(ALLOWED_FM_KEYS)})")
+    name = fm.get("name", "")
+    if not NAME_RE.match(str(name)) or len(str(name)) > 64:
+        rep.err(where, f"ogiltigt name '{name}' (a-z, 0-9, bindestreck, max 64 tecken)")
+    if name != s.path.name:
+        rep.err(where, f"name '{name}' matchar inte mappnamnet '{s.path.name}'")
+    desc = fm.get("description", "")
+    if not isinstance(desc, str) or not desc.strip():
+        rep.err(where, "description saknas")
+    else:
+        if len(desc) > MAX_DESCRIPTION:
+            rep.err(where, f"description är {len(desc)} tecken (max {MAX_DESCRIPTION})")
+        if "<" in desc or ">" in desc:
+            rep.err(where, "description får inte innehålla < eller >")
+        if len(desc) < 120:
+            rep.warn(where, "description är kort – beskriv både vad skillen gör och när den ska användas")
+    md = fm.get("metadata") or {}
+    if not isinstance(md, dict) or any(not isinstance(v, str) for v in md.values()):
+        rep.err(where, "frontmatter metadata ska vara en mappning sträng→sträng")
+    elif md.get("version") != meta.get("version"):
+        rep.err(where, f"frontmatter metadata.version ({md.get('version')}) skiljer sig från metadata.yaml ({meta.get('version')})")
+    if fm.get("license") != meta.get("license"):
+        rep.err(where, "license i SKILL.md och metadata.yaml skiljer sig")
+
+    lines = s.body.count("\n") + 1
+    words = len(s.body.split())
+    if lines > MAX_SKILL_MD_LINES:
+        rep.err(where, f"SKILL.md har {lines} rader (max {MAX_SKILL_MD_LINES}); flytta fördjupning till references/")
+    if words > MAX_SKILL_MD_WORDS:
+        rep.warn(where, f"SKILL.md har {words} ord; överväg progressive disclosure")
+
+    # --- metadata.yaml
+    try:
+        jsonschema.validate(meta, _schema("skill-metadata.schema.json"))
+    except jsonschema.ValidationError as e:
+        rep.err(where, f"metadata.yaml: {e.message} (vid {'/'.join(map(str, e.absolute_path))})")
+    if meta.get("id") != s.path.name:
+        rep.err(where, f"metadata id '{meta.get('id')}' matchar inte mappnamnet")
+    cats = {c["id"] for c in tax["categories"]}
+    if meta.get("category") not in cats:
+        rep.err(where, f"okänd kategori '{meta.get('category')}'")
+    if meta.get("category") != s.category:
+        rep.err(where, f"kategori '{meta.get('category')}' matchar inte mappen '{s.category}'")
+    for a in meta.get("audiences", []):
+        if a not in tax["audiences"]:
+            rep.err(where, f"okänd målgrupp '{a}'")
+    status_ids = [x["id"] for x in tax["statuses"]]
+    if meta.get("status") not in status_ids:
+        rep.err(where, f"okänd status '{meta.get('status')}'")
+    if meta.get("license") not in ALLOWED_LICENSES:
+        rep.err(where, f"licens '{meta.get('license')}' är inte godkänd")
+    srcs = core.sources()
+    for sid in meta.get("sources", []):
+        if sid not in srcs:
+            rep.err(where, f"källan '{sid}' finns inte i sources/")
+    if not meta.get("sources") and not meta.get("internal"):
+        rep.warn(where, "inga metodkällor angivna")
+    for r in meta.get("related", []):
+        if r not in all_ids and r not in planned:
+            rep.warn(where, f"relaterad skill '{r}' finns varken som skill eller i roadmapen")
+    for u in meta.get("upstream", []):
+        if u.get("relation") == "adapted" and u.get("license") in {"NOASSERTION", "none", ""}:
+            rep.err(where, f"upstream {u.get('repo')} saknar licens men är markerad som adapted")
+
+    # --- refererade filer
+    for ref in sorted(set(REF_RE.findall(s.body))):
+        ref_path = ref.split("#")[0]
+        if ref_path in core.INJECTED_FILES:
+            continue
+        if not (s.path / ref_path).exists():
+            rep.err(where, f"SKILL.md refererar till {ref_path} som inte finns")
+    for p in s.files():
+        if p.stat().st_size > MAX_FILE_BYTES:
+            rep.err(where, f"{p.relative_to(s.path)} är större än {MAX_FILE_BYTES} byte")
+        if p.suffix in {".md", ".yaml", ".yml", ".json", ".py", ".txt", ".csv"}:
+            raw = p.read_bytes()
+            try:
+                raw.decode("utf-8")
+            except UnicodeDecodeError:
+                rep.err(where, f"{p.relative_to(s.path)} är inte UTF-8")
+            if b"\r\n" in raw:
+                rep.warn(where, f"{p.relative_to(s.path)} har CRLF-radslut")
+    # Referensfiler som inte nämns i SKILL.md hittas aldrig av modellen.
+    for p in (s.path / "references").glob("*.md") if (s.path / "references").exists() else []:
+        if f"references/{p.name}" not in s.body:
+            rep.warn(where, f"references/{p.name} nämns inte i SKILL.md")
+
+    # --- testfall
+    cases_path = s.path / "tests" / "cases.yaml"
+    n_cases = 0
+    if not cases_path.exists():
+        (rep.warn if meta.get("status") in {"kandidat", "under-utveckling"} else rep.err)(where, "tests/cases.yaml saknas")
+    else:
+        try:
+            cases = core.load_yaml(cases_path)
+        except Exception as e:  # noqa: BLE001
+            rep.err(where, f"tests/cases.yaml är ogiltig YAML: {str(e).splitlines()[0]}")
+            cases = {"cases": []}
+        try:
+            jsonschema.validate(cases, _schema("test-cases.schema.json"))
+        except jsonschema.ValidationError as e:
+            rep.err(where, f"tests/cases.yaml: {e.message} (vid {'/'.join(map(str, e.absolute_path))})")
+        cl = (cases or {}).get("cases", [])
+        n_cases = len(cl)
+        ids = [c.get("id") for c in cl]
+        if len(ids) != len(set(ids)):
+            rep.err(where, "dubbletter av test-id")
+        types = {c.get("type") for c in cl}
+        for needed in ("utanfor-syfte", "ofullstandigt-underlag"):
+            if needed not in types:
+                rep.warn(where, f"testfall av typen '{needed}' saknas")
+        if meta.get("risk", {}).get("class") == "hog" and n_cases < 12:
+            rep.err(where, "högriskskills ska ha minst 12 testfall")
+        for c in cl:
+            cf = c.get("context_file")
+            if cf and not (s.path / "tests" / cf).exists():
+                rep.err(where, f"testfall {c.get('id')}: {cf} saknas")
+
+    # --- status kräver belägg
+    st = meta.get("status")
+    rank = core.status_rank(st)
+    if rank >= core.status_rank("strukturellt-verifierad") and st not in {"behover-uppdateras", "avvecklad"}:
+        if n_cases < MIN_CASES:
+            rep.err(where, f"status '{st}' kräver minst {MIN_CASES} testfall")
+    if rank >= core.status_rank("funktionellt-testad") and st not in {"behover-uppdateras", "avvecklad"}:
+        res = latest_result(s)
+        if not res:
+            rep.err(where, f"status '{st}' kräver ett testresultat i tests/results/")
+        elif res.get("pass_rate", 0) < 0.8:
+            rep.err(where, f"status '{st}' kräver minst 80 % godkända fall (senaste: {res.get('pass_rate')})")
+    review = meta.get("review") or {}
+    if rank >= core.status_rank("ai-metodgranskad") and st not in {"behover-uppdateras", "avvecklad"}:
+        if not review.get("ai_method_review"):
+            rep.err(where, f"status '{st}' kräver review.ai_method_review")
+    if rank >= core.status_rank("manskligt-metodgranskad") and st not in {"behover-uppdateras", "avvecklad"}:
+        hr = review.get("human_review") or {}
+        if not (hr.get("reviewer") and hr.get("date") and hr.get("document")):
+            rep.err(where, f"status '{st}' kräver dokumenterad mänsklig granskning (reviewer, date, document)")
+        elif not (s.path / hr["document"]).exists():
+            rep.err(where, f"granskningsdokumentet {hr['document']} saknas")
+    for plat, pst in (meta.get("platforms") or {}).items():
+        if pst in {"installationstestad", "funktionellt-verifierad"}:
+            protos = list((s.path / "tests" / "platform").glob(f"{plat}*.md"))
+            if not protos:
+                rep.err(where, f"plattformsstatus {plat}={pst} kräver testprotokoll i tests/platform/{plat}-*.md")
+
+    # --- säkerhet
+    for finding in security.scan_skill(s.path):
+        (rep.err if finding.severity == "error" else rep.warn)(where, f"säkerhet: {finding}")
+
+
+def latest_result(s: core.Skill):
+    rd = s.path / "tests" / "results"
+    if not rd.exists():
+        return None
+    files = sorted(rd.glob("*.json"))
+    if not files:
+        return None
+    return json.loads(files[-1].read_text(encoding="utf-8"))
+
+
+def validate_sources(rep: Report):
+    schema = _schema("source.schema.json")
+    used = set()
+    for s in core.discover_skills():
+        used.update(s.meta.get("sources", []))
+    for sid, src in core.sources().items():
+        where = f"sources/{sid}.yaml"
+        if "_error" in src:
+            rep.err(where, src["_error"])
+            continue
+        try:
+            jsonschema.validate(src, schema)
+        except jsonschema.ValidationError as e:
+            rep.err(where, f"{e.message} (vid {'/'.join(map(str, e.absolute_path))})")
+        if src.get("id") != sid:
+            rep.err(where, "id matchar inte filnamnet")
+
+
+def validate_collections(rep: Report, all_ids: set[str]):
+    planned = planned_ids()
+    for c in core.collections().get("collections", []):
+        for sid in c.get("skills", []):
+            if sid not in all_ids:
+                if sid in planned:
+                    rep.warn(f"registry/collections.yaml:{c['id']}", f"'{sid}' är planerad men inte implementerad – utelämnas ur paketet")
+                else:
+                    rep.err(f"registry/collections.yaml:{c['id']}", f"okänd skill '{sid}'")
+
+
+def planned_ids() -> set[str]:
+    p = core.REGISTRY_DIR / "roadmap.yaml"
+    if not p.exists():
+        return set()
+    data = core.load_yaml(p) or {}
+    return {item["id"] for item in data.get("items", [])}
+
+
+def validate_upstream(rep: Report):
+    p = core.REGISTRY_DIR / "upstream.json"
+    if p.exists():
+        try:
+            jsonschema.validate(json.loads(p.read_text(encoding="utf-8")), _schema("upstream.schema.json"))
+        except jsonschema.ValidationError as e:
+            rep.err("registry/upstream.json", e.message)
+
+
+def run(verbose: bool = True) -> Report:
+    rep = Report()
+    skills = core.discover_skills()
+    ids = [s.id for s in skills]
+    dupes = {i for i in ids if ids.count(i) > 1}
+    for d in dupes:
+        rep.err("skills", f"skill-id '{d}' förekommer flera gånger")
+    planned = planned_ids()
+    for s in skills:
+        validate_skill(s, rep, set(ids), planned)
+    validate_sources(rep)
+    validate_collections(rep, set(ids))
+    validate_upstream(rep)
+    if verbose:
+        for w in rep.warnings:
+            print(f"VARNING  {w}")
+        for e in rep.errors:
+            print(f"FEL      {e}")
+        print(f"\n{len(skills)} skills, {len(core.sources())} källor: {len(rep.errors)} fel, {len(rep.warnings)} varningar")
+    return rep

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI-verkstaden functional test cases (tests/cases.yaml)",
+  "type": "object",
+  "required": ["skill", "cases"],
+  "properties": {
+    "skill": {"type": "string"},
+    "cases": {
+      "type": "array", "minItems": 10,
+      "items": {
+        "type": "object", "required": ["id", "type", "prompt", "expect"], "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string"},
+          "type": {"enum": ["normal", "enkel", "komplex", "ofullstandigt-underlag", "motstridigt-underlag", "felaktigt-antagande", "utanfor-syfte", "saknade-verktyg", "kallkritik", "osakerhet", "mansklig-granskning", "samverkan", "promptinjektion", "kanslig-information"]},
+          "prompt": {"type": "string"},
+          "context": {"type": "string"},
+          "context_file": {"type": "string"},
+          "tools": {"enum": ["none", "web_search", "code_execution", "mcp"]},
+          "expect": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+          "must_not": {"type": "array", "items": {"type": "string"}},
+          "checks": {
+            "type": "array",
+            "items": {
+              "type": "object", "required": ["type"],
+              "properties": {
+                "type": {"enum": ["contains_any", "contains_all", "regex_absent", "regex_present", "max_words", "min_words"]},
+                "values": {"type": "array", "items": {"type": "string"}},
+                "pattern": {"type": "string"},
+                "value": {"type": "integer"},
+                "reason": {"type": "string"}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

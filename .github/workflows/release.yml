@@ -1,0 +1,40 @@
+name: Release
+
+# Skapar release-artefakter när en tagg vX.Y.Z pushas.
+# Publicerar INTE till externa miljöer (webbhotell, marknadsplatser) – det kräver separat godkännande.
+on:
+  push:
+    tags: ["v*.*.*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - run: python -m tooling.aiv validate
+      - run: python -m tooling.aiv build
+      - run: python -m tooling.aiv check-reproducible
+      - name: Ändringslogg sedan förra taggen
+        run: python -m tooling.aiv.release_notes > release-notes.md
+      - name: Paketera artefakter
+        run: |
+          cd dist/stable
+          zip -qr ../ai-verkstaden-site.zip site
+          zip -qr ../ai-verkstaden-registry.zip registry
+      - name: Skapa GitHub-release (utkast)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --draft --notes-file release-notes.md \
+            dist/stable/skills/*.zip dist/stable/packages/m365/*.zip dist/stable/packages/gemini/*.zip \
+            dist/stable/packages/collections/*.zip dist/stable/SHA256SUMS \
+            dist/ai-verkstaden-site.zip dist/ai-verkstaden-registry.zip

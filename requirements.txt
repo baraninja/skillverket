@@ -1,0 +1,8 @@
+# Byggverktyg (minimala beroenden)
+pyyaml==6.0.4
+jsonschema==4.26.0
+# Tester
+pytest==9.2.0
+# Valfritt: för scripts i skills (t.ex. datakvalitetsgranskning/scripts/profilera.py)
+pandas>=2.2
+openpyxl>=3.1

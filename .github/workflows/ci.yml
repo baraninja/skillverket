@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validering, tester och reproducerbarhet
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Strukturell validering
+        run: python -m tooling.aiv validate
+      - name: Säkerhetsskanning
+        run: python -m tooling.aiv scan
+      - name: Tester av verktygen
+        run: python -m pytest -q tests/tooling
+      - name: Bygg (stabil kanal)
+        run: python -m tooling.aiv build
+      - name: Genererade filer är i synk med källan
+        run: |
+          git status --porcelain -- plugins .claude-plugin .agents UPSTREAM_SOURCES.md THIRD_PARTY_NOTICES.md docs/katalog.md docs/kompatibilitet.md
+          test -z "$(git status --porcelain -- plugins .claude-plugin .agents UPSTREAM_SOURCES.md THIRD_PARTY_NOTICES.md docs/katalog.md docs/kompatibilitet.md)" || (echo "Kör 'python -m tooling.aiv build' och checka in de genererade filerna." && exit 1)
+      - name: Reproducerbart bygge
+        run: python -m tooling.aiv check-reproducible
+      - name: Bygg experimentell kanal
+        run: python -m tooling.aiv build --channel experimental
+      - uses: actions/upload-artifact@v5
+        with:
+          name: dist
+          path: dist/
+          retention-days: 14

@@ -1,0 +1,143 @@
+# AI-verkstadens taxonomi. Enda källan för kategorier, målgrupper, kapacitetsnivåer,
+# riskklasser och statusnivåer. Valideringen och webbplatsen läser härifrån.
+# Nya kategorier läggs till här; befintliga id:n byts aldrig (stabila id:n).
+
+categories:
+  - id: research-analysis
+    sv: Utredning och analys
+    en: Research & Analysis
+    description_sv: Forskning, utredning, omvärldsanalys, litteraturöversikter, kvalitativ analys och faktagranskning.
+  - id: data-statistics
+    sv: Data och statistik
+    en: Data & Statistics
+    description_sv: Statistik, datakvalitet, visualisering, prognoser, effektutvärdering och officiella datakällor.
+  - id: public-administration
+    sv: Offentlig förvaltning och styrning
+    en: Public Policy & Administration
+    description_sv: Beslutsunderlag, remisshantering, konsekvensanalys, lagstiftningsprocesser och kommunanalys.
+  - id: management-operations
+    sv: Ledning och verksamhetsutveckling
+    en: Management & Operations
+    description_sv: Verksamhetsstyrning, riskhantering, processutveckling, projektledning, förändringsledning och kvalitetsarbete.
+  - id: communication-accessibility
+    sv: Kommunikation och tillgänglighet
+    en: Communication & Accessibility
+    description_sv: Klarspråk, tillgänglighet, målgruppsanpassning, rapporter, presentationer och kommunikation.
+  - id: hr-workforce
+    sv: HR och kompetensförsörjning
+    en: HR & Workforce
+    description_sv: Kompetensförsörjning, personalanalys, rekrytering, arbetsmiljö, bemanning och organisationsutveckling.
+  - id: finance-procurement
+    sv: Ekonomi och upphandling
+    en: Finance & Procurement
+    description_sv: Ekonomistyrning, budget, uppföljning, kostnadsanalys, investeringsbedömning och offentlig upphandling.
+  - id: governance-compliance
+    sv: Juridik, informationshantering och regelefterlevnad
+    en: Governance, Law & Compliance
+    description_sv: Informationshantering, dataskydd, rättslig analys, intern kontroll, informationssäkerhet och regelefterlevnad.
+  - id: digital-ai
+    sv: Digitalisering och AI
+    en: Digital Transformation & AI
+    description_sv: AI-strategi, AI-risker, agentutveckling, AI-utvärdering, digitalisering och automatisering.
+  - id: collaboration-productivity
+    sv: Samarbete och vardagsproduktivitet
+    en: Collaboration & Everyday Productivity
+    description_sv: Möten, workshops, kunskapsöverföring, dokumentarbete, planering och samverkan.
+  - id: welfare-public-services
+    sv: Välfärd och samhällsservice
+    en: Welfare & Public Services
+    description_sv: Verksamhetsnära metodstöd för vård, omsorg, skola, socialtjänst, arbetsmarknad, samhällsplanering och krisberedskap.
+  - id: maintainers
+    sv: Förvaltning av AI-verkstaden (intern)
+    en: Maintaining AI-verkstaden (internal)
+    description_sv: Interna skills för att utveckla, granska, testa och publicera AI-verkstaden. Visas inte i den publika katalogen som verksamhetsskills.
+    internal: true
+
+audiences:
+  utredare: Utredare
+  analytiker: Analytiker
+  statistiker: Statistiker
+  handlaggare: Handläggare
+  verksamhetsutvecklare: Verksamhetsutvecklare
+  projektledare: Projektledare
+  chefer: Chefer
+  kommunikatorer: Kommunikatörer
+  hr-specialister: HR-specialister
+  ekonomer: Ekonomer
+  jurister: Jurister
+  upphandlare: Upphandlare
+  digitaliseringsstrateger: Digitaliseringsstrateger
+  kvalitetsutvecklare: Kvalitetsutvecklare
+  informationssakerhetsspecialister: Informationssäkerhetsspecialister
+  registratorer: Registratorer
+  administratorer: Administratörer
+  forskare: Forskare
+  ai-utvecklare: AI-utvecklare
+  politiker: Förtroendevalda
+  medarbetare: Alla medarbetare
+
+sectors:
+  kommun: Kommun
+  region: Region
+  stat: Statlig myndighet
+
+capability_levels:
+  1: {sv: Fristående metodskill, en: Standalone method skill, description_sv: Fungerar med instruktioner, referenser, exempel och mallar. Kräver ingen kodexekvering, externa API:er eller MCP.}
+  2: {sv: Dokument- och databaserad, en: Document and data based, description_sv: Arbetar med dokument, kalkylblad eller tabeller som användaren tillhandahåller.}
+  3: {sv: Verktygsförstärkt, en: Tool-enhanced, description_sv: Använder kodexekvering, statistikbibliotek, webbsökning, externa API:er eller MCP.}
+  4: {sv: Avancerad arbetsprocess, en: Advanced workflow, description_sv: Samordnar flera skills och verktyg i ett längre arbetsflöde.}
+
+risk_classes:
+  lag: {sv: Låg, description_sv: Allmänt metodstöd utan personuppgifter eller myndighetsutövning.}
+  medel: {sv: Medel, description_sv: Underlag som kan påverka beslut, resurser eller enskildas förhållanden indirekt; kan beröra personuppgifter på aggregerad nivå.}
+  hog: {sv: Hög, description_sv: Berör myndighetsutövning, personuppgifter, juridik, hälsa och vård eller andra känsliga områden. Kräver särskilda avgränsningar och dokumenterad mänsklig granskning före användning i skarpt läge.}
+
+# Statusnivåer (avsnitt 22 i projektuppdraget). Ordningen är en mognadstrappa;
+# behover-uppdateras och avvecklad är sidospår. Kriterierna kontrolleras av tooling/validate.py.
+statuses:
+  - id: kandidat
+    sv: Kandidat
+    criteria_sv: Idé eller backlogpost. Finns i roadmapen men inte som publicerad skill.
+  - id: under-utveckling
+    sv: Under utveckling
+    criteria_sv: Skillmapp finns. Behöver inte passera alla kontroller. Exporteras endast till experimentkanalen.
+  - id: strukturellt-verifierad
+    sv: Strukturellt verifierad
+    criteria_sv: Passerar alla strukturella kontroller (Agent Skills-format, metadata, referenser, källor, licens, säkerhetsskanning) och har minst tio testfall.
+  - id: funktionellt-testad
+    sv: Funktionellt testad
+    criteria_sv: Strukturellt verifierad och har ett sparat resultat från en funktionell testkörning i tests/results/ där minst 80 % av fallen godkänts.
+  - id: ai-metodgranskad
+    sv: Metodgranskad av AI
+    criteria_sv: Funktionellt testad och har en dokumenterad AI-metodgranskning (reviews/) med åtgärdade fynd.
+  - id: manskligt-metodgranskad
+    sv: Mänskligt metodgranskad
+    criteria_sv: Har en dokumenterad metodgranskning av namngiven människa med relevant kompetens (reviews/, granskare och datum). Kan inte sättas av AI.
+  - id: plattformstestad
+    sv: Plattformstestad
+    criteria_sv: Mänskligt metodgranskad och verifierad i minst en målplattform med sparat testprotokoll.
+  - id: pilot
+    sv: Rekommenderad för pilot
+    criteria_sv: Plattformstestad och godkänd av förvaltningsgruppen för pilotanvändning.
+  - id: produktionsklar
+    sv: Produktionsklar
+    criteria_sv: Pilot genomförd med dokumenterad utvärdering, inga öppna allvarliga fynd, godkänd av förvaltningsgruppen.
+  - id: behover-uppdateras
+    sv: Behöver uppdateras
+    criteria_sv: Källa, plattform eller metod har ändrats så att innehållet kan vara inaktuellt.
+  - id: avvecklad
+    sv: Avvecklad
+    criteria_sv: Ska inte längre användas. Behålls för spårbarhet.
+
+# Status per plattform. En plattform får inte märkas verifierad utan testprotokoll.
+platform_statuses:
+  ej-stodd: {sv: Stöds inte}
+  paketerad: {sv: Paketerad – strukturellt verifierad export, description_sv: Exportpaketet uppfyller plattformens dokumenterade format. Inte provat i plattformen.}
+  installationstestad: {sv: Installationstestad, description_sv: Paketet har installerats och skillen har upptäckts i plattformen.}
+  funktionellt-verifierad: {sv: Funktionellt verifierad, description_sv: Testfall har körts i plattformen med sparat protokoll.}
+
+platforms:
+  claude-code: {sv: Claude Code, vendor: Anthropic}
+  codex: {sv: OpenAI Codex, vendor: OpenAI}
+  gemini-cli: {sv: Gemini CLI, vendor: Google}
+  m365-copilot: {sv: Microsoft 365 Copilot, vendor: Microsoft}

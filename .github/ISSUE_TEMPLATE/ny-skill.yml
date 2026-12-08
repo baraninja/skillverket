@@ -1,0 +1,29 @@
+name: Ny skill
+description: Föreslå en ny skill
+labels: [ny-skill]
+body:
+  - type: input
+    id: namn
+    attributes: {label: Föreslaget namn, placeholder: t.ex. Upphandlingsförberedelse}
+    validations: {required: true}
+  - type: textarea
+    id: behov
+    attributes: {label: Verksamhetsbehov, description: Vilket problem löser skillen och för vem?}
+    validations: {required: true}
+  - type: textarea
+    id: fragor
+    attributes: {label: Typiska frågor från användare}
+  - type: textarea
+    id: metod
+    attributes: {label: Metodgrund, description: Lagar, vägledningar, forskning och etablerade metoder}
+  - type: textarea
+    id: risk
+    attributes: {label: Risker och känslighet}
+  - type: checkboxes
+    id: bidra
+    attributes:
+      label: Kan du bidra?
+      options:
+        - label: Verksamhetskunskap
+        - label: Testfall
+        - label: Metodgranskning

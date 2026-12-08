@@ -1,0 +1,71 @@
+# Arkitektur
+
+## Översikt
+
+```text
+                 ┌──────────────────────────────────────────────────────────┐
+  KÄLLA          │ skills/<kategori>/<id>/  SKILL.md · metadata.yaml ·        │
+  (redigeras)    │                          references/ · templates/ ·        │
+                 │                          examples/ · scripts/ · tests/     │
+                 │ shared/policies/   sources/   registry/*.yaml   schemas/   │
+                 └───────────────┬──────────────────────────────────────────┘
+                                 │  python -m tooling.aiv validate
+                                 ▼
+                 ┌──────────────────────────────────────────────────────────┐
+  KONTROLL       │ Agent Skills-spec · metadataschema · referenser · källor │
+                 │ testfall · statusbelägg · säkerhetsskanning · storlekar   │
+                 └───────────────┬──────────────────────────────────────────┘
+                                 │  python -m tooling.aiv build
+                                 ▼
+                 ┌──────────────────────────────────────────────────────────┐
+  NORMALISERAT   │ build/<kanal>/skills/<id>/  SKILL.md + resurser +          │
+  PAKET          │   references/ai-verkstaden-principer.md (injicerad)        │
+                 │   references/kallor.md (genererad) · LICENSE.txt          │
+                 └──────┬──────────┬──────────┬──────────┬──────────┬───────┘
+                        ▼          ▼          ▼          ▼          ▼
+  EXPORT          plugins/<p>/  .claude-plugin/  .agents/plugins/  dist/…/m365/  dist/…/registry/
+                  (Claude,      marketplace.json marketplace.json  <id>.zip      catalog.json m.fl.
+                  Codex, Gemini)                                    (SKILL.md     dist/…/site/
+                                                                    i roten)      (webbplats)
+```
+
+## Designbeslut
+
+Arkitekturbesluten finns som korta ADR:er i `docs/adr/`. Här är de viktigaste:
+
+1. **Agent Skills-specifikationen är grunden** ([ADR-0001](adr/0001-agent-skills-som-karnformat.md)). Alla fyra målplattformarna läser `SKILL.md` med samma frontmatter. Källfilen använder bara specifikationens sex fält, så samma fil fungerar överallt. Plattformsspecifika tillägg görs vid export.
+2. **En källa, generering för resten** ([ADR-0002](adr/0002-en-kalla-genererade-exporter.md)). Metodinnehåll skrivs en gång. Gemensamma principer och källförteckningar injiceras vid bygget. Plugin-mappar, marketplace-manifest, register, katalogdokument och webbplats genereras.
+3. **Genererade plugins checkas in** ([ADR-0003](adr/0003-genererade-plugins-i-repot.md)). Claude Code och Codex installerar plugins direkt från git, med relativa sökvägar inom marketplace-repot. Därför måste `plugins/` finnas i repositoryt. CI kontrollerar att innehållet är i synk med källan. Övriga paket (zip, register, webbplats) är release-artefakter.
+4. **Separat metadata från SKILL.md** ([ADR-0004](adr/0004-metadata-yaml.md)). Katalogdata (målgrupper, risk, status, källor, testresultat) ligger i `metadata.yaml`. Då hålls `SKILL.md` ren för modellen och kompatibel med strikta validerare (`skills-ref`, claude.ai-uppladdning).
+5. **Källregister som en fil per källa** ([ADR-0005](adr/0005-kallregister.md)). Det skalar till hundratals källor, ger granskningsbara ändringar och undviker konflikter när många arbetar samtidigt.
+6. **Statisk webbplats utan ramverk** ([ADR-0006](adr/0006-statisk-webbplats.md)). Webbplatsen är ren HTML och CSS plus en liten JavaScript-fil för sökning, genererad från registret. Den har inga byggberoenden, kräver minimalt underhåll och kan hostas på GitHub Pages eller Cloudflare Pages. Den fungerar utan JavaScript och är tillgänglig.
+7. **Status kräver belägg** ([ADR-0007](adr/0007-status-kraver-belagg.md)). Statusnivåer kontrolleras maskinellt mot testresultat, granskningsprotokoll och plattformsprotokoll.
+8. **Kanaler.** Den stabila kanalen innehåller skills med minst status `strukturellt-verifierad` och utan valideringsfel. Den experimentella kanalen (`--channel experimental`) innehåller även skills under utveckling och byggs bara till `dist/`.
+
+## Plugin-indelning
+
+- **En plugin per kategori**, till exempel `research-analysis` och `public-administration`.
+- **En plugin per verktygslåda** (`registry/collections.yaml`), till exempel `utredarens-verktygslada`.
+- **`aiv-forvaltning`** innehåller interna förvaltningsskills. Den ingår inte i den publika katalogen.
+
+En skill kan ingå i flera plugins. Innehållet kopieras vid bygget och dupliceras aldrig i källan. I Claude Code får skills namnrymd per plugin (`plugin:skill`), så dubbletter krockar inte.
+
+## Skalbarhet
+
+- Kategorimappar och stabila id:n gör att nya skills läggs till utan omstrukturering. Kategorier byter aldrig id. Om en skill flyttas mellan kategorier ändras mappen, men id:t behålls.
+- Taxonomin (kategorier, målgrupper, statusar) ligger i ett register och läses av valideringen och webbplatsen.
+- Bygget tar några sekunder för hela biblioteket. Kostnaden växer linjärt med antalet skills.
+
+## Verktyg
+
+| Modul | Ansvar |
+|---|---|
+| `tooling/aiv/core.py` | Läsa skills, källor och taxonomi |
+| `tooling/aiv/validate.py` | Strukturella kontroller och statusbelägg |
+| `tooling/aiv/security.py` | Säkerhetsskanning |
+| `tooling/aiv/build.py` | Normaliserade paket, register, kontrollsummor, reproducerbarhet |
+| `tooling/aiv/platforms.py` | Plattformsadaptrar och marketplace-manifest |
+| `tooling/aiv/docsgen.py` | Genererade dokument (upstream, notices, katalog, kompatibilitet) |
+| `tooling/aiv/website.py` | Statisk webbplats |
+| `tooling/aiv/evaluate.py` | Funktionella och jämförande modelltester |
+| `tooling/aiv/watch.py` | Bevakning av upstream, länkar och källor |

@@ -1,0 +1,26 @@
+name: Webbplats (manuell)
+
+# Driftsättning av webbplatsen kräver uttryckligt godkännande och körs därför bara manuellt.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - run: python -m tooling.aiv build
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist/stable/site
+      - uses: actions/deploy-pages@v4

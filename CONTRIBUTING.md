@@ -1,0 +1,57 @@
+# Bidra till AI-verkstaden
+
+Tack för att du vill bidra! AI-verkstaden ska kunna utvecklas gemensamt av kommuner, regioner, myndigheter, forskare och andra. Du behöver inte kunna programmera: verksamhetskunskap, testfall och metodgranskning är minst lika värdefulla som kod.
+
+> Repositoryt är ännu privat. Processen nedan beskriver hur bidrag hanteras och förbereder för öppen publicering.
+
+## Sätt att bidra
+
+| Du vill … | Gör så här |
+|---|---|
+| Föreslå en ny skill | Öppna ett ärende med mallen **Ny skill**. Beskriv verksamhetsbehovet, målgruppen och vilka metodkällor som finns. |
+| Rapportera ett fel | Mallen **Felrapport**. Ange skill, plattform, vad du frågade och vad som blev fel. Klistra inte in personuppgifter eller sekretessbelagd information. |
+| Förbättra en skill | Pull request. Höj versionen och lägg till en rad i `changelog`. |
+| Bidra med testfall | Lägg till fall i `tests/cases.yaml`. Använd syntetiska eller offentliga data. |
+| Granska metodik | Mallen **Metodgranskning** (`docs/mallar/metodgranskning.md`). Mänsklig granskning är det som saknas mest. |
+| Föreslå en källa | Lägg till `sources/<id>.yaml` eller öppna ett ärende med mallen **Ny källa**. |
+| Rapportera en säkerhetsbrist | Se [SECURITY.md](SECURITY.md). Inte i öppna ärenden. |
+
+## Arbetsgång för pull requests
+
+1. Skapa en gren från `main`: `skill/<id>`, `fix/<beskrivning>` eller `docs/<beskrivning>`.
+2. Följ [docs/skillstandard.md](docs/skillstandard.md) och [docs/forfattarguide.md](docs/forfattarguide.md).
+3. Kör lokalt:
+   ```bash
+   .venv/bin/python -m tooling.aiv validate
+   .venv/bin/python -m tooling.aiv build
+   .venv/bin/python -m pytest tests
+   ```
+4. Checka in de genererade filerna (`plugins/`, `.claude-plugin/`, `.agents/`, `UPSTREAM_SOURCES.md`, `THIRD_PARTY_NOTICES.md`, `docs/katalog.md`, `docs/kompatibilitet.md`). CI kontrollerar att de är i synk.
+5. Gör små, avgränsade commits med beskrivande meddelanden.
+6. Fyll i PR-mallen. Ange om ändringen påverkar metodinnehåll, källor, licenser eller säkerhet.
+
+## Granskning och godkännande
+
+Alla ändringar granskas innan de förs in i `main`:
+
+- **Strukturell granskning** sker automatiskt i CI.
+- **Metodgranskning** krävs för ny eller ändrad metodik. Granskaren ska ha relevant ämneskompetens.
+- **Licensgranskning** krävs när externt material används (`docs/mallar/licensgranskning.md`).
+- **Säkerhetsgranskning** krävs för scripts, externa beroenden och skills med riskklass hög (`docs/mallar/sakerhetsgranskning.md`).
+
+Statusnivåer och vad som krävs för varje nivå beskrivs i [docs/kvalitetssystem.md](docs/kvalitetssystem.md).
+
+## Externt material
+
+- Kopiera aldrig innehåll utan att licensen är kontrollerad och dokumenterad.
+- Material utan licens får inte kopieras eller bearbetas. Skriv en självständig implementation.
+- CC BY-SA och NonCommercial-material får inte blandas in i skills som licensieras CC BY 4.0.
+- Ange externa källor i `upstream` i `metadata.yaml` med repository, sökväg, commit och licens.
+
+## Upphovsrätt för bidrag
+
+Genom att bidra intygar du att du har rätt att lämna bidraget och att det får licensieras under projektets licens (föreslagen: CC BY 4.0 för innehåll, Apache-2.0 för kod). Projektet använder Developer Certificate of Origin (DCO): signera dina commits med `git commit -s`. Om du bidrar i tjänsten ska din arbetsgivare ha godkänt det.
+
+## Uppförandekod
+
+Alla som deltar följer [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).

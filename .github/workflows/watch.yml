@@ -1,0 +1,37 @@
+name: Bevakning av källor och upstream
+
+# Veckovis kontroll. Skapar en rapport som artefakt; skapar inga automatiska ändringar.
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - name: Kontrollera upstream, länkar och förfallna källkontroller
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m tooling.aiv.watch --out watch-report.md
+      - uses: actions/upload-artifact@v5
+        with:
+          name: watch-report
+          path: watch-report.md
+      - name: Skapa granskningsärende vid fynd
+        if: ${{ hashFiles('watch-report.md') != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if grep -q "ÅTGÄRD" watch-report.md; then
+            gh issue create --title "Bevakning $(date +%F): granskning behövs" --body-file watch-report.md --label bevakning || true
+          fi

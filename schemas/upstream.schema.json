@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI-verkstaden upstream register (registry/upstream.json)",
+  "type": "object",
+  "required": ["generated", "repositories"],
+  "properties": {
+    "generated": {"type": "string"},
+    "method_note": {"type": "string"},
+    "repositories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "url", "owner", "repo", "commit_sha", "license_spdx", "classification"],
+        "properties": {
+          "id": {"type": "string"}, "url": {"type": "string"}, "owner": {"type": "string"}, "repo": {"type": "string"},
+          "commit_sha": {"type": ["string", "null"]}, "default_branch": {"type": ["string", "null"]}, "last_push": {"type": ["string", "null"]},
+          "release": {"type": ["string", "null"]}, "license_spdx": {"type": ["string", "null"]},
+          "license_verified_from": {"enum": ["api", "file", "none", "api+file", null]},
+          "category": {"type": "string"}, "skill_count": {"type": ["integer", "null"]},
+          "maintenance": {"type": ["string", "null"]}, "security_notes": {"type": ["string", "null"]},
+          "public_sector_relevance": {"type": ["string", "null"]},
+          "classification": {"enum": ["direkt-ateranvandbar", "ateranvandbar-efter-anpassning", "metodreferens", "teknisk-referens", "olamplig", "ej-tillaten-licens", "otillrackligt-verifierad"]},
+          "recommended_use": {"type": ["string", "null"]},
+          "skills": {"type": "array", "items": {"type": "object", "required": ["path", "classification"]}}
+        }
+      }
+    }
+  }
+}

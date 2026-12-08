@@ -1,0 +1,57 @@
+# Skillpaket (verktygslådor) för yrkesroller. Genereras till plattformspaket av byggsystemet.
+# En skill kan ingå i flera paket; innehållet dupliceras aldrig i källträdet.
+collections:
+  - id: utredarens-verktygslada
+    sv: Utredarens verktygslåda
+    en: The investigator's toolbox
+    description_sv: Från forskningsöversikt och faktagranskning till konsekvensanalys och färdigt beslutsunderlag.
+    audiences: [utredare, analytiker]
+    skills: [forskningsoversikt, faktagranskning, kallkritik, utredningsmetodik, tematisk-analys, konsekvensanalys, beslutsunderlag, klarsprak]
+  - id: analytikerns-verktygslada
+    sv: Analytikerns verktygslåda
+    en: The analyst's toolbox
+    description_sv: Datakvalitet, statistik, visualisering, effektutvärdering, kommunjämförelser och prognoser.
+    audiences: [analytiker, statistiker]
+    skills: [datakvalitetsgranskning, statistisk-analys, statistikvisualisering, effektutvardering, kommunanalys, nyckeltalsanalys, svenska-datakallor, prognosmetodik, rojanderiskbedomning]
+  - id: chefens-verktygslada
+    sv: Chefens verktygslåda
+    en: The manager's toolbox
+    description_sv: Beslutsunderlag, risker, uppföljning, prioritering, förändringsledning och ledningssammanfattningar.
+    audiences: [chefer]
+    skills: [beslutsunderlag, riskanalys, verksamhetsuppfoljning, prioriteringsmatris, forandringsledning, ledningssammanfattning, intressentanalys]
+  - id: hr-verktygslada
+    sv: HR-specialistens verktygslåda
+    en: The HR specialist's toolbox
+    description_sv: Kompetensförsörjning, personalstatistik, arbetsmiljö, rekrytering och förändring.
+    audiences: [hr-specialister]
+    skills: [kompetensforsorjningsanalys, sjukfranvaroanalys, arbetsmiljoanalys, rekryteringsprofil, forandringsledning, statistisk-analys]
+  - id: kommunikatorens-verktygslada
+    sv: Kommunikatörens verktygslåda
+    en: The communicator's toolbox
+    description_sv: Klarspråk, målgruppsanpassning, tillgänglighet, kommunikationsplanering och rapporter.
+    audiences: [kommunikatorer]
+    skills: [klarsprak, malgruppsanpassning, tillganglighetsgranskning, kommunikationsplanering, rapportskrivning, ledningssammanfattning]
+  - id: digitaliseringsstrategens-verktygslada
+    sv: Digitaliseringsstrategens verktygslåda
+    en: The digital strategist's toolbox
+    description_sv: AI-användningsfall, AI-risker, automatisering, processer, nyttorealisering och utvärdering av AI-agenter.
+    audiences: [digitaliseringsstrateger, ai-utvecklare]
+    skills: [ai-anvandningsfall, ai-riskbedomning, automatiseringsanalys, processkartlaggning, nyttorealisering, ai-agentutvardering, promptdesign]
+  - id: ekonomens-och-upphandlarens-verktygslada
+    sv: Ekonomens och upphandlarens verktygslåda
+    en: The economist's and procurer's toolbox
+    description_sv: Kostnadsnyttoanalys, investeringsbedömning, upphandlingsförberedelse och kravspecifikation.
+    audiences: [ekonomer, upphandlare]
+    skills: [kostnadsnyttoanalys, investeringsbedomning, upphandlingsforberedelse, kravspecifikation, riskanalys]
+  - id: informationsforvaltarens-verktygslada
+    sv: Informationsförvaltarens verktygslåda
+    en: The information governance toolbox
+    description_sv: Dataskydd, informationsklassning, offentlighet och sekretess samt intern kontroll.
+    audiences: [jurister, informationssakerhetsspecialister, registratorer]
+    skills: [konsekvensbedomning-dataskydd, informationsklassning, offentlighet-sekretess, intern-kontroll, riskanalys]
+  - id: verksamhetsutvecklarens-verktygslada
+    sv: Verksamhetsutvecklarens verktygslåda
+    en: The service developer's toolbox
+    description_sv: Processer, rotorsaker, workshops, intressenter, projekt och nyttorealisering.
+    audiences: [verksamhetsutvecklare, projektledare, kvalitetsutvecklare]
+    skills: [processkartlaggning, rotorsaksanalys, workshopdesign, intressentanalys, projektplanering, nyttorealisering, forandringsledning, motessammanfattning]

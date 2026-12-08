@@ -1,0 +1,15 @@
+name: Metodgranskning
+description: Lämna en metodgranskning av en skill
+labels: [metodgranskning]
+body:
+  - type: input
+    id: skill
+    attributes: {label: Skill (id) och version}
+    validations: {required: true}
+  - type: input
+    id: kompetens
+    attributes: {label: Granskarens kompetens och organisation}
+  - type: textarea
+    id: fynd
+    attributes: {label: Fynd och förslag, description: "Följ gärna docs/mallar/metodgranskning.md"}
+    validations: {required: true}

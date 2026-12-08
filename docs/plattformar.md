@@ -1,0 +1,54 @@
+# Plattformsstöd
+
+Sammanfattning av vad AI-verkstaden stöder per plattform, och hur säkert stödet är. Detaljerad research med källor finns i [research/plattformar.md](research/plattformar.md), verifierad 2026-12-08.
+
+## Klassificering
+
+| Klass | Betydelse |
+|---|---|
+| **Officiellt stött** | Dokumenterat av leverantören som allmänt tillgängligt (GA) |
+| **Experimentellt/förhandsversion** | Dokumenterat men märkt preview, experimental, Frontier eller liknande |
+| **Miljöberoende** | Beror på licens, administratörsinställningar eller tenantpolicy |
+| **Strukturellt verifierat** | AI-verkstadens paket uppfyller det dokumenterade formatet och plattformens validerare där sådan finns |
+| **Funktionellt verifierat** | Skills har installerats och testfall har körts i plattformen med sparat protokoll |
+| **Ej verifierat** | Inte kontrollerat, eller kunde inte kontrolleras |
+
+## Översikt
+
+| Funktion | Claude Code | Codex | Gemini CLI | M365 Copilot |
+|---|---|---|---|---|
+| Agent Skills (`SKILL.md`) | Officiellt | Officiellt | Officiellt (på som standard) | Officiellt (Copilot Chat, GA 2026-11) – miljöberoende |
+| Progressive disclosure (referensfiler) | Officiellt | Officiellt | Officiellt | Officiellt |
+| Marketplace från GitHub | Officiellt (`.claude-plugin/marketplace.json`) | Officiellt (`.agents/plugins/marketplace.json`) | Nej – galleri via GitHub-topic. Skills installeras från git | Nej – uppladdning eller app-paket via admin |
+| Installation av enskild skill | Via plugin, eller kopiera till `~/.claude/skills/` | `$skill-installer` eller `~/.agents/skills/` | `gemini skills install <git> --path` | Ladda upp zip i Copilot Chat |
+| Skillpaket | Plugins | Plugins | Extensions | Agent Builder (högst 8 skills per agent), app-paket |
+| Scripts | Ja | Ja | Ja (samtycke) | Ja, i sandbox utan nätverk |
+| Användar- och projektnivå | Ja | Ja | Ja | Personliga skills, delade agenter, organisationsnivå via admin |
+| **AI-verkstadens paket – strukturellt verifierat** | Ja (`claude plugin validate` godkänt) | Ja (format enligt källkod och dokumentation) | Delvis (format enligt dokumentation; CLI inte installerat i testmiljön) | Ja (format och gränser kontrolleras vid export) |
+| **Funktionellt verifierat** | Se `docs/testresultat/` | Se `docs/testresultat/` | Ej verifierat | Ej verifierat – manuellt testprotokoll finns |
+
+## Gemensamma begränsningar som exporten tar hänsyn till
+
+- `name` med a–z, 0–9 och bindestreck, högst 64 tecken, samma som mappnamnet.
+- `description` högst 1 024 tecken, utan `<` och `>`.
+- SKILL.md under 500 rader. För Microsoft 365 Copilot även under 20 000 tecken.
+- Högst 20 kompletterande filer per skill, 5 MB per fil och 10 MB totalt (Copilot Cowork, den striktaste gränsen). Katalogdjup högst 3.
+- Endast filtyper som Copilot tillåter (till exempel inte `.svg`).
+- Inga symlänkar och inga sökvägar utanför plugin-roten.
+
+## Kostnader och licenser (ej verifierade belopp)
+
+- **Claude Code:** kräver Claude-prenumeration (Pro, Max, Team eller Enterprise) eller API-krediter.
+- **Codex:** ingår i ChatGPT-planer eller körs med API-nyckel.
+- **Gemini CLI:** gratisnivå med Google-konto. Högre gränser via betalplaner och Vertex AI.
+- **Microsoft 365 Copilot:** personliga skills i Copilot Chat kräver licensen Microsoft 365 Copilot ("Premium"/add-on), inte bara den kostnadsfria Copilot Chat. Agent Builder kan användas utan add-on, men kunskapskällor kan kräva licens eller betalning per användning. Copilot Studio debiteras med Copilot Credits.
+
+Priserna förändras ofta och avtalsvillkor för offentlig sektor varierar. Kontrollera med leverantören eller ramavtalet.
+
+## Microsoft 365 Copilot: tre vägar
+
+1. **Personlig skill** (snabbast): ladda upp skillens zip i Copilot Chat. Kräver Copilot-licens.
+2. **Delad agent:** skapa en agent i Agent Builder och ladda upp upp till 8 skill-zippar. Dela agenten med kollegor.
+3. **Hela organisationen:** IT bygger ett app-paket (`manifest.json` med `agentSkills`) från AI-verkstadens plugin-mapp, till exempel med Microsoft 365 Agents Toolkit (`atk import openplugin` läser `.claude-plugin/plugin.json`). Paketet laddas upp i administrationscentret. Den här vägen är delvis i förhandsversion.
+
+Om skills är avstängda i organisationen kan en kortad version av SKILL.md (högst 8 000 tecken) klistras in som instruktioner i en Agent Builder-agent. Då förloras progressive disclosure och scripts.
