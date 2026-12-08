@@ -1,0 +1,19 @@
+{
+  "name": "welfare-public-services",
+  "version": "0.1.0",
+  "displayName": "AI-verkstaden: Välfärd och samhällsservice",
+  "description": "Verksamhetsnära metodstöd för vård, omsorg, skola, socialtjänst, arbetsmarknad, samhällsplanering och krisberedskap.",
+  "author": {
+    "name": "AI-verkstaden"
+  },
+  "homepage": "https://github.com/baraninja/ai-verkstaden",
+  "repository": "https://github.com/baraninja/ai-verkstaden",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "offentlig-sektor",
+    "kommun",
+    "region",
+    "myndighet",
+    "welfare-public-services"
+  ]
+}

@@ -300,7 +300,8 @@ def build(channel: str = "stable", only: str | None = None) -> int:
         docsgen.generate(skills, records)
     if only in (None, "website") and channel == "stable":
         website.build_site(records, out)
-    print(f"Byggde {len(records)} skills till {out.relative_to(core.ROOT)} (kanal: {channel})")
+    shown = out.relative_to(core.ROOT) if out.is_relative_to(core.ROOT) else out
+    print(f"Byggde {len(records)} skills till {shown} (kanal: {channel})")
     return 0
 
 

@@ -1,0 +1,260 @@
+{
+  "name": "ai-verkstaden",
+  "interface": {
+    "displayName": "AI-verkstaden"
+  },
+  "plugins": [
+    {
+      "name": "research-analysis",
+      "source": {
+        "source": "local",
+        "path": "./plugins/research-analysis"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "data-statistics",
+      "source": {
+        "source": "local",
+        "path": "./plugins/data-statistics"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "public-administration",
+      "source": {
+        "source": "local",
+        "path": "./plugins/public-administration"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "management-operations",
+      "source": {
+        "source": "local",
+        "path": "./plugins/management-operations"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "communication-accessibility",
+      "source": {
+        "source": "local",
+        "path": "./plugins/communication-accessibility"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "hr-workforce",
+      "source": {
+        "source": "local",
+        "path": "./plugins/hr-workforce"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "finance-procurement",
+      "source": {
+        "source": "local",
+        "path": "./plugins/finance-procurement"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "governance-compliance",
+      "source": {
+        "source": "local",
+        "path": "./plugins/governance-compliance"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "digital-ai",
+      "source": {
+        "source": "local",
+        "path": "./plugins/digital-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "collaboration-productivity",
+      "source": {
+        "source": "local",
+        "path": "./plugins/collaboration-productivity"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "welfare-public-services",
+      "source": {
+        "source": "local",
+        "path": "./plugins/welfare-public-services"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "aiv-forvaltning",
+      "source": {
+        "source": "local",
+        "path": "./plugins/aiv-forvaltning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "utredarens-verktygslada",
+      "source": {
+        "source": "local",
+        "path": "./plugins/utredarens-verktygslada"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "analytikerns-verktygslada",
+      "source": {
+        "source": "local",
+        "path": "./plugins/analytikerns-verktygslada"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "chefens-verktygslada",
+      "source": {
+        "source": "local",
+        "path": "./plugins/chefens-verktygslada"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "hr-verktygslada",
+      "source": {
+        "source": "local",
+        "path": "./plugins/hr-verktygslada"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "kommunikatorens-verktygslada",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kommunikatorens-verktygslada"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "digitaliseringsstrategens-verktygslada",
+      "source": {
+        "source": "local",
+        "path": "./plugins/digitaliseringsstrategens-verktygslada"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ekonomens-och-upphandlarens-verktygslada",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ekonomens-och-upphandlarens-verktygslada"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "informationsforvaltarens-verktygslada",
+      "source": {
+        "source": "local",
+        "path": "./plugins/informationsforvaltarens-verktygslada"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "verksamhetsutvecklarens-verktygslada",
+      "source": {
+        "source": "local",
+        "path": "./plugins/verksamhetsutvecklarens-verktygslada"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

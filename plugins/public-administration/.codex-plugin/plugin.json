@@ -1,0 +1,16 @@
+{
+  "name": "public-administration",
+  "version": "0.1.0",
+  "description": "Beslutsunderlag, remisshantering, konsekvensanalys, lagstiftningsprocesser och kommunanalys.",
+  "author": {
+    "name": "AI-verkstaden"
+  },
+  "license": "CC-BY-4.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AI-verkstaden: Offentlig förvaltning och styrning",
+    "shortDescription": "Beslutsunderlag, remisshantering, konsekvensanalys, lagstiftningsprocesser och kommunanalys.",
+    "developerName": "AI-verkstaden",
+    "category": "Productivity"
+  }
+}

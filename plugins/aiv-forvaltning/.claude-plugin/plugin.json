@@ -1,0 +1,19 @@
+{
+  "name": "aiv-forvaltning",
+  "version": "0.1.0",
+  "displayName": "AI-verkstaden: Förvaltning av AI-verkstaden (intern)",
+  "description": "Interna skills för att utveckla, granska, testa och publicera AI-verkstaden. Visas inte i den publika katalogen som verksamhetsskills.",
+  "author": {
+    "name": "AI-verkstaden"
+  },
+  "homepage": "https://github.com/baraninja/ai-verkstaden",
+  "repository": "https://github.com/baraninja/ai-verkstaden",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "offentlig-sektor",
+    "kommun",
+    "region",
+    "myndighet",
+    "maintainers"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "digitaliseringsstrategens-verktygslada",
+  "version": "0.1.0",
+  "description": "AI-användningsfall, AI-risker, automatisering, processer, nyttorealisering och utvärdering av AI-agenter.",
+  "author": {
+    "name": "AI-verkstaden"
+  },
+  "license": "CC-BY-4.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AI-verkstaden: Digitaliseringsstrategens verktygslåda",
+    "shortDescription": "AI-användningsfall, AI-risker, automatisering, processer, nyttorealisering och utvärdering av AI-agenter.",
+    "developerName": "AI-verkstaden",
+    "category": "Productivity"
+  }
+}

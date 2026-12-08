@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "data-statistics",
+  "version": "0.1.0",
+  "description": "Statistik, datakvalitet, visualisering, prognoser, effektutvärdering och officiella datakällor.",
+  "author": {
+    "name": "AI-verkstaden"
+  },
+  "homepage": "https://github.com/baraninja/ai-verkstaden",
+  "repository": "https://github.com/baraninja/ai-verkstaden",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "offentlig-sektor",
+    "kommun",
+    "region",
+    "myndighet",
+    "data-statistics"
+  ]
+}

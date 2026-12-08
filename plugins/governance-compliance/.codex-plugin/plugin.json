@@ -1,0 +1,16 @@
+{
+  "name": "governance-compliance",
+  "version": "0.1.0",
+  "description": "Informationshantering, dataskydd, rättslig analys, intern kontroll, informationssäkerhet och regelefterlevnad.",
+  "author": {
+    "name": "AI-verkstaden"
+  },
+  "license": "CC-BY-4.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AI-verkstaden: Juridik, informationshantering och regelefterlevnad",
+    "shortDescription": "Informationshantering, dataskydd, rättslig analys, intern kontroll, informationssäkerhet och regelefterlevnad.",
+    "developerName": "AI-verkstaden",
+    "category": "Productivity"
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "ai-verkstaden",
+  "description": "AI-verkstaden – kvalitetssäkrade metodskills för svensk offentlig sektor.",
+  "owner": {
+    "name": "AI-verkstaden (förvaltningsgrupp under bildande)"
+  },
+  "metadata": {
+    "version": "0.1.0",
+    "description": "Kvalitetssäkrade metodskills för svensk offentlig sektor."
+  },
+  "plugins": [
+    {
+      "name": "research-analysis",
+      "source": "./plugins/research-analysis",
+      "description": "Forskning, utredning, omvärldsanalys, litteraturöversikter, kvalitativ analys och faktagranskning.",
+      "category": "public-sector",
+      "tags": [
+        "offentlig-sektor",
+        "kommun",
+        "region",
+        "myndighet",
+        "research-analysis"
+      ]
+    },
+    {
+      "name": "data-statistics",
+      "source": "./plugins/data-statistics",
+      "description": "Statistik, datakvalitet, visualisering, prognoser, effektutvärdering och officiella datakällor.",
+      "category": "public-sector",
+      "tags": [
+        "offentlig-sektor",
+        "kommun",
+        "region",
+        "myndighet",
+        "data-statistics"
+      ]
+    },
+    {
+      "name": "public-administration",
+      "source": "./plugins/public-administration",
+      "description": "Beslutsunderlag, remisshantering, konsekvensanalys, lagstiftningsprocesser och kommunanalys.",
+      "category": "public-sector",
+      "tags": [
+        "offentlig-sektor",
+        "kommun",
+        "region",
+        "myndighet",
+        "public-administration"
+      ]
+    },
+    {
+      "name": "management-operations",
+      "source": "./plugins/management-operations",
+      "description": "Verksamhetsstyrning, riskhantering, processutveckling, projektledning, förändringsledning och kvalitetsarbete.",
+      "category": "public-sector",
+      "tags": [
+        "offentlig-sektor",
+        "kommun",
+        "region",
+        "myndighet",
+        "management-operations"
+      ]
+    },
+    {
+      "name": "communication-accessibility",
+      "source": "./plugins/communication-accessibility",
+      "description": "Klarspråk, tillgänglighet, målgruppsanpassning, rapporter, presentationer och kommunikation.",
+      "category": "public-sector",
+      "tags": [
+        "offentlig-sektor",
+        "kommun",
+        "region",
+        "myndighet",
+        "communication-accessibility"
+      ]
+    },
+    {
+      "name": "hr-workforce",
+      "source": "./plugins/hr-workforce",
+      "description": "Kompetensförsörjning, personalanalys, rekrytering, arbetsmiljö, bemanning och organisationsutveckling.",
+      "category": "public-sector",
+      "tags": [
+        "offentlig-sektor",
+        "kommun",
+        "region",
+        "myndighet",
+        "hr-workforce"
+      ]
+    },
+    {
+      "name": "finance-procurement",
+      "source": "./plugins/finance-procurement",
+      "description": "Ekonomistyrning, budget, uppföljning, kostnadsanalys, investeringsbedömning och offentlig upphandling.",
+      "category": "public-sector",
+      "tags": [
+        "offentlig-sektor",
+        "kommun",
+        "region",
+        "myndighet",
+        "finance-procurement"
+      ]
+    },
+    {
+      "name": "governance-compliance",
+      "source": "./plugins/governance-compliance",
+      "description": "Informationshantering, dataskydd, rättslig analys, intern kontroll, informationssäkerhet och regelefterlevnad.",
+      "category": "public-sector",
+      "tags": [
+        "offentlig-sektor",
+        "kommun",
+        "region",
+        "myndighet",
+        "governance-compliance"
+      ]
+    },
+    {
+      "name": "digital-ai",
+      "source": "./plugins/digital-ai",
+      "description": "AI-strategi, AI-risker, agentutveckling, AI-utvärdering, digitalisering och automatisering.",
+      "category": "public-sector",
+      "tags": [
+        "offentlig-sektor",
+        "kommun",
+        "region",
+        "myndighet",
+        "digital-ai"
+      ]
+    },
+    {
+      "name": "collaboration-productivity",
+      "source": "./plugins/collaboration-productivity",
+      "description": "Möten, workshops, kunskapsöverföring, dokumentarbete, planering och samverkan.",
+      "category": "public-sector",
+      "tags": [
+        "offentlig-sektor",
+        "kommun",
+        "region",
+        "myndighet",
+        "collaboration-productivity"
+      ]
+    },
+    {
+      "name": "welfare-public-services",
+      "source": "./plugins/welfare-public-services",
+      "description": "Verksamhetsnära metodstöd för vård, omsorg, skola, socialtjänst, arbetsmarknad, samhällsplanering och krisberedskap.",
+      "category": "public-sector",
+      "tags": [
+        "offentlig-sektor",
+        "kommun",
+        "region",
+        "myndighet",
+        "welfare-public-services"
+      ]
+    },
+    {
+      "name": "aiv-forvaltning",
+      "source": "./plugins/aiv-forvaltning",
+      "description": "Interna skills för att utveckla, granska, testa och publicera AI-verkstaden. Visas inte i den publika katalogen som verksamhetsskills.",
+      "category": "internal",
+      "tags": [
+        "offentlig-sektor",
+        "kommun",
+        "region",
+        "myndighet",
+        "maintainers"
+      ]
+    },
+    {
+      "name": "utredarens-verktygslada",
+      "source": "./plugins/utredarens-verktygslada",
+      "description": "Från forskningsöversikt och faktagranskning till konsekvensanalys och färdigt beslutsunderlag.",
+      "category": "collection",
+      "tags": [
+        "offentlig-sektor",
+        "verktygslada",
+        "utredare",
+        "analytiker"
+      ]
+    },
+    {
+      "name": "analytikerns-verktygslada",
+      "source": "./plugins/analytikerns-verktygslada",
+      "description": "Datakvalitet, statistik, visualisering, effektutvärdering, kommunjämförelser och prognoser.",
+      "category": "collection",
+      "tags": [
+        "offentlig-sektor",
+        "verktygslada",
+        "analytiker",
+        "statistiker"
+      ]
+    },
+    {
+      "name": "chefens-verktygslada",
+      "source": "./plugins/chefens-verktygslada",
+      "description": "Beslutsunderlag, risker, uppföljning, prioritering, förändringsledning och ledningssammanfattningar.",
+      "category": "collection",
+      "tags": [
+        "offentlig-sektor",
+        "verktygslada",
+        "chefer"
+      ]
+    },
+    {
+      "name": "hr-verktygslada",
+      "source": "./plugins/hr-verktygslada",
+      "description": "Kompetensförsörjning, personalstatistik, arbetsmiljö, rekrytering och förändring.",
+      "category": "collection",
+      "tags": [
+        "offentlig-sektor",
+        "verktygslada",
+        "hr-specialister"
+      ]
+    },
+    {
+      "name": "kommunikatorens-verktygslada",
+      "source": "./plugins/kommunikatorens-verktygslada",
+      "description": "Klarspråk, målgruppsanpassning, tillgänglighet, kommunikationsplanering och rapporter.",
+      "category": "collection",
+      "tags": [
+        "offentlig-sektor",
+        "verktygslada",
+        "kommunikatorer"
+      ]
+    },
+    {
+      "name": "digitaliseringsstrategens-verktygslada",
+      "source": "./plugins/digitaliseringsstrategens-verktygslada",
+      "description": "AI-användningsfall, AI-risker, automatisering, processer, nyttorealisering och utvärdering av AI-agenter.",
+      "category": "collection",
+      "tags": [
+        "offentlig-sektor",
+        "verktygslada",
+        "digitaliseringsstrateger",
+        "ai-utvecklare"
+      ]
+    },
+    {
+      "name": "ekonomens-och-upphandlarens-verktygslada",
+      "source": "./plugins/ekonomens-och-upphandlarens-verktygslada",
+      "description": "Kostnadsnyttoanalys, investeringsbedömning, upphandlingsförberedelse och kravspecifikation.",
+      "category": "collection",
+      "tags": [
+        "offentlig-sektor",
+        "verktygslada",
+        "ekonomer",
+        "upphandlare"
+      ]
+    },
+    {
+      "name": "informationsforvaltarens-verktygslada",
+      "source": "./plugins/informationsforvaltarens-verktygslada",
+      "description": "Dataskydd, informationsklassning, offentlighet och sekretess samt intern kontroll.",
+      "category": "collection",
+      "tags": [
+        "offentlig-sektor",
+        "verktygslada",
+        "jurister",
+        "informationssakerhetsspecialister",
+        "registratorer"
+      ]
+    },
+    {
+      "name": "verksamhetsutvecklarens-verktygslada",
+      "source": "./plugins/verksamhetsutvecklarens-verktygslada",
+      "description": "Processer, rotorsaker, workshops, intressenter, projekt och nyttorealisering.",
+      "category": "collection",
+      "tags": [
+        "offentlig-sektor",
+        "verktygslada",
+        "verksamhetsutvecklare",
+        "projektledare",
+        "kvalitetsutvecklare"
+      ]
+    }
+  ]
+}
