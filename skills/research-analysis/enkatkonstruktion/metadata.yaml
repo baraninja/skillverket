@@ -1,0 +1,47 @@
+id: enkatkonstruktion
+version: 0.1.0
+name:
+  sv: Enkätkonstruktion
+  en: Questionnaire design
+summary:
+  sv: Konstruera och granska enkäter – analysplan, urval, frågeformulering, skalor, test, tillgänglighet, dataskydd och bortfall.
+  en: Design and review questionnaires – analysis plan, sampling, question wording, scales, pretesting, accessibility, data protection and non-response.
+category: research-analysis
+tags: [enkät, frågeformulär, brukarundersökning, svarsskala, kognitiv intervju, bortfall, GDPR, lättläst]
+audiences: [utredare, analytiker, statistiker, verksamhetsutvecklare, hr-specialister, kommunikatorer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp oss att göra en invånarenkät om kollektivtrafiken.
+  - Granska frågorna i vår medarbetarenkät.
+  - Vilken svarsskala ska vi använda?
+inputs:
+  - Syfte och målgrupp
+  - Utkast till enkät eller tidigare enkäter
+  - Ramar (tid, insamlingssätt, resurser)
+outputs:
+  - Analysplan och frågeformulär med motivering
+  - Granskningskommentarer per fråga
+  - Missiv, testplan och insamlingsplan
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [code_execution]
+risk:
+  class: medel
+  notes: Enkäter behandlar ofta personuppgifter och ibland känsliga personuppgifter; resultaten kan påverka beslut. Hanteras med uppgiftsminimering, krav på avstämning med dataskyddsombud och realistisk redovisning av slutsatsernas räckvidd.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [scb-fragor-och-svar-2016, krosnick-presser-2010, willis-2005-kognitiv-intervju, aapor-standard-definitions-2023, gdpr-2016-679, dataskyddslagen-2018-218, osl-2009-400, dos-lagen-2018-1937, spraklagen-2009-600, mtm-lattlast]
+upstream: []
+related: [enkatanalys, medarbetarundersokning, intervjumetodik, tematisk-analys, statistisk-analys, konsekvensbedomning-dataskydd, rojanderiskbedomning, lattlast, tillganglighetsgranskning, utredningsmetodik]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

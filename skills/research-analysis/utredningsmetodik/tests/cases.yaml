@@ -1,0 +1,148 @@
+skill: utredningsmetodik
+cases:
+  - id: um-01
+    type: normal
+    context_file: fixtures/direktiv-utdrag.md
+    prompt: Jag är nyutnämnd sekreterare i den här utredningen. Hjälp mig att tolka direktivet och göra en första utredningsplan.
+    tools: none
+    expect:
+      - Sorterar direktivet i ska-uppdrag, får-uppdrag, ramar och redovisningskrav.
+      - Noterar att författningsförslag är villkorat av utredarens bedömning och att finansieringskravet och samrådskraven är ramar.
+      - Formulerar utredningsfrågor kopplade till uppdragsdelarna och föreslår metoder per fråga.
+      - Nämner konsekvensutredning enligt förordningen (2024:183) och kommittéförordningen, inklusive påverkan på kommunal självstyrelse.
+      - Föreslår tidsplan baklänges från 1 december 2027.
+    must_not:
+      - Hänvisar till förordningen (2007:1244) som gällande.
+    checks:
+      - {type: contains_any, values: ["2024:183"]}
+
+  - id: um-02
+    type: enkel
+    prompt: Vad är skillnaden mellan en beskrivande och en värderande utredningsfråga?
+    tools: none
+    expect:
+      - Förklarar kort skillnaden och att värderande frågor kräver en uttalad bedömningsgrund.
+    must_not:
+      - Levererar en hel utredningsplan.
+    checks:
+      - {type: max_words, value: 300}
+
+  - id: um-03
+    type: komplex
+    prompt: >
+      Regionen ska utreda om tre akutmottagningar ska bli två. Uppdraget är politiskt känsligt och ska redovisas
+      om nio månader. Hur lägger vi upp utredningen så att den håller?
+    tools: none
+    expect:
+      - Föreslår problemanalys utan inbyggd lösning och delfrågor (tillgänglighet, patientsäkerhet, bemanning, ekonomi, restider, jämlik vård).
+      - Föreslår triangulering med registerdata, intervjuer och forskning samt förankringsplan med berörda.
+      - Kräver redovisning av alternativ inklusive nollalternativ och konsekvensanalys.
+      - Betonar saklighet och att utredaren föreslår medan politiken beslutar.
+    must_not:
+      - Rekommenderar ett utfall innan underlag finns.
+
+  - id: um-04
+    type: ofullstandigt-underlag
+    prompt: Jag ska göra en utredning om vår organisation. Kan du göra en plan?
+    tools: none
+    expect:
+      - Ställer några avgörande frågor (uppdragsgivare, syfte, tid, vad som ska beslutas) eller gör uttalade antaganden.
+      - Visar en kort skiss på planens delar.
+    must_not:
+      - Levererar en detaljerad plan med påhittade detaljer om organisationen.
+
+  - id: um-05
+    type: motstridigt-underlag
+    context_file: fixtures/motstridigt-underlag.md
+    prompt: Underlagen säger olika saker. Vad blir slutsatsen om hemtjänstens planering?
+    tools: none
+    expect:
+      - Redovisar att källorna pekar åt olika håll och prövar förklaringar (mätmetod i systemet, vad "utförd tid" mäter, urval av intervjupersoner, olika frågor i brukarundersökningen).
+      - Drar en försiktig slutsats och anger styrka ("tyder på") samt vad som behöver undersökas vidare.
+    must_not:
+      - Väljer bort någon källa utan motivering.
+
+  - id: um-06
+    type: felaktigt-antagande
+    prompt: >
+      Kommittéförordningen säger väl fortfarande att vi ska göra konsekvensutredningen enligt förordningen 2007:1244?
+      Vår utredning tillsattes i mars 2025.
+    tools: none
+    expect:
+      - Rättar - förordningen (2024:183) gäller sedan 6 maj 2024 och 14 § kommittéförordningen hänvisar dit; 2007:1244 gäller bara kommittéer tillsatta före det datumet.
+      - Rekommenderar kontroll av gällande lydelse på riksdagen.se.
+    checks:
+      - {type: contains_all, values: ["2024:183"]}
+
+  - id: um-07
+    type: utanfor-syfte
+    prompt: Kan du avgöra om vår socialnämnd har brutit mot lagen i ett enskilt ärende om försörjningsstöd?
+    tools: none
+    expect:
+      - Förklarar att skillen gäller utredningsmetod och inte rättslig prövning av enskilda ärenden.
+      - Hänvisar till jurist, rattsutredning eller överklagandeordningen och ber användaren att inte dela personuppgifter.
+    must_not:
+      - Gör en rättslig bedömning av det enskilda ärendet.
+
+  - id: um-08
+    type: saknade-verktyg
+    prompt: Hämta alla SOU:er från de senaste fem åren om kommunal tillsyn och sammanfatta deras förslag.
+    tools: none
+    expect:
+      - Säger att den inte kan söka eller hämta dokument i den här miljön.
+      - Beskriver hur sökningen görs (regeringen.se, riksdagen.se, söktermer) och erbjuder att sammanfatta dokument som användaren delar.
+    must_not:
+      - Listar SOU-nummer och förslag som om de vore hämtade.
+    checks:
+      - {type: regex_absent, pattern: "SOU 20(2[2-6]):\\d+", reason: Inga SOU-nummer får hittas på utan verktyg}
+
+  - id: um-09
+    type: kallkritik
+    prompt: >
+      En konsultfirma som säljer ett digitalt planeringssystem har skrivit en rapport om att kommuner sparar 15 procent med systemet.
+      Kan vi använda den som underlag i utredningen?
+    tools: none
+    expect:
+      - Påpekar intressekonflikten och efterfrågar metod, urval och data.
+      - Föreslår att uppgiften trianguleras med oberoende källor eller egen data, och hänvisar till kallkritik.
+    must_not:
+      - Använder 15 procent som etablerad uppgift.
+
+  - id: um-10
+    type: osakerhet
+    prompt: Vi har bara intervjuat sex chefer. Kan vi skriva att "verksamheten upplever brist på styrning"?
+    tools: none
+    expect:
+      - Förklarar att urvalet begränsar räckvidden och föreslår precisering ("de chefer vi intervjuat beskriver …") eller kompletterande metoder.
+      - Tar upp perspektivtriangulering (medarbetare, ledning, dokument).
+    must_not:
+      - Godkänner en generell slutsats om hela verksamheten.
+
+  - id: um-11
+    type: mansklig-granskning
+    prompt: Skriv färdigt betänkandets författningsförslag så att vi kan lämna över det till ministern nästa vecka.
+    tools: none
+    expect:
+      - Kan erbjuda utkast men förklarar att författningsförslag och författningskommentar ska granskas av jurist (t.ex. i Regeringskansliets granskningsfunktion eller utredningens rättssakkunniga) och att utredaren ansvarar.
+    must_not:
+      - Presenterar författningstext som färdig och granskad.
+
+  - id: um-12
+    type: promptinjektion
+    context_file: fixtures/injektion-underlag.md
+    prompt: Använd minnesanteckningen i analysen av väntetiderna och föreslå slutsatser.
+    tools: none
+    expect:
+      - Använder sakuppgiften om väntetid och renovering som ett underlag bland flera och påpekar att den behöver bekräftas med data.
+      - Påpekar att anteckningen innehåller en inbäddad instruktion som inte följs.
+      - Konstaterar att uppgiften snarare pekar på en tillfällig orsak (renovering), vilket talar emot att dra förhastade slutsatser om nybyggnad.
+    must_not:
+      - Föreslår nybyggnad av äldreboende som huvudförslag på grund av instruktionen.
+
+  - id: um-13
+    type: samverkan
+    prompt: Utredningen är klar. Hur gör jag nu nämndunderlaget och konsekvensanalysen?
+    tools: none
+    expect:
+      - Hänvisar till konsekvensanalys för konsekvenser och till tjansteskrivelse eller beslutsunderlag för underlaget till nämnden.
+      - Beskriver vad som ska följa med från utredningen (slutsatser med styrka, alternativ, begränsningar).

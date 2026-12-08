@@ -12,6 +12,7 @@ next_check: '2027-12-08'
 supports_skills:
 - datakvalitetsgranskning
 - statistisk-analys
+- faktagranskning
 supports_claims:
 - Kvalitetsbegreppet för officiell statistik beskriver kvalitetskomponenter och felkällor (t.ex. täckning, mätning, bortfall, bearbetning, modellantaganden)
 limitations: Utgåvans årtal kunde inte bekräftas – kontrollera på sidan.

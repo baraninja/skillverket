@@ -1,0 +1,45 @@
+id: omvarldsanalys
+version: 0.1.0
+name:
+  sv: Omvärldsbevakning och omvärldsanalys
+  en: Horizon monitoring and environmental scanning
+summary:
+  sv: Planera omvärldsbevakning och analysera trender, drivkrafter, osäkerheter och svaga signaler till konsekvenser för den egna organisationen.
+  en: Plan environmental monitoring and analyse trends, drivers, uncertainties and weak signals into implications for the organisation.
+category: research-analysis
+tags: [omvärldsanalys, omvärldsbevakning, PESTEL, STEEP, trender, svaga signaler, megatrender, verksamhetsplanering]
+audiences: [utredare, analytiker, verksamhetsutvecklare, chefer, politiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör en omvärldsanalys för äldreomsorgen inför verksamhetsplanen.
+  - Hjälp oss ta fram en bevakningsplan för vår förvaltning.
+  - Vilka trender påverkar kompetensförsörjningen i kommunen?
+inputs:
+  - Syfte, område och tidshorisont
+  - Eget underlag (prognoser, statistik, signaler)
+outputs:
+  - Bevakningsplan
+  - Omvärldsanalys med matris, konsekvenser och förslag
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [web_search, mcp]
+risk:
+  class: lag
+  notes: Planeringsunderlag. Risk för inaktuella uppgifter om lagstiftning hanteras med märkning och krav på kontroll mot förstahandskällor.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [jrc-megatrends-hub, ansoff-1975-svaga-signaler, oecd-foresight-toolkit-2025, kolada-rka, skr, statskontoret]
+upstream: []
+related: [scenarioanalys, trendanalys, prognosmetodik, forskningsoversikt, intressentanalys, riskanalys, strategisk-planering, workshopdesign, kallkritik]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}
