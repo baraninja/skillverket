@@ -10,6 +10,7 @@ license_or_reuse: Citera med källangivelse.
 last_checked: '2026-12-08'
 next_check: '2028-12-08'
 supports_skills:
+- enkatanalys
 - statistisk-analys
 supports_claims:
 - Vid många samtidiga test ökar risken för falska fynd; kontroll av false discovery rate (Benjamini–Hochberg) är ett alternativ till Bonferroni-korrigering.

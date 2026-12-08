@@ -1,0 +1,47 @@
+id: internationell-jamforelse
+version: 0.1.0
+name:
+  sv: Internationella jämförelser
+  en: International comparisons
+summary:
+  sv: Planera och genomföra internationella jämförelser med motiverat landval, jämförbar statistik, begreppslig likvärdighet, institutionell kontext och prövning av överförbarhet.
+  en: Plan and conduct international comparisons with justified country selection, comparable statistics, conceptual equivalence, institutional context and assessment of policy transferability.
+category: research-analysis
+tags: [internationell jämförelse, utblick, Norden, OECD, Eurostat, NOSOSCO, policyöverföring, jämförbarhet]
+audiences: [utredare, analytiker, forskare, verksamhetsutvecklare, chefer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hur gör man med hemtjänsten i Danmark och Norge, och vad kan vi lära?
+  - Hur ligger Sverige till internationellt när det gäller sjukfrånvaro?
+  - Kan vi föra över Finlands modell för att motverka hemlöshet?
+inputs:
+  - Fråga och syfte
+  - Eventuella länder och underlag
+  - Beslutssammanhang
+outputs:
+  - Landval med motivering
+  - Jämförelsetabeller med källa, år och definition
+  - Kontextbeskrivning och överförbarhetsbedömning
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [web_search, mcp]
+risk:
+  class: medel
+  notes: Jämförelser används i beslut och reformarbete. Risk för inaktuella uppgifter om andra länder och ojämförbara siffror hanteras med källkrav, definitionskontroll och mänsklig granskning.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [dolowitz-marsh-2000, przeworski-teune-1970, oecd-data-explorer, nordic-statistics-database, nhwstat-nomesco-nososco, ess-code-of-practice]
+upstream: []
+related: [omvarldsanalys, kommunanalys, nyckeltalsanalys, svenska-datakallor, forskningsoversikt, evidensgradering, utredningsmetodik]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

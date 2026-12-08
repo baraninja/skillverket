@@ -1,0 +1,48 @@
+id: dokumentanalys
+version: 0.1.0
+name:
+  sv: Dokumentanalys
+  en: Document analysis
+summary:
+  sv: Analysera styrdokument, protokoll, rapporter och andra texter med innehållsanalys, idéanalys eller argumentationsanalys och spårbara citat med platsangivelse.
+  en: Analyse policy documents, minutes, reports and other texts using content, idea or argumentation analysis with traceable citations and locations.
+category: research-analysis
+tags: [dokumentanalys, innehållsanalys, idéanalys, argumentationsanalys, styrdokument, protokoll, kodningsram, jämförelse]
+audiences: [utredare, analytiker, forskare, verksamhetsutvecklare, handlaggare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Jämför hur tre kommuners digitaliseringsstrategier beskriver ansvar och uppföljning.
+  - Hur har målen i vår äldreomsorgsplan förändrats mellan 2019 och 2026?
+  - Gör en argumentationsanalys av utredningens huvudförslag.
+inputs:
+  - Analysfråga
+  - Dokumenten (eller uppgift om var de finns)
+  - Eventuellt ramverk eller kriterier för riktad analys
+outputs:
+  - Dokumentförteckning med version och beslutsinstans
+  - Kodningsram och jämförelsematris
+  - Resultat med ordagranna citat och platsangivelse
+  - Tolkning med begränsningar
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [web_search, file_reading]
+risk:
+  class: lag
+  notes: Allmänt metodstöd. Protokoll och ärenden kan innehålla personuppgifter; analys sker på dokumentnivå. Risk för felcitat hanteras med platsangivelse och avstämning.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [hsieh-shannon-2005, graneheim-lundman-2004, bergstrom-boreus-textens-mening-och-makt, thuren-kallkritik, tf-1949-105, upphovsrattslagen-1960-729]
+upstream: []
+related: [styrdokumentsanalys, tematisk-analys, kallkritik, faktagranskning, remissammanstallning, textklassificering, rattsutredning, utredningsmetodik]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

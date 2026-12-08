@@ -1,0 +1,46 @@
+id: faktapromemoria
+version: 0.1.0
+name:
+  sv: Faktapromemorior
+  en: Fact memos
+summary:
+  sv: Skriv korta, neutrala fakta-PM till ledning och förtroendevalda med fråga, kort svar, fakta med källor, osäkerheter och kunskapsluckor – även i Regeringskansliets format för EU-förslag.
+  en: Write short, neutral fact memos for leadership and elected officials with question, short answer, sourced facts, uncertainties and knowledge gaps – including in the Government Offices' format for EU proposals.
+category: research-analysis
+tags: [fakta-PM, faktapromemoria, faktaunderlag, promemoria, förtroendevalda, neutralitet, EU-förslag, klarspråk]
+audiences: [utredare, analytiker, handlaggare, chefer, politiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Skriv ett fakta-PM om väntetiderna till särskilt boende till kommunstyrelsens ordförande.
+  - Vad vet vi och vad vet vi inte om kostnadsutvecklingen för skolskjuts?
+  - Gör ett underlag om kommissionens nya förslag i samma format som Regeringskansliets faktapromemorior.
+inputs:
+  - Frågan och mottagaren
+  - Underlag (statistik, beslut, rapporter)
+  - Tidsram
+outputs:
+  - Fakta-PM med fråga, kort svar, fakta med källor, osäkerheter och kunskapsluckor
+  - Underlag om EU-förslag i faktapromemoriedisposition
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [web_search, mcp]
+risk:
+  class: medel
+  notes: Underlaget når förtroendevalda och kan påverka beslut och debatt. Risk för påhittade siffror och politisk slagsida hanteras med källkrav, osäkerhetsavsnitt och neutralitetsläsning av annan person.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [riksdagen-fakta-pm-om-eu-forslag, regeringsformen-1974-152, spraklagen-2009-600, myndigheternas-skrivregler, klarsprak-isof, tf-1949-105, osl-2009-400]
+upstream: []
+related: [beslutsunderlag, tjansteskrivelse, ledningssammanfattning, faktagranskning, kallkritik, klarsprak, remissvar, utredningsmetodik]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

@@ -10,6 +10,7 @@ license_or_reuse: Verktyget fritt tillgängligt; hänvisa.
 last_checked: '2026-12-08'
 next_check: '2027-12-08'
 supports_skills:
+- evidensgradering
 - forskningsoversikt
 supports_claims:
 - Risk för bias i randomiserade studier bedöms per domän.
