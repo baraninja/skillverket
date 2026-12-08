@@ -1,0 +1,46 @@
+id: aiv-security-reviewer
+version: 0.1.0
+name:
+  sv: Säkerhetsgranskning (förvaltning)
+  en: Skill security reviewer (maintainers)
+summary:
+  sv: Säkerhetsgranskar skills och externa paket – promptinjektion, dolda instruktioner, scripts, beroenden, dataläckage och behörigheter – med projektets skanner och manuell checklista.
+  en: Security-reviews skills and external packages – prompt injection, hidden instructions, scripts, dependencies, data leakage and permissions – using the project scanner and a manual checklist.
+category: maintainers
+tags: [säkerhet, promptinjektion, dolda instruktioner, scripts, beroenden, dataläckage, behörigheter, OWASP]
+audiences: [ai-utvecklare, informationssakerhetsspecialister, verksamhetsutvecklare]
+example_prompts:
+  - Säkerhetsgranska den externa skillen report-helper innan import.
+  - Kolla om skillen statistisk-analys kan läcka data via sina scripts.
+  - Finns det dolda instruktioner i de här filerna?
+inputs:
+  - Skill eller externt paket (filer, commit)
+  - Eventuellt skanningsresultat
+outputs:
+  - Protokoll reviews/security-<datum>.md
+  - Fyndtabell med allvarlighet och åtgärder
+  - Förslag till security_notes i upstream-registret
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [shell, gh]
+risk:
+  class: medel
+  notes: Granskar potentiellt skadligt innehåll och kan ge falsk trygghet. Hanteras med förbud mot att köra okänd kod utanför isolering, manuell läsning utöver skanning, ingen återgivning av hemligheter och krav på mänsklig granskning för scripts och högriskskills.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [owasp-llm-top10-2025, owasp-agentic-top10-2026, owasp-agentic-threats-mitigations, nist-ai-600-1, osl-2009-400, gdpr-2016-679]
+upstream: []
+related: [aiv-skill-importer, aiv-upstream-scout, aiv-license-reviewer, aiv-skill-evaluator, aiv-marketplace-publisher]
+license: CC-BY-4.0
+languages: [sv]
+internal: true
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

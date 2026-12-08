@@ -11,6 +11,7 @@ last_checked: '2026-12-08'
 next_check: '2027-06-08'
 supports_skills:
 - ai-agentutvardering
+- aiv-skill-evaluator
 supports_claims:
 - promptfoo kan köra deklarativa testfall och automatiserad red teaming mot LLM-applikationer
 limitations: Verktyg; kommersiella tillägg finns. Ägarförhållanden och licens bör kontrolleras inför upphandling.

@@ -11,6 +11,8 @@ last_checked: '2026-12-08'
 next_check: '2027-06-08'
 supports_skills:
 - ai-agentutvardering
+- aiv-security-reviewer
+- aiv-skill-importer
 supports_claims:
 - Agentiska system har särskilda hot som minnesförgiftning, verktygsmissbruk och privilegieeskalering
 limitations: Publiceringsdatum bör bekräftas på sidan.

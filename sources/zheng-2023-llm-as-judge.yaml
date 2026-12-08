@@ -11,6 +11,8 @@ last_checked: '2026-12-08'
 next_check: '2027-12-08'
 supports_skills:
 - ai-agentutvardering
+- aiv-method-reviewer
+- aiv-skill-evaluator
 supports_claims:
 - Språkmodeller som domare kan nå hög överensstämmelse med mänskliga preferenser men har systematiska fel – positionsbias, längdbias (verbosity) och självpreferens (self-enhancement) – samt begränsad förmåga att bedöma svåra sakfrågor
 limitations: Studerade engelska, allmänna dialogfrågor och dåtidens modeller; resultaten om överensstämmelse kan inte överföras direkt till svenska förvaltningsfrågor.

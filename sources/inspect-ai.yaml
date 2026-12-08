@@ -11,6 +11,7 @@ last_checked: '2026-12-08'
 next_check: '2027-06-08'
 supports_skills:
 - ai-agentutvardering
+- aiv-skill-evaluator
 supports_claims:
 - Inspect kan användas för reproducerbara utvärderingar av LLM-agenter med uppgifter, lösare och bedömare (scorers)
 limitations: Verktyg, inte metodstandard.

@@ -12,6 +12,8 @@ next_check: '2027-06-08'
 supports_skills:
 - ai-agentutvardering
 - riskanalys
+- aiv-method-reviewer
+- aiv-skill-evaluator
 supports_claims:
 - 'NIST AI RMF organiserar AI-riskhantering i fyra funktioner: Govern, Map, Measure och Manage'
 - Pålitlig AI kännetecknas bl.a. av validitet, säkerhet, transparens, förklarbarhet, integritetsskydd och rättvisa

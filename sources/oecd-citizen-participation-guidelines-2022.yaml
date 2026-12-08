@@ -12,6 +12,7 @@ next_check: '2027-12-08'
 supports_skills:
 - intressentanalys
 - workshopdesign
+- aiv-public-sector-adapter
 supports_claims:
 - 'Medborgardelaktighet bör planeras i tydliga steg: problemdefinition, val av metod, rekrytering, genomförande, användning av resultat och utvärdering'
 limitations: OECD:s webbplats blockerar automatisk kontroll – URL ej bekräftad.
