@@ -123,7 +123,7 @@ Testet `test_verktygsladeillustrationer` stoppar bygget om två lådor skulle f�
 
 Tokens: färg, typografi, avstånd, radier, skuggor, brytpunkter och layoutbredder. Komponenter, alla i `website/assets/style.css` och visade på /designsystem/:
 
-- sidhuvud med mobilmeny, sidfot och oberoende-notis
+- sidhuvud med mobilmeny (under 1 200 px) och sidfot med oberoende-formulering
 - knappar, chips, märken för mognad och risk
 - sökfält med förslag
 - skillkort (rutnät och lista), omslagskort, verktygslådskort
@@ -180,7 +180,12 @@ Briefen bad om en översyn av formuleringen. Den används inte på webbplatsen o
 
 ## Oberoende
 
-Oberoende-notisen ligger överst på startsidan som en smal rad i stället för en gul varningsruta: "Oberoende öppet projekt · Ingen myndighet, trots namnet · Förhandsversion", med länk till den nya sidan /om/. Under rubriken står "Öppen källkod · Oberoende projekt". Övriga sidor upprepar inte notisen. Den fullständiga formuleringen ("inte en myndighet och inte godkänt av någon myndighet, SKR eller AI-leverantör") finns i sidfoten på varje sida och på /om/.
+Den gula varningsrutan från den tidigare webbplatsen och den smala notisen överst är borttagna. Oberoendet framgår i stället på tre ställen:
+- **Menyn:** "Om Skillverket" finns sist i huvudmenyn på varje sida.
+- **Under rubriken på startsidan:** "Öppen källkod · Oberoende projekt".
+- **Sidfoten** på varje sida har den fullständiga formuleringen: Skillverket är inte en myndighet och inte godkänt av någon myndighet, SKR eller AI-leverantör.
+
+Sidan /om/ förklarar under rubriken "Ingen myndighet, trots namnet".
 
 ## Tillgänglighet
 

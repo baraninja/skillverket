@@ -32,7 +32,8 @@ E = html.escape
 NAV = [("katalog/index.html", "nav_catalog", "Katalog"), ("verktygslador/index.html", "nav_kits", "Verktygslådor"),
        ("galleri/index.html", "nav_gallery", "Galleri"), ("plattformar/index.html", "nav_install", "Installera"),
        ("kvalitet/index.html", "nav_quality", "Kvalitet"), ("administrator/index.html", "nav_it", "För IT"),
-       ("roadmap/index.html", "nav_roadmap", "Roadmap"), ("bidra/index.html", "nav_contribute", "Bidra")]
+       ("roadmap/index.html", "nav_roadmap", "Roadmap"), ("bidra/index.html", "nav_contribute", "Bidra"),
+       ("om/index.html", "about_link", "Om Skillverket")]
 
 OFFICE_APPS = {"m365-powerpoint": "PowerPoint", "m365-excel": "Excel", "m365-word": "Word"}
 GALLERY_DIR = core.ROOT / "website" / "gallery"
@@ -157,9 +158,6 @@ def md(text: str, shift: int = 1) -> str:
 
 def page(title: str, body: str, depth: int, current: str = "", description: str = "", rel: str = "", full: bool = False) -> str:
     up = "../" * depth
-    # Oberoende-notisen överst visas på startsidan. Övriga sidor har den i sidfoten och på /om/.
-    topnote = (f'<aside class="topnote" aria-label="{E(S("about_link"))}"><div class="wrap"><span>{S("topnote")}</span>'
-               f'<a href="{up}om/index.html">{E(S("about_link"))}</a></div></aside>') if rel == "index.html" else ""
     url = f"{BASE_URL}/{rel[:-len('index.html')] if rel.endswith('index.html') else rel}"
     st = strings()
     nav = "".join(
@@ -196,7 +194,6 @@ def page(title: str, body: str, depth: int, current: str = "", description: str 
 </head>
 <body>
 <a class="skip" href="#innehall">{E(S("skip"))}</a>
-{topnote}
 <header class="site"><div class="wrap">
 <a class="brand" href="{up}index.html" aria-label="Skillverket – startsidan">{design.logo_inline(30)}<span>Skillverket</span></a>
 <nav class="main" id="huvudmeny" aria-label="{E(S('nav_label'))}"><ul>{nav}</ul></nav>

@@ -191,11 +191,13 @@ def test_kategoriillustrationer():
     assert design.motif_name({"id": "med-ikon", "icon": "coins"}) == "icon:coins"
 
 
-def test_oberoendenotis_bara_pa_startsidan(tmp_path, monkeypatch, base_record):
+def test_oberoende_i_meny_och_sidfot(tmp_path, monkeypatch, base_record):
+    """Ingen notis överst; Om Skillverket finns i menyn och oberoendet i sidfoten på varje sida."""
     site, pages = build_site(tmp_path, monkeypatch, [base_record])
-    assert 'class="topnote"' in pages["index.html"]
-    assert 'class="topnote"' not in pages["katalog/index.html"]
-    assert "ingen myndighet" in pages["katalog/index.html"].lower() or "inte en myndighet" in pages["katalog/index.html"].lower()  # sidfoten
+    for rel in ("index.html", "katalog/index.html"):
+        assert 'class="topnote"' not in pages[rel]
+        assert 'om/index.html">Om Skillverket</a></li>' in pages[rel]
+        assert "inte en myndighet" in pages[rel]
 
 
 def test_verktygsladeillustrationer():

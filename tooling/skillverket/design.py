@@ -505,12 +505,14 @@ def contribute_illustration(cls: str = "ill") -> str:
     tx, ty, sc = 214, 112, 1.25
     slot_x = tx + sx * sc
     dots = "".join(f'<circle cx="{300 + c * 14}" cy="{40 + r * 14}" r="1.6"/>' for r in range(3) for c in range(6))
-    return (f'<svg class="{cls}" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">'
+    # Två lager: underlaget fyller ytan (slice), motivet ryms alltid med luft runt sig (meet).
+    return (f'<svg class="{cls} ill-bg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">'
             '<rect width="400" height="300" fill="var(--c0)"/>'
             '<circle cx="0" cy="0" r="170" fill="var(--c2)" opacity=".55"/>'
             '<circle cx="400" cy="300" r="90" fill="var(--c3)" opacity=".14"/>'
             f'<g fill="var(--c3)" opacity=".35">{dots}</g>'
-            '<path d="M0 250H400" stroke="var(--c3)" stroke-width="1" opacity=".25"/>'
+            '<path d="M0 250H400" stroke="var(--c3)" stroke-width="1" opacity=".25"/></svg>'
+            f'<svg class="{cls} ill-fg" viewBox="-4 30 408 230" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">'
             f'<g transform="translate(36 96)">{_paper(0, 0, 100, 122)}'
             '<rect x="14" y="16" width="44" height="9" rx="2" fill="var(--c1)"/>' + _rows(14, 42, 72, 5, 12)
             + '<circle cx="96" cy="4" r="15" fill="var(--c1)" ' + _LN + '/>'
