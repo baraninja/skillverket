@@ -9,6 +9,28 @@ permissions:
   contents: read
 
 jobs:
+  dco:
+    name: DCO (Signed-off-by)
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Varje commit i pull requesten är signerad (git commit -s)
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          missing=0
+          for c in $(git rev-list --no-merges "$BASE..$HEAD"); do
+            if ! git log -1 --format=%B "$c" | grep -q "^Signed-off-by: "; then
+              echo "Saknar Signed-off-by: $(git log -1 --format='%h %s' "$c")"; missing=1
+            fi
+          done
+          [ "$missing" = 0 ] || { echo "Signera med 'git commit -s' (se CONTRIBUTING.md, DCO)."; exit 1; }
+
   validate:
     name: Validering, tester och reproducerbarhet
     runs-on: ubuntu-latest
