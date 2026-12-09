@@ -1,5 +1,5 @@
 id: klarsprak
-version: 0.1.0
+version: 0.2.0
 name:
   sv: Klarspråk
   en: Plain language
@@ -37,13 +37,14 @@ platforms:
   codex: paketerad
   gemini-cli: paketerad
   m365-copilot: paketerad
-sources: [spraklagen-2009-600, myndigheternas-skrivregler, klarsprak-isof, sprakradet-spraklagen-i-praktiken-2023, forvaltningslagen-2017-900, sb-pm-2025-4-myndigheters-foreskrifter, mtm-lattlast]
+sources: [spraklagen-2009-600, myndigheternas-skrivregler, klarsprak-isof, sprakradet-spraklagen-i-praktiken-2023, forvaltningslagen-2017-900, socialtjanstlagen-2025-400, sb-pm-2025-4-myndigheters-foreskrifter, mtm-lattlast]
 upstream: []
-related: [lattlast, malgruppsanpassning, tillganglighetsgranskning, tjansteskrivelse, rapportskrivning, ledningssammanfattning, rattsutredning, interaktivt-utbildningsmaterial, affisch-och-trycksaksdesign]
+related: [lattlast, malgruppsanpassning, tillganglighetsgranskning, tjansteskrivelse, rapportskrivning, ledningssammanfattning, offentlighet-sekretess, interaktivt-utbildningsmaterial, affisch-och-trycksaksdesign]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
-  - {version: 0.1.0, date: 2026-12-08, change: Första version.}
+  - {version: 0.2.0, date: 2026-12-09, change: "Kärninnehåll flyttat in i SKILL.md: skrivreglerna i tabell, regler för krock med egna skrivregler (följ dem i huvudförslaget och kommentera), uppmaning och frist först, förkortningar utskrivna även i ändringslistan, lagrumskontroll (44 och 45 §§ förvaltningslagen, 32 § om motivering, ny socialtjänstlag 2025:400), avvisa och avslå, personuppgifter med platshållare, LIX-formel, inbäddade instruktioner och leverans utan verktyg. Nya avsnitt Passar inte och Samverkan med namngivna skills; hänvisningen till den obefintliga skillen rattsutredning borttagen."}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

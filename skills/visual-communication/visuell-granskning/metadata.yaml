@@ -85,4 +85,4 @@ review:
   human_review: null
 changelog:
   - {version: 0.2.0, date: 2026-12-09, change: "Nytt avsnitt om granskning utan kodkörning (textutdrag ur fil, skärmbilder, beskrivning och Copilot i PowerPoint bild för bild), kontrasttabell för vanliga gråtoner, kärnpunkter per materialtyp i SKILL.md, regel för motstridiga värden och för skriptfynd som inte syns i PowerPoint, svar på förfrågningar utanför syftet och avsnitt om samverkan (kartvisualisering, faktagranskning m.fl.)."}
-  - {version: 0.1.0, date: 2026-12-08, change: Första version med granska_pptx.py, granska_svg.py, siffror.py, kontrast.py, delad pptx-förhandsvisning, checklistor per materialtyp och demos.}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version med granska_pptx.py, granska_svg.py, siffror.py, kontrast.py, delad pptx-förhandsvisning, checklistor per materialtyp och demos."}

@@ -92,4 +92,4 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
-  - {version: 0.1.0, date: 2026-12-08, change: Första version med 14 diagramtyper, SVG/HTML/PNG/PDF, integritetskontroller, alt-text och demos med SCB- och Kolada-data.}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version med 14 diagramtyper, SVG/HTML/PNG/PDF, integritetskontroller, alt-text och demos med SCB- och Kolada-data."}

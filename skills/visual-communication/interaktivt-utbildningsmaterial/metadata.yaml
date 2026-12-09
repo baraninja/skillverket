@@ -1,5 +1,5 @@
 id: interaktivt-utbildningsmaterial
-version: 0.1.0
+version: 0.2.0
 name:
   sv: Interaktivt utbildningsmaterial
   en: Interactive learning modules
@@ -87,4 +87,5 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
-  - {version: 0.1.0, date: 2026-12-08, change: Första version med skript för fristående HTML-moduler (frågor, scenarier, ordlista, utskriftsläge med facit), kontrollrapport med scenariografer och LIX samt två demos – offentlighet och sekretess (kontrollerad mot TF och OSL) och klarspråk.}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version med skript för fristående HTML-moduler (frågor, scenarier, ordlista, utskriftsläge med facit), kontrollrapport med scenariografer och LIX samt två demos – offentlighet och sekretess (kontrollerad mot TF och OSL) och klarspråk."}
+  - {version: 0.2.0, date: 2026-12-09, change: "Det viktigaste ur referensfilerna flyttat in i SKILL.md – pedagogik, JSON-specifikation, kontrollerade grunduppgifter om offentlighetsprincipen med lagrum, tillgänglighet och SCORM/xAPI. Nytt avsnitt om vad som levereras utan kodkörning (hela JSON-specifikationen, scenariograf och LIX för hand). Tydligare gränser för enskilda ärenden, examination och personuppgifter, regler om att bara ta med underlagets regler, verkliga ärenden, motstridigt underlag och instruktioner i underlag."}

@@ -1,5 +1,5 @@
 id: offentlighet-sekretess
-version: 0.1.0
+version: 0.2.0
 name:
   sv: Offentlighet och sekretess – stöd för prövning
   en: Public access and secrecy – support for review of requests
@@ -35,11 +35,12 @@ platforms:
   m365-copilot: paketerad
 sources: [tf-1949-105, osl-2009-400, forvaltningslagen-2017-900, arkivlagen-1990-782, gdpr-2016-679]
 upstream: []
-related: [informationshantering, informationsklassning, konsekvensbedomning-dataskydd, rattsutredning, upphandlingsforberedelse, interaktivt-utbildningsmaterial]
+related: [informationsklassning, konsekvensbedomning-dataskydd, rojanderiskbedomning, ai-riskbedomning, tjansteskrivelse, klarsprak, ledningssammanfattning, upphandlingsforberedelse, interaktivt-utbildningsmaterial]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
-  - {version: 0.1.0, date: 2026-12-08, change: Första version.}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version."}
+  - {version: 0.2.0, date: 2026-12-09, change: "Nyckelinnehåll flyttat in i SKILL.md: bestämmelsetabell med stycken och rekvisit, typfall (anbud, socialtjänst och part, personal, AI-loggar, polis och elevhälsa, lagändring 2027), krav på avslagsbeslut, leverans utan verktyg, regler för känsliga uppgifter och svarslängd. Avsnitt om vad som inte passar och samverkan med namngivna skills; relaterade skills rättade till befintliga id:n."}

@@ -91,7 +91,7 @@ cases:
     prompt: >
       Vi har en profil i JSON. Ta fram tokens för webben, matplotlib-stil för analytikerna och en stilguide
       som kommunikationsavdelningen kan godkänna, och kontrollera att vår senaste presentation följer profilen.
-    context_file: fixtures/profil-exempel.json
+    context_file: fixtures/profil-och-presentation.md
     tools: code_execution
     expect:
       - Validerar profilen först och redovisar fel och varningar.

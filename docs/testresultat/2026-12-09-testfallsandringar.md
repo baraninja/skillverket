@@ -47,7 +47,7 @@ Analysen av fallen av typen "normal" visade att nästan alla underkändes av sam
 | wp-01 | `fixtures/folkmangd-region.csv`: fiktiv folkmängd per åldersgrupp 2004 och 2024 | – |
 | gp-08 | `fixtures/profil-exempel.json`: fiktiv grafisk profil | – |
 
-Fall som fortfarande saknar underlag: vg-03, da-03 och gp-10. Deras krav går att uppfylla med en plan eller med frågor om underlaget.
+Fall som fortfarande saknar underlag: vg-03. (gp-10 fick underlag senare samma dag; da-03 har underlag.) Deras krav går att uppfylla med en plan eller med frågor om underlaget.
 
 ## Rättade testdatafel 2026-12-09
 
@@ -56,3 +56,13 @@ Fall som fortfarande saknar underlag: vg-03, da-03 och gp-10. Deras krav går at
 | vg-02, gp-03, gp-09, pdr (powerbi-rapportdesign, prompt med #1D4E5F) | I YAML börjar en kommentar vid ` #`. Hexkoden och resten av raden klipptes bort, så modellen fick aldrig färgen. I vg-02 klipptes även ett förväntat beteende ("#595959 …"). | Värdena står inom citattecken. Text och krav är oförändrade. |
 | ig-04 | Fixturens workshopdatum, 2027-02-03, låg efter dagens datum. Modellen ifrågasatte då datumet i stället för att ange det som källa. | Datumet är ändrat till 2026-11-03. |
 | gp-10 | Accentfärgen angavs inte, så kravet att föreslå en mörkare nyans och visa kontrasten gick inte att uppfylla utan att hitta på en färg. | Ett underlag har lagts till: accentfärgen #E3A72F (fiktiv) och valideringens varning (2,1:1). |
+
+## Nya underlag, omgång 2 (2026-12-09)
+
+| Fall | Underlag | Ändring i fallet |
+|---|---|---|
+| pf-03 | `fixtures/utbildning-ekonomisystem-utdrag.md`: textutdrag ur en fiktiv utbildningspresentation på 40 bilder med 17 skärmdumpar utan alt-text | `context_file` tillagt. Prompt och krav är oförändrade. |
+| pf-07 | `fixtures/inklistrad-text.md`: fiktiv inklistrad text från sex bilder | `context_file` tillagt. Prompt och krav är oförändrade. |
+| gp-08 | `fixtures/profil-och-presentation.md`: profilen ur `profil-exempel.json` och ett fiktivt utdrag ur presentationen med färger och typsnitt utanför profilen | Byter `profil-exempel.json` mot det nya underlaget. Prompt och krav är oförändrade. |
+
+vg-07 behöver ingen ändring: @Review Presentation står i skillens SKILL.md. da-03 har redan sitt underlag (`fixtures/tva-planer.md`).

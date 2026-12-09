@@ -85,4 +85,4 @@ review:
   human_review: null
 changelog:
   - {version: 0.2.0, date: 2026-12-09, change: "Förbättrad efter jämförande utvärdering: komplett leverans utan kodkörning (strukturtabell, Mermaid, körklar JSON, kommando, SmartArt), BPMN-lite-symboler (start/slut, romb med Ja/Nej), läge och underlagsdatum i rubrik, tjänstekartans tre linjer, neutrala variabler i orsaksloopar, RACI-regeln (exakt ett A, minst ett R), avstämning med processägaren, uppdelning för 16:9 och skalvarning, avgränsning mot statistikvisualisering och intressentanalys, känsliga uppgifter i organisationsscheman och överföring från intressentanalys och projektplan."}
-  - {version: 0.1.0, date: 2026-12-08, change: Första version med diagramskript för 13 typer (automatisk layout, ortogonal dragning, överlappskontroll) och export till SVG, draw.io, Mermaid och PPTX samt fyra fiktiva demos.}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version med diagramskript för 13 typer (automatisk layout, ortogonal dragning, överlappskontroll) och export till SVG, draw.io, Mermaid och PPTX samt fyra fiktiva demos."}

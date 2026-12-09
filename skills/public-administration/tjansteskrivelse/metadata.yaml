@@ -1,5 +1,5 @@
 id: tjansteskrivelse
-version: 0.1.0
+version: 0.2.0
 name:
   sv: Tjänsteskrivelse och nämndunderlag
   en: Committee reports (municipal and regional)
@@ -36,13 +36,14 @@ platforms:
   codex: paketerad
   gemini-cli: paketerad
   m365-copilot: paketerad
-sources: [kommunallagen-2017-725, forvaltningslagen-2017-900, tf-1949-105, osl-2009-400, spraklagen-2009-600, myndigheternas-skrivregler, klarsprak-isof, barnkonventionen-lag-2018-1197, jamstalldhetsintegrering, regeringsformen-1974-152]
+sources: [kommunallagen-2017-725, forvaltningslagen-2017-900, tf-1949-105, osl-2009-400, spraklagen-2009-600, myndigheternas-skrivregler, klarsprak-isof, barnkonventionen-lag-2018-1197, jamstalldhetsintegrering, regeringsformen-1974-152, mbl-1976-580, arbetsmiljolagen-1977-1160, afs-2023-1-sam, afs-2023-2-osa, gdpr-2016-679, socialtjanstlagen-2025-400]
 upstream: []
-related: [beslutsunderlag, konsekvensanalys, barnkonsekvensanalys, jamstalldhetsanalys, klarsprak, remissvar, remissammanstallning, budgetanalys, informationshantering, offentlighet-sekretess]
+related: [beslutsunderlag, konsekvensanalys, barnkonsekvensanalys, jamstalldhetsanalys, klarsprak, remissvar, remissammanstallning, budgetanalys, investeringsbedomning, informationsklassning, offentlighet-sekretess, konsekvensbedomning-dataskydd, arbetsmiljoanalys, ledningssammanfattning]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
-  - {version: 0.1.0, date: 2026-12-08, change: Första version.}
+  - {version: 0.2.0, date: 2026-12-09, change: "Kärninnehåll flyttat in i SKILL.md: befogenhetsprövning med rättad taxeformulering, mönster för beslutssatser med konkret hänvisning vid besvarad motion, jäv med svarsordning utan slutlig bedömning, förvaltningslagens 2 § och 5–8 §§, hantering av känsliga individärenden, konsekvenstabell med MBL, riskbedömning vid ändringar (AFS 2023:1) och dataskydd. Nya avsnitt om vad som passar och inte (myndighetsutövning mot enskild skrivs inte, inte ens som mall), samverkan med namngivna skills, leverans utan verktyg, granskningslista och regler om underskrift och inbäddade instruktioner i underlag."}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

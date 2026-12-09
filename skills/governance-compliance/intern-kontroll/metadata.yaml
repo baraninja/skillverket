@@ -1,5 +1,5 @@
 id: intern-kontroll
-version: 0.1.0
+version: 0.2.0
 name:
   sv: Intern styrning och kontroll
   en: Internal governance and control
@@ -38,11 +38,12 @@ platforms:
   m365-copilot: paketerad
 sources: [kommunallagen-2017-725, forordning-2007-603-isk, myndighetsforordningen-2007-515, forordning-2000-605-arsredovisning, statskontoret-intern-styrning-kontroll, skr-intern-kontroll, coso-internal-control-2013, iso-31000-2018]
 upstream: []
-related: [riskanalys, rotorsaksanalys, processkartlaggning, verksamhetsuppfoljning, tjansteskrivelse, regelefterlevnad, informationsklassning, avtalsuppfoljning]
+related: [riskanalys, risk-och-sarbarhetsanalys, rotorsaksanalys, processkartlaggning, verksamhetsuppfoljning, tjansteskrivelse, beslutsunderlag, informationsklassning, konsekvensbedomning-dataskydd, statistisk-analys]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
-  - {version: 0.1.0, date: 2026-12-08, change: Första version.}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version."}
+  - {version: 0.2.0, date: 2026-12-09, change: "Regelverk med paragrafer, överlämnad verksamhet, Statskontoret och ESV, värderingsskalor, kontrolltyper, mallar och beslutsformulering flyttade in i SKILL.md. Nya avsnitt om små urval, leverans utan systemåtkomst, avgränsning och samverkan med namngivna skills. Hänvisningar till skills som inte finns borttagna."}

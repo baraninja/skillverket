@@ -13,6 +13,11 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Beslut som kan antas påverka någons situation på ett inte obetydligt sätt ska innehålla en klargörande motivering (32 §)
   - Stöder: Beslut får fattas automatiserat (28 §)
   - Begränsning: Ändringen genom SFS 2025:582 (33 § om underrättelse) har inte detaljgranskats. Gäller inte kommunal beslutsfattande enligt KL i alla delar.
+- **Socialtjänstlag (2025:400)**, SFS 2025:400, i kraft 2025-07-01 (ersatte SoL 2001:453), ändrad t.o.m. SFS 2026:1652. Riksdagen (SFS 2025:400) (2025-05-22) – https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/socialtjanstlag-2025400_sfs-2025-400/
+  - Stöder: Den nya socialtjänstlagen (2025:400) trädde i kraft den 1 juli 2025 och ersatte socialtjänstlagen (2001:453)
+  - Stöder: Socialtjänstens insatser ska vara av god kvalitet och socialnämnden ska systematiskt och fortlöpande följa upp, utveckla och säkra kvaliteten (5 kap. 1–2 §§)
+  - Stöder: Den som har hemtjänst eller bor i särskild boendeform för äldre ska erbjudas en fast omsorgskontakt om det inte är uppenbart onödigt (10 kap. 7 §)
+  - Begränsning: Lagen har ändrats flera gånger 2025–2026 (bl.a. prop. 2025/26:60 och 2025/26:93) och vissa bestämmelser träder i kraft 2027–2028. Någon separat äldreomsorgslag har inte antagits; delar av förslaget i SOU 2022:41 har förts in i socialtjänstlagen. Kontrollera paragrafnumrering i aktuell lydelse.
 
 ## Officiella rekommendationer och vägledningar
 

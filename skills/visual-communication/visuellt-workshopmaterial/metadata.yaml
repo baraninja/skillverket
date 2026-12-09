@@ -1,5 +1,5 @@
 id: visuellt-workshopmaterial
-version: 0.1.0
+version: 0.2.0
 name:
   sv: Visuellt workshop- och mötesmaterial
   en: Visual workshop and meeting materials
@@ -90,4 +90,5 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
-  - {version: 0.1.0, date: 2026-12-08, change: Första version med skript för åtta materialtyper och facilitatorsbilder, utskrifts-PDF via den nya delade modulen skillverket_tryck, PPTX, SVG, PNG och draw.io samt två fiktiva demos.}
+  - {version: 0.2.0, date: 2026-12-09, change: "SKILL.md bär nu gränserna och fälten själv (högst 16 alternativ och 7 faser, slumpad ordning med frö, en tredjedel prickar, specifikationens fält), ett avsnitt om vad som levereras utan kodkörning (komplett JSON, kommando med PDF och PowerPoint, förhandskontroll av varningar), tydligare arbetsdelning med workshopdesign, visuella-diagram och motessammanfattning, samt avsnitt om digitala whiteboards, känsliga situationer, tillgänglighet och granskning före tryck."}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version med skript för åtta materialtyper och facilitatorsbilder, utskrifts-PDF via den nya delade modulen skillverket_tryck, PPTX, SVG, PNG och draw.io samt två fiktiva demos."}

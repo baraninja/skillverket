@@ -12,6 +12,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 import jsonschema
+import yaml
 
 from . import core, security
 
@@ -310,6 +311,31 @@ def validate_spdx(rep: Report):
                 rep.err(str(f.relative_to(core.ROOT)), "saknar SPDX-huvud 'SPDX-License-Identifier: Apache-2.0'")
 
 
+CHANGELOG_KEYS = {"version", "date", "change"}
+
+
+def changelog_problems(meta: dict) -> list[str]:
+    """Hittar changelog-poster som YAML har delat upp, t.ex. text med kommatecken utan citattecken."""
+    problems = []
+    for e in meta.get("changelog") or []:
+        if not isinstance(e, dict):
+            problems.append(f"changelog-posten {e!r} är inte en mappning")
+            continue
+        extra = {str(k) for k in e} - CHANGELOG_KEYS
+        if extra or not isinstance(e.get("change"), str):
+            problems.append(
+                f"changelog {e.get('version')}: texten har delats upp av YAML – sätt citattecken runt change"
+            )
+    return problems
+
+
+def validate_changelogs(rep: Report):
+    for f in sorted((core.ROOT / "skills").glob("*/*/metadata.yaml")):
+        meta = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
+        for msg in changelog_problems(meta):
+            rep.err(str(f.relative_to(core.ROOT)), msg)
+
+
 def run(verbose: bool = True) -> Report:
     rep = Report()
     skills = core.discover_skills()
@@ -324,6 +350,7 @@ def run(verbose: bool = True) -> Report:
     validate_collections(rep, set(ids))
     validate_upstream(rep)
     validate_spdx(rep)
+    validate_changelogs(rep)
     if verbose:
         for w in rep.warnings:
             print(f"VARNING  {w}")

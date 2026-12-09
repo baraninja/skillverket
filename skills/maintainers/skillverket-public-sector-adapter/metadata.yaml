@@ -45,4 +45,4 @@ review:
   human_review: null
 changelog:
   - {version: 0.1.1, date: 2026-12-09, change: "Bytt id från aiv-* till skillverket-* och verktyget till tooling.skillverket."}
-  - {version: 0.1.0, date: 2026-12-08, change: Första version.}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

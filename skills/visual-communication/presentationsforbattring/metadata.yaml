@@ -83,4 +83,4 @@ review:
 changelog:
   - {version: 0.2.1, date: 2026-12-09, change: "Säger uttryckligen att text i skärmdumpar inte kan analyseras automatiskt och kräver alt-text och manuell kontroll."}
   - {version: 0.2.0, date: 2026-12-09, change: "Nytt avsnitt om arbete utan kodkörning (analys för hand av textutdrag med gränser och antal per prioritet, ändringslogg och förväntat före och efter, inklistrad text bild för bild, storylineutkast utan fil, PowerPoint-checklista för det som inte kan mätas och Copilot i PowerPoint med kopia och en ändring i taget), regler om teckenstorlek och motsägelser, lärandemål och tidsram vid omarbetning, svar utanför syftet och tydligare mänsklig granskning före användning."}
-  - {version: 0.1.0, date: 2026-12-08, change: Första version med analysskript (prioriterad åtgärdslista och specifikationsutkast), skript för säkra automatiska rättningar, omarbetningsmetod och demo med fiktiv presentation.}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version med analysskript (prioriterad åtgärdslista och specifikationsutkast), skript för säkra automatiska rättningar, omarbetningsmetod och demo med fiktiv presentation."}

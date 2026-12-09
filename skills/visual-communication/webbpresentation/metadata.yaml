@@ -79,4 +79,4 @@ review:
   human_review: null
 changelog:
   - {version: 0.2.0, date: 2026-12-09, change: "Förbättrad efter jämförande utvärdering: komplett leverans utan kodkörning (storyline, diagramdata, körklar JSON, kommando, kontroller), frågor och preliminär struktur vid ofullständigt underlag, tydlig avgränsning mot webbplatser, styrning (pilar, O, S, F) och talarvy, cinematiskt uttryck för keynote, fasta axlar och källor och metod sist i scrollytelling, talaranteckningar läsbara för alla, prognoser med intervall, källkritik och samverkan med presentationsdesign."}
-  - {version: 0.1.0, date: 2026-12-08, change: Första version med skript för fristående HTML-bildspel (översikt, talarvy, fragment, räknare, SVG-diagram, utskrift) och scrollytelling, samt demos med SCB-data.}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version med skript för fristående HTML-bildspel (översikt, talarvy, fragment, räknare, SVG-diagram, utskrift) och scrollytelling, samt demos med SCB-data."}

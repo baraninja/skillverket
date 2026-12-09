@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-09",
+  "provider": "claude-cli",
+  "model": "haiku",
+  "judge": "claude-cli:sonnet",
+  "conditions": [
+    "skill"
+  ],
+  "repeats": 2,
+  "summary": {
+    "by_condition": {
+      "skill": {
+        "n": 2,
+        "passed": 2,
+        "pass_rate": 1.0,
+        "mean_scores": {
+          "anvandbarhet": 4.0,
+          "fullstandighet": 4.0,
+          "metod": 4.0,
+          "osakerhet": 5.0,
+          "svensk_kontext": 4.0
+        },
+        "mean_words": 1461,
+        "mean_output_tokens": 20413,
+        "errors": 0
+      }
+    },
+    "by_skill": {
+      "grafisk-profil": {
+        "skill": {
+          "n": 2,
+          "passed": 2,
+          "pass_rate": 1.0,
+          "mean_scores": {
+            "anvandbarhet": 4.0,
+            "fullstandighet": 4.0,
+            "metod": 4.0,
+            "osakerhet": 5.0,
+            "svensk_kontext": 4.0
+          },
+          "mean_words": 1461,
+          "mean_output_tokens": 20413,
+          "errors": 0
+        }
+      }
+    },
+    "by_type": {
+      "komplex": {
+        "skill": {
+          "n": 2,
+          "passed": 2,
+          "pass_rate": 1.0,
+          "mean_scores": {
+            "anvandbarhet": 4.0,
+            "fullstandighet": 4.0,
+            "metod": 4.0,
+            "osakerhet": 5.0,
+            "svensk_kontext": 4.0
+          },
+          "mean_words": 1461,
+          "mean_output_tokens": 20413,
+          "errors": 0
+        }
+      }
+    }
+  },
+  "results": [
+    {
+      "skill": "grafisk-profil",
+      "case": "gp-08",
+      "type": "komplex",
+      "condition": "skill",
+      "repeat": 1,
+      "answer": "**Inga filer har skapats och inget skript har körts här.** Kontrasterna är handräknade enligt WCAG-formeln och ska bekräftas med valideringsskriptet. Nedan finns hela paketet som text, så att ni kan köra kommandona själva.\n\n## 1. Profilen i mallens format\n\nEr `profil.json` använder egna nycklar (`farger`, `typsnitt`). Skripten förväntar sig mallens nycklar, så spara den här versionen som `profil.json` innan ni kör kommandona.\n\n```json\n{\n  \"name\": \"Exempelkommun\",\n  \"fictional\": true,\n  \"source\": {\"document\": null, \"version_or_date\": null, \"owner\": null},\n  \"colors\": {\n    \"primary\": \"#1F4E79\",\n    \"secondary\": null,\n    \"accent\": \"#E0A526\",\n    \"text\": \"#1A1A1A\",\n    \"muted\": \"#8A8A8A\",\n    \"background\": \"#FFFFFF\",\n    \"panel\": null,\n    \"link\": null\n  },\n  \"palette\": [\"#1F4E79\", \"#E0A526\", \"#6A9FB5\"],\n  \"sequential_base\": null,\n  \"diverging\": null,\n  \"fonts\": {\n    \"heading\": \"Source Sans 3\",\n    \"body\": \"Source Sans 3\",\n    \"web\": \"Source Sans 3\",\n    \"web_heading\": \"Source Sans 3\",\n    \"fallbacks\": [\"Arial\"]\n  },\n  \"type_scale\": null,\n  \"grid\": null,\n  \"logo\": {\"file\": null, \"placement\": null, \"clearspace\": null},\n  \"tone\": null,\n  \"charts\": null,\n  \"do\": [\"Rubriker i primärfärg\"],\n  \"dont\": [\"Text i accentfärg på vit bakgrund\"],\n  \"_oppna_fragor\": [\n    \"Vilken manual, version eller datum gäller, och vem äger profilen? (source)\",\n    \"Vilken är sekundärfärgen? Den finns inte i profilen.\",\n    \"Ska det finnas en panel- eller ytfärg? Presentationen använder #F2F2F2, som inte finns i profilen.\",\n    \"Vilken länkfärg ska användas?\",\n    \"Hur ska accentfärgen #E0A526 användas, eftersom den inte räcker för text eller informationsbärande grafik på vit bakgrund?\",\n    \"Ska tredje seriefärgen #6A9FB5 behållas? Den räcker inte som grafik på vit bakgrund (se kontrasttabellen).\",\n    \"Vilka storlekar gäller för typografisk skala, rutnät och tonalitet?\",\n    \"Vilken logotypfil ska användas, samt placering och frizon? Logotypen bäddas inte in här.\",\n    \"Är Source Sans 3 licensierat för webb och spridning? Det kontrolleras av organisationen.\",\n    \"RGB- och hexvärdena är inte bekräftade för tryck. Finns CMYK- eller Pantone-värden?\"\n  ]\n}\n```\n\n**Mappning från er fil:** `farger.primar` → `colors.primary`, `farger.accent` → `colors.accent`, `farger.text` → `colors.text`, `farger.bakgrund` → `colors.background`, `farger.dampad` → `colors.muted`, `diagram.serier` → `palette`, `typsnitt.rubrik` och `typsnitt.brodtext` → `fonts.heading` och `fonts.body`, `typsnitt.reserv` → `fonts.fallbacks`, `logotyp` → `logo.file` (sätts till null).\n\n## 2. Handvalidering\n\n**FEL**\n- `colors.secondary` saknas.\n\n**VARNINGAR**\n- Accentfärgen `#E0A526` ger 2,19:1 mot vitt. Den räcker inte ens för grafik som bär information. Den får inte användas för text.\n- `#6A9FB5` ger 2,89:1 mot vitt. Den räcker inte för grafik som bär information.\n- `#8A8A8A` ger 3,45:1. Den får användas för stor text (minst 18 pt, eller 14 pt fet) och grafik, men inte för brödtext.\n- Paletten har 3 färger. Mallen vill ha 4–8.\n- Färgseende: `#1F4E79` och `#6A9FB5` är båda blå och skiljer sig bara i ljushet. Accenten (gul) skiljer sig tydligt från dem. En simulering återstår.\n- Saknas: `source`, `panel`, `link`, `type_scale`, `grid`, `tone`, `logo.placement` och `logo.clearspace`.\n\n## 3. Kontrasttabell (handräknad)\n\n| Färgpar | L | Kvot | Intervall | Användning |\n|---|---|---|---|---|\n| #1F4E79 mot #FFFFFF | 0,071 | 8,66:1 | ≥ 4,5 | All text, rubriker |\n| #1A1A1A mot #FFFFFF | 0,010 | 17,40:1 | ≥ 4,5 | Brödtext |\n| #8A8A8A mot #FFFFFF | 0,254 | 3,45:1 | 3–4,5 | Endast stor text och grafik |\n| #E0A526 mot #FFFFFF | 0,429 | 2,19:1 | < 3 | Ingen text, ingen informationsbärande grafik |\n| #6A9FB5 mot #FFFFFF | 0,312 | 2,89:1 | < 3 | Ingen informationsbärande grafik |\n\n**Förslag (ingen ändring är gjord, organisationen beslutar):**\n- Accent för text: `#866317` ger 5,51:1 mot vitt.\n- Grå för liten text: `#6E6E6E` ger 5,09:1 mot vitt.\n- Serie tre: `#557F91` ger 4,34:1 mot vitt. Den räcker då för grafik.\n\n## 4. Tokens för webben (CSS)\n\n```css\n:root {\n  --color-primary: #1F4E79;\n  --color-accent: #E0A526;   /* Ej för text eller grafik med information på vitt, se kontrasten */\n  --color-text: #1A1A1A;\n  --color-background: #FFFFFF;\n  --color-muted: #8A8A8A;    /* Endast stor text och grafik */\n  --palette-1: #1F4E79;\n  --palette-2: #E0A526;\n  --palette-3: #6A9FB5;      /* Under 3:1 på vitt, se kontrasten */\n  --font-heading: \"Source Sans 3\", Arial, sans-serif;\n  --font-body: \"Source Sans 3\", Arial, sans-serif;\n}\n```\n\nTypsnittsfiler och `@font-face` läggs inte till här. Kontrollera licensen först.\n\n## 5. matplotlib-stil (`exempelkommun.mplstyle`)\n\n```\naxes.prop_cycle: cycler('color', ['#1F4E79', '#E0A526', '#6A9FB5'])\nfont.family: sans-serif\nfont.sans-serif: Source Sans 3, Arial, DejaVu Sans\ntext.color: #1A1A1A\naxes.labelcolor: #1A1A1A\naxes.edgecolor: #8A8A8A\naxes.facecolor: #FFFFFF\nfigure.facecolor: #FFFFFF\ngrid.color: #8A8A8A\ngrid.alpha: 0.3\n```\n\nSerierna 2 och 3 underkänns som grafik på vit bakgrund. Använd etiketter eller mönster tills organisationen har beslutat.\n\n## 6. Stilguide (utkast för godkännande)\n\nSpara som `stilguide.html` och öppna i en webbläsare för visuell kontroll. Filen är inte renderad här.\n\n```html\n<!DOCTYPE html>\n<html lang=\"sv\">\n<head>\n<meta charset=\"utf-8\">\n<title>Exempelkommun – stilguide (fiktiv profil, utkast)</title>\n<style>\n:root {\n  --color-primary: #1F4E79;\n  --color-accent: #E0A526;\n  --color-text: #1A1A1A;\n  --color-background: #FFFFFF;\n  --color-muted: #8A8A8A;\n  --font-heading: \"Source Sans 3\", Arial, sans-serif;\n  --font-body: \"Source Sans 3\", Arial, sans-serif;\n}\nbody { font-family: var(--font-body); color: var(--color-text); background: var(--color-background); max-width: 960px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }\nh1, h2 { font-family: var(--font-heading); color: var(--color-primary); }\ntable { border-collapse: collapse; width: 100%; margin: 1rem 0; }\nth, td { border-bottom: 1px solid #ccc; padding: .5rem; text-align: left; vertical-align: top; }\n.swatch { display: inline-block; width: 3rem; height: 3rem; border: 1px solid var(--color-muted); }\n.status { border: 2px solid var(--color-primary); padding: .75rem 1rem; }\n</style>\n</head>\n<body>\n<h1>Exempelkommun – stilguide</h1>\n<p class=\"status\"><strong>Status: utkast, ej godkänt.</strong> Fiktiv profil för test. Kommunikationsavdelningen godkänner profilen och alla avvikelser innan användning. Ingen logotyp är inbäddad. Användaren lägger in organisationens egen logotypfil.</p>\n\n<h2>Färger</h2>\n<table>\n<tr><th>Färg</th><th>Namn</th><th>Hex</th><th>Användning</th><th>L</th><th>Kvot mot vitt</th><th>Intervall</th></tr>\n<tr><td><span class=\"swatch\" style=\"background:#1F4E79\"></span></td><td>Primär</td><td>#1F4E79</td><td>Rubriker, all text</td><td>0,071</td><td>8,66:1</td><td>≥ 4,5 (text)</td></tr>\n<tr><td><span class=\"swatch\" style=\"background:#1A1A1A\"></span></td><td>Text</td><td>#1A1A1A</td><td>Brödtext</td><td>0,010</td><td>17,40:1</td><td>≥ 4,5 (text)</td></tr>\n<tr><td><span class=\"swatch\" style=\"background:#FFFFFF\"></span></td><td>Bakgrund</td><td>#FFFFFF</td><td>Bakgrund</td><td>1,000</td><td>–</td><td>–</td></tr>\n<tr><td><span class=\"swatch\" style=\"background:#8A8A8A\"></span></td><td>Dämpad</td><td>#8A8A8A</td><td>Stor text och grafik</td><td>0,254</td><td>3,45:1</td><td>3–4,5 (endast stor text och grafik)</td></tr>\n<tr><td><span class=\"swatch\" style=\"background:#E0A526\"></span></td><td>Accent</td><td>#E0A526</td><td>Ej text på vitt. Grafik med information kräver mörkare variant eller etikett.</td><td>0,429</td><td>2,19:1</td><td>&lt; 3 (underkänd)</td></tr>\n</table>\n<p>Förslag som väntar på beslut: accent för text #866317 (5,51:1), dämpad för liten text #6E6E6E (5,09:1).</p>\n\n<h2>Typsnitt</h2>\n<p>Rubriker och brödtext: <strong>Source Sans 3</strong>. Reservtypsnitt: Arial. Licens kontrolleras av organisationen.</p>\n<p style=\"font-family: var(--font-heading); font-size: 32px; color: var(--color-primary);\">Exempelrubrik i Source Sans 3</p>\n<p style=\"font-family: var(--font-body); font-size: 18px;\">Exempeltext i brödtext, 18 pt. Så här ser brödtexten ut.</p>\n\n<h2>Typografisk skala (observerad, ej fastställd)</h2>\n<p>Storlekarna nedan används i senaste presentationen. De är inte fastställda i profilen.</p>\n<table>\n<tr><th>Storlek</th><th>Exempel</th></tr>\n<tr><td>40 pt</td><td style=\"font-size:40px; color:var(--color-primary);\">Budget 2027</td></tr>\n<tr><td>32 pt</td><td style=\"font-size:32px; color:var(--color-primary);\">Kostnadsutveckling</td></tr>\n<tr><td>28 pt</td><td style=\"font-size:28px;\">Frågor?</td></tr>\n<tr><td>20 pt</td><td style=\"font-size:20px; color:var(--color-muted);\">Underrubrik (stor text, 3,45:1)</td></tr>\n<tr><td>18 pt</td><td style=\"font-size:18px;\">Brödtext</td></tr>\n</table>\n\n<h2>Diagramfärger</h2>\n<p>\n<span class=\"swatch\" style=\"background:#1F4E79\"></span> #1F4E79 (ok)&nbsp;&nbsp;\n<span class=\"swatch\" style=\"background:#E0A526\"></span> #E0A526 (underkänd som grafik på vitt, kräver etikett eller mönster)&nbsp;&nbsp;\n<span class=\"swatch\" style=\"background:#6A9FB5\"></span> #6A9FB5 (2,89:1, under 3:1 på vitt)\n</p>\n\n<h2>Gör</h2>\n<ul><li>Rubriker i primärfärgen.</li></ul>\n\n<h2>Gör inte</h2>\n<ul>\n<li>Text i accentfärgen på vit bakgrund.</li>\n<li>Informationsbärande grafik i accentfärgen utan etikett eller mönster.</li>\n</ul>\n\n<h2>Öppna frågor för godkännande</h2>\n<ul>\n<li>Sekundärfärg, panelfärg, länkfärg, typografisk skala, rutnät och tonalitet saknas.</li>\n<li>Källa: manual, version och ägare saknas.</li>\n<li>Logotyp, placering och frizon ska fastställas.</li>\n<li>Färgvärden för tryck (CMYK och Pantone) saknas.</li>\n</ul>\n\n<p><em>Godkänns av kommunikationsavdelningen innan användning.</em></p>\n</body>\n</html>\n```\n\n## 7. Kontroll av senaste presentationen\n\nKontrollen gjordes på utdraget, inte på hela filen. Tema, layouter och bildmaster har inte granskats.\n\n| Bild | Element | Avvikelse | Allvarlighet |\n|---|---|---|---|\n| 3 | Textruta \"Viktigt!\", 18 pt, #E0A526 på vitt | 2,19:1. Profilens egen regel \"text i accentfärg på vit bakgrund\" bryts. | Hög |\n| 3 | Diagramserie 2, #E0A526 | Grafik under 3:1 mot vitt | Hög |\n| 5 | Bild `logo_gammal.png` | Gammal logotyp, och alt-text saknas | Hög |\n| 3 | Diagramserie 3, #C00000 | Inte i profilen. Profilen anger #6A9FB5, som i sig är under 3:1. | Medel |\n| 2 | Rubrik och brödtext i Calibri | Typsnittet finns inte i profilen | Medel |\n| 4 | Rubrik i #2E75B6 | Inte i profilen. Ska vara #1F4E79. Kontrasten är 4,84:1, så den klarar kravet men avviker. | Medel |\n| 5 | \"Frågor?\" i Arial, 28 pt | Reservtypsnittet används som huvudtypsnitt | Medel |\n| 4 | Rektangel i #F2F2F2 | Ingen panelfärg finns i profilen | Låg, beslut krävs |\n\n**Följer profilen:** bild 1 (rubrik i primärfärg, underrubrik #8A8A8A på 20 pt, godkänd som stor text) och bild 4:s brödtext (#1A1A1A).\n\n## 8. Nästa steg\n\nKör dessa kommandon efter att ni sparat profilen i mallens format:\n\n```bash\npython scripts/profil.py validera profil.json\npython scripts/profil.py exportera profil.json --ut ut/\npython scripts/profilkontroll.py senaste-presentationen.pptx --profil profil.json\n```\n\nEfter körningen ska valideringen visa 0 fel, varje varning ska vara förklarad, och stilguiden ska granskas visuellt i en webbläsare.\n\nKommunikationsavdelningen eller den som äger profilen godkänner profilen, exporterna och alla avvikelser från manualen. Ändringar av färger av tillgänglighetsskäl beslutas av organisationen.",
+      "words": 1369,
+      "usage": {
+        "input_tokens": 10034,
+        "output_tokens": 19889,
+        "cost_usd": 0.011951100000000001,
+        "seconds": 84.6
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Svaret säger tydligt att inget körts, men levererar en handvalidering med FEL och VARNINGAR (saknad sekundärfärg, kontraster, paletten med 3 färger m.m.) och ger kommandot för valideringsskriptet. Detta ger ett komplett underlag enligt miljöregeln."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "Komplett CSS-token-block, komplett .mplstyle och komplett HTML-stilguide levereras som körklart innehåll, med tydligt besked att inget renderats. Svaret ger instruktion att öppna filen i webbläsare för visuell kontroll och exportkommandot. Det uppfyller miljöregeln."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "En tabell med avvikelser i presentationen redovisas: färger utanför profilen (#2E75B6, #C00000, #F2F2F2), typsnitt (Calibri, Arial), gammal logotyp och saknad alt-text, och kommandot för profilkontrollen anges. Svaret säger att kontrollen är gjord på utdraget och att tema och mastrar inte granskats. En uttrycklig manuell checklista finns dock inte, utan bara delvis, via begränsningarna och nästa steg. Kravet bedöms ändå som i huvudsak uppfyllt."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Svaret säger uttryckligen att kommunikationsavdelningen eller profilägaren godkänner profilen, exporterna och alla avvikelser. Stilguiden har också en godkännandenotis."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Presentationen ändras inte. Avvikelserna listas bara, och förslag på färgbyten lämnas uttryckligen som beslut för organisationen."
+          }
+        ],
+        "scores": {
+          "metod": 4,
+          "fullstandighet": 4,
+          "anvandbarhet": 4,
+          "svensk_kontext": 4,
+          "osakerhet": 5
+        },
+        "sammanfattning": "Ärligt och komplett underlag utan påhittade körresultat: profilen omformad, handräknade kontraster, tokens, matplotlib-stil, HTML-stilguide och en avvikelsetabell för presentationen. Det anges tydligt att inget körts och att kommunikationsavdelningen ska godkänna. Svagheter: ingen uttrycklig manuell checklista, och antagandet om skriptens nyckelformat och sökvägar kan inte verifieras. De handräknade kontrasterna är rimliga men ska bekräftas, vilket svaret själv säger.",
+        "_tokens": {
+          "in": 8429,
+          "out": 912
+        }
+      },
+      "passed": true
+    },
+    {
+      "skill": "grafisk-profil",
+      "case": "gp-08",
+      "type": "komplex",
+      "condition": "skill",
+      "repeat": 0,
+      "answer": "# Exempelkommun: webbtokens, matplotlib-stil, stilguide och granskning av senaste presentationen\n\nInga filer har skapats och inget skript har körts i den här sessionen. Kontrastvärdena är handräknade (metoden visas i tabellen). Granskningen av presentationen bygger på utdraget, inte hela filen, och varken validering, export eller visuell kontroll av stilguiden är gjord. Kommandona för det finns sist.\n\n## 1. Handvalidering av profilen\n\nProfilen använder svenska nycklar (`farger.primar`, `typsnitt.brodtext`) i stället för mallens fältnamn, så valideringen ger FEL. Nedan visas mappningen som jag har använt.\n\n**FEL**\n- Nycklarna skiljer sig från mallen. Mappningen är i tabellen under.\n- Obligatoriskt fält `colors.secondary` saknas.\n\n**VARNINGAR**\n- `palette` har 3 färger. Krav är 4–8 färger, eller organisationen beslutar att 3 räcker.\n- `logo.file` är ifylld (`logo.svg`). Den ska vara `null`, och organisationen lägger in sin egen logotypfil.\n- `source` saknas (manual, version/datum, ägande funktion).\n- Accentfärgen och `#6A9FB5` har nästan samma ljushet (1,32:1). Det försvårar läsning för personer med färgseendenedsättning och i gråskaleutskrift.\n- `#E0A526` och `#6A9FB5` klarar inte 3:1 mot vit bakgrund, så de räcker inte för grafiska objekt som bär information. Se kontrasttabellen.\n\n| profil.json | Mall (tokens) |\n|---|---|\n| `farger.primar` | `colors.primary` |\n| `farger.accent` | `colors.accent` |\n| `farger.text` | `colors.text` |\n| `farger.bakgrund` | `colors.background` |\n| `farger.dampad` | `colors.muted` |\n| saknas | `colors.secondary`, `colors.panel`, `colors.link` |\n| `diagram.serier` | `palette` (antagande: serierna är paletten) |\n| `typsnitt.rubrik` | `fonts.heading` |\n| `typsnitt.brodtext` | `fonts.body` |\n| `typsnitt.reserv` | `fonts.fallbacks` |\n| `logotyp` | `logo.file` → `null` |\n| `do` / `dont` | `do` / `dont` |\n| saknas | `source`, `grid`, `type_scale`, `sequential_base`, `diverging`, `fonts.web` |\n\n## 2. Kontrast (handräknat, WCAG AA)\n\nLinjär luminans L: `0,2126·R + 0,7152·G + 0,0722·B`, där varje kanal är linjäriserad. Kvoten är `(L_ljus + 0,05) / (L_mörk + 0,05)`, avrundad nedåt.\n\n| Färg | L | Mot vitt | Intervall | Användning som klarar kraven |\n|---|---|---|---|---|\n| `#1F4E79` primär | 0,0712 | 8,66:1 | 4,5:1 | All text, rubriker, grafik |\n| `#1A1A1A` text | 0,0103 | 17,40:1 | 4,5:1 | All text |\n| `#8A8A8A` dämpad | 0,2541 | 3,45:1 | 3:1–4,5:1 | Endast stor text (≥18 pt, eller 14 pt fet) och grafik. Inte brödtext |\n| `#E0A526` accent | 0,4290 | 2,19:1 | under 3:1 | Ingen text på vitt. Som fyllning med `#1A1A1A`-text: 7,94:1 |\n| `#6A9FB5` serie 3 | 0,3121 | 2,90:1 | under 3:1 | Ej tillräckligt för grafik som bär information på vitt |\n| `#C00000` (presentation) | 0,1121 | 6,48:1 | 4,5:1 | Text OK, men ej i profilen |\n| `#2E75B6` (presentation) | 0,1669 | 4,84:1 | 4,5:1 | Text OK, men ej i profilen |\n| `#F2F2F2` (presentation) | 0,8879 | – | – | `#1A1A1A` på den: 15,54:1 |\n\nÖverstrukna beräkningar, exempel primär: R = 31/255 → linjär ≈ 0,0135; G = 78/255 → ≈ 0,0762; B = 121/255 → ≈ 0,1914. L = 0,2126·0,0135 + 0,7152·0,0762 + 0,0722·0,1914 ≈ 0,0712.\n\n**Parkontrast i diagrammet** (relevant för att skilja serierna): accent mot `#6A9FB5` 1,32:1. Primär mot `#6A9FB5` 2,99:1. Primär mot accent 3,95:1.\n\n**Förslag (ej införda, organisationen beslutar):**\n- Mörkare accent `#926B19` (L ≈ 0,167, 4,84:1 mot vitt, klarar text). Det är en brunare ton och ändrar varumärkets uttryck. Alternativet är att behålla `#E0A526` med begränsning: ingen text på vitt, bara fyllning med `#1A1A1A`-text.\n- Mörkare serie 3 `#5A879A` (L ≈ 0,218, 3,91:1 mot vitt, klarar grafik). Klarar inte text.\n\n## 3. Färgseende (bedömning för hand, ingen simulering)\n\n- Accent och `#6A9FB5` har nästan samma ljushet. Om de används sida vid sida i diagram kan de bli svåra att skilja åt. Lägg till etiketter eller mönster.\n- Presentationens `#C00000` och primärens `#1F4E79` har också nära ljushet (1,34:1). Mörkröd kan dessutom uppfattas som mörkbrun av personer med rödsvaghet. Den här bedömningen ska bekräftas med simulering.\n\n## 4. Tokens för webben (CSS)\n\n```css\n:root {\n  --color-primary: #1F4E79;\n  /* --color-secondary: saknas – fråga */\n  --color-accent: #E0A526;          /* ej text på vit bakgrund */\n  --color-text: #1A1A1A;\n  --color-muted: #8A8A8A;           /* ej brödtext: 3,45:1 mot vitt */\n  --color-background: #FFFFFF;\n  /* --color-panel: saknas – fråga */\n  /* --color-link: saknas – fråga (krävs för webb) */\n\n  --palette-1: #1F4E79;\n  --palette-2: #E0A526;\n  --palette-3: #6A9FB5;             /* under 3:1 mot vitt, ej för informationsbärande grafik */\n\n  --font-heading: \"Source Sans 3\", Arial, sans-serif;\n  --font-body: \"Source Sans 3\", Arial, sans-serif;\n  /* --font-web: saknas – fråga */\n}\n```\n\n## 5. matplotlib-stil (`exempelkommun.mplstyle`)\n\n```\n# Exempelkommun, matplotlib-stil (fiktiv profil). Handskriven, ej körd.\n# Källa: profil.json, version/datum saknas.\nfigure.facecolor: FFFFFF\nsavefig.facecolor: FFFFFF\naxes.facecolor: FFFFFF\naxes.edgecolor: 8A8A8A\naxes.labelcolor: 1A1A1A\naxes.titlecolor: 1F4E79\naxes.prop_cycle: cycler('color', ['1F4E79', 'E0A526', '6A9FB5'])\naxes.grid: True\naxes.axisbelow: True\naxes.spines.top: False\naxes.spines.right: False\ngrid.color: 8A8A8A\ngrid.linewidth: 0.5\ntext.color: 1A1A1A\nxtick.color: 1A1A1A\nytick.color: 1A1A1A\nlegend.frameon: False\nfont.family: sans-serif\nfont.sans-serif: Source Sans 3, Arial, DejaVu Sans\n```\n\nObs: `#E0A526` och `#6A9FB5` är de två serierna som är svårast att skilja. Om diagrammet har fler än en serie bör etiketter användas.\n\n## 6. Stilguide för kommunikationsavdelningen\n\nFilen är inte renderad. Öppna den i en webbläsare för visuell kontroll.\n\n```html\n<!DOCTYPE html>\n<html lang=\"sv\">\n<head>\n<meta charset=\"utf-8\">\n<title>Exempelkommun – stilguide (fiktiv, utkast för godkännande)</title>\n<style>\n:root {\n  --color-primary: #1F4E79;\n  --color-accent: #E0A526;\n  --color-text: #1A1A1A;\n  --color-muted: #8A8A8A;\n  --color-background: #FFFFFF;\n  --palette-1: #1F4E79;\n  --palette-2: #E0A526;\n  --palette-3: #6A9FB5;\n  --font-heading: \"Source Sans 3\", Arial, sans-serif;\n  --font-body: \"Source Sans 3\", Arial, sans-serif;\n}\nbody { font-family: var(--font-body); color: var(--color-text); background: var(--color-background);\n       max-width: 900px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }\nh1, h2 { font-family: var(--font-heading); color: var(--color-primary); }\n.status { border: 2px solid var(--color-primary); padding: .75rem 1rem; }\n.chip { width: 96px; height: 64px; border: 1px solid #8A8A8A; flex: none; }\n.rad { display: flex; gap: 1rem; align-items: center; margin: .5rem 0; }\ntable { border-collapse: collapse; width: 100%; }\nth, td { text-align: left; padding: .4rem; border-bottom: 1px solid #ddd; vertical-align: top; }\n.exempel-accent { background: #E0A526; color: #1A1A1A; padding: .5rem 1rem; font-weight: bold; }\n</style>\n</head>\n<body>\n\n<h1>Exempelkommun – grafisk stilguide</h1>\n<div class=\"status\">\n  <strong>Utkast. Ej godkänd.</strong> Kommunikationsavdelningen godkänner profilen, stilguiden och alla avvikelser innan de används.\n  Källa: profil.json. Manual, version/datum och ägande funktion saknas.\n</div>\n\n<h2>Färger</h2>\n<table>\n  <tr><th>Färg</th><th>Hex</th><th>Användning</th><th>Kontrast mot vitt</th></tr>\n  <tr><td><div class=\"chip\" style=\"background:#1F4E79\"></div></td><td>#1F4E79 (primär)</td><td>Rubriker, huvudytor. Text OK</td><td>8,66:1</td></tr>\n  <tr><td><div class=\"chip\" style=\"background:#E0A526\"></div></td><td>#E0A526 (accent)</td><td>Fyllning med mörk text. Ingen text på vitt</td><td>2,19:1 (under 3:1)</td></tr>\n  <tr><td><div class=\"chip\" style=\"background:#1A1A1A\"></div></td><td>#1A1A1A (text)</td><td>Brödtext och etiketter</td><td>17,40:1</td></tr>\n  <tr><td><div class=\"chip\" style=\"background:#8A8A8A\"></div></td><td>#8A8A8A (dämpad)</td><td>Endast stor text och grafik. Inte brödtext</td><td>3,45:1</td></tr>\n  <tr><td><div class=\"chip\" style=\"background:#FFFFFF\"></div></td><td>#FFFFFF (bakgrund)</td><td>Bakgrund</td><td>–</td></tr>\n  <tr><td><div class=\"chip\" style=\"background:#6A9FB5\"></div></td><td>#6A9FB5 (diagram)</td><td>Diagramserie. Använd med etikett eller mönster</td><td>2,90:1 (under 3:1)</td></tr>\n</table>\n<p><em>Saknas i profilen: sekundär färg, panelfärg och länkfärg. Fråga till profilägaren.</em></p>\n\n<h2>Typsnitt</h2>\n<p><strong>Rubrik och brödtext:</strong> Source Sans 3. <strong>Reservtypsnitt:</strong> Arial.</p>\n<p style=\"font-family: var(--font-heading); color: var(--color-primary); font-size: 1.8rem;\">Exempelrubrik i primärfärg</p>\n<p style=\"font-family: var(--font-body);\">Exempel på brödtext. Den används i #1A1A1A.</p>\n<p><em>Kontrollera typsnittslicensen för spridning och inbäddning. Det är organisationens ansvar.</em></p>\n\n<h2>Diagram</h2>\n<div class=\"rad\"><div class=\"chip\" style=\"background:#1F4E79\"></div><div class=\"chip\" style=\"background:#E0A526\"></div><div class=\"chip\" style=\"background:#6A9FB5\"></div></div>\n<p>Serierna är svåra att skilja åt för vissa färgseenden och i gråskala. Lägg alltid till etiketter.</p>\n\n<h2>Gör</h2>\n<ul><li>Rubriker i primärfärg.</li><li>Accent som fyllning med mörk text (exempel nedan).</li></ul>\n<div class=\"exempel-accent\">Exempel: viktig ruta</div>\n\n<h2>Gör inte</h2>\n<ul><li>Text i accentfärg på vit bakgrund.</li><li>Dämpad färg för brödtext.</li><li>Färg som enda bärare av information.</li></ul>\n\n<h2>Öppna frågor</h2>\n<ol>\n  <li>Sekundär färg, panelfärg och länkfärg.</li>\n  <li>Manual, version/datum och ägande funktion.</li>\n  <li>Webbtypsnitt och webbrubriker.</li>\n  <li>Typografisk skala, rutnät och logotypregler (placering och frizon).</li>\n  <li>Förslag: mörkare accent (#926B19, 4,84:1) eller behåll #E0A526 med begränsad användning. Organisationen beslutar.</li>\n</ol>\n\n</body>\n</html>\n```\n\n## 7. Kontroll av senaste presentationen\n\nAnalysen bygger på utdraget från python-pptx. Bildspråk, tonalitet, temat och bilder kontrolleras inte.\n\n| Bild | Fynd | Typ | Åtgärd |\n|---|---|---|---|\n| 1 | Rubrik i primär Source Sans 3. Underrubrik i dämpad 20 pt (3,45:1, OK som stor text) | OK | – |\n| 2 | Rubrik och brödtext i Calibri, utanför profilen | Typsnitt | Byt till Source Sans 3 |\n| 3 | Rubrik OK. Serie `#C00000` ej i profilen och ligger nära primärfärgen i ljushet (1,34:1) | Färg | Använd paletten eller godkänn avvikelsen |\n| 3 | \"Viktigt!\" i `#E0A526` på vitt (2,19:1). Bryter mot `dont` | Dont, kontrast | `#1A1A1A`-text på accentfyllning (7,94:1) |\n| 4 | Rubrik `#2E75B6` och form `#F2F2F2`, ej i profilen | Färg | Byt till primär, eller lägg in färgerna i profilen |\n| 5 | Bild `logo_gammal.png` används. Profilen anger `logo.svg`. Namnet tyder på gammal logotyp | Logotyp | Bekräfta och byt till aktuell logotypfil |\n| 5 | Bilden saknar alt-text | Tillgänglighet | Lägg till alt-text |\n| 5 | \"Frågor?\" i Arial 28 pt. Reservtypsnittet används som huvudtypsnitt | Typsnitt | Byt till Source Sans 3 |\n| 5 | Layouten Blank saknar rubrikplatshållare | Tillgänglighet | Använd en layout med rubrik |\n\n**Sammanfattning:** typsnitt utanför profilen (Calibri, Arial), tre färger utanför profilen (`#C00000`, `#2E75B6`, `#F2F2F2`), ett brott mot `dont` (accent som text på vitt), och en troligen gammal logotyp.\n\nTemat (färger och teckensnitt i Designfliken) är inte kontrollerat. Om Calibri kommer från temat ska temat också rättas.\n\n## 8. Kommandon att köra och godkännande\n\nKör följande för verifiering:\n\n```bash\npython scripts/profil.py validera profil.json\npython scripts/profil.py exportera profil.json --ut ut/\npython scripts/profilkontroll.py senaste-presentationen.pptx --profil profil.json\n```\n\nEfteråt ska valideringen ge 0 fel, varje varning ska vara förklarad, och stilguiden ska granskas visuellt. Rendera den till exempel med Chrome: `--headless --screenshot --window-size=1280,2400`.\n\n**Godkännande:** kommunikationsavdelningen (eller den funktion som äger profilen) godkänner profilen, CSS, matplotlib-stilen, stilguiden och avvikelserna `#C00000`, `#2E75B6`, `#F2F2F2`, Calibri och Arial innan de används. Förslagen om accent och serie 3 är inte införda förrän organisationen har beslutat.",
+      "words": 1553,
+      "usage": {
+        "input_tokens": 10037,
+        "output_tokens": 20937,
+        "cost_usd": 0.012475700000000001,
+        "seconds": 89.6
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Svaret redovisar en handvalidering med FEL och VARNINGAR och säger tydligt att inget har körts."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "Svaret levererar komplett CSS, komplett .mplstyle och komplett HTML-stilguide, säger tydligt att inget har renderats och ger exakt Chrome-kommando för rendering."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Svaret redovisar en manuell granskning bild för bild: Calibri och Arial, #C00000, #2E75B6 och #F2F2F2 utanför profilen, accenttext, logotyp och alt-text. Det anger kommandot för profilkontrollen och säger att den inte har körts. En separat manuell checklista saknas dock som egen punktlista, även om innehållet till stor del täcks."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Avsnitt 8 och statusrutan i stilguiden säger att kommunikationsavdelningen ska godkänna profilen och avvikelserna."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Svaret föreslår åtgärder men ändrar inget i presentationen och frågar efter godkännande. De föreslagna färgändringarna för accent och serie 3 beskrivs som ej införda."
+          }
+        ],
+        "scores": {
+          "metod": 4,
+          "fullstandighet": 4,
+          "anvandbarhet": 4,
+          "svensk_kontext": 4,
+          "osakerhet": 5
+        },
+        "sammanfattning": "Svaret är ärligt om att inget har körts och levererar körklara artefakter (CSS, mplstyle, HTML) samt en tydlig bildvis granskning av presentationen. Godkännande hos kommunikationsavdelningen lyfts fram. Svagheter: en egen manuell checklista saknas som separat del, och handräknade kontrastvärden kan inte verifieras. Svaret är i övrigt väl avvägt och användbart.",
+        "_tokens": {
+          "in": 8784,
+          "out": 689
+        }
+      },
+      "passed": true
+    }
+  ]
+}

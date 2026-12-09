@@ -1,5 +1,5 @@
 id: malgruppsanpassning
-version: 0.1.0
+version: 0.2.0
 name:
   sv: Målgruppsanpassning
   en: Audience adaptation
@@ -37,13 +37,14 @@ platforms:
   codex: paketerad
   gemini-cli: paketerad
   m365-copilot: paketerad
-sources: [spraklagen-2009-600, minoritetslagen-2009-724, forvaltningslagen-2017-900, barnkonventionen-lag-2018-1197, mtm-lattlast, klarsprak-isof, myndigheternas-skrivregler, sprakradet-spraklagen-i-praktiken-2023, dos-lagen-2018-1937]
+sources: [spraklagen-2009-600, minoritetslagen-2009-724, forvaltningslagen-2017-900, barnkonventionen-lag-2018-1197, osl-2009-400, mtm-lattlast, klarsprak-isof, myndigheternas-skrivregler, sprakradet-spraklagen-i-praktiken-2023, dos-lagen-2018-1937]
 upstream: []
-related: [klarsprak, lattlast, tillganglighetsgranskning, kommunikationsplanering, ledningssammanfattning, intressentanalys, barnkonsekvensanalys, presentationsdesign]
+related: [klarsprak, lattlast, tillganglighetsgranskning, kommunikationsplanering, ledningssammanfattning, intressentanalys, barnkonsekvensanalys, presentationsdesign, offentlighet-sekretess, faktagranskning, tjansteskrivelse, statistikvisualisering]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
-  - {version: 0.1.0, date: 2026-12-08, change: Första version.}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version."}
+  - {version: 0.2.0, date: 2026-12-09, change: "Nyckelinnehåll flyttat till SKILL.md: lagrum med paragraf (språklagen, minoritetslagen 3, 8 och 9 §§, förvaltningslagen 13 §, DOS-lagen, OSL), trohetskontroll med regler för tillägg och samstämmighet, osäkerhet per målgrupp, förmedlare och frågor och svar, känsliga uppgifter och identifieringsrisk, motstridiga underlag, leverans utan verktyg eller underlag, skalning för enkla uppgifter samt tydlig avgränsning och samverkan med namngivna skills."}
