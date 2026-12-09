@@ -3,7 +3,7 @@ name: utredningsmetodik
 description: Planerar och leder en utredning i offentlig sektor från uppdrag till rapport – tolkar direktiv eller uppdrag, bygger problemträd, formulerar utredningsfrågor, avgränsar, väljer metoder (dokumentstudier, intervjuer, data, fallstudier, internationell jämförelse), gör tidsplan och förankringsplan med referensgrupp, analyserar och drar slutsatser med triangulering, formulerar rekommendationer och disponerar rapporten enligt SOU/Ds-praxis eller som utredning till nämnd. Används när någon ska "göra en utredning", "tolka ett utredningsuppdrag", "ta fram en projektplan för utredningen", "skriva utredningsfrågor", "strukturera betänkandet" eller "lägga upp en översyn" i kommun, region eller statlig myndighet. Hänvisar till kommittéförordningen och förordningen om konsekvensutredningar där de gäller.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -115,4 +115,4 @@ Se `references/kvalitetskriterier.md`. Minst: varje ska-uppdrag är besvarat ell
 - `references/begransningar.md` – vad AI-stödet kan och inte kan i en utredning.
 - `templates/uppdragstolkning.md`, `templates/utredningsplan.md`, `templates/rapportdisposition.md` – mallar.
 - `examples/exempel.md` – exempel: utredning om samordnad varudistribution i en kommun.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer.

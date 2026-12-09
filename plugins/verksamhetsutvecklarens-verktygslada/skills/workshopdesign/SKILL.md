@@ -3,7 +3,7 @@ name: workshopdesign
 description: Planerar och designar workshoppar för offentlig sektor – syfte, förväntade resultat, deltagare, arbetsmetoder, agenda minut för minut, facilitering, idégenerering, prioritering, beslutsmoment, dokumentation och uppföljning. Täcker fysiska, digitala och hybrida workshoppar, deltagarfrämjande metoder som tyst brainstorming och 1-2-4-alla, tillgänglighet, inkludering och psykologisk trygghet. Används när någon ska leda eller planera en workshop, ett seminarium, en planeringsdag, en verksamhetsdialog, ett medborgardialogmöte eller en idéverkstad, behöver en agenda eller ett facilitatorsmanus, eller undrar hur gruppen ska prioritera och vem som egentligen beslutar.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.1
   language: sv
 ---
@@ -145,7 +145,7 @@ Ange alltid att:
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `references/begransningar.md` – vad AI-stödet inte kan göra i workshopdesign.
 - `references/kallor.md` – metodkällor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.
 - `templates/workshopplan.md` – workshopplan med agenda minut för minut.
 - `templates/facilitatorsmanus.md` – manus för facilitatorn.
 - `templates/dokumentation.md` – mall för dokumentation och uppföljning.

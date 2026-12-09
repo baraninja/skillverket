@@ -205,7 +205,7 @@ Dessa beskrivs som metoder. De skrivs om från grunden och kopieras inte.
 - **Kan bearbetas med attribution:** MIT (diagram-design, K-Dense med kontroll per skill, tufte, humane-agentic-design, baoyu, data2story, daymade, decision-first-dashboard, markvis, afcharts-py, vercel-labs/skills) och Apache-2.0 (anthropics/skills per mapp, impeccable, dbt-charts). För Apache-2.0 krävs ändringsmärkning och NOTICE.
 - **Copyleft:** CC-BY-SA-4.0 (kesslernity) och EUPL-1.2 (gridviz) kan inte blandas in i CC BY 4.0-skills, och GPL-3.0 (GeoDa) gäller kod. Använd dem som metodreferens eller beroende.
 - **Ingen licens:** NTCoding och robonuggets. Får inte användas som text, bara som idé.
-- **Tredjepartsmaterial i MIT-repon:** OFL-typsnitt (canvas-design, diagram-design) och varumärkeslogotyper (Simple Icons). Ta inte med logotyper i AI-verkstadens paket.
+- **Tredjepartsmaterial i MIT-repon:** OFL-typsnitt (canvas-design, diagram-design) och varumärkeslogotyper (Simple Icons). Ta inte med logotyper i Skillverkets paket.
 - **Licensen för webbtext från myndigheter är inte verifierad:**
   - **UK Government Analysis Function** (diagramriktlinjer, färgpaletter och checklista på analysisfunction.civilservice.gov.uk): troligen Open Government Licence v3, som är förenlig med CC BY. Måste verifieras på sidan.
   - **GOV.UK Design System** (`alphagov/govuk-frontend`, `alphagov/govuk-design-system`): MIT för koden, enligt API.
@@ -223,7 +223,7 @@ Dessa beskrivs som metoder. De skrivs om från grunden och kopieras inte.
 - **vercel-labs/skills (`npx skills`):** Låsfilen `skills-lock.json` version 2 har `computedHash` och fastlåst commit. `install --frozen-lockfile` ger reproducerbar spridning. Telemetri är på som standard och stängs av med `DISABLE_TELEMETRY=1` eller `DO_NOT_TRACK=1`.
 - **anthropics/claude-plugins-official:** Pluginformat med `marketplace.json`. Tredjepartsplugins flyttas till claude.ai/directory.
 - **Aggregatorer:** majiayu000/claude-skill-registry och andra speglar tusentals skills utan att proveniens eller licens kan spåras. De ska inte användas som källa.
-- **Rekommendation:** AI-verkstadens byggsteg bör kunna exportera en plugin för Claude-administration och en låsfil i `npx skills`-format med SHA och innehållshash. Till det hör en kort administratörsguide för myndigheter: granskningsläge på, organisationsdelning av, skanning på och telemetri av.
+- **Rekommendation:** Skillverkets byggsteg bör kunna exportera en plugin för Claude-administration och en låsfil i `npx skills`-format med SHA och innehållshash. Till det hör en kort administratörsguide för myndigheter: granskningsläge på, organisationsdelning av, skanning på och telemetri av.
 
 ## 7. Rekommendationer per planerad skill
 
@@ -236,7 +236,7 @@ Dessa beskrivs som metoder. De skrivs om från grunden och kopieras inte.
 | **avancerad-datavisualisering** | scientific-visualization; dataviz-craft; data-visualization-discipline; tufte; landbruget data-viz | **adapted** (scientific-visualization, MIT) + method-reference | Kodningsregler, osäkerhet, saknade data, proveniensmanifest och fasvis regelstruktur. Anpassa till SCB:s och UK GAF:s praxis. |
 | **dashboarddesign** | decision-first-dashboard; kesslernity project-dashboard-builder; power-bi-report-design-consultation; tufte | **method-reference** | Grind för behov, beslutsunderlag och dirigering av mätvärden. Statisk offlineversion som standard. Kopplas till indikatorutveckling. |
 | **datadriven-berattelse** | narrative-scrollytelling; data2story | **adapted** (scrollytelling, MIT) + method-reference (data2story) | Kanonisk dokumentordning och reservlägen, spårbarhet från mening till evidens, inga krav på video eller ljud. Klarspråk. |
-| **grafisk-profil** | baoyu-diagram-teman; diagram-design style-guide och onboarding; kesslernity branded-deck-builder; afcharts-py; frontend-design | **method-reference** + technical-reference | Profil som tokenfil med kontrastkontroll av paletten och efterlevnadsmatris (PASS/FIXED/MANUAL). Användarens egen profil är indata; AI-verkstaden levererar ingen myndighetsprofil. |
+| **grafisk-profil** | baoyu-diagram-teman; diagram-design style-guide och onboarding; kesslernity branded-deck-builder; afcharts-py; frontend-design | **method-reference** + technical-reference | Profil som tokenfil med kontrastkontroll av paletten och efterlevnadsmatris (PASS/FIXED/MANUAL). Användarens egen profil är indata; Skillverket levererar ingen myndighetsprofil. |
 | **visuell-granskning** | diagram-design verify_geometry och self_check; daymade frontend-visual-qa; scientific-visualization palette_audit; kesslernity document-accessibility-check; impeccable audit | **technical-reference** + method-reference | Egna Apache-2.0-skript: geometrikontroll av SVG, kontroll av DOM-boxar i headless Chromium, kontrast och färgseende, alt-text och tabell. Fynd med åtgärd och allvarlighetsgrad, en lista över kontroller som inte gjorts, och skillen påstår aldrig att något uppfyller kraven. |
 
 ## 8. Öppna frågor och nästa steg

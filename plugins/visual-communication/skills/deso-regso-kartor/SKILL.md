@@ -3,7 +3,7 @@ name: deso-regso-kartor
 description: Gör kartor och analyser inom en kommun på SCB:s statistikområden DeSO (demografiska statistikområden) och RegSO (regionala statistikområden), 2025 års indelning – för att visa skillnader mellan stadsdelar och bostadsområden i befolkning, utbildning, inkomst, sysselsättning, boende, skola och omsorg. Extraherar och förenklar kommunens områden ur SCB:s öppna GeoPackage, tolkar och matchar DeSO- och RegSO-koder (versionssuffix, tappade nollor, 2018 mot 2025), ritar koroplet med inzoomning på centralorten eller numrerad översiktskarta med register, och prövar små tal mot organisationens röjanderegel. Används när någon säger "karta per DeSO", "skillnader inom kommunen", "segregation", "socioekonomiska skillnader mellan områden", "RegSO-karta", "stadsdelskarta" eller "statistikområden". Hittar aldrig på gränser eller värden.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -105,4 +105,4 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: alla områden i extraktet 
 - `references/kvalitetskriterier.md` – checklista före leverans. Läs vid steg 6.
 - `scripts/deso_extrakt.py`, `scripts/deso_koder.py`, `scripts/deso_karta.py` – skillens skript; `scripts/aiv_lokalkarta.py`, `scripts/klassindelning.py`, `scripts/aiv_design.py` – delade moduler (kartmotor, klassindelning, design).
 - `assets/geodata/kommuner.json`, `assets/geodata/omradeskoder.csv` – omgivande kommuner och kommunnamn (SCB, CC0).
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

@@ -10,7 +10,7 @@ Exempel:
     python visuell_brief.py brief.json --html brief.html [--md brief.md]
     python visuell_brief.py --exempel > brief.json
 
-Endast Pythons standardbibliotek och aiv_design. Inga nätverksanrop. Licens CC BY 4.0, AI-verkstaden.
+Endast Pythons standardbibliotek och aiv_design. Inga nätverksanrop. Licens CC BY 4.0, Skillverket.
 """
 from __future__ import annotations
 
@@ -32,7 +32,7 @@ except ImportError:  # källträdet: shared/scripts
 
 e = html.escape
 
-# AI-verkstadens tumregler per kanaltyp (inte normer – anpassa till profilen).
+# Skillverkets tumregler per kanaltyp (inte normer – anpassa till profilen).
 KANALTYPER = {
     "tryck": ("Tryck (affisch, folder, brev)", "Brödtext minst 9–11 pt, affischrubrik läsbar på 2–3 meters avstånd. Matt papper, kontrast även i svartvitt."),
     "webb": ("Webbsida", "Brödtext minst 16 px, alt-text på informativa bilder, ingen text i bild. Omfattas av DOS-lagen."),
@@ -275,7 +275,7 @@ footer{{font-size:12px;color:#666;margin-top:16px}}
 """
     doc = (f'<!DOCTYPE html><html lang="sv"><head><meta charset="utf-8"><title>{e(spec.get("titel", "Visuell brief"))}</title>'
            f'<meta name="viewport" content="width=device-width,initial-scale=1"><style>{css}</style></head><body><main>'
-           + "".join(out) + '<footer>Visuell brief från AI-verkstadens skill visuell-kommunikationsstrategi. Granskas av människa före beställning.</footer>'
+           + "".join(out) + '<footer>Visuell brief från Skillverkets skill visuell-kommunikationsstrategi. Granskas av människa före beställning.</footer>'
            + "</main></body></html>")
     return doc, errors, warns
 

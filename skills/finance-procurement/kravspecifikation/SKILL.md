@@ -3,7 +3,7 @@ name: kravspecifikation
 description: Skriver och granskar kravspecifikationer i offentlig upphandling – funktionskrav och tekniska krav, ska-krav och bör-krav/tilldelningskriterier, proportionalitet, mätbara och verifierbara krav, hänvisning till standarder med "eller likvärdigt", tillgänglighetskrav (EN 301 549), IT-, säkerhets- och dataskyddskrav (personuppgiftsbiträdesavtal, tredjelandsöverföring, informationsklassning) och krav på AI-system enligt AI-förordningen. Används när någon ska "skriva krav", "granska kravspecen", formulera ska-krav, utvärderingskriterier eller avtalsvillkor, eller undrar om ett krav är för hårt, otydligt eller pekar ut ett varumärke. Ger metodstöd, inte bindande juridisk rådgivning.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -89,4 +89,4 @@ Kör checklistan i `references/kvalitetskriterier.md`. Leta särskilt efter dold
 - `references/begransningar.md` – vad AI-stödet inte ska göra.
 - `templates/kravmatris.md` – kravmatris med verifiering.
 - `examples/exempel.md` – exempel: granskning av krav för ett e-tjänstesystem.
-- `references/kallor.md` och `references/ai-verkstaden-principer.md` – källor och gemensamma principer.
+- `references/kallor.md` och `references/skillverket-principer.md` – källor och gemensamma principer.

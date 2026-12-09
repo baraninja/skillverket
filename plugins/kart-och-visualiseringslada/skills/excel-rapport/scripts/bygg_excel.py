@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Bygg en Excel-rapport med dashboard (.xlsx) från en JSON-specifikation och en CSV-fil.
 
-Del av AI-verkstadens skill excel-rapport. Licens CC BY 4.0.
+Del av Skillverkets skill excel-rapport. Licens CC BY 4.0.
 
 Arbetsboken får:
   - ett datablad som formaterad Excel-tabell (pivotklar, med namngivna områden per kolumn)
@@ -869,7 +869,7 @@ class XL:
             c.alignment = Alignment(wrap_text=True, vertical="top")
             c.font = self.f(10)
             r += 1
-        ws.cell(r + 1, 2, "Skapad med AI-verkstadens excel-rapport (bygg_excel.py). Granska siffror och slutsatser före spridning.") \
+        ws.cell(r + 1, 2, "Skapad med Skillverkets excel-rapport (bygg_excel.py). Granska siffror och slutsatser före spridning.") \
             .font = self.f(9, italic=True, color=self.c["muted"])
         self._print(ws, landscape=False)
 
@@ -908,10 +908,10 @@ class XL:
         p = self.wb.properties
         p.title = self.spec.get("title", "")
         p.subject = self.spec.get("subtitle", "")
-        p.creator = self.spec.get("organisation") or "AI-verkstaden excel-rapport"
+        p.creator = self.spec.get("organisation") or "Skillverket excel-rapport"
         p.keywords = ", ".join(self.spec.get("keywords", []))
         p.language = "sv-SE"
-        p.description = "Skapad med AI-verkstadens excel-rapport. Formler räknas om när filen öppnas."
+        p.description = "Skapad med Skillverkets excel-rapport. Formler räknas om när filen öppnas."
         self.wb.calculation.fullCalcOnLoad = True
         self.wb.save(out)
         inject_cached_values(out, self.wb, self.cache)

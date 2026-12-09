@@ -3,7 +3,7 @@ name: ai-agentutvardering
 description: Planerar och genomför utvärderingar av AI-assistenter, AI-agenter, chattbottar och RAG-lösningar i offentlig sektor – från användningsfall och krav till testdesign, representativa testfall, jämförelsebaslinjer, bedömningsmallar, säkerhetstester (promptinjektion, verktygsanvändning, informationssäkerhet, personuppgifter), biastester över grupper, kostnad och svarstid, regressionstester, mänsklig bedömning och uppföljning i drift. Används när någon vill veta om en AI-lösning är bra nog att införa, ska testa eller jämföra AI-verktyg, behöver en utvärderingsplan, testfall eller bedömningsmall, vill granska ett leverantörspåstående om träffsäkerhet eller ska följa upp en AI-tjänst i produktion. Rapporterar osäkerhet ärligt och fattar inte införandebeslut.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -140,5 +140,5 @@ Ange alltid att:
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `references/begransningar.md` – vad AI-stödet inte kan göra i en utvärdering.
 - `references/kallor.md` – metodkällor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.
 - `examples/exempel.md` – exempel: AI-assistent för bygglovsfrågor i en kommun.

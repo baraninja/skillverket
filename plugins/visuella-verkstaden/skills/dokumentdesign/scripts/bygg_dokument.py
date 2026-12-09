@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Bygg ett professionellt och tillgängligt Word-dokument (.docx) från en JSON- eller Markdown-specifikation.
 
-Del av AI-verkstadens skill dokumentdesign. Licens CC BY 4.0.
+Del av Skillverkets skill dokumentdesign. Licens CC BY 4.0.
 
 Dokumentet får riktig Word-struktur: inbyggda rubrikformat (Rubrik 1–3) med automatisk numrering,
 innehållsförteckning som fält (uppdateras när dokumentet öppnas), omslag, sidhuvud och sidfot med
@@ -532,7 +532,7 @@ class Builder:
         cp.keywords = ", ".join(kw) if isinstance(kw, list) else str(kw)
         cp.language = "sv-SE"
         cp.comments = ("FIKTIVT EXEMPEL. " if m.get("fictional") else "") + \
-            "Skapat med AI-verkstadens dokumentdesign (bygg_dokument.py). Granska innehållet före spridning."
+            "Skapat med Skillverkets dokumentdesign (bygg_dokument.py). Granska innehållet före spridning."
         cp.revision = 1
         if not cp.title:
             self.warnings.append("Dokumenttitel saknas (meta.title) – skärmläsare och sökfunktioner visar filnamnet.")

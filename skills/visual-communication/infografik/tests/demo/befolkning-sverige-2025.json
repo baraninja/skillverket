@@ -5,8 +5,8 @@
   "uttryck": "datadriven",
   "format": "a4-staende",
   "kalla": "SCB, Befolkningsstatistik: tabellerna TAB6667 (folkmängd efter ålder och kön 2025), TAB6642 (efter födelseland 2025) och BefolkningNy (folkmängd 2015–2024). Hämtat via SCB:s PxWebApi 2026-12-08.",
-  "fotnot": "Andelar och summor är beräknade av AI-verkstaden från SCB:s tal (se 'berakningar' i specifikationen). Åldersgrupperna summerar till 5 personer färre än totalen i SCB:s tabell.",
-  "avsandare": "AI-verkstaden – demo",
+  "fotnot": "Andelar och summor är beräknade av Skillverket från SCB:s tal (se 'berakningar' i specifikationen). Åldersgrupperna summerar till 5 personer färre än totalen i SCB:s tabell.",
+  "avsandare": "Skillverket – demo",
   "hamtat": "2026-12-08",
   "data_url": [
     "https://statistikdatabasen.scb.se/api/v2/tables/TAB6667/data?lang=sv",

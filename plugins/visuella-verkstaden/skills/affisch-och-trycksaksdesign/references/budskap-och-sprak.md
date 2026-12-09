@@ -26,7 +26,7 @@ Läsaren ska på ett ögonkast förstå **vad**, **när och var** och **vad jag 
 
 ## 2. Läsavstånd och typografi
 
-**Tumregel (AI-verkstadens rekommendation, inte en standard):** cirka 3 mm versalhöjd per meters läsavstånd. Versalhöjden är ungefär 0,72 av teckengraden för vanliga sans-serif-typsnitt.
+**Tumregel (Skillverkets rekommendation, inte en standard):** cirka 3 mm versalhöjd per meters läsavstånd. Versalhöjden är ungefär 0,72 av teckengraden för vanliga sans-serif-typsnitt.
 
 | Läsavstånd | Minsta versalhöjd | Ungefärlig teckengrad |
 |---|---|---|

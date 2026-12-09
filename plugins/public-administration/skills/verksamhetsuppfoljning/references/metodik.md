@@ -62,7 +62,7 @@ Analysera kvalitativt material systematiskt (se `tematisk-analys`) och redovisa 
 
 Forskning och utredningar har kritiserat detaljerad mål- och resultatstyrning i offentlig sektor (ofta under rubriken New Public Management) för bl.a. målförskjutning, dokumentationsbörda, att det mätbara tränger undan det viktiga och att professionens kunskap underutnyttjas. Tillitsdelegationen (SOU 2018:47 och SOU 2019:43) förespråkade en mer tillitsbaserad styrning och ledning där uppföljningen ska vara relevant för verksamheten och ge utrymme för professionellt omdöme. Samtidigt har bl.a. Statskontoret i remissvar påpekat att det saknas analys av om tillitsbaserad styrning ger mer resurseffektiv verksamhet. Tillitsbaserad styrning innebär inte att uppföljning avskaffas – nämnderna har ett lagstadgat ansvar att se till att verksamheten bedrivs enligt mål och riktlinjer (6 kap. 6 § kommunallagen).
 
-Praktiska slutsatser (AI-verkstadens rekommendation):
+Praktiska slutsatser (Skillverkets rekommendation):
 - Färre och mer relevanta mått; ta bort mått som inte används.
 - Fråga verksamheten vilka mått som hjälper dem att förbättra.
 - Kombinera mått med dialog och kvalitativ kunskap.

@@ -1,6 +1,6 @@
 # Enhetlighet mellan kanaler och profilen i praktiken
 
-Fördjupning för steg 3. Tumreglerna per kanaltyp är AI-verkstadens rekommendationer, inte normer – profilens regler går före.
+Fördjupning för steg 3. Tumreglerna per kanaltyp är Skillverkets rekommendationer, inte normer – profilens regler går före.
 
 ## Innehåll
 

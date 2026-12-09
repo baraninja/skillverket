@@ -1,14 +1,14 @@
 ---
 name: aiv-skill-creator
-description: Skapar en ny skill för AI-verkstaden enligt projektets skillstandard – från metodresearch och källregister till SKILL.md, referensfiler, mallar, exempel, testfall och metadata.yaml – och validerar den med projektets verktyg. Används av förvaltare och bidragsgivare när de säger "skapa en ny skill", "skriv en skill för …", "implementera roadmap-posten …", "gör en skill av den här metoden" eller "bygg ut skillen till full standard". Intern förvaltningsskill för AI-verkstadens eget repository, inte för verksamhetsfrågor.
+description: Skapar en ny skill för Skillverket enligt projektets skillstandard – från metodresearch och källregister till SKILL.md, referensfiler, mallar, exempel, testfall och metadata.yaml – och validerar den med projektets verktyg. Används av förvaltare och bidragsgivare när de säger "skapa en ny skill", "skriv en skill för …", "implementera roadmap-posten …", "gör en skill av den här metoden" eller "bygg ut skillen till full standard". Intern förvaltningsskill för Skillverkets eget repository, inte för verksamhetsfrågor.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.2.0
   language: sv
 ---
 
-# Skapa en ny skill i AI-verkstaden
+# Skapa en ny skill i Skillverket
 
 Syftet är en skill som tillför verklig metodkunskap för svensk offentlig sektor, passerar `validate` och är ärligt märkt. Arbeta i repositoryts egna konventioner, inte i en generisk skill-mall.
 
@@ -36,7 +36,7 @@ Passar inte:
 
 Skala efter uppdraget: en snabb förbättring av en befintlig skill kräver inte full research.
 
-1. **Läs kontraktet.** `docs/skillstandard.md`, `docs/forfattarguide.md`, `shared/policies/ai-verkstaden-principer.md`, referensexemplet `skills/research-analysis/forskningsoversikt/`, `registry/taxonomy.yaml` och posten i `registry/roadmap.yaml`. Kontrollera att id:t inte redan finns (`ls skills/*/`).
+1. **Läs kontraktet.** `docs/skillstandard.md`, `docs/forfattarguide.md`, `shared/policies/skillverket-principer.md`, referensexemplet `skills/research-analysis/forskningsoversikt/`, `registry/taxonomy.yaml` och posten i `registry/roadmap.yaml`. Kontrollera att id:t inte redan finns (`ls skills/*/`).
 2. **Metodresearch.** Vad är etablerad metod, vad säger forskning, vad gäller rättsligt i Sverige? Läs primärkällor. Kontrollera aktuella SFS-nummer, organisationsnamn och versioner mot `docs/research/metodkallor.md` (t.ex. MCF i stället för MSB, Statskontoret i stället för ESV, förordning 2024:183). Sök i `registry/upstream.json` och `docs/research/upstream-inventering.md` efter överlappande externa skills.
 3. **Källor.** Sök först: `grep -il "<nyckelord>" sources/*.yaml`. Återanvänd befintliga id:n. Nya källor följer `schemas/source.schema.json`, med rätt `normative_status`.
 4. **SKILL.md.** Frontmatter enligt avsnitt 2 i skillstandarden (endast specifikationens fält). Skriv description på svenska med användarnas egna ord. Brödtext helst under 250 rader med disposition: syfte, passar/passar inte, grundregler, arbetsgång, metodval, leverans, kvalitetskontroll, mänsklig granskning, referensfiler.

@@ -128,6 +128,8 @@ Kontrollerat via GitHub API 2026-12-08:
 
 ## 6. Namnet "AI-verkstaden" och varumärkespolicy
 
+> **Uppdatering 2026-12-09:** projektet har bytt namn till Skillverket. Avsnittet nedan beskriver läget före namnbytet och lämnas oförändrat som underlag.
+
 - **Namnkrock med ett statligt regeringsuppdrag** [V]:
   - Regeringen gav 2026-01-08 (publicerat 2026-01-26, Fi2026/00018) Försäkringskassan och Skatteverket i uppdrag att "etablera en AI-verkstad för den offentliga förvaltningen". En AI-verkstad i begränsad skala skulle tas i bruk senast 1 juli 2026, och uppdraget ska redovisas senast 13 januari 2027 [K30].
   - Skatteverket skriver: "AI-verkstaden etableras stegvis och ska vara fullt utbyggd till år 2030" (nyhet 2026-07-01) [K31].

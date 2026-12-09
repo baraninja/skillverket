@@ -10,7 +10,7 @@ Gäller Word-dokument, rapporter, nämndunderlag och PDF. Prioritet: K = kritisk
 
 ## Layout och typografi
 - [ ] Konsekventa format (formatmallar) i stället för direktformatering. (F)
-- [ ] Brödtext 11–12 pt i tryck, radlängd 60–80 tecken, radavstånd minst 1,15. (F) AI-verkstadens rekommendation.
+- [ ] Brödtext 11–12 pt i tryck, radlängd 60–80 tecken, radavstånd minst 1,15. (F) Skillverkets rekommendation.
 - [ ] Högst två typsnitt; inga stycken i versaler; understrykning bara för länkar. (F)
 - [ ] Marginaler, sidhuvud/sidfot, sidnummer och datum/diarienummer enligt mall. (F)
 - [ ] Inga tomma stycken som avstånd; sidbrytningar med sidbrytning, inte radbrytningar. (F)

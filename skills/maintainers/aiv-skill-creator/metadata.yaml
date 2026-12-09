@@ -4,8 +4,8 @@ name:
   sv: Skapa skill (förvaltning)
   en: Skill creator (maintainers)
 summary:
-  sv: Skapar nya skills för AI-verkstaden enligt skillstandarden – research, källor, SKILL.md, referenser, testfall, metadata och validering.
-  en: Creates new AI-verkstaden skills according to the skill standard – research, sources, SKILL.md, references, tests, metadata and validation.
+  sv: Skapar nya skills för Skillverket enligt skillstandarden – research, källor, SKILL.md, referenser, testfall, metadata och validering.
+  en: Creates new Skillverket skills according to the skill standard – research, sources, SKILL.md, references, tests, metadata and validation.
 category: maintainers
 tags: [skillutveckling, skillstandard, Agent Skills, SKILL.md, metadata, testfall, validering]
 audiences: [ai-utvecklare, verksamhetsutvecklare]

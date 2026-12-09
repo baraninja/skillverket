@@ -1,8 +1,8 @@
-# AI-verkstaden: Analytikerns verktygslåda
+# Skillverket: Analytikerns verktygslåda
 
 Datakvalitet, statistik, visualisering, effektutvärdering, kommunjämförelser och prognoser.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -29,7 +29,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add analytikerns-verktygslada@ai-verkstaden
+codex plugin add analytikerns-verktygslada@skillverket
 ```
 
 Gemini CLI:

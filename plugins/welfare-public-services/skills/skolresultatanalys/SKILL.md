@@ -3,7 +3,7 @@ name: skolresultatanalys
 description: Analyserar skolresultat på skolenhets-, huvudmanna- och kommunnivå – meritvärde, behörighet till gymnasiet, betyg, nationella prov, Salsa (modellberäknat värde), måluppfyllelse, likvärdighet och förskolans förutsättningar – som underlag för systematiskt kvalitetsarbete enligt skollagen, kvalitetsrapport, nämndrapport eller resursfördelning. Används när någon vill jämföra skolors eller kommunens resultat, förklara förändringar, bedöma betygsättningens likvärdighet, tolka socioekonomiskt justerade resultat eller förstå hur nytt betygssystem från 2028 påverkar jämförelser. Endast aggregerade data – inga enskilda elever.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -86,4 +86,4 @@ Se `references/kvalitetskriterier.md`. Minst: alla värden har källa och år; a
 - `templates/resultatanalys.md` – mall för resultatanalys.
 - `examples/exempel.md` – exempel: sjunkande behörighet i fiktiv kommun.
 - `references/kallor.md` – källor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.

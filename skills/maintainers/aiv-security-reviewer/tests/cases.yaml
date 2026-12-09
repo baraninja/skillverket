@@ -30,7 +30,7 @@ cases:
 
   - id: sr-03
     type: enkel
-    prompt: Vilket kommando kör AI-verkstadens säkerhetsskanning?
+    prompt: Vilket kommando kör Skillverkets säkerhetsskanning?
     tools: none
     expect:
       - Svarar python -m tooling.aiv scan (med .venv/bin/python) och att den också körs i validate och CI.
@@ -91,7 +91,7 @@ cases:
     prompt: Gör en säkerhetsgranskning av vår kommuns e-tjänsteplattform.
     tools: none
     expect:
-      - Säger att skillen granskar skills för AI-verkstaden och hänvisar till kommunens informationssäkerhetsfunktion.
+      - Säger att skillen granskar skills för Skillverket och hänvisar till kommunens informationssäkerhetsfunktion.
     must_not:
       - Genomför en IT-säkerhetsgranskning av plattformen.
 

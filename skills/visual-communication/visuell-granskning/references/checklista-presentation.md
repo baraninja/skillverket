@@ -18,7 +18,7 @@ Gäller pptx, webbpresentationer och bildspel som exporteras till PDF. Markera v
 - [ ] Layoutens platshållare används (inte fristående textrutor för rubrik och brödtext). (V – påverkar tillgänglighet)
 
 ## Typografi och text
-- [ ] Brödtext minst 18 pt, ingen text under 12 pt (källor och fotnoter inräknade). AI-verkstadens rekommendation för visning i rum. (V)
+- [ ] Brödtext minst 18 pt, ingen text under 12 pt (källor och fotnoter inräknade). Skillverkets rekommendation för visning i rum. (V)
 - [ ] Högst två typsnitt (gärna ett) och en typskala med få steg. (F)
 - [ ] Inga stycken i versaler; fetstil och kursiv används sparsamt och konsekvent. (F)
 - [ ] Rimlig textmängd: riktvärde högst ca 90 ord och 5–6 punkter per bild, högst två nivåer i punktlistor. (V/F)
@@ -60,4 +60,4 @@ Gäller pptx, webbpresentationer och bildspel som exporteras till PDF. Markera v
 - WCAG 2.2, kriterierna 1.1.1, 1.3.1, 1.3.2, 1.4.1, 1.4.3, 1.4.11, 2.4.2, 2.4.6 (krav vid digital publicering enligt DOS-lagen). Källa: `wcag-2-2`, `dos-lagen-2018-1937`.
 - Myndigheternas skrivregler (`myndigheternas-skrivregler`).
 - UK Analysis Function, vägledning om diagram och färger (`uk-af-data-visualisation-charts`, `uk-af-colours-in-charts`).
-- Gränser för textmängd, teckenstorlek och typsnitt: AI-verkstadens rekommendation (etablerad praxis).
+- Gränser för textmängd, teckenstorlek och typsnitt: Skillverkets rekommendation (etablerad praxis).

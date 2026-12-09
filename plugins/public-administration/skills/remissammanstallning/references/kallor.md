@@ -1,6 +1,6 @@
 # Källor för Remissammanställning och remissanalys
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Rättsliga krav
@@ -46,4 +46,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Båda projekten anges av utvecklaren som inkubationsprojekt som inte rekommenderas för kritiska användningsfall
   - Begränsning: Tekniskt referensverktyg för engelskspråkiga konsultationer; inte utvärderat för svenska remissvar. Kräver extern språkmodell – bedöm informationssäkerhet före användning.
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

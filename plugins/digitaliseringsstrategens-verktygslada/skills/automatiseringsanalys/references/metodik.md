@@ -7,7 +7,7 @@
 3. Nyttokalkyl
 4. Övervakning och undantagshantering
 
-Metoden är AI-verkstadens rekommendation och bygger på etablerad praxis för processutveckling och automatisering, Diggs vägledning i nyttorealisering och svensk förvaltningsrätt. Kriterierna är inte standardiserade; anpassa dem efter verksamheten.
+Metoden är Skillverkets rekommendation och bygger på etablerad praxis för processutveckling och automatisering, Diggs vägledning i nyttorealisering och svensk förvaltningsrätt. Kriterierna är inte standardiserade; anpassa dem efter verksamheten.
 
 ## 1. Bedömning av kandidater
 
@@ -33,7 +33,7 @@ Placera kandidaterna i en enkel tabell: *automatisera* (hög lämplighet, låg r
 | AI – klassificering och extraktion | Hanterar ostrukturerad text och variation | Sannolikhetsbaserat, kräver träningsdata eller test, kan vara ojämlikt mellan grupper | Hög (övervakning, omtest) |
 | AI – generativ (språkmodeller) | Utkast, sammanfattningar, svarsförslag | Kan hitta på, inte deterministiskt, ändras vid modellbyte | Hög |
 
-**Tumregler (AI-verkstadens rekommendation):**
+**Tumregler (Skillverkets rekommendation):**
 - Använd deterministiska lösningar (regelmotor, integration) för själva beslutet när det är möjligt – de går att förklara och testa fullständigt.
 - Använd AI för att *förbereda* (läsa, sortera, extrahera), med kontroll av osäkra fall, snarare än för att ensam *avgöra* ärenden om enskilda.
 - Se RPA som en tillfällig brygga; planera för integration.

@@ -1,8 +1,8 @@
-# AI-verkstaden: Visuell kommunikation och design
+# Skillverket: Visuell kommunikation och design
 
 Presentationer, infografik, kartor, avancerade diagram, dashboards, dokumentdesign, grafisk profil och visuell kvalitetsgranskning – med redigerbara filer och plattformsanpassad produktion.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -21,7 +21,7 @@ Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `sk
 - `presentationsforbattring` – Förbättrar befintliga PowerPoint-presentationer i offentlig sektor. Analyserar en .pptx bild för bild – textmängd, minsta teckenstorlek, typsnitt och färger, fo…
 - `tillganglighetskartor` – Gör tillgänglighets- och restidskartor för kommuner och regioner – avstånd eller restid till närmaste vårdcentral, skola, förskola, bibliotek, hållplats eller a…
 - `visuell-granskning` – Visuell kvalitetsgranskning av presentationer, diagram, kartor, dokument, dashboards och infografik innan de lämnas ut. Kontrollerar layout och grid, typografi,…
-- `visuell-kommunikationsstrategi` – Planerar den visuella delen av kommunikation i kommuner, regioner och myndigheter – kedjan budskap, målgrupp, kanal och visuellt uttryck, val bland AI-verkstade…
+- `visuell-kommunikationsstrategi` – Planerar den visuella delen av kommunikation i kommuner, regioner och myndigheter – kedjan budskap, målgrupp, kanal och visuellt uttryck, val bland Skillverkets…
 - `visuella-diagram` – Ritar processkartor med simbanor (BPMN-lite), flödesscheman, organisationsscheman, beslutsträd, makt/intresse-matriser, ekosystemkartor, kundresor, tjänstekarto…
 - `visuellt-workshopmaterial` – Producerar visuellt material för workshoppar och möten i offentlig sektor – arbetsblad och canvas i A3 eller A4 (intressentkarta, påverkan–intresse, kundresa me…
 - `webbpresentation` – Bygger presentationer och datadrivna berättelser som en enda fristående HTML-fil – helskärmsbildspel med tangentbords- och pekstyrning, förloppsindikator, stegv…
@@ -38,7 +38,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add visual-communication@ai-verkstaden
+codex plugin add visual-communication@skillverket
 ```
 
 Gemini CLI:

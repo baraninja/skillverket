@@ -3,7 +3,7 @@ name: intervjumetodik
 description: Planerar och genomför kvalitativa intervjuer och fokusgrupper i offentlig sektor – syfte, urval av intervjupersoner, informationsbrev och samtycke, dataskydd (GDPR), inspelning, transkribering och förvaring, intervjuguide, frågetyper och följdfrågor, maktrelationer i intervjun, intervjuer med barn och personer i utsatt läge samt när etikprövning krävs. Används när någon ska "intervjua medarbetare", "göra intervjuer i utredningen", "skriva en intervjuguide", "ha fokusgrupper med brukare", "prata med barn och unga", "intervjua chefer" eller undrar "hur många ska vi intervjua?", "får vi spela in?" eller "behöver vi etikprövning?". Analysen av intervjuerna görs med tematisk analys.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -94,5 +94,5 @@ Ange alltid att: (1) dataskyddsombudet eller motsvarande ska granska information
 - `references/kvalitetskriterier.md` – checklista före intervjuerna och kända felrisker.
 - `templates/intervjuguide.md` – mall för intervjuguide.
 - `templates/informationsbrev.md` – mall för informationsbrev.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer.
 - `examples/exempel.md` – exempel: intervjuer med skolkuratorer om samverkan med socialtjänsten.

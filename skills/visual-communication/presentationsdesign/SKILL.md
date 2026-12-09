@@ -3,7 +3,7 @@ name: presentationsdesign
 description: Planerar och bygger presentationer för offentlig sektor – från storyline och budskapsrubriker till färdig, redigerbar PowerPoint (16:9) med riktiga former, inbyggda diagram, tabeller, ikoner, talarmanus, källrader, bildnummer, länkad dagordning, övergångar och animationer. Omvandlar rapporter och dokument till presentationer (SCQA, pyramidprincipen), väljer designuttryck från stram nämndpresentation till spektakulär keynote, följer grafisk profil och WCAG 2.2. Används när någon vill "göra en presentation", "bygga bildspel", "PowerPoint till nämnden", "keynote", "göra om rapporten till bilder", "talarmanus", "dagordning med länkar" eller "snygga bilder till konferensen". Hittar aldrig på siffror eller citat.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -118,4 +118,4 @@ Minst: rubrikkedjan berättar historien, varje siffra finns i underlaget och har
 - `references/copilot-powerpoint.md` – att styra Copilot i PowerPoint: mall och Brand Kit, promptmönster per bildtyp, diagram, SmartArt och vad användaren gör själv. Läs när användaren arbetar i PowerPoint-appen.
 :::
 - `scripts/bygg_presentation.py` och `scripts/disposition.py` – skripten (python-pptx och `scripts/aiv_design.py`).
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

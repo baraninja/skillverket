@@ -1,9 +1,9 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
-  "name": "ai-verkstaden",
-  "description": "AI-verkstaden – kvalitetssäkrade metodskills för svensk offentlig sektor.",
+  "name": "skillverket",
+  "description": "Skillverket – kvalitetssäkrade metodskills för svensk offentlig sektor.",
   "owner": {
-    "name": "AI-verkstaden (förvaltningsgrupp under bildande)"
+    "name": "Skillverket (förvaltningsgrupp under bildande)"
   },
   "metadata": {
     "version": "0.1.0",
@@ -169,7 +169,7 @@
     {
       "name": "aiv-forvaltning",
       "source": "./plugins/aiv-forvaltning",
-      "description": "Interna skills för att utveckla, granska, testa och publicera AI-verkstaden. Visas inte i den publika katalogen som verksamhetsskills.",
+      "description": "Interna skills för att utveckla, granska, testa och publicera Skillverket. Visas inte i den publika katalogen som verksamhetsskills.",
       "category": "internal",
       "tags": [
         "offentlig-sektor",

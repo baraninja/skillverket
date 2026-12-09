@@ -1,4 +1,4 @@
-"""AI-verkstadens ritmotor: en enkel scengraf som renderas till SVG, PPTX och draw.io.
+"""Skillverkets ritmotor: en enkel scengraf som renderas till SVG, PPTX och draw.io.
 
 Skripten (till exempel infografik och visuella diagram) räknar ut layouten en gång och
 ritar sedan samma scen i flera format:
@@ -11,7 +11,7 @@ ritar sedan samma scen i flera format:
 Enhet: punkter (pt). 1 pt = 12 700 EMU i PowerPoint. Endast standardbiblioteket krävs
 för SVG och draw.io; python-pptx krävs bara för PPTX.
 
-Källa: shared/scripts/aiv_ritning.py i AI-verkstaden. Licens CC BY 4.0.
+Källa: shared/scripts/aiv_ritning.py i Skillverket. Licens CC BY 4.0.
 """
 from __future__ import annotations
 
@@ -535,7 +535,7 @@ class Scene:
                        + (f'<Array as="points">{mids}</Array>' if mids else "") + "</mxGeometry>")
                 cells.append(f'<mxCell id="{cid}" value="{_esc(it["label"])}" style="{st}" edge="1" parent="1"{attrs}>{geo}</mxCell>')
         return ('<?xml version="1.0" encoding="UTF-8"?>\n'
-                f'<mxfile host="AI-verkstaden" type="device"><diagram id="d1" name="{_esc(page_name)}">'
+                f'<mxfile host="Skillverket" type="device"><diagram id="d1" name="{_esc(page_name)}">'
                 f'<mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" '
                 f'fold="1" page="1" pageScale="1" pageWidth="{int(self.width)}" pageHeight="{int(self.height)}" '
                 f'background="{self.bg}" math="0" shadow="0"><root>' + "".join(cells)

@@ -1,8 +1,8 @@
-# AI-verkstaden: Chefens verktygslåda
+# Skillverket: Chefens verktygslåda
 
 Beslutsunderlag, risker, uppföljning, prioritering, förändringsledning och ledningssammanfattningar.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -26,7 +26,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add chefens-verktygslada@ai-verkstaden
+codex plugin add chefens-verktygslada@skillverket
 ```
 
 Gemini CLI:

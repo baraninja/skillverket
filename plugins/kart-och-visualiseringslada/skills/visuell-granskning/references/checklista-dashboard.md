@@ -5,7 +5,7 @@ Gäller Power BI, Excel-dashboards och HTML-dashboards. Prioritet: K = kritiskt,
 ## Syfte och hierarki
 - [ ] Det framgår vem dashboarden är för och vilka frågor/beslut den stöder. (V) Källa: `uk-af-building-dashboards`.
 - [ ] De viktigaste nyckeltalen ligger överst till vänster; detaljer längre ned eller på undersidor. (F)
-- [ ] Högst ca 5–9 visuella element per vy; varje element besvarar en fråga. (F) AI-verkstadens rekommendation.
+- [ ] Högst ca 5–9 visuella element per vy; varje element besvarar en fråga. (F) Skillverkets rekommendation.
 - [ ] Nyckeltalskort visar jämförelse (mål, föregående period, riket) och riktning med text eller symbol – inte bara färg. (V)
 
 ## Data och korrekthet

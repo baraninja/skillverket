@@ -3,7 +3,7 @@ name: konsekvensanalys
 description: Gör konsekvensanalyser av förslag, beslut och förändringar i kommun, region och statlig myndighet – berörda grupper och verksamheter, ekonomiska, organisatoriska och administrativa konsekvenser, kompetensförsörjning, rättsliga konsekvenser, fördelningseffekter (jämställdhet, barn och barnets bästa, funktionsnedsättning, socioekonomi, geografi), kort och lång sikt, alternativ och nollalternativ, känslighetsanalys, oavsiktliga effekter, genomförbarhet samt kommunal självstyrelse och finansieringsprincipen. Används när någon frågar vad ett förslag får för konsekvenser, ska skriva konsekvensavsnittet i ett beslutsunderlag eller remissvar, eller behöver veta om en formell konsekvensutredning krävs. Skiljer allmän konsekvensanalys från formella utredningar med särskilda rättsliga krav (förordningen (2024:183) om konsekvensutredningar, kommittéförordningen, miljöbedömning enligt miljöbalken, konsekvensbedömning enligt GDPR) och hänvisar dit.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -114,6 +114,6 @@ Ange alltid att: (1) **ekonom** kontrollerar kostnads- och intäktsberäkningar,
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `references/begransningar.md` – vad AI-stödet inte kan eller ska göra.
 - `references/kallor.md` – metodkällor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.
 - `templates/konsekvensanalys.md` – mall för allmän konsekvensanalys och konsekvenstabell.
 - `examples/exempel.md` – exempel: ändrade öppettider i Norrby kommuns kontaktcenter och biblioteksfilialer (syntetiskt).

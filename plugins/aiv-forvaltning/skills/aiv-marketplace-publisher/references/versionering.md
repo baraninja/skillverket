@@ -1,6 +1,6 @@
 # Versionering
 
-AI-verkstaden använder Semantic Versioning 2.0.0 (`semver-2-0-0`) på två nivåer.
+Skillverket använder Semantic Versioning 2.0.0 (`semver-2-0-0`) på två nivåer.
 
 ## Skills (`metadata.yaml` och SKILL.md-frontmatter, `docs/skillstandard.md` avsnitt 9)
 | Höjning | När | Exempel |
@@ -18,4 +18,4 @@ Följer releasen; plugins får samma version och användare uppdateras när den 
 Förhandsversioner (`0.2.0-rc.1`) kan användas för pilotgrupper.
 
 ## Taggar
-`vX.Y.Z` = marketplace-versionen. Taggen startar `.github/workflows/release.yml` när den pushas – därför är push av tagg ett publiceringssteg som kräver godkännande. `claude plugin tag` skapar taggar av formen `{namn}--v{version}` per plugin och används inte i AI-verkstadens flöde utan beslut.
+`vX.Y.Z` = marketplace-versionen. Taggen startar `.github/workflows/release.yml` när den pushas – därför är push av tagg ett publiceringssteg som kräver godkännande. `claude plugin tag` skapar taggar av formen `{namn}--v{version}` per plugin och används inte i Skillverkets flöde utan beslut.

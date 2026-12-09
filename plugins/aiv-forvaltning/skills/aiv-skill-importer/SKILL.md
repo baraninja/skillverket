@@ -1,9 +1,9 @@
 ---
 name: aiv-skill-importer
-description: Tar in en extern skill i AI-verkstaden på ett spårbart sätt – inventerar filerna, låser commit-SHA, kör licensgrind och säkerhetsgranskning, bedömer metoden, anpassar innehållet till svensk offentlig sektor och skillstandarden, och registrerar upstream-metadata och attribution så att THIRD_PARTY_NOTICES och LICENSE.txt genereras rätt. Används när förvaltare säger "importera skillen …", "ta in den här externa skillen", "anpassa upstream-skillen till AI-verkstaden", "kan vi återanvända …" eller "bygg vidare på skill X från GitHub". Intern förvaltningsskill; stoppar vid otillåten licens.
+description: Tar in en extern skill i Skillverket på ett spårbart sätt – inventerar filerna, låser commit-SHA, kör licensgrind och säkerhetsgranskning, bedömer metoden, anpassar innehållet till svensk offentlig sektor och skillstandarden, och registrerar upstream-metadata och attribution så att THIRD_PARTY_NOTICES och LICENSE.txt genereras rätt. Används när förvaltare säger "importera skillen …", "ta in den här externa skillen", "anpassa upstream-skillen till Skillverket", "kan vi återanvända …" eller "bygg vidare på skill X från GitHub". Intern förvaltningsskill; stoppar vid otillåten licens.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -40,7 +40,7 @@ Passar inte:
 6. **Anpassa.** Skriv om till skillstandarden (`docs/skillstandard.md`): svensk description, disposition, avgränsningar, testfall. Byt affärs- och USA-antaganden mot svensk förvaltning med `aiv-public-sector-adapter` (lagstöd, OSL, GDPR, kommunal självstyrelse, svenska datakällor, klarspråk). Ta bort leverantörsspecifika verktygsanrop eller beskriv dem som valfria.
 7. **Attribution vid `adapted`.**
    - `upstream`-post i `metadata.yaml` med `relation: adapted`, commit och licens.
-   - Märk bearbetade filer i klartext överst, t.ex. "Bearbetad från OWNER/REPO (sökväg, commit 1a2b3c4d5e6f), licens Apache-2.0. Ändrad av AI-verkstaden."
+   - Märk bearbetade filer i klartext överst, t.ex. "Bearbetad från OWNER/REPO (sökväg, commit 1a2b3c4d5e6f), licens Apache-2.0. Ändrad av Skillverket."
    - Apache-2.0 med NOTICE-fil: lägg NOTICE-innehållet oförändrat i `NOTICE.txt` i skillmappen och flagga till förvaltaren, eftersom byggsystemet inte hanterar NOTICE automatiskt.
    - `.venv/bin/python -m tooling.aiv build` genererar `THIRD_PARTY_NOTICES.md` och lägger attribution i paketets `LICENSE.txt`. Redigera dem inte för hand.
 8. **Validera.** `.venv/bin/python -m tooling.aiv validate` och `.venv/bin/python -m tooling.aiv scan`. Valideringen stoppar `adapted` utan licens.

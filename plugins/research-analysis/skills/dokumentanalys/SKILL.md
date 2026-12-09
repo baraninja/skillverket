@@ -3,7 +3,7 @@ name: dokumentanalys
 description: Analyserar dokument som data – styrdokument, policyer, planer, protokoll, utredningar, rapporter, remissvar och verksamhetsberättelser – med kvalitativ innehållsanalys, idé- och ideologianalys och argumentationsanalys. Bygger kodningsram, jämför dokument mellan organisationer eller över tid och redovisar varje slutsats med exakt citat och platsangivelse (dokument, sida, avsnitt). Används när någon vill "gå igenom styrdokumenten", "jämföra kommunernas planer", "se hur målen har förändrats", "vad står det egentligen i protokollen", "analysera argumenten i utredningen" eller "hur beskrivs problemet i dokumenten". Bedömer dokumentens äkthet, sammanhang och syfte och skiljer vad dokumenten säger från vad som faktiskt görs.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -98,5 +98,5 @@ Ange alltid att: (1) en ansvarig utredare ska stämma av citat och platsangivels
 - `references/kvalitetskriterier.md` – checklista och kända felrisker för AI-stöd.
 - `references/svensk-kontext.md` – svenska dokumenttyper, var de finns och vad de kan belägga.
 - `templates/kodningsram.md` – dokumentförteckning, kodningsram och jämförelsematris.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer.
 - `examples/exempel.md` – exempel: digitaliseringsstrategier i tre fiktiva kommuner.

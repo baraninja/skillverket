@@ -92,4 +92,4 @@ AI-text har typiska fel: påhittade referenser och DOI, felaktiga lagrum, inaktu
 
 ## Metodkällor
 
-IFCN:s principer (transparens om källor och metod, opartiskhet, rättelser) är förebild för dokumentationen. Lateral läsning (Wineburg & McGrew) och SIFT (Caulfield) beskriver hur man snabbt lämnar texten för att kontrollera mot andra källor. Utlåtandeskalan är AI-verkstadens rekommendation, inspirerad av etablerad praxis hos faktagranskande redaktioner.
+IFCN:s principer (transparens om källor och metod, opartiskhet, rättelser) är förebild för dokumentationen. Lateral läsning (Wineburg & McGrew) och SIFT (Caulfield) beskriver hur man snabbt lämnar texten för att kontrollera mot andra källor. Utlåtandeskalan är Skillverkets rekommendation, inspirerad av etablerad praxis hos faktagranskande redaktioner.

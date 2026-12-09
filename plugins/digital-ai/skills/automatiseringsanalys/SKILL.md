@@ -3,7 +3,7 @@ name: automatiseringsanalys
 description: Analyserar vilka processer och arbetsmoment i offentlig verksamhet som lämpar sig för automatisering och med vilken lösning – processdesign, integration, RPA, regelmotor eller AI – utifrån volym, regelstyrning, variation och undantag. Prövar ramarna för automatiserat beslutsfattande (28 § förvaltningslagen, 6 kap. 37–38 §§ kommunallagen, artikel 22 i dataskyddsförordningen), krav på dokumentation, motivering och transparens, nyttokalkyl, påverkan på medarbetare (MBL, arbetsmiljö) samt övervakning och undantagshantering. Används när någon vill automatisera handläggning eller administration, undrar om RPA eller AI passar, ska ta fram en automatiseringskandidatlista, vill införa automatiserade beslut eller behöver underlag för en delegationsordning med automatiserad beslutsfunktion.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -108,5 +108,5 @@ Ange alltid att: (1) **jurist** prövar om och hur beslut får fattas automatise
 - `references/metodik.md` – kriterier, lösningstyper, kombinationer, nyttokalkyl, övervakning. Läs vid steg 2–3, 6 och 8.
 - `references/svensk-kontext.md` – automatiserat beslutsfattande i förvaltningslagen, kommunallagen, GDPR och AI-förordningen, dokumentation och arbetsrätt. Läs vid steg 4–5 och 7.
 - `references/kvalitetskriterier.md` – checklista och kända felrisker.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.
 - `examples/exempel.md` – exempel: automatisering av beslut om parkeringstillstånd och fakturahantering i en kommun.

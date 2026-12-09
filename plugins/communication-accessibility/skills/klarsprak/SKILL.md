@@ -3,7 +3,7 @@ name: klarsprak
 description: Granskar och skriver om texter från offentlig sektor till klarspråk enligt språklagen och Myndigheternas skrivregler – brev, beslut, webbtexter, tjänsteskrivelser, rapporter och informationsblad. Ställer diagnos, föreslår ändringar och skriver om med en spårbar ändringslista. Används när någon vill göra en text enklare, tydligare eller mer begriplig, "skriva om på klarspråk", ta bort myndighetsjargong och krångliga ord, kontrollera siffror och datum enligt skrivreglerna eller få feedback på en text före utskick. Ändrar aldrig det rättsliga innehållet i beslut utan markerar var en jurist behöver granska. Inte för lättläst svenska.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -129,6 +129,6 @@ Ange alltid att:
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `references/begransningar.md` – vad AI-stödet inte kan göra i klarspråksarbete.
 - `references/kallor.md` – metodkällor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.
 - `templates/revisionsrapport.md` – mall för diagnos och ändringslista.
 - `examples/exempel.md` – exempel: brev om ändrad avgift för hemtjänst.

@@ -3,7 +3,7 @@ name: webbpresentation
 description: Bygger presentationer och datadrivna berättelser som en enda fristående HTML-fil – helskärmsbildspel med tangentbords- och pekstyrning, förloppsindikator, stegvis visning, avsnittsöversikt, talarvy med anteckningar och timer, räknande nyckeltal, SVG-diagram från data och utskrift till PDF, eller scrollytelling där en klistrad grafik byter tillstånd medan läsaren rullar. Inga CDN, externa typsnitt eller nätverksanrop; följer prefers-reduced-motion och WCAG 2.2. Används när någon vill ha "en presentation i webbläsaren", "HTML-presentation", "keynote som webbsida", "scrollytelling", "datastory", "interaktiv rapportsammanfattning" eller "något snyggare än PowerPoint till konferensen". Hittar aldrig på siffror.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.2.0
   language: sv
 ---
@@ -125,4 +125,4 @@ Toppnivå: `titel`, `lage` (`bildspel` eller `scrollytelling`), `uttryck`, `moti
 - `references/specifikation.md` – JSON-specifikationen för båda lägena med alla layouter och fält. Läs vid steg 4.
 - `references/kvalitetskriterier.md` – checklista för innehåll, tillgänglighet, rörelse, teknik och publicering. Läs vid steg 6.
 - `scripts/bygg_webbpresentation.py` – skriptet (Pythons standardbibliotek och `scripts/aiv_design.py`).
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

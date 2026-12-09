@@ -1,4 +1,4 @@
-"""AI-verkstadens QR-kodare: QR-koder (modell 2) i byte-läge, version 1–10, utan externa paket.
+"""Skillverkets QR-kodare: QR-koder (modell 2) i byte-läge, version 1–10, utan externa paket.
 
 Skriven från grunden efter den publika beskrivningen av QR-formatet (ISO/IEC 18004): Reed–Solomon
 över GF(256) med polynomet 0x11D, blockindelning och interfoliering per version och felkorrigerings-
@@ -15,7 +15,7 @@ Exempel:
 Begränsning: högst version 10 (cirka 213 byte på nivå M). Längre innehåll ger ValueError –
 korta adressen i stället. Testa alltid den tryckta koden med två olika mobiler.
 
-Licens CC BY 4.0 (AI-verkstaden).
+Licens CC BY 4.0 (Skillverket).
 """
 from __future__ import annotations
 
@@ -297,7 +297,7 @@ def info(text: str, ecl: str = "M") -> dict:
 
 
 def min_size_mm(modules: int, quiet: int = 4, module_mm: float = 0.5) -> float:
-    """Minsta tryckta storlek inklusive tyst zon. 0,5 mm per modul är AI-verkstadens försiktiga utgångsvärde
+    """Minsta tryckta storlek inklusive tyst zon. 0,5 mm per modul är Skillverkets försiktiga utgångsvärde
     för skanning på armlängds avstånd; öka för längre läsavstånd (tumregel: avstånd / 10)."""
     return round((modules + 2 * quiet) * module_mm, 1)
 

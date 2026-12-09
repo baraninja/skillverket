@@ -3,7 +3,7 @@ name: faktapromemoria
 description: Skriver korta, neutrala faktapromemorior (fakta-PM, faktaunderlag, kunskapsunderlag) till ledning, förtroendevalda och politiker – frågan, ett kort svar först, fakta med källor, osäkerheter och vad som inte är känt, utan ställningstagande. Används när någon behöver "ett fakta-PM till kommunstyrelsens ordförande", "en kort sammanfattning av läget till ledningen", "ta fram fakta inför debatten", "ett underlag till presidiet", "vad vet vi om …" eller ska beskriva ett EU-förslag i Regeringskansliets faktapromemorieformat. Skiljer fakta-PM från ståndpunkts-PM, beslutsunderlag och debattinlägg och håller samma saklighet oavsett vem som frågar.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -87,5 +87,5 @@ Ange alltid att: (1) sakansvarig tjänsteperson ska kontrollera varje faktauppgi
 - `references/kvalitetskriterier.md` – checklista för fakta, källor, osäkerhet, neutralitet och klarspråk.
 - `templates/fakta-pm.md` – mall för kommunalt eller myndighetsinternt fakta-PM.
 - `templates/eu-faktapromemoria.md` – disposition som följer Regeringskansliets faktapromemorior om EU-förslag.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer.
 - `examples/exempel.md` – exempel: fakta-PM om väntetider till särskilt boende i Norrby kommun.

@@ -3,7 +3,7 @@ name: powerbi-rapportdesign
 description: Utformar Power BI-rapporter för kommuner, regioner och myndigheter – sidlayout och informationshierarki, val av visuella element, färgtema, tillgänglighet (alt-text, tabbordning, kontrast, högkontrast, markörer), mått i DAX för andel, förändring, jämförelse med riket och mål, rullande 12 månader och status, datamodell som stjärnschema, radnivåsäkerhet, publicering och prestanda. Skript gör ett Power BI-rapporttema (.json) av ett designuttryck eller en grafisk profil och kontrollerar det mot Microsofts temaschema, ett läsbart måttbibliotek i DAX med dokumentation, en granskningsbar skiss av rapportsidorna och ett experimentellt PBIR-skelett. Används när någon säger "Power BI-rapport", "rapporttema", "DAX-mått", "rullande 12", "jämföra med riket i Power BI", "tillgänglig Power BI", "radnivåsäkerhet" eller "skissa rapporten innan vi bygger". Hittar aldrig på värden, mål eller gränser och bygger inga datakopplingar.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -121,4 +121,4 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: 0 fel i temakontrollen och
 - `references/kvalitetskriterier.md` – checklista före leverans. Läs i steg 7.
 - `templates/rapportspecifikation.json` och `templates/mattspecifikation.json` – mallar.
 - `scripts/pbi_tema.py`, `scripts/dax_bibliotek.py`, `scripts/rapportskiss.py`, `scripts/pbir_skelett.py` – skripten. `scripts/aiv_design.py` – gemensamma designuttryck, kontrast och färgseende.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

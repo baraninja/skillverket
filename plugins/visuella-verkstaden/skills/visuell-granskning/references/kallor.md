@@ -1,6 +1,6 @@
 # Källor för Visuell kvalitetsgranskning
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Rättsliga krav
@@ -72,7 +72,7 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
 
 - **A Physiologically-based Model for Simulation of Color Vision Deficiency**. Machado GM, Oliveira MM, Fernandes LAF; IEEE Transactions on Visualization and Computer Graphics 2009;15(6):1291–1298 (2009-11) – https://doi.org/10.1109/TVCG.2009.113
   - Stöder: Nedsatt färgseende (protanopi, deuteranopi, tritanopi) kan simuleras med en linjär transformation i linjärt RGB; matriserna för svårighetsgrad 1,0 används i aiv_design.cvd_delta_e
-  - Begränsning: Bibliografiska uppgifter kontrollerade mot Crossref och matrisvärdena (svårighetsgrad 1,0) mot författarnas webbsida 2026-12-08. Artikeltexten har inte lästs i sin helhet. Gränsvärdet ΔE 12 för förväxlingsrisk är AI-verkstadens tumregel, inte artikelns.
+  - Begränsning: Bibliografiska uppgifter kontrollerade mot Crossref och matrisvärdena (svårighetsgrad 1,0) mot författarnas webbsida 2026-12-08. Artikeltexten har inte lästs i sin helhet. Gränsvärdet ΔE 12 för förväxlingsrisk är Skillverkets tumregel, inte artikelns.
 - **ColorBrewer.org: An Online Tool for Selecting Colour Schemes for Maps**. Harrower M, Brewer CA; The Cartographic Journal 2003;40(1):27–37 (2003) – https://doi.org/10.1179/000870403235002042
   - Stöder: Färgskalor för tematiska kartor väljs efter datatyp – sekventiella för värden med en riktning, divergerande för avvikelser från ett meningsfullt mittvärde och kvalitativa för kategorier
   - Stöder: Antalet urskiljbara klasser i en koroplet är begränsat, och skalor bör väljas med hänsyn till nedsatt färgseende och återgivning i tryck och på skärm
@@ -95,4 +95,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Färg bör kompletteras med form, mönster eller direktetiketter
   - Begränsning: Paletten visas som bild på sidan; hexvärdena i aiv_design.py (OKABE_ITO) är de allmänt använda värdena och har inte stämts av mot bilden pixel för pixel.
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

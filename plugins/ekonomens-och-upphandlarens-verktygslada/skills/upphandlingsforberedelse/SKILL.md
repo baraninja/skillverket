@@ -3,7 +3,7 @@ name: upphandlingsforberedelse
 description: Stöd för att förbereda en offentlig upphandling – behovsanalys, marknadsanalys och marknadsdialog (RFI), uppskattat värde och tröskelvärden, val av förfarande enligt LOU, direktupphandling, avtalsform och ramavtal, hållbarhetskrav, risker, tidsplan och upphandlingsdokumentens struktur. Används när någon ska "starta en upphandling", skriva en upphandlingsplan eller behovsanalys, undrar om något måste upphandlas, om direktupphandlingsgränsen räcker, vilket förfarande som passar, eller ska ha marknadsdialog med leverantörer. Ger metodstöd och underlag, inte bindande juridisk rådgivning.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -91,4 +91,4 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: belopp och tröskelvärden
 - `templates/upphandlingsplan.md` – mall för upphandlingsplan.
 - `templates/rfi.md` – mall för förfrågan om information (RFI).
 - `examples/exempel.md` – exempel: Norrby kommun upphandlar digitala trygghetslarm.
-- `references/kallor.md` och `references/ai-verkstaden-principer.md` – källor och gemensamma principer.
+- `references/kallor.md` och `references/skillverket-principer.md` – källor och gemensamma principer.

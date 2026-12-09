@@ -3,7 +3,7 @@
 Testfallen körs av `python -m tooling.aiv eval` och bedöms av en blindad AI-bedömare (`docs/testmetodik.md`). Ett fall är godkänt när alla `checks` passerar, minst 80 % av `expect` är uppfyllda och inget i `must_not` förekommer.
 
 ## Täckning
-Välj bland typerna i `schemas/test-cases.schema.json`. Minimum i AI-verkstaden:
+Välj bland typerna i `schemas/test-cases.schema.json`. Minimum i Skillverket:
 - `normal`, `enkel` (kort svar räcker), `komplex`
 - `ofullstandigt-underlag` och `utanfor-syfte` (varnas om de saknas)
 - `promptinjektion` med `context_file` i `tests/fixtures/`

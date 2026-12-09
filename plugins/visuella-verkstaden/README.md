@@ -1,8 +1,8 @@
-# AI-verkstaden: Visuella verkstaden
+# Skillverket: Visuella verkstaden
 
 Presentationer, infografik, diagram, dokumentdesign och grafisk profil – med redigerbara filer och visuell kvalitetsgranskning.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -17,7 +17,7 @@ Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `sk
 - `visuellt-workshopmaterial` – Producerar visuellt material för workshoppar och möten i offentlig sektor – arbetsblad och canvas i A3 eller A4 (intressentkarta, påverkan–intresse, kundresa me…
 - `interaktivt-utbildningsmaterial` – Bygger fristående, tillgängliga utbildningsmoduler som en enda HTML-fil – avsnitt med lärandemål, kunskapsfrågor med återkoppling per svar, förgrenade scenarier…
 - `affisch-och-trycksaksdesign` – Gör affischer, flygblad, roll-ups och foldrar för offentlig sektor som tryckfärdig PDF med utfall, skärmärken och falsmärken, plus skärm-PDF, redigerbar PowerPo…
-- `visuell-kommunikationsstrategi` – Planerar den visuella delen av kommunikation i kommuner, regioner och myndigheter – kedjan budskap, målgrupp, kanal och visuellt uttryck, val bland AI-verkstade…
+- `visuell-kommunikationsstrategi` – Planerar den visuella delen av kommunikation i kommuner, regioner och myndigheter – kedjan budskap, målgrupp, kanal och visuellt uttryck, val bland Skillverkets…
 
 ## Installation
 
@@ -31,7 +31,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add visuella-verkstaden@ai-verkstaden
+codex plugin add visuella-verkstaden@skillverket
 ```
 
 Gemini CLI:

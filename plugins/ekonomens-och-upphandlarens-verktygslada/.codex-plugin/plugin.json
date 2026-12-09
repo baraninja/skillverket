@@ -3,14 +3,14 @@
   "version": "0.1.0",
   "description": "Kostnadsnyttoanalys, investeringsbedömning, upphandlingsförberedelse och kravspecifikation.",
   "author": {
-    "name": "AI-verkstaden"
+    "name": "Skillverket"
   },
   "license": "CC-BY-4.0",
   "skills": "./skills/",
   "interface": {
-    "displayName": "AI-verkstaden: Ekonomens och upphandlarens verktygslåda",
+    "displayName": "Skillverket: Ekonomens och upphandlarens verktygslåda",
     "shortDescription": "Kostnadsnyttoanalys, investeringsbedömning, upphandlingsförberedelse och kravspecifikation.",
-    "developerName": "AI-verkstaden",
+    "developerName": "Skillverket",
     "category": "Productivity"
   }
 }

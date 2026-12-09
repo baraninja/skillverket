@@ -26,4 +26,4 @@
 Projektdokument blir normalt allmänna handlingar. Planera registrering, dokumenthantering och arkivering enligt organisationens informationshanteringsplan.
 
 ## Projektmodeller
-PROPS, PM3, PRINCE2, Praktisk projektstyrning och lokala modeller används i svensk offentlig sektor. AI-verkstaden rekommenderar ingen specifik modell. Följ organisationens modell och dess mallar när en sådan finns.
+PROPS, PM3, PRINCE2, Praktisk projektstyrning och lokala modeller används i svensk offentlig sektor. Skillverket rekommenderar ingen specifik modell. Följ organisationens modell och dess mallar när en sådan finns.

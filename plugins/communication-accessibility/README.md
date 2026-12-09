@@ -1,8 +1,8 @@
-# AI-verkstaden: Kommunikation och tillgänglighet
+# Skillverket: Kommunikation och tillgänglighet
 
 Klarspråk, tillgänglighet, målgruppsanpassning, rapporter, presentationer och kommunikation.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -26,7 +26,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add communication-accessibility@ai-verkstaden
+codex plugin add communication-accessibility@skillverket
 ```
 
 Gemini CLI:

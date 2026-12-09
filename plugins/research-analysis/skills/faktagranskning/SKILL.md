@@ -3,7 +3,7 @@ name: faktagranskning
 description: Faktagranskar påståenden i texter – rapporter, pressmeddelanden, tal, debattartiklar, nämndunderlag och AI-genererad text. Plockar ut kontrollerbara påståenden, prioriterar vad som är värt att granska, spårar varje påstående till förstahandskällan, kontrollerar siffror och statistik (bas, period, definition), citat och lagrum, och ger ett utlåtande per påstående på en fast skala (stämmer, stämmer delvis, saknar stöd, felaktigt, går inte att kontrollera) med dokumentation. Används när någon vill "faktakolla", "kontrollera siffrorna", "stämmer det här?", "granska innan publicering", "verifiera källorna i rapporten" eller "kolla vad AI:n har skrivit". Fungerar med och utan webbsökning och påstår aldrig att en kontroll är gjord när den inte är det.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -124,4 +124,4 @@ Ange alltid att:
 - `references/begransningar.md` – vad AI-stödd faktagranskning inte klarar, särskilt AI-genererad text.
 - `templates/granskningsprotokoll.md` – protokoll per påstående.
 - `examples/exempel.md` – exempel: pressmeddelande om hemtjänst i Norrby kommun.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer.

@@ -1,8 +1,8 @@
 # Deltagarfrämjande metoder
 
-Metoder som får fler att bidra och minskar risken att några få dominerar. Beskrivningarna är AI-verkstadens egna sammanfattningar.
+Metoder som får fler att bidra och minskar risken att några få dominerar. Beskrivningarna är Skillverkets egna sammanfattningar.
 
-**Om Liberating Structures:** flera metoder nedan kommer från Liberating Structures av Henri Lipmanowicz och Keith McCandless. Materialet är licensierat under Creative Commons Erkännande-DelaLika 4.0 (CC BY-SA 4.0); ett tidigare villkor om icke-kommersiell användning är borttaget. Dela-lika innebär att den som kopierar eller bearbetar deras text måste dela resultatet under samma licens. AI-verkstaden återger därför inte deras text, utan beskriver metoderna kort med egna ord och hänvisar till liberatingstructures.com för de fullständiga beskrivningarna. Ange källan när du använder metoderna.
+**Om Liberating Structures:** flera metoder nedan kommer från Liberating Structures av Henri Lipmanowicz och Keith McCandless. Materialet är licensierat under Creative Commons Erkännande-DelaLika 4.0 (CC BY-SA 4.0); ett tidigare villkor om icke-kommersiell användning är borttaget. Dela-lika innebär att den som kopierar eller bearbetar deras text måste dela resultatet under samma licens. Skillverket återger därför inte deras text, utan beskriver metoderna kort med egna ord och hänvisar till liberatingstructures.com för de fullständiga beskrivningarna. Ange källan när du använder metoderna.
 
 ## Innehåll
 

@@ -3,7 +3,7 @@ name: intern-kontroll
 description: Stöd för intern styrning och kontroll i kommuner, regioner och statliga myndigheter – riskanalys av verksamhetens processer, intern kontrollplan, kontrollaktiviteter och kontrollmoment, uppföljning, rapportering till nämnd eller ledning och bedömning av om den interna kontrollen är tillräcklig respektive betryggande. Används när någon ska "ta fram internkontrollplanen", "göra riskanalys för intern kontroll", formulera kontroller, sammanställa uppföljning av intern kontroll till nämnden, förbereda ledningens bedömning i årsredovisningen enligt förordningen om intern styrning och kontroll, eller arbeta mot felaktiga utbetalningar och välfärdsbrottslighet. Bygger på kommunallagen 6 kap. 6 § respektive förordning (2007:603) och Statskontorets och SKR:s stöd.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -79,4 +79,4 @@ Riskanalys (tabell), förslag till kontrollplan, uppföljningsrapport eller för
 - `templates/kontrollplan.md` – mall för riskanalys och intern kontrollplan.
 - `templates/uppfoljningsrapport.md` – mall för uppföljning och bedömning.
 - `examples/exempel.md` – exempel: socialnämnden i Norrby kommun.
-- `references/kallor.md` och `references/ai-verkstaden-principer.md` – källor och gemensamma principer.
+- `references/kallor.md` och `references/skillverket-principer.md` – källor och gemensamma principer.

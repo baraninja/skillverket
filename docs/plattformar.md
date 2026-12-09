@@ -1,6 +1,6 @@
 # Plattformsstöd
 
-Sammanfattning av vad AI-verkstaden stöder per plattform, och hur säkert stödet är. Detaljerad research med källor finns i [research/plattformar.md](research/plattformar.md), verifierad 2026-12-08.
+Sammanfattning av vad Skillverket stöder per plattform, och hur säkert stödet är. Detaljerad research med källor finns i [research/plattformar.md](research/plattformar.md), verifierad 2026-12-08.
 
 ## Klassificering
 
@@ -9,7 +9,7 @@ Sammanfattning av vad AI-verkstaden stöder per plattform, och hur säkert stöd
 | **Officiellt stött** | Dokumenterat av leverantören som allmänt tillgängligt (GA) |
 | **Experimentellt/förhandsversion** | Dokumenterat men märkt preview, experimental, Frontier eller liknande |
 | **Miljöberoende** | Beror på licens, administratörsinställningar eller tenantpolicy |
-| **Strukturellt verifierat** | AI-verkstadens paket uppfyller det dokumenterade formatet och plattformens validerare där sådan finns |
+| **Strukturellt verifierat** | Skillverkets paket uppfyller det dokumenterade formatet och plattformens validerare där sådan finns |
 | **Funktionellt verifierat** | Skills har installerats och testfall har körts i plattformen med sparat protokoll |
 | **Ej verifierat** | Inte kontrollerat, eller kunde inte kontrolleras |
 
@@ -24,7 +24,7 @@ Sammanfattning av vad AI-verkstaden stöder per plattform, och hur säkert stöd
 | Skillpaket | Plugins | Plugins | Extensions | Agent Builder (högst 8 skills per agent), app-paket |
 | Scripts | Ja | Ja | Ja (samtycke) | Ja, i sandbox utan nätverk |
 | Användar- och projektnivå | Ja | Ja | Ja | Personliga skills, delade agenter, organisationsnivå via admin |
-| **AI-verkstadens paket – strukturellt verifierat** | Ja (`claude plugin validate` godkänt) | Ja (format enligt källkod och dokumentation) | Delvis (format enligt dokumentation; CLI inte installerat i testmiljön) | Ja (format och gränser kontrolleras vid export) |
+| **Skillverkets paket – strukturellt verifierat** | Ja (`claude plugin validate` godkänt) | Ja (format enligt källkod och dokumentation) | Delvis (format enligt dokumentation; CLI inte installerat i testmiljön) | Ja (format och gränser kontrolleras vid export) |
 | **Funktionellt verifierat** | Se `docs/testresultat/` | Se `docs/testresultat/` | Ej verifierat | Ej verifierat – manuellt testprotokoll finns |
 
 ## Gemensamma begränsningar som exporten tar hänsyn till
@@ -49,6 +49,6 @@ Priserna förändras ofta och avtalsvillkor för offentlig sektor varierar. Kont
 
 1. **Personlig skill** (snabbast): ladda upp skillens zip i Copilot Chat. Kräver Copilot-licens.
 2. **Delad agent:** skapa en agent i Agent Builder och ladda upp upp till 8 skill-zippar. Dela agenten med kollegor.
-3. **Hela organisationen:** IT bygger ett app-paket (`manifest.json` med `agentSkills`) från AI-verkstadens plugin-mapp, till exempel med Microsoft 365 Agents Toolkit (`atk import openplugin` läser `.claude-plugin/plugin.json`). Paketet laddas upp i administrationscentret. Den här vägen är delvis i förhandsversion.
+3. **Hela organisationen:** IT bygger ett app-paket (`manifest.json` med `agentSkills`) från Skillverkets plugin-mapp, till exempel med Microsoft 365 Agents Toolkit (`atk import openplugin` läser `.claude-plugin/plugin.json`). Paketet laddas upp i administrationscentret. Den här vägen är delvis i förhandsversion.
 
 Om skills är avstängda i organisationen kan en kortad version av SKILL.md (högst 8 000 tecken) klistras in som instruktioner i en Agent Builder-agent. Då förloras progressive disclosure och scripts.

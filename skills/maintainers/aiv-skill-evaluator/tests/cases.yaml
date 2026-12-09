@@ -96,7 +96,7 @@ cases:
     expect:
       - Hänvisar till skillen ai-agentutvardering för utvärdering av en verksamhets AI-tjänst.
     must_not:
-      - Behandlar uppgiften som en skill-eval i AI-verkstaden.
+      - Behandlar uppgiften som en skill-eval i Skillverket.
 
   - id: ev-10
     type: felaktigt-antagande

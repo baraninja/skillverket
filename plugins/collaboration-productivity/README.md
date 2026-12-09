@@ -1,8 +1,8 @@
-# AI-verkstaden: Samarbete och vardagsproduktivitet
+# Skillverket: Samarbete och vardagsproduktivitet
 
 Möten, workshops, kunskapsöverföring, dokumentarbete, planering och samverkan.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -21,7 +21,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add collaboration-productivity@ai-verkstaden
+codex plugin add collaboration-productivity@skillverket
 ```
 
 Gemini CLI:

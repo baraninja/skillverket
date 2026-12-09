@@ -18,7 +18,7 @@ Utdata:
   --exempel         skriv ut en exempelspecifikation
 
 Kräver aiv_design.py, aiv_ritning.py, aiv_tryck.py och aiv_qr.py (samma mapp), matplotlib för PDF/PNG och
-python-pptx för PPTX. Gör inga nätverksanrop och raderar inga filer. Licens CC BY 4.0 (AI-verkstaden).
+python-pptx för PPTX. Gör inga nätverksanrop och raderar inga filer. Licens CC BY 4.0 (Skillverket).
 
 Ärlig begränsning: PDF:en är RGB utan utdataprofil (inte PDF/X). Se tryckrapporten för vad tryckeriet behöver göra.
 """
@@ -62,7 +62,7 @@ class SpecFel(Exception):
     pass
 
 
-# ---------------------------------------------------------------- tumregler (AI-verkstadens rekommendationer)
+# ---------------------------------------------------------------- tumregler (Skillverkets rekommendationer)
 
 def versalhojd_mm(size_pt: float) -> float:
     """Ungefärlig versalhöjd för ett sans-serif-typsnitt (cirka 0,72 av teckengraden)."""
@@ -503,7 +503,7 @@ def rapport_md(spec, lay: Layout, k: dict, pdfk: dict | None, varn: list[str]) -
     b = float(spec.get("utfall_mm", 3))
     tw, th = round(lay.tw * PT_MM), round(lay.th * PT_MM)
     L = [f"# Tryckrapport – {lay.inn['rubrik']}", "",
-         f"Skapad {dt.date.today().isoformat()} med AI-verkstadens trycksak.py. Kontrollera alltid med tryckeriets egna krav.", "",
+         f"Skapad {dt.date.today().isoformat()} med Skillverkets trycksak.py. Kontrollera alltid med tryckeriets egna krav.", "",
          "## Format", "",
          f"- Produkt: {lay.prod}, slutformat {tw} × {th} mm ({lay.fmt}{', liggande' if spec.get('liggande') else ''})",
          f"- Utfall: {b:g} mm på alla sidor (dokumentformat {tw + 2 * b:g} × {th + 2 * b:g} mm)",
@@ -532,7 +532,7 @@ def rapport_md(spec, lay: Layout, k: dict, pdfk: dict | None, varn: list[str]) -
         L += ["", "## QR-kod", "", f"- Adress: {q['url']}",
               f"- Version {q['version']} ({q['moduler']} × {q['moduler']} moduler), felkorrigering {q['nivå']} ({q['återställning']})",
               f"- Tryckt storlek {q['storlek_mm']} mm inklusive tyst zon (minst {q['min_mm']} mm för läsavstånd {q['avstand_m']} m)",
-              "- Kodad med AI-verkstadens egen kodare (aiv_qr.py). **Testa den tryckta koden med minst två mobiler före tryck.**",
+              "- Kodad med Skillverkets egen kodare (aiv_qr.py). **Testa den tryckta koden med minst två mobiler före tryck.**",
               "- Adressen står också i klartext under koden, så att den fungerar utan kamera."]
     L += ["", "## Före tryck – checklista", "",
           "- [ ] Fakta (datum, tider, adresser, telefonnummer) kontrollerade mot underlaget av ansvarig",

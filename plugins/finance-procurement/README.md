@@ -1,8 +1,8 @@
-# AI-verkstaden: Ekonomi och upphandling
+# Skillverket: Ekonomi och upphandling
 
 Ekonomistyrning, budget, uppföljning, kostnadsanalys, investeringsbedömning och offentlig upphandling.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -25,7 +25,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add finance-procurement@ai-verkstaden
+codex plugin add finance-procurement@skillverket
 ```
 
 Gemini CLI:

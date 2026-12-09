@@ -1,6 +1,6 @@
 # Källor för Projektplanering
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Rättsliga krav
@@ -51,4 +51,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Nyttor uppstår först när nya arbetssätt används; uppföljning bör integreras i ordinarie verksamhetsuppföljning
   - Begränsning: Digg och PTS slås samman till Digitaliseringsmyndigheten 2027-01-01; URL och förvaltare kan ändras. Vägledningen omfattar inte metoder för samhällsekonomiska kalkyler. En version 3.1 har omnämnts men kunde inte bekräftas 2026-12-08.
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

@@ -3,7 +3,7 @@ name: kommunanalys
 description: Gör jämförande analyser av kommuner och regioner – val av jämförelsegrupper (SKR:s kommungruppsindelning, Koladas liknande kommuner, strukturjusterade jämförelser), demografiska och socioekonomiska förutsättningar, kostnader, kvalitet och resultat, kompetensförsörjning, ekonomi (nettokostnadsavvikelse, kostnadsutjämning), strukturella skillnader, relevanta nyckeltal, utveckling över tid och kontextualisering – utan missvisande rankningar. Används när någon vill jämföra sin kommun eller region med andra, ta fram en kommunprofil eller ett jämförelseunderlag, tolka nyckeltal från Kolada, SCB, Socialstyrelsen, Skolverket eller Vården i siffror, eller förklara varför kostnaderna är höga. Fungerar med data som användaren tillhandahåller och kan hämta data via Kolada-API eller MCP när sådana verktyg finns – presenterar aldrig siffror som hämtade om de inte är det.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.1
   language: sv
 ---
@@ -125,6 +125,6 @@ Ange alltid att: (1) **analytiker eller controller** kontrollerar värden och be
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `references/begransningar.md` – vad AI-stödet inte kan eller ska göra.
 - `references/kallor.md` – metodkällor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.
 - `templates/kommunprofil.md` – mall för kommunprofil och jämförelsetabell.
 - `examples/exempel.md` – exempel: äldreomsorgens kostnader i Norrby kommun (syntetiskt).

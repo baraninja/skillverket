@@ -1,9 +1,9 @@
 ---
 name: aiv-upstream-scout
-description: Bevakar och söker efter nya externa skills och projekt som är relevanta för AI-verkstaden – GitHub-sökning med gh, topics, awesome-listor, myndighets- och civic-repositories – och registrerar kandidater i formatet för registry/upstream.json och i backloggen, med licens, commit-SHA och preliminär klassning. Läser bara via API och klonar eller kör aldrig extern kod. Används när förvaltare säger "leta upstream", "finns det nya skills för …", "scouta GitHub", "uppdatera upstream-inventeringen" eller "vilka externa skills överlappar …". Intern förvaltningsskill.
+description: Bevakar och söker efter nya externa skills och projekt som är relevanta för Skillverket – GitHub-sökning med gh, topics, awesome-listor, myndighets- och civic-repositories – och registrerar kandidater i formatet för registry/upstream.json och i backloggen, med licens, commit-SHA och preliminär klassning. Läser bara via API och klonar eller kör aldrig extern kod. Används när förvaltare säger "leta upstream", "finns det nya skills för …", "scouta GitHub", "uppdatera upstream-inventeringen" eller "vilka externa skills överlappar …". Intern förvaltningsskill.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.2.0
   language: sv
 ---

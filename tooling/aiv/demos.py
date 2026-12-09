@@ -161,7 +161,7 @@ def renderer_note(files: list[str]) -> str | None:
         return None
     if soffice():
         return "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
-    return "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+    return "Förhandsvisning av pptx är Skillverkets approximativa rendering, inte PowerPoints."
 
 
 def run_skill(s: core.Skill, cli_pkg: Path, only: str | None = None) -> list[dict]:

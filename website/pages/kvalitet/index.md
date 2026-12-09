@@ -1,6 +1,6 @@
 # Kvalitet och granskning
 
-AI-verkstaden ska vara ett pålitligt stöd. Därför visar vi öppet hur långt kvalitetssäkringen har kommit för varje skill, och vi märker aldrig något som granskat utan belägg.
+Skillverket ska vara ett pålitligt stöd. Därför visar vi öppet hur långt kvalitetssäkringen har kommit för varje skill, och vi märker aldrig något som granskat utan belägg.
 
 ## Statusnivåer
 
@@ -17,7 +17,7 @@ AI-verkstaden ska vara ett pålitligt stöd. Därför visar vi öppet hur långt
 
 ## Principer i varje skill
 
-Alla skills innehåller AI-verkstadens gemensamma principer:
+Alla skills innehåller Skillverkets gemensamma principer:
 
 - Hitta aldrig på källor, siffror eller resultat.
 - Påstå aldrig att en sökning eller beräkning har gjorts om den inte har gjorts.

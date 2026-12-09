@@ -1,6 +1,6 @@
 # Källor för Internationella jämförelser
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Officiella rekommendationer och vägledningar
@@ -30,4 +30,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Begränsning: Kontrollerad i bibliotekskatalog. Sekundärkällor är oense om vilken design boken förordar; använd den som referens för begreppen, inte för en rekommendation.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

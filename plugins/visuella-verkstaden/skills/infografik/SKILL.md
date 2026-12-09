@@ -3,7 +3,7 @@ name: infografik
 description: Gör infografik och visuella sammanfattningar för offentlig sektor – statistik som infografik, whiteboard eller skiss till ren grafik, förklaringsmodeller, tidslinjer, jämförelser, processer, sammanfattningar på en sida, affischer, piktogram ("3 av 10"), ikoner och isometriska översikter. Bygger bilden från en JSON-specifikation i ett rutnät med 12 kolumner och levererar SVG och redigerbar PowerPoint (PPTX med riktiga former, alt-text och datatabeller i anteckningarna). Används när någon vill "göra en infografik", "visualisera siffrorna", "en snygg sammanfattning på en sida", "en affisch", "rita om whiteboarden", "en bild till sociala medier", "en tidslinje" eller "en förklaringsbild". Varje tal kommer från underlaget och källan står i bilden; generativa bilder används bara som dekor.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -105,4 +105,4 @@ Rendera alltid SVG-filen till PNG och titta på den innan du lämnar över, till
 - `references/powerpoint-copilot.md` – skriptvägen och instruktionsvägen i PowerPoint, promptmall och kontroller. Läs när användaren arbetar i Microsoft 365.
 - `templates/infografikbrief.md` – brief för större uppdrag.
 - `scripts/bygg_infografik.py`, `scripts/ikoner.py` – byggskriptet och det egna ikonbiblioteket (fria att använda, CC BY 4.0). `scripts/aiv_design.py` och `scripts/aiv_ritning.py` är gemensamma moduler.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

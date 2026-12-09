@@ -3,7 +3,7 @@ name: verksamhetsuppfoljning
 description: Stödjer uppföljning av mål och verksamhet i kommuner, regioner och statliga myndigheter – från mål- och resultatkedja, indikatorer och målvärden till datainsamling, analys av utfall (trender, jämförelser, förklaringar) och rapportering i delårsrapport, årsredovisning, verksamhetsberättelse eller uppföljningsrapport till nämnd. Kombinerar mått med kvalitativ och dialogbaserad uppföljning och tar hänsyn till kritiken mot detaljstyrning (tillitsbaserad styrning). Används när någon säger "följa upp målen", "måluppfyllelse", "uppföljningsplan", "indikatorer", "delårsrapport", "verksamhetsberättelse", "nyckeltal till nämnden" eller "hur ska vi följa upp det här beslutet".
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.1
   language: sv
 ---
@@ -106,4 +106,4 @@ Se `references/kvalitetskriterier.md`. Minst: inga påhittade siffror; inga orsa
 - `templates/maluppfyllelse.md` – mall för redovisning av måluppfyllelse per mål.
 - `examples/exempel.md` – exempel: uppföljning av en satsning på läsfrämjande i förskolan.
 - `references/kallor.md` – källor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.

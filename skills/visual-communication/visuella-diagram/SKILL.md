@@ -3,7 +3,7 @@ name: visuella-diagram
 description: Ritar processkartor med simbanor (BPMN-lite), flödesscheman, organisationsscheman, beslutsträd, makt/intresse-matriser, ekosystemkartor, kundresor, tjänstekartor (service blueprint), orsaksloopdiagram, Gantt-scheman och färdplaner med svenska datum och veckor, beroendenätverk och RACI-matriser för offentlig sektor. Räknar ut layouten automatiskt, drar kopplingar runt figurerna, kontrollerar överlapp och levererar SVG, redigerbar draw.io-fil, Mermaid-text och PowerPoint med riktiga former och kopplingslinjer. Används när någon vill "rita processen", "göra en processkarta med simbanor", "ett organisationsschema", "en tidplan som Gantt", "en färdplan", "en tjänstekarta", "kundresan som bild", "intressenterna i en matris", "ett beslutsträd" eller "en RACI". Kompletterar metodskillarna för processkartläggning, intressentanalys, rotorsaksanalys och projektplanering. Ritar bara det som finns i underlaget.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.2.0
   language: sv
 ---
@@ -148,4 +148,4 @@ Innehållet förs över oförändrat – placeringar, datum och beroenden ändra
 - `references/powerpoint-copilot.md` – skriptvägen, SmartArt i PowerPoint och Gantt i Excel. Läs när användaren arbetar i Microsoft 365.
 - `templates/processintervju.md` – frågor för att samla underlag till simbanor och flöden.
 - `scripts/diagram.py`, `scripts/dia_typer.py`, `scripts/dia_layout.py` – skripten. `scripts/aiv_design.py` och `scripts/aiv_ritning.py` är gemensamma moduler.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

@@ -1,6 +1,6 @@
 """Byggare per diagramtyp för diagram.py. Varje byggare ritar i d.c (lokala koordinater) och sätter d.mermaid.
 
-Licens CC BY 4.0 (AI-verkstaden).
+Licens CC BY 4.0 (Skillverket).
 """
 from __future__ import annotations
 

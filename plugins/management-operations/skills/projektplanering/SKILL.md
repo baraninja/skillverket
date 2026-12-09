@@ -3,7 +3,7 @@ name: projektplanering
 description: Tar fram projektdirektiv och projektplan för offentlig verksamhet – syfte, effektmål och projektmål, avgränsning, leveranser, arbetsnedbrytning (WBS), tidplan och milstolpar, resurser, budget, projektorganisation med beställare, styrgrupp och projektledare, risker, kommunikation, kvalitet och överlämning till linjen. Används när någon ska starta, planera eller omplanera ett projekt, skriva ett projektdirektiv eller en projektplan, sätta mål för ett utvecklingsarbete eller förbereda ett styrgruppsmöte. Tar hänsyn till politiska beslut, upphandlingens ledtider, MBL, dataskydd och tillgänglighet.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.1
   language: sv
 ---
@@ -101,4 +101,4 @@ Ange att: (1) beställaren ska bekräfta syfte, mål och avgränsning, (2) ekono
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `templates/projektdirektiv.md` och `templates/projektplan.md` – mallar.
 - `examples/exempel.md` – exempel: digital ansökan om parkeringstillstånd.
-- `references/kallor.md` och `references/ai-verkstaden-principer.md`.
+- `references/kallor.md` och `references/skillverket-principer.md`.

@@ -3,7 +3,7 @@ name: affisch-och-trycksaksdesign
 description: Gör affischer, flygblad, roll-ups och foldrar för offentlig sektor som tryckfärdig PDF med utfall, skärmärken och falsmärken, plus skärm-PDF, redigerbar PowerPoint, SVG, tryckrapport och textversion. Typografi dimensionerad för läsavstånd, QR-kod med adress i klartext, klarspråk, kontroll av kontrast och språkversioner – och ärlig om färg (RGB, inte PDF/X) och vad tryckeriet behöver göra. Används när någon vill "göra en affisch", "ett flygblad till brevlådorna", "en roll-up till mässan", "en folder om vår tjänst", "en anslagstavla-affisch med QR-kod" eller "trycksaken på flera språk". Informationsgrafik med data hör till infografik; den här skillen ansvarar för format, tryckproduktion och budskap på avstånd.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -90,4 +90,4 @@ Se `references/kvalitetskriterier.md`.
 - `references/budskap-och-sprak.md` – hierarki, läsavstånd och typografi, QR, klarspråk, tillgänglighet och språkversioner. Läs vid steg 1 och 3.
 - `references/specifikation.md` – alla fält per produkt med exempel. Läs vid steg 3.
 - `references/kvalitetskriterier.md` – checklista före tryck. Läs vid steg 5.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

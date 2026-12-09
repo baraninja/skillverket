@@ -1,6 +1,6 @@
 # Källor för Upphandlingsförberedelse
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Rättsliga krav
@@ -31,4 +31,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Områden omfattar bl.a. IT och telekom, bygg och fastighet, livsmedel och måltidstjänster, sjukvård och omsorg samt arbetsrättsliga och sysselsättningsfrämjande villkor
   - Begränsning: Kriterierna uppdateras löpande; kontrollera att aktuell version används och att kriteriet är proportionerligt i den enskilda upphandlingen.
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

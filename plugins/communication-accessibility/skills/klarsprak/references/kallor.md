@@ -1,6 +1,6 @@
 # Källor för Klarspråk
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Rättsliga krav
@@ -34,4 +34,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
 - **Lättläst – stöd och tjänster**, Löpande. Myndigheten för tillgängliga medier (MTM) (2026) – https://www.mtm.se/produkter-och-tjanster/lattlast/
   - Stöder: Lättläst svenska är en anpassning för personer med lässvårigheter och skiljer sig från klarspråk som riktar sig till alla
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

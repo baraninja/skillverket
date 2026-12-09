@@ -1,4 +1,4 @@
-# AI-verkstadens taxonomi. Enda källan för kategorier, målgrupper, kapacitetsnivåer,
+# Skillverkets taxonomi. Enda källan för kategorier, målgrupper, kapacitetsnivåer,
 # riskklasser och statusnivåer. Valideringen och webbplatsen läser härifrån.
 # Nya kategorier läggs till här; befintliga id:n byts aldrig (stabila id:n).
 
@@ -52,9 +52,9 @@ categories:
     en: Visual Communication & Design
     description_sv: Presentationer, infografik, kartor, avancerade diagram, dashboards, dokumentdesign, grafisk profil och visuell kvalitetsgranskning – med redigerbara filer och plattformsanpassad produktion.
   - id: maintainers
-    sv: Förvaltning av AI-verkstaden (intern)
-    en: Maintaining AI-verkstaden (internal)
-    description_sv: Interna skills för att utveckla, granska, testa och publicera AI-verkstaden. Visas inte i den publika katalogen som verksamhetsskills.
+    sv: Förvaltning av Skillverket (intern)
+    en: Maintaining Skillverket (internal)
+    description_sv: Interna skills för att utveckla, granska, testa och publicera Skillverket. Visas inte i den publika katalogen som verksamhetsskills.
     internal: true
 
 audiences:

@@ -85,7 +85,7 @@ editions:
     admin_notes_sv: Skills sparas i användarens OneDrive-mapp Skills. PowerPoint väljer skills via + > Välj skills, Excel via @namn. Kan också distribueras centralt med plugin-app-paketet.
     licence_sv: Microsoft 365 Copilot-licens.
     costs_sv: Ingår i licensen.
-    permissions_sv: Copilot redigerar den öppna filen. Om skillens skript körs i PowerPoint-appen är inte dokumenterat – AI-verkstadens Office-skills fungerar därför med enbart instruktioner i apparna.
+    permissions_sv: Copilot redigerar den öppna filen. Om skillens skript körs i PowerPoint-appen är inte dokumenterat – Skillverkets Office-skills fungerar därför med enbart instruktioner i apparna.
     package: packages/m365/<skill>-<version>.zip
     status_basis: officiell
   - id: m365-agent-builder
@@ -107,7 +107,7 @@ editions:
     admin_notes_sv: Sidladdning kräver att "Upload custom apps" är tillåtet. Organisationsdistribution kräver att en administratör laddar upp och godkänner app-paketet.
     licence_sv: Som Agent Builder.
     costs_sv: Som Agent Builder.
-    permissions_sv: Appen begär inga behörigheter utöver Copilot. Inga API-anrop eller connectors ingår i AI-verkstadens paket.
+    permissions_sv: Appen begär inga behörigheter utöver Copilot. Inga API-anrop eller connectors ingår i Skillverkets paket.
     package: packages/m365-app/<paket>-agent.zip
     status_basis: officiell
   - id: m365-plugin

@@ -46,7 +46,7 @@ except ImportError:  # källträdet: shared/scripts
 KON = ("man", "kvinnor")
 KON_NAMN = {"man": "Män", "kvinnor": "Kvinnor"}
 FLODEN = ("inrikes_inflyttning", "invandring", "inrikes_utflyttning", "utvandring")
-MARKNING = "Enkel kohortkomponentmodell (AI-verkstaden) – inte en officiell prognos."
+MARKNING = "Enkel kohortkomponentmodell (Skillverket) – inte en officiell prognos."
 
 
 class SpecFel(Exception):

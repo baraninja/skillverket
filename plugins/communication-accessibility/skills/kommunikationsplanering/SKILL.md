@@ -3,7 +3,7 @@ name: kommunikationsplanering
 description: Tar fram kommunikationsplaner för offentlig verksamhet – syfte, kommunikationsmål, målgrupper, budskap, kanaler, tidsplan, ansvar och uppföljning – för förändringar, projekt, beslut, kampanjer och intern kommunikation, med hänsyn till klarspråk, tillgänglighet, språklagen, saklighet och offentlighetsprincipen. Används när någon ska planera hur något ska kommuniceras, skriva en kommunikationsplan, nå ut med ett beslut eller en förändring, informera medarbetare eller invånare, välja kanaler, eller använda sociala medier i tjänsten. Ger pekare till kriskommunikation enligt MCF:s stöd och påminner om att inlägg i myndighetens sociala medier kan vara allmänna handlingar.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -87,4 +87,4 @@ Ange att: (1) kommunikationsansvarig eller kommunikationsavdelning granskar plan
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `templates/kommunikationsplan.md` – mall.
 - `examples/exempel.md` – exempel: ny skolskjutsorganisation.
-- `references/kallor.md` och `references/ai-verkstaden-principer.md`.
+- `references/kallor.md` och `references/skillverket-principer.md`.

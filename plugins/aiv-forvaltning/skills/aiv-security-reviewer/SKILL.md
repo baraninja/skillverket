@@ -1,9 +1,9 @@
 ---
 name: aiv-security-reviewer
-description: Säkerhetsgranskar skills och externa skillpaket för AI-verkstaden – promptinjektion och dolda instruktioner, osynliga tecken, manipulerande formuleringar, scripts och beroenden, nätverksanrop, dataläckage, åtkomst till hemligheter, behörigheter och verktygsanvändning – med projektets skanner (python -m tooling.aiv scan, tooling/aiv/security.py) plus manuell checklista enligt docs/mallar/sakerhetsgranskning.md. Används när förvaltare säger "säkerhetsgranska skillen", "är den här externa skillen säker", "kolla efter promptinjektion", "granska scriptet" eller "kan den här skillen läcka data". Intern förvaltningsskill; kör aldrig okänd kod utanför isolerad miljö.
+description: Säkerhetsgranskar skills och externa skillpaket för Skillverket – promptinjektion och dolda instruktioner, osynliga tecken, manipulerande formuleringar, scripts och beroenden, nätverksanrop, dataläckage, åtkomst till hemligheter, behörigheter och verktygsanvändning – med projektets skanner (python -m tooling.aiv scan, tooling/aiv/security.py) plus manuell checklista enligt docs/mallar/sakerhetsgranskning.md. Används när förvaltare säger "säkerhetsgranska skillen", "är den här externa skillen säker", "kolla efter promptinjektion", "granska scriptet" eller "kan den här skillen läcka data". Intern förvaltningsskill; kör aldrig okänd kod utanför isolerad miljö.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---

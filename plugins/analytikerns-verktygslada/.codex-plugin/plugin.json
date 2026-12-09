@@ -3,14 +3,14 @@
   "version": "0.1.0",
   "description": "Datakvalitet, statistik, visualisering, effektutvärdering, kommunjämförelser och prognoser.",
   "author": {
-    "name": "AI-verkstaden"
+    "name": "Skillverket"
   },
   "license": "CC-BY-4.0",
   "skills": "./skills/",
   "interface": {
-    "displayName": "AI-verkstaden: Analytikerns verktygslåda",
+    "displayName": "Skillverket: Analytikerns verktygslåda",
     "shortDescription": "Datakvalitet, statistik, visualisering, effektutvärdering, kommunjämförelser och prognoser.",
-    "developerName": "AI-verkstaden",
+    "developerName": "Skillverket",
     "category": "Productivity"
   }
 }

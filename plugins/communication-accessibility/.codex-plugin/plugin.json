@@ -3,14 +3,14 @@
   "version": "0.1.0",
   "description": "Klarspråk, tillgänglighet, målgruppsanpassning, rapporter, presentationer och kommunikation.",
   "author": {
-    "name": "AI-verkstaden"
+    "name": "Skillverket"
   },
   "license": "CC-BY-4.0",
   "skills": "./skills/",
   "interface": {
-    "displayName": "AI-verkstaden: Kommunikation och tillgänglighet",
+    "displayName": "Skillverket: Kommunikation och tillgänglighet",
     "shortDescription": "Klarspråk, tillgänglighet, målgruppsanpassning, rapporter, presentationer och kommunikation.",
-    "developerName": "AI-verkstaden",
+    "developerName": "Skillverket",
     "category": "Productivity"
   }
 }

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Granska struktur, tillgänglighet och läsbarhet i ett Word-dokument (.docx).
 
-Del av AI-verkstadens skill dokumentdesign. Licens CC BY 4.0.
+Del av Skillverkets skill dokumentdesign. Licens CC BY 4.0.
 
 Kontrollerar:
   - rubrikhierarki (hoppade nivåer, dokument utan rubriker, "falska rubriker" i fet direktformatering)

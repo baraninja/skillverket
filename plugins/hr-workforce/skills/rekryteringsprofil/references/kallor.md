@@ -1,6 +1,6 @@
 # Källor för Kompetensbaserad rekrytering
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Rättsliga krav
@@ -58,4 +58,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Begränsning: DOI-sidan blockerade automatisk hämtning; bibliografiska uppgifter och huvudslutsatser kontrollerade via lärosätets publikationsdatabas (ink.library.smu.edu.sg) och sekundärkällor 2026-12-08. Exakta validitetskoefficienter ska läsas i originalet. Skattningarna är omdebatterade.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

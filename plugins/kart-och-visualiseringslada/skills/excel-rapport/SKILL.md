@@ -3,7 +3,7 @@ name: excel-rapport
 description: Bygger avancerade Excel-rapporter och Excel-dashboards för uppföljning i offentlig sektor – data som Excel-tabell, rapportblad med formler (inte inskrivna tal), förändringskolumner, summor och medelvärden, villkorsstyrd formatering, namngivna områden, dashboard med listval som styr nyckeltal och diagram (linje, stapel, kombinerat, cirkel, punkt), samt blad med källa, definitioner och kvalitetsnoter. Hanterar saknade värden som saknade, aldrig som noll. Granskar befintliga arbetsböcker för brutna referenser, överskrivna formler, inskrivna antaganden och saknade källor. Ger steg och Copilot-uppmaningar för pivottabeller, utsnitt och kartdiagram, som inte kan skapas med skript. Används när någon vill "göra en Excel-rapport", "bygga en dashboard i Excel", "följa upp nyckeltal i Excel", "göra budgetuppföljningen snyggare" eller "kolla att formlerna stämmer". Hittar aldrig på siffror.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -106,4 +106,4 @@ Gå igenom `references/kvalitetskriterier.md`. Minst:
 - `references/pivot-och-utsnitt.md` – steg för pivottabeller, utsnitt, tidslinjer och kartdiagram i Excel, och varför skriptet inte skapar dem. Läs vid steg 7.
 - `references/kvalitetskriterier.md` – checklista för data, formler, presentation och dokumentation. Läs vid steg 6.
 - `scripts/bygg_excel.py` och `scripts/granska_xlsx.py` – skripten (openpyxl). `scripts/aiv_design.py` – gemensamma designtokens och färger.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

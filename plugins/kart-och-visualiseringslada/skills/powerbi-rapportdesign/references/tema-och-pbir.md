@@ -33,7 +33,7 @@ Ett tema är en JSON-fil. Bara `name` är obligatoriskt; allt annat ärvs från 
 
 ## 2. Hur profilen eller uttrycket översätts
 
-`pbi_tema.py` läser antingen en profil i `grafisk-profil`-format eller ett av AI-verkstadens nio designuttryck.
+`pbi_tema.py` läser antingen en profil i `grafisk-profil`-format eller ett av Skillverkets nio designuttryck.
 
 - **dataColors:** profilens `palette` om den finns, annars accentfärgerna kompletterade med Okabe–Ito-färger som har minst 3:1 kontrast mot bakgrunden och skiljer sig tydligt från de tidigare (ΔE ≥ 20).
 - **Text och struktur:** profilens textfärg för första nivån, dämpad text för andra nivån, ljusa nyanser för stödlinjer.
@@ -67,7 +67,7 @@ Gör ett tema per profil och version, och förvalta det tillsammans med profilen
 - `definition/pages/pages.json`, en `page.json` per sida (1280 × 720, Anpassa till sida)
 - en `visual.json` per ruta: en textruta med platshållartext (avsedd typ, mått, dimension), position, alt-text och tabbordning
 
-**Vad som är kontrollerat:** filerna validerar mot schemana report 3.3.0, page 2.1.0, visualContainer 2.13.0, pagesMetadata 1.1.0, versionMetadata 1.0.0 och definitionProperties 2.0.0 (AI-verkstadens test, 2026-12-08).
+**Vad som är kontrollerat:** filerna validerar mot schemana report 3.3.0, page 2.1.0, visualContainer 2.13.0, pagesMetadata 1.1.0, versionMetadata 1.0.0 och definitionProperties 2.0.0 (Skillverkets test, 2026-12-08).
 
 **Vad som inte är kontrollerat – därför experimentellt:**
 - Skelettet har inte öppnats i Power BI Desktop (kräver Windows).

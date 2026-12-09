@@ -105,7 +105,7 @@ def test_m365_org_packages(tmp_path):
         recs[s.id] = {"id": s.id, "internal": False, "summary": s.meta["summary"], "name": s.meta["name"],
                       "version": s.meta["version"], "environments": {}}
         assert (pkg / "SKILL.md").exists() and (pkg / "references" / "kallor.md").exists()
-    bundles = [{"id": "test", "display": "AI-verkstaden: Test", "description": "Testpaket.", "kind": "collection",
+    bundles = [{"id": "test", "display": "Skillverket: Test", "description": "Testpaket.", "kind": "collection",
                 "skills": sorted(recs), "parts": [sorted(recs)]}]
     index = platforms.build_m365_packages(bundles, root, recs, tmp_path / "pk", tmp_path / "work", "0.1.0")
     assert index[0]["declarative_agent"].endswith("test-agent.zip")

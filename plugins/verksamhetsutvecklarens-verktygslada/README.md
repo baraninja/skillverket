@@ -1,8 +1,8 @@
-# AI-verkstaden: Verksamhetsutvecklarens verktygslåda
+# Skillverket: Verksamhetsutvecklarens verktygslåda
 
 Processer, rotorsaker, workshops, intressenter, projekt och nyttorealisering.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -28,7 +28,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add verksamhetsutvecklarens-verktygslada@ai-verkstaden
+codex plugin add verksamhetsutvecklarens-verktygslada@skillverket
 ```
 
 Gemini CLI:

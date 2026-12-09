@@ -3,7 +3,7 @@ name: presentationsforbattring
 description: Förbättrar befintliga PowerPoint-presentationer i offentlig sektor. Analyserar en .pptx bild för bild – textmängd, minsta teckenstorlek, typsnitt och färger, former utanför bilden, överlapp, saknad alt-text, saknade eller ämnesformulerade rubriker, låg kontrast (WCAG 2.2), punktdjup, läsordning, dolda bilder och mallrester – och ger en prioriterad åtgärdslista på svenska. Gör säkra automatiska rättningar i en ny fil och leder omarbetningen till budskapsrubriker och tydligare bilder via ett specifikationsutkast. Används när någon säger "förbättra presentationen", "granska mina bilder", "gör bildspelet snyggare", "för mycket text", "tillgänglighetsgranska PowerPoint", "rätta kontrasten" eller "gör om den här presentationen". Ändrar aldrig fakta eller budskap utan att fråga.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -88,4 +88,4 @@ Rendera före och efter och titta på resultatet, till exempel med förhandsvisn
 - `references/omarbetning.md` – metoden för att omarbeta: rubrikkedja, delning av bilder, val av bildtyp, före–efter-exempel och arbetet med specifikationsutkastet. Läs vid steg 4.
 - `examples/lagesrapport-efter.json` – exempel på en omarbetad presentation (fiktiv) i presentationsdesigns format, med en karta över vad som ändrades och varför.
 - `scripts/analysera_pptx.py` och `scripts/forbattra_pptx.py` – skripten (python-pptx och `scripts/aiv_design.py`).
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

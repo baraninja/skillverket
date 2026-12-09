@@ -1,6 +1,6 @@
 # Källor för Beslutsunderlag
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Rättsliga krav
@@ -58,4 +58,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Senaste upplagan är den åttonde från 2014
   - Begränsning: Ingen nionde upplaga har hittats; kontrollera Isof inför varje revision.
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

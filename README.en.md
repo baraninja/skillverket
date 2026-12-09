@@ -1,15 +1,15 @@
-# AI-verkstaden (AI Workshop)
+# Skillverket (AI Workshop)
 
 **An open, quality-assured, vendor-neutral marketplace of AI skills for the public sector.**
 
-AI-verkstaden collects method skills for investigation, analysis, statistics, governance, communication and service development in Swedish municipalities, regions and government agencies. Skills follow the open [Agent Skills](https://agentskills.io) specification and are written once, then exported by a build system to:
+Skillverket collects method skills for investigation, analysis, statistics, governance, communication and service development in Swedish municipalities, regions and government agencies. Skills follow the open [Agent Skills](https://agentskills.io) specification and are written once, then exported by a build system to:
 
 - **Claude Code**: plugin marketplace (`.claude-plugin/marketplace.json`) with one plugin per category and per role-based toolbox.
 - **OpenAI Codex**: plugin marketplace (`.agents/plugins/marketplace.json`); plugins carry an Agent Plugins 1.0.0 `plugin.json`.
 - **Gemini CLI**: every plugin folder is also a Gemini extension (`gemini-extension.json`). Skills are installable with `gemini skills install <repo> --path plugins/<plugin>/skills`.
 - **Microsoft 365 Copilot**: one zip per skill with `SKILL.md` at the root, for Copilot Chat skill upload and Agent Builder.
 
-> **Preview.** AI-verkstaden is an independent project. It is not endorsed by any government agency, by SKR or by any AI vendor. No skill has yet been reviewed by a human domain expert.
+> **Preview.** Skillverket is an independent project. Despite the name, it is not a Swedish government agency, and it is not endorsed by any government agency, by SKR or by any AI vendor. No skill has yet been reviewed by a human domain expert.
 
 User-facing content (skills, examples, user guides) is in Swedish. Technical documentation is partly in English, and the architecture is prepared for more languages: `name` and `summary` in metadata are bilingual, and the `languages` field supports localised variants.
 
@@ -31,7 +31,7 @@ uv venv .venv && uv pip install --python .venv/bin/python -r requirements.txt
 - **Registries**: generated as static JSON (`dist/<channel>/registry/`): catalogue, per-platform, per-category, collections, compatibility matrix, sources, licences, versions and roadmap. No server needed.
 - **Quality gates**: the validator enforces evidence for every claimed status, for example that functional test results exist and that human review is documented.
 - **Reproducible builds**: deterministic zips (fixed timestamps, sorted entries), verified in CI.
-- **Evaluation**: `tooling/aiv/evaluate.py` runs comparative tests (baseline, generic instruction, upstream skill, AI-verkstaden skill, skill plus references) with deterministic checks and a blinded LLM judge.
+- **Evaluation**: `tooling/aiv/evaluate.py` runs comparative tests (baseline, generic instruction, upstream skill, Skillverket skill, skill plus references) with deterministic checks and a blinded LLM judge.
 
 See [docs/arkitektur.md](docs/arkitektur.md) (Swedish) and the architecture decision records in `docs/adr/`.
 

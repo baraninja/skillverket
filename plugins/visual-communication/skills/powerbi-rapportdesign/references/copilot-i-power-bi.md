@@ -15,7 +15,7 @@ Läs när användaren frågar om Copilot. Uppgifterna kommer från Microsoft Lea
 - **Förbereda modellen för AI:** Microsoft rekommenderar beskrivande namn, beskrivningar, synonymer och AI-instruktioner i den semantiska modellen.
 - Den fristående Copilot-upplevelsen och Copilot i appar avvecklas enligt Microsoft.
 
-## Råd från AI-verkstaden
+## Råd från Skillverket
 
 - Copilot ersätter inte metoden: frågor per sida, mått med definition och riktning, tillgänglighet och granskning behövs ändå.
 - **Granska allt Copilot skriver.** Sammanfattningar och DAX kan vara fel. Text som tolkar data i en publicerad rapport ska granskas av verksamheten – och märkas om den är AI-genererad enligt organisationens riktlinjer.

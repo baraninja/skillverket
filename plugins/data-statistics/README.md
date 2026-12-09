@@ -1,8 +1,8 @@
-# AI-verkstaden: Data och statistik
+# Skillverket: Data och statistik
 
 Statistik, datakvalitet, visualisering, prognoser, effektutvärdering och officiella datakällor.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -28,7 +28,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add data-statistics@ai-verkstaden
+codex plugin add data-statistics@skillverket
 ```
 
 Gemini CLI:

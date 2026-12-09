@@ -1,4 +1,4 @@
-# Licensmatris för AI-verkstaden
+# Licensmatris för Skillverket
 
 Utgångspunkt: projektets innehåll föreslås CC BY 4.0 och verktyg/kod Apache-2.0 (`docs/licensmodell.md`, ej beslutat).
 

@@ -3,7 +3,7 @@ name: dokumentdesign
 description: Ger rapporter, visuella beslutsunderlag och andra Word-dokument i offentlig sektor en professionell och tillgänglig layout – formatmallar, rubrikhierarki, omslag, innehållsförteckning, faktarutor, beslutsrutor, nyckeltal, tabeller och diagram med figurnummer, källrader och alt-text, sidhuvud och sidfot. Bygger färdiga .docx-filer från en JSON-specifikation eller ett Markdown-utkast, fungerar med organisationens Word-mall eller grafiska profil, gör om en presentation till ett sammanfattande dokument och granskar befintliga dokument för tillgänglighet och struktur. Används när någon vill "göra rapporten snyggare", "sätta layouten", "göra ett visuellt beslutsunderlag", "skapa en Word-mall", "göra om bildspelet till en rapport" eller "kolla att dokumentet är tillgängligt". Skriver inte själva innehållet – det gör rapportskrivning, beslutsunderlag och tjansteskrivelse – och hittar aldrig på siffror.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.2.0
   language: sv
 ---
@@ -173,4 +173,4 @@ Rubrikfärgen sänks automatiskt till textfärg om kontrasten understiger 4,5:1.
 - `references/copilot-i-word.md` – vad Copilot i Word kan göra, fler färdiga uppmaningar och manuella steg.
 :::
 - `scripts/bygg_dokument.py` och `scripts/granska_docx.py` – skripten (python-docx; matplotlib för diagram). `scripts/aiv_design.py` – gemensamma designtokens och kontrastberäkning.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

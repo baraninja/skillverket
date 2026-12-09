@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ai-verkstaden.example/schemas/skill-metadata.schema.json",
-  "title": "AI-verkstaden skill metadata (metadata.yaml)",
+  "$id": "https://skillverket.example/schemas/skill-metadata.schema.json",
+  "title": "Skillverket skill metadata (metadata.yaml)",
   "type": "object",
   "required": [
     "id",

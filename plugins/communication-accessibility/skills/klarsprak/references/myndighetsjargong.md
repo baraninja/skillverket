@@ -1,6 +1,6 @@
 # Myndighetsjargong – vanliga ord och uttryck med enklare alternativ
 
-AI-verkstadens egen sammanställning. Listan är ett stöd, inte en förbudslista: välj alternativ efter sammanhang och mottagare. Ett ord kan vara rätt i en föreskrift men onödigt krångligt i ett brev till en invånare.
+Skillverkets egen sammanställning. Listan är ett stöd, inte en förbudslista: välj alternativ efter sammanhang och mottagare. Ett ord kan vara rätt i en föreskrift men onödigt krångligt i ett brev till en invånare.
 
 **Ord med rättslig betydelse** (markerade ⚖) ska inte bytas ut i beslut och andra rättsligt bindande texter. Förklara dem i stället. Se `references/beslut-och-juridik.md`.
 

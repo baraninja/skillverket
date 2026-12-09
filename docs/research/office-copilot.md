@@ -1,4 +1,4 @@
-# Agent Skills i Microsoft 365 Copilots Office-ytor – underlag för AI-verkstaden
+# Agent Skills i Microsoft 365 Copilots Office-ytor – underlag för Skillverket
 
 Åtkomstdatum för samtliga källor: **2026-12-08**. Sidornas egna datum (`updated_at`, "Last updated" eller publiceringsdatum) anges i källistan. Många support.microsoft.com-sidor visar inget datum; det framgår då.
 
@@ -245,7 +245,7 @@ Companion-regler: 20 filer, 5 MB per fil och 10 MB totalt.
 
 ---
 
-## 8. Konsekvenser för AI-verkstaden
+## 8. Konsekvenser för Skillverket
 
 ### 8.1 Vad en skill realistiskt kan styra
 
@@ -257,7 +257,7 @@ Companion-regler: 20 filer, 5 MB per fil och 10 MB totalt.
 | **Kräver användarhandling** | Öppna organisationsmallen innan skapande; välja Brand Kit (+ > Select brand); välja skill (+ > Choose skills / @namn); animationer, övergångar, Designer och talaranteckningar (inte dokumenterat som Copilot-förmågor); slå på Calculation = Automatic i Excel; spara och flytta genererade filer | – |
 | **Kräver admin** | Brand Kit-policyer och Official kits; OAL- och Templafy-koppling; org-distribution av skills; utgivarkategorier; Anthropic-modeller i EU (Edit with Copilot och Cowork kan påverkas); "Upload custom apps" för sideload; Information Barriers stänger ute skills | – |
 
-**Designregler för AI-verkstadens Office-skills** (slutsatser, [OVERIFIERAT] som helhet):
+**Designregler för Skillverkets Office-skills** (slutsatser, [OVERIFIERAT] som helhet):
 
 1. Skriv en kärna med bara instruktioner som fungerar i appen. Lägg skriptdelen som ett valfritt spår med tydliga villkor ("Kör `scripts/bygg_pptx.py` endast när användaren ber om en nedladdningsbar fil och du kör i Chat eller Cowork; i PowerPoint-appen: redigera presentationen direkt").
 2. Lägg ett avsnitt "Om du kör utanför appen" i varje skill, enligt Microsofts Excel-mönster.
@@ -310,15 +310,15 @@ appPackage/
   "version": "1.0.0",
   "id": "00000000-0000-0000-0000-000000000000",
   "developer": {
-    "name": "AI-verkstaden",
+    "name": "Skillverket",
     "websiteUrl": "https://example.se",
     "privacyUrl": "https://example.se/integritet",
     "termsOfUseUrl": "https://example.se/villkor"
   },
-  "name": { "short": "Presentationshjälpen", "full": "AI-verkstaden Presentationshjälpen" },
+  "name": { "short": "Presentationshjälpen", "full": "Skillverket Presentationshjälpen" },
   "description": {
     "short": "Klarspråkspresentationer för offentlig sektor",
-    "full": "Agent som bygger och granskar presentationer i klarspråk med AI-verkstadens metodskills."
+    "full": "Agent som bygger och granskar presentationer i klarspråk med Skillverkets metodskills."
   },
   "icons": { "color": "color.png", "outline": "outline.png" },
   "accentColor": "#2B579A",
@@ -347,7 +347,7 @@ Bygg med `TEAMSFX_AGENT_SKILLS=true atk add skill --from ./skills/presentation-k
 **(c) Cowork- och plugin-app-paket (även för PowerPoint-org-skills och Chat-plugins).** [OFFICIELL]
 
 ```text
-ai-verkstaden-office.zip
+skillverket-office.zip
 ├── manifest.json
 ├── color.png
 ├── outline.png
@@ -366,12 +366,12 @@ ai-verkstaden-office.zip
   "version": "1.0.0",
   "id": "00000000-0000-0000-0000-000000000000",
   "developer": {
-    "name": "AI-verkstaden",
+    "name": "Skillverket",
     "websiteUrl": "https://example.se",
     "privacyUrl": "https://example.se/integritet",
     "termsOfUseUrl": "https://example.se/villkor"
   },
-  "name": { "short": "Office-metoder", "full": "AI-verkstaden Office-metoder" },
+  "name": { "short": "Office-metoder", "full": "Skillverket Office-metoder" },
   "description": {
     "short": "Metodskills för presentationer och kalkylblad",
     "full": "Kvalitetssäkrade skills för PowerPoint och Excel i offentlig sektor."

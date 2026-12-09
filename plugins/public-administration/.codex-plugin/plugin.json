@@ -3,14 +3,14 @@
   "version": "0.1.0",
   "description": "Beslutsunderlag, remisshantering, konsekvensanalys, lagstiftningsprocesser och kommunanalys.",
   "author": {
-    "name": "AI-verkstaden"
+    "name": "Skillverket"
   },
   "license": "CC-BY-4.0",
   "skills": "./skills/",
   "interface": {
-    "displayName": "AI-verkstaden: Offentlig förvaltning och styrning",
+    "displayName": "Skillverket: Offentlig förvaltning och styrning",
     "shortDescription": "Beslutsunderlag, remisshantering, konsekvensanalys, lagstiftningsprocesser och kommunanalys.",
-    "developerName": "AI-verkstaden",
+    "developerName": "Skillverket",
     "category": "Productivity"
   }
 }

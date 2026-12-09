@@ -1,6 +1,6 @@
 # Skripten i visuell-granskning
 
-Alla skript har `--help`, skriver svenska meddelanden, gör inga nätverksanrop och skriver bara till filer som anges. De använder Pythons standardbibliotek, python-pptx (pptx) och python-docx (docx). `aiv_design.py` och `pptx_forhandsvisning.py` är delade filer från AI-verkstaden.
+Alla skript har `--help`, skriver svenska meddelanden, gör inga nätverksanrop och skriver bara till filer som anges. De använder Pythons standardbibliotek, python-pptx (pptx) och python-docx (docx). `aiv_design.py` och `pptx_forhandsvisning.py` är delade filer från Skillverket.
 
 ## Innehåll
 1. granska_pptx.py
@@ -92,8 +92,8 @@ Rapporten har också `sammanfattning` (antal per prioritet), `bilder` (ord, punk
 | Alt-text för informativa bilder | Krav (A) | WCAG 2.2 1.1.1 |
 | Meningsfull läsordning | Krav (A) | WCAG 2.2 1.3.2 |
 | Stapelaxel börjar på noll | Rekommendation | UK Analysis Function, diagramvägledning |
-| Minst 12 pt, brödtext 18 pt, högst ca 90 ord och 6 punkter per bild, 60–80 tecken per rad, högst två typsnitt | AI-verkstadens rekommendation | Etablerad praxis; justera med flaggor |
-| ΔE ≥ 12 mellan kategorifärger efter simulering | AI-verkstadens tumregel | Simulering enligt Machado m.fl. 2009 |
+| Minst 12 pt, brödtext 18 pt, högst ca 90 ord och 6 punkter per bild, 60–80 tecken per rad, högst två typsnitt | Skillverkets rekommendation | Etablerad praxis; justera med flaggor |
+| ΔE ≥ 12 mellan kategorifärger efter simulering | Skillverkets tumregel | Simulering enligt Machado m.fl. 2009 |
 
 ## 8. Kända begränsningar
 

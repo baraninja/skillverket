@@ -17,7 +17,7 @@ Exempel:
     python dax_bibliotek.py --exempel > spec.json
 
 Hittar aldrig på målvärden eller tröskelvärden: mål och skyddsgränser måste anges med källa i specifikationen.
-Endast Pythons standardbibliotek. Inga nätverksanrop. Licens CC BY 4.0, AI-verkstaden.
+Endast Pythons standardbibliotek. Inga nätverksanrop. Licens CC BY 4.0, Skillverket.
 """
 from __future__ import annotations
 
@@ -239,7 +239,7 @@ def generate(spec: dict) -> tuple[str, list[dict], list[str]]:
         rows.append({**m, "uttryck": expr, "beskrivning": m.get("beskrivning") or DESCR[m["monster"]]})
 
     lines = [f"// {spec.get('titel', 'Måttbibliotek')}",
-             "// Genererad av AI-verkstadens dax_bibliotek.py. Granska varje mått innan det används i beslutsunderlag.",
+             "// Genererad av Skillverkets dax_bibliotek.py. Granska varje mått innan det används i beslutsunderlag.",
              f"// Måtten läggs i tabellen {q_table(table)} som måste finnas i modellen.",
              "// Kör i DAX-frågevyn och välj 'Update model with changes' för att lägga in måtten i modellen.",
              "// Formatsträngar sätts i modellen (Måttverktyg > Format) – se dokumentationen.",

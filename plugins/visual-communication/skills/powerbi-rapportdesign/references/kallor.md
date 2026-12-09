@@ -1,6 +1,6 @@
 # Källor för Rapportdesign i Power BI
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Rättsliga krav
@@ -44,7 +44,7 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Alt-text anges under Format > Allmänt och har en gräns på 250 tecken; den kan göras dynamisk med DAX-mått och villkorsstyrd formatering
   - Stöder: Tabbordningen ställs in i fönstret Markering (Visa > Markering > Tabbordning); dekorativa former och bilder ska döljas i tabbordningen
   - Stöder: Power BI Desktop följer Windows högkontrastläge automatiskt; i tjänsten kan högkontrastfärger väljas under Visa > Högkontrastfärger i redigeringsläget
-  - Begränsning: Hänvisar till WCAG 2.1 för kontrast; AI-verkstaden använder WCAG 2.2 (samma kontrastkrav).
+  - Begränsning: Hänvisar till WCAG 2.1 för kontrast; Skillverket använder WCAG 2.2 (samma kontrastkrav).
 - **Power BI Desktop projects (PBIP) och Power BI Desktop project report folder (PBIR)**, ms.date 2026-09-23 (projects-report, projects-overview, projects-external-editing), kontrollerade 2026-12-08. Microsoft (2026-09-23) – https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-report
   - Stöder: PBIP och PBIR är allmänt tillgängliga och PBIR är standardformatet för rapporter
   - Stöder: PBIR är ett publikt dokumenterat format som stöder ändringar från andra program; varje fil har ett publikt JSON-schema
@@ -92,4 +92,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Kolada publicerar jämförelsegrupper 'Liknande kommuner' per verksamhetsområde (t.ex. äldreomsorg, grundskola, IFO, LSS, socioekonomi) och SKR:s kommungrupper som municipality_groups
   - Begränsning: Kontrollerat genom anrop mot openapi.json, kpi och municipality_groups 2026-12-08. Metodbeskrivningen för hur 'Liknande kommuner' tas fram har inte hittats i öppen dokumentation – kontrollera gruppens beskrivning i Kolada.
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

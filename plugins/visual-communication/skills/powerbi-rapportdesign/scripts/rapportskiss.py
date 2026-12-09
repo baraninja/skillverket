@@ -13,7 +13,7 @@ Exempel:
     python rapportskiss.py --exempel > spec.json
 
 Specifikationens fält beskrivs i references/rapportspecifikation.md och templates/rapportspecifikation.json.
-Endast Pythons standardbibliotek och aiv_design. Inga nätverksanrop. Licens CC BY 4.0, AI-verkstaden.
+Endast Pythons standardbibliotek och aiv_design. Inga nätverksanrop. Licens CC BY 4.0, Skillverket.
 """
 from __future__ import annotations
 
@@ -43,7 +43,7 @@ TYPE_SV = {"kort": "Kort", "kpi": "KPI", "stapel": "Stående stapeldiagram", "li
            "karta": "Karta", "punkt": "Punktdiagram", "ring": "Ringdiagram", "vattenfall": "Vattenfallsdiagram",
            "berattelse": "Sammanfattning (text)", "textruta": "Textruta", "utsnitt": "Utsnitt", "knapp": "Knapp",
            "sidnavigering": "Sidnavigering", "bild": "Bild", "form": "Form"}
-MAX_VISUALS = 10  # AI-verkstadens tumregel; Microsoft rekommenderar att begränsa antalet utan att ange en siffra
+MAX_VISUALS = 10  # Skillverkets tumregel; Microsoft rekommenderar att begränsa antalet utan att ange en siffra
 
 EXAMPLE = {
     "titel": "Exempelrapport", "fiktiv": True, "uttryck": "datadriven",

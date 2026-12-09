@@ -1,6 +1,6 @@
 # Rapportdesign: sidor, hierarki och visuella element
 
-Fördjupning för steg 2. Råden är AI-verkstadens rekommendationer om inget annat anges. Microsofts egna råd om tillgänglighet och prestanda finns i `tillganglighet.md` och `datamodell-och-publicering.md`.
+Fördjupning för steg 2. Råden är Skillverkets rekommendationer om inget annat anges. Microsofts egna råd om tillgänglighet och prestanda finns i `tillganglighet.md` och `datamodell-och-publicering.md`.
 
 ## Innehåll
 
@@ -36,7 +36,7 @@ Om en sida inte kan knytas till en fråga är den sannolikt inte nödvändig.
 - **Läsordning:** överst till vänster det viktigaste. Rubrik och utsnitt i översta raden, nyckeltal under, därefter diagram och sist tabeller. Tabbordningen ska följa samma ordning.
 - **Rutnät:** använd ett fast rutnät (skripten använder 12 kolumner på sidstorleken 1280 × 720) och samma marginaler på alla sidor. Lika breda nyckeltalskort i en rad.
 - **Rubriker som säger något:** "Andel utförd tid, rullande 12 månader, och mål" i stället för "Diagram 1". Undvik förkortningar.
-- **Luft:** färre element med mer luft läses snabbare än en full sida. Om en sida behöver mer än cirka tio diagram: dela upp den (tumregel från AI-verkstaden; Microsoft anger ingen siffra men rekommenderar att begränsa antalet).
+- **Luft:** färre element med mer luft läses snabbare än en full sida. Om en sida behöver mer än cirka tio diagram: dela upp den (tumregel från Skillverket; Microsoft anger ingen siffra men rekommenderar att begränsa antalet).
 - **Källrad:** varje sida har en kort källrad längst ner, med hänvisning till sidan Om data.
 
 ## 4. Val av visuellt element

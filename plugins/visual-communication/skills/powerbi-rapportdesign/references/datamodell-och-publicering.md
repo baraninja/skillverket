@@ -44,7 +44,7 @@ Enligt Microsoft Learn:
 - **Dynamisk RLS** använder `USERPRINCIPALNAME()` och en mappningstabell (användare → enhet). Mappningstabellen är i sig personuppgifter och ska hanteras därefter.
 - RLS begränsar rader, inte kolumner (för kolumner finns objektnivåsäkerhet). Microsoft 365-grupper kan inte läggas till i roller.
 
-AI-verkstadens råd:
+Skillverkets råd:
 - Utgå från behovet: behöver chefer bara se sin enhet, eller är aggregerade värden för alla enheter offentliga ändå? Fler roller ger mer förvaltning.
 - RLS skyddar **inte** mot att små tal röjer enskilda. Skydda små tal i modellen eller källan (`rojanderiskbedomning`).
 - Testa varje roll med en riktig användare med rollen Visningsprogram, inte bara med Testa som roll.
@@ -65,4 +65,4 @@ Enligt Microsofts optimeringsguide:
 - Använd snäva filter, till exempel Top N i stora tabeller.
 - Använd **Prestandaanalys** (Optimera > Prestandaanalys) för att se vilka visuella element som tar tid, och öppna deras DAX-fråga i DAX-frågevyn.
 
-AI-verkstadens råd: importläge för uppföljningsdata som uppdateras månadsvis, aggregera i källan till den granularitet rapporten behöver, och undvik beräknade kolumner som kan göras i Power Query eller källan.
+Skillverkets råd: importläge för uppföljningsdata som uppdateras månadsvis, aggregera i källan till den granularitet rapporten behöver, och undvik beräknade kolumner som kan göras i Power Query eller källan.

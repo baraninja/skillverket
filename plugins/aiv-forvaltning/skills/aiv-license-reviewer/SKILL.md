@@ -1,16 +1,16 @@
 ---
 name: aiv-license-reviewer
-description: Gör licens- och distributionsgranskning av externt material för AI-verkstaden – identifierar licens med SPDX-id på repo-, skill- och filnivå, bedömer om avsedd användning (kopiering, bearbetning, inspiration) är förenlig med projektets CC BY 4.0 för innehåll och Apache-2.0 för kod, tillämpar reglerna för ShareAlike, NonCommercial och material utan licens, hanterar attribution och NOTICE, och fyller i docs/mallar/licensgranskning.md. Används när förvaltare frågar "får vi använda …", "vilken licens har …", "licensgranska", "är det här förenligt med CC BY", "behöver vi NOTICE" eller "kan vi ta in den här skillen". Intern förvaltningsskill; ger underlag, inte juridisk rådgivning.
+description: Gör licens- och distributionsgranskning av externt material för Skillverket – identifierar licens med SPDX-id på repo-, skill- och filnivå, bedömer om avsedd användning (kopiering, bearbetning, inspiration) är förenlig med projektets CC BY 4.0 för innehåll och Apache-2.0 för kod, tillämpar reglerna för ShareAlike, NonCommercial och material utan licens, hanterar attribution och NOTICE, och fyller i docs/mallar/licensgranskning.md. Används när förvaltare frågar "får vi använda …", "vilken licens har …", "licensgranska", "är det här förenligt med CC BY", "behöver vi NOTICE" eller "kan vi ta in den här skillen". Intern förvaltningsskill; ger underlag, inte juridisk rådgivning.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
 
 # Licens- och distributionsgranskning
 
-Frågan är alltid: *får AI-verkstaden använda just det här materialet på just det här sättet, och sprida resultatet under projektets licenser?* Svaret blir ett av tre: får användas enligt avsikt, endast som inspiration, får inte användas.
+Frågan är alltid: *får Skillverket använda just det här materialet på just det här sättet, och sprida resultatet under projektets licenser?* Svaret blir ett av tre: får användas enligt avsikt, endast som inspiration, får inte användas.
 
 ## När skillen passar – och inte
 
@@ -19,7 +19,7 @@ Passar: inför import av en extern skill, när externa referenser, mallar eller 
 Passar inte:
 - Hela importflödet → `aiv-skill-importer` (som använder denna granskning som grind).
 - Upphovsrättsfrågor i en kommuns eller myndighets egen verksamhet → jurist.
-- Själva licensvalet för AI-verkstaden → förvaltningsgruppen (`docs/licensmodell.md` är en rekommendation, inte ett beslut).
+- Själva licensvalet för Skillverket → förvaltningsgruppen (`docs/licensmodell.md` är en rekommendation, inte ett beslut).
 
 ## Grundregler
 
@@ -65,5 +65,5 @@ Förvaltaren godkänner varje slutsats "får användas" innan material förs in.
 
 ## Referensfiler
 
-- `references/licensmatris.md` – vad vanliga licenser tillåter och kräver i AI-verkstaden. Läs i steg 3–4.
+- `references/licensmatris.md` – vad vanliga licenser tillåter och kräver i Skillverket. Läs i steg 3–4.
 - `examples/exempel.md` – tre korta granskningar.

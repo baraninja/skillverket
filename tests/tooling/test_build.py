@@ -8,7 +8,7 @@ from tooling.aiv.evaluate import case_passed, run_checks
 def test_normalized_package_injects_shared_files(tmp_path):
     pkg = build.normalized_package(load(PILOT), tmp_path)
     assert (pkg / "SKILL.md").exists()
-    assert (pkg / "references" / "ai-verkstaden-principer.md").exists()
+    assert (pkg / "references" / "skillverket-principer.md").exists()
     assert (pkg / "references" / "kallor.md").read_text(encoding="utf-8").startswith("# Källor")
     assert (pkg / "LICENSE.txt").exists()
     assert not (pkg / "tests").exists()

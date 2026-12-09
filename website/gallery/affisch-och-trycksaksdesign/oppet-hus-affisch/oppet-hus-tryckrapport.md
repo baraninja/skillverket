@@ -1,6 +1,6 @@
 # Tryckrapport – Välkommen till nya biblioteket i Norrby
 
-Skapad 2026-12-09 med AI-verkstadens trycksak.py. Kontrollera alltid med tryckeriets egna krav.
+Skapad 2026-12-09 med Skillverkets trycksak.py. Kontrollera alltid med tryckeriets egna krav.
 
 ## Format
 
@@ -39,7 +39,7 @@ Tumregeln är en grov uppskattning. Skriv ut i full storlek och läs på det avs
 - Adress: https://www.exempelkommun.se/bibliotek
 - Version 3 (29 × 29 moduler), felkorrigering M (cirka 15 %)
 - Tryckt storlek 50.0 mm inklusive tyst zon (minst 50.0 mm för läsavstånd 0.5 m)
-- Kodad med AI-verkstadens egen kodare (aiv_qr.py). **Testa den tryckta koden med minst två mobiler före tryck.**
+- Kodad med Skillverkets egen kodare (aiv_qr.py). **Testa den tryckta koden med minst två mobiler före tryck.**
 - Adressen står också i klartext under koden, så att den fungerar utan kamera.
 
 ## Före tryck – checklista

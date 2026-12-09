@@ -3,7 +3,7 @@ name: tjansteskrivelse
 description: Skriver och granskar tjänsteskrivelser, tjänsteutlåtanden och andra nämndunderlag i kommuner och regioner – ärenderubrik, sammanfattning, förslag till beslut med exakta beslutssatser, bakgrund, ärendets beredning, bedömning, konsekvenser (ekonomi, barn, jämställdhet, miljö med flera när de är relevanta), beslutsunderlag och bilagor samt expediering. Används när någon säger "skriv en tjänsteskrivelse", "ärende till nämnden", "nämndunderlag", "förslag till beslut", "beslutssatser", "tjänsteutlåtande" eller "underlag till kommunstyrelsen". Bygger på kommunallagens regler om beredning, jäv och delegation och skriver klarspråk. Fattar inga beslut och tar inte politisk ställning.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -111,4 +111,4 @@ Se `references/kvalitetskriterier.md`. Minst: beslutssatserna är begripliga fri
 - `templates/tjansteskrivelse.md` – standardmall.
 - `examples/exempel.md` – exempel: kultur- och fritidsnämnden föreslår nya taxor för idrottshallar.
 - `references/kallor.md` – källor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.

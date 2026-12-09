@@ -1,6 +1,6 @@
 # Kommunikationsplanering: budskap, målgrupp, kanal, uttryck
 
-Fördjupning för steg 1–2. Metoden är AI-verkstadens sammanställning av vedertagen kommunikationsplanering. Lagkrav anges med källa.
+Fördjupning för steg 1–2. Metoden är Skillverkets sammanställning av vedertagen kommunikationsplanering. Lagkrav anges med källa.
 
 ## Innehåll
 

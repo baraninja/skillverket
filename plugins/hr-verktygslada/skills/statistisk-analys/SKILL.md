@@ -3,7 +3,7 @@ name: statistisk-analys
 description: Planerar, genomför och tolkar statistiska analyser för offentlig sektor – metodval utifrån fråga och datatyp, beskrivande statistik, spridning, gruppjämförelser, tidsserier, samband, linjär och logistisk regression, konfidensintervall, effektstorlekar, p-värden och multipla test, antagandekontroll och diagramval. Används när någon vill "analysera siffrorna", "jämföra kommunerna", "se om skillnaden är signifikant", "förklara variationen", tolka en tabell eller ett regressionsresultat, eller skriva resultat begripligt för nämnd och ledning. Hanterar totalundersökningar av kommundata, små tal och slumpvariation i små kommuner samt åldersstandardisering. Räknar bara med verktyg och visar koden – hittar aldrig på resultat.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -125,5 +125,5 @@ Ange alltid att: (1) en person med statistisk kompetens ska granska metodval, ko
 - `templates/analysplan.md` – mall för analysplan.
 - `templates/resultatredovisning.md` – formuleringar för resultat i klarspråk.
 - `references/kallor.md` – metodkällor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.
 - `examples/exempel.md` – exempel: fallolyckor bland äldre i fem kommuner.

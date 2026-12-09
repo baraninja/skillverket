@@ -17,7 +17,7 @@ Användning:
     python bygg_webbpresentation.py spec.json --out presentation.html
     python bygg_webbpresentation.py spec.json --out artikel.html --uttryck redaktionell
 
-Endast Pythons standardbibliotek (+ aiv_design.py i samma mapp). AI-verkstaden, licens CC BY 4.0.
+Endast Pythons standardbibliotek (+ aiv_design.py i samma mapp). Skillverket, licens CC BY 4.0.
 """
 from __future__ import annotations
 
@@ -669,7 +669,7 @@ def build_deck(spec: dict, t: dict, spec_dir: Path, motion: str) -> str:
     return f"""<!DOCTYPE html>
 <html lang="{E(spec.get('sprak', 'sv'))}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{E(title)}</title><meta name="generator" content="AI-verkstaden bygg_webbpresentation.py">
+<title>{E(title)}</title><meta name="generator" content="Skillverket bygg_webbpresentation.py">
 <style>{css(t, motion)}</style></head>
 <body>
 <a class="skip" href="#overview" onclick="return false">Tryck O för översikt och ? för hjälp</a>
@@ -762,7 +762,7 @@ def build_scrolly(spec: dict, t: dict, spec_dir: Path, motion: str) -> str:
     return f"""<!DOCTYPE html>
 <html lang="{E(spec.get('sprak', 'sv'))}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(title)}</title>
-<meta name="generator" content="AI-verkstaden bygg_webbpresentation.py"><style>{css(t, motion)}</style></head>
+<meta name="generator" content="Skillverket bygg_webbpresentation.py"><style>{css(t, motion)}</style></head>
 <body><div class="sprogress" aria-hidden="true"></div><main class="article">{''.join(blocks)}</main>
 <script>var MOTION={json.dumps(motion)};{JS_SCROLLY}</script></body></html>"""
 

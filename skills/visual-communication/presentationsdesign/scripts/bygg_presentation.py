@@ -12,7 +12,7 @@ Användning:
     python bygg_presentation.py --layouter        # listar layouter och fält
 
 Kräver python-pptx (finns i Microsoft 365 Copilots kodmiljö). Inga nätverksanrop.
-AI-verkstaden, licens CC BY 4.0.
+Skillverket, licens CC BY 4.0.
 """
 from __future__ import annotations
 
@@ -204,7 +204,7 @@ class Bygge:
         core.author = self.spec.get("forfattare", "")
         core.language = "sv-SE"
         core.subject = self.spec.get("amne", "")
-        core.keywords = "AI-verkstaden; presentationsdesign"
+        core.keywords = "Skillverket; presentationsdesign"
 
     def _write_theme(self):
         """Skriver temats färger och typsnitt till ppt/theme så att PowerPoints färg- och typsnittsval följer temat."""
@@ -219,7 +219,7 @@ class Bygge:
                   "accent4": pal[3 % len(pal)], "accent5": pal[4 % len(pal)], "accent6": pal[5 % len(pal)],
                   "hlink": self.t["accent"], "folHlink": self.t["muted"]}
         cs = root.find(f".//{a}clrScheme")
-        cs.set("name", f"AI-verkstaden {self.expr}")
+        cs.set("name", f"Skillverket {self.expr}")
         for tag, val in colors.items():
             el = cs.find(f"{a}{tag}")
             if el is None:
@@ -228,7 +228,7 @@ class Bygge:
                 el.remove(child)
             etree.SubElement(el, f"{a}srgbClr", val=val.lstrip("#").upper())
         fs = root.find(f".//{a}fontScheme")
-        fs.set("name", f"AI-verkstaden {self.expr}")
+        fs.set("name", f"Skillverket {self.expr}")
         fs.find(f"{a}majorFont/{a}latin").set("typeface", self.font_h)
         fs.find(f"{a}minorFont/{a}latin").set("typeface", self.font_b)
         part._blob = etree.tostring(root, xml_declaration=True, encoding="UTF-8", standalone=True)

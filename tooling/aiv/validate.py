@@ -1,6 +1,6 @@
 """Strukturell validering av skills, källor och register.
 
-Kontrollerar Agent Skills-formatet, AI-verkstadens metadatakontrakt, referenser,
+Kontrollerar Agent Skills-formatet, Skillverkets metadatakontrakt, referenser,
 testfall, licenser, storlekar och att påstådd status har belägg.
 """
 from __future__ import annotations

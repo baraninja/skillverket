@@ -1,4 +1,4 @@
-"""AI-verkstadens kartmotor för kartor på lokal nivå (DeSO, RegSO, tillgänglighet) i SWEREF 99 TM.
+"""Skillverkets kartmotor för kartor på lokal nivå (DeSO, RegSO, tillgänglighet) i SWEREF 99 TM.
 
 Innehåll
 * Geometri: ytor, punkt-i-polygon, etikettpunkt (polylabel-liknande), gemensamma gränser
@@ -11,7 +11,7 @@ Innehåll
 * Kartelement: rubrik, teckenförklaring, skalstock, norrpil och källrader.
 
 Används av skillsen deso-regso-kartor och tillganglighetskartor. Källa: shared/scripts/aiv_lokalkarta.py
-i AI-verkstaden. Licens CC BY 4.0.
+i Skillverket. Licens CC BY 4.0.
 """
 from __future__ import annotations
 

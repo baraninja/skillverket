@@ -1,6 +1,6 @@
 # Källor för Upstream-bevakning (förvaltning)
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Etablerad praxis
@@ -25,4 +25,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: De främsta riskerna för AI-agenter inkluderar kapning av agentens mål (ASI01), missbruk av verktyg (ASI02) och identitets- och behörighetsmissbruk (ASI03)
   - Begränsning: Fullständig lista ska läsas på källan; ny version kan komma 2027.
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

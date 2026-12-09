@@ -22,7 +22,7 @@ Förändringsledning är ett fält där praktikerlitteratur, konsultmodeller och
 | Rättsliga krav | MBL, arbetsmiljölagen, AFS 2023:1, AFS 2023:2 | Ska följas; skrivs som krav |
 | Forskningsbaserad metodik | Implementeringsforskning (NIRN, CFIR 2.0), beredskapsteori (Weiner), översikter av förändringsforskning | Används som analysstöd; reservationer om överförbarhet |
 | Praktikerramverk | Kotters åtta steg, ADKAR, populariserade versioner av Lewins tre steg | Kan användas som checklista; märks som praktikerramverk med begränsat empiriskt stöd |
-| Egen rekommendation | AI-verkstadens råd | Märks som rekommendation |
+| Egen rekommendation | Skillverkets råd | Märks som rekommendation |
 
 Stouten, Rousseau och De Cremer (2018) jämförde populära förändringsmodeller med forskningslitteraturen. De konstaterar att de populära modellerna i liten utsträckning har prövats empiriskt som helhet, men att flera av deras inslag har stöd i forskning. De sammanfattar evidensbaserade principer, bland annat noggrann diagnos av problemet, bedömning av beredskap, val av insatser med stöd i forskning, ledarskap och kommunikation av en tydlig riktning, användning av sociala nätverk i organisationen, stöd till medarbetare under förändringen och att förankra förändringen i ordinarie strukturer.
 

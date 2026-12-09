@@ -13,7 +13,7 @@ Exempel:
     python pbi_tema.py skapa --profil profil.json --spec tillagg.json --ut tema.json
     python pbi_tema.py kontrollera tema.json [--schema reportThemeSchema-2.160.json]
 
-Endast Pythons standardbibliotek och aiv_design. Inga nätverksanrop. Licens CC BY 4.0, AI-verkstaden.
+Endast Pythons standardbibliotek och aiv_design. Inga nätverksanrop. Licens CC BY 4.0, Skillverket.
 """
 from __future__ import annotations
 
@@ -126,7 +126,7 @@ def build_theme(expression: str = "institutionell", profile: dict | None = None,
         if k in spec and sentiment[k] != spec[k]:
             notes.append(f"{k}: {spec[k]} justerad till {sentiment[k]} för att nå 3:1 mot bakgrunden.")
 
-    name = spec.get("name") or (f"{(profile or {}).get('name')} – Power BI" if profile else f"AI-verkstaden {expression}")
+    name = spec.get("name") or (f"{(profile or {}).get('name')} – Power BI" if profile else f"Skillverket {expression}")
     if profile and profile.get("fictional"):
         name += " (fiktiv)"
 

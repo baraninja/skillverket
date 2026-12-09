@@ -10,7 +10,7 @@ def main(argv=None):
         import importlib
         mod = importlib.import_module(f".{passthrough[argv[0]]}", __package__)
         return mod.main(argv[1:])
-    p = argparse.ArgumentParser(prog="aiv", description="AI-verkstadens bygg- och kvalitetsverktyg")
+    p = argparse.ArgumentParser(prog="aiv", description="Skillverkets bygg- och kvalitetsverktyg")
     sub = p.add_subparsers(dest="cmd", required=True)
     sub.add_parser("validate", help="Strukturell validering av skills, källor och register")
     b = sub.add_parser("build", help="Generera register, plattformspaket och webbplats")

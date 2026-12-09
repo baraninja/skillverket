@@ -1,5 +1,5 @@
 // Hemtjänstuppföljning – måttbibliotek (Exempelkommun)
-// Genererad av AI-verkstadens dax_bibliotek.py. Granska varje mått innan det används i beslutsunderlag.
+// Genererad av Skillverkets dax_bibliotek.py. Granska varje mått innan det används i beslutsunderlag.
 // Måtten läggs i tabellen 'Mått' som måste finnas i modellen.
 // Kör i DAX-frågevyn och välj 'Update model with changes' för att lägga in måtten i modellen.
 // Formatsträngar sätts i modellen (Måttverktyg > Format) – se dokumentationen.

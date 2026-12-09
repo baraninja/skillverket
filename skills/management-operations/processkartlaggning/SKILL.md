@@ -3,7 +3,7 @@ name: processkartlaggning
 description: Kartlägger och analyserar verksamhetsprocesser i offentlig sektor – avgränsning med start, slut, kund och värde, SIPOC, nuläge och önskat läge, aktiviteter, beslutspunkter, roller och ansvar (RACI), informationsflöden, överlämningar, flaskhalsar, dubbelarbete, ledtider, väntetider och flödeseffektivitet. Används när någon vill rita eller beskriva ett flöde, kartlägga ett arbetssätt eller en ärendeprocess, förstå varför handläggningen tar lång tid, ta fram en simbana eller ett processflöde, förbereda en processworkshop eller ta fram en förbättringslogg. Levererar SIPOC-tabell, simbanor som tabell och Mermaid-kod samt förbättringsförslag. Leanmetoder presenteras med forskningens reservationer.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.1
   language: sv
 ---
@@ -132,6 +132,6 @@ Ange alltid att:
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `references/begransningar.md` – vad AI-stödet inte kan eller ska göra.
 - `references/kallor.md` – metodkällor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.
 - `templates/sipoc.md`, `templates/simbana.md`, `templates/forbattringslogg.md` – mallar.
 - `examples/exempel.md` – exempel: handläggning av bygglov för enbostadshus i en fiktiv kommun.

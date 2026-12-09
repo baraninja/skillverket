@@ -1,4 +1,4 @@
-# Distribuera AI-verkstaden i Microsoft 365
+# Distribuera Skillverket i Microsoft 365
 
 Guide för IT-administratörer.
 

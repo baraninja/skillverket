@@ -1,6 +1,6 @@
 # Källor för Förbättring av befintliga presentationer
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Rättsliga krav
@@ -60,4 +60,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Office Open XML är filformatet för .docx, .xlsx och .pptx, standardiserat som ECMA-376 och ISO/IEC 29500
   - Begränsning: Detaljregler om elementordning, teman, fält och formatmallar har kontrollerats i skripten men inte återgetts från standarden.
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

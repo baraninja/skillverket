@@ -3,7 +3,7 @@ name: nyttorealisering
 description: Stödjer nyttorealisering i offentlig verksamhet – identifierar nyttor och negativa effekter med nyttokedjor, tar fram nyttoprofiler med indikatorer, nollmätning och målvärden, utser nyttoägare i linjen, gör nyttorealiseringsplan och nyttoregister och planerar uppföljning efter projektets slut. Används när någon frågar vilken nytta ett projekt eller en digitalisering ger, ska göra en nyttoanalys, nyttokalkyl eller effekthemtagning, behöver mäta och följa upp nyttor, eller undrar varför förväntade effekter uteblev. Utgår från Diggs vägledning i nyttorealisering och internationell praxis och skiljer kvalitativa nyttor från beräknade.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -91,4 +91,4 @@ Ange att: (1) nyttoägarna ska acceptera sina nyttor och målvärden, (2) beräk
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `templates/nyttoprofil.md` och `templates/nyttorealiseringsplan.md` – mallar.
 - `examples/exempel.md` – exempel: digital signering av beslut i socialtjänsten.
-- `references/kallor.md` och `references/ai-verkstaden-principer.md`.
+- `references/kallor.md` och `references/skillverket-principer.md`.

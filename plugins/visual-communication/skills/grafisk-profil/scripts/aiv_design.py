@@ -1,10 +1,10 @@
-"""AI-verkstadens gemensamma designkärna: designuttryck, färgskalor, kontrast och textmått.
+"""Skillverkets gemensamma designkärna: designuttryck, färgskalor, kontrast och textmått.
 
 Endast Pythons standardbibliotek, så att modulen fungerar både i CLI-miljöer och i
 Microsoft 365 Copilots kodmiljö (utan nätverk och utan paketinstallation).
 
 Används av skripten för presentationer, infografik, diagram, kartor, dashboards och
-visuell granskning. Källa: shared/scripts/aiv_design.py i AI-verkstaden. Licens CC BY 4.0.
+visuell granskning. Källa: shared/scripts/aiv_design.py i Skillverket. Licens CC BY 4.0.
 
 Exempel:
     from aiv_design import theme, contrast_ratio, sequential

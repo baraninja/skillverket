@@ -3,7 +3,7 @@ name: budgetanalys
 description: Stödjer budgetanalys och ekonomisk uppföljning i kommun, region och statlig myndighet – budget mot utfall, avvikelseanalys, helårsprognos, volym- och priseffekter, kostnadsdrivare, åtgärder vid underskott, balanskravet, resultatreserv, finansiella mål för god ekonomisk hushållning, skatteunderlagsprognoser och statsbidrag, samt anslag, anslagssparande och avgifter för statliga myndigheter. Används när någon säger "månadsuppföljning", "budgetavvikelse", "prognos för helåret", "varför går vi back", "delårsrapport", "budgetunderlag", "ekonomisk rapport till nämnden", "anslagsuppföljning" eller "underskott – vilka åtgärder". Räknar bara på underlag som finns och märker antaganden.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -83,6 +83,6 @@ Ange alltid att: (1) **controller eller ekonom** stämmer av siffror mot ekonomi
 - `references/svensk-kontext.md` – kommunallagen 11 kap., balanskrav, resultatreserv, delårsrapport, skatteunderlag, statsbidrag; statens anslags- och avgiftsregler, budgetunderlag.
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `references/begransningar.md` – vad AI-stödet inte kan eller ska göra.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer.
 - `templates/ekonomisk-uppfoljning.md` – mall för uppföljning med prognos.
 - `examples/exempel.md` – exempel: socialnämnden i Norrby kommun, augustiprognos (syntetiskt).

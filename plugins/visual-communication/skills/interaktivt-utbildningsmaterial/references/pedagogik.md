@@ -1,6 +1,6 @@
 # Pedagogik – korta moduler som ger lärande
 
-Läs när du planerar modulen (steg 1 och 3). Råden är AI-verkstadens sammanfattning; forskningsstödet anges där det finns.
+Läs när du planerar modulen (steg 1 och 3). Råden är Skillverkets sammanfattning; forskningsstödet anges där det finns.
 
 ## Lärandemål
 

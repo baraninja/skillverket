@@ -15,7 +15,7 @@
 | `baseline` | Modellen utan skill (neutral systemprompt) |
 | `generic` | Enkel generell instruktion om offentlig sektor, saklighet och källor |
 | `upstream` | Extern skill som systemprompt (endast om licensen tillåter) |
-| `skill` | AI-verkstadens SKILL.md + gemensamma principer |
+| `skill` | Skillverkets SKILL.md + gemensamma principer |
 | `skill-refs` | Som `skill`, plus alla referensfiler och mallar inlästa |
 | med verktyg | Testas i plattformstester (Claude Code, Codex m.fl. med kodexekvering och sök) |
 

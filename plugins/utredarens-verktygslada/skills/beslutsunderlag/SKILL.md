@@ -3,7 +3,7 @@ name: beslutsunderlag
 description: Tar fram beslutsunderlag för kommun, region och statlig myndighet – problemformulering, bakgrund och nuläge, mål, alternativ inklusive nollalternativ, bedömningskriterier, underlag och evidens, avvägningar, konsekvenser, risker och osäkerheter, rekommendation, förslag till beslut (beslutssatser) och ledningssammanfattning. Används när någon ska skriva en tjänsteskrivelse eller ett tjänsteutlåtande till nämnd eller styrelse, ett nämndunderlag, en beslutspromemoria eller ett underlag till ledningsgrupp, eller vill jämföra handlingsalternativ inför ett beslut. Skiljer förvaltningens förslag från det politiska beslutet och tillskriver aldrig någon ståndpunkter som inte finns i underlaget.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -128,6 +128,6 @@ Ange alltid att: (1) **ansvarig handläggare och chef** granskar sakuppgifter, s
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `references/begransningar.md` – vad AI-stödet inte ska göra i ett beslutsunderlag.
 - `references/kallor.md` – metodkällor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.
 - `templates/tjansteskrivelse.md`, `templates/beslutspromemoria.md`, `templates/ledningssammanfattning.md` – mallar.
 - `examples/exempel.md` – exempel: samlokalisering av fritidsgårdar i Norrby kommun (syntetiskt).

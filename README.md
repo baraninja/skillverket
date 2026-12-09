@@ -1,8 +1,8 @@
-# AI-verkstaden
+# Skillverket
 
 **En öppen, kvalitetssäkrad och leverantörsoberoende marketplace för AI-skills i offentlig sektor.**
 
-AI-verkstaden samlar arbetsmetoder, så kallade *skills*, för utredning, analys, statistik, styrning, kommunikation och verksamhetsutveckling i svenska kommuner, regioner och myndigheter. En skill är en mapp med instruktioner, metodstöd, mallar och exempel. En AI-assistent läser in skillen när den behövs. Samma metod fungerar i:
+Skillverket samlar arbetsmetoder, så kallade *skills*, för utredning, analys, statistik, styrning, kommunikation och verksamhetsutveckling i svenska kommuner, regioner och myndigheter. En skill är en mapp med instruktioner, metodstöd, mallar och exempel. En AI-assistent läser in skillen när den behövs. Samma metod fungerar i:
 
 | Plattform | Distribution | Status |
 |---|---|---|
@@ -13,7 +13,7 @@ AI-verkstaden samlar arbetsmetoder, så kallade *skills*, för utredning, analys
 
 Se [docs/plattformar.md](docs/plattformar.md) för detaljer om vad som är verifierat per plattform.
 
-> **Förhandsversion.** AI-verkstaden är ett självständigt projekt och är inte godkänt av någon myndighet, SKR eller AI-leverantör. Skills är stöd för människor, inte beslut. Ingen skill är ännu mänskligt metodgranskad. Se [kvalitetsstatus](#kvalitet-och-status).
+> **Förhandsversion.** Skillverket är ett självständigt projekt. Trots namnet är det ingen myndighet, och det är inte godkänt av någon myndighet, SKR eller AI-leverantör. Skills är stöd för människor, inte beslut. Ingen skill är ännu mänskligt metodgranskad. Se [kvalitetsstatus](#kvalitet-och-status).
 
 ## Snabbstart
 
@@ -21,14 +21,14 @@ Se [docs/plattformar.md](docs/plattformar.md) för detaljer om vad som är verif
 
 ```text
 /plugin marketplace add baraninja/ai-verkstaden
-/plugin install utredarens-verktygslada@ai-verkstaden
+/plugin install utredarens-verktygslada@skillverket
 ```
 
 **Codex**
 
 ```bash
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add utredarens-verktygslada@ai-verkstaden
+codex plugin add utredarens-verktygslada@skillverket
 ```
 
 **Gemini CLI**
@@ -45,7 +45,7 @@ Fullständiga instruktioner finns i [docs/installation.md](docs/installation.md)
 
 - **Verksamhetsskills** i elva kategorier. Fullständig lista finns i [docs/katalog.md](docs/katalog.md).
 - **Verktygslådor** för yrkesroller: utredare, analytiker, chefer, HR, kommunikatörer, digitaliseringsstrateger, ekonomer och upphandlare, informationsförvaltare och verksamhetsutvecklare.
-- **Förvaltningsskills** som hjälper AI-agenter att utveckla, granska, testa och publicera AI-verkstaden.
+- **Förvaltningsskills** som hjälper AI-agenter att utveckla, granska, testa och publicera Skillverket.
 - **Källregister** med lagar, vägledningar, standarder och forskning (`sources/`).
 - **Upstream-register** över externa skillbibliotek med licens- och säkerhetsbedömning ([UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md)).
 - **Roadmap** med 145 planerade skills ([registry/roadmap.yaml](registry/roadmap.yaml)).

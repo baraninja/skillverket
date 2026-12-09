@@ -42,7 +42,7 @@ SAKNAS = {"", "-", "–", "saknas", "NA", "na", "N/A", "Missing", "missing", "."
 def find_resource(rel: str) -> Path:
     """Hittar en paketresurs (t.ex. assets/geodata/kommuner.json) relativt skriptets plats.
 
-    I ett byggt paket ligger den i <paket>/<rel>. I AI-verkstadens källträd ligger den under
+    I ett byggt paket ligger den i <paket>/<rel>. I Skillverkets källträd ligger den under
     shared/<rel>; då söks uppåt i katalogträdet."""
     here = Path(__file__).resolve().parent
     cands = [here.parent / rel, here / rel]

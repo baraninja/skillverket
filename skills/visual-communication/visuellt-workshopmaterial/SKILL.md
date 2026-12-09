@@ -3,7 +3,7 @@ name: visuellt-workshopmaterial
 description: Producerar visuellt material för workshoppar och möten i offentlig sektor – arbetsblad och canvas i A3 eller A4 (intressentkarta, påverkan–intresse, kundresa med känslokurva, prioriteringsmatris nytta–insats, SWOT, retrospektiv, egna fyrfält), prickröstningstavlor med numrerade och slumpade alternativ, facilitatorsbilder med agenda och instruktioner, samt filer för digitala whiteboards. Levererar utskriftsfärdig PDF, SVG, redigerbar PowerPoint och draw.io. Används när någon vill "göra arbetsblad till workshoppen", "skriva ut en canvas i A3", "en intressentkarta att fylla i", "en tavla för prickröstning", "facilitatorsbilder", "en mall till Miro eller Whiteboard" eller "en kundresa vi kan fylla i tillsammans". Hur workshoppen läggs upp hör till metodskillen workshopdesign; den här skillen producerar materialet.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -102,4 +102,4 @@ Se `references/kvalitetskriterier.md`.
 - `references/specifikation.md` – alla fält per materialtyp och för facilitatorsbilderna. Läs vid steg 3.
 - `references/digitala-whiteboards.md` – draw.io, PNG som bakgrund och vad som går att säga om Miro, Mural och Whiteboard. Läs vid steg 5.
 - `references/kvalitetskriterier.md` – checklista före leverans. Läs vid steg 6.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

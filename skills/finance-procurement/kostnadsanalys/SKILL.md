@@ -3,7 +3,7 @@ name: kostnadsanalys
 description: Gör kostnadsanalyser för kommun, region och statlig myndighet – kostnadsbegrepp (direkta och indirekta, fasta och rörliga, marginalkostnad, alternativkostnad), fullständig kostnadskalkyl och självkostnad för taxor och avgifter (självkostnadsprincipen i kommunallagen, full kostnadstäckning i avgiftsförordningen), fördelning av overhead, aktivitetsbaserad kalkyl, styckkostnader som kostnad per brukare, elev eller ärende, kostnad för en process och användning av Räkenskapssammandraget och Kolada. Används när någon frågar "vad kostar det", "kostnad per brukare", "självkostnadskalkyl", "räkna fram taxan", "vad kostar ett ärende", "vad sparar vi om vi lägger ned", "overhead" eller "varför är våra kostnader högre". Redovisar fördelningsval och osäkerhet och hittar aldrig på belopp.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -81,6 +81,6 @@ Ange alltid att: (1) **ekonom/controller** kontrollerar underlaget, nycklarna oc
 - `references/svensk-kontext.md` – självkostnadsprincipen, avgiftsförordningen, kapitalkostnader, KPB, RS och Kolada.
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `references/begransningar.md` – vad AI-stödet inte kan eller ska göra.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer.
 - `templates/kostnadskalkyl.md` – mall för kostnadskalkyl.
 - `examples/exempel.md` – exempel: kostnad per bygglovsärende i Norrby kommun (syntetiskt).

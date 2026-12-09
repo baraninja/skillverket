@@ -3,7 +3,7 @@ name: offentlighet-sekretess
 description: Ger en strukturerad, preliminär analys inför prövning av en begäran om att ta del av allmän handling – är det en handling, är den allmän (förvarad, inkommen eller upprättad enligt TF 2 kap.), vilka sekretessbestämmelser i OSL kan vara aktuella, rakt eller omvänt skaderekvisit, menprövning, maskering, förbehåll, skyndsamhet, sökandens anonymitet, sekretessbrytande regler och uppgiftsskyldighet. Används när någon har fått en begäran om allmän handling, ska "pröva utlämnande", "maska" eller "sekretesspröva" en handling, undrar om ett utkast eller en minnesanteckning är allmän handling eller hur ett avslag ska motiveras. Fattar aldrig beslut – prövningen görs av behörig tjänsteperson eller myndigheten.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -84,4 +84,4 @@ Föreslå: utlämnande i sin helhet, med maskering (ange vilka uppgifter och var
 - `references/begransningar.md` – vad AI-stödet inte ska göra.
 - `templates/preliminar-analys.md` – mall för preliminär analys.
 - `examples/exempel.md` – exempel: begäran om e-post i ett skolärende i Åsby kommun.
-- `references/kallor.md` och `references/ai-verkstaden-principer.md` – källor och gemensamma principer.
+- `references/kallor.md` och `references/skillverket-principer.md` – källor och gemensamma principer.

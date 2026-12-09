@@ -3,7 +3,7 @@ name: dashboarddesign
 description: Utformar och bygger dashboards för verksamhetsuppföljning i kommuner, regioner och myndigheter – från syfte, målgrupp och urval av nyckeltal till layout (översikt före detalj), nyckeltalsrutor med jämförelse mot mål, föregående period och riket, sparklines, statusmarkering som inte bara bygger på färg, filter, uppdateringsrytm och noter om datakvalitet. Ett skript gör en fristående interaktiv HTML-dashboard från CSV eller JSON med filter för enhet och period, rutor, linje- och stapeldiagram, tabell, CSV-export och utskriftsvy utan externa resurser. Ger också anvisningar för dashboards i Excel med Copilot och en kort jämförelse med Power BI. Används när någon vill "bygga en dashboard", "följa upp nyckeltal", "månadsuppföljning", "styrkort", "visa KPI:er för nämnden" eller undrar vilka mått och vilken layout en uppföljning ska ha. Hittar aldrig på värden, mål eller status.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -105,4 +105,4 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: varje mått har definition
 - `references/excel-och-powerbi.md` – dashboards i Excel med Copilot (pivottabeller, diagram, utsnitt, villkorsstyrd formatering) och när Power BI passar bättre. Läs när användaren arbetar i Excel eller Power BI.
 - `templates/dashboardplan.md` – mall för syfte, målgrupp, nyckeltal och förvaltning.
 - `scripts/bygg_dashboard.py` – bygger dashboarden; `scripts/aiv_design.py` – gemensamma designuttryck, färger och kontrast.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

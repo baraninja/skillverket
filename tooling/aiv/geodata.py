@@ -1,4 +1,4 @@
-"""Genererar AI-verkstadens svenska geodata (shared/assets/geodata/) från SCB:s öppna filer.
+"""Genererar Skillverkets svenska geodata (shared/assets/geodata/) från SCB:s öppna filer.
 
 Indata (laddas ned manuellt, se docs/research/svenska-geodata.md):
   --shape   mapp med uppackade SCB "Digitala gränser" (Kommun_Sweref99TM, LanSweref99TM, LAomraden_2024_Sweref99tm)

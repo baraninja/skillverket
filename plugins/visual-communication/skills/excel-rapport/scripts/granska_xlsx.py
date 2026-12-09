@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Granska en Excel-arbetsbok (.xlsx) för vanliga fel i rapporter och dashboards.
 
-Del av AI-verkstadens skill excel-rapport. Licens CC BY 4.0.
+Del av Skillverkets skill excel-rapport. Licens CC BY 4.0.
 
 Kontrollerar:
   - hårdkodade tal i områden som annars består av formler (någon har skrivit över en formel)

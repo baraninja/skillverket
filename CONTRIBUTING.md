@@ -1,6 +1,6 @@
-# Bidra till AI-verkstaden
+# Bidra till Skillverket
 
-Tack för att du vill bidra! AI-verkstaden ska kunna utvecklas gemensamt av kommuner, regioner, myndigheter, forskare och andra. Du behöver inte kunna programmera: verksamhetskunskap, testfall och metodgranskning är minst lika värdefulla som kod.
+Tack för att du vill bidra! Skillverket ska kunna utvecklas gemensamt av kommuner, regioner, myndigheter, forskare och andra. Du behöver inte kunna programmera: verksamhetskunskap, testfall och metodgranskning är minst lika värdefulla som kod.
 
 > Repositoryt är ännu privat. Processen nedan beskriver hur bidrag hanteras och förbereder för öppen publicering.
 

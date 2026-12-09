@@ -156,7 +156,7 @@
 | Visuellt workshop- och mötesmaterial | `visuellt-workshopmaterial` | 0.1.0 | Strukturellt verifierad | 2–3 | lag | 14 |
 | Webbpresentationer och scrollytelling | `webbpresentation` | 0.2.0 | Strukturellt verifierad | 2–3 | medel | 13 |
 
-## Förvaltning av AI-verkstaden (intern)
+## Förvaltning av Skillverket (intern)
 
 | Skill | Id | Version | Status | Nivå | Risk | Testfall |
 |---|---|---|---|---|---|---|

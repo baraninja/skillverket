@@ -3,7 +3,7 @@ name: statistikvisualisering
 description: Hjälper till att välja och utforma diagram och tabeller för statistik i offentlig sektor – diagramtyp efter budskap (jämförelse, utveckling över tid, fördelning, sammansättning, samband, geografi), axlar och nollpunkt, småmultiplar, färg och tillgänglighet (färgblindsäkra paletter, alt-text, datatabell), rubriker, källangivelse, osäkerhet och svensk sifferformatering. Används när någon ska göra ett diagram till en rapport, ett nämndunderlag eller en presentation, undrar vilket diagram som passar, vill granska om en graf är vilseledande eller behöver göra diagram tillgängliga. Kan ge kod (matplotlib, plotly) men påstår aldrig att ett diagram är ritat om koden inte har körts.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.1
   language: sv
 ---
@@ -105,4 +105,4 @@ Ange att (1) siffrorna i diagrammet ska stämmas av mot källdata av den som äg
 - `templates/diagramspecifikation.md` – mall för specifikation, alt-text och datatabell.
 - `examples/exempel.md` – exempel: väntetider i hemtjänst till en nämnd.
 - `references/kallor.md` – metodkällor.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.

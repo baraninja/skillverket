@@ -75,7 +75,7 @@ def check_links() -> list[str]:
         if not url or not url.startswith("http"):
             continue
         try:
-            req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "ai-verkstaden-linkcheck/0.1"})
+            req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "skillverket-linkcheck/0.1"})
             with urllib.request.urlopen(req, timeout=20) as resp:  # noqa: S310
                 code = resp.status
         except urllib.error.HTTPError as e:

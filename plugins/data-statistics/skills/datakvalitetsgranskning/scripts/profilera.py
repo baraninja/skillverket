@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Profilera en lokal CSV- eller Excelfil och skriv en datakvalitetsrapport i markdown.
 
-Del av AI-verkstadens skill `datakvalitetsgranskning`. Skriptet:
+Del av Skillverkets skill `datakvalitetsgranskning`. Skriptet:
 - läser endast filen som anges som argument (ingen nätverksåtkomst),
 - skriver endast till standard output eller till den fil som anges med --output,
 - kräver bara pandas (och openpyxl för .xlsx).

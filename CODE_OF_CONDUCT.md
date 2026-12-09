@@ -1,6 +1,6 @@
 # Uppförandekod
 
-AI-verkstaden ska vara en välkomnande, saklig och respektfull miljö för alla som deltar, oavsett bakgrund, organisation, kön, könsidentitet eller könsuttryck, etnisk tillhörighet, religion eller annan trosuppfattning, funktionsnedsättning, sexuell läggning eller ålder.
+Skillverket ska vara en välkomnande, saklig och respektfull miljö för alla som deltar, oavsett bakgrund, organisation, kön, könsidentitet eller könsuttryck, etnisk tillhörighet, religion eller annan trosuppfattning, funktionsnedsättning, sexuell läggning eller ålder.
 
 ## Vi förväntar oss att du
 

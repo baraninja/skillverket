@@ -1,8 +1,8 @@
-# AI-verkstaden: Kart- och visualiseringslådan
+# Skillverket: Kart- och visualiseringslådan
 
 Kommunkartor, avancerade diagram, dashboards och Excel-rapporter byggda på verifierade data – med kodmatchning, röjandekontroll och granskning.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -31,7 +31,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add kart-och-visualiseringslada@ai-verkstaden
+codex plugin add kart-och-visualiseringslada@skillverket
 ```
 
 Gemini CLI:

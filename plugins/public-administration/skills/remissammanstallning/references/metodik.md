@@ -12,7 +12,7 @@
 
 Registret är grunden för spårbarhet. Remisslistan är nämnaren: redovisa svarsfrekvens totalt och per instanstyp. Instanser som svarat utan att stå på listan redovisas separat (vem som helst får yttra sig enligt SB PM 2021:1, rev. 2026).
 
-Rekommenderade fält (AI-verkstadens rekommendation): id, instans, instanstyp, på remisslistan, svar inkommit, datum, inga synpunkter (helt), antal sidor, filnamn/URL, läst av, kommentar (t.ex. "inskannad – text ej maskinläsbar").
+Rekommenderade fält (Skillverkets rekommendation): id, instans, instanstyp, på remisslistan, svar inkommit, datum, inga synpunkter (helt), antal sidor, filnamn/URL, läst av, kommentar (t.ex. "inskannad – text ej maskinläsbar").
 
 Normalisera namn (t.ex. "Region Norrland" och "Regionstyrelsen i Region Norrland" är samma instans) men behåll originalnamnet i en kolumn.
 

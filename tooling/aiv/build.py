@@ -72,7 +72,7 @@ def render_sources_md(skill: core.Skill) -> str:
         "officiell-rekommendation": "Officiella rekommendationer och vägledningar",
         "forskningsbaserad-metodik": "Forskningsbaserad metodik",
         "etablerad-praxis": "Etablerad praxis",
-        "ai-verkstadens-rekommendation": "AI-verkstadens rekommendationer",
+        "skillverkets-rekommendation": "Skillverkets rekommendationer",
     }
     groups: dict[str, list[dict]] = {k: [] for k in labels}
     for sid in skill.meta.get("sources", []):
@@ -81,7 +81,7 @@ def render_sources_md(skill: core.Skill) -> str:
     lines = [
         f"# Källor för {skill.meta['name']['sv']}",
         "",
-        "Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.",
+        "Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.",
         "Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.",
         "",
     ]
@@ -138,13 +138,13 @@ def normalized_package(skill: core.Skill, dest_root: Path, group: str = "cli") -
             shutil.copyfile(src, out)
     refs = dest / "references"
     refs.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(core.SHARED_DIR / "policies" / "ai-verkstaden-principer.md", refs / "ai-verkstaden-principer.md")
+    shutil.copyfile(core.SHARED_DIR / "policies" / "skillverket-principer.md", refs / "skillverket-principer.md")
     (refs / "kallor.md").write_text(render_sources_md(skill), encoding="utf-8")
     lic = skill.meta.get("license", "CC-BY-4.0")
     lic_file = core.ROOT / "LICENSES" / LICENSE_FILES.get(lic, "CC-BY-4.0.txt")
     notice = (
         f"{skill.meta['name']['sv']} ({skill.id}) version {skill.meta['version']}\n"
-        f"Del av AI-verkstaden. Licens: {lic}.\n"
+        f"Del av Skillverket. Licens: {lic}.\n"
         "Källkod och ändringshistorik: se projektets repository.\n"
     )
     for u in skill.meta.get("upstream", []):
@@ -244,7 +244,7 @@ def write_registries(records: list[dict], out: Path, channel: str):
     date = build_date()
     tax = core.taxonomy()
     public = [r for r in records if not r["internal"]]
-    core.dump_json({"schema": "ai-verkstaden/catalog/v1", "generated": date, "channel": channel, "count": len(records), "skills": records}, out / "catalog.json")
+    core.dump_json({"schema": "skillverket/catalog/v1", "generated": date, "channel": channel, "count": len(records), "skills": records}, out / "catalog.json")
     core.dump_json({"generated": date, "taxonomy": tax}, out / "taxonomy.json")
     for cat in tax["categories"]:
         core.dump_json({"generated": date, "category": cat, "skills": [r["id"] for r in records if r["category"] == cat["id"]]}, out / "categories" / f"{cat['id']}.json")

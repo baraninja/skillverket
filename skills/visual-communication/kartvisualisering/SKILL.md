@@ -3,7 +3,7 @@ name: kartvisualisering
 description: Gör tematiska kartor över Sveriges kommuner och län för offentlig sektor – koropletkartor, små multiplar över år, proportionella symboler, flödeskartor (pendling, flyttningar) och interaktiva HTML-kartor – med SCB:s gränser i SWEREF 99 TM. Matchar användarens tabell mot kommun- och länskoder (även Kolada-id, tappade nollor, gamla koder och namnvarianter), väljer klassindelning (kvantiler, Jenks, lika intervall, divergerande runt riket), färgskala och teckenförklaring, hanterar saknade och sekretessmarkerade värden och granskar kartans integritet. Används när någon vill "visa på en karta", "göra en kommunkarta", "karta över länen", "koroplet", "jämföra kommuner geografiskt", "kartan till nämnden" eller undrar hur Kolada- eller SCB-data ska visas per kommun. Hittar aldrig på gränser, positioner eller värden.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.1
   language: sv
 ---
@@ -112,4 +112,4 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: alla 290 kommuner eller 21
 :::
 - `scripts/kodmatchning.py`, `scripts/klassindelning.py`, `scripts/karta.py`, `scripts/kartgranskning.py` – skripten (endast standardbiblioteket; matplotlib för PNG/PDF, openpyxl eller pandas för Excel).
 - `assets/geodata/kommuner.json`, `assets/geodata/lan.json`, `assets/geodata/omradeskoder.csv`, `assets/geodata/kodandringar.csv` – gränser, koder med etikettpunkter och kodändringar (SCB, CC0).
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

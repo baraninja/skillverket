@@ -3,7 +3,7 @@ name: interaktivt-utbildningsmaterial
 description: Bygger fristående, tillgängliga utbildningsmoduler som en enda HTML-fil – avsnitt med lärandemål, kunskapsfrågor med återkoppling per svar, förgrenade scenarier, före/efter-exempel, ordlista, källor, framstegsvisning och utskriftsläge med facit. Modulen fungerar med tangentbord och skärmläsare (WCAG 2.2-inriktad), gör inga nätverksanrop och spårar ingen. Används när någon vill "göra en e-utbildning", "en introduktionsutbildning för nyanställda", "ett självtest med frågor", "en övning med scenarier", "en kort kurs om offentlighet och sekretess" eller "göra om våra riktlinjer till en interaktiv utbildning". Beskriver SCORM och xAPI men bygger inga sådana paket.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -101,4 +101,4 @@ Se `references/kvalitetskriterier.md`.
 - `references/tillganglighet.md` – hur modulen uppfyller WCAG 2.2 och vad som måste testas manuellt. Läs vid steg 5–6.
 - `references/scorm-xapi.md` – vad SCORM och xAPI är och varför skillen inte bygger sådana paket. Läs när modulen ska in i en lärplattform.
 - `references/kvalitetskriterier.md` – checklista före leverans. Läs vid steg 6.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

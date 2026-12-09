@@ -3,7 +3,7 @@ name: intressentanalys
 description: Genomför intressentanalyser för offentlig sektor – identifierar intressenter inklusive grupper som sällan hörs (barn, framtida generationer, nationella minoriteter, grupper med lågt förtroende), beskriver intressen och behov, inflytande och intresse (makt/intresse-matris, salience-modellen) med reservationer, formellt mandat (fullmäktige, nämnd, styrelse, regering), berörda grupper, målkonflikter, samverkans- och kommunikationsbehov, delaktighetsnivåer (IAP2, OECD) och uppföljning. Används när någon ska göra en intressentanalys eller intressentkarta, ta fram ett intressentregister eller en delaktighetsplan, planera dialog, samråd eller medborgardialog, eller undrar vilka som berörs av ett beslut, ett projekt eller en förändring. Utgår från demokratiskt ansvar, likabehandling och öppenhet – inte från vem som påverkar mest.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.1
   language: sv
 ---
@@ -121,6 +121,6 @@ Ange alltid att:
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `references/begransningar.md` – vad AI-stödet inte kan eller ska göra.
 - `references/kallor.md` – metodkällor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.
 - `templates/intressentregister.md`, `templates/engagemangsplan.md` – mallar.
 - `examples/exempel.md` – exempel: ny översiktsplan för en fiktiv kommuns centralort.

@@ -9,7 +9,7 @@
 | Steg | Förväntat | Resultat (OK/Fel) | Kommentar |
 |---|---|---|---|
 | codex plugin marketplace add <repo> | Marknadsplatsen läggs till | | |
-| codex plugin add <plugin>@ai-verkstaden | Pluginen installeras | | |
+| codex plugin add <plugin>@skillverket | Pluginen installeras | | |
 | Alternativ: $skill-installer install <url> | Skillen installeras i ~/.codex/skills | | |
 
 ## B. Upptäckt och aktivering

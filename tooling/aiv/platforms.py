@@ -53,7 +53,7 @@ def plugin_defs(skills: list[core.Skill]) -> list[dict]:
             continue
         defs.append({
             "name": cat["id"] if not cat.get("internal") else "aiv-forvaltning",
-            "display": f"AI-verkstaden: {cat['sv']}",
+            "display": f"Skillverket: {cat['sv']}",
             "description": cat["description_sv"],
             "skills": members, "kind": "category", "internal": bool(cat.get("internal")),
             "keywords": ["offentlig-sektor", "kommun", "region", "myndighet", cat["id"]],
@@ -63,7 +63,7 @@ def plugin_defs(skills: list[core.Skill]) -> list[dict]:
         if not members:
             continue
         defs.append({
-            "name": col["id"], "display": f"AI-verkstaden: {col['sv']}", "description": col["description_sv"],
+            "name": col["id"], "display": f"Skillverket: {col['sv']}", "description": col["description_sv"],
             "skills": members, "kind": "collection", "internal": False,
             "keywords": ["offentlig-sektor", "verktygslada"] + col.get("audiences", []),
         })
@@ -100,7 +100,7 @@ def build_plugin_dir(d: dict, pkg_root: Path, dest: Path, version: str, proj: di
     })
     # Gemini CLI-extension
     write_json(dest / "gemini-extension.json", {"name": d["name"], "version": version, "description": d["description"]})
-    lines = [f"# {d['display']}", "", d["description"], "", "Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.", "", "## Skills", ""]
+    lines = [f"# {d['display']}", "", d["description"], "", "Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.", "", "## Skills", ""]
     for sid in d["skills"]:
         fm, _ = core.parse_skill_md(pkg_root / sid / "SKILL.md")
         lines.append(f"- `{sid}` – {fm['description'][:160].rstrip()}…")
@@ -161,7 +161,7 @@ def m365_bundles(defs: list[dict], m365_ids: set[str], records: dict) -> list[di
     office = sorted(sid for sid in m365_ids if not records[sid]["internal"] and any(
         (records[sid]["environments"].get(e) or {}).get("mode", "ej-stodd") != "ej-stodd" for e in ("m365-powerpoint", "m365-excel", "m365-word")))
     if office:
-        out.append({"id": "office-paketet", "display": "AI-verkstaden: Office-paketet", "kind": "office",
+        out.append({"id": "office-paketet", "display": "Skillverket: Office-paketet", "kind": "office",
                     "description": "Skills som kan användas i Copilot i PowerPoint, Excel och Word.", "skills": office})
     for b in out:
         sk = b["skills"]
@@ -213,7 +213,7 @@ def build_m365_packages(bundles: list[dict], m365_root: Path, records: dict, pk:
         for i, part in enumerate(b["parts"], 1):
             pid = f"{b['id']}-del{i}" if multi else b["id"]
             disp = f"{b['display']} ({i}/{len(b['parts'])})" if multi else b["display"]
-            disp_short = disp.replace("AI-verkstaden: ", "")
+            disp_short = disp.replace("Skillverket: ", "")
             # 1. Agent Builder: zip med en skill-zip per skill + instruktioner
             ab = work / "agent-builder" / pid
             ab.mkdir(parents=True)
@@ -228,7 +228,7 @@ def build_m365_packages(bundles: list[dict], m365_root: Path, records: dict, pk:
                 f"3. Under **Konfigurera → Skills**: ladda upp zip-filerna i mappen ({len(part)} st, högst {cfg['max_skills_per_agent']} per agent).",
                 "4. Prova agenten och dela den med kollegor.", "",
                 "Skills:", *[f"- `{sid}` – {records[sid]['name']['sv']} ({records[sid]['version']})" for sid in part], "",
-                "Paketet följer Microsofts dokumenterade format men har inte provats i en Microsoft 365-miljö av AI-verkstaden.", ""]),
+                "Paketet följer Microsofts dokumenterade format men har inte provats i en Microsoft 365-miljö av Skillverket.", ""]),
                 encoding="utf-8")
             deterministic_zip(ab, pk / "m365-agent-builder" / f"{pid}-agent-builder.zip", prefix=None)
             # 2. Deklarativ agent (app-paket)
@@ -246,7 +246,7 @@ def build_m365_packages(bundles: list[dict], m365_root: Path, records: dict, pk:
                 "agent_skills": [{"folder": f"./skills/{sid}"} for sid in part],
             })
             write_json(da / "manifest.json", _manifest(
-                f"agent/{pid}", disp_short, f"AI-verkstaden – {disp_short}", _short(b["description"], 80), b["description"], version,
+                f"agent/{pid}", disp_short, f"Skillverket – {disp_short}", _short(b["description"], 80), b["description"], version,
                 {"copilotAgents": {"declarativeAgents": [{"id": agent_id, "file": "declarativeAgent.json"}]}}))
             deterministic_zip(da, pk / "m365-app" / f"{pid}-agent.zip", prefix=None)
             index.append({"id": pid, "bundle": b["id"], "kind": b["kind"], "skills": part,
@@ -257,9 +257,9 @@ def build_m365_packages(bundles: list[dict], m365_root: Path, records: dict, pk:
         for sid in b["skills"]:
             shutil.copytree(m365_root / sid, pl / "skills" / sid)
         _write_icons(pl)
-        dshort = b["display"].replace("AI-verkstaden: ", "")
+        dshort = b["display"].replace("Skillverket: ", "")
         write_json(pl / "manifest.json", _manifest(
-            f"plugin/{b['id']}", dshort, f"AI-verkstaden – {dshort}", _short(b["description"], 80), b["description"], version,
+            f"plugin/{b['id']}", dshort, f"Skillverket – {dshort}", _short(b["description"], 80), b["description"], version,
             {"agentSkills": [{"folder": f"./skills/{sid}"} for sid in b["skills"]]}))
         deterministic_zip(pl, pk / "m365-plugin" / f"{b['id']}-plugin.zip", prefix=None)
         for it in index:
@@ -292,7 +292,7 @@ def export_all(skills: list[core.Skill], records: list[dict], roots: dict, out: 
         claude_mkt = {
             "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
             "name": proj["name"],
-            "description": "AI-verkstaden – kvalitetssäkrade metodskills för svensk offentlig sektor.",
+            "description": "Skillverket – kvalitetssäkrade metodskills för svensk offentlig sektor.",
             "owner": {"name": proj["owner_name"]},
             "metadata": {"version": version, "description": "Kvalitetssäkrade metodskills för svensk offentlig sektor."},
             "plugins": [{

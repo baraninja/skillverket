@@ -11,7 +11,7 @@ demos:
     data_sources: []
   - id: tema-datadriven
     title: Power BI-tema från designuttrycket datadriven
-    description: Rapporttema utan grafisk profil, gjort av AI-verkstadens uttryck datadriven, med dataColors kontrollerade för kontrast och förväxling vid nedsatt färgseende.
+    description: Rapporttema utan grafisk profil, gjort av Skillverkets uttryck datadriven, med dataColors kontrollerade för kontrast och förväxling vid nedsatt färgseende.
     command: ["{python}", "scripts/pbi_tema.py", "skapa", "--uttryck", "datadriven", "--ut", "{out}/tema-datadriven.json", "--forhandsvisning", "{out}/tema-datadriven.html"]
     outputs: [tema-datadriven.json, tema-datadriven.html]
     preview: tema-datadriven.html

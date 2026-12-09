@@ -39,7 +39,7 @@ def main() -> int:
     added = sorted(set(new) - set(old))
     removed = sorted(set(old) - set(new))
     changed = sorted(i for i in set(new) & set(old) if new[i].get("version") != old[i].get("version") or new[i].get("status") != old[i].get("status"))
-    L = [f"# AI-verkstaden {head_tag or '(ej taggad)'}", "", f"Jämfört med {prev or 'första releasen'}.", ""]
+    L = [f"# Skillverket {head_tag or '(ej taggad)'}", "", f"Jämfört med {prev or 'första releasen'}.", ""]
     L += [f"**{len(new)} skills** i releasen: {len(added)} nya, {len(changed)} ändrade, {len(removed)} borttagna.", ""]
     if added:
         L += ["## Nya skills", ""] + [f"- `{i}` {new[i]['name']['sv']} {new[i]['version']} ({new[i].get('status')})" for i in added] + [""]

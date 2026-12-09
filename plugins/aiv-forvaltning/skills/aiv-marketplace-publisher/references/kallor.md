@@ -1,6 +1,6 @@
 # Källor för Releaseförberedelse (förvaltning)
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Etablerad praxis
@@ -8,7 +8,7 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
 - **Semantic Versioning 2.0.0**, 2.0.0. semver.org (Tom Preston-Werner m.fl.) (2013) – https://semver.org/spec/v2.0.0.html
   - Stöder: MAJOR höjs vid bakåtinkompatibla ändringar, MINOR vid bakåtkompatibla tillägg, PATCH vid bakåtkompatibla rättelser
   - Stöder: Förhandsversioner anges med bindestreck (t.ex. 1.0.0-rc.1) och rangordnas lägre än motsvarande normalversion
-  - Begränsning: Skrevs för programvarans publika API; AI-verkstaden tillämpar det på skills enligt docs/skillstandard.md avsnitt 9.
+  - Begränsning: Skrevs för programvarans publika API; Skillverket tillämpar det på skills enligt docs/skillstandard.md avsnitt 9.
 - **Agent Skills – Specification**, Löpande (webbversion kontrollerad 2026-12-08). Agent Skills (agentskills.io) (2025) – https://agentskills.io/specification
   - Stöder: En skill är en mapp med minst SKILL.md med YAML-frontmatter; name (max 64 tecken, a–z, 0–9, bindestreck, = mappnamnet) och description (max 1 024 tecken) är obligatoriska
   - Stöder: Valfria fält är license, compatibility, metadata (sträng till sträng) och allowed-tools (experimentellt)
@@ -24,4 +24,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Licensen innehåller ett patentvillkor som upphör vid patentprocess (avsnitt 3)
   - Begränsning: Tolkning i enskilda fall kräver juridisk bedömning.
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

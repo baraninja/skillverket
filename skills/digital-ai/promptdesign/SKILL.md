@@ -3,7 +3,7 @@ name: promptdesign
 description: Hjälper medarbetare i offentlig sektor att skriva, förbättra och testa prompter och instruktioner till AI-assistenter som Copilot, ChatGPT, Claude och Gemini – uppgift, sammanhang, avgränsningar, exempel, utdataformat, iteration och enkel utvärdering, samt säker användning utan personuppgifter och sekretessbelagda uppgifter. Används när någon vill få bättre svar från AI, skriva en prompt eller systeminstruktion till en egen assistent eller agent, förbättra en prompt som ger dåliga svar, ta fram promptmallar för vanliga uppgifter som sammanfattning, klarspråk, mejlsvar och mötesanteckningar, eller undrar när en skill eller färdig mall passar bättre än en ny prompt. Leverantörsneutral.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -71,7 +71,7 @@ Prompter som ska återanvändas dokumenteras med syfte, version, testade exempel
 |---|---|
 | Engångsuppgift | En välskriven prompt |
 | Återkommande uppgift i en enhet | Promptmall med platshållare (`templates/promptmallar.md`) |
-| Återkommande uppgift som kräver metodkunskap, källor och kvalitetskontroll | En skill (t.ex. från AI-verkstaden) i stället för allt längre prompter |
+| Återkommande uppgift som kräver metodkunskap, källor och kvalitetskontroll | En skill (t.ex. från Skillverket) i stället för allt längre prompter |
 | Assistent som många använder | Systeminstruktion + kunskapskälla + utvärdering + förvaltning |
 | Uppgift som kräver exakthet eller beslut om enskilda | Inte en prompt – se `ai-anvandningsfall` och `automatiseringsanalys` |
 
@@ -96,5 +96,5 @@ Ange att: (1) **användaren** granskar varje svar innan det används, och kontro
 - `references/svensk-kontext.md` – personuppgifter, sekretess, allmänna handlingar, Digg/IMY:s riktlinjer, AI-kunnighet, leverantörernas promptguider som tekniska referenser. Läs vid steg 3.
 - `references/kvalitetskriterier.md` – checklista och vanliga misstag.
 - `templates/promptmallar.md` – mallar för vanliga uppgifter. `templates/promptkort.md` – dokumentation av delade prompter.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.
 - `examples/exempel.md` – exempel: från vag prompt till användbar mall för mejlsvar i ett kontaktcenter.

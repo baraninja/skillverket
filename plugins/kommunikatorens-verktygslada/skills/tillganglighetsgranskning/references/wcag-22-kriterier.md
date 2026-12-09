@@ -2,7 +2,7 @@
 
 WCAG 2.2 är en W3C-rekommendation (5 oktober 2023, uppdaterad 12 december 2024). Den har 86 gällande framgångskriterier; 4.1.1 Parsning är borttagen. Nivå A och AA omfattar 55 kriterier: 31 på nivå A och 24 på nivå AA. Det är nivå AA som krävs via EN 301 549 och DOS-lagen.
 
-De svenska namnen nedan är AI-verkstadens egna korta översättningar och sammanfattningar. Läs den fullständiga lydelsen och W3C:s förklaringar ("Understanding WCAG 2.2") på w3.org innan du gör en formell bedömning.
+De svenska namnen nedan är Skillverkets egna korta översättningar och sammanfattningar. Läs den fullständiga lydelsen och W3C:s förklaringar ("Understanding WCAG 2.2") på w3.org innan du gör en formell bedömning.
 
 ## Innehåll
 

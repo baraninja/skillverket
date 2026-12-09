@@ -1,6 +1,6 @@
 # Källor för Tjänsteskrivelse och nämndunderlag
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Rättsliga krav
@@ -50,4 +50,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Könsuppdelad statistik är en förutsättning för jämställdhetsanalys; individbaserad officiell statistik ska vara uppdelad efter kön (14 § förordningen (2001:100))
   - Begränsning: Jämställdhetsmyndighetens metodstöd är rekommendationer; kravet på könsuppdelning gäller officiell statistik.
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

@@ -221,7 +221,7 @@ avvisa, p_just, _, _ = multipletests([0.01, 0.04, 0.03, 0.20], method="fdr_bh")
 
 ### R
 
-R-exemplen är inte provkörda i AI-verkstadens test; kontrollera mot aktuell R-dokumentation.
+R-exemplen är inte provkörda i Skillverkets test; kontrollera mot aktuell R-dokumentation.
 
 ```r
 df <- read.csv2("data.csv")                   # semikolon och decimalkomma

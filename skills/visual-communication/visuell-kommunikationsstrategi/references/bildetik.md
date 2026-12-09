@@ -31,7 +31,7 @@ AI-förordningen (EU) 2024/1689, artikel 50 (EUT-texten kontrollerad 2026-12-08)
 
 Tillämpningsdatum har justerats genom ändringsförordningen (EU) 2026/1744 – kontrollera aktuell lydelse.
 
-**AI-verkstadens råd:** märk alla AI-genererade bilder i offentlig kommunikation synligt ("Bilden är skapad med AI"), även när de inte är deepfakes – det bygger förtroende och är enkelt. Skriv märkningen i briefen och i alt-texten när det är relevant. Behåll den maskinläsbara märkningen (ta inte bort metadata).
+**Skillverkets råd:** märk alla AI-genererade bilder i offentlig kommunikation synligt ("Bilden är skapad med AI"), även när de inte är deepfakes – det bygger förtroende och är enkelt. Skriv märkningen i briefen och i alt-texten när det är relevant. Behåll den maskinläsbara märkningen (ta inte bort metadata).
 
 ## 3. Representation
 

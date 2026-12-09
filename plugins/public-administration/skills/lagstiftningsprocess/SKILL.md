@@ -3,7 +3,7 @@ name: lagstiftningsprocess
 description: Förklarar och analyserar den svenska lagstiftningskedjan – kommittédirektiv, SOU och Ds, remiss, lagrådsremiss, proposition, motioner, utskottsbetänkande, riksdagsbeslut, SFS och ikraftträdande – och hur EU-direktiv genomförs. Läser och analyserar SOU:er och promemorior (förslag, bedömningar, konsekvensutredning, författningskommentar), bedömer vad ett förslag betyder för en kommun, region eller myndighet (uppgifter, kostnader, finansieringsprincipen, självstyrelse), följer ärenden på riksdagen.se och regeringen.se och uppskattar tidplaner. Används när någon frågar "var i processen är förslaget", "vad föreslår utredningen", "sammanfatta SOU:n", "när börjar lagen gälla", "vad betyder propositionen för oss", "har riksdagen beslutat" eller "hur genomförs direktivet". Presenterar aldrig ett förslag som gällande rätt.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -79,6 +79,6 @@ Ange alltid att: (1) **jurist** granskar tolkningar av författningsförslag och
 - `references/sou-analys.md` – hur en SOU är uppbyggd och hur den analyseras, med frågebatteri för kommuner, regioner och myndigheter. Läs vid steg 2–3.
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `references/begransningar.md` – vad AI-stödet inte kan eller ska göra.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer.
 - `templates/sou-analys.md` – mall för analys av ett förslag.
 - `examples/exempel.md` – exempel: påhittad SOU om skärpta krav på kommunal krisberedskap (syntetiskt).

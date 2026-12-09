@@ -1,6 +1,6 @@
-# Bidra till AI-verkstaden
+# Bidra till Skillverket
 
-AI-verkstaden är förberett för att utvecklas gemensamt av kommuner, regioner, myndigheter, forskare och andra. Du behöver inte kunna programmera.
+Skillverket är förberett för att utvecklas gemensamt av kommuner, regioner, myndigheter, forskare och andra. Du behöver inte kunna programmera.
 
 ## Så kan du bidra
 
@@ -19,6 +19,6 @@ Alla ändringar kontrolleras automatiskt. Ny eller ändrad metodik kräver metod
 
 ## Styrning
 
-AI-verkstaden är i dag ett självständigt projekt. Ingen extern organisation har ännu formellt anslutit sig. Styrningsmodellen är förberedd för att kunna växa till en samverkansorganisation med representanter för deltagande organisationer.
+Skillverket är i dag ett självständigt projekt. Ingen extern organisation har ännu formellt anslutit sig. Styrningsmodellen är förberedd för att kunna växa till en samverkansorganisation med representanter för deltagande organisationer.
 
 Repositoryt är privat under förhandsversionen. Kontakta förvaltaren om du vill delta.

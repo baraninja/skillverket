@@ -19,7 +19,7 @@
                                  ▼
                  ┌──────────────────────────────────────────────────────────┐
   NORMALISERAT   │ build/<kanal>/skills/<id>/  SKILL.md + resurser +          │
-  PAKET          │   references/ai-verkstaden-principer.md (injicerad)        │
+  PAKET          │   references/skillverket-principer.md (injicerad)        │
                  │   references/kallor.md (genererad) · LICENSE.txt          │
                  └──────┬──────────┬──────────┬──────────┬──────────┬───────┘
                         ▼          ▼          ▼          ▼          ▼

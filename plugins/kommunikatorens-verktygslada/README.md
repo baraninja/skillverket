@@ -1,8 +1,8 @@
-# AI-verkstaden: Kommunikatörens verktygslåda
+# Skillverket: Kommunikatörens verktygslåda
 
 Klarspråk, målgruppsanpassning, tillgänglighet, kommunikationsplanering och rapporter.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -12,7 +12,7 @@ Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `sk
 - `kommunikationsplanering` – Tar fram kommunikationsplaner för offentlig verksamhet – syfte, kommunikationsmål, målgrupper, budskap, kanaler, tidsplan, ansvar och uppföljning – för förändri…
 - `rapportskrivning` – Stödjer skrivandet av rapporter i offentlig verksamhet – disposition med sammanfattning, inledning, metod, resultat, analys, slutsatser och rekommendationer, hå…
 - `ledningssammanfattning` – Skriver ledningssammanfattningar på en sida för chefer och förtroendevalda – slutsatsen först, vilket beslut som behövs, viktigaste fakta, alternativ, risker oc…
-- `visuell-kommunikationsstrategi` – Planerar den visuella delen av kommunikation i kommuner, regioner och myndigheter – kedjan budskap, målgrupp, kanal och visuellt uttryck, val bland AI-verkstade…
+- `visuell-kommunikationsstrategi` – Planerar den visuella delen av kommunikation i kommuner, regioner och myndigheter – kedjan budskap, målgrupp, kanal och visuellt uttryck, val bland Skillverkets…
 - `affisch-och-trycksaksdesign` – Gör affischer, flygblad, roll-ups och foldrar för offentlig sektor som tryckfärdig PDF med utfall, skärmärken och falsmärken, plus skärm-PDF, redigerbar PowerPo…
 
 ## Installation
@@ -27,7 +27,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add kommunikatorens-verktygslada@ai-verkstaden
+codex plugin add kommunikatorens-verktygslada@skillverket
 ```
 
 Gemini CLI:

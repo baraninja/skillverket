@@ -3,7 +3,7 @@ name: remissammanstallning
 description: Sammanställer och analyserar inkomna remissvar – från remissregister och kodning av varje instans ställning per förslag (tillstyrker, delvis, avstyrker, ej yttrat) till tematisk analys av argument, ordagranna citat med spårbarhet och en sammanfattning av remissutfallet för departement, förvaltning eller nämnd. Används när någon säger "sammanställ remissvaren", "remissammanställning", "vad tyckte remissinstanserna", "remissutfall", "hur många stödde förslaget" eller har fått många yttranden på en översiktsplan, ett program eller ett lagförslag. Varnar för att antal svar inte är vikt och hittar aldrig på instansers ståndpunkter.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -107,4 +107,4 @@ Gör en spårbarhetstabell (påstående i sammanfattningen → instanser → sid
 - `templates/sammanfattning.md` – mall för sammanfattning per förslag och spårbarhetstabell.
 - `examples/exempel.md` – exempel: sammanställning av 24 remissvar på ett regionalt trafikförsörjningsprogram.
 - `references/kallor.md` – källor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.

@@ -2,11 +2,11 @@
   "name": "Exempelkommun",
   "version": "1.0",
   "fictional": true,
-  "description": "FIKTIV demoprofil för AI-verkstaden. Färger, typsnittsval och regler är påhittade och liknar inte någon verklig organisations grafiska profil.",
+  "description": "FIKTIV demoprofil för Skillverket. Färger, typsnittsval och regler är påhittade och liknar inte någon verklig organisations grafiska profil.",
   "source": {
     "document": "Påhittad demoprofil – ingen verklig grafisk manual",
     "version_or_date": "2026-12-08",
-    "owner": "AI-verkstaden (exempel)"
+    "owner": "Skillverket (exempel)"
   },
   "colors": {
     "primary": "#1D4E5F",

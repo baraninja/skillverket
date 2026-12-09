@@ -2,7 +2,7 @@
 
 ## Nuläge
 
-AI-verkstaden är i dag ett självständigt projekt med en förvaltare (repositoryts ägare). **Ingen extern organisation har bekräftat ägarskap, finansiering eller deltagande.** Modellen nedan beskriver hur projektet kan växa från ett open source-projekt till en bredare samverkansorganisation utan att strukturen behöver göras om.
+Skillverket är i dag ett självständigt projekt med en förvaltare (repositoryts ägare). **Ingen extern organisation har bekräftat ägarskap, finansiering eller deltagande.** Modellen nedan beskriver hur projektet kan växa från ett open source-projekt till en bredare samverkansorganisation utan att strukturen behöver göras om.
 
 ## Principer
 

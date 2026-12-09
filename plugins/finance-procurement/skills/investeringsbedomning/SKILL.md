@@ -3,7 +3,7 @@ name: investeringsbedomning
 description: Stöder investeringsbedömning och investeringskalkyler i kommuner, regioner och statliga myndigheter – behovsprövning, alternativ, investeringsutgift, driftkonsekvenser (kapitalkostnader med avskrivning och internränta, drift och underhåll, personal), nuvärde, annuitet, återbetalningstid, internränta som lönsamhetsmått, livscykelperspektiv, risk och prioritering av investeringsportföljen. Används när någon ska ta fram ett investeringsunderlag, räkna på en ny skola, ett äldreboende, en ombyggnad eller ett IT-system, bedöma driftkonsekvenser i budgeten, prioritera investeringsplanen eller koppla investeringar till god ekonomisk hushållning. Räknar bara med kodverktyg; annars levereras formler och ett syntetiskt räkneexempel.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -113,4 +113,4 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: behov prövat; nollalterna
 - `references/begransningar.md` – vad AI-stödet inte gör och kända fel.
 - `templates/investeringskalkyl.md` – mall för investeringsunderlag och driftkonsekvenser.
 - `examples/exempel.md` – exempel: ny förskola eller ombyggnad i en fiktiv kommun.
-- `references/kallor.md` och `references/ai-verkstaden-principer.md` – källförteckning och gemensamma principer.
+- `references/kallor.md` och `references/skillverket-principer.md` – källförteckning och gemensamma principer.

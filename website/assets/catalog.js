@@ -1,4 +1,4 @@
-// AI-verkstaden – katalogsökning. Fungerar utan server; datat bäddas in i sidan.
+// Skillverket – katalogsökning. Fungerar utan server; datat bäddas in i sidan.
 // Utan JavaScript visas hela katalogen som vanlig lista.
 (function () {
   "use strict";

@@ -18,5 +18,5 @@ supports_claims:
 - Skärmläsare läser rubrik, typ och alt-text för ett visuellt element; Alt+Skift+F11 visar en skärmläsarvänlig datatabell
 - Microsofts checklista anger kontrast minst 4,5:1 för text, att färg inte är enda informationsbärare och att markörer används i linje- och punktdiagram
 - Viktig information ska inte bara finnas i knappbeskrivningar (tooltips), eftersom skärmläsare inte läser rapportknappbeskrivningar
-limitations: Hänvisar till WCAG 2.1 för kontrast; AI-verkstaden använder WCAG 2.2 (samma kontrastkrav).
+limitations: Hänvisar till WCAG 2.1 för kontrast; Skillverket använder WCAG 2.2 (samma kontrastkrav).
 verification_status: verified

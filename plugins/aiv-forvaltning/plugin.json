@@ -2,9 +2,9 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiv-forvaltning",
   "version": "0.1.0",
-  "description": "Interna skills för att utveckla, granska, testa och publicera AI-verkstaden. Visas inte i den publika katalogen som verksamhetsskills.",
+  "description": "Interna skills för att utveckla, granska, testa och publicera Skillverket. Visas inte i den publika katalogen som verksamhetsskills.",
   "author": {
-    "name": "AI-verkstaden"
+    "name": "Skillverket"
   },
   "homepage": "https://github.com/baraninja/ai-verkstaden",
   "repository": "https://github.com/baraninja/ai-verkstaden",

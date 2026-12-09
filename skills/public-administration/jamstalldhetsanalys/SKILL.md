@@ -3,7 +3,7 @@ name: jamstalldhetsanalys
 description: Gör jämställdhetsanalyser och stödjer jämställdhetsintegrering i kommun, region och statlig myndighet – kartlägger verksamhet med könsuppdelad statistik, analyserar vem som får vad på vilka villkor (resursfördelning, bemötande, representation, normer), jämställdhetsbudgetering, intersektionellt perspektiv och förslag på åtgärder och uppföljning. Används när någon ska "göra en jämställdhetsanalys", "jämställdhetssäkra" ett beslut eller en verksamhet, ta fram könsuppdelad statistik, analysera om resurser fördelas jämställt (t.ex. föreningsbidrag, hemtjänst, försörjningsstöd, anläggningar), arbeta med 3R-metoden eller CEMR-deklarationen, eller skriva jämställdhetsavsnittet i ett beslutsunderlag. Undviker stereotyper och skiljer könsskillnader i utfall från påståenden om orsaker.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -95,6 +95,6 @@ Ange alltid att: (1) **verksamhetsföreträdare** prövar om förklaringarna st�
 - `references/svensk-kontext.md` – jämställdhetspolitiska mål, JiM, 14 § förordningen (2001:100), CEMR-deklarationen, diskrimineringslagen, aktörer och datakällor.
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `references/begransningar.md` – vad AI-stödet inte kan eller ska göra.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer.
 - `templates/jamstalldhetsanalys.md` – mall.
 - `examples/exempel.md` – exempel: föreningsbidrag i Norrby kommun (syntetiskt).

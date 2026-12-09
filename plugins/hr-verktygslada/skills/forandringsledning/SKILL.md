@@ -3,7 +3,7 @@ name: forandringsledning
 description: Planerar och stödjer förändringar i offentlig verksamhet – förändringsbehov, nulägesanalys, målbild, förändringsberedskap, intressenter, förankring och delaktighet, kommunikation, kompetensbehov, genomförande med stöd av implementeringsforskning (NIRN-faserna, CFIR 2.0), hinder, uppföljning och lärande. Används när någon ska införa ett nytt arbetssätt, en ny metod eller ett nytt system, omorganisera, slå ihop enheter, leda en förändring, skriva en förändringsplan eller implementeringsplan, eller undrar varför en förändring inte fastnar. Hanterar svenska krav på MBL-förhandling, samverkan, riskbedömning av arbetsmiljön enligt AFS 2023:1 och organisatorisk och social arbetsmiljö. Presenterar kommersiella förändringsmodeller som praktikerramverk med begränsat empiriskt stöd.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -126,7 +126,7 @@ Ange alltid att:
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `references/begransningar.md` – vad AI-stödet inte kan eller ska göra.
 - `references/kallor.md` – metodkällor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.
 - `templates/forandringsplan.md` – mall för förändringsplan med kommunikations- och kompetensplan.
 - `templates/riskbedomning-forandring.md` – mall för riskbedömning inför ändring i verksamheten.
 - `examples/exempel.md` – exempel: sammanslagning av två hemtjänstområden och införande av nytt planeringssystem.

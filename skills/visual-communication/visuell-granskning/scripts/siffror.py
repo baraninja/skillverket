@@ -23,7 +23,7 @@ CSV-kolumner (semikolon eller komma, decimalkomma tillåtet):
 JSON: {"varden": [{"etikett": ..., "varde": ..., "enhet": "%", "tolerans": 0.05, "kalla": ..., "nyckelord": [...]}]}
 
 Inga nätverksanrop. Skriptet skriver bara till filen som anges med --json.
-Källa: AI-verkstaden, skills/visual-communication/visuell-granskning. Licens CC BY 4.0.
+Källa: Skillverket, skills/visual-communication/visuell-granskning. Licens CC BY 4.0.
 """
 from __future__ import annotations
 

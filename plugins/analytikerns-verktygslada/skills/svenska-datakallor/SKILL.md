@@ -3,7 +3,7 @@ name: svenska-datakallor
 description: Vägvisare till svenska offentliga datakällor – SCB:s Statistikdatabas och API, Kolada, Socialstyrelsen, Skolverket, Försäkringskassan, Arbetsförmedlingen, Vården i siffror, Folkhälsomyndigheten, Brå, Valmyndigheten, CSN, Polisen, MCF och dataportal.se. Hjälper till att hitta var statistiken finns, på vilken nivå (riket, län, kommun, enhet), hur ofta den uppdateras, vilka definitioner och fallgropar som gäller, om det är officiell statistik och hur sekretessmarkerade värden och källangivelse hanteras. Används när någon frågar var man hittar statistik eller data om något, vilken källa som är bäst, hur man hämtar data via API eller vad ett nyckeltal egentligen mäter. Fungerar både utan verktyg (pekar ut var och hur) och med API- eller MCP-verktyg.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.1
   language: sv
 ---
@@ -84,4 +84,4 @@ Ange att (1) värden som ska in i beslutsunderlag stäms av mot källan av den s
 - `templates/kallredovisning.md` – mall för redovisning av hämtade data.
 - `examples/exempel.md` – exempel: underlag om äldres hälsa och omsorg i en kommun.
 - `references/kallor.md` – metodkällor.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.

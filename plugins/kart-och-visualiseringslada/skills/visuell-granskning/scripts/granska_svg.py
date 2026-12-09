@@ -18,7 +18,7 @@ Användning:
 
 Textmått är uppskattningar (typsnittet är inte känt utan rendering). Rendera alltid och titta
 på resultatet innan slutsatser dras. Inga nätverksanrop.
-Källa: AI-verkstaden, skills/visual-communication/visuell-granskning. Licens CC BY 4.0.
+Källa: Skillverket, skills/visual-communication/visuell-granskning. Licens CC BY 4.0.
 """
 from __future__ import annotations
 

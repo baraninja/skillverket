@@ -90,7 +90,7 @@ Ingen form är provad i en riktig Microsoft 365-tenant. Status för M365 är dä
 
 ## 8. Blockeringar
 
-- **LibreOffice kunde inte installeras.** Installationen nekades i miljön, och jag har inte försökt kringgå det. pptx renderas därför med AI-verkstadens egen approximativa förhandsrenderare. docx och xlsx får ingen bildförhandsvisning, bara strukturkontroll och en beskrivning i galleriet.
+- **LibreOffice kunde inte installeras.** Installationen nekades i miljön, och jag har inte försökt kringgå det. pptx renderas därför med Skillverkets egen approximativa förhandsrenderare. docx och xlsx får ingen bildförhandsvisning, bara strukturkontroll och en beskrivning i galleriet.
 - **Keynote-export** avbröts av tidsgräns och användes inte.
 - **Ingen tillgång till en Microsoft 365-tenant.** Ingen plattformsfunktion är verifierad där.
 

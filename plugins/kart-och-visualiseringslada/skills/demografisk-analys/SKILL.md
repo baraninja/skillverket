@@ -3,7 +3,7 @@ name: demografisk-analys
 description: Demografisk analys för kommuner och regioner – befolkningsstruktur och förändring (födda, döda, flyttningar, invandring), komponentuppdelning av folkökningen, demografisk försörjningskvot, åldersgruppernas utveckling, behovsberäkning för förskola, skola och äldreomsorg med täckningsgrader, en enkel och genomskinlig kohortkomponentframskrivning med synliga antaganden om överlevelse, fruktsamhet och flyttningar, scenarier och känslighetsanalys, jämförelse med SCB:s regionala framskrivning och riksframskrivning, samt granskning av andras befolkningsprognoser. Används när någon frågar varför befolkningen ökar eller minskar, hur många barn eller äldre det blir, vad demografin betyder för förskoleplatser, skolor eller äldreboenden, hur försörjningskvoten utvecklas, eller vill göra eller granska en befolkningsprognos. Har skript som skriver Excel, CSV och diagram. Skillens framskrivning är en analysmodell, inte en officiell prognos.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -119,5 +119,5 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: balanskontroll = 0 i model
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `templates/antaganden-och-resultat.md` – mall för redovisning av antaganden, scenarier och resultat.
 - `references/kallor.md` – metodkällor.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.
 

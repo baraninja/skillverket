@@ -1,10 +1,10 @@
-# Slutrapport: AI-verkstaden 0.1 (förhandsversion)
+# Slutrapport: Skillverket 0.1 (förhandsversion)
 
 Datum: 2026-12-08 · Gren: `utveckling` · Repositoryt är lokalt och privat. Inget är publicerat eller driftsatt.
 
 ## 1. Ledningssammanfattning
 
-AI-verkstaden är en plattformsoberoende samling AI-skills för svensk offentlig sektor. Allt innehåll skrivs en gång i det öppna formatet Agent Skills. Ett byggsystem exporterar det sedan till Claude Code, OpenAI Codex, Gemini CLI och Microsoft 365 Copilot.
+Skillverket är en plattformsoberoende samling AI-skills för svensk offentlig sektor. Allt innehåll skrivs en gång i det öppna formatet Agent Skills. Ett byggsystem exporterar det sedan till Claude Code, OpenAI Codex, Gemini CLI och Microsoft 365 Copilot.
 
 - **Skills:** 83 skills är klara: 72 verksamhetsskills i 11 kategorier och 11 interna förvaltningsskills. Alla 15 obligatoriska skills finns. Varje skill har källor, testfall, en riskklass och en status.
 - **Kvalitetsnivå:** alla 83 är minst *strukturellt verifierade*, och forskningsöversikten är dessutom *funktionellt testad*. De klarar alla automatiska kontroller av format, metadata, källor, licens och säkerhet, och har minst tio testfall. Totalt finns 1 012 testfall.

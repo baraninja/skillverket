@@ -29,7 +29,7 @@ def upstream_md() -> str:
     repos = data["repositories"]
     c = Counter(r["classification"] for r in repos)
     L = [HEADER + "# Upstream-källor", "",
-         "Externa repositories som har inventerats för AI-verkstaden. Maskinläsbar version: `registry/upstream.json`. "
+         "Externa repositories som har inventerats för Skillverket. Maskinläsbar version: `registry/upstream.json`. "
          "Fullständig bedömning, säkerhetsfynd och backlog: `docs/research/upstream-inventering.md`.", "",
          f"Inventerat: {data.get('generated')}. {len(repos)} repositories, {sum(len(r.get('skills', [])) for r in repos)} granskade skills.", "",
          "| Klassificering | Antal |", "|---|---|"]
@@ -51,7 +51,7 @@ def upstream_md() -> str:
 
 def notices_md(skills: list[core.Skill]) -> str:
     L = [HEADER + "# Tredjepartsmaterial (Third-party notices)", "",
-         "AI-verkstadens eget innehåll är självständigt utvecklat. Den här filen förtecknar externt material som har bearbetats och ingår i distribuerade paket, "
+         "Skillverkets eget innehåll är självständigt utvecklat. Den här filen förtecknar externt material som har bearbetats och ingår i distribuerade paket, "
          "med licens och attribution. Varje paket innehåller dessutom en `LICENSE.txt` med motsvarande uppgifter.", ""]
     adapted = [(s, u) for s in skills for u in s.meta.get("upstream", []) if u.get("relation") == "adapted"]
     inspired = [(s, u) for s in skills for u in s.meta.get("upstream", []) if u.get("relation") != "adapted"]

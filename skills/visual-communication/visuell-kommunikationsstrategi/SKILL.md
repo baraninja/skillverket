@@ -1,9 +1,9 @@
 ---
 name: visuell-kommunikationsstrategi
-description: Planerar den visuella delen av kommunikation i kommuner, regioner och myndigheter – kedjan budskap, målgrupp, kanal och visuellt uttryck, val bland AI-verkstadens nio designuttryck, enhetlighet mellan kanaler, tillgänglighet och klarspråk i bild, bildetik (AI-genererade bilder och märkning, representation, samtycke och bildrättigheter) och den grafiska profilen i praktiken. Tar fram en visuell brief som beställning till formgivare, kommunikatörer eller AI-verktyg, och ett skript gör briefen till HTML med uttrycksjämförelse, moodboard i färg och ord och granskning av bildrättigheter, samtycke, märkning och alt-text. Används när någon säger "visuell brief", "vilken bildstil ska vi ha", "kampanjens uttryck", "får vi använda AI-bilder", "hur får alla kanaler att hänga ihop", "moodboard" eller "visuell identitet i kommunikationsplanen". Skapar inga bilder, hittar inte på fakta och ersätter inte den grafiska profilen.
+description: Planerar den visuella delen av kommunikation i kommuner, regioner och myndigheter – kedjan budskap, målgrupp, kanal och visuellt uttryck, val bland Skillverkets nio designuttryck, enhetlighet mellan kanaler, tillgänglighet och klarspråk i bild, bildetik (AI-genererade bilder och märkning, representation, samtycke och bildrättigheter) och den grafiska profilen i praktiken. Tar fram en visuell brief som beställning till formgivare, kommunikatörer eller AI-verktyg, och ett skript gör briefen till HTML med uttrycksjämförelse, moodboard i färg och ord och granskning av bildrättigheter, samtycke, märkning och alt-text. Används när någon säger "visuell brief", "vilken bildstil ska vi ha", "kampanjens uttryck", "får vi använda AI-bilder", "hur får alla kanaler att hänga ihop", "moodboard" eller "visuell identitet i kommunikationsplanen". Skapar inga bilder, hittar inte på fakta och ersätter inte den grafiska profilen.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -16,7 +16,7 @@ Metodskill för att bestämma hur kommunikation ska se ut innan något formges. 
 
 Passar för:
 - **Planera en kampanj eller insats:** vilket uttryck, vilka bilder, vilka format per kanal.
-- **Välja designuttryck** bland AI-verkstadens nio och motivera valet.
+- **Välja designuttryck** bland Skillverkets nio och motivera valet.
 - **Hålla ihop kanaler** – webb, sociala medier, tryck, skärmar, presentationer, rapporter.
 - **Bildetik:** AI-genererade bilder, märkning, representation, samtycke och rättigheter.
 - **Skriva en visuell brief** till formgivare, byrå, kollega eller ett AI-verktyg.
@@ -107,4 +107,4 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: kärnbudskap i en mening, 
 - `references/kvalitetskriterier.md` – checklista före beställning. Läs i steg 7.
 - `templates/visuell-brief.md` och `templates/visuell-brief.json` – mallar för briefen.
 - `scripts/visuell_brief.py` – gör briefen till HTML och granskar den. `scripts/aiv_design.py` – designuttryck, kontrast och färger.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

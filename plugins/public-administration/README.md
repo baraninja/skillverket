@@ -1,8 +1,8 @@
-# AI-verkstaden: Offentlig förvaltning och styrning
+# Skillverket: Offentlig förvaltning och styrning
 
 Beslutsunderlag, remisshantering, konsekvensanalys, lagstiftningsprocesser och kommunanalys.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -30,7 +30,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add public-administration@ai-verkstaden
+codex plugin add public-administration@skillverket
 ```
 
 Gemini CLI:

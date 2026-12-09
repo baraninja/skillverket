@@ -1,4 +1,4 @@
-# Upstream-inventering av Agent Skills för AI-verkstaden
+# Upstream-inventering av Agent Skills för Skillverket
 
 **Datum:** 2026-12-08
 **Maskinläsbart register:** [`registry/upstream.json`](../../registry/upstream.json)
@@ -32,7 +32,7 @@
 | `metodreferens` | Metod och struktur används som inspiration eller källa. Text kopieras inte, eller bara i begränsad mängd. |
 | `teknisk-referens` | Format, plattform eller verktyg, inte metodinnehåll. |
 | `olamplig` | Ska inte användas, på grund av kvalitet, proveniens eller syfte. |
-| `ej-tillaten-licens` | Licens saknas eller villkoren är oförenliga med AI-verkstaden. Får bara användas som inspiration på idénivå. |
+| `ej-tillaten-licens` | Licens saknas eller villkoren är oförenliga med Skillverket. Får bara användas som inspiration på idénivå. |
 | `otillrackligt-verifierad` | Licens eller proveniens är oklar, eller innehållet är inte läst. |
 
 ## 2. Översiktstabell
@@ -131,12 +131,12 @@ Submissions kan ha egna licenser (233 licensfiler), så varje submission måste 
 
 ### Gemenskap
 
-**kesslernity/awesome-copilot-agent-skills (CC-BY-SA-4.0).** Metodiskt det starkaste gemenskapsrepot för AI-verkstadens profil. Varje skill märks DRAFT, saknade fakta markeras UNKNOWN, källor spåras som S01… och skillen godkänner eller signerar aldrig något.
+**kesslernity/awesome-copilot-agent-skills (CC-BY-SA-4.0).** Metodiskt det starkaste gemenskapsrepot för Skillverkets profil. Varje skill märks DRAFT, saknade fakta markeras UNKNOWN, källor spåras som S01… och skillen godkänner eller signerar aldrig något.
 - `stakeholder-map-builder` är den bästa intressentanalysen i inventeringen.
 - `dpia-draft-pack` fyller inte i riskbedömningen själv utan lämnar den till dataskyddsombudet.
 - **ShareAlike:** härledda verk måste licensieras CC-BY-SA-4.0.
 
-**scdenney/open-science-skills (CC-BY-NC-4.0).** Mycket hög metodkvalitet, med skills som `survey-data-audit`, `survey-design` och `literature-review`. Villkoret NonCommercial gör dock att innehållet inte får ingå i AI-verkstaden, eftersom konsulter och leverantörer ska kunna använda den. Innehållet får användas på idénivå. Ett alternativ är att be upphovspersonen om separat licens.
+**scdenney/open-science-skills (CC-BY-NC-4.0).** Mycket hög metodkvalitet, med skills som `survey-data-audit`, `survey-design` och `literature-review`. Villkoret NonCommercial gör dock att innehållet inte får ingå i Skillverket, eftersom konsulter och leverantörer ska kunna använda den. Innehållet får användas på idénivå. Ett alternativ är att be upphovspersonen om separat licens.
 
 **KalarisLabs/research-agent-skills (MIT enligt licensfilen).** `systematic-review-prisma` bygger på PRISMA 2020, PICO/SPIDER/PCC, RoB 2 och ROBINS-I, och har deterministiska skript för deduplicering och PRISMA-flöde. Det är den bästa grunden för forskningsoversikt. Skillen behöver svenska källor: SwePub, DiVA, SBU, SOU och grå litteratur. `statistical-power` är stark. Resten av repot är främst bio- och ML-skills.
 
@@ -156,7 +156,7 @@ Arkitekturen passar bra för kommunanalys. Beskrivningen är dock övertriggande
 
 **KirKruglov/claude-skills-kit (MIT).** Enkla PM-skills. `stakeholder-adapter` kan vara idé till malgruppsanpassning.
 
-**sector-skills/nonprofit-skills (MIT).** Hög metodkvalitet med tydliga gränser mellan skills. Varje skill har `metadata.supervision` och spårbart `date_added_source` (git-SHA), vilket är en förebild för AI-verkstadens granskningsstatus.
+**sector-skills/nonprofit-skills (MIT).** Hög metodkvalitet med tydliga gränser mellan skills. Varje skill har `metadata.supervision` och spårbart `date_added_source` (git-SHA), vilket är en förebild för Skillverkets granskningsstatus.
 - `nonprofit-outcomes-measurement` (SMART, CREAM, output vs outcome) är en stark grund för indikatorutveckling och effektutvardering.
 - `nonprofit-change-management` behöver kompletteras med svenska krav: MBL, samverkan och AFS.
 
@@ -186,7 +186,7 @@ Arkitekturen passar bra för kommunanalys. Beskrivningen är dock övertriggande
 
 ### Tillägg från sökningarna
 
-- **AI-Lab-for-Cities-at-Harvard/civic-skill-exchange.** Det initiativ som liknar AI-verkstaden mest. Det har en civic-metadatamodell (`civic.data-sensitivity`, `civic.human-review`, `compatibility: No network access`) och skills för att lokalisera och generalisera skills. `plain-language-notice-rewriter` är CC0.
+- **AI-Lab-for-Cities-at-Harvard/civic-skill-exchange.** Det initiativ som liknar Skillverket mest. Det har en civic-metadatamodell (`civic.data-sensitivity`, `civic.human-review`, `compatibility: No network access`) och skills för att lokalisera och generalisera skills. `plain-language-notice-rewriter` är CC0.
 - **navikt/copilot** (norska NAV). `klarsprak` bygger på språkloven, Språkrådet och ISO 24495-1, och metoden kan föras över direkt till svenska.
 - **i-dot-ai/themefinder och i-dot-ai/consult** (brittiska regeringen). LLM-stödd temaanalys av konsultationssvar med mänsklig granskning. Den mest relevanta myndighetsreferensen för tematisk-analys och remissammanstallning.
 - **keemanxp/thematic-analysis-skill (MIT).** Braun & Clarke (2006) i sex faser med en 15-punkters checklista. Bör uppdateras med reflexiv TA (2019/2021).
@@ -204,7 +204,7 @@ Arkitekturen passar bra för kommunanalys. Beskrivningen är dock övertriggande
 ## 4. Licenskonflikter och licensimplikationer
 
 1. **Saknad licens = ej tillåtet att kopiera.** Gäller `openai/plugins` (rot och de flesta plugins), `anthropics/skills/doc-coauthoring`, `PlanetMarc/AgentSkills` (licens bara i frontmatter), 23 skills i `JPeetz/agent-skills` och 25 samlingar i niaodian. Dessa får bara användas som inspiration på idénivå.
-2. **CC-BY-NC-4.0 (scdenney).** NonCommercial är oförenligt med en öppen marknadsplats som får användas av leverantörer och konsulter. Klassas som `ej-tillaten-licens`. Det är juridiskt oklart om offentlig verksamhet räknas som ”icke-kommersiell”, och AI-verkstaden bör inte förlita sig på den tolkningen.
+2. **CC-BY-NC-4.0 (scdenney).** NonCommercial är oförenligt med en öppen marknadsplats som får användas av leverantörer och konsulter. Klassas som `ej-tillaten-licens`. Det är juridiskt oklart om offentlig verksamhet räknas som ”icke-kommersiell”, och Skillverket bör inte förlita sig på den tolkningen.
 3. **CC-BY-SA-4.0 (kesslernity, niaodian).** ShareAlike innebär att en bearbetad skill måste publiceras under CC-BY-SA-4.0 (eller en kompatibel licens), och att den inte får blandas ihop med till exempel MIT- eller Apache-innehåll till en enda skill under annan licens. Det finns två vägar:
    - Härledda skills får en tydlig egen licens, CC-BY-SA-4.0, i frontmatter och LICENSE.
    - Vi använder bara metoden, alltså idéer och struktur, vilket inte omfattas av upphovsrätt, och skriver ny text.
@@ -213,8 +213,8 @@ Arkitekturen passar bra för kommunanalys. Beskrivningen är dock övertriggande
 6. **CC-BY-4.0 (MicrosoftDocs, dutchy313, The-Agentic-State, agentskills-dokumentationen).** Tillåter bearbetning, men kräver attribution, länk till licensen och angivelse av ändringar.
 7. **Apache-2.0.** Kräver att licenstexten följer med, att NOTICE-filer bevaras (om de finns) och att ändrade filer märks.
 8. **Omlicensiering utan grund.** `digdir/skills` publicerar kopior av openai/skills (Apache-2.0) under MIT, utan Apache-licenstext. `JPeetz/agent-skills` sätter MIT på verk som är ”adapted from” andra.
-9. **Avvikelser mellan API och licensfil.** API:t svarar `NOASSERTION` för KalarisLabs (MIT), JonasWeinert (CC0), dathere/qsv (MIT), openai/evals (MIT), EconML (MIT) och civic-skill-exchange (MIT), och `none` för de officiella skill-repona från Anthropic och OpenAI. **AI-verkstadens licensgranskning måste alltid läsa själva licensfilen och licensen per skill.** API:t räcker inte.
-10. **Varumärken och organisationsspecifikt innehåll.** SKR:s grafiska profil (baraninja) och skills som anger att de är av NAV eller Microsoft får inte se ut som officiellt innehåll från de organisationerna i AI-verkstaden.
+9. **Avvikelser mellan API och licensfil.** API:t svarar `NOASSERTION` för KalarisLabs (MIT), JonasWeinert (CC0), dathere/qsv (MIT), openai/evals (MIT), EconML (MIT) och civic-skill-exchange (MIT), och `none` för de officiella skill-repona från Anthropic och OpenAI. **Skillverkets licensgranskning måste alltid läsa själva licensfilen och licensen per skill.** API:t räcker inte.
+10. **Varumärken och organisationsspecifikt innehåll.** SKR:s grafiska profil (baraninja) och skills som anger att de är av NAV eller Microsoft får inte se ut som officiellt innehåll från de organisationerna i Skillverket.
 
 ## 5. Säkerhetsfynd
 
@@ -224,7 +224,7 @@ Arkitekturen passar bra för kommunanalys. Beskrivningen är dock övertriggande
   - `prompt-injection-defense` och `mcp-server-security-review` i JPeetz
   - `skill-security-auditor` i alirezarezvani
   - `prompt-guard` i KalarisLabs
-  - Observera att defensiva texter som citerar injektionsfraser kan ge falsklarm i AI-verkstadens egen skanner. Exempel bör stå i kodblock och märkas.
+  - Observera att defensiva texter som citerar injektionsfraser kan ge falsklarm i Skillverkets egen skanner. Exempel bör stå i kodblock och märkas.
 - **Beteendekapande direktiv.**
   - `Hack23/riksdagsmonitor` inleder varje skill med ”AI FIRST… never accept first-pass quality. Minimum 2 iterations”, vilket överstyr värdagentens beteende.
   - `sgarcese` har en övertriggande beskrivning (”ALWAYS use this skill for any request involving … public policy …”) som kan kapa andra skills.
@@ -256,7 +256,7 @@ Arkitekturen passar bra för kommunanalys. Beskrivningen är dock övertriggande
 
 Prioriterat efter verksamhetsnytta, metodkvalitet och licensläge.
 
-| # | Extern skill (repo/sökväg) | Licens | Föreslaget mål i AI-verkstaden | Åtgärd |
+| # | Extern skill (repo/sökväg) | Licens | Föreslaget mål i Skillverket | Åtgärd |
 |---|---|---|---|---|
 | 1 | kesslernity: `skills/project-management/stakeholder-map-builder` | CC-BY-SA-4.0 | intressentanalys | Metod: källspårning, belagd ståndpunkt, förbud mot personetiketter. Skriv ny text eller publicera som CC-BY-SA. |
 | 2 | microsoft/cat: `submissions/agent-evaluation-designer` | MIT | ai-agentutvardering | Anpassa; ta bort Copilot Studio-delar; koppla till Inspect och promptfoo. |
@@ -276,7 +276,7 @@ Prioriterat efter verksamhetsnytta, metodkvalitet och licensläge.
 | 16 | kesslernity: `skills/data-privacy/dpia-draft-pack` | CC-BY-SA-4.0 | konsekvensbedomning-dataskydd | Metod; följ IMY:s vägledning. Ny text eller CC-BY-SA. |
 | 17 | KalarisLabs: `skills/statistical-power` | MIT | statistisk-analys, effektutvardering, forskningsdesign | Anpassa; gör Python-beroendet valfritt. |
 | 18 | anninhn: `did-validator`, `rdd-validator`, `iv-validator` (+ JonasWeinert `stata-regression`, CC0) | MIT/CC0 | effektutvardering | Checklistor; lägg till källhänvisningar (staggered DiD). |
-| 19 | isakskogstad: `samla-underlag`, `lagstiftningskedja`, `remisser` | MIT | lagstiftningsprocess, remissvar, svenska-datakallor | Granska skripten; integrera med AI-verkstadens källregister. |
+| 19 | isakskogstad: `samla-underlag`, `lagstiftningskedja`, `remisser` | MIT | lagstiftningsprocess, remissvar, svenska-datakallor | Granska skripten; integrera med Skillverkets källregister. |
 | 20 | AI-Lab-for-Cities: civic-metadata + `localize-skill`/`generalize-skill` | MIT/per skill | aiv-public-sector-adapter, skillstandard | Jämför civic-fälten med `skill-metadata.schema.json`. |
 | 21 | dathere/qsv: `.claude/skills/skills/data-quality` (dimensioner) | MIT | datakvalitetsgranskning | Ta med injection safety och referensintegritet i checklistan. |
 | 22 | 45ck: `stakeholder-analysis`, `pestle-analysis`, `ssm-analysis`, `raci-matrix` | MIT | intressentanalys, omvarldsanalys, organisationsanalys | Använd som checklistor. |

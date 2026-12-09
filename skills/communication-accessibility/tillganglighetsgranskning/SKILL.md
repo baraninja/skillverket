@@ -3,7 +3,7 @@ name: tillganglighetsgranskning
 description: Granskar dokument (Word, PDF), webbsidor och presentationer mot tillgänglighetskraven i WCAG 2.2 nivå A och AA, EN 301 549 och lagen om tillgänglighet till digital offentlig service (DOS-lagen). Kontrollerar rubrikstruktur, alternativtexter, kontrast, länktexter, tabeller, språkmärkning, formulär och undertexter, och levererar en fyndtabell med kriterium, allvarlighetsgrad, plats och åtgärd. Används när någon vill veta om ett dokument, en webbsida, en PDF eller en presentation är tillgänglig, ska publicera något på webben, behöver underlag till en tillgänglighetsredogörelse eller vill förstå vad DOS-lagen kräver. Säger tydligt vad som kräver mätverktyg eller test med hjälpmedel och människor.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.1
   language: sv
 ---
@@ -134,6 +134,6 @@ Den tekniska granskningen av visuellt material, som kontrast i presentationer, a
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `references/begransningar.md` – vad AI-stödet kan och inte kan verifiera.
 - `references/kallor.md` – metodkällor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.
 - `templates/granskningsrapport.md` – mall för granskningsrapport med fyndtabell.
 - `examples/exempel.md` – exempel: granskning av en PDF-rapport om föreningsbidrag.

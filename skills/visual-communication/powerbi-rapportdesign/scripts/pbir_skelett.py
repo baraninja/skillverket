@@ -19,7 +19,7 @@ versionMetadata 1.0.0 och definitionProperties 2.0.0. Men:
 Exempel:
     python pbir_skelett.py rapport.json --tema tema.json --modell ../Hemtjanst.SemanticModel --ut projekt/
 
-Endast Pythons standardbibliotek. Inga nätverksanrop. Licens CC BY 4.0, AI-verkstaden.
+Endast Pythons standardbibliotek. Inga nätverksanrop. Licens CC BY 4.0, Skillverket.
 """
 from __future__ import annotations
 
@@ -84,7 +84,7 @@ def build(spec: dict, theme: dict | None, theme_file: str | None, model_path: st
     files["definition.pbir"] = {"$schema": SCHEMAS["pbir"], "version": "4.0", "datasetReference": ref}
     files["definition/version.json"] = {"$schema": SCHEMAS["version"], "version": PBIR_VERSION}
     report = {"$schema": SCHEMAS["report"], "themeCollection": {},
-              "annotations": [{"name": "aiv-ursprung", "value": "Experimentellt skelett från AI-verkstadens pbir_skelett.py – granska i Power BI Desktop"}]}
+              "annotations": [{"name": "aiv-ursprung", "value": "Experimentellt skelett från Skillverkets pbir_skelett.py – granska i Power BI Desktop"}]}
     if theme and theme_file:
         report["themeCollection"]["customTheme"] = {
             "name": theme_file, "type": "RegisteredResources",

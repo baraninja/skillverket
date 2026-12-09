@@ -1,8 +1,8 @@
-# AI-verkstaden: Välfärd och samhällsservice
+# Skillverket: Välfärd och samhällsservice
 
 Verksamhetsnära metodstöd för vård, omsorg, skola, socialtjänst, arbetsmarknad, samhällsplanering och krisberedskap.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -22,7 +22,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add welfare-public-services@ai-verkstaden
+codex plugin add welfare-public-services@skillverket
 ```
 
 Gemini CLI:

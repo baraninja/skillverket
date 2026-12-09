@@ -3,7 +3,7 @@ name: evidensgradering
 description: Bedömer och redovisar hur tillförlitlig den samlade evidensen är – GRADE med de fem nedgraderingsdomänerna, uppgradering och Summary of Findings-tabell, GRADE-CERQual för kvalitativa synteser, samt alternativ som Oxford CEBM:s evidensnivåer, Maryland Scientific Methods Scale för policyutvärderingar och What Works-centrens evidensstandarder. Används när någon frågar "hur stark är evidensen?", "vad betyder låg tillförlitlighet?", ska "gradera evidensen", "göra en GRADE-bedömning", "skriva en evidenstabell", "jämföra hur säkra studierna är" eller föra in evidensstyrka i ett beslutsunderlag eller tjänsteskrivelse. Skiljer evidensens tillförlitlighet från effektens storlek och från rekommendationens styrka.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -92,5 +92,5 @@ Ange alltid att: (1) GRADE-bedömningar inför beslut bör göras av två oberoe
 - `references/kvalitetskriterier.md` – checklista och vanliga fel.
 - `references/svensk-kontext.md` – SBU, Socialstyrelsen, IFAU och andra svenska användare av evidensgradering; överförbarhet; hur graderingar används i beslutsunderlag.
 - `templates/summary-of-findings.md` – mall för GRADE- och CERQual-tabeller.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer.
 - `examples/exempel.md` – exempel: GRADE-bedömning av hembesök till äldre och CERQual för personalens erfarenheter.

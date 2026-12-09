@@ -12,7 +12,7 @@ Kommandot installerar alla skills i mappen. Lägg till `--scope workspace` för 
 
 ## Som extension
 
-Varje plugin i AI-verkstaden är också en Gemini-extension med en `gemini-extension.json`. `gemini extensions install` kan inte installera från en undermapp i ett repository. Ladda därför ner extensionens zip från releasen, packa upp den och kör:
+Varje plugin i Skillverket är också en Gemini-extension med en `gemini-extension.json`. `gemini extensions install` kan inte installera från en undermapp i ett repository. Ladda därför ner extensionens zip från releasen, packa upp den och kör:
 
 ```bash
 gemini extensions install ./analytikerns-verktygslada
@@ -28,4 +28,4 @@ gemini skills uninstall statistisk-analys
 
 ## Status
 
-Formatet följer Gemini CLI:s dokumentation och källkod (version 0.72, december 2026). AI-verkstaden har ännu inte testat paketen i Gemini CLI. Plattformsstatus är därför *paketerad*.
+Formatet följer Gemini CLI:s dokumentation och källkod (version 0.72, december 2026). Skillverket har ännu inte testat paketen i Gemini CLI. Plattformsstatus är därför *paketerad*.

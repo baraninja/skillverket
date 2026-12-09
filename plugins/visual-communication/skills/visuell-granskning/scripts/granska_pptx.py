@@ -18,10 +18,10 @@ Användning:
 
 Prioriteringar: kritiskt (fel, oläsligt eller vilseledande), viktigt (brister mot krav eller
 tydlig kvalitetsbrist), förbättring (rekommendation). Gränsvärden som inte är krav i WCAG är
-AI-verkstadens rekommendationer och kan ändras med flaggor.
+Skillverkets rekommendationer och kan ändras med flaggor.
 
 Inga nätverksanrop. Skriver bara till de filer och den mapp som anges.
-Källa: AI-verkstaden, skills/visual-communication/visuell-granskning. Licens CC BY 4.0.
+Källa: Skillverket, skills/visual-communication/visuell-granskning. Licens CC BY 4.0.
 """
 from __future__ import annotations
 

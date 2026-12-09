@@ -1,4 +1,4 @@
-"""AI-verkstadens tryckmodul: pappersformat, exakt textmätning och tryck-PDF från en aiv_ritning.Scene.
+"""Skillverkets tryckmodul: pappersformat, exakt textmätning och tryck-PDF från en aiv_ritning.Scene.
 
 Ritar samma scen som aiv_ritning skriver till SVG, PPTX och draw.io som vektor-PDF med matplotlib
 (finns både lokalt och i Microsoft 365 Copilots kodmiljö):
@@ -15,7 +15,7 @@ cmyk_naiv() ger bara en grov, profillös uppskattning för att hitta riskfärger
 Endast standardbiblioteket krävs för format, mått och färgberäkningar; matplotlib krävs för PDF/PNG
 och för exakt textmätning (annars används aiv_design-uppskattningen).
 
-Licens CC BY 4.0 (AI-verkstaden).
+Licens CC BY 4.0 (Skillverket).
 """
 from __future__ import annotations
 
@@ -314,7 +314,7 @@ def render(pages: list, pdf_path: str | None = None, png_path: str | None = None
         figs.append(fig)
     if pdf_path:
         with PdfPages(pdf_path, metadata={"Title": title or (pages[0].title if pages else ""),
-                                          "Creator": "AI-verkstaden aiv_tryck (matplotlib)"}) as pdf:
+                                          "Creator": "Skillverket aiv_tryck (matplotlib)"}) as pdf:
             for fig in figs:
                 pdf.savefig(fig)
         _set_boxes(pdf_path, boxes)

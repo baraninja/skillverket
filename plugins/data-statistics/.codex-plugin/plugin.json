@@ -3,14 +3,14 @@
   "version": "0.1.0",
   "description": "Statistik, datakvalitet, visualisering, prognoser, effektutvärdering och officiella datakällor.",
   "author": {
-    "name": "AI-verkstaden"
+    "name": "Skillverket"
   },
   "license": "CC-BY-4.0",
   "skills": "./skills/",
   "interface": {
-    "displayName": "AI-verkstaden: Data och statistik",
+    "displayName": "Skillverket: Data och statistik",
     "shortDescription": "Statistik, datakvalitet, visualisering, prognoser, effektutvärdering och officiella datakällor.",
-    "developerName": "AI-verkstaden",
+    "developerName": "Skillverket",
     "category": "Productivity"
   }
 }

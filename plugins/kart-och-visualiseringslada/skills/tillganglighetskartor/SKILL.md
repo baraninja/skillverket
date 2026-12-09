@@ -3,7 +3,7 @@ name: tillganglighetskartor
 description: Gör tillgänglighets- och restidskartor för kommuner och regioner – avstånd eller restid till närmaste vårdcentral, skola, förskola, bibliotek, hållplats eller annan service, avståndszoner (buffertar och isokroner) och befolkningsviktad täckning ("hur stor andel av invånarna når en förskola inom en kilometer"). Räknar fågelvägen eller kortaste väg i ett vägnät som användaren tillhandahåller, viktar med befolkning per km-ruta eller per DeSO, redovisar metodens begränsningar och kanteffekter och anger licenser för datakällor som Trafiklab, Lantmäteriet och OpenStreetMap. Används när någon säger "tillgänglighetsanalys", "restid", "avstånd till närmaste", "isokron", "täckningsgrad", "hur långt har invånarna till", "serviceutbud på landsbygden" eller "lokalisering av ny skola". Hittar aldrig på lägen, vägnät eller befolkningstal.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -102,4 +102,4 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: metod och antaganden i bil
 - `references/kvalitetskriterier.md` – checklista före leverans. Läs vid steg 5.
 - `scripts/tillganglighetskarta.py`, `scripts/avstand.py` – skillens skript; `scripts/aiv_lokalkarta.py`, `scripts/aiv_design.py` – delade moduler (kartmotor och design).
 - `assets/geodata/kommuner.json` – omgivande kommuner (SCB, CC0).
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

@@ -68,7 +68,7 @@ Välj språk utifrån målgruppen och syftet. Vid kris- och hälsoinformation: s
 
 ## 6. Maskinöversättning och AI-översättning
 
-AI-verkstadens rekommendation:
+Skillverkets rekommendation:
 
 | Användning | Bedömning |
 |---|---|
