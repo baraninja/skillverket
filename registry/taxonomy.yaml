@@ -163,6 +163,7 @@ output_formats:
   mermaid: {sv: Mermaid (diagramtext)}
   drawio: {sv: draw.io / diagrams.net (redigerbart diagram)}
   csv: {sv: CSV (tabell)}
+  json: {sv: JSON (specifikation, tema eller data)}
 
 # Plattformsgrupper för export (ADR-0008). CLI-plattformarna delar pluginmappar och därmed paket.
 platform_groups:

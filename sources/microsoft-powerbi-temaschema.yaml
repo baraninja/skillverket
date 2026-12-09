@@ -1,0 +1,19 @@
+id: microsoft-powerbi-temaschema
+title: Report Theme JSON Schema (reportThemeSchema-2.160.json)
+author_org: Microsoft (github.com/microsoft/powerbi-desktop-samples)
+url: https://github.com/microsoft/powerbi-desktop-samples/tree/main/Report%20Theme%20JSON%20Schema
+type: verktyg
+normative_status: etablerad-praxis
+published: null
+version: '2.160 (senaste filen i mappen 2026-12-08)'
+license_or_reuse: Repositoriets licens gäller; schemat används bara för validering och kopieras inte in i AI-verkstaden.
+last_checked: '2026-12-08'
+next_check: '2027-03-08'
+supports_skills:
+- powerbi-rapportdesign
+supports_claims:
+- Schemat 2.160 tillåter inga andra toppnivåfält än de listade (additionalProperties false) och kräver bara name
+- Textklasserna är title, label, callout, header, largeTitle, dataTitle, boldLabel, largeLabel, largeLightLabel, lightLabel, semiboldLabel, smallLabel, smallLightLabel och smallDataLabel med egenskaperna fontFace, fontSize (8–60), fontWeight och color
+- Färger anges som #RGB, #RRGGBB eller #RRGGBBAA
+limitations: Schemat uppdateras med Power BI-versionerna; fältlistan i pbi_tema.py ska stämmas av mot nyaste schemat vid varje översyn.
+verification_status: verified

@@ -1,0 +1,56 @@
+{
+  "_kommentar": "Kort klarspråksmodul. Språklagen (2009:600) 11 § är kontrollerad mot SFS-texten 2026-12-09. Råden är AI-verkstadens sammanfattning med egna ord av Språkrådets klarspråksstöd; exempeltexterna är fiktiva.",
+  "titel": "Skriv så att mottagaren förstår",
+  "undertitel": "En kort modul om klarspråk",
+  "uttryck": "pedagogisk",
+  "tid_min": 10,
+  "malgrupp": "Alla som skriver till invånare",
+  "utgivare": "Exempelkommun (fiktivt exempel)",
+  "version": "0.1",
+  "granskad": null,
+  "spara_framsteg": true,
+  "larandemal": ["känna till kravet i språklagen", "använda tre grepp som gör en text tydligare"],
+  "ordlista": [
+    {"term": "Klarspråk", "forklaring": "Vårdat, enkelt och begripligt språk i offentlig verksamhet – skrivet med mottagaren i fokus."},
+    {"term": "Substantivering", "forklaring": "När ett verb görs om till ett substantiv, till exempel ”genomföra en granskning” i stället för ”granska”."}
+  ],
+  "kallor": [
+    {"id": "spraklagen", "titel": "Språklag (2009:600), 11 §", "utgivare": "Riksdagen", "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/spraklag-2009600_sfs-2009-600/", "kontrollerad": "2026-12-09"},
+    {"id": "isof", "titel": "Klarspråk – stöd och verktyg", "utgivare": "Språkrådet, Institutet för språk och folkminnen", "url": "https://www.isof.se/svenska-spraket/klarsprak"}
+  ],
+  "avsnitt": [
+    {"id": "kravet", "rubrik": "Ett krav i lag", "innehall": [
+      {"typ": "text", "text": "Språket i offentlig verksamhet ska vara vårdat, enkelt och begripligt. Det står i 11 § språklagen. [källa:spraklagen]\n\n[[Klarspråk]] handlar om att skriva med mottagaren i fokus: det viktigaste först, en tydlig struktur och vardagliga ord. [källa:isof]"},
+      {"typ": "fraga", "fraga": "Vad säger språklagen om språket i offentlig verksamhet?",
+       "alternativ": [
+         {"text": "Det ska vara vårdat, enkelt och begripligt", "ratt": true, "aterkoppling": "Rätt – det är lagens ordalydelse."},
+         {"text": "Det ska vara formellt och juridiskt exakt", "ratt": false, "aterkoppling": "Exakthet är viktigt, men lagen kräver att språket är vårdat, enkelt och begripligt."},
+         {"text": "Lagen säger inget om språket", "ratt": false, "aterkoppling": "Jo – 11 § språklagen ställer kravet."}],
+       "forklaring": "11 § språklagen: ”Språket i offentlig verksamhet ska vara vårdat, enkelt och begripligt.”"}
+    ]},
+    {"id": "grepp", "rubrik": "Tre grepp", "innehall": [
+      {"typ": "lista", "punkter": ["**Börja med det viktigaste** – vad har hänt och vad ska mottagaren göra?", "**Skriv du** till mottagaren och **vi** om myndigheten.", "**Använd verb** i stället för [[substantiveringar|substantivering]]."]},
+      {"typ": "exempel", "rubrik": "Före och efter", "fore": "Med anledning av inkommen ansökan avseende bygglov meddelas härmed att komplettering erfordras innan handläggning kan påbörjas.", "efter": "Vi behöver fler uppgifter innan vi kan handlägga din ansökan om bygglov. Skicka in dem senast den 15 maj.", "kommentar": "Efter-versionen börjar med det viktigaste, tilltalar mottagaren och säger vad hen ska göra. Datumet är ett påhittat exempel."},
+      {"typ": "fraga", "fraga": "Vilken mening är tydligast?",
+       "alternativ": [
+         {"text": "Ett genomförande av en granskning av ärendet kommer att ske.", "ratt": false, "aterkoppling": "Två substantiveringar och ingen som gör något – svårt att förstå vem som granskar."},
+         {"text": "Vi granskar ditt ärende.", "ratt": true, "aterkoppling": "Rätt – aktivt verb, tydligt vem som gör vad."},
+         {"text": "Granskning av ärendet sker.", "ratt": false, "aterkoppling": "Bättre än det första, men fortfarande oklart vem som granskar."}],
+       "forklaring": "Ett aktivt verb och ett tydligt subjekt gör det lätt att se vem som gör vad."}
+    ]},
+    {"id": "prova", "rubrik": "Pröva själv", "innehall": [
+      {"typ": "scenario", "rubrik": "Ett besked om förskoleplats", "start": "s1",
+       "intro": "Du ska skriva ett kort besked till en förälder om att barnet har fått plats på en förskola. Utkastet börjar med en lång bakgrund om kommunens placeringsregler.",
+       "noder": {
+         "s1": {"text": "Hur börjar du texten?", "val": [
+           {"text": "Med beskedet: ”Ditt barn har fått plats på …”", "till": "s2"},
+           {"text": "Med bakgrunden om placeringsreglerna", "till": "s3"}]},
+         "s2": {"text": "Bra start. Vad kommer sedan?", "val": [
+           {"text": "Vad föräldern ska göra och när", "till": "s4"},
+           {"text": "Paragrafer ur kommunens riktlinjer", "till": "s5"}]},
+         "s3": {"slut": true, "utfall": "mindre-bra", "text": "Föräldern måste läsa hela bakgrunden innan hen hittar beskedet. Börja med det viktigaste."},
+         "s4": {"slut": true, "utfall": "bra", "text": "Det viktigaste först och sedan vad mottagaren ska göra – precis så fungerar klarspråk."},
+         "s5": {"slut": true, "utfall": "neutral", "text": "Hänvisningar kan behövas, men lägg dem efter det som föräldern måste göra – gärna med en länk."}}}
+    ]}
+  ]
+}

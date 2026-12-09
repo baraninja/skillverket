@@ -1,0 +1,20 @@
+id: scb-oppna-geodata-rutor
+title: Statistik på rutor – befolkning per kilometerruta (öppna geodata)
+author_org: SCB – Statistiska centralbyrån
+url: https://www.scb.se/hitta-statistik/regional-statistik-och-kartor/geodata/oppna-geodata/statistik-pa-rutor/
+type: statistik
+normative_status: officiell-rekommendation
+published: null
+version: 'Årgångar 2015–2025; WFS-lager stat:befolkning_1km_<år> och stat:Rutnat_1x1km_sweref99tm (kontrollerat 2026-12-08)'
+license_or_reuse: 'SCB:s öppna data, CC0 (https://www.scb.se/vara-tjanster/oppna-data/); rekommenderad källangivelse "Källa: SCB"'
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- tillganglighetskartor
+supports_claims:
+- SCB publicerar folkbokförd befolkning per kilometerruta som öppna geodata, både Inspire-harmoniserat (ETRS89) och i SWEREF 99 TM
+- Variabler är befolkning totalt, efter kön och efter ålder i femårsklasser; källan är Registret över totalbefolkningen och koordinater från Lantmäteriets adress- och fastighetsdatabas
+- En statistisk skyddsmetod gör att redovisade totaler inte alltid är lika med summan av delarna
+- Lagren finns i SCB:s WFS https://geodata.scb.se/geoserver/stat/wfs (t.ex. stat:befolkning_1km_2025)
+limitations: 'Upplösningen 1 km är grov i tätorter; rutor med få invånare har osäkra värden på grund av röjandeskyddet. Sidan anger inget publiceringsdatum.'
+verification_status: verified

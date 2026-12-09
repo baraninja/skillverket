@@ -1,0 +1,19 @@
+Framskrivning Gävle 2025–2040 (ettårsklasser)
+  Antagandena är skattade ur åren 2021–2025 (poolade händelser och exponering).
+  Dödlighet: referensens dödsrisker justerade med kommunens standardiserade dödlighetskvot (SMR) – SMR män 1,06, kvinnor 1,05.
+  Fruktsamhet: kommunens egna fruktsamhetstal; summerad fruktsamhet 1,43 barn per kvinna.
+  Flyttningar: inflyttade och invandrade som antal per år (4 769 totalt i basåret), utflyttning och utvandring som risker per ålder och kön.
+  Antagandena hålls konstanta i huvudalternativet om inget annat anges; scenarierna ändrar dem med faktorer.
+  Huvudalternativ: 104 110 → 105 460 (+1 350), balanskontroll 3e-11
+  Oförändrad dödlighet: 104 110 → 104 132 (+22), balanskontroll 2e-11
+  Fler inflyttare: 104 110 → 107 078 (+2 968), balanskontroll 2e-11
+  Färre inflyttare: 104 110 → 103 271 (−839), balanskontroll 2e-11
+  Låg invandring: 104 110 → 103 005 (−1 105), balanskontroll 2e-11
+  Jämförelse SCB:s regionala framskrivning 2024: 104 966 år 2040
+  Varning: Folkmängden 2025 per ålder summerade till 104 108; kalibrerad till publicerad total 104 110.
+  Varning: Balansekvationen går inte helt ihop i underlaget (folkökning minus födda − döda + flyttnetto) – 2021: +85, 2022: +52. Vanliga orsaker: justeringsposter, rättelser och SCB:s slumpmässiga röjandeskydd från 2025 (summan av delar ≠ total). Små rester påverkar inte skattningen märkbart.
+  Varning: Flyttningar och fruktsamhet är utjämnade över 3 åldrar (summan bevarad).
+  Enkel kohortkomponentmodell (AI-verkstaden) – inte en officiell prognos.
+Skrev /var/folders/vz/mxhyx6c54_9309vpy_hbmr6w0000gn/T/aiv-demo-demografisk-analys-gj76lzf6/out/gavle-framskrivning.png
+Skrev /var/folders/vz/mxhyx6c54_9309vpy_hbmr6w0000gn/T/aiv-demo-demografisk-analys-gj76lzf6/out/gavle-framskrivning.xlsx
+Skrev /var/folders/vz/mxhyx6c54_9309vpy_hbmr6w0000gn/T/aiv-demo-demografisk-analys-gj76lzf6/out/gavle-befolkning.csv

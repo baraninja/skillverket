@@ -1,0 +1,53 @@
+{
+  "titel": "Visuell brief: Rekrytering till hemtjänsten våren 2027",
+  "fiktiv": true,
+  "avsandare": "Exempelkommun, vård- och omsorgsförvaltningen (fiktiv)",
+  "datum": "2026-12-08",
+  "lage": "normal",
+  "profil": "exempelkommun-profil.json",
+  "syfte": "Fler sökande till tillsvidareanställningar som undersköterska i hemtjänsten, särskilt bland personer som studerar eller byter yrke.",
+  "budskap": {
+    "karnbudskap": "Hos oss gör du skillnad i någons vardag – varje dag.",
+    "stodbudskap": [
+      "Tillsvidareanställning och betald vidareutbildning till undersköterska.",
+      "Fasta arbetslag och schema som går att planera.",
+      "Introduktion med handledare de första veckorna."
+    ],
+    "uppmaning": "Sök senast 15 mars på exempelkommun.se/jobb"
+  },
+  "ton": ["varm", "rak", "trovärdig", "inte glättig"],
+  "malgrupper": [
+    {"namn": "Studenter på vård- och omsorgsprogram", "behov": "Veta vad jobbet innebär och hur man kommer in", "forkunskap": "Viss", "sprak": ["svenska"], "nas_via": "Skolan, sociala medier"},
+    {"namn": "Yrkesväxlare 25–45 år", "behov": "Trygghet, utbildningsväg och arbetstider", "forkunskap": "Låg", "sprak": ["svenska", "lättläst svenska", "engelska"], "tillganglighet": "Läser ofta i mobilen", "nas_via": "Sociala medier, busshållplatser, Arbetsförmedlingen"}
+  ],
+  "kanaler": [
+    {"namn": "Annons i sociala medier", "typ": "sociala", "format": "Stående 4:5 och 9:16 video 15 s", "roll": "Väcka intresse", "anpassning": "Kärnbudskapet i bild, stödbudskap i inläggstext, textad video"},
+    {"namn": "Platsannons och kampanjsida", "typ": "webb", "format": "Webbsida med kort film och frågor och svar", "roll": "Fördjupning och ansökan", "anpassning": "Alla stödbudskap, lättläst sammanfattning, engelsk version"},
+    {"namn": "Affisch vid busshållplatser", "typ": "tryck", "format": "Stortavla 118 × 175 cm", "roll": "Synas i vardagen", "anpassning": "Bara kärnbudskap, bild och webbadress"},
+    {"namn": "Infoskärmar i kommunens lokaler", "typ": "skarm", "format": "16:9, 8 sekunder", "roll": "Påminnelse", "anpassning": "Högst 8 ord och adress"}
+  ],
+  "uttryck": "illustrativ",
+  "uttryck_alternativ": ["redaktionell", "pedagogisk"],
+  "motivering": "Ett varmt och mänskligt uttryck med riktiga medarbetare i bild och illustrativa färgytor skiljer kampanjen från myndighetsinformation och passar en målgrupp som scrollar i mobilen. Profilens färger och typsnitt behålls så att avsändaren känns igen. Redaktionell är ett alternativ om kampanjen bygger på medarbetarberättelser.",
+  "moodboard": [
+    {"rubrik": "Riktiga människor", "beskrivning": "Foto av egna medarbetare i vardagliga situationer, ögonhöjd, naturligt ljus – inga bildbanksleenden."},
+    {"rubrik": "Varma färgytor", "beskrivning": "Profilens accentfärger som stora ytor bakom text; text alltid på lugn yta."},
+    {"rubrik": "Korta ord", "beskrivning": "Rubriker med verb och du-tilltal. Inga förkortningar som SoL eller LOV."},
+    {"rubrik": "Vardag, inte vård", "beskrivning": "Kaffe vid köksbordet, promenad, cykel mellan besöken – fokus på relationen."}
+  ],
+  "bilder": [
+    {"beskrivning": "Foto: undersköterska och brukare vid köksbord", "typ": "foto", "personer": true, "samtycke": true, "kalla_licens": "Egen fotografering, avtal med fotograf och skriftligt samtycke från båda personerna (fiktivt)", "alttext": "Undersköterska och äldre man skrattar tillsammans vid ett köksbord."},
+    {"beskrivning": "Foto: arbetslag på cykel", "typ": "foto", "personer": true, "kalla_licens": "Egen fotografering (fiktivt)", "alttext": "Tre medarbetare i hemtjänsten cyklar längs en villagata."},
+    {"beskrivning": "Bakgrundsmönster med stiliserade hus och kaffekoppar", "typ": "ai-genererad", "verktyg": "Organisationens godkända bildverktyg (exempel)", "markning": "Liten text i hörnet: 'Mönstret är skapat med AI'", "dekor": true},
+    {"beskrivning": "Ikon för utbildning", "typ": "ikon", "kalla_licens": "Kommunens ikonbibliotek (fiktivt)", "dekor": true}
+  ],
+  "tillganglighet": ["Kampanjsidan har lättläst sammanfattning och engelsk version", "Video textad och med syntolkad version"],
+  "granskning": [
+    {"roll": "Kommunikatör", "vad": "Budskap, profil och kanalplan"},
+    {"roll": "HR och rekryterande chef", "vad": "Att löften om anställning och utbildning stämmer"},
+    {"roll": "Medarbetare i bild", "vad": "Godkänner bild och text där de syns"},
+    {"roll": "Tillgänglighetsansvarig", "vad": "Kontrast, alt-text, textning"}
+  ],
+  "tidplan": "Produktion januari, publicering 1 februari–15 mars 2027",
+  "uppfoljning": "Antal sökande jämfört med våren 2026, klick per kanal och en kort enkät till nyanställda om var de såg annonsen."
+}

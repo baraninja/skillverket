@@ -1,0 +1,18 @@
+id: openstreetmap-odbl
+title: OpenStreetMap – upphovsrätt och licens (ODbL)
+author_org: OpenStreetMap Foundation
+url: https://www.openstreetmap.org/copyright
+type: verktyg
+normative_status: rattsligt-krav
+published: null
+version: Open Database License (ODbL) 1.0
+license_or_reuse: 'ODbL 1.0: får kopieras, spridas och bearbetas om OpenStreetMap och bidragsgivarna anges; bearbetade databaser får bara spridas under samma licens.'
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- tillganglighetskartor
+supports_claims:
+- OpenStreetMap-data är licensierade under ODbL och kräver erkännande av OpenStreetMap och dess bidragsgivare
+- Den som ändrar eller bygger vidare på datan får sprida resultatet bara under samma licens (share-alike)
+limitations: Sammanfattning av licenssidan; den fullständiga licenstexten hos Open Data Commons gäller. Vad som räknas som bearbetad databas respektive "produced work" (t.ex. en karta) avgörs enligt licenstexten.
+verification_status: verified

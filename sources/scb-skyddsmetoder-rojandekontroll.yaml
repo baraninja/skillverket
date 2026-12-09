@@ -10,6 +10,8 @@ license_or_reuse: Offentlig webbsida – hänvisa och sammanfatta med egna ord.
 last_checked: '2026-12-08'
 next_check: '2027-06-08'
 supports_skills:
+- demografisk-analys
+- deso-regso-kartor
 - kartvisualisering
 supports_claims:
 - SCB använder bland annat aggregering, Cell Key Method (CKM) och avrundning för att skydda uppgifter om enskilda i statistiken

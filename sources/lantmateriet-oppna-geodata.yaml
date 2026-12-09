@@ -1,0 +1,17 @@
+id: lantmateriet-oppna-geodata
+title: Lantmäteriets öppna geodata
+author_org: Lantmäteriet
+url: https://www.lantmateriet.se/sv/geodata/vara-produkter/oppna-data/
+type: verktyg
+normative_status: etablerad-praxis
+published: null
+version: null
+license_or_reuse: 'CC0 enligt Lantmäteriets sida för öppna data (kontrollerad 2026-12-08); källangivelse uppskattas men krävs inte.'
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- tillganglighetskartor
+supports_claims:
+- Lantmäteriet tillhandahåller ett antal kartprodukter och annan geografisk information som öppna geodata under CC0
+limitations: 'Vilka produkter som ingår (t.ex. topografiska vägar, hydrografi) ska kontrolleras på sidan vid användning; vissa produkter kräver inloggning i Geotorget.'
+verification_status: partially-verified

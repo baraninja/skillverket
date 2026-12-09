@@ -1,0 +1,98 @@
+id: deso-regso-kartor
+version: 0.1.0
+name:
+  sv: Kartor på DeSO och RegSO
+  en: Maps on Swedish small statistical areas (DeSO and RegSO)
+summary:
+  sv: Kartor och områdesanalyser inom en kommun på SCB:s DeSO och RegSO 2025 – extrakt ur SCB:s öppna GeoPackage med topologibevarande förenkling, kodtolkning med versionskontroll, koroplet med inzoomning, numrerad översiktskarta och röjandeprövning av små tal.
+  en: Maps and area analyses within a municipality on Statistics Sweden's DeSO and RegSO 2025 – extracts from the open GeoPackage with topology-preserving simplification, code parsing with version checks, choropleths with inset, numbered overview maps and disclosure checks for small counts.
+category: visual-communication
+tags: [DeSO, RegSO, statistikområden, karta, koroplet, segregation, socioekonomi, stadsdelar, områdesanalys, SCB, PxWebApi, röjanderisk, GeoPackage, SWEREF 99 TM, inzoomning]
+audiences: [analytiker, statistiker, utredare, verksamhetsutvecklare, kommunikatorer, chefer]
+sectors: [kommun, region]
+example_prompts:
+  - Gör en karta över andelen med eftergymnasial utbildning per DeSO i vår kommun.
+  - Vi vill visa socioekonomiska skillnader mellan områdena i kommunen till nämnden – hur gör vi utan att peka ut stadsdelar?
+  - Rita en översiktskarta över kommunens RegSO med namn.
+  - Jag har antal brukare per DeSO ur verksamhetssystemet – kan vi visa det på karta?
+  - Varför matchar inte mina DeSO-koder från SCB:s databas mot kartan?
+inputs:
+  - SCB:s DeSO_2025.gpkg och vid behov RegSO_2025.gpkg (nedladdade av användaren) eller ett färdigt områdesextrakt
+  - Tabell med värden per DeSO- eller RegSO-kod, gärna med täljare och nämnare
+  - Mått, år, källa, budskap och mottagare; organisationens röjanderegel för egna data
+outputs:
+  - Områdesextrakt (JSON i GeoJSON-struktur, SWEREF 99 TM)
+  - Kodmatchningsrapport
+  - Karta som SVG, interaktiv HTML, PNG eller PDF med teckenförklaring, källa och version
+  - Granskning, metodnot och alt-text
+output_formats: [svg, html, png, pdf, geojson, md, text]
+environments:
+  cli:
+    mode: full
+    produces: [geojson, svg, html, png, pdf, md]
+    requires: [Python 3.10+, matplotlib för PNG/PDF, SCB:s GeoPackage nedladdad lokalt, headless webbläsare för förhandsgranskning]
+    fallback: SVG och HTML med enbart standardbiblioteket.
+  m365-chat:
+    mode: skript
+    produces: [png, html, md]
+    requires: [Kodtolken med matplotlib, uppladdat områdesextrakt eller GeoJSON (GeoPackagen är ofta för stor att ladda upp)]
+    fallback: Kodkontroll, beräkning, klassgränser och färdig specifikation som text.
+  m365-agent:
+    mode: skript
+    produces: [png, html, md]
+    requires: [Kodtolken aktiverad i agenten, uppladdat områdesextrakt]
+    fallback: Kodkontroll, klassgränser och specifikation som text.
+  m365-cowork:
+    mode: skript
+    produces: [png, html, md]
+    requires: [Cowork med kodkörning, områdesextrakt]
+    fallback: Kodkontroll, klassgränser och specifikation som text.
+  m365-excel:
+    mode: instruktion
+    produces: [xlsx]
+    requires: [Excel för Microsoft 365]
+    fallback: Förbered tabellen med koder, täljare och nämnare för skriptkartan.
+    notes: Excels kartdiagram stöder inte DeSO eller RegSO; skillen styr bara tabellarbetet.
+  m365-powerpoint:
+    mode: instruktion
+    produces: [pptx]
+    requires: [Färdig kartbild (PNG) från Copilot Chat, Cowork eller CLI]
+    fallback: Rubrik, alt-text och talarstöd för en karta som användaren infogar.
+  m365-word:
+    mode: instruktion
+    produces: [docx]
+    requires: [Färdig kartbild (PNG)]
+    fallback: Figurtext, metodnot och datatabell som text.
+  begransad:
+    mode: rad
+    produces: [text, md]
+    fallback: Tabell- och kodval, kodkontroll, beräkning, klassgränser, röjandeprövning och färdig specifikation – ingen karta ritas.
+shared_files:
+  - scripts/aiv_design.py
+  - scripts/aiv_lokalkarta.py
+  - scripts/klassindelning.py
+  - assets/geodata/kommuner.json
+  - assets/geodata/omradeskoder.csv
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: medel
+  notes: Kartor på små områden kan stigmatisera bostadsområden och röja uppgifter om enskilda när egna verksamhetsdata används. Skillen kräver versionskontroll, normalisering, synliga skyddade och undertryckta värden, prövning mot organisationens röjanderegel och mänsklig granskning av formuleringar. Skripten läser bara lokala filer, gör inga nätverksanrop och raderar inget.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [scb-deso-regso, scb-pxwebapi-2, scb-digitala-granser, scb-skyddsmetoder-rojandekontroll, scb-rojandekontroll-handbok, lantmateriet-sweref99, harrower-brewer-2003, fisher-1958, wcag-2-2]
+upstream: []
+related: [kartvisualisering, tillganglighetskartor, rojanderiskbedomning, svenska-datakallor, statistikvisualisering, kommunanalys, statistisk-analys, tillganglighetsgranskning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med extrakt ur SCB:s GeoPackage, kodtolkning, koroplet och översiktskarta med röjandeprövning samt demos med SCB-data för Uppsala kommun.}

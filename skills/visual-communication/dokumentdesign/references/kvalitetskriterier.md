@@ -40,7 +40,7 @@ Kör `scripts/granska_docx.py` först. Den kontrollerar det som går att mäta i
 
 - [S] Meningar över 30 ord och stycken över 150 ord flaggas. Gränserna kan ändras med `--mening` och `--stycke`.
 - [S] Text i färgade rutor har kontrast minst 4,5:1 mot bakgrunden.
-- [M] Brödtext 10,5 punkter eller större, vänsterställd, inte marginaljusterad.
+- [M] Brödtext 10,5–11,5 punkter, radavstånd cirka 1,15–1,35, 60–75 tecken per rad, vänsterställd, inte marginaljusterad.
 - [M] Rubrikerna kan läsas som en sammanfattning.
 - [M] Klarspråk enligt `klarsprak`, om texten ska till allmänheten.
 
@@ -48,7 +48,7 @@ Kör `scripts/granska_docx.py` först. Den kontrollerar det som går att mäta i
 
 - [M] Fälten är uppdaterade: innehållsförteckning, figurnummer och sidnummer. Öppna i Word och bekräfta frågan om att uppdatera fält, eller markera allt och tryck F9.
 - [M] Rubriker hamnar inte ensamma sist på en sida, och tabeller bryts rimligt.
-- [M] PDF exporteras med dokumentstrukturtaggar ("Spara som PDF" > Alternativ > "Dokumentstrukturtaggar för tillgänglighet"). Inför publicering kontrolleras PDF:en mot PDF/UA med ett granskningsverktyg (`tillganglighetsgranskning`).
+- [M] PDF exporteras med dokumentstrukturtaggar ("Spara som PDF" > Alternativ > "Dokumentstrukturtaggar för tillgänglighet"). Inför publicering kontrolleras PDF:en mot PDF/UA (ISO 14289) och WCAG 2.2 (via EN 301 549) med ett granskningsverktyg och manuellt (`tillganglighetsgranskning`).
 - [M] Dokumentet är korrekturläst i sin slutliga form, inte bara som specifikation.
 
 ## Profil och mall

@@ -1,0 +1,21 @@
+id: microsoft-powerbi-rls
+title: Row-level security (RLS) with Power BI
+author_org: Microsoft
+url: https://learn.microsoft.com/en-us/fabric/security/service-admin-row-level-security
+type: officiell-vagledning
+normative_status: etablerad-praxis
+published: '2026-05-13'
+version: ms.date 2026-05-13, kontrollerad 2026-12-08
+license_or_reuse: Microsofts dokumentation – hänvisa, återge inte.
+last_checked: '2026-12-08'
+next_check: '2027-03-08'
+supports_skills:
+- powerbi-rapportdesign
+supports_claims:
+- Radnivåsäkerhet begränsar bara användare med rollen Visningsprogram (Viewer), inte Administratör, Medlem eller Deltagare i arbetsytan
+- Roller och DAX-filter definieras i Power BI Desktop; medlemmar läggs till i Power BI-tjänsten; rollen provas med Testa som roll
+- Dynamisk radnivåsäkerhet använder USERPRINCIPALNAME() och en mappningstabell
+- RLS begränsar rader, inte kolumner – för kolumner används objektnivåsäkerhet
+- Microsoft 365-grupper kan inte läggas till i RLS-roller
+limitations: Gäller semantiska modeller i Power BI/Fabric; analystjänstmodeller med live-anslutning hanteras i källmodellen.
+verification_status: verified

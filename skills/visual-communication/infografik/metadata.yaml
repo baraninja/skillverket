@@ -77,7 +77,7 @@ platforms:
   m365-copilot: paketerad
 sources: [wcag-2-2, digg-digital-tillganglighet, lag-2023-254-tillganglighet, myndigheternas-skrivregler, okabe-ito-2008-cud, uk-af-colours-in-charts, uk-analysis-function-guidance, digg-imy-riktlinjer-generativ-ai, python-pptx, scb-pxwebapi-2, regeringen-lagstiftningskedjan, riksdagen-beslutar-om-lagar]
 upstream: []
-related: [statistikvisualisering, visuella-diagram, presentationsdesign, dokumentdesign, grafisk-profil, kartvisualisering, dashboarddesign, tillganglighetsgranskning, klarsprak, lattlast, kommunikationsplanering, malgruppsanpassning]
+related: [statistikvisualisering, visuella-diagram, presentationsdesign, dokumentdesign, grafisk-profil, kartvisualisering, dashboarddesign, tillganglighetsgranskning, klarsprak, lattlast, kommunikationsplanering, malgruppsanpassning, affisch-och-trycksaksdesign, interaktivt-utbildningsmaterial]
 license: CC-BY-4.0
 languages: [sv]
 review:

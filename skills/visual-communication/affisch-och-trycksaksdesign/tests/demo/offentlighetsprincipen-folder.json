@@ -1,0 +1,40 @@
+{
+  "_kommentar": "Folder om offentlighetsprincipen. Sakuppgifterna är kontrollerade 2026-12-08 mot SFS-texten på riksdagen.se (TF 1949:105 2 kap. 1, 4, 12, 15, 16, 18 §§; OSL 2009:400 6 kap. 3 och 8 §§). Avsändare, adress och telefonnummer är fiktiva.",
+  "produkt": "folder",
+  "format": "A4",
+  "utfall_mm": 3,
+  "skarmarken": true,
+  "uttryck": "institutionell",
+  "innehall": {
+    "etikett": "Offentlighetsprincipen",
+    "rubrik": "Så tar du del av allmänna handlingar",
+    "underrubrik": "Din rätt att se vad kommunen gör.",
+    "uppmaning": "Fråga oss – vi hjälper dig",
+    "qr": {"url": "https://www.exempelkommun.se/handlingar", "text": "Begär ut handlingar"},
+    "kontakt": "Kommunens kontaktcenter, 0123-45 67 89 (exempelnummer)",
+    "avsandare": "Exempelkommun (fiktivt exempel)",
+    "paneler": {
+      "kontakt": ["Kommunens kontaktcenter", "Telefon 0123-45 67 89 (exempelnummer)", "Stadshuset, Storgatan 1 (exempeladress)", "Vardagar kl. 8–16"],
+      "infalld": {"rubrik": "Vad är en allmän handling?",
+                  "text": "En handling är allmän om den förvaras hos en myndighet och har kommit in dit eller upprättats där (2 kap. 4 § TF). Det gäller både papper och digitala uppgifter, till exempel e-post.",
+                  "faktaruta": "Utkast och minnesanteckningar är i regel inte allmänna handlingar – men blir det om de tas om hand för arkivering (2 kap. 12 § TF)."},
+      "insida_1": {"rubrik": "Din rätt",
+                   "text": "Var och en har rätt att ta del av allmänna handlingar (2 kap. 1 § TF).",
+                   "punkter": ["Du behöver inte säga vem du är eller varför du vill se handlingen. Myndigheten får bara fråga om det behövs för att pröva sekretess (2 kap. 18 § TF).",
+                               "Du får läsa handlingen på plats utan avgift, genast eller så snart det är möjligt (2 kap. 15 § TF).",
+                               "Du kan få en kopia mot en fastställd avgift (2 kap. 16 § TF)."]},
+      "insida_2": {"rubrik": "Så gör du",
+                   "punkter": ["Kontakta den förvaltning som har handlingen – eller vårt kontaktcenter.",
+                               "Beskriv så gott du kan vilken handling du vill ta del av.",
+                               "Säg om du vill läsa på plats eller få en kopia."],
+                   "faktaruta": "Vissa uppgifter kan vara sekretessbelagda enligt offentlighets- och sekretesslagen. Då lämnas resten av handlingen ut, till exempel med de sekretessbelagda delarna maskerade."},
+      "insida_3": {"rubrik": "Om du får nej",
+                   "text": "Om en tjänsteperson inte vill lämna ut handlingen kan du begära att myndigheten prövar frågan (6 kap. 3 § OSL).",
+                   "punkter": ["Myndighetens beslut kan överklagas till kammarrätten (6 kap. 8 § OSL).",
+                               "Fråga gärna om hur du överklagar – det ska framgå av beslutet."]}
+    },
+    "sprakversioner": [
+      {"sprak": "English", "kod": "en", "text": "Everyone has the right to access official documents. Ask us how."}
+    ]
+  }
+}

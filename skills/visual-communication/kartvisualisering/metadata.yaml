@@ -1,5 +1,5 @@
 id: kartvisualisering
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Kartvisualisering
   en: Thematic maps of Swedish municipalities and counties
@@ -66,6 +66,7 @@ environments:
     fallback: Kodmatchningsplan, klassgränser beräknade på givna värden, färger, teckenförklaringstext, tabell och färdig specifikation – ingen karta ritas.
 shared_files:
   - scripts/aiv_design.py
+  - scripts/klassindelning.py
   - assets/geodata/kommuner.json
   - assets/geodata/lan.json
   - assets/geodata/omradeskoder.csv
@@ -85,11 +86,12 @@ platforms:
   m365-copilot: paketerad
 sources: [scb-digitala-granser, scb-lan-och-kommuner, scb-deso-regso, lantmateriet-kommun-lan-rike, lantmateriet-sweref99, kolada-api-v3, kolada-rka, scb-pxwebapi-2, harrower-brewer-2003, fisher-1958, battersby-2014-web-mercator, scb-skyddsmetoder-rojandekontroll, scb-rojandekontroll-handbok, wcag-2-2]
 upstream: []
-related: [statistikvisualisering, rojanderiskbedomning, svenska-datakallor, kommunanalys, nyckeltalsanalys, datakvalitetsgranskning, tillganglighetsgranskning, demografisk-analys]
+related: [statistikvisualisering, rojanderiskbedomning, svenska-datakallor, kommunanalys, nyckeltalsanalys, datakvalitetsgranskning, tillganglighetsgranskning, demografisk-analys, deso-regso-kartor, tillganglighetskartor]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-09, change: Delad klassindelning.py via shared_files; DeSO/RegSO hänvisar till deso-regso-kartor.}
   - {version: 0.1.0, date: 2026-12-08, change: Första version med skript för kodmatchning, klassindelning, kartritning (SVG, HTML, PNG, PDF) och kartgranskning samt demos med SCB- och Kolada-data.}

@@ -1,0 +1,18 @@
+# Demonstrationer för galleriet. Alla scenarier är fiktiva (Exempelkommun) och innehåller inga personuppgifter.
+demos:
+  - id: etjanst-workshop
+    title: Workshop om en ny e-tjänst – fyra arbetsblad och facilitatorsbilder
+    description: Intressentkarta, påverkan–intresse, kundresa med känslokurva och prickröstning med slumpad ordning i A3 liggande. Utskriftsfärdig PDF, SVG per blad, redigerbar PPTX, draw.io för digital whiteboard och facilitatorsbilder 16:9.
+    command: ["{python}", "scripts/workshopmaterial.py", "tests/demo/etjanst-workshop.json", "--pdf", "{out}/etjanst-arbetsblad.pdf", "--svg-mapp", "{out}", "--pptx", "{out}/etjanst-arbetsblad.pptx", "--drawio", "{out}/etjanst-arbetsblad.drawio", "--facilitator", "{out}/etjanst-facilitator.pptx"]
+    outputs: [etjanst-arbetsblad.pdf, intressenter.svg, paverkan.svg, kundresa.svg, prickrostning.svg, etjanst-arbetsblad.pptx, etjanst-arbetsblad.drawio, etjanst-facilitator.pptx]
+    preview: [intressenter.svg, kundresa.svg, prickrostning.svg, etjanst-facilitator.pptx]
+    expression: pedagogisk
+    data_sources: []
+  - id: planeringsdag-a4
+    title: Planeringsdag – retro, SWOT och prioriteringsmatris i A4
+    description: Tre arbetsblad i A4 liggande med institutionellt uttryck. Utskriftsfärdig PDF, redigerbar PPTX och draw.io.
+    command: ["{python}", "scripts/workshopmaterial.py", "tests/demo/verksamhetsplanering.json", "--pdf", "{out}/planeringsdag.pdf", "--svg-mapp", "{out}", "--pptx", "{out}/planeringsdag.pptx", "--drawio", "{out}/planeringsdag.drawio"]
+    outputs: [planeringsdag.pdf, retro.svg, swot.svg, prioritering.svg, planeringsdag.pptx, planeringsdag.drawio]
+    preview: [swot.svg, prioritering.svg, retro.svg]
+    expression: institutionell
+    data_sources: []

@@ -1,0 +1,26 @@
+{
+ "typ": "oversikt",
+ "extrakt": "uppsala-regso-2025.json",
+ "uttryck": "datadriven",
+ "kicker": "Uppsala kommun · RegSO 2025",
+ "titel": "Uppsala kommuns 61 regionala statistikområden",
+ "undertitel": "Referenskarta över RegSO 2025 med SCB:s områdesnamn. RegSO är sammanslagningar av DeSO och används för statistik där DeSO blir för små.",
+ "inzoomning": {
+  "bbox": [
+   642060.0,
+   6630510.0,
+   652680.0,
+   6642750.0
+  ],
+  "namn": "Uppsala tätort"
+ },
+ "registerrubrik": "RegSO-områden (nummer på kartan)",
+ "kalla": "Källa: SCB, RegSO 2025 (öppna geodata, CC0), hämtad 2026-12-08.",
+ "anmarkningar": [
+  "Inzoomningens utsnitt är beräknat från DeSO-områden i centralorten (kategori C) i SCB:s DeSO 2025."
+ ],
+ "metadata": {
+  "geodata": "https://geodata.scb.se/geoserver/stat/wfs?service=WFS&REQUEST=GetFeature&version=1.1.0&TYPENAMES=stat:RegSO_2025&outputFormat=geopackage",
+  "hamtad": "2026-12-08"
+ }
+}

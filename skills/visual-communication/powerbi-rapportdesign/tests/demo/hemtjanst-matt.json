@@ -1,0 +1,28 @@
+{
+  "titel": "Hemtjänstuppföljning – måttbibliotek (Exempelkommun)",
+  "fiktiv": true,
+  "beskrivning": "Mått för månadsuppföljning av hemtjänst: volymer, andel utförd tid, kontinuitet, förändring mot föregående år, rullande 12 månader, jämförelse med riket och status mot mål. Modellen är ett stjärnschema med faktatabellerna Hemtjänst, Kontinuitet och Brukarundersökning och dimensionerna Datum, Enhet, Område och Mål.",
+  "matttabell": "Mått",
+  "datum": {"tabell": "Datum", "kolumn": "Datum", "ar": "År"},
+  "matt": [
+    {"grupp": "Volym", "namn": "Beviljad tid (h)", "monster": "summa", "kolumn": "'Hemtjänst'[Beviljade timmar]", "format": "#,0", "beskrivning": "Summa beviljade timmar hemtjänst i vald period."},
+    {"grupp": "Volym", "namn": "Utförd tid (h)", "monster": "summa", "kolumn": "'Hemtjänst'[Utförda timmar]", "format": "#,0", "beskrivning": "Summa utförda timmar hemtjänst i vald period."},
+    {"grupp": "Volym", "namn": "Antal brukare", "monster": "antal_unika", "kolumn": "'Hemtjänst'[Brukarnyckel]", "format": "#,0", "beskrivning": "Antal unika brukare med utförd tid. Brukarnyckeln är pseudonymiserad i källsystemet."},
+    {"grupp": "Andelar", "namn": "Andel utförd tid", "monster": "andel", "taljare": "Utförd tid (h)", "namnare": "Beviljad tid (h)", "format": "0.0 %", "riktning": "hog_ar_bra", "beskrivning": "Utförda timmar i förhållande till beviljade timmar (kvot av summor)."},
+    {"grupp": "Kontinuitet", "namn": "Personalkontinuitet", "monster": "medel", "kolumn": "'Kontinuitet'[Antal personal 14 dagar]", "format": "0.0", "riktning": "lag_ar_bra", "beskrivning": "Genomsnittligt antal personal som en brukare möter under 14 dagar."},
+    {"grupp": "Förändring", "namn": "Utförd tid (h), föregående år", "monster": "foregaende_ar", "matt": "Utförd tid (h)", "format": "#,0"},
+    {"grupp": "Förändring", "namn": "Utförd tid, förändring mot fg år (%)", "monster": "forandring_procent", "matt": "Utförd tid (h)", "format": "+0.0 %;-0.0 %;0.0 %", "beskrivning": "Relativ förändring av utförda timmar mot samma period föregående år. Tom om något av åren saknar värde."},
+    {"grupp": "Förändring", "namn": "Andel utförd tid, förändring (procentenheter)", "monster": "forandring", "matt": "Andel utförd tid", "skala": 100, "format": "+0.0;-0.0;0.0", "beskrivning": "Skillnad i andel utförd tid mot samma period föregående år, i procentenheter (multiplicerad med 100)."},
+    {"grupp": "Rullande och ackumulerat", "namn": "Utförd tid (h), rullande 12 mån", "monster": "rullande_12", "matt": "Utförd tid (h)", "format": "#,0", "beskrivning": "Utförda timmar de senaste 12 månaderna till och med periodens sista datum."},
+    {"grupp": "Rullande och ackumulerat", "namn": "Andel utförd tid, rullande 12 mån", "monster": "rullande_12_kvot", "taljare": "Utförd tid (h)", "namnare": "Beviljad tid (h)", "format": "0.0 %", "riktning": "hog_ar_bra", "beskrivning": "Andel utförd tid beräknad på summor för de senaste 12 månaderna – jämnar ut säsongsvariation."},
+    {"grupp": "Rullande och ackumulerat", "namn": "Utförd tid (h), hittills i år", "monster": "ackumulerat_ar", "matt": "Utförd tid (h)", "format": "#,0"},
+    {"grupp": "Jämförelse med riket", "namn": "Nöjdhet", "monster": "medel", "kolumn": "'Brukarundersökning'[Andel nöjda]", "format": "0 %", "riktning": "hog_ar_bra", "beskrivning": "Andel brukare som är nöjda med hemtjänsten i stort, ur den nationella brukarundersökningen (ett värde per område och år)."},
+    {"grupp": "Jämförelse med riket", "namn": "Nöjdhet, riket", "monster": "jamforelse", "matt": "Nöjdhet", "ta_bort_filter": ["Område"], "filter": "'Område'[Områdeskod] = \"0000\"", "format": "0 %", "beskrivning": "Nöjdhet för riket oavsett vilket område som är valt i rapporten."},
+    {"grupp": "Jämförelse med riket", "namn": "Nöjdhet, skillnad mot riket", "monster": "skillnad", "matt": "Nöjdhet", "mot": "Nöjdhet, riket", "skala": 100, "format": "+0;-0;0", "riktning": "hog_ar_bra", "beskrivning": "Skillnad i procentenheter mellan valt område och riket (multiplicerad med 100)."},
+    {"grupp": "Mål och status", "namn": "Mål andel utförd tid", "monster": "mal", "kolumn": "'Mål'[Målvärde andel utförd tid]", "aggregering": "MAX", "format": "0 %", "kalla": "Nämndens verksamhetsplan (fiktiv) – målvärdet läses från tabellen Mål."},
+    {"grupp": "Mål och status", "namn": "Andel utförd tid, avvikelse mot mål (procentenheter)", "monster": "skillnad", "matt": "Andel utförd tid", "mot": "Mål andel utförd tid", "skala": 100, "format": "+0.0;-0.0;0.0", "beskrivning": "Avvikelse från målet i procentenheter (multiplicerad med 100)."},
+    {"grupp": "Mål och status", "namn": "Status andel utförd tid", "monster": "status", "matt": "Andel utförd tid", "mal": "Mål andel utförd tid", "riktning": "hog_ar_bra", "tolerans": 0.02, "tolerans_kalla": "Fiktiv tolerans på 2 procentenheter för exemplet – ska beslutas av verksamheten.", "beskrivning": "Returnerar temafärgens namn good, neutral eller bad för villkorsstyrd formatering (Fältvärde). Tom när värde eller mål saknas."},
+    {"grupp": "Mål och status", "namn": "Statustext andel utförd tid", "monster": "statustext", "status": "Status andel utförd tid", "beskrivning": "Status som symbol och ord, så att status inte bara visas med färg."},
+    {"grupp": "Tillgänglighet", "namn": "Alt-text andel utförd tid", "monster": "alttext", "delar": ["Andel utförd tid är ", {"matt": "Andel utförd tid", "format": "0.0 %"}, " mot målet ", {"matt": "Mål andel utförd tid", "format": "0 %"}, ". Rullande tolv månader: ", {"matt": "Andel utförd tid, rullande 12 mån", "format": "0.0 %"}, "."], "beskrivning": "Dynamisk alt-text för nyckeltalskortet (villkorsstyrd alt-text). Högst 250 tecken."}
+  ]
+}

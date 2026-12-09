@@ -10,6 +10,8 @@ license_or_reuse: 'SCB:s öppna data, CC0 (https://www.scb.se/vara-tjanster/oppn
 last_checked: '2026-12-08'
 next_check: '2027-06-08'
 supports_skills:
+- tillganglighetskartor
+- deso-regso-kartor
 - statistikvisualisering
 - svenska-datakallor
 - kartvisualisering
@@ -18,5 +20,8 @@ supports_claims:
 - DeSO och RegSO följer läns- och kommungränserna
 - DeSO 2025 har 6 160 områden och RegSO 2025 3 363 områden enligt SCB:s WFS 2026-12-08
 - Geodata laddas ner anonymt som GeoPackage (EPSG:3006) via geodata.scb.se/geoserver/stat/wfs
+- 'Enligt scb.se/deso (kontrollerad 2026-12-08): DeSO-koden har nio positioner; de fyra första är läns- och kommunkod och den femte kategori A (utanför större befolkningskoncentrationer och tätorter), B (inom befolkningskoncentration eller tätort men utanför centralorten) eller C (främst i kommunens centralort)'
+- 'Enligt scb.se/deso har de flesta DeSO mellan 700 och 3 000 invånare; DeSO 2025 omfattar även vatten ut till territorialgränsen'
+- 'I Statistikdatabasen har koder för 2025 års indelning suffixet _DeSO2025 respektive _RegSO2025; i t.ex. TAB6574 avser koder utan suffix DeSO 2018/RegSO 2020 (metadata kontrollerad 2026-12-08)'
 limitations: 'Stora filer (DeSO 2025 ca 42 MB, RegSO 2025 ca 34 MB som GeoPackage). Fysiskt detaljerade gränser, inte förenklade för tematiska kartor. DeSO 2018 och DeSO 2025 är inte jämförbara utan kopplingstabell (SCB publicerar historiska förändringar och kopplingstabeller som xlsx).'
 verification_status: verified

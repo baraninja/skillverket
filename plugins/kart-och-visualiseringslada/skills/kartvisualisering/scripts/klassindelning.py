@@ -5,6 +5,8 @@ Metoder: kvantiler, lika intervall, naturliga brytpunkter (Fisher-Jenks, exakt o
 standardavvikelse, manuella gränser och divergerande klasser runt ett referensvärde (t.ex. riket).
 Gränserna avrundas till läsbara tal och antalet områden per klass redovisas.
 
+Delad modul (shared/scripts): används av kartvisualisering och deso-regso-kartor via shared_files.
+
 Endast Pythons standardbibliotek. Kan användas som modul (från karta.py) eller fristående:
 
     python klassindelning.py data.csv --kolumn varde --metod jenks --klasser 5

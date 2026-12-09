@@ -75,7 +75,7 @@ platforms:
   m365-copilot: paketerad
 sources: [wcag-2-2, en-301-549, dos-lagen-2018-1937, digg-digital-tillganglighet, okabe-ito-2008-cud, uk-af-colours-in-charts, python-pptx, python-docx, ecma-376-office-open-xml]
 upstream: []
-related: [dokumentdesign, excel-rapport, presentationsdesign, statistikvisualisering, avancerade-diagram, kartvisualisering, dashboarddesign, infografik, tillganglighetsgranskning, visuell-granskning]
+related: [dokumentdesign, excel-rapport, presentationsdesign, statistikvisualisering, avancerade-diagram, kartvisualisering, dashboarddesign, infografik, tillganglighetsgranskning, visuell-granskning, powerbi-rapportdesign, visuell-kommunikationsstrategi]
 license: CC-BY-4.0
 languages: [sv]
 review:

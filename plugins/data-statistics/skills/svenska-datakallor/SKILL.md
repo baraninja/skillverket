@@ -69,7 +69,7 @@ Anpassa efter frågan. En enkel fråga ("var finns statistik om …") får 3–6
 - Definition, nivå och period anges.
 - Sekretessmarkerade värden återges, inte uppskattas.
 - Officiell statistik eller inte anges när det spelar roll.
-- Källangivelse enligt källans villkor (t.ex. "Källa: Kolada", "Källa: SCB").
+- Källangivelse enligt källans villkor (t.ex. "Källa: Kolada", "Källa: SCB"). Kolada får enligt sina villkor inte anges som källa för egna bearbetningar (beräknade snitt, index, omräkningar, sammanvägningar): skriv då "Egen bearbetning av data från Kolada" och ange nyckeltalen.
 
 ## Mänsklig granskning
 

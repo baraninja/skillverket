@@ -1,0 +1,20 @@
+# Demonstrationer för galleriet. Organisationerna och scenarierna är fiktiva; lagrummen är kontrollerade mot SFS-texten.
+demos:
+  - id: offentlighet-och-sekretess
+    title: Offentlighet och sekretess – grunder (utbildningsmodul)
+    description: Fristående HTML-modul med fem avsnitt, kunskapsfrågor med återkoppling per alternativ, ett förgrenat scenario om en begäran om allmän handling, ordlista, källor, utskriftsläge med facit och utkastbanderoll tills modulen är sakgranskad. Ingen nätverkstrafik, ingen spårning.
+    command: ["{python}", "scripts/utbildningsmodul.py", "tests/demo/offentlighet-sekretess.json", "--html", "{out}/offentlighet-sekretess.html", "--md", "{out}/offentlighet-sekretess.md", "--rapport", "{out}/offentlighet-sekretess-kontroll.md"]
+    outputs: [offentlighet-sekretess.html, offentlighet-sekretess.md, offentlighet-sekretess-kontroll.md]
+    preview: offentlighet-sekretess.html
+    viewport: [1400, 1000]
+    expression: institutionell
+    data_sources: [tf-1949-105, osl-2009-400]
+  - id: klarsprak-kort
+    title: Skriv så att mottagaren förstår – kort klarspråksmodul
+    description: Tre avsnitt med före/efter-exempel, frågor och ett scenario. Framsteg sparas valfritt i webbläsaren (localStorage) – aldrig på en server.
+    command: ["{python}", "scripts/utbildningsmodul.py", "tests/demo/klarsprak-kort.json", "--html", "{out}/klarsprak-kort.html", "--md", "{out}/klarsprak-kort.md", "--rapport", "{out}/klarsprak-kort-kontroll.md"]
+    outputs: [klarsprak-kort.html, klarsprak-kort.md, klarsprak-kort-kontroll.md]
+    preview: klarsprak-kort.html
+    viewport: [1400, 1000]
+    expression: pedagogisk
+    data_sources: [spraklagen-2009-600, klarsprak-isof]

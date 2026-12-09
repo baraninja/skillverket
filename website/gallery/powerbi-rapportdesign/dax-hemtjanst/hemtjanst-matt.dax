@@ -1,0 +1,135 @@
+// Hemtjänstuppföljning – måttbibliotek (Exempelkommun)
+// Genererad av AI-verkstadens dax_bibliotek.py. Granska varje mått innan det används i beslutsunderlag.
+// Måtten läggs i tabellen 'Mått' som måste finnas i modellen.
+// Kör i DAX-frågevyn och välj 'Update model with changes' för att lägga in måtten i modellen.
+// Formatsträngar sätts i modellen (Måttverktyg > Format) – se dokumentationen.
+
+DEFINE
+    /// Summa beviljade timmar hemtjänst i vald period.
+    MEASURE 'Mått'[Beviljad tid (h)] = SUM ( 'Hemtjänst'[Beviljade timmar] )
+
+    /// Summa utförda timmar hemtjänst i vald period.
+    MEASURE 'Mått'[Utförd tid (h)] = SUM ( 'Hemtjänst'[Utförda timmar] )
+
+    /// Antal unika brukare med utförd tid. Brukarnyckeln är pseudonymiserad i källsystemet.
+    MEASURE 'Mått'[Antal brukare] = DISTINCTCOUNT ( 'Hemtjänst'[Brukarnyckel] )
+
+    /// Utförda timmar i förhållande till beviljade timmar (kvot av summor).
+    MEASURE 'Mått'[Andel utförd tid] = DIVIDE ( [Utförd tid (h)], [Beviljad tid (h)] )
+
+    /// Genomsnittligt antal personal som en brukare möter under 14 dagar.
+    MEASURE 'Mått'[Personalkontinuitet] = AVERAGE ( 'Kontinuitet'[Antal personal 14 dagar] )
+
+    /// Samma period föregående år
+    MEASURE 'Mått'[Utförd tid (h), föregående år] = CALCULATE ( [Utförd tid (h)], SAMEPERIODLASTYEAR ( 'Datum'[Datum] ) )
+
+    /// Relativ förändring av utförda timmar mot samma period föregående år. Tom om något av åren saknar värde.
+    MEASURE 'Mått'[Utförd tid, förändring mot fg år (%)] =
+        VAR Nu = [Utförd tid (h)]
+        VAR Fore = CALCULATE ( [Utförd tid (h)], SAMEPERIODLASTYEAR ( 'Datum'[Datum] ) )
+        RETURN
+            IF ( NOT ISBLANK ( Nu ) && NOT ISBLANK ( Fore ), DIVIDE ( Nu - Fore, Fore ) )
+
+    /// Skillnad i andel utförd tid mot samma period föregående år, i procentenheter (multiplicerad med 100).
+    MEASURE 'Mått'[Andel utförd tid, förändring (procentenheter)] =
+        VAR Nu = [Andel utförd tid]
+        VAR Fore = CALCULATE ( [Andel utförd tid], SAMEPERIODLASTYEAR ( 'Datum'[Datum] ) )
+        RETURN
+            IF ( NOT ISBLANK ( Nu ) && NOT ISBLANK ( Fore ), ( Nu - Fore ) * 100 )
+
+    /// Utförda timmar de senaste 12 månaderna till och med periodens sista datum.
+    MEASURE 'Mått'[Utförd tid (h), rullande 12 mån] =
+        CALCULATE (
+            [Utförd tid (h)],
+            DATESINPERIOD ( 'Datum'[Datum], MAX ( 'Datum'[Datum] ), -12, MONTH )
+        )
+
+    /// Andel utförd tid beräknad på summor för de senaste 12 månaderna – jämnar ut säsongsvariation.
+    MEASURE 'Mått'[Andel utförd tid, rullande 12 mån] =
+        VAR Period = DATESINPERIOD ( 'Datum'[Datum], MAX ( 'Datum'[Datum] ), -12, MONTH )
+        RETURN
+            DIVIDE (
+                CALCULATE ( [Utförd tid (h)], Period ),
+                CALCULATE ( [Beviljad tid (h)], Period )
+            )
+
+    /// Ackumulerat hittills i år
+    MEASURE 'Mått'[Utförd tid (h), hittills i år] = CALCULATE ( [Utförd tid (h)], DATESYTD ( 'Datum'[Datum] ) )
+
+    /// Andel brukare som är nöjda med hemtjänsten i stort, ur den nationella brukarundersökningen (ett värde per område och år).
+    MEASURE 'Mått'[Nöjdhet] = AVERAGE ( 'Brukarundersökning'[Andel nöjda] )
+
+    /// Nöjdhet för riket oavsett vilket område som är valt i rapporten.
+    MEASURE 'Mått'[Nöjdhet, riket] =
+        CALCULATE (
+            [Nöjdhet],
+            REMOVEFILTERS ( 'Område' ),
+            'Område'[Områdeskod] = "0000"
+        )
+
+    /// Skillnad i procentenheter mellan valt område och riket (multiplicerad med 100).
+    MEASURE 'Mått'[Nöjdhet, skillnad mot riket] =
+        VAR A = [Nöjdhet]
+        VAR B = [Nöjdhet, riket]
+        RETURN
+            IF ( NOT ISBLANK ( A ) && NOT ISBLANK ( B ), ( A - B ) * 100 )
+
+    /// Målvärde
+    MEASURE 'Mått'[Mål andel utförd tid] = MAX ( 'Mål'[Målvärde andel utförd tid] )
+
+    /// Avvikelse från målet i procentenheter (multiplicerad med 100).
+    MEASURE 'Mått'[Andel utförd tid, avvikelse mot mål (procentenheter)] =
+        VAR A = [Andel utförd tid]
+        VAR B = [Mål andel utförd tid]
+        RETURN
+            IF ( NOT ISBLANK ( A ) && NOT ISBLANK ( B ), ( A - B ) * 100 )
+
+    /// Returnerar temafärgens namn good, neutral eller bad för villkorsstyrd formatering (Fältvärde). Tom när värde eller mål saknas.
+    MEASURE 'Mått'[Status andel utförd tid] =
+        VAR Varde = [Andel utförd tid]
+        VAR Mal = [Mål andel utförd tid]
+        RETURN
+            SWITCH (
+                TRUE (),
+                ISBLANK ( Varde ) || ISBLANK ( Mal ), BLANK (),
+                Varde >= Mal, "good",
+                ABS ( Varde - Mal ) <= 0.02, "neutral",
+                "bad"
+            )
+
+    /// Status som symbol och ord, så att status inte bara visas med färg.
+    MEASURE 'Mått'[Statustext andel utförd tid] =
+        SWITCH (
+            [Status andel utförd tid],
+            "good", "▲ Bättre än målet",
+            "neutral", "● Nära målet",
+            "bad", "▼ Sämre än målet",
+            "Uppgift saknas"
+        )
+
+    /// Dynamisk alt-text för nyckeltalskortet (villkorsstyrd alt-text). Högst 250 tecken.
+    MEASURE 'Mått'[Alt-text andel utförd tid] =
+        "Andel utförd tid är "
+            & IF ( ISBLANK ( [Andel utförd tid] ), "uppgift saknas", FORMAT ( [Andel utförd tid], "0.0 %", "sv-SE" ) )
+            & " mot målet "
+            & IF ( ISBLANK ( [Mål andel utförd tid] ), "uppgift saknas", FORMAT ( [Mål andel utförd tid], "0 %", "sv-SE" ) )
+            & ". Rullande tolv månader: "
+            & IF ( ISBLANK ( [Andel utförd tid, rullande 12 mån] ), "uppgift saknas", FORMAT ( [Andel utförd tid, rullande 12 mån], "0.0 %", "sv-SE" ) )
+            & "."
+
+EVALUATE
+    SUMMARIZECOLUMNS (
+        'Datum'[År],
+        "Beviljad tid (h)", [Beviljad tid (h)],
+        "Utförd tid (h)", [Utförd tid (h)],
+        "Antal brukare", [Antal brukare],
+        "Andel utförd tid", [Andel utförd tid],
+        "Personalkontinuitet", [Personalkontinuitet],
+        "Utförd tid (h), föregående år", [Utförd tid (h), föregående år],
+        "Utförd tid, förändring mot fg år (%)", [Utförd tid, förändring mot fg år (%)],
+        "Andel utförd tid, förändring (procentenheter)", [Andel utförd tid, förändring (procentenheter)],
+        "Utförd tid (h), rullande 12 mån", [Utförd tid (h), rullande 12 mån],
+        "Andel utförd tid, rullande 12 mån", [Andel utförd tid, rullande 12 mån],
+        "Utförd tid (h), hittills i år", [Utförd tid (h), hittills i år],
+        "Nöjdhet", [Nöjdhet]
+    )

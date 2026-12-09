@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="En kort modul om klarspråk">
+<meta name="generator" content="AI-verkstaden utbildningsmodul.py">
+<title>Skriv så att mottagaren förstår</title>
+<style>
+:root{--bg:#FFFFFF;--text:#1E2A38;--muted:#51606F;--acc:#00796B;--on:#FFFFFF;--acc2:#F2A900;--panel:#EAF4F2;
+--ok:#1B6E3A;--ok-bg:#E6F4EA;--fel:#9B1C1C;--fel-bg:#FDECEC;--line:#D6DBE1;--fokus:#1A1A1A;--fokus2:#FFD23F}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:1.0625rem/1.6 Verdana, 'Segoe UI', sans-serif}
+a{color:#00796B;text-underline-offset:.15em}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--fokus);outline-offset:2px;box-shadow:0 0 0 6px var(--fokus2)}
+.hoppa{position:absolute;left:-999px;top:0;background:var(--text);color:#fff;padding:.6rem 1rem;z-index:9}
+.hoppa:focus{left:1rem;top:1rem}
+header.topp{background:var(--acc);color:var(--on);padding:2.2rem 1.25rem 1.6rem}
+header.topp .inre,main,footer .inre,.utkast .inre{max-width:72rem;margin:0 auto}
+header.topp p{margin:.2rem 0}header.topp .meta{opacity:.95;font-size:.95rem}
+h1{font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.15;margin:.3rem 0 .4rem;font-family:Verdana, 'Segoe UI', sans-serif}
+h2{font-size:1.6rem;line-height:1.25;margin:0 0 1rem;font-family:Verdana, 'Segoe UI', sans-serif}
+h3{font-size:1.2rem;margin:1.6rem 0 .6rem}
+.utkast{background:#FFF4CE;color:#3D2E00;border-bottom:1px solid #E3C55B;padding:.6rem 1.25rem;font-size:.95rem}
+.layout{display:grid;grid-template-columns:16rem minmax(0,1fr);gap:3rem;padding:2rem 1.25rem;max-width:72rem;margin:0 auto}
+nav.inneh{position:sticky;top:1rem;align-self:start}
+nav.inneh h2{font-size:1rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 .6rem}
+nav.inneh ol{list-style:none;margin:0;padding:0;counter-reset:a}
+nav.inneh li{margin:.15rem 0}
+nav.inneh a{display:flex;gap:.6rem;align-items:baseline;padding:.45rem .6rem;border-radius:.4rem;text-decoration:none;color:var(--text)}
+nav.inneh a:hover{background:var(--panel)}
+nav.inneh a[aria-current=page]{background:var(--panel);font-weight:700;box-shadow:inset 3px 0 0 var(--acc)}
+nav.inneh .nr{color:var(--muted);min-width:1.2rem}
+nav.inneh .klar{margin-left:auto;font-size:.8rem;color:var(--ok);font-weight:700;white-space:nowrap}
+.framsteg{margin:1.2rem 0 0;font-size:.9rem;color:var(--muted)}
+.framsteg progress{width:100%;height:.6rem;accent-color:var(--acc)}
+section.avsnitt{max-width:44rem}
+section.avsnitt>header p.nr{color:var(--acc);font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:.85rem;margin:0}
+.mal{background:var(--panel);border-radius:.6rem;padding:1rem 1.25rem;margin:0 0 1.5rem}
+.mal h3{margin:0 0 .4rem;font-size:1rem}.mal ul{margin:0;padding-left:1.2rem}
+.faktaruta{border-left:5px solid var(--acc);background:var(--panel);padding:.8rem 1.1rem;border-radius:0 .5rem .5rem 0;margin:1.4rem 0}
+.ruta-rubrik{font-weight:700;margin:0 0 .3rem}
+.faktaruta p:last-child{margin-bottom:0}
+.exempel{margin:1.5rem 0}.fe{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.fore,.efter{border-radius:.5rem;padding:.8rem 1rem;border:1px solid var(--line)}
+.fore{background:#F6F6F6}.efter{background:var(--ok-bg);border-color:#9CCBA9}
+.fe-etikett{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin:0 0 .3rem}
+.exempel figcaption{color:var(--muted);font-size:.95rem;margin-top:.5rem}
+.etikett{display:block;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--acc);margin-bottom:.2rem}
+section.scenario h3{margin-top:0}
+form.fraga,section.scenario{border:1px solid var(--line);border-radius:.75rem;padding:1.1rem 1.25rem;margin:1.6rem 0;background:#fff}
+fieldset{border:0;margin:0;padding:0}legend{font-weight:700;font-size:1.08rem;margin-bottom:.6rem;padding:0}
+.hint{font-weight:400;color:var(--muted);font-size:.95rem}
+.alt{display:flex;gap:.7rem;align-items:flex-start;padding:.55rem .6rem;border-radius:.4rem;margin:.15rem 0}
+.alt:hover{background:var(--panel)}
+.alt input{width:1.25rem;height:1.25rem;margin:.2rem 0 0;flex:none;accent-color:var(--acc)}
+.alt label{flex:1;cursor:pointer}
+.alt.ratt{background:var(--ok-bg)}.alt.fel{background:var(--fel-bg)}
+.alt .markor{font-weight:700;font-size:.85rem;white-space:nowrap}
+.alt.ratt .markor{color:var(--ok)}.alt.fel .markor{color:var(--fel)}
+.knapp,.val{font:inherit;font-weight:700;border-radius:.45rem;padding:.6rem 1.1rem;cursor:pointer;min-height:44px}
+.knapp{background:var(--acc);color:var(--on);border:2px solid var(--acc);margin-top:.6rem}
+.knapp.sekundar{background:#fff;color:var(--text);border-color:var(--line)}
+.aterkoppling:not(:empty){margin-top:.9rem;padding:.8rem 1rem;border-radius:.5rem;background:var(--panel)}
+.aterkoppling .resultat{font-weight:700;margin:0 0 .3rem}
+.scenario .val{display:block;width:100%;text-align:left;background:#fff;color:var(--text);border:2px solid var(--line);margin:.45rem 0}
+.scenario .val:hover{border-color:var(--acc)}
+.scenario .steg{margin:0 0 .6rem;padding-left:1.2rem;color:var(--muted);font-size:.95rem}
+.scenario .nod:focus{outline:none}.scenario .nod:focus-visible{outline:3px solid var(--fokus)}
+.utfall{font-weight:700;padding:.5rem .8rem;border-radius:.4rem;display:inline-block;margin:.4rem 0}
+.utfall.bra{background:var(--ok-bg);color:var(--ok)}.utfall.mindre-bra{background:var(--fel-bg);color:var(--fel)}
+.utfall.neutral{background:var(--panel)}
+.navknappar{display:flex;justify-content:space-between;gap:1rem;margin:2.5rem 0 1rem;padding-top:1.2rem;border-top:1px solid var(--line)}
+dl.ordlista dt{font-weight:700;margin-top:.9rem}dl.ordlista dd{margin:.2rem 0 0}
+dl.ordlista dt:target,dl.ordlista dt:target+dd{background:#FFF4CE}
+ol.kallor li{margin:.4rem 0}
+.facit{display:none}
+footer{border-top:1px solid var(--line);padding:1.5rem 1.25rem;color:var(--muted);font-size:.9rem}
+.sammanfattning{background:var(--panel);border-radius:.75rem;padding:1.2rem 1.4rem}
+@media (max-width:52rem){.layout{grid-template-columns:1fr}nav.inneh{position:static}.fe{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.js section.avsnitt[hidden]{display:none}
+@media print{
+ body{font-size:11pt;background:#fff;color:#000}nav.inneh,.navknappar,.knapp,.hoppa,.framsteg,.scenario .val{display:none!important}
+ .layout{display:block;padding:0}header.topp{background:#fff;color:#000;border-bottom:2pt solid #000;padding:0 0 8pt}
+ section.avsnitt,section.avsnitt[hidden]{display:block!important;max-width:none;break-before:page}
+ section.avsnitt:first-of-type{break-before:auto}
+ .facit{display:block;break-before:page}form.fraga,section.scenario{break-inside:avoid}
+ a{color:#000}a.kalla::after,a.term::after{content:""}
+ .scenario .nod{display:none}.scenario .utskrift{display:block!important}
+}
+.scenario .utskrift{display:none}
+</style>
+</head>
+<body>
+<a class="hoppa" href="#innehall">Hoppa till innehållet</a>
+<div class="utkast" role="note"><div class="inre"><strong>Utkast.</strong> Innehållet är inte granskat av en sakkunnig ännu och ska inte användas skarpt.</div></div><header class="topp"><div class="inre"><p class="meta">Exempelkommun (fiktivt exempel)</p><h1>Skriv så att mottagaren förstår</h1>
+<p>En kort modul om klarspråk</p><p class="meta">För: Alla som skriver till invånare · Cirka 10 minuter · Version 0.1</p></div></header>
+<div class="layout"><nav class="inneh" aria-label="Modulens avsnitt"><h2>Innehåll</h2><ol><li><a href="#kravet" data-avsnitt="kravet"><span class="nr">1</span><span>Ett krav i lag</span><span class="klar" aria-live="off"></span></a></li><li><a href="#grepp" data-avsnitt="grepp"><span class="nr">2</span><span>Tre grepp</span><span class="klar" aria-live="off"></span></a></li><li><a href="#prova" data-avsnitt="prova"><span class="nr">3</span><span>Pröva själv</span><span class="klar" aria-live="off"></span></a></li><li><a href="#ordlista" data-avsnitt="ordlista"><span class="nr">4</span><span>Ordlista</span><span class="klar" aria-live="off"></span></a></li><li><a href="#sammanfattning" data-avsnitt="sammanfattning"><span class="nr">5</span><span>Sammanfattning och källor</span><span class="klar" aria-live="off"></span></a></li></ol>
+<div class="framsteg"><label for="framsteg" id="framsteg-text">0 av 5 avsnitt klara</label><progress id="framsteg" max="5" value="0"></progress></div></nav>
+<main id="innehall" tabindex="-1"><section class="avsnitt" id="kravet" aria-labelledby="kravet-h"><header><p class="nr">Avsnitt 1 av 5</p><h2 id="kravet-h" tabindex="-1">Ett krav i lag</h2></header><div class="mal"><h3>Efter modulen ska du</h3><ul><li>känna till kravet i språklagen</li><li>använda tre grepp som gör en text tydligare</li></ul></div><p>Språket i offentlig verksamhet ska vara vårdat, enkelt och begripligt. Det står i 11 § språklagen. <a class="kalla" href="#kalla-spraklagen">[1]</a></p><p><a class="term" href="#term-klarsprak">Klarspråk</a> handlar om att skriva med mottagaren i fokus: det viktigaste först, en tydlig struktur och vardagliga ord. <a class="kalla" href="#kalla-isof">[2]</a></p><form class="fraga" data-id="kravet-2" novalidate><fieldset><legend><span class="etikett">Fråga</span>Vad säger språklagen om språket i offentlig verksamhet?<span class="hint"></span></legend><div class="alt"><input type="radio" id="kravet-2-a0" name="kravet-2" value="0"><label for="kravet-2-a0">Det ska vara vårdat, enkelt och begripligt</label></div><div class="alt"><input type="radio" id="kravet-2-a1" name="kravet-2" value="1"><label for="kravet-2-a1">Det ska vara formellt och juridiskt exakt</label></div><div class="alt"><input type="radio" id="kravet-2-a2" name="kravet-2" value="2"><label for="kravet-2-a2">Lagen säger inget om språket</label></div></fieldset><button type="submit" class="knapp">Kontrollera svaret</button><div class="aterkoppling" role="status" aria-live="polite"></div><script type="application/json" class="fdata">{"ratt": [0], "aterkoppling": ["Rätt – det är lagens ordalydelse.", "Exakthet är viktigt, men lagen kräver att språket är vårdat, enkelt och begripligt.", "Jo – 11 § språklagen ställer kravet."], "forklaring": "11 § språklagen: ”Språket i offentlig verksamhet ska vara vårdat, enkelt och begripligt.”"}</script></form><nav class="navknappar" aria-label="Bläddra"><span></span><button type="button" class="knapp" data-ga="grepp">Tre grepp →</button></nav></section><section class="avsnitt" id="grepp" aria-labelledby="grepp-h"><header><p class="nr">Avsnitt 2 av 5</p><h2 id="grepp-h" tabindex="-1">Tre grepp</h2></header><ul><li><strong>Börja med det viktigaste</strong> – vad har hänt och vad ska mottagaren göra?</li><li><strong>Skriv du</strong> till mottagaren och <strong>vi</strong> om myndigheten.</li><li><strong>Använd verb</strong> i stället för <a class="term" href="#term-substantivering">substantiveringar</a>.</li></ul><figure class="exempel"><p class="ruta-rubrik">Före och efter</p><div class="fe"><div class="fore"><p class="fe-etikett">Före</p><p>Med anledning av inkommen ansökan avseende bygglov meddelas härmed att komplettering erfordras innan handläggning kan påbörjas.</p></div><div class="efter"><p class="fe-etikett">Efter</p><p>Vi behöver fler uppgifter innan vi kan handlägga din ansökan om bygglov. Skicka in dem senast den 15 maj.</p></div></div><figcaption>Efter-versionen börjar med det viktigaste, tilltalar mottagaren och säger vad hen ska göra. Datumet är ett påhittat exempel.</figcaption></figure><form class="fraga" data-id="grepp-3" novalidate><fieldset><legend><span class="etikett">Fråga</span>Vilken mening är tydligast?<span class="hint"></span></legend><div class="alt"><input type="radio" id="grepp-3-a0" name="grepp-3" value="0"><label for="grepp-3-a0">Ett genomförande av en granskning av ärendet kommer att ske.</label></div><div class="alt"><input type="radio" id="grepp-3-a1" name="grepp-3" value="1"><label for="grepp-3-a1">Vi granskar ditt ärende.</label></div><div class="alt"><input type="radio" id="grepp-3-a2" name="grepp-3" value="2"><label for="grepp-3-a2">Granskning av ärendet sker.</label></div></fieldset><button type="submit" class="knapp">Kontrollera svaret</button><div class="aterkoppling" role="status" aria-live="polite"></div><script type="application/json" class="fdata">{"ratt": [1], "aterkoppling": ["Två substantiveringar och ingen som gör något – svårt att förstå vem som granskar.", "Rätt – aktivt verb, tydligt vem som gör vad.", "Bättre än det första, men fortfarande oklart vem som granskar."], "forklaring": "Ett aktivt verb och ett tydligt subjekt gör det lätt att se vem som gör vad."}</script></form><nav class="navknappar" aria-label="Bläddra"><button type="button" class="knapp sekundar" data-ga="kravet">← Ett krav i lag</button><button type="button" class="knapp" data-ga="prova">Pröva själv →</button></nav></section><section class="avsnitt" id="prova" aria-labelledby="prova-h"><header><p class="nr">Avsnitt 3 av 5</p><h2 id="prova-h" tabindex="-1">Pröva själv</h2></header><section class="scenario" data-id="prova-1" aria-labelledby="prova-1-h"><h3 id="prova-1-h"><span class="etikett">Scenario</span>Ett besked om förskoleplats</h3><p>Du ska skriva ett kort besked till en förälder om att barnet har fått plats på en förskola. Utkastet börjar med en lång bakgrund om kommunens placeringsregler.</p><ol class="steg" aria-label="Dina val hittills"></ol><div class="nod" tabindex="-1"></div><noscript><p>Scenariot kräver JavaScript. Textversionen finns i utskriften.</p></noscript><script type="application/json" class="sdata">{"start": "s1", "noder": {"s1": {"text": "<p>Hur börjar du texten?<\/p>", "val": [{"text": "Med beskedet: ”Ditt barn har fått plats på …”", "till": "s2"}, {"text": "Med bakgrunden om placeringsreglerna", "till": "s3"}], "slut": false, "utfall": ""}, "s2": {"text": "<p>Bra start. Vad kommer sedan?<\/p>", "val": [{"text": "Vad föräldern ska göra och när", "till": "s4"}, {"text": "Paragrafer ur kommunens riktlinjer", "till": "s5"}], "slut": false, "utfall": ""}, "s3": {"text": "<p>Föräldern måste läsa hela bakgrunden innan hen hittar beskedet. Börja med det viktigaste.<\/p>", "val": [], "slut": true, "utfall": "mindre-bra"}, "s4": {"text": "<p>Det viktigaste först och sedan vad mottagaren ska göra – precis så fungerar klarspråk.<\/p>", "val": [], "slut": true, "utfall": "bra"}, "s5": {"text": "<p>Hänvisningar kan behövas, men lägg dem efter det som föräldern måste göra – gärna med en länk.<\/p>", "val": [], "slut": true, "utfall": "neutral"}}}</script></section><div class="utskrift"><p><em>Scenariot i textform:</em></p><ol><li>Hur börjar du texten?<ul><li>Med beskedet: ”Ditt barn har fått plats på …” → steg 2</li><li>Med bakgrunden om placeringsreglerna → steg 3</li></ul></li><li>Bra start. Vad kommer sedan?<ul><li>Vad föräldern ska göra och när → steg 4</li><li>Paragrafer ur kommunens riktlinjer → steg 5</li></ul></li><li>Föräldern måste läsa hela bakgrunden innan hen hittar beskedet. Börja med det viktigaste. <strong>(mindre-bra)</strong></li><li>Det viktigaste först och sedan vad mottagaren ska göra – precis så fungerar klarspråk. <strong>(bra)</strong></li><li>Hänvisningar kan behövas, men lägg dem efter det som föräldern måste göra – gärna med en länk. <strong>(neutral)</strong></li></ol></div><nav class="navknappar" aria-label="Bläddra"><button type="button" class="knapp sekundar" data-ga="grepp">← Tre grepp</button><button type="button" class="knapp" data-ga="ordlista">Ordlista →</button></nav></section><section class="avsnitt" id="ordlista" aria-labelledby="ordlista-h"><header><p class="nr">Avsnitt 4 av 5</p><h2 id="ordlista-h" tabindex="-1">Ordlista</h2></header><dl class="ordlista"><dt id="term-klarsprak">Klarspråk</dt><dd>Vårdat, enkelt och begripligt språk i offentlig verksamhet – skrivet med mottagaren i fokus.</dd><dt id="term-substantivering">Substantivering</dt><dd>När ett verb görs om till ett substantiv, till exempel ”genomföra en granskning” i stället för ”granska”.</dd></dl><nav class="navknappar" aria-label="Bläddra"><button type="button" class="knapp sekundar" data-ga="prova">← Pröva själv</button><button type="button" class="knapp" data-ga="sammanfattning">Sammanfattning och källor →</button></nav></section><section class="avsnitt" id="sammanfattning" aria-labelledby="sammanfattning-h"><header><p class="nr">Avsnitt 5 av 5</p><h2 id="sammanfattning-h" tabindex="-1">Sammanfattning och källor</h2></header><div class="sammanfattning"><p id="resultat" role="status"></p><button type="button" class="knapp sekundar" id="nollstall">Börja om hela modulen</button></div><h3>Källor</h3><ol class="kallor"><li id="kalla-spraklagen">Språklag (2009:600), 11 § – Riksdagen. <a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/spraklag-2009600_sfs-2009-600/">https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/spraklag-2009600_sfs-2009-600/</a> (kontrollerad 2026-12-09)</li><li id="kalla-isof">Klarspråk – stöd och verktyg – Språkrådet, Institutet för språk och folkminnen. <a href="https://www.isof.se/svenska-spraket/klarsprak">https://www.isof.se/svenska-spraket/klarsprak</a></li></ol><nav class="navknappar" aria-label="Bläddra"><button type="button" class="knapp sekundar" data-ga="ordlista">← Ordlista</button></nav></section><section class="facit" aria-labelledby="facit-h"><h2 id="facit-h">Facit</h2><ol><li><p><strong>Vad säger språklagen om språket i offentlig verksamhet?</strong></p><p>Rätt svar: Det ska vara vårdat, enkelt och begripligt</p><p>11 § språklagen: ”Språket i offentlig verksamhet ska vara vårdat, enkelt och begripligt.”</p></li><li><p><strong>Vilken mening är tydligast?</strong></p><p>Rätt svar: Vi granskar ditt ärende.</p><p>Ett aktivt verb och ett tydligt subjekt gör det lätt att se vem som gör vad.</p></li><li><p><strong>Scenario: Ett besked om förskoleplats</strong> – möjliga slut:</p><ul><li><em>mindre-bra:</em> Föräldern måste läsa hela bakgrunden innan hen hittar beskedet. Börja med det viktigaste.</li><li><em>bra:</em> Det viktigaste först och sedan vad mottagaren ska göra – precis så fungerar klarspråk.</li><li><em>neutral:</em> Hänvisningar kan behövas, men lägg dem efter det som föräldern måste göra – gärna med en länk.</li></ul></li></ol></section></main></div>
+<footer><div class="inre"><p>Exempelkommun (fiktivt exempel) · Ej granskad. Modulen gör inga nätverksanrop och spårar inte dig.
+Framsteg sparas bara i den här webbläsaren.</p>
+<p>Byggd med AI-verkstadens mall (CC BY 4.0). Skriv ut sidan för en version med alla avsnitt och facit.</p></div></footer>
+<script>
+(function(){
+document.documentElement.classList.add('js');document.body.classList.add('js');
+var SPARA=true, NYCKEL="aiv-modul-skriv-sa-att-mottagaren-forstar-0.1";
+var avsnitt=[].slice.call(document.querySelectorAll('section.avsnitt'));
+var lankar=[].slice.call(document.querySelectorAll('nav.inneh a[data-avsnitt]'));
+var tillstand={besokta:{},fragor:{},scenarier:{}};
+if(SPARA){try{var s=JSON.parse(localStorage.getItem(NYCKEL)||'null');if(s)tillstand=s;}catch(e){}}
+function spara(){if(SPARA){try{localStorage.setItem(NYCKEL,JSON.stringify(tillstand));}catch(e){}}uppdatera();}
+function visa(id,fokus){
+ var hittad=false;
+ avsnitt.forEach(function(a){var v=a.id===id;a.hidden=!v;if(v)hittad=true;});
+ if(!hittad&&avsnitt.length){return visa(avsnitt[0].id,fokus);}
+ lankar.forEach(function(l){if(l.getAttribute('data-avsnitt')===id)l.setAttribute('aria-current','page');else l.removeAttribute('aria-current');});
+ tillstand.besokta[id]=true;spara();
+ if(fokus){var h=document.getElementById(id+'-h');if(h){h.focus();}window.scrollTo(0,0);}
+}
+function interaktiva(a){return [].slice.call(a.querySelectorAll('form.fraga,section.scenario'));}
+function klart(a){var it=interaktiva(a);if(!tillstand.besokta[a.id])return false;
+ return it.every(function(x){var id=x.getAttribute('data-id');return x.matches('form')?!!tillstand.fragor[id]:!!tillstand.scenarier[id];});}
+function uppdatera(){
+ var n=0;avsnitt.forEach(function(a){var k=klart(a);if(k)n++;var l=document.querySelector('nav.inneh a[data-avsnitt="'+a.id+'"] .klar');if(l)l.textContent=k?'Klart':'';});
+ var p=document.getElementById('framsteg');if(p){p.max=avsnitt.length;p.value=n;}
+ var t=document.getElementById('framsteg-text');if(t)t.textContent=n+' av '+avsnitt.length+' avsnitt klara';
+ var r=document.getElementById('resultat');if(r){var fr=document.querySelectorAll('form.fraga').length;
+  var ratt=Object.keys(tillstand.fragor).filter(function(k){return tillstand.fragor[k]==='ratt';}).length;
+  var besv=Object.keys(tillstand.fragor).length;
+  r.textContent='Du har besvarat '+besv+' av '+fr+' frågor, varav '+ratt+' rätt på första försöket. Resultatet sparas inte och skickas ingenstans'+(SPARA?' (framsteget sparas bara i den här webbläsaren).':'.');}
+}
+window.addEventListener('hashchange',function(){var id=location.hash.slice(1);if(document.getElementById(id)&&document.getElementById(id).classList.contains('avsnitt'))visa(id,true);
+ else{var el=document.getElementById(id);if(el){var a=el.closest('section.avsnitt');if(a&&a.hidden){visa(a.id,false);el.scrollIntoView();}}}});
+lankar.forEach(function(l){l.addEventListener('click',function(e){e.preventDefault();var id=l.getAttribute('data-avsnitt');history.pushState(null,'','#'+id);visa(id,true);});});
+[].slice.call(document.querySelectorAll('[data-ga]')).forEach(function(b){b.addEventListener('click',function(){var id=b.getAttribute('data-ga');history.pushState(null,'','#'+id);visa(id,true);});});
+[].slice.call(document.querySelectorAll('form.fraga')).forEach(function(f){
+ var d=JSON.parse(f.querySelector('.fdata').textContent),id=f.getAttribute('data-id'),fb=f.querySelector('.aterkoppling');
+ f.addEventListener('submit',function(e){e.preventDefault();
+  var valda=[].slice.call(f.querySelectorAll('input:checked')).map(function(i){return +i.value;});
+  if(!valda.length){fb.innerHTML='<p>Välj ett svar först.</p>';return;}
+  var ok=valda.length===d.ratt.length&&valda.every(function(v){return d.ratt.indexOf(v)>=0;});
+  [].slice.call(f.querySelectorAll('.alt')).forEach(function(div,i){div.classList.remove('ratt','fel');var m=div.querySelector('.markor');if(m)m.remove();
+   var vald=valda.indexOf(i)>=0,rattAlt=d.ratt.indexOf(i)>=0;
+   if(vald||(ok&&rattAlt)){var s=document.createElement('span');s.className='markor';s.textContent=rattAlt?'Rätt':'Inte rätt';div.classList.add(rattAlt?'ratt':'fel');div.appendChild(s);}});
+  var txt=valda.map(function(v){return d.aterkoppling[v];}).filter(Boolean).map(function(t){return '<p>'+t+'</p>';}).join('');
+  fb.innerHTML='<p class="resultat">'+(ok?'Rätt!':'Inte riktigt – försök igen eller läs förklaringen.')+'</p>'+txt+(ok&&d.forklaring?'<p>'+d.forklaring+'</p>':'');
+  if(!tillstand.fragor[id])tillstand.fragor[id]=ok?'ratt':'fel';else if(ok&&tillstand.fragor[id]==='fel')tillstand.fragor[id]='ratt-senare';
+  spara();});});
+[].slice.call(document.querySelectorAll('section.scenario')).forEach(function(sc){
+ var d=JSON.parse(sc.querySelector('.sdata').textContent),id=sc.getAttribute('data-id'),nod=sc.querySelector('.nod'),steg=sc.querySelector('.steg');
+ var utf={bra:'Bra utfall','mindre-bra':'Mindre bra utfall',neutral:'Utfall'};
+ function rita(nid,fokus){var n=d.noder[nid];var h='<div>'+n.text+'</div>';
+  if(n.slut){h='<p class="utfall '+(n.utfall||'neutral')+'">'+(utf[n.utfall]||'Slut')+'</p>'+h+'<button type="button" class="knapp sekundar omstart">Börja om scenariot</button>';
+   tillstand.scenarier[id]=true;spara();}
+  else{h+=n.val.map(function(v){return '<button type="button" class="val" data-till="'+v.till+'">'+v.text+'</button>';}).join('');}
+  nod.innerHTML=h;if(fokus)nod.focus();
+  [].slice.call(nod.querySelectorAll('.val')).forEach(function(b){b.addEventListener('click',function(){var li=document.createElement('li');li.textContent=b.textContent;steg.appendChild(li);rita(b.getAttribute('data-till'),true);});});
+  var o=nod.querySelector('.omstart');if(o)o.addEventListener('click',function(){steg.innerHTML='';rita(d.start,true);});}
+ rita(d.start,false);});
+var start=location.hash.slice(1);var el=start&&document.getElementById(start);
+visa(el&&el.classList.contains('avsnitt')?start:(avsnitt[0]&&avsnitt[0].id),false);
+var nollst=document.getElementById('nollstall');if(nollst)nollst.addEventListener('click',function(){tillstand={besokta:{},fragor:{},scenarier:{}};if(SPARA){try{localStorage.removeItem(NYCKEL);}catch(e){}}location.hash='';location.reload();});
+})();
+</script>
+</body>
+</html>

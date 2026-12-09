@@ -4,7 +4,7 @@ description: Gör tematiska kartor över Sveriges kommuner och län för offentl
 license: CC-BY-4.0
 metadata:
   publisher: AI-verkstaden
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -82,7 +82,7 @@ HTML-kartan har verktygstips, sökfält, tangentbordsnavigering (Tabb mellan omr
 | Storstadskommuner som syns dåligt | Inzoomning (Stockholms-, Göteborgs- och Malmöområdet) |
 | Utforskning, webb, intranät | Interaktiv HTML med datatabell |
 | Mottagaren behöver exakta värden | Kartan som översikt plus tabell eller stapeldiagram |
-| DeSO eller RegSO | Ingår inte i paketet – se `references/geodata-och-koder.md` |
+| DeSO eller RegSO | Använd skillen `deso-regso-kartor` (extrakt ur SCB:s GeoPackage, koder och röjandekontroll) |
 
 ## Leverans
 

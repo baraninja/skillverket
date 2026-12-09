@@ -1,0 +1,18 @@
+# Demonstrationer för galleriet. Avsändare, adresser och telefonnummer är fiktiva och märkta som exempel.
+demos:
+  - id: oppet-hus-affisch
+    title: Affisch A3 – öppet hus på biblioteket (fiktivt exempel)
+    description: Typografisk affisch med färgfält, när/var i stor stil, uppmaning, QR-kod med adress i klartext och språkversioner på engelska och finska. Tryck-PDF med 3 mm utfall och skärmärken, skärm-PDF, SVG, redigerbar PPTX, tryckrapport och textversion.
+    command: ["{python}", "scripts/trycksak.py", "tests/demo/oppet-hus-affisch.json", "--pdf", "{out}/oppet-hus-tryck.pdf", "--pdf-skarm", "{out}/oppet-hus-skarm.pdf", "--png", "{out}/oppet-hus.png", "--svg", "{out}/oppet-hus.svg", "--pptx", "{out}/oppet-hus.pptx", "--rapport", "{out}/oppet-hus-tryckrapport.md", "--text", "{out}/oppet-hus-text.md"]
+    outputs: [oppet-hus-tryck.pdf, oppet-hus-skarm.pdf, oppet-hus.png, oppet-hus.svg, oppet-hus.pptx, oppet-hus-tryckrapport.md, oppet-hus-text.md]
+    preview: oppet-hus.png
+    expression: redaktionell
+    data_sources: []
+  - id: offentlighetsprincipen-folder
+    title: Folder A4 tredelad – så tar du del av allmänna handlingar
+    description: Rullfalsad folder med smalare infälld panel (97 mm), falsmärken och lagrumshänvisningar kontrollerade mot SFS-texten. Tryck-PDF med två sidor, PPTX, tryckrapport och textversion.
+    command: ["{python}", "scripts/trycksak.py", "tests/demo/offentlighetsprincipen-folder.json", "--pdf", "{out}/folder-tryck.pdf", "--png", "{out}/folder-utsida.png", "--pptx", "{out}/folder.pptx", "--rapport", "{out}/folder-tryckrapport.md", "--text", "{out}/folder-text.md"]
+    outputs: [folder-tryck.pdf, folder-utsida.png, folder.pptx, folder-tryckrapport.md, folder-text.md]
+    preview: [folder-utsida.png, folder.pptx]
+    expression: institutionell
+    data_sources: [tf-1949-105, osl-2009-400]

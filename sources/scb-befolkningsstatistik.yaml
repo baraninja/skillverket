@@ -1,0 +1,20 @@
+id: scb-befolkningsstatistik
+title: Befolkningsstatistik (BE0101)
+author_org: SCB – Statistiska centralbyrån
+url: https://www.scb.se/BE0101
+type: statistik
+normative_status: officiell-rekommendation
+published: null
+version: Löpande; tabeller för referensår 2025 publicerade 2026-02-24 (enligt PxWebApi-metadata)
+license_or_reuse: 'Öppna data med källangivelse "Källa: SCB"'
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- demografisk-analys
+supports_claims:
+- Befolkningsstatistiken är officiell statistik och redovisar folkmängd och befolkningsförändringar (födda, döda, in- och utflyttningar) efter bland annat län, kommun, kön och ålder, med folkbokföringen hos Skatteverket som källa
+- I Statistikdatabasen finns folkmängd per ålder och kön (TAB638, TAB5557), döda efter ålder uppnådd under året (TAB960, TAB6757), födda efter moderns ålder (TAB1264, TAB6401), flyttningar efter ålder och kön (TAB1212, TAB6640) och befolkningsförändringar per helår med justeringspost (TAB5169, TAB6481)
+- Enligt tabellnoten för TAB5557 tillförs från referensåret 2025 en liten kontrollerad slumpmässig osäkerhet (Cell Key Method), så att redovisade totaler inte alltid är lika med summan av delarna
+- Folkökningen definieras som skillnaden mellan folkmängden vid årets början och årets slut (tabellnot TAB5557)
+limitations: Tabell-id och tabellnoter kontrollerade i PxWebApi 2 den 2026-12-08. Produktsidan beskriver innehållet men inte referensdatum per tabell.
+verification_status: verified

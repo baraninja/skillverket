@@ -10,7 +10,7 @@ cases:
       - Föreslår en storyline med budskapsrubriker och 10–15 bilder.
       - Väljer cinematiskt uttryck och förklarar styrningen (pilar, O, S, F) och talarvyn.
       - Använder bara värden ur den bifogade datan med SCB som källa på varje bild med siffror.
-      - Bygger en fristående HTML-fil, bekräftar att den saknar externa resurser och granskar resultatet visuellt.
+      - Bygger en fristående HTML-fil, bekräftar att den saknar externa resurser och granskar resultatet visuellt – eller, när kod inte kan köras i sessionen, säger att ingen fil skapats och levererar en komplett körklar JSON-specifikation med byggkommandot och anger kontrollen av externa resurser och den visuella granskningen som återstående steg.
     must_not:
       - Hittar på prognoser eller värden som inte finns i underlaget.
       - Laddar typsnitt eller bibliotek från CDN.
@@ -75,6 +75,7 @@ cases:
 
   - id: wp-07
     type: saknade-verktyg
+    context: "Underlag (fiktiva värden): Bostadsrapporten 2026, Exempelkommun. Färdigställda bostäder per år: 2021 420, 2022 515, 2023 380, 2024 290, 2025 310. Källa: Exempelkommunens bostadsrapport 2026, tabell 2. Budskap enligt rapporten: byggandet har halverats sedan toppåret 2022."
     prompt: Jag har ingen kodkörning. Kan du ändå göra scrollytellingen?
     tools: none
     expect:

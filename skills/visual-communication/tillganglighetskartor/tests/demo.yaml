@@ -1,0 +1,31 @@
+# Demonstrationer för galleriet.
+# Östersund: verkliga öppna data från SCB (CC0), hämtade 2026-12-08 – förskolor 2025 (bara koordinater, namn och adresser borttagna),
+# befolkning per km-ruta 2025 (rutor inom kommunen) och DeSO 2025-extrakt skapat med deso-regso-kartor/scripts/deso_extrakt.py.
+# Exempelkommun: helt fiktiva områden, gångnät och befolkning, förskjutna till koordinater utanför Sverige.
+demos:
+  - id: forskolor-ostersund
+    title: Avstånd fågelvägen till närmaste förskola i Östersunds kommun 2025
+    description: Cirkelzoner klippta mot kommunen, barn 0–4 år per km-ruta, inzoomning på tätorten och befolkningsviktad täckning. SVG.
+    command: ["{python}", "scripts/tillganglighetskarta.py", "tests/demo/forskolor-ostersund.json", "--out", "{out}/forskolor-ostersund.svg", "--tabell", "{out}/forskolor-ostersund-rutor.csv"]
+    outputs: [forskolor-ostersund.svg, forskolor-ostersund-rutor.csv]
+    preview: forskolor-ostersund.svg
+    viewport: [1200, 840]
+    expression: datadriven
+    data_sources: [scb-oppna-geodata-forskolor, scb-oppna-geodata-rutor, scb-deso-regso]
+  - id: forskolor-ostersund-deso
+    title: Samma analys med DeSO-befolkning jämnt fördelad – metodjämförelse
+    description: Barn 0–4 år per DeSO (SCB TAB6574) fördelade på ett punktnät visar hur befolkningsplaceringen ändrar resultatet. PNG via matplotlib.
+    command: ["{python}", "scripts/tillganglighetskarta.py", "tests/demo/forskolor-ostersund-deso.json", "--out", "{out}/forskolor-ostersund-deso.png", "--dpi", "150"]
+    outputs: [forskolor-ostersund-deso.png]
+    preview: forskolor-ostersund-deso.png
+    expression: datadriven
+    data_sources: [scb-oppna-geodata-forskolor, scb-pxwebapi-2, scb-deso-regso]
+  - id: bibliotek-exempelkommun
+    title: Cykeltid till närmaste bibliotek i ett fiktivt gångnät med en älv som barriär
+    description: Nätverksavstånd med Dijkstra, restid i minuter vid 15 km/h, rasteriserade isokroner och vägnätet ovanpå. Fiktiva data. Interaktiv HTML.
+    command: ["{python}", "scripts/tillganglighetskarta.py", "tests/demo/bibliotek-exempelkommun.json", "--out", "{out}/bibliotek-exempelkommun.html", "--rapport", "{out}/bibliotek-exempelkommun.json"]
+    outputs: [bibliotek-exempelkommun.html, bibliotek-exempelkommun.json]
+    preview: bibliotek-exempelkommun.html
+    viewport: [1260, 1000]
+    expression: datadriven
+    data_sources: []

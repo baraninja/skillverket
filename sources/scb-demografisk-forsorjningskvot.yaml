@@ -1,0 +1,18 @@
+id: scb-demografisk-forsorjningskvot
+title: Demografisk försörjningskvot efter region. År 2000–2025 (TAB4642)
+author_org: SCB – Statistiska centralbyrån
+url: https://www.statistikdatabasen.scb.se/goto/sv/ssd/FkvotHVD
+type: statistik
+normative_status: officiell-rekommendation
+published: '2026-03-24'
+version: Uppdaterad 2026-03-24 enligt PxWebApi-metadata
+license_or_reuse: 'Öppna data med källangivelse "Källa: SCB"'
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- demografisk-analys
+supports_claims:
+- SCB definierar den demografiska försörjningskvoten som summan av personer 0–19 år och 65 år och äldre dividerat med antalet personer 20–64 år, gånger 100; arbetsför befolkning avser här 20–64 år
+- Tabellen redovisar även försörjningskvot från yngre (0–19) och från äldre (65+) per 100 personer 20–64 år
+limitations: Definitionen gäller denna tabell; andra källor använder andra åldersgränser.
+verification_status: verified

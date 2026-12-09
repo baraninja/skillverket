@@ -1,0 +1,74 @@
+{
+ "kicker": "Östersunds kommun · metodjämförelse",
+ "titel": "Med DeSO-befolkning jämnt utspridd ser avstånden längre ut än med rutdata",
+ "undertitel": "Samma förskolor som i rutkartan, men barnen 0–4 år per DeSO är fördelade jämnt över områdets yta (punktnät 250 m). Avstånd fågelvägen, 2025.",
+ "uttryck": "datadriven",
+ "omrade": {
+  "extrakt": "ostersund-deso-2025.json"
+ },
+ "service": {
+  "fil": "ostersund-forskolor-2025.json",
+  "etikett": "Förskola",
+  "kalla": "SCB, öppna geodata Förskolor 2025 (SNI 85100), CC0. Vissa arbetsställen kan vara registrerade på huvudkontorets adress."
+ },
+ "befolkning": {
+  "omraden": {
+   "2380A0010_DeSO2025": 144,
+   "2380A0020_DeSO2025": 76,
+   "2380A0030_DeSO2025": 81,
+   "2380A0040_DeSO2025": 146,
+   "2380A0050_DeSO2025": 70,
+   "2380B2010_DeSO2025": 59,
+   "2380C1010_DeSO2025": 94,
+   "2380C1020_DeSO2025": 44,
+   "2380C1030_DeSO2025": 82,
+   "2380C1040_DeSO2025": 188,
+   "2380C1050_DeSO2025": 126,
+   "2380C1060_DeSO2025": 107,
+   "2380C1070_DeSO2025": 62,
+   "2380C1080_DeSO2025": 78,
+   "2380C1090_DeSO2025": 115,
+   "2380C1100_DeSO2025": 109,
+   "2380C1110_DeSO2025": 63,
+   "2380C1120_DeSO2025": 102,
+   "2380C1130_DeSO2025": 49,
+   "2380C1140_DeSO2025": 98,
+   "2380C1150_DeSO2025": 55,
+   "2380C1160_DeSO2025": 63,
+   "2380C1170_DeSO2025": 45,
+   "2380C1180_DeSO2025": 103,
+   "2380C1190_DeSO2025": 83,
+   "2380C1200_DeSO2025": 58,
+   "2380C1210_DeSO2025": 71,
+   "2380C1220_DeSO2025": 46,
+   "2380C1230_DeSO2025": 40,
+   "2380C1240_DeSO2025": 66,
+   "2380C1250_DeSO2025": 47,
+   "2380C1260_DeSO2025": 68,
+   "2380C1270_DeSO2025": 72,
+   "2380C1280_DeSO2025": 88,
+   "2380C1290_DeSO2025": 106,
+   "2380C1300_DeSO2025": 63,
+   "2380C1310_DeSO2025": 100
+  },
+  "metod": "yta",
+  "upplosning_m": 250,
+  "enhet_text": "barn 0–4 år",
+  "kalla": "SCB, Statistikdatabasen tabell TAB6574 (Folkmängden per region efter ålder och kön), DeSO 2025, ålder 0–4 år, 2025, hämtad 2026-12-08. Befolkningen fördelad jämnt inom varje DeSO."
+ },
+ "metod": "euklidisk",
+ "band": [
+  500,
+  1000,
+  2000,
+  5000
+ ],
+ "inzoomning": {
+  "typ": "centralort",
+  "namn": "Östersunds tätort"
+ },
+ "kalla": "Källa: SCB, öppna geodata (CC0), hämtade 2026-12-08; egen beräkning.",
+ "anmarkningar": [
+  "Jämför med kartan som bygger på befolkning per km-ruta: metoden för befolkningens läge påverkar resultatet kraftigt."
+ ]
+}

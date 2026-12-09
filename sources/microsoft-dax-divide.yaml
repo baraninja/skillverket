@@ -1,0 +1,18 @@
+id: microsoft-dax-divide
+title: DIVIDE function vs divide operator (/) in DAX
+author_org: Microsoft
+url: https://learn.microsoft.com/en-us/dax/best-practices/dax-divide-function-operator
+type: officiell-vagledning
+normative_status: etablerad-praxis
+published: null
+version: Uppdaterad 2026-01-13 enligt sidans metadata, kontrollerad 2026-12-08
+license_or_reuse: Microsofts dokumentation – hänvisa, återge inte.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- powerbi-rapportdesign
+supports_claims:
+- DIVIDE returnerar BLANK när nämnaren är noll eller tom och rekommenderas när nämnaren kan vara noll eller tom
+- För mått är BLANK oftast bättre än ett alternativt värde, eftersom visuella element då döljer tomma grupper
+limitations: ''
+verification_status: verified

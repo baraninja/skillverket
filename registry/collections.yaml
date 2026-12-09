@@ -12,7 +12,7 @@ collections:
     en: The analyst's toolbox
     description_sv: Datakvalitet, statistik, visualisering, effektutvärdering, kommunjämförelser och prognoser.
     audiences: [analytiker, statistiker]
-    skills: [datakvalitetsgranskning, statistisk-analys, statistikvisualisering, effektutvardering, kommunanalys, nyckeltalsanalys, svenska-datakallor, prognosmetodik, rojanderiskbedomning]
+    skills: [datakvalitetsgranskning, statistisk-analys, statistikvisualisering, effektutvardering, kommunanalys, nyckeltalsanalys, svenska-datakallor, prognosmetodik, rojanderiskbedomning, demografisk-analys]
   - id: chefens-verktygslada
     sv: Chefens verktygslåda
     en: The manager's toolbox
@@ -30,7 +30,7 @@ collections:
     en: The communicator's toolbox
     description_sv: Klarspråk, målgruppsanpassning, tillgänglighet, kommunikationsplanering och rapporter.
     audiences: [kommunikatorer]
-    skills: [klarsprak, malgruppsanpassning, tillganglighetsgranskning, kommunikationsplanering, rapportskrivning, ledningssammanfattning]
+    skills: [klarsprak, malgruppsanpassning, tillganglighetsgranskning, kommunikationsplanering, rapportskrivning, ledningssammanfattning, visuell-kommunikationsstrategi, affisch-och-trycksaksdesign]
   - id: digitaliseringsstrategens-verktygslada
     sv: Digitaliseringsstrategens verktygslåda
     en: The digital strategist's toolbox
@@ -54,16 +54,16 @@ collections:
     en: The service developer's toolbox
     description_sv: Processer, rotorsaker, workshops, intressenter, projekt och nyttorealisering.
     audiences: [verksamhetsutvecklare, projektledare, kvalitetsutvecklare]
-    skills: [processkartlaggning, rotorsaksanalys, workshopdesign, intressentanalys, projektplanering, nyttorealisering, forandringsledning, motessammanfattning]
+    skills: [processkartlaggning, rotorsaksanalys, workshopdesign, intressentanalys, projektplanering, nyttorealisering, forandringsledning, motessammanfattning, visuellt-workshopmaterial]
   - id: visuella-verkstaden
     sv: Visuella verkstaden
     en: The visual workshop
     description_sv: Presentationer, infografik, diagram, dokumentdesign och grafisk profil – med redigerbara filer och visuell kvalitetsgranskning.
     audiences: [kommunikatorer, formgivare, utredare, chefer]
-    skills: [presentationsdesign, presentationsforbattring, webbpresentation, infografik, visuella-diagram, dokumentdesign, grafisk-profil, visuell-granskning]
+    skills: [presentationsdesign, presentationsforbattring, webbpresentation, infografik, visuella-diagram, dokumentdesign, grafisk-profil, visuell-granskning, visuellt-workshopmaterial, interaktivt-utbildningsmaterial, affisch-och-trycksaksdesign, visuell-kommunikationsstrategi]
   - id: kart-och-visualiseringslada
     sv: Kart- och visualiseringslådan
     en: Maps and data visualisation toolbox
     description_sv: Kommunkartor, avancerade diagram, dashboards och Excel-rapporter byggda på verifierade data – med kodmatchning, röjandekontroll och granskning.
     audiences: [analytiker, statistiker, verksamhetsutvecklare]
-    skills: [kartvisualisering, avancerade-diagram, dashboarddesign, excel-rapport, statistikvisualisering, svenska-datakallor, rojanderiskbedomning, visuell-granskning]
+    skills: [kartvisualisering, avancerade-diagram, dashboarddesign, excel-rapport, statistikvisualisering, svenska-datakallor, rojanderiskbedomning, visuell-granskning, deso-regso-kartor, tillganglighetskartor, powerbi-rapportdesign, demografisk-analys]

@@ -10,6 +10,9 @@ license_or_reuse: 'Öppna data, CC0 enligt API:ts konfiguration; källangivelse 
 last_checked: '2026-12-08'
 next_check: '2027-03-08'
 supports_skills:
+- demografisk-analys
+- tillganglighetskartor
+- deso-regso-kartor
 - svenska-datakallor
 - kommunanalys
 - kartvisualisering

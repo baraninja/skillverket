@@ -1,0 +1,17 @@
+id: xapi-spec
+title: Experience API (xAPI) Specification
+author_org: Advanced Distributed Learning (ADL) Initiative
+url: https://github.com/adlnet/xAPI-Spec
+type: standard
+normative_status: etablerad-praxis
+published: null
+version: '2.0'
+license_or_reuse: Specifikationen i ADL:s GitHub-arkiv är licensierad under Apache License 2.0.
+last_checked: '2026-12-09'
+next_check: '2027-12-09'
+supports_skills:
+- interaktivt-utbildningsmaterial
+supports_claims:
+- xAPI skickar lärandehändelser (statements) från innehållet till en Learning Record Store över nätverket
+limitations: Skillen bygger inte xAPI- eller SCORM-paket. Ett paket kräver nätverksanrop och spårning och kan bara verifieras mot organisationens egen lärplattform. SCORM-dokumentationen hos ADL gick inte att hämta vid kontrollen.
+verification_status: partially-verified

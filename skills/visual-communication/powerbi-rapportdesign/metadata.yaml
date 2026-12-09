@@ -1,0 +1,91 @@
+id: powerbi-rapportdesign
+version: 0.1.0
+name:
+  sv: Rapportdesign i Power BI
+  en: Power BI report design
+summary:
+  sv: Utformar Power BI-rapporter för offentlig verksamhet – sidstruktur och informationshierarki, val av visuella element, färgtema, tillgänglighet (alt-text, tabbordning, kontrast, högkontrast), DAX-mått för andel, förändring, rullande 12 månader, jämförelse med riket och mål, stjärnschema, radnivåsäkerhet, publicering och prestanda – med skript för rapporttema kontrollerat mot Microsofts temaschema, måttbibliotek i DAX, rapportskiss och ett experimentellt PBIR-skelett.
+  en: Designs Power BI reports for the public sector – page structure and information hierarchy, choice of visuals, colour theme, accessibility (alt text, tab order, contrast, high contrast), DAX measures for shares, change, rolling 12 months, comparison with national figures and targets, star schema, row-level security, publishing and performance – with scripts for a report theme validated against Microsoft's theme schema, a DAX measure library, a report wireframe and an experimental PBIR skeleton.
+category: visual-communication
+tags: [Power BI, rapportdesign, rapporttema, tema-JSON, DAX, mått, rullande 12, jämförelse med riket, målvärde, status, stjärnschema, radnivåsäkerhet, RLS, PBIP, PBIR, tillgänglighet, alt-text, tabbordning, högkontrast, Copilot i Power BI, verksamhetsuppföljning]
+audiences: [analytiker, verksamhetsutvecklare, chefer, ekonomer, kvalitetsutvecklare, statistiker, digitaliseringsstrateger]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör ett Power BI-tema av vår grafiska profil och kontrollera kontrasten.
+  - Vi ska bygga en Power BI-rapport för hemtjänsten till nämnden. Hur ska sidorna se ut, och vilka DAX-mått behöver vi?
+  - Skriv DAX för andel utförd tid, förändring mot föregående år i procentenheter, rullande 12 månader och jämförelse med riket.
+  - Hur gör vi vår Power BI-rapport tillgänglig – alt-text, tabbordning och högkontrast?
+  - Ska enhetscheferna bara se sin egen enhet? Hur fungerar radnivåsäkerhet?
+  - Skissa rapporten så att vi kan granska den innan någon bygger i Power BI Desktop.
+inputs:
+  - Syfte, målgrupp och frågor som rapporten ska besvara
+  - Grafisk profil (JSON enligt grafisk-profil) eller valt designuttryck
+  - Måttdefinitioner med riktning, format och källa för mål
+  - Beskrivning av datamodellen (tabeller och kolumner)
+outputs:
+  - Rapportplan med sidor, frågor, visuella element, alt-texter och tabbordning
+  - Power BI-rapporttema (.json) med kontrasttabell och HTML-förhandsvisning
+  - Måttbibliotek i DAX (.dax för DAX-frågevyn) med dokumentation i Markdown och HTML
+  - Rapportskiss i HTML och SVG per sida med granskningsresultat
+  - Experimentellt PBIR-rapportskelett (JSON-filer, valfritt zip)
+output_formats: [html, svg, md, text]
+environments:
+  cli:
+    mode: full
+    produces: [json, html, svg, md]
+    requires: [Python 3.10+, webbläsare för förhandsgranskning, Power BI Desktop (Windows) för att använda resultatet]
+    fallback: Rapportplan, tema-JSON och DAX skrivna som text.
+    notes: Full schemavalidering av temat kräver biblioteket jsonschema och Microsofts schemafil; annars görs den inbyggda strukturkontrollen.
+  m365-chat:
+    mode: skript
+    produces: [json, html, svg, md]
+    requires: [Kodtolken (Code Interpreter)]
+    fallback: Rapportplan, tema och DAX som text (rad).
+    notes: Skripten använder bara standardbiblioteket; filerna laddas ner under sessionen.
+  m365-agent:
+    mode: skript
+    produces: [json, html, svg, md]
+    requires: [Kodtolken aktiverad i agenten]
+    fallback: Rapportplan, tema och DAX som text.
+  m365-cowork:
+    mode: skript
+    produces: [json, html, svg, md]
+    requires: [Cowork med kodkörning]
+    fallback: Rapportplan, tema och DAX som text.
+  m365-excel:
+    mode: rad
+    produces: [text]
+    fallback: Copilot i Excel kan inte bygga Power BI-rapporter; skillen ger plan och mått som text.
+  m365-powerpoint:
+    mode: rad
+    produces: [text]
+    fallback: Skissens sidor beskrivs som text för granskning på bilder.
+  begransad:
+    mode: rad
+    produces: [text, md]
+    fallback: Rapportplan, tema-JSON, DAX-mått, handräknad kontrasttabell och steg i Power BI Desktop som text – inga filer kontrolleras.
+shared_files:
+  - scripts/aiv_design.py
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: medel
+  notes: Power BI-rapporter används i styrning och kan leda till felslut om mått, mål eller status är fel, och radnivåsäkerhet och publicering kan exponera data. Skillen hittar inte på mål eller toleranser, kräver källor och riktning, visar saknade värden som tomma, avböjer uppföljning av enskilda, påpekar att radnivåsäkerhet inte skyddar små tal och kräver granskning av verksamhet, BI-förvaltning och informationssäkerhet. PBIR-skelettet är experimentellt och oprovat i Power BI Desktop. Skripten läser bara lokala filer, gör inga nätverksanrop och raderar inget.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [microsoft-powerbi-rapportteman, microsoft-powerbi-temaschema, microsoft-powerbi-tillganglighet, microsoft-powerbi-pbir, microsoft-copilot-powerbi, microsoft-powerbi-stjarnschema, microsoft-powerbi-rls, microsoft-dax-divide, microsoft-dax-query-view, microsoft-powerbi-optimering, wcag-2-2, en-301-549, dos-lagen-2018-1937, okabe-ito-2008-cud, uk-af-building-dashboards, scb-rojandekontroll-handbok, kolada-api-v3]
+upstream: []
+related: [dashboarddesign, grafisk-profil, visuell-kommunikationsstrategi, nyckeltalsanalys, verksamhetsuppfoljning, excel-rapport, statistikvisualisering, svenska-datakallor, rojanderiskbedomning, tillganglighetsgranskning, visuell-granskning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med metod för rapportdesign, tillgänglighet, DAX-mönster, datamodell och radnivåsäkerhet, skript för tema, måttbibliotek, rapportskiss och experimentellt PBIR-skelett samt demos med fiktiv hemtjänstuppföljning.}

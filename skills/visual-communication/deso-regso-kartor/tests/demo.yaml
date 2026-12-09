@@ -1,0 +1,38 @@
+# Demonstrationer för galleriet. Verkliga offentliga data (SCB, CC0), hämtade 2026-12-08 – källa och tabell i varje specifikation.
+# Områdesextrakten är skapade med scripts/deso_extrakt.py ur SCB:s DeSO_2025.gpkg och RegSO_2025.gpkg (version 2025_v2).
+demos:
+  - id: utbildning-deso
+    title: Eftergymnasial utbildning per DeSO i Uppsala kommun 2025
+    description: Koroplet med kvantiler, RegSO-gränser, inzoomning på centralorten med RegSO-namn, högsta och lägsta områden. SVG.
+    command: ["{python}", "scripts/deso_karta.py", "tests/demo/utbildning-deso.json", "--out", "{out}/utbildning-deso.svg"]
+    outputs: [utbildning-deso.svg]
+    preview: utbildning-deso.svg
+    viewport: [1200, 840]
+    expression: datadriven
+    data_sources: [scb-pxwebapi-2, scb-deso-regso]
+  - id: regso-oversikt
+    title: Uppsala kommuns 61 RegSO – översiktskarta med register
+    description: Numrerade RegSO med SCB:s namn, grannfärgning, inzoomning och register i två spalter. SVG.
+    command: ["{python}", "scripts/deso_karta.py", "tests/demo/regso-oversikt.json", "--out", "{out}/regso-oversikt.svg"]
+    outputs: [regso-oversikt.svg]
+    preview: regso-oversikt.svg
+    viewport: [1200, 840]
+    expression: datadriven
+    data_sources: [scb-deso-regso]
+  - id: ekonomisk-standard-regso
+    title: Låg ekonomisk standard per RegSO i Uppsala kommun 2024
+    description: Koroplet med naturliga brytpunkter på RegSO-nivå. PNG via matplotlib (fungerar i Copilots kodmiljö).
+    command: ["{python}", "scripts/deso_karta.py", "tests/demo/ekonomisk-standard-regso.json", "--out", "{out}/ekonomisk-standard-regso.png", "--dpi", "150"]
+    outputs: [ekonomisk-standard-regso.png]
+    preview: ekonomisk-standard-regso.png
+    expression: institutionell
+    data_sources: [scb-pxwebapi-2, scb-deso-regso]
+  - id: utbildning-deso-interaktiv
+    title: Eftergymnasial utbildning per DeSO – interaktiv HTML
+    description: Samma karta som fristående HTML med verktygstips, tangentbordsfokus och datatabell.
+    command: ["{python}", "scripts/deso_karta.py", "tests/demo/utbildning-deso.json", "--out", "{out}/utbildning-deso.html"]
+    outputs: [utbildning-deso.html]
+    preview: utbildning-deso.html
+    viewport: [1260, 1000]
+    expression: datadriven
+    data_sources: [scb-pxwebapi-2, scb-deso-regso]

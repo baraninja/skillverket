@@ -1,0 +1,44 @@
+# Demonstrationer för galleriet. Exempelkommun är fiktiv; profilen är en kopia av grafisk-profils fiktiva exempel.
+# Alla värden, mål och toleranser i demona är påhittade och märkta som fiktiva.
+demos:
+  - id: tema-exempelkommun
+    title: Power BI-tema från Exempelkommuns grafiska profil (fiktiv)
+    description: Rapporttema (.json) gjort av den fiktiva profilen, kontrollerat mot fältlistan i Microsofts temaschema 2.160, med kontrasttabell, varningar och en förhandsvisad rapportsida.
+    command: ["{python}", "scripts/pbi_tema.py", "skapa", "--profil", "tests/demo/exempelkommun-profil.json", "--ut", "{out}/tema-exempelkommun.json", "--forhandsvisning", "{out}/tema-exempelkommun.html"]
+    outputs: [tema-exempelkommun.json, tema-exempelkommun.html]
+    preview: tema-exempelkommun.html
+    expression: institutionell
+    data_sources: []
+  - id: tema-datadriven
+    title: Power BI-tema från designuttrycket datadriven
+    description: Rapporttema utan grafisk profil, gjort av AI-verkstadens uttryck datadriven, med dataColors kontrollerade för kontrast och förväxling vid nedsatt färgseende.
+    command: ["{python}", "scripts/pbi_tema.py", "skapa", "--uttryck", "datadriven", "--ut", "{out}/tema-datadriven.json", "--forhandsvisning", "{out}/tema-datadriven.html"]
+    outputs: [tema-datadriven.json, tema-datadriven.html]
+    preview: tema-datadriven.html
+    expression: datadriven
+    data_sources: []
+  - id: dax-hemtjanst
+    title: DAX-måttbibliotek för hemtjänstuppföljning (fiktivt)
+    description: 19 mått – volym, andel utförd tid, kontinuitet, förändring i procentenheter, rullande 12 månader, hittills i år, jämförelse med riket, mål, status, statustext och dynamisk alt-text – som .dax för DAX-frågevyn med dokumentation.
+    command: ["{python}", "scripts/dax_bibliotek.py", "tests/demo/hemtjanst-matt.json", "--ut", "{out}/hemtjanst-matt.dax", "--dok", "{out}/hemtjanst-matt.md", "--html", "{out}/hemtjanst-matt.html"]
+    outputs: [hemtjanst-matt.dax, hemtjanst-matt.md, hemtjanst-matt.html]
+    preview: hemtjanst-matt.html
+    viewport: [1300, 1400]
+    expression: institutionell
+    data_sources: []
+  - id: skiss-hemtjanst
+    title: Rapportskiss för hemtjänstrapporten (fiktiv)
+    description: Tre sidor – översikt, kontinuitet och kvalitet, Om data – i rutnät med typsymboler, tabbordning, alt-texter och granskning av överlapp, utsnitt, status och tillgänglighet.
+    command: ["{python}", "scripts/rapportskiss.py", "tests/demo/hemtjanst-rapport.json", "--html", "{out}/hemtjanst-skiss.html"]
+    outputs: [hemtjanst-skiss.html]
+    preview: hemtjanst-skiss.html
+    viewport: [1400, 1000]
+    expression: institutionell
+    data_sources: []
+  - id: pbir-hemtjanst
+    title: Experimentellt PBIR-skelett för hemtjänstrapporten (fiktiv)
+    description: EXPERIMENTELLT. Rapportmapp i PBIR-format med tema, tre sidor och 25 platshållare med position, alt-text och tabbordning, packad som zip. Validerad mot Microsofts PBIR-scheman men inte öppnad i Power BI Desktop.
+    command: ["{python}", "scripts/pbir_skelett.py", "tests/demo/hemtjanst-rapport.json", "--modell", "../Hemtjanst.SemanticModel", "--ut", "{out}", "--zip"]
+    outputs: [hemtjanstuppfoljning_exempelkommun.Report.zip]
+    expression: institutionell
+    data_sources: []

@@ -1,0 +1,169 @@
+{
+  "name": "Exempelkommun – Power BI (fiktiv)",
+  "dataColors": [
+    "#1D4E5F",
+    "#E3A72F",
+    "#5A9BB0",
+    "#9C3D1E",
+    "#7C6FA8",
+    "#6B8F3A"
+  ],
+  "foreground": "#1B242C",
+  "firstLevelElements": "#1B242C",
+  "secondLevelElements": "#55626B",
+  "thirdLevelElements": "#DCE2E5",
+  "fourthLevelElements": "#90999F",
+  "background": "#FFFFFF",
+  "secondaryBackground": "#C6C8CA",
+  "tableAccent": "#1D4E5F",
+  "hyperlink": "#1D4E5F",
+  "visitedHyperlink": "#44347C",
+  "good": "#1A7F4B",
+  "neutral": "#8A6D00",
+  "bad": "#B3261E",
+  "minimum": "#9C3D1E",
+  "center": "#F3F1EC",
+  "maximum": "#1D4E5F",
+  "null": "#BDBDBD",
+  "textClasses": {
+    "callout": {
+      "fontSize": 32,
+      "fontFace": "Georgia",
+      "color": "#1B242C"
+    },
+    "title": {
+      "fontSize": 12,
+      "fontFace": "Georgia",
+      "color": "#1B242C"
+    },
+    "largeTitle": {
+      "fontSize": 14,
+      "fontFace": "Georgia",
+      "color": "#1B242C"
+    },
+    "header": {
+      "fontSize": 12,
+      "fontFace": "Georgia",
+      "color": "#1B242C"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Arial",
+      "color": "#1B242C"
+    },
+    "smallLightLabel": {
+      "fontSize": 9,
+      "fontFace": "Arial",
+      "color": "#55626B"
+    },
+    "lightLabel": {
+      "fontSize": 10,
+      "fontFace": "Arial",
+      "color": "#55626B"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "*": [
+          {
+            "wordWrap": true
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": {
+              "solid": {
+                "color": "#1B242C"
+              }
+            },
+            "fontSize": 12,
+            "fontFamily": "Georgia",
+            "alignment": "left",
+            "titleWrap": true
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#EEF2F3"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "lineStyles": [
+          {
+            "showMarker": true,
+            "strokeWidth": 2
+          }
+        ],
+        "valueAxis": [
+          {
+            "gridlineShow": true,
+            "gridlineStyle": "dotted"
+          }
+        ]
+      }
+    },
+    "clusteredColumnChart": {
+      "*": {
+        "valueAxis": [
+          {
+            "gridlineStyle": "dotted"
+          }
+        ]
+      }
+    },
+    "clusteredBarChart": {
+      "*": {
+        "valueAxis": [
+          {
+            "gridlineStyle": "dotted"
+          }
+        ]
+      }
+    }
+  }
+}

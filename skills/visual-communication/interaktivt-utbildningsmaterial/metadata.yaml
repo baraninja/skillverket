@@ -1,0 +1,90 @@
+id: interaktivt-utbildningsmaterial
+version: 0.1.0
+name:
+  sv: Interaktivt utbildningsmaterial
+  en: Interactive learning modules
+summary:
+  sv: Fristående, tillgängliga utbildningsmoduler i en HTML-fil med lärandemål, kunskapsfrågor med återkoppling, förgrenade scenarier, ordlista, källor, framstegsvisning och utskriftsläge med facit – utan nätverkstrafik och utan spårning.
+  en: Self-contained, accessible learning modules in a single HTML file with learning objectives, knowledge checks with feedback, branching scenarios, glossary, sources, progress display and a print mode with answer key – no network traffic and no tracking.
+category: visual-communication
+tags: [e-utbildning, utbildningsmodul, kunskapsfrågor, quiz, återkoppling, scenario, förgrenat scenario, ordlista, tillgänglighet, WCAG, HTML, introduktion, kompetensutveckling, SCORM, xAPI]
+audiences: [hr-specialister, pedagoger, verksamhetsutvecklare, kommunikatorer, jurister, chefer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör en kort e-utbildning om offentlighet och sekretess för nyanställda, med frågor och ett scenario.
+  - Gör om vår rutin för informationssäkerhet till en interaktiv modul som fungerar på intranätet.
+  - Gör ett självtest med tio frågor om klarspråk där man får förklaringar till svaren.
+  - Kan vi få modulen som SCORM-paket till vår lärplattform?
+  - Gör en utskrivbar version med facit av utbildningen.
+inputs:
+  - Underlag med sakinnehållet (riktlinje, rutin, lagrum, presentation)
+  - Målgrupp, lärandemål och tidsram
+  - Eventuella krav på publicering (intranät, lärplattform) och grafisk profil
+outputs:
+  - HTML-modul i en fil utan externa resurser
+  - Textversion med frågor, scenario och facit (Markdown)
+  - Kontrollrapport med struktur, scenariografer, LIX per avsnitt och manuella kontroller
+  - Färdig JSON-specifikation och modulens text när verktyg saknas
+output_formats: [html, md, text]
+environments:
+  cli:
+    mode: full
+    produces: [html, md]
+    requires: [Python 3.10+ (endast standardbiblioteket), webbläsare för kontroll]
+    fallback: Textversionen (--md) om HTML inte kan publiceras.
+  m365-chat:
+    mode: skript
+    produces: [html, md]
+    requires: [Kodtolken (Code Interpreter)]
+    fallback: Modulens text, frågor och facit samt färdig JSON-specifikation (rad).
+    notes: HTML-filen laddas ner av användaren; SharePoint kan visa HTML-filer som nedladdning i stället för sida.
+  m365-agent:
+    mode: skript
+    produces: [html, md]
+    requires: [Kodtolken aktiverad i agenten]
+    fallback: Modulens text, frågor och facit samt färdig JSON-specifikation.
+  m365-cowork:
+    mode: skript
+    produces: [html, md]
+    requires: [Cowork med kodkörning]
+    fallback: Modulens text, frågor och facit samt färdig JSON-specifikation.
+  m365-word:
+    mode: instruktion
+    produces: [docx]
+    requires: [Copilot i Word]
+    fallback: Textversionen med frågor och facit som Word-dokument.
+    notes: Skills i Word är inte dokumenterade (docs/research/office-copilot.md); nivån avser instruktioner som användaren ger Copilot.
+  m365-powerpoint:
+    mode: instruktion
+    produces: [pptx]
+    requires: [Copilot i PowerPoint med skills]
+    fallback: Frågor och scenario som presentationsbilder att använda i grupp.
+  begransad:
+    mode: rad
+    produces: [text, md]
+    fallback: Lärandemål, avsnittstexter, frågor med återkoppling, scenario som numrerad text, ordlista, källor och JSON-specifikation – ingen fil skapas.
+shared_files:
+  - scripts/aiv_design.py
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: medel
+  notes: Utbildningsmaterial sprids och upprepas; felaktiga sakuppgifter eller inaktuella lagrum får genomslag. Skillen kräver källa per sakuppgift, visar en utkastbanderoll tills en sakkunnig har granskat, gör inga nätverksanrop och spårar inte deltagare. SCORM och xAPI byggs inte eftersom de förutsätter spårning och inte kan verifieras utan organisationens lärplattform.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [roediger-karpicke-2006, hattie-timperley-2007, wcag-2-2, dos-lagen-2018-1937, digg-digital-tillganglighet, spraklagen-2009-600, klarsprak-isof, xapi-spec, tf-1949-105, osl-2009-400]
+upstream: []
+related: [klarsprak, lattlast, malgruppsanpassning, offentlighet-sekretess, tillganglighetsgranskning, webbpresentation, workshopdesign, grafisk-profil]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med skript för fristående HTML-moduler (frågor, scenarier, ordlista, utskriftsläge med facit), kontrollrapport med scenariografer och LIX samt två demos – offentlighet och sekretess (kontrollerad mot TF och OSL) och klarspråk.}

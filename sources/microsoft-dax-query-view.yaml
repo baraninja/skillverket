@@ -1,0 +1,19 @@
+id: microsoft-dax-query-view
+title: DAX query view in Power BI
+author_org: Microsoft
+url: https://learn.microsoft.com/en-us/power-bi/transform-model/dax-query-view
+type: officiell-vagledning
+normative_status: etablerad-praxis
+published: null
+version: Uppdaterad 2026-10-23 enligt sidans metadata, kontrollerad 2026-12-08
+license_or_reuse: Microsofts dokumentation – hänvisa, återge inte.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- powerbi-rapportdesign
+supports_claims:
+- En DAX-fråga kräver EVALUATE; DEFINE MEASURE skapar frågeomfattade mått som kan läggas in i modellen med Update model with changes eller CodeLens
+- Beskrivningar av mått kan skrivas som ///-kommentarer ovanför MEASURE och sparas med måttet
+- DAX-funktionen FORMAT har ett valfritt tredje argument för språkinställning (locale_name) och returnerar text
+limitations: FORMAT-uppgiften kommer från funktionsreferensen https://learn.microsoft.com/en-us/dax/format-function-dax (kontrollerad samma dag).
+verification_status: verified

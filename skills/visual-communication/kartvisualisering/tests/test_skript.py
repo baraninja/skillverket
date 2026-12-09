@@ -8,6 +8,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "scripts"))
+sys.path.insert(1, str(HERE.parents[3] / "shared" / "scripts"))  # delade moduler (shared_files)
 
 import karta  # noqa: E402
 import kartgranskning  # noqa: E402

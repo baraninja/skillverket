@@ -1,0 +1,20 @@
+id: scb-regional-befolkningsframskrivning-2024
+title: Den framtida befolkningen i Sveriges län och kommuner 2024–2040
+author_org: SCB – Statistiska centralbyrån
+url: https://www.scb.se/BE0401
+type: statistik
+normative_status: etablerad-praxis
+published: '2024-06-11'
+version: Regional befolkningsframskrivning 2024 (tabeller TAB698 och TAB694, 2024–2070)
+license_or_reuse: 'Öppna data med källangivelse "Källa: SCB"'
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- demografisk-analys
+supports_claims:
+- SCB tar fram regionala befolkningsframskrivningar för län och kommuner vart tredje år, utöver den officiella statistiken; den senaste publicerades 2024-06-11
+- Enligt tabellnoten bygger beräkningarna på vad som observerats under de senaste nio åren och ett antagande om att utvecklingen fortsätter, utan hänsyn till planerat bostadsbyggande, företagsetableringar eller andra mål i kommunerna
+- De regionala framskrivningarna överensstämmer med riksframskrivningen, och osäkerheten ökar med åren
+- Tabellen TAB698 är inte markerad som officiell statistik i PxWebApi-metadata
+limitations: Produktsidan och PxWebApi-metadata (TAB698) lästa 2026-12-08. Själva rapporten har inte lästs.
+verification_status: verified

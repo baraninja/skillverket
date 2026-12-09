@@ -1,0 +1,49 @@
+{
+  "_kommentar": "Fiktivt exempel (Exempelkommun). Inga verkliga personer, siffror eller beslut.",
+  "workshop": {"titel": "Ny e-tjänst för parkeringstillstånd", "datum": "2027-03-04",
+               "arrangor": "Exempelkommun (fiktivt exempel)", "plats": "Stadshuset, sal 2"},
+  "uttryck": "pedagogisk",
+  "format": "A3",
+  "liggande": true,
+  "material": [
+    {"id": "intressenter", "typ": "intressentkarta", "rubrik": "Vilka berörs av den nya e-tjänsten?",
+     "instruktion": "Skriv en intressent per lapp. Placera lappen närmare mitten ju mer direkt berörd den är.",
+     "tid_min": 15, "centrum": "Parkeringstillstånd för rörelsehindrade",
+     "sektorer": ["Invånare", "Förvaltning", "Politik", "Externa"],
+     "paminnelser": ["Barn och unga", "Personer med funktionsnedsättning", "Anhöriga och ombud",
+                     "Personer som inte använder e-legitimation"]},
+    {"id": "paverkan", "typ": "paverkan-intresse", "rubrik": "Hur når vi intressenterna?",
+     "instruktion": "Flytta lapparna från intressentkartan hit. Diskutera placeringen – det är samtalet som är poängen.",
+     "tid_min": 20},
+    {"id": "kundresa", "typ": "kundresa", "rubrik": "Sökandens resa i dag",
+     "instruktion": "Fyll i en rad i taget. Utgå från vad ni vet från ärenden och synpunkter – markera antaganden med ?.",
+     "tid_min": 30,
+     "faser": ["Upptäcker behovet", "Söker information", "Ansöker", "Väntar på beslut", "Använder tillståndet"]},
+    {"id": "prickrostning", "typ": "prickrostning", "rubrik": "Vilka förbättringar ska vi pröva först?",
+     "tid_min": 10, "prickar": 3, "max_per_alternativ": 1, "blanda": true, "fro": 7,
+     "alternativ": ["Ansök med e-legitimation", "Ladda upp läkarintyg digitalt", "Se var ärendet befinner sig",
+                    "Påminnelse innan tillståndet går ut", "Ansök via ombud", "Lättläst information",
+                    "Boka tid för personlig hjälp", "Information på fler språk", "Kortare handläggningstid"]}
+  ],
+  "facilitator": {
+    "agenda": [{"tid": "09.00", "block": "Välkommen och syfte"},
+               {"tid": "09.15", "block": "Intressentkarta", "metod": "enskilt, par, alla"},
+               {"tid": "09.35", "block": "Påverkan och intresse"},
+               {"tid": "10.00", "block": "Paus"},
+               {"tid": "10.15", "block": "Sökandens resa"},
+               {"tid": "10.50", "block": "Prickröstning och samtal"},
+               {"tid": "11.15", "block": "Nästa steg"}],
+    "ovningar": [
+      {"material": "intressenter", "syfte": "Se alla som berörs innan vi börjar designa.", "tid_min": 15,
+       "steg": ["Skriv enskilt i fem minuter – en intressent per lapp.", "Jämför i par och placera lapparna på kartan.",
+                "Gå igenom kartan tillsammans: vem saknas?"]},
+      {"material": "kundresa", "syfte": "Förstå var det skaver för den som söker i dag.", "tid_min": 30,
+       "steg": ["Fyll i raden Gör för varje fas.", "Rita känslokurvan tillsammans.",
+                "Ringa in de tre största smärtpunkterna."]},
+      {"material": "prickrostning", "syfte": "Se vad gruppen lutar åt – underlag för samtal, inte beslut.", "tid_min": 10,
+       "steg": ["Läs alla alternativ högt.", "Alla placerar sina prickar samtidigt.", "Samtala om de tre översta."]}
+    ],
+    "nasta_steg": ["Sammanställ arbetsbladen i en tabell (ansvar: projektledaren)",
+                   "Bjud in två grupper som saknades till nästa träff", "Pröva de tre översta förbättringarna som skisser"]
+  }
+}
