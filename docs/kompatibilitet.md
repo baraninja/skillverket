@@ -1,4 +1,4 @@
-<!-- Genererad av `python -m tooling.aiv build`. Redigera inte för hand. -->
+<!-- Genererad av `python -m tooling.skillverket build`. Redigera inte för hand. -->
 
 # Kompatibilitetsmatris
 
@@ -10,17 +10,6 @@ Status per skill och plattform. Definitioner: `paketerad` = exportpaketet följe
 | `ai-agentutvardering` | paketerad | paketerad | paketerad | paketerad |
 | `ai-anvandningsfall` | paketerad | paketerad | paketerad | paketerad |
 | `ai-riskbedomning` | paketerad | paketerad | paketerad | paketerad |
-| `aiv-license-reviewer` | paketerad | paketerad | paketerad | paketerad |
-| `aiv-marketplace-publisher` | paketerad | paketerad | paketerad | paketerad |
-| `aiv-method-reviewer` | paketerad | paketerad | paketerad | paketerad |
-| `aiv-platform-exporter` | paketerad | paketerad | paketerad | paketerad |
-| `aiv-public-sector-adapter` | paketerad | paketerad | paketerad | paketerad |
-| `aiv-security-reviewer` | paketerad | paketerad | paketerad | paketerad |
-| `aiv-skill-creator` | paketerad | paketerad | paketerad | paketerad |
-| `aiv-skill-evaluator` | paketerad | paketerad | paketerad | paketerad |
-| `aiv-skill-importer` | paketerad | paketerad | paketerad | paketerad |
-| `aiv-source-maintainer` | paketerad | paketerad | paketerad | paketerad |
-| `aiv-upstream-scout` | paketerad | paketerad | paketerad | paketerad |
 | `aldreomsorgsanalys` | paketerad | paketerad | paketerad | paketerad |
 | `arbetsmiljoanalys` | paketerad | paketerad | paketerad | paketerad |
 | `automatiseringsanalys` | paketerad | paketerad | paketerad | paketerad |
@@ -91,6 +80,17 @@ Status per skill och plattform. Definitioner: `paketerad` = exportpaketet följe
 | `rotorsaksanalys` | paketerad | paketerad | paketerad | paketerad |
 | `scenarioanalys` | paketerad | paketerad | paketerad | paketerad |
 | `sjukfranvaroanalys` | paketerad | paketerad | paketerad | paketerad |
+| `skillverket-license-reviewer` | paketerad | paketerad | paketerad | paketerad |
+| `skillverket-marketplace-publisher` | paketerad | paketerad | paketerad | paketerad |
+| `skillverket-method-reviewer` | paketerad | paketerad | paketerad | paketerad |
+| `skillverket-platform-exporter` | paketerad | paketerad | paketerad | paketerad |
+| `skillverket-public-sector-adapter` | paketerad | paketerad | paketerad | paketerad |
+| `skillverket-security-reviewer` | paketerad | paketerad | paketerad | paketerad |
+| `skillverket-skill-creator` | paketerad | paketerad | paketerad | paketerad |
+| `skillverket-skill-evaluator` | paketerad | paketerad | paketerad | paketerad |
+| `skillverket-skill-importer` | paketerad | paketerad | paketerad | paketerad |
+| `skillverket-source-maintainer` | paketerad | paketerad | paketerad | paketerad |
+| `skillverket-upstream-scout` | paketerad | paketerad | paketerad | paketerad |
 | `skolresultatanalys` | paketerad | paketerad | paketerad | paketerad |
 | `statistikvisualisering` | paketerad | paketerad | paketerad | paketerad |
 | `statistisk-analys` | paketerad | paketerad | paketerad | paketerad |

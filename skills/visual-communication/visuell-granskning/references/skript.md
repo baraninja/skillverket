@@ -1,6 +1,6 @@
 # Skripten i visuell-granskning
 
-Alla skript har `--help`, skriver svenska meddelanden, gör inga nätverksanrop och skriver bara till filer som anges. De använder Pythons standardbibliotek, python-pptx (pptx) och python-docx (docx). `aiv_design.py` och `pptx_forhandsvisning.py` är delade filer från Skillverket.
+Alla skript har `--help`, skriver svenska meddelanden, gör inga nätverksanrop och skriver bara till filer som anges. De använder Pythons standardbibliotek, python-pptx (pptx) och python-docx (docx). `skillverket_design.py` och `pptx_forhandsvisning.py` är delade filer från Skillverket.
 
 ## Innehåll
 1. granska_pptx.py
@@ -64,13 +64,13 @@ Alla skript har `--help`, skriver svenska meddelanden, gör inga nätverksanrop 
 `python scripts/kontrast.py "#fg:#bg" … [--palett "#a,#b"] [--bakgrund "#FFFFFF"] [--profil P.json | --uttryck institutionell] [--min-de 12] [--json R.json]`
 
 - WCAG 2.2: text 4,5:1 (stor text 3:1), AAA 7:1 (4,5:1), grafiska objekt 3:1 (1.4.11).
-- Palett: kontrast mot bakgrund, förväxlingsrisk vid protanopi, deuteranopi och tritanopi (simulering enligt Machado m.fl. 2009 i linjärt RGB, färgskillnad ΔE i Lab via `aiv_design.confusable_pairs`), färger som är svåra att skilja även vid normalt färgseende och par med nästan samma ljushet (problem i gråskala/utskrift).
+- Palett: kontrast mot bakgrund, förväxlingsrisk vid protanopi, deuteranopi och tritanopi (simulering enligt Machado m.fl. 2009 i linjärt RGB, färgskillnad ΔE i Lab via `skillverket_design.confusable_pairs`), färger som är svåra att skilja även vid normalt färgseende och par med nästan samma ljushet (problem i gråskala/utskrift).
 
 ## 5. pptx_forhandsvisning.py
 
 `python scripts/pptx_forhandsvisning.py deck.pptx --out MAPP [--png] [--skala 2] [--bilder 1,3-5] [--utan-markering]`
 
-Ritar en SVG per bild (slide-01.svg …), ett kontaktark (index.html) med anteckningar och en sammanfattning (forhandsvisning.json med varningar per bild). `--png` använder lokal headless Chrome (miljövariabeln AIV_CHROME eller standardsökvägen). Återger bakgrund, temafärger, former (även grupper, rotation och spegling), linjer med pilar, text med arv från layout och mall, punktlistor, bilder (med beskärning), tabeller och diagram (stapel, linje, yta, cirkel, ring, punkt) ur diagrammets cachade värden. SmartArt, OLE, effekter och animationer återges inte och räknas som varningar. Märkt "Förhandsvisning (approximativ) – inte PowerPoints egen rendering".
+Ritar en SVG per bild (slide-01.svg …), ett kontaktark (index.html) med anteckningar och en sammanfattning (forhandsvisning.json med varningar per bild). `--png` använder lokal headless Chrome (miljövariabeln SKILLVERKET_CHROME eller standardsökvägen). Återger bakgrund, temafärger, former (även grupper, rotation och spegling), linjer med pilar, text med arv från layout och mall, punktlistor, bilder (med beskärning), tabeller och diagram (stapel, linje, yta, cirkel, ring, punkt) ur diagrammets cachade värden. SmartArt, OLE, effekter och animationer återges inte och räknas som varningar. Märkt "Förhandsvisning (approximativ) – inte PowerPoints egen rendering".
 
 ## 6. JSON-format för fynd
 

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Demonstration: bygger en dålig "innan"-presentation (fiktiv), analyserar den, gör säkra automatiska
 rättningar och skriver ett specifikationsutkast för omarbetning med presentationsdesign.
 

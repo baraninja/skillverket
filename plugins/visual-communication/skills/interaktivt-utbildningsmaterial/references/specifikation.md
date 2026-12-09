@@ -15,7 +15,7 @@ Läs när du skriver JSON-specifikationen (steg 4). `python scripts/utbildningsm
 |---|---|---|
 | `titel` | krav | Modulens namn |
 | `undertitel`, `malgrupp`, `tid_min`, `version`, `utgivare` | valfria | Visas i sidhuvudet |
-| `uttryck` | valfritt | Designuttryck ur `aiv_design` (standard `pedagogisk`) |
+| `uttryck` | valfritt | Designuttryck ur `skillverket_design` (standard `pedagogisk`) |
 | `sprak` | valfritt | Språkkod för `lang` (standard `sv`) |
 | `larandemal` | rekommenderat | Lista; visas i första avsnittet |
 | `avsnitt` | krav | Lista med `{id, rubrik, innehall: [block]}` |

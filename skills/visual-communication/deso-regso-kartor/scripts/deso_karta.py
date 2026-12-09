@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Kartor på DeSO- och RegSO-nivå för en kommun (eller ett län) från ett områdesextrakt och en JSON-specifikation.
 
 Kartyper (fältet "typ"):
@@ -33,16 +34,16 @@ sys.path.insert(0, str(HERE))
 
 def _shared_path():
     for p in [HERE, *HERE.parents]:
-        if (p / "aiv_lokalkarta.py").exists():
+        if (p / "skillverket_lokalkarta.py").exists():
             return p
-        if (p / "shared" / "scripts" / "aiv_lokalkarta.py").exists():
+        if (p / "shared" / "scripts" / "skillverket_lokalkarta.py").exists():
             return p / "shared" / "scripts"
     return HERE
 
 
 sys.path.insert(0, str(_shared_path()))
-import aiv_design as ad  # noqa: E402
-import aiv_lokalkarta as L  # noqa: E402
+import skillverket_design as ad  # noqa: E402
+import skillverket_lokalkarta as L  # noqa: E402
 import deso_koder  # noqa: E402
 import klassindelning as ki  # noqa: E402
 

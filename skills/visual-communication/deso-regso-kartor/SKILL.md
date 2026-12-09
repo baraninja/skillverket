@@ -115,6 +115,6 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: alla områden i extraktet 
 ::: plattform m365
 - `references/office-deso.md` – kartan i Excel, PowerPoint och Word med Copilot. Läs när användaren arbetar i en Office-app.
 :::
-- `scripts/deso_extrakt.py`, `scripts/deso_koder.py`, `scripts/deso_karta.py` – skillens skript; `scripts/aiv_lokalkarta.py`, `scripts/klassindelning.py`, `scripts/aiv_design.py` – delade moduler (kartmotor, klassindelning, design).
+- `scripts/deso_extrakt.py`, `scripts/deso_koder.py`, `scripts/deso_karta.py` – skillens skript; `scripts/skillverket_lokalkarta.py`, `scripts/klassindelning.py`, `scripts/skillverket_design.py` – delade moduler (kartmotor, klassindelning, design).
 - `assets/geodata/kommuner.json`, `assets/geodata/omradeskoder.csv` – omgivande kommuner och kommunnamn (SCB, CC0).
 - `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

@@ -19,7 +19,7 @@ Den här guiden kompletterar `docs/skillstandard.md` med en praktisk arbetsgång
 5. **Mallar och exempel.** Minst ett realistiskt svenskt exempel med syntetiska uppgifter (fiktiva kommuner som "Norrby kommun", inga verkliga personer).
 6. **Testfall.** `tests/cases.yaml`, minst 10 (12 för högriskskills), med varierade typer. Lägg syntetiska underlag i `tests/fixtures/`. Ta med minst ett promptinjektionsfall och ett fall utanför syftet.
 7. **metadata.yaml.** Status `strukturellt-verifierad` om valideringen passerar, annars `under-utveckling`. Plattformsstatus `paketerad`. Ange aldrig mänsklig granskning eller högre status.
-8. **Validera:** `.venv/bin/python -m tooling.aiv validate`. Åtgärda alla FEL för din skill. Varningar om planerade relaterade skills är okej.
+8. **Validera:** `.venv/bin/python -m tooling.skillverket validate`. Åtgärda alla FEL för din skill. Varningar om planerade relaterade skills är okej.
 
 ## Kvalitetsribba
 

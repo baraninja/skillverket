@@ -65,9 +65,9 @@ environments:
     produces: [text, md]
     fallback: Rubrik, instruktion, fält och tid per blad, facilitatorsbilder som text och färdig JSON-specifikation – inga filer skapas.
 shared_files:
-  - scripts/aiv_design.py
-  - scripts/aiv_ritning.py
-  - scripts/aiv_tryck.py
+  - scripts/skillverket_design.py
+  - scripts/skillverket_ritning.py
+  - scripts/skillverket_tryck.py
 capability:
   base: 2
   enhanced: 3
@@ -90,4 +90,4 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
-  - {version: 0.1.0, date: 2026-12-08, change: Första version med skript för åtta materialtyper och facilitatorsbilder, utskrifts-PDF via den nya delade modulen aiv_tryck, PPTX, SVG, PNG och draw.io samt två fiktiva demos.}
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med skript för åtta materialtyper och facilitatorsbilder, utskrifts-PDF via den nya delade modulen skillverket_tryck, PPTX, SVG, PNG och draw.io samt två fiktiva demos.}

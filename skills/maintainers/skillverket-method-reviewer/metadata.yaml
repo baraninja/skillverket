@@ -1,0 +1,47 @@
+id: skillverket-method-reviewer
+version: 0.1.1
+name:
+  sv: AI-metodgranskning (förvaltning)
+  en: Method reviewer (maintainers)
+summary:
+  sv: Granskar metodkvalitet och källgrundning i en skill enligt projektets granskningsmall och skriver ett AI-granskningsprotokoll – sätter aldrig mänsklig granskning.
+  en: Reviews method quality and source grounding of a skill using the project's review template and writes an AI review record – never sets human review.
+category: maintainers
+tags: [metodgranskning, källgrundning, kvalitetssäkring, reviews, granskningsprotokoll]
+audiences: [ai-utvecklare, verksamhetsutvecklare, utredare, kvalitetsutvecklare]
+example_prompts:
+  - Metodgranska skillen konsekvensanalys.
+  - Håller källgrundningen i riskanalys?
+  - Gör en AI-granskning av tematisk-analys inför ai-metodgranskad.
+inputs:
+  - Skill-id eller skillens filer
+  - Eventuella tidigare protokoll
+outputs:
+  - Protokoll reviews/ai-<datum>.md
+  - Fyndlista med allvarlighet och förslag
+  - Förslag till review.ai_method_review
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [shell, web_search, web_fetch]
+risk:
+  class: medel
+  notes: AI-granskning kan ge falsk trygghet. Hanteras genom förbud mot att sätta mänsklig granskning, krav på belägg för status, öppen redovisning av vad som inte verifierats och jävsdeklaration.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [zheng-2023-llm-as-judge, nist-ai-rmf-1-0, regeringsformen-1974-152, spraklagen-2009-600, upphovsrattslagen-1960-729]
+upstream: []
+related: [skillverket-skill-creator, skillverket-skill-evaluator, skillverket-public-sector-adapter, skillverket-source-maintainer, skillverket-license-reviewer, skillverket-security-reviewer]
+license: CC-BY-4.0
+languages: [sv]
+internal: true
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.1, date: 2026-12-09, change: "Bytt id från aiv-* till skillverket-* och verktyget till tooling.skillverket."}
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

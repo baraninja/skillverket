@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 """Gemensam kärna för demografisk-analys: inläsning, skattning, kohortkomponentmodell, utdata och diagram.
 
 Modulen används av komponenter.py, struktur.py, framskrivning.py och behov.py. Den använder bara
@@ -35,13 +36,13 @@ def _find_shared(rel: str) -> Path | None:
 
 
 try:
-    import aiv_design as ad  # noqa: E402
+    import skillverket_design as ad  # noqa: E402
 except ImportError:  # källträdet: shared/scripts
-    _p = _find_shared("scripts/aiv_design.py")
+    _p = _find_shared("scripts/skillverket_design.py")
     if _p is None:
         raise
     sys.path.insert(0, str(_p.parent))
-    import aiv_design as ad  # noqa: E402
+    import skillverket_design as ad  # noqa: E402
 
 KON = ("man", "kvinnor")
 KON_NAMN = {"man": "Män", "kvinnor": "Kvinnor"}

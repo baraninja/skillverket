@@ -1,0 +1,47 @@
+id: skillverket-skill-importer
+version: 0.1.1
+name:
+  sv: Importera extern skill (förvaltning)
+  en: Skill importer (maintainers)
+summary:
+  sv: Inventerar, licens- och säkerhetsgranskar och anpassar externa skills med spårbar upstream-metadata och attribution.
+  en: Inventories, licence- and security-reviews and adapts external skills with traceable upstream metadata and attribution.
+category: maintainers
+tags: [import, upstream, licens, attribution, NOTICE, säkerhetsgranskning, anpassning]
+audiences: [ai-utvecklare, verksamhetsutvecklare, jurister]
+example_prompts:
+  - Importera validate-data från anthropics/knowledge-work-plugins till datakvalitetsgranskning.
+  - Kan vi återanvända den här skillen från GitHub?
+  - Anpassa upstream-skillen localize-skill till Skillverket.
+inputs:
+  - Repo och sökväg till den externa skillen
+  - Målskill (ny eller befintlig)
+outputs:
+  - Importrapport med licens-, säkerhets- och metodbeslut
+  - Anpassad skill med upstream-post och märkta filer
+  - Granskningsprotokoll i reviews/
+capability:
+  base: 2
+  enhanced: 4
+  optional_tools: [gh, shell]
+risk:
+  class: medel
+  notes: Felaktig licenshantering kan göra distributionen olaglig, och externt innehåll kan bära injektion eller skadliga scripts. Hanteras med licens- och säkerhetsgrindar som kan stoppa importen, ingen körning av extern kod och mänskligt godkännande.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [spdx-license-list, cc-by-4-0-legal-code, apache-license-2-0, choosealicense-no-permission, upphovsrattslagen-1960-729, owasp-llm-top10-2025, owasp-agentic-threats-mitigations]
+upstream: []
+related: [skillverket-upstream-scout, skillverket-license-reviewer, skillverket-security-reviewer, skillverket-public-sector-adapter, skillverket-skill-creator, skillverket-method-reviewer]
+license: CC-BY-4.0
+languages: [sv]
+internal: true
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.1, date: 2026-12-09, change: "Bytt id från aiv-* till skillverket-* och verktyget till tooling.skillverket."}
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

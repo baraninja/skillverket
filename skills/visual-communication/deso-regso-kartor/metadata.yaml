@@ -68,8 +68,8 @@ environments:
     produces: [text, md]
     fallback: Tabell- och kodval, kodkontroll, beräkning, klassgränser, röjandeprövning och färdig specifikation – ingen karta ritas.
 shared_files:
-  - scripts/aiv_design.py
-  - scripts/aiv_lokalkarta.py
+  - scripts/skillverket_design.py
+  - scripts/skillverket_lokalkarta.py
   - scripts/klassindelning.py
   - assets/geodata/kommuner.json
   - assets/geodata/omradeskoder.csv

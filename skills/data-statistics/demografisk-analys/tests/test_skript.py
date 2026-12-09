@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 """Enhetstester för demografisk-analys. Kör: python -m pytest skills/data-statistics/demografisk-analys/tests
 
 Modellen valideras mot kända fall: ren åldring, stationär befolkning, exakt återskapande av ett år,

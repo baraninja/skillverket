@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Tillgänglighetskarta: avstånd eller restid till närmaste servicepunkt med befolkningsviktad täckning.
 
 Läser en JSON-specifikation (områdesextrakt för kommunen, servicepunkter, befolkning, metod och
@@ -26,8 +27,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import avstand as av  # noqa: E402  (lägger till shared/scripts i sökvägen)
-import aiv_design as ad  # noqa: E402
-import aiv_lokalkarta as L  # noqa: E402
+import skillverket_design as ad  # noqa: E402
+import skillverket_lokalkarta as L  # noqa: E402
 
 
 def find_resource(rel: str) -> Path | None:

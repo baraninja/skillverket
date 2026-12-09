@@ -9,7 +9,7 @@ En JSON-fil med inställningar, nyckeltal och data. Data kan ligga i specifikati
 | `titel` | ja | Dashboardens rubrik |
 | `underrubrik` | rekommenderas | Vad, vilka enheter och vilken period |
 | `organisation` | nej | Visas ovanför rubriken. Fiktiva exempel märks "(fiktiv)" |
-| `designuttryck` | nej | `institutionell`, `datadriven` (standard), `pedagogisk`, `minimalistisk`, `redaktionell` med flera (aiv_design) |
+| `designuttryck` | nej | `institutionell`, `datadriven` (standard), `pedagogisk`, `minimalistisk`, `redaktionell` med flera (skillverket_design) |
 | `profil` | nej | Organisationens egen grafiska profil från `grafisk-profil` |
 | `kalla` | ja | Källrad, t.ex. "Källa: Kolada (RKA)." |
 | `uppdatering` | ja | Uppdateringsrytm, t.ex. "Månadsvis, den 10:e arbetsdagen" |

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Bygger visuellt workshopmaterial från en JSON-specifikation.
 
 Materialtyper (fältet "typ" i varje post under "material"):
@@ -24,7 +25,7 @@ Exempel:
   python workshopmaterial.py spec.json --pdf blad.pdf --pptx blad.pptx --facilitator facilitator.pptx
   python workshopmaterial.py spec.json --svg-mapp ut/ --drawio blad.drawio --png-mapp ut/
 
-Kräver aiv_design.py, aiv_ritning.py och aiv_tryck.py (samma mapp), matplotlib för PDF/PNG och
+Kräver skillverket_design.py, skillverket_ritning.py och skillverket_tryck.py (samma mapp), matplotlib för PDF/PNG och
 python-pptx för PPTX. Gör inga nätverksanrop och raderar inga filer. Licens CC BY 4.0 (Skillverket).
 """
 from __future__ import annotations
@@ -38,9 +39,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from aiv_design import check_theme, contrast_ratio, load_profile, mix, readable_text, theme  # noqa: E402
-from aiv_ritning import Scene  # noqa: E402
-import aiv_tryck as tr  # noqa: E402
+from skillverket_design import check_theme, contrast_ratio, load_profile, mix, readable_text, theme  # noqa: E402
+from skillverket_ritning import Scene  # noqa: E402
+import skillverket_tryck as tr  # noqa: E402
 
 TYPER = ["intressentkarta", "paverkan-intresse", "prioriteringsmatris", "swot", "fyrfalt", "kundresa", "retro",
          "prickrostning"]

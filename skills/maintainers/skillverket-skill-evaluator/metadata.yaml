@@ -1,0 +1,48 @@
+id: skillverket-skill-evaluator
+version: 0.2.1
+name:
+  sv: Utvärdera skill (förvaltning)
+  en: Skill evaluator (maintainers)
+summary:
+  sv: Designar testfall, gör budgeterade funktionella och jämförande körningar med blindad AI-bedömare och analyserar resultaten med redovisad osäkerhet.
+  en: Designs test cases, runs budgeted functional and comparative evaluations with a blinded AI judge and analyses results with stated uncertainty.
+category: maintainers
+tags: [utvärdering, evals, testfall, jämförande test, AI-bedömare, budget, testresultat]
+audiences: [ai-utvecklare, analytiker, verksamhetsutvecklare]
+example_prompts:
+  - Kör en jämförande testkörning för remissvar med och utan skill.
+  - Skriv fem nya testfall för kallkritik som skiljer skillen från baslinjen.
+  - Analysera senaste körningen för kommunanalys.
+inputs:
+  - Skill-id och syfte med testet
+  - Budgetram och tillgängliga leverantörer
+outputs:
+  - Nya eller förbättrade testfall
+  - Budgetunderlag (torrkörning)
+  - Resultatfiler (genererade) och rapport i docs/testresultat/
+capability:
+  base: 2
+  enhanced: 4
+  optional_tools: [shell, claude-cli, anthropic_api, openai_api]
+risk:
+  class: medel
+  notes: Körningar kostar pengar och resultat kan användas som belägg för status. Hanteras med obligatorisk torrkörning, budgetgodkännande, förbud mot handredigerade resultat, separat bedömarmodell, endast syntetiska data och redovisad osäkerhet.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [zheng-2023-llm-as-judge, miller-2024-error-bars-evals, inspect-ai, promptfoo, nist-ai-rmf-1-0]
+upstream: []
+related: [skillverket-skill-creator, skillverket-method-reviewer, skillverket-platform-exporter, skillverket-security-reviewer, ai-agentutvardering]
+license: CC-BY-4.0
+languages: [sv]
+internal: true
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.2.1, date: 2026-12-09, change: "Bytt id från aiv-* till skillverket-* och verktyget till tooling.skillverket."}
+  - {version: 0.2.0, date: 2026-12-08, change: "Visuell utvärdering: demos, strukturkontroller, rendering och jämförelse per plattformsutgåva."}
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

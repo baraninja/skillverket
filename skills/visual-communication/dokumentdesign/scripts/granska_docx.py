@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Granska struktur, tillgänglighet och läsbarhet i ett Word-dokument (.docx).
 
 Del av Skillverkets skill dokumentdesign. Licens CC BY 4.0.
@@ -31,7 +32,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 try:
-    from aiv_design import contrast_ratio
+    from skillverket_design import contrast_ratio
 except ImportError:  # fristående användning
     def contrast_ratio(a, b):
         def lum(h):

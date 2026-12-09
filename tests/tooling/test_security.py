@@ -1,4 +1,5 @@
-from tooling.aiv.security import scan_skill, scan_text
+# SPDX-License-Identifier: Apache-2.0
+from tooling.skillverket.security import scan_skill, scan_text
 
 
 def test_detects_injection_in_skill_text():

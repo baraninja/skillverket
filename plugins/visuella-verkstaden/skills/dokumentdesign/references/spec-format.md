@@ -110,7 +110,7 @@ Källa: Kolada (RKA), N21006.
 
 ## Organisationens mall
 
-Med `--mall` (eller `design.template`) öppnas mallen som grund. Mallens innehåll tas bort, men formatmallar, tema, marginaler, sidhuvud och sidfot behålls. Saknade formatmallar som skillen behöver läggs till: Faktaruta, Beslutsruta, Källa, Nyckeltal, tabellformatmallen "AIV Tabell" med flera. Om mallens sidhuvud eller sidfot har text lämnas de orörda.
+Med `--mall` (eller `design.template`) öppnas mallen som grund. Mallens innehåll tas bort, men formatmallar, tema, marginaler, sidhuvud och sidfot behålls. Saknade formatmallar som skillen behöver läggs till: Faktaruta, Beslutsruta, Källa, Nyckeltal, tabellformatmallen "Skillverket Tabell" med flera. Om mallens sidhuvud eller sidfot har text lämnas de orörda.
 
 ## Exempel
 

@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 380" width="1100" height="380" role="img" aria-labelledby="aiv-t aiv-d" font-family="Verdana, &#x27;Segoe UI&#x27;, sans-serif" style="--aiv-heading:Verdana, &#x27;Segoe UI&#x27;, sans-serif">
-<title id="aiv-t">Exempelkommun: flest samtal till kontaktcenter på måndagar</title>
-<desc id="aiv-d">Kalenderheatmap för 2025: Exempelkommun: flest samtal till kontaktcenter på måndagar. Högst värde 144 den 2025-01-20. Högst genomsnitt på måndagar, lägst på söndagar. Källa: Fiktiva siffror för Exempelkommun (demonstration).</desc>
-<defs><pattern id="aiv-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#DBDDDF"/><line x1="0" y1="0" x2="0" y2="6" stroke="#B7BBBF" stroke-width="1.6"/></pattern></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 380" width="1100" height="380" role="img" aria-labelledby="skillverket-t skillverket-d" font-family="Verdana, &#x27;Segoe UI&#x27;, sans-serif" style="--skillverket-heading:Verdana, &#x27;Segoe UI&#x27;, sans-serif">
+<title id="skillverket-t">Exempelkommun: flest samtal till kontaktcenter på måndagar</title>
+<desc id="skillverket-d">Kalenderheatmap för 2025: Exempelkommun: flest samtal till kontaktcenter på måndagar. Högst värde 144 den 2025-01-20. Högst genomsnitt på måndagar, lägst på söndagar. Källa: Fiktiva siffror för Exempelkommun (demonstration).</desc>
+<defs><pattern id="skillverket-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#DBDDDF"/><line x1="0" y1="0" x2="0" y2="6" stroke="#B7BBBF" stroke-width="1.6"/></pattern></defs>
 <style>text { font-variant-numeric: tabular-nums; } .halo, text.mark { paint-order: stroke; stroke: #FFFFFF; stroke-width: 3px; stroke-linejoin: round; } </style>
 <rect width="100%" height="100%" fill="#FFFFFF"/>
-<text x="32" y="61" font-size="23" fill="#1E2A38" text-anchor="start" font-weight="700" font-family="var(--aiv-heading, inherit)">Exempelkommun: flest samtal till kontaktcenter på måndagar</text>
+<text x="32" y="61" font-size="23" fill="#1E2A38" text-anchor="start" font-weight="700" font-family="var(--skillverket-heading, inherit)">Exempelkommun: flest samtal till kontaktcenter på måndagar</text>
 <text x="32" y="88.58" font-size="14.5" fill="#51606F" text-anchor="start">FIKTIVT EXEMPEL. Antal inkommande ärenden per dag 2025.</text>
 <text x="32" y="356" font-size="11.5" fill="#51606F" text-anchor="start" font-weight="700">Källa: Fiktiva siffror för Exempelkommun (demonstration).</text>
 <text x="32" y="339.9" font-size="11.5" fill="#51606F" text-anchor="start">12 mars saknas på grund av ett systemfel (fiktivt exempel på saknat värde).</text>
@@ -87,7 +87,7 @@
 <rect x="220.29" y="239.77" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-03-09" data-tip="sön 9 mar: 15" class="mark"><title>sön 9 mar: 15</title></rect>
 <rect x="237.32" y="137.57" width="15.03" height="15.03" fill="#004F46" rx="1.5" data-key="2025-03-10" data-tip="mån 10 mar: 134" class="mark"><title>mån 10 mar: 134</title></rect>
 <rect x="237.32" y="154.61" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-03-11" data-tip="tis 11 mar: 111" class="mark"><title>tis 11 mar: 111</title></rect>
-<rect x="237.32" y="171.64" width="15.03" height="15.03" fill="url(#aiv-hatch)" rx="1.5" data-tip="2025-03-12: uppgift saknas" class="mark"><title>2025-03-12: uppgift saknas</title></rect>
+<rect x="237.32" y="171.64" width="15.03" height="15.03" fill="url(#skillverket-hatch)" rx="1.5" data-tip="2025-03-12: uppgift saknas" class="mark"><title>2025-03-12: uppgift saknas</title></rect>
 <rect x="237.32" y="188.67" width="15.03" height="15.03" fill="#006D60" rx="1.5" data-key="2025-03-13" data-tip="tor 13 mar: 105" class="mark"><title>tor 13 mar: 105</title></rect>
 <rect x="237.32" y="205.7" width="15.03" height="15.03" fill="#268D81" rx="1.5" data-key="2025-03-14" data-tip="fre 14 mar: 86" class="mark"><title>fre 14 mar: 86</title></rect>
 <rect x="237.32" y="222.74" width="15.03" height="15.03" fill="#E6F2F0" rx="1.5" data-key="2025-03-15" data-tip="lör 15 mar: 25" class="mark"><title>lör 15 mar: 25</title></rect>
@@ -414,6 +414,6 @@
 <text x="249" y="314.8" font-size="11" fill="#51606F" text-anchor="middle">100</text>
 <text x="295" y="314.8" font-size="11" fill="#51606F" text-anchor="middle">125</text>
 <text x="341" y="314.8" font-size="11" fill="#51606F" text-anchor="middle">150</text>
-<rect x="360" y="289.8" width="16" height="11" fill="url(#aiv-hatch)"/>
+<rect x="360" y="289.8" width="16" height="11" fill="url(#skillverket-hatch)"/>
 <text x="382" y="299.8" font-size="11.5" fill="#51606F" text-anchor="start">Uppgift saknas</text>
 </svg>

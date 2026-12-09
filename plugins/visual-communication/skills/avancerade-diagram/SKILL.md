@@ -127,5 +127,5 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: rubriken stöds av data, k
 - `references/specifikation.md` – alla fält i specifikationen per diagramtyp med exempel. Läs vid steg 4.
 - `references/interaktivitet-och-tillganglighet.md` – HTML-funktioner, tangentbord, animering, färger, alt-text och datatabell. Läs när diagrammet ska till webben.
 - `references/kvalitetskriterier.md` – checklista för integritet, design och tillgänglighet. Läs vid steg 6.
-- `scripts/diagram.py` – kommandoradsverktyget; `scripts/dv_core.py`, `scripts/dv_render.py`, `scripts/dv_backends.py` – layout, diagramtyper och utdata; `scripts/aiv_design.py` – gemensamma designuttryck, färger och kontrast.
+- `scripts/diagram.py` – kommandoradsverktyget; `scripts/dv_core.py`, `scripts/dv_render.py`, `scripts/dv_backends.py` – layout, diagramtyper och utdata; `scripts/skillverket_design.py` – gemensamma designuttryck, färger och kontrast.
 - `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

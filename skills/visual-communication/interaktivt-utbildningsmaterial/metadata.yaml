@@ -64,7 +64,7 @@ environments:
     produces: [text, md]
     fallback: Lärandemål, avsnittstexter, frågor med återkoppling, scenario som numrerad text, ordlista, källor och JSON-specifikation – ingen fil skapas.
 shared_files:
-  - scripts/aiv_design.py
+  - scripts/skillverket_design.py
 capability:
   base: 2
   enhanced: 3

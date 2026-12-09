@@ -64,7 +64,7 @@ environments:
     produces: [text, md]
     fallback: Briefen som text, med färgpar som behöver kontrastkontroll listade.
 shared_files:
-  - scripts/aiv_design.py
+  - scripts/skillverket_design.py
 capability:
   base: 1
   enhanced: 2

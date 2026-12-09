@@ -60,8 +60,8 @@ environments:
     produces: [text, md, mermaid]
     fallback: Strukturtabell, Mermaid-text där typen har en motsvarighet och färdig JSON-specifikation – ingen bild ritas.
 shared_files:
-  - scripts/aiv_design.py
-  - scripts/aiv_ritning.py
+  - scripts/skillverket_design.py
+  - scripts/skillverket_ritning.py
 capability:
   base: 2
   enhanced: 3

@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" role="img" aria-labelledby="aiv-t aiv-d" font-family="system-ui, &#x27;Segoe UI&#x27;, Arial, sans-serif" style="--aiv-heading:system-ui, &#x27;Segoe UI&#x27;, Arial, sans-serif">
-<title id="aiv-t">Exempelkommun: från budgeterat resultat till prognos</title>
-<desc id="aiv-d">Vattenfallsdiagram: Exempelkommun: från budgeterat resultat till prognos. Från 42,0 mnkr till 3,0 mnkr; största posten är Vård och omsorg (−21,7 mnkr). Källa: Fiktiva siffror för Exempelkommun (demonstration, inga verkliga uppgifter).</desc>
-<defs><pattern id="aiv-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#DADADA"/><line x1="0" y1="0" x2="0" y2="6" stroke="#B6B6B6" stroke-width="1.6"/></pattern></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" role="img" aria-labelledby="skillverket-t skillverket-d" font-family="system-ui, &#x27;Segoe UI&#x27;, Arial, sans-serif" style="--skillverket-heading:system-ui, &#x27;Segoe UI&#x27;, Arial, sans-serif">
+<title id="skillverket-t">Exempelkommun: från budgeterat resultat till prognos</title>
+<desc id="skillverket-d">Vattenfallsdiagram: Exempelkommun: från budgeterat resultat till prognos. Från 42,0 mnkr till 3,0 mnkr; största posten är Vård och omsorg (−21,7 mnkr). Källa: Fiktiva siffror för Exempelkommun (demonstration, inga verkliga uppgifter).</desc>
+<defs><pattern id="skillverket-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#DADADA"/><line x1="0" y1="0" x2="0" y2="6" stroke="#B6B6B6" stroke-width="1.6"/></pattern></defs>
 <style>text { font-variant-numeric: tabular-nums; } .halo, text.mark { paint-order: stroke; stroke: #FFFFFF; stroke-width: 3px; stroke-linejoin: round; } </style>
 <rect width="100%" height="100%" fill="#FFFFFF"/>
-<text x="32" y="61" font-size="23" fill="#1A1A1A" text-anchor="start" font-weight="700" font-family="var(--aiv-heading, inherit)">Exempelkommun: från budgeterat resultat till prognos</text>
+<text x="32" y="61" font-size="23" fill="#1A1A1A" text-anchor="start" font-weight="700" font-family="var(--skillverket-heading, inherit)">Exempelkommun: från budgeterat resultat till prognos</text>
 <text x="32" y="88.58" font-size="14.5" fill="#555555" text-anchor="start">FIKTIVT EXEMPEL. Årets resultat 2026, budget och prognos efter oktober, miljoner kronor.</text>
 <rect x="32" y="104.58" width="12" height="12" fill="#0072B2" rx="2" data-series="Ökning"/>
 <text x="50" y="114.58" font-size="12.5" fill="#1A1A1A" text-anchor="start" data-series="Ökning" data-legend="1">Ökning</text>

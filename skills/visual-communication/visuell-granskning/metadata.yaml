@@ -31,7 +31,7 @@ environments:
   cli:
     mode: full
     produces: [md, html, svg, png, text]
-    requires: [Python 3.10+, python-pptx (pptx), python-docx (docx), headless Chrome för PNG (valfritt, AIV_CHROME)]
+    requires: [Python 3.10+, python-pptx (pptx), python-docx (docx), headless Chrome för PNG (valfritt, SKILLVERKET_CHROME)]
     fallback: Utan Chrome skrivs SVG-förhandsvisningar och HTML-rapport; utan python-pptx granskas SVG, HTML och text.
   m365-chat:
     mode: skript
@@ -60,7 +60,7 @@ environments:
     produces: [text, md]
     fallback: Granskning utifrån beskrivning eller inklistrad text med checklistorna; inga mätningar påstås vara gjorda.
 shared_files:
-  - scripts/aiv_design.py
+  - scripts/skillverket_design.py
   - scripts/pptx_forhandsvisning.py
 capability:
   base: 2

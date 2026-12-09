@@ -1,11 +1,12 @@
+# SPDX-License-Identifier: Apache-2.0
 """Tester för plattformsutgåvor (ADR-0008): plattformsblock, profilfiltrering, referenskontroll och M365-paket."""
 import json
 import struct
 import zipfile
 
 from conftest import load
-from tooling.aiv import build, core, platforms, profiles
-from tooling.aiv.validate import Report, validate_skill
+from tooling.skillverket import build, core, platforms, profiles
+from tooling.skillverket.validate import Report, validate_skill
 
 IDS = {s.id for s in core.discover_skills()}
 
@@ -65,9 +66,9 @@ def test_platform_dir_files_only_in_their_group(skill_copy):
 
 def test_shared_files_are_included_and_must_exist(skill_copy):
     meta = skill_copy / "metadata.yaml"
-    meta.write_text(meta.read_text(encoding="utf-8") + "shared_files: [scripts/aiv_design.py, scripts/finns-inte.py]\n", encoding="utf-8")
+    meta.write_text(meta.read_text(encoding="utf-8") + "shared_files: [scripts/skillverket_design.py, scripts/finns-inte.py]\n", encoding="utf-8")
     s = load(skill_copy)
-    assert "scripts/aiv_design.py" in profiles.package_files(s, "cli")[0]
+    assert "scripts/skillverket_design.py" in profiles.package_files(s, "cli")[0]
     assert any("shared/scripts/finns-inte.py" in e for e in errors_for(skill_copy))
 
 
@@ -96,7 +97,7 @@ def test_icons_have_required_sizes():
 
 def test_m365_org_packages(tmp_path):
     """Bygger organisationspaket för två skills och kontrollerar manifest, gränser och innehåll."""
-    from tooling.aiv import m365check
+    from tooling.skillverket import m365check
     skills = [s for s in core.discover_skills() if s.id in {"forskningsoversikt", "klarsprak"}]
     root = tmp_path / "m365"
     recs = {}

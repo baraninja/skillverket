@@ -117,5 +117,5 @@ Minst: rubrikkedjan berättar historien, varje siffra finns i underlaget och har
 ::: plattform m365
 - `references/copilot-powerpoint.md` – att styra Copilot i PowerPoint: mall och Brand Kit, promptmönster per bildtyp, diagram, SmartArt och vad användaren gör själv. Läs när användaren arbetar i PowerPoint-appen.
 :::
-- `scripts/bygg_presentation.py` och `scripts/disposition.py` – skripten (python-pptx och `scripts/aiv_design.py`).
+- `scripts/bygg_presentation.py` och `scripts/disposition.py` – skripten (python-pptx och `scripts/skillverket_design.py`).
 - `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

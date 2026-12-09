@@ -5,7 +5,7 @@ Codex läser Agent Skills och har plugin-marknadsplatser. Skillverket publicerar
 ## Installera en plugin
 
 ```bash
-codex plugin marketplace add baraninja/ai-verkstaden
+codex plugin marketplace add baraninja/skillverket
 codex plugin add analytikerns-verktygslada@skillverket
 ```
 
@@ -14,7 +14,7 @@ codex plugin add analytikerns-verktygslada@skillverket
 I en Codex-session:
 
 ```text
-$skill-installer install https://github.com/baraninja/ai-verkstaden/tree/main/plugins/data-statistics/skills/statistisk-analys
+$skill-installer install https://github.com/baraninja/skillverket/tree/main/plugins/data-statistics/skills/statistisk-analys
 ```
 
 Eller manuellt: kopiera skillmappen till `~/.agents/skills/<skill>/` (användarnivå) eller `.agents/skills/<skill>/` i ett repository. Starta sedan om Codex.

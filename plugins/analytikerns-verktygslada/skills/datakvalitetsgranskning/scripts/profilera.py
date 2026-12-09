@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Profilera en lokal CSV- eller Excelfil och skriv en datakvalitetsrapport i markdown.
 
 Del av Skillverkets skill `datakvalitetsgranskning`. Skriptet:

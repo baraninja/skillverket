@@ -110,5 +110,5 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: 0 fel i temakontrollen och
 - `references/specifikationer.md` – fälten i rapport- och måttspecifikationerna. Läs när du skriver en specifikation.
 - `references/kvalitetskriterier.md` – checklista före leverans. Läs i steg 7.
 - `templates/rapportspecifikation.json` och `templates/mattspecifikation.json` – mallar.
-- `scripts/pbi_tema.py`, `scripts/dax_bibliotek.py`, `scripts/rapportskiss.py`, `scripts/pbir_skelett.py` – skripten. `scripts/aiv_design.py` – gemensamma designuttryck, kontrast och färgseende.
+- `scripts/pbi_tema.py`, `scripts/dax_bibliotek.py`, `scripts/rapportskiss.py`, `scripts/pbir_skelett.py` – skripten. `scripts/skillverket_design.py` – gemensamma designuttryck, kontrast och färgseende.
 - `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

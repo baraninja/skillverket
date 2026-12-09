@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Bygg en Excel-rapport med dashboard (.xlsx) från en JSON-specifikation och en CSV-fil.
 
 Del av Skillverkets skill excel-rapport. Licens CC BY 4.0.
@@ -31,7 +32,7 @@ from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from aiv_design import mix, readable_text, sequential, theme  # noqa: E402
+from skillverket_design import mix, readable_text, sequential, theme  # noqa: E402
 
 try:
     from openpyxl import Workbook

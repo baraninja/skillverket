@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Extraherar och förenklar DeSO- eller RegSO-områden för en eller flera kommuner (eller ett län)
 ur SCB:s öppna GeoPackage till ett litet områdesextrakt (JSON i GeoJSON-struktur, SWEREF 99 TM).
 
@@ -147,7 +148,7 @@ def read_gpkg(path: Path, kommuner=None, lan=None):
 
 
 def read_geojson(path: Path, kommuner=None, lan=None):
-    from aiv_lokalkarta import wgs84_to_sweref  # noqa: PLC0415
+    from skillverket_lokalkarta import wgs84_to_sweref  # noqa: PLC0415
     gj = json.loads(path.read_text(encoding="utf-8"))
     rows = []
     for f in gj["features"]:
@@ -513,8 +514,8 @@ def main(argv=None):
         "type": "FeatureCollection",
         "name": f"{niva.upper()} – urval",
         "crs": {"type": "name", "properties": {"name": "urn:ogc:def:crs:EPSG::3006"}},
-        "aiv": {
-            "format": "aiv-omradesextrakt-1",
+        "skillverket": {
+            "format": "skillverket-omradesextrakt-1",
             "niva": niva,
             "indelning": {"deso": "DeSO", "regso": "RegSO"}.get(niva, niva) + " " + str(meta.get("version", "")).split("_")[0],
             "version": meta.get("version"),

@@ -105,5 +105,5 @@ Gå igenom `references/kvalitetskriterier.md`. Minst:
 - `references/spec-format.md` – alla fält i specifikationen med exempel. Läs vid steg 4.
 - `references/pivot-och-utsnitt.md` – steg för pivottabeller, utsnitt, tidslinjer och kartdiagram i Excel, och varför skriptet inte skapar dem. Läs vid steg 7.
 - `references/kvalitetskriterier.md` – checklista för data, formler, presentation och dokumentation. Läs vid steg 6.
-- `scripts/bygg_excel.py` och `scripts/granska_xlsx.py` – skripten (openpyxl). `scripts/aiv_design.py` – gemensamma designtokens och färger.
+- `scripts/bygg_excel.py` och `scripts/granska_xlsx.py` – skripten (openpyxl). `scripts/skillverket_design.py` – gemensamma designtokens och färger.
 - `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

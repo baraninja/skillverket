@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Gör säkra, automatiska förbättringar i en befintlig PowerPoint-presentation och sparar en NY fil.
 
 Rättningar (var och en kan stängas av):
@@ -28,15 +29,15 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 for _p in HERE.parents:
-    if (_p / "shared" / "scripts" / "aiv_design.py").exists():
+    if (_p / "shared" / "scripts" / "skillverket_design.py").exists():
         sys.path.append(str(_p / "shared" / "scripts"))
         break
 try:
-    from aiv_design import contrast_ratio, mix, readable_text
+    from skillverket_design import contrast_ratio, mix, readable_text
     from analysera_pptx import (FILENAME_ALT, FOOTER_NAMES, FOOTER_TYPES, TITLE_TYPES, Theme, color_of, inherited_size,
                                 iter_shapes, shape_fill, slide_bg)
 except ImportError as e:  # pragma: no cover
-    sys.exit(f"Fel: {e}. aiv_design.py och analysera_pptx.py ska ligga i samma mapp som skriptet.")
+    sys.exit(f"Fel: {e}. skillverket_design.py och analysera_pptx.py ska ligga i samma mapp som skriptet.")
 from pptx import Presentation
 from pptx.dml.color import RGBColor
 from pptx.enum.shapes import MSO_SHAPE_TYPE

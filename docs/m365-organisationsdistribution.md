@@ -51,9 +51,9 @@ Varje skill håller sig också inom de strängaste gränserna: högst 20 komplet
 ## Validera själv
 
 ```bash
-.venv/bin/python -m tooling.aiv build
+.venv/bin/python -m tooling.skillverket build
 # Hämta Microsofts scheman (teams-1.28.json och da-1.9.json) till en mapp och validera:
-AIV_MS_SCHEMAS=/sökväg/till/scheman .venv/bin/python -m tooling.aiv m365-check
+SKILLVERKET_MS_SCHEMAS=/sökväg/till/scheman .venv/bin/python -m tooling.skillverket m365-check
 ```
 
 Microsofts verktyg `wiqd plugin validate` beskrivs som offline-kapabelt och kan användas som komplement. Det är inte provat av projektet.

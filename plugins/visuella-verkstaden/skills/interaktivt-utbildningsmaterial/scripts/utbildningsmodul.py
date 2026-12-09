@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Bygger en fristående, tillgänglig HTML-utbildningsmodul från en JSON-specifikation.
 
 Modulen är en enda HTML-fil utan externa resurser: inga typsnitt, skript eller bilder hämtas, och en
@@ -19,7 +20,7 @@ Utdata:
   --rapport FIL   kontrollrapport: struktur, scenariografer, läsbarhet (LIX) per avsnitt, källor
   --exempel       skriv ut en exempelspecifikation
 
-Kräver aiv_design.py (samma mapp). Endast standardbiblioteket. Gör inga nätverksanrop och raderar inga filer.
+Kräver skillverket_design.py (samma mapp). Endast standardbiblioteket. Gör inga nätverksanrop och raderar inga filer.
 Licens CC BY 4.0 (Skillverket).
 """
 from __future__ import annotations
@@ -33,7 +34,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from aiv_design import check_theme, contrast_ratio, mix, readable_text, theme  # noqa: E402
+from skillverket_design import check_theme, contrast_ratio, mix, readable_text, theme  # noqa: E402
 
 BLOCK = ["text", "lista", "faktaruta", "exempel", "fraga", "scenario"]
 
@@ -507,7 +508,7 @@ def bygg_html(spec: dict) -> str:
     meta = " · ".join(x for x in [spec.get("malgrupp") and f"För: {spec['malgrupp']}", spec.get("tid_min") and f"Cirka {spec['tid_min']} minuter",
                                   spec.get("version") and f"Version {spec['version']}"] if x)
     gr = f"Granskad av {E(g['av'])} {E(g.get('datum', ''))}." if g else "Ej granskad."
-    nyckel = json.dumps("aiv-modul-" + slug(spec["titel"]) + "-" + str(spec.get("version", "1")))
+    nyckel = json.dumps("skillverket-modul-" + slug(spec["titel"]) + "-" + str(spec.get("version", "1")))
     js = JS % {"spara": "true" if spec.get("spara_framsteg") else "false", "nyckel": nyckel}
     sprak = E(spec.get("sprak", "sv"))
     beskr = E(spec.get("undertitel") or spec["titel"])

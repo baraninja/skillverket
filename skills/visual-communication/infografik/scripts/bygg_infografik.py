@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Bygger en infografik från en JSON-specifikation – som SVG och/eller redigerbar PowerPoint (PPTX).
 
 Layoutmotorn placerar moduler i ett grid med tolv kolumner. Modultyper:
@@ -14,7 +15,7 @@ Exempel:
   python bygg_infografik.py --ikoner          # lista ikonerna
   python bygg_infografik.py --exempel         # skriv ut en exempelspecifikation
 
-Kräver: Pythons standardbibliotek, aiv_design.py och aiv_ritning.py (samma mapp), python-pptx för PPTX.
+Kräver: Pythons standardbibliotek, skillverket_design.py och skillverket_ritning.py (samma mapp), python-pptx för PPTX.
 Gör inga nätverksanrop och raderar inga filer. Licens CC BY 4.0 (Skillverket).
 """
 from __future__ import annotations
@@ -28,9 +29,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from aiv_design import (check_theme, contrast_ratio, fmt_number, grid_columns, mix, readable_text,  # noqa: E402
+from skillverket_design import (check_theme, contrast_ratio, fmt_number, grid_columns, mix, readable_text,  # noqa: E402
                         span, text_width_pt, theme, load_profile, wrap)
-from aiv_ritning import Scene, iso_box, iso_point  # noqa: E402
+from skillverket_ritning import Scene, iso_box, iso_point  # noqa: E402
 from ikoner import draw_icon, icon_names, resolve  # noqa: E402
 
 FORMATS = {

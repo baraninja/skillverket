@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Granska en Excel-arbetsbok (.xlsx) för vanliga fel i rapporter och dashboards.
 
 Del av Skillverkets skill excel-rapport. Licens CC BY 4.0.

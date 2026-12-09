@@ -19,5 +19,5 @@ supports_skills:
 supports_claims:
 - En palett med blått, himmelsblått, blågrönt, gult, orange, vermiljon och rödlila går att särskilja för personer med de vanligaste formerna av nedsatt färgseende
 - Färg bör kompletteras med form, mönster eller direktetiketter
-limitations: Paletten visas som bild på sidan; hexvärdena i aiv_design.py (OKABE_ITO) är de allmänt använda värdena och har inte stämts av mot bilden pixel för pixel.
+limitations: Paletten visas som bild på sidan; hexvärdena i skillverket_design.py (OKABE_ITO) är de allmänt använda värdena och har inte stämts av mot bilden pixel för pixel.
 verification_status: verified

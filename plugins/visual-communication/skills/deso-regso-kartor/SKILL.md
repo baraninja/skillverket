@@ -103,6 +103,6 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: alla områden i extraktet 
 - `references/rojande-sma-omraden.md` – när värden ska undertryckas, regelns fält, differensröjande, koppling till `rojanderiskbedomning`. Läs när egna data eller små tal ingår.
 - `references/specifikation.md` – extraktets format och alla fält i kartspecifikationen. Läs vid steg 2 och 5.
 - `references/kvalitetskriterier.md` – checklista före leverans. Läs vid steg 6.
-- `scripts/deso_extrakt.py`, `scripts/deso_koder.py`, `scripts/deso_karta.py` – skillens skript; `scripts/aiv_lokalkarta.py`, `scripts/klassindelning.py`, `scripts/aiv_design.py` – delade moduler (kartmotor, klassindelning, design).
+- `scripts/deso_extrakt.py`, `scripts/deso_koder.py`, `scripts/deso_karta.py` – skillens skript; `scripts/skillverket_lokalkarta.py`, `scripts/klassindelning.py`, `scripts/skillverket_design.py` – delade moduler (kartmotor, klassindelning, design).
 - `assets/geodata/kommuner.json`, `assets/geodata/omradeskoder.csv` – omgivande kommuner och kommunnamn (SCB, CC0).
 - `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

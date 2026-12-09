@@ -2,7 +2,7 @@
 
 **Datum:** 2026-12-08
 **Maskinläsbart register:** [`registry/upstream.json`](../../registry/upstream.json)
-**Status:** Första inventeringen. Alla bedömningar är preliminära tills en metodgranskning (aiv-method-reviewer) och en licensgranskning (aiv-license-reviewer) har gjorts per skill före import.
+**Status:** Första inventeringen. Alla bedömningar är preliminära tills en metodgranskning (skillverket-method-reviewer) och en licensgranskning (skillverket-license-reviewer) har gjorts per skill före import.
 
 ## 1. Metod
 
@@ -103,7 +103,7 @@ Full commit-SHA för varje repo finns i `registry/upstream.json`.
 - Licensen tillåter bearbetning med attribution enligt Apache 2.0 (licenstext och angivelse av ändringar).
 - Partnerplugins (Apollo, Common Room, Zoom, Slack) ska inte användas.
 
-**anthropics/skills.** Repot saknar rotlicens. Enligt README finns licensen i `LICENSE.txt` per skill, och alla 18 sådana filer var Apache-2.0 vid kontrollen. `doc-coauthoring` saknar egen licensfil och får därför bara användas som idé. `skill-creator` är relevant för aiv-skill-creator och aiv-skill-evaluator, men dess skript måste granskas.
+**anthropics/skills.** Repot saknar rotlicens. Enligt README finns licensen i `LICENSE.txt` per skill, och alla 18 sådana filer var Apache-2.0 vid kontrollen. `doc-coauthoring` saknar egen licensfil och får därför bara användas som idé. `skill-creator` är relevant för skillverket-skill-creator och skillverket-skill-evaluator, men dess skript måste granskas.
 
 **openai/skills.** Licens per skill: mestadels Apache-2.0 och MIT för vercel-deploy. Figma- och Notion-skills har partnerlicenser som inte är Apache. Innehållet är främst utvecklar- och deployverktyg. Repot är en teknisk referens för Codex-formatet (`.system`/`.curated`).
 
@@ -195,7 +195,7 @@ Arkitekturen passar bra för kommunanalys. Beskrivningen är dock övertriggande
 - **baraninja/claude-toolkit (MIT).** Svenska skills, bland annat klarsprak, svara-pa-remiss, enkat-metodik, kolada och scb. Senast uppdaterat 2025-12. Innehåller SKR-specifikt varumärkesinnehåll.
 - **The-Agentic-State/agent-governance-card (CC-BY-4.0).** Styrkort för agenter i offentlig förvaltning.
 - **developer-overheid-nl** (EUPL-1.2). Förebild för hur en myndighet paketerar sin vägledning som skills.
-- **NVIDIA/SkillEvaluator och seifreed/skill-veil.** Kandidater till CI-verktyg för aiv-skill-evaluator och aiv-security-reviewer.
+- **NVIDIA/SkillEvaluator och seifreed/skill-veil.** Kandidater till CI-verktyg för skillverket-skill-evaluator och skillverket-security-reviewer.
 - **45ck/business-analysis-skills (MIT).** Bred BA-metodbank: PESTLE, SSM/CATWOE, power-interest, RACI och as-is/to-be.
 - **digdir/skills** är olämpligt; se licensfynd.
 
@@ -277,20 +277,20 @@ Prioriterat efter verksamhetsnytta, metodkvalitet och licensläge.
 | 17 | KalarisLabs: `skills/statistical-power` | MIT | statistisk-analys, effektutvardering, forskningsdesign | Anpassa; gör Python-beroendet valfritt. |
 | 18 | anninhn: `did-validator`, `rdd-validator`, `iv-validator` (+ JonasWeinert `stata-regression`, CC0) | MIT/CC0 | effektutvardering | Checklistor; lägg till källhänvisningar (staggered DiD). |
 | 19 | isakskogstad: `samla-underlag`, `lagstiftningskedja`, `remisser` | MIT | lagstiftningsprocess, remissvar, svenska-datakallor | Granska skripten; integrera med Skillverkets källregister. |
-| 20 | AI-Lab-for-Cities: civic-metadata + `localize-skill`/`generalize-skill` | MIT/per skill | aiv-public-sector-adapter, skillstandard | Jämför civic-fälten med `skill-metadata.schema.json`. |
+| 20 | AI-Lab-for-Cities: civic-metadata + `localize-skill`/`generalize-skill` | MIT/per skill | skillverket-public-sector-adapter, skillstandard | Jämför civic-fälten med `skill-metadata.schema.json`. |
 | 21 | dathere/qsv: `.claude/skills/skills/data-quality` (dimensioner) | MIT | datakvalitetsgranskning | Ta med injection safety och referensintegritet i checklistan. |
 | 22 | 45ck: `stakeholder-analysis`, `pestle-analysis`, `ssm-analysis`, `raci-matrix` | MIT | intressentanalys, omvarldsanalys, organisationsanalys | Använd som checklistor. |
 | 23 | The-Agentic-State: `agent-governance-card` | CC-BY-4.0 | ai-konsekvensbedomning, agentdesign | Anpassa med attribution. |
-| 24 | sector-skills: metadata `supervision` + `date_added_source` | MIT | skillstandard, aiv-method-reviewer | Inför motsvarande fält. |
-| 25 | NVIDIA/SkillEvaluator, seifreed/skill-veil, promptfoo, inspect_ai | Apache/MIT | aiv-skill-evaluator, aiv-security-reviewer, tests/ | Utvärdera i en isolerad CI-miljö. |
-| 26 | alirezarezvani: `engineering/skills/skill-security-auditor` | MIT | aiv-security-reviewer | Metodreferens för hotmodell. |
+| 24 | sector-skills: metadata `supervision` + `date_added_source` | MIT | skillstandard, skillverket-method-reviewer | Inför motsvarande fält. |
+| 25 | NVIDIA/SkillEvaluator, seifreed/skill-veil, promptfoo, inspect_ai | Apache/MIT | skillverket-skill-evaluator, skillverket-security-reviewer, tests/ | Utvärdera i en isolerad CI-miljö. |
+| 26 | alirezarezvani: `engineering/skills/skill-security-auditor` | MIT | skillverket-security-reviewer | Metodreferens för hotmodell. |
 | 27 | scdenney: `survey-data-audit` (bara idé) | CC-BY-NC-4.0 | enkatanalys, medarbetarundersokning | Bara idénivå: förregistreringsprincipen och manifest mot export. Kopiera inte. |
 | 28 | baraninja: `svara-pa-remiss`, `enkat-metodik`, `rattskallor` | MIT | remissvar, enkatkonstruktion, rattsutredning | Kontrollera aktualiteten och ta bort SKR-varumärke. |
 
 ## 7. Rekommendationer
 
 1. Skapa `schemas/upstream.schema.json`. Registret refererar redan till den, men filen finns inte än.
-2. Inför ett krav i aiv-license-reviewer: kontrollera licensfilen per skill, eftersom API:t inte räcker, och pinna commit-SHA för varje upstream.
+2. Inför ett krav i skillverket-license-reviewer: kontrollera licensfilen per skill, eftersom API:t inte räcker, och pinna commit-SHA för varje upstream.
 3. Föra in innehåll under CC-BY-SA kräver ett beslut om licensstrategi: separata CC-BY-SA-skills eller bara metodreferens.
-4. Ta in civic-skill-exchange och sector-skills i aiv-upstream-scout som bevakade källor. Ta också in navikt och i-dot-ai, som är myndighetskällor.
+4. Ta in civic-skill-exchange och sector-skills i skillverket-upstream-scout som bevakade källor. Ta också in navikt och i-dot-ai, som är myndighetskällor.
 5. Kör om inventeringen kvartalsvis. Nästa kontroll: 2027-03.

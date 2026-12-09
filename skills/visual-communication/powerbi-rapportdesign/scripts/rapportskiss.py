@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Rapportskiss (wireframe) för en Power BI-rapport från en rapportspecifikation i JSON.
 
 Ritar varje sida som SVG i 16:9 (1280 × 720, Power BI:s standardstorlek) på ett 12-kolumnsrutnät och
@@ -13,7 +14,7 @@ Exempel:
     python rapportskiss.py --exempel > spec.json
 
 Specifikationens fält beskrivs i references/rapportspecifikation.md och templates/rapportspecifikation.json.
-Endast Pythons standardbibliotek och aiv_design. Inga nätverksanrop. Licens CC BY 4.0, Skillverket.
+Endast Pythons standardbibliotek och skillverket_design. Inga nätverksanrop. Licens CC BY 4.0, Skillverket.
 """
 from __future__ import annotations
 
@@ -25,13 +26,13 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 try:
-    import aiv_design as ad  # noqa: E402
+    import skillverket_design as ad  # noqa: E402
 except ImportError:
     for _p in Path(__file__).resolve().parents:
-        if (_p / "shared" / "scripts" / "aiv_design.py").exists():
+        if (_p / "shared" / "scripts" / "skillverket_design.py").exists():
             sys.path.insert(0, str(_p / "shared" / "scripts"))
             break
-    import aiv_design as ad  # noqa: E402
+    import skillverket_design as ad  # noqa: E402
 
 PAGE_W, PAGE_H = 1280, 720
 MARGIN, GUTTER, ROWS = 24, 12, 12

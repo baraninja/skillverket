@@ -59,7 +59,7 @@ environments:
     produces: [md, text]
     fallback: Profil i JSON, handräknad kontrasttabell och manuella steg – inga filer skapas.
 shared_files:
-  - scripts/aiv_design.py
+  - scripts/skillverket_design.py
 capability:
   base: 2
   enhanced: 3

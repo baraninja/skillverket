@@ -1,6 +1,7 @@
+# SPDX-License-Identifier: Apache-2.0
 """Kärna för avancerade diagram: scen, skalor, svensk formatering, layoutalgoritmer och integritetskontroller.
 
-Endast Pythons standardbibliotek plus aiv_design (delad designkärna). Samma scen ritas av
+Endast Pythons standardbibliotek plus skillverket_design (delad designkärna). Samma scen ritas av
 SVG-, HTML- och matplotlib-baksidorna i dv_backends.py, så att alla format visar exakt samma diagram.
 Licens CC BY 4.0, Skillverket.
 """
@@ -9,8 +10,8 @@ from __future__ import annotations
 import math
 from dataclasses import dataclass, field
 
-from aiv_design import (OKABE_ITO, contrast_ratio, distinguishable, fmt_number, mix, readable_text, sequential,
-                        diverging, text_width_pt, theme as aiv_theme, wrap)
+from skillverket_design import (OKABE_ITO, contrast_ratio, distinguishable, fmt_number, mix, readable_text, sequential,
+                        diverging, text_width_pt, theme as skillverket_theme, wrap)
 
 
 class SpecFel(ValueError):
@@ -67,8 +68,8 @@ class Scene:
 # ------------------------------------------------------------------ tema
 
 def chart_theme(expression: str = "datadriven", profile: dict | None = None) -> dict:
-    """Designtokens för diagram, härledda ur aiv_design.theme med diagramspecifika tillägg."""
-    t = aiv_theme(expression, profile)
+    """Designtokens för diagram, härledda ur skillverket_design.theme med diagramspecifika tillägg."""
+    t = skillverket_theme(expression, profile)
     dark = contrast_ratio(t["bg"], "#000000") < contrast_ratio(t["bg"], "#FFFFFF")
     t["dark"] = dark
     t["grid"] = mix(t["bg"], t["text"], 0.12)

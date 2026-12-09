@@ -1,41 +1,32 @@
-# Licensmodell – rekommendation (ej beslutad)
+# Licensmodell
 
-> Detta är en rekommendation till projektets ägare. Inget licensval har gjorts. Repositoryt ska inte göras publikt innan licensen är beslutad.
+**Beslutad 2026-12-09: modell A.** Underlaget finns i [licensforslag.md](licensforslag.md) och [research/licensunderlag.md](research/licensunderlag.md). Repositoryt är fortfarande privat. Att publicera det är ett separat beslut.
 
-## Rekommendation
-
-| Del | Föreslagen licens | Motivering |
+| Del | Licens | Omfattar |
 |---|---|---|
-| Metodinnehåll: skills, referenser, mallar, exempel, dokumentation, källregister | **CC BY 4.0** | Fri användning, bearbetning och vidarespridning, även kommersiell, med krav på erkännande. Etablerad för öppna kunskapsresurser och offentliga data. Kompatibel med att kommuner och myndigheter bearbetar materialet internt. |
-| Verktyg: `tooling/`, webbplatsens kod, CI | **Apache-2.0** | Tillåtande licens med uttryckligt patentvillkor och NOTICE-mekanism. Samma licens som stora delar av ekosystemet (anthropics/knowledge-work-plugins och många skills i openai/skills). |
-| Scripts inuti skills | **Apache-2.0** eller CC BY 4.0 | CC-licenser rekommenderas inte för programkod. Scripts i skills bör märkas Apache-2.0 i filhuvudet. |
+| Programkod | **Apache-2.0** | `tooling/`, `skills/*/scripts/`, `shared/scripts/`, `tests/`, webbplatsens CSS och JavaScript, CI. Varje kodfil har huvudet `SPDX-License-Identifier: Apache-2.0`, och `skillverket validate` stoppar kodfiler utan det. |
+| Innehåll | **CC BY 4.0** | SKILL.md, `references/`, mallar, exempel, testfall, dokumentation, `sources/` och galleriets texter. Licensen anges per skill i `license` i `metadata.yaml` och SKILL.md. |
+| Data | **Källans villkor** | `shared/assets/geodata/` (SCB, CC0) och värden i galleriet (SCB CC0, Kolada enligt Koladas villkor). Projektets licenser omfattar inte datan. Se [NOTICE](../NOTICE). |
+| Bidrag | **DCO 1.1** | Alla commits signeras med `git commit -s`. Se [CONTRIBUTING.md](../CONTRIBUTING.md). |
+| Namn och logotyp | **Varumärkespolicy** | Ingår inte i licenserna. Se [varumarkespolicy.md](varumarkespolicy.md). |
 
-## Alternativ som har övervägts
+## Varför modell A
 
-| Alternativ | För | Emot |
-|---|---|---|
-| **MIT för allt** | Enkelt. Vanligast bland community-skills. | Passar sämre för textinnehåll. Saknar patentvillkor. |
-| **Apache-2.0 för allt** | En licens. Skills är delvis "kod" för AI. | Ovan för icke-tekniska bidragsgivare. Attributionskraven på text är otydliga. |
-| **CC BY-SA 4.0 för innehåll** | Säkerställer att bearbetningar förblir öppna. | Gör det svårare att kombinera med tillåtande licenser och med organisationers egna anpassningar. Externa MIT- och Apache-skills kan inte enkelt blandas in. |
-| **CC0 för innehåll** | Maximalt fritt. | Inget krav på erkännande, så spårbarheten till kvalitetssäkrade original försvagas. |
-| **EUPL-1.2** | EU-licens med många kompatibla licenser. | Copyleft-effekten på textinnehåll är otydlig, och licensen är ovanlig i Agent Skills-ekosystemet. |
+- Digg rekommenderar CC BY 4.0 för upphovsrättsskyddat material och en tillåtande licens som Apache-2.0 när både öppen och sluten vidareutveckling ska vara möjlig. Skills ska kunna byggas in i M365-paket och leverantörers lösningar.
+- Apache-2.0 hellre än MIT på grund av patentlicensen och NOTICE-mekanismen. Samma uppdelning används av Agent Skills-specifikationen.
+- Alla beroenden har tillåtande licenser.
 
-## Konsekvenser av rekommendationen
+## Så syns licensen i paketen
 
-- **Kan ta in:** MIT, Apache-2.0, BSD, CC BY 4.0 och CC0. Det kräver attribution i `THIRD_PARTY_NOTICES.md` och i paketets `LICENSE.txt`. Apache-2.0 kräver att ändringar anges och att eventuell NOTICE-fil följer med.
-- **Kan inte ta in** utan att licensen för den skillen ändras: CC BY-SA och GPL/AGPL, på grund av copyleft. CC BY-NC och material utan licens kan inte tas in alls.
-- **Varumärken:** licensen ger ingen rätt att använda namnet "Skillverket" eller logotypen. Det bör regleras i en separat varumärkespolicy om projektet publiceras.
-- **Offentliga organisationers bidrag:** anställda som bidrar i tjänsten behöver arbetsgivarens godkännande. Svenska myndigheters allmänna handlingar har inget upphovsrättsligt skydd enligt 9 § URL bara när det gäller författningar och beslut. Annat myndighetsmaterial kan vara skyddat.
-- **Bidragsmodell:** Developer Certificate of Origin (DCO) föreslås i stället för CLA, eftersom det ger lägre tröskel.
+- Varje byggd skill får en `LICENSE.txt`. Den anger CC BY 4.0 för innehållet och, om skillen innehåller kod, Apache-2.0 för koden. Båda licenstexterna följer då med.
+- Plugin-manifesten anger `CC-BY-4.0 AND Apache-2.0`.
+- `licenses.json` i varje release beskriver modellen maskinläsbart.
 
-## Nuläge i repositoryt
+## Vad som kan tas in
 
-- `metadata.yaml` och SKILL.md anger `CC-BY-4.0` som *föreslagen* licens per skill. Byggsystemet lägger in licenstexten i varje paket.
-- `LICENSES/` innehåller licenstexterna för CC BY 4.0 och Apache-2.0.
-- Ett annat val kräver bara att `license` ändras i metadata, plus en ny licensfil i `LICENSES/`. Byggsystemet hanterar resten.
+- **Kan tas in:** MIT, Apache-2.0, BSD, CC BY 4.0 och CC0, med attribution i `THIRD_PARTY_NOTICES.md` och paketets `LICENSE.txt`. Apache-2.0-material kräver att ändringar anges och att eventuell NOTICE följer med.
+- **Kan inte tas in** utan att skillens licens ändras: CC BY-SA och GPL/AGPL. CC BY-NC och material utan licens tas inte in alls.
 
-## Beslut som behövs från ägaren
+## Offentliga organisationers bidrag
 
-1. Godkänna eller ändra licenserna ovan.
-2. Godkänna DCO som bidragsmodell.
-3. Besluta om varumärkespolicy innan projektet publiceras.
+Anställda som bidrar i tjänsten behöver arbetsgivarens godkännande. Myndigheters material är i regel upphovsrättsskyddat. Undantaget i 9 § upphovsrättslagen gäller bara författningar, beslut och vissa andra handlingar.

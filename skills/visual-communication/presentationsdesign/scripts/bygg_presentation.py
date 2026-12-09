@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Bygger en redigerbar PowerPoint-presentation (.pptx, 16:9) från en JSON-specifikation.
 
 Allt blir riktiga PowerPoint-objekt: textrutor, former, tabeller och diagram med data
 (redigerbara i PowerPoint), talaranteckningar, bildnummer, sidfot med källa, länkad
 dagordning samt valfria övergångar och enkla intoningsanimationer (PresentationML).
-Färger och typsnitt kommer från ett designuttryck i aiv_design (eller en grafisk profil).
+Färger och typsnitt kommer från ett designuttryck i skillverket_design (eller en grafisk profil).
 
 Användning:
     python bygg_presentation.py spec.json --out presentation.pptx
@@ -25,16 +26,16 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-for _p in HERE.parents:  # i källträdet ligger aiv_design i shared/scripts
-    if (_p / "shared" / "scripts" / "aiv_design.py").exists():
+for _p in HERE.parents:  # i källträdet ligger skillverket_design i shared/scripts
+    if (_p / "shared" / "scripts" / "skillverket_design.py").exists():
         sys.path.append(str(_p / "shared" / "scripts"))
         break
 
 try:
-    from aiv_design import (contrast_ratio, fit_font_size, fmt_number, load_profile, mix,
+    from skillverket_design import (contrast_ratio, fit_font_size, fmt_number, load_profile, mix,
                             readable_text, theme, check_theme)
 except ImportError:  # pragma: no cover
-    sys.exit("Fel: aiv_design.py saknas. Den ska ligga i samma mapp som skriptet (scripts/).")
+    sys.exit("Fel: skillverket_design.py saknas. Den ska ligga i samma mapp som skriptet (scripts/).")
 
 try:
     from lxml import etree
@@ -280,7 +281,7 @@ class Bygge:
     def text(self, slide, x, y, w, h, content, size, color=None, font=None, bold=False, italic=False,
              align="l", anchor="t", min_size=12, spacing=1.15, bullets=False, shape=None, numbered=False,
              para_space=None, name=None, caps=False, safety=0.94):
-        """Textruta där teckenstorleken anpassas (aiv_design.fit_font_size) så att inget svämmar över."""
+        """Textruta där teckenstorleken anpassas (skillverket_design.fit_font_size) så att inget svämmar över."""
         color = color or self.t["text"]
         font = font or self.font_b
         paras = content if isinstance(content, list) else [str(content)]
@@ -295,7 +296,7 @@ class Bygge:
         joined = "\n".join(paras)
         fs = fit_font_size(joined, width_pt, height_pt / (1 + gap * max(0, len(paras) - 1) / max(1, len(paras)) * 1.0),
                            max_pt=size, min_pt=min_size, font=font, line_height=spacing * 1.08, bold=bold)
-        from aiv_design import wrap
+        from skillverket_design import wrap
         need = sum(len(wrap(p, width_pt, fs, font, bold)) for p in paras) * fs * spacing * 1.08 + gap * fs * (len(paras) - 1)
         if need > height_pt + 1 and fs <= min_size:
             self.warn.append(f"Texten '{joined[:40]}…' ryms inte ens i {min_size} pt – korta texten eller dela bilden.")
@@ -435,7 +436,7 @@ class Bygge:
                 self.section_ids[b["id"]] = slide
             if lay == "agenda":
                 self.agenda_slide = slide
-            slide._aiv_spec = b
+            slide._skillverket_spec = b
         self._links()
         self._motion()
 
@@ -1008,7 +1009,7 @@ class Bygge:
         span = 12 // n
         top, bottom = 2.0, H - 0.9
         cw = self.col(0, span)[1] - 0.7
-        from aiv_design import wrap
+        from skillverket_design import wrap
         bsize = t["scale"]["body"] - 1
         lines = max((len(wrap(k.get("text", ""), cw * 72 * 0.94, bsize, self.font_b)) for k in cards), default=1)
         bottom = min(bottom, top + 2.6 + lines * bsize * 1.3 / 72 + 0.5)
@@ -1086,7 +1087,7 @@ class Bygge:
             return
         default_tr = self.spec.get("overgang") or ("tona" if self.motion == "subtil" else "skjut")
         for slide in self.prs.slides:
-            b = getattr(slide, "_aiv_spec", {})
+            b = getattr(slide, "_skillverket_spec", {})
             tr = b.get("overgang", default_tr)
             if b.get("layout") in {"avsnitt", "titel"} and self.motion == "uttrycksfull" and "overgang" not in b:
                 tr = "tona"

@@ -61,7 +61,7 @@ Exporten skriver `<namn>-mall.pptx` (16:9, tema med profilens färger och typsni
 
 Rendera stilguiden och titta på den, till exempel med Chrome: `--headless --screenshot --window-size=1280,2400`.
 
-Profilen används av andra skills: `bygg_dokument.py --profil`, `bygg_excel.py --profil` och de visuella skills som läser `aiv_design.theme(..., profile)`.
+Profilen används av andra skills: `bygg_dokument.py --profil`, `bygg_excel.py --profil` och de visuella skills som läser `skillverket_design.theme(..., profile)`.
 
 **Utan kodkörning:** validera profilen genom att räkna kontrast för varje färgpar och visa räkningen (relativ luminans enligt WCAG). Leverera profilen som JSON, en tabell över färger med användning och kontrast, och manuella steg för att skapa tema i PowerPoint och formatmallar i Word. Säg tydligt att inga filer har skapats och att kontrasterna är handräknade.
 
@@ -97,5 +97,5 @@ Gå igenom `references/kvalitetskriterier.md`. Minst:
 - `references/office-teman.md` – hur temafärger, temateckensnitt och formatmallar fungerar i PowerPoint och Word, och manuella steg. Läs vid steg 4 och när kodkörning saknas.
 - `references/kvalitetskriterier.md` – checklista för profil, exporter och profilkontroll. Läs vid steg 5–6.
 - `templates/profil-mall.json` – mall med förklaringar. `examples/exempelkommun-profil.json` – fiktiv exempelprofil.
-- `scripts/profil.py` och `scripts/profilkontroll.py` – skripten. `scripts/aiv_design.py` – gemensamma designtokens, kontrast och färgseendesimulering.
+- `scripts/profil.py` och `scripts/profilkontroll.py` – skripten. `scripts/skillverket_design.py` – gemensamma designtokens, kontrast och färgseendesimulering.
 - `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

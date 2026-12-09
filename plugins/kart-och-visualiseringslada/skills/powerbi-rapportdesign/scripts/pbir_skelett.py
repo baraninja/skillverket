@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """EXPERIMENTELLT: rapportskelett i PBIR-format (Power BI Project) från en rapportspecifikation.
 
 Skriver mappen <Namn>.Report med definition.pbir, definition/version.json, definition/report.json,
@@ -84,7 +85,7 @@ def build(spec: dict, theme: dict | None, theme_file: str | None, model_path: st
     files["definition.pbir"] = {"$schema": SCHEMAS["pbir"], "version": "4.0", "datasetReference": ref}
     files["definition/version.json"] = {"$schema": SCHEMAS["version"], "version": PBIR_VERSION}
     report = {"$schema": SCHEMAS["report"], "themeCollection": {},
-              "annotations": [{"name": "aiv-ursprung", "value": "Experimentellt skelett från Skillverkets pbir_skelett.py – granska i Power BI Desktop"}]}
+              "annotations": [{"name": "skillverket-ursprung", "value": "Experimentellt skelett från Skillverkets pbir_skelett.py – granska i Power BI Desktop"}]}
     if theme and theme_file:
         report["themeCollection"]["customTheme"] = {
             "name": theme_file, "type": "RegisteredResources",
@@ -119,7 +120,7 @@ def build(spec: dict, theme: dict | None, theme_file: str | None, model_path: st
                 "visual": {"visualType": "textbox",
                            "objects": {"general": [{"properties": {"paragraphs": placeholder_text(v)}}]},
                            "visualContainerObjects": container_objs},
-                "annotations": [{"name": "aiv-avsedd-typ", "value": v["typ"]}],
+                "annotations": [{"name": "skillverket-avsedd-typ", "value": v["typ"]}],
             }
             files[f"definition/pages/{pname}/visuals/{vname}/visual.json"] = visual
     files["definition/pages/pages.json"] = {"$schema": SCHEMAS["pages"], "pageOrder": order, "activePageName": order[0] if order else None}

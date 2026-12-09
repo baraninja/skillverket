@@ -1,6 +1,6 @@
 # De nio designuttrycken
 
-Fördjupning för steg 4. Skillverkets skillar delar nio designuttryck (`aiv_design.EXPRESSIONS`). Ett uttryck är en uppsättning färger, typsnitt, typografisk skala, rutnät, täthet och rörelse. Med en grafisk profil ersätts uttryckets färger och typsnitt av profilens – uttrycket styr då främst komposition, täthet, bildspråk och ton.
+Fördjupning för steg 4. Skillverkets skillar delar nio designuttryck (`skillverket_design.EXPRESSIONS`). Ett uttryck är en uppsättning färger, typsnitt, typografisk skala, rutnät, täthet och rörelse. Med en grafisk profil ersätts uttryckets färger och typsnitt av profilens – uttrycket styr då främst komposition, täthet, bildspråk och ton.
 
 ## Innehåll
 

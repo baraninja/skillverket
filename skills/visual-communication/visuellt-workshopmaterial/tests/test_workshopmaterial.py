@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 """Tester för workshopmaterial.py. Kör: python -m pytest skills/visual-communication/visuellt-workshopmaterial/tests"""
 from __future__ import annotations
 
@@ -13,7 +14,7 @@ ROOT = HERE.parents[3]
 sys.path.insert(0, str(ROOT / "shared" / "scripts"))
 sys.path.insert(0, str(HERE.parent / "scripts"))
 
-import aiv_tryck as tr  # noqa: E402
+import skillverket_tryck as tr  # noqa: E402
 import workshopmaterial as wm  # noqa: E402
 
 DEMO = HERE / "demo" / "etjanst-workshop.json"

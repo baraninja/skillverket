@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Integritetsgranskning av tematiska kartor från karta.py.
 
 Kontrollerar att
@@ -161,7 +162,7 @@ def format_findings(F: list[dict]) -> str:
 
 
 def meta_from_svg(text: str) -> dict:
-    m = re.search(r'<metadata id="aiv-karta">(.*?)</metadata>', text, re.S)
+    m = re.search(r'<metadata id="skillverket-karta">(.*?)</metadata>', text, re.S)
     if not m:
         raise SystemExit("Filen saknar kartmetadata – granskningen fungerar för kartor från karta.py.")
     return json.loads(html.unescape(m.group(1)))

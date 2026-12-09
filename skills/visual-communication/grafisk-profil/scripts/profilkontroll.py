@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Kontrollera en PowerPoint-, Word- eller SVG-fil mot en grafisk profil.
 
 Del av Skillverkets skill grafisk-profil. Licens CC BY 4.0.
@@ -28,7 +29,7 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from aiv_design import diverging, hex_to_rgb, sequential  # noqa: E402
+from skillverket_design import diverging, hex_to_rgb, sequential  # noqa: E402
 
 A = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
 W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"

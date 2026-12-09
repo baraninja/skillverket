@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Bygger en fristående, interaktiv HTML-dashboard för verksamhetsuppföljning från CSV/JSON + specifikation.
 
 Innehåll: filter för enhet och period, nyckeltalsrutor med jämförelse (mål, föregående period, jämförelseenhet
@@ -12,7 +13,7 @@ Exempel:
 Data i långt format: en rad per enhet, period och mått (enhet;period;matt;varde). CSV med semikolon eller komma
 och decimalkomma eller decimalpunkt läses. Tomt värde eller '..' betyder att uppgift saknas (aldrig noll).
 
-Endast Pythons standardbibliotek + aiv_design. Inga nätverksanrop. Licens CC BY 4.0, Skillverket.
+Endast Pythons standardbibliotek + skillverket_design. Inga nätverksanrop. Licens CC BY 4.0, Skillverket.
 """
 from __future__ import annotations
 
@@ -26,7 +27,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from aiv_design import contrast_ratio, mix, readable_text, theme  # noqa: E402
+from skillverket_design import contrast_ratio, mix, readable_text, theme  # noqa: E402
 
 RIKTNINGAR = {"hogre_battre", "lagre_battre", "ingen"}
 STATUS = {"bra": "#00704F", "nara": "#8A5300", "samre": "#B3261E", "neutral": "#5B6B7A"}

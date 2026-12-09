@@ -13,10 +13,10 @@ Kontrollerat i repositoryt 2026-12-08:
 - `LICENSES/` innehåller `Apache-2.0.txt` och `CC-BY-4.0.txt`. Det finns ingen `LICENSE` i roten. [V]
 - `docs/licensmodell.md` rekommenderar CC BY 4.0 för innehåll och Apache-2.0 för verktyg och skript. Det rekommenderar också DCO och en separat varumärkespolicy. `CONTRIBUTING.md` hänvisar redan till DCO (`git commit -s`). `docs/villkor.md` anger samma föreslagna licenser. [V]
 - `THIRD_PARTY_NOTICES.md` säger att inget externt material har kopierats eller bearbetats in. Tre MIT-licensierade repositories anges som inspiration eller metodreferens. [V]
-- `registry/project.yaml` anger ägaren som "AI-verkstaden (förvaltningsgrupp under bildande)" och repot som `baraninja/ai-verkstaden`. [V]
-- Python-beroenden enligt `requirements.txt` och importer i `skills/` och `tooling/`: PyYAML, jsonschema, pytest, pandas, openpyxl, python-pptx, python-docx, matplotlib, pyshp, shapely, pypdfium2 och lxml (lxml följer med python-docx och python-pptx). pyproj används inte. `tooling/aiv/geodata.py` säger uttryckligen att kartorna ritas utan pyproj. [V]
+- `registry/project.yaml` anger ägaren som "AI-verkstaden (förvaltningsgrupp under bildande)" och repot som `baraninja/skillverket`. [V]
+- Python-beroenden enligt `requirements.txt` och importer i `skills/` och `tooling/`: PyYAML, jsonschema, pytest, pandas, openpyxl, python-pptx, python-docx, matplotlib, pyshp, shapely, pypdfium2 och lxml (lxml följer med python-docx och python-pptx). pyproj används inte. `tooling/skillverket/geodata.py` säger uttryckligen att kartorna ritas utan pyproj. [V]
 - `shared/assets/geodata/` innehåller GeoJSON och CSV som härletts från SCB:s Digitala gränser och kodlistor. Galleriet (`website/gallery/`) innehåller dashboards med Kolada-data, märkta "Källa: Kolada (RKA)" och "Statusmarkeringar och mål är egen bearbetning". [V]
-- Microsofts JSON-scheman (Teams-manifest v1.28, declarative agent v1.9) checkas inte in. De refereras bara som `$schema`-URL i genererade manifest (`tooling/aiv/platforms.py`). [V]
+- Microsofts JSON-scheman (Teams-manifest v1.28, declarative agent v1.9) checkas inte in. De refereras bara som `$schema`-URL i genererade manifest (`tooling/skillverket/platforms.py`). [V]
 
 ## 1. Svenska aktörers rekommendationer
 

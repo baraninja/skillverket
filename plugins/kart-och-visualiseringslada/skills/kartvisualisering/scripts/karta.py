@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Tematiska kartor över Sveriges kommuner och län från en JSON-specifikation.
 
 Kartyper (fältet "typ"):
@@ -37,10 +38,10 @@ from kodmatchning import find_resource, load_codes  # noqa: E402
 import klassindelning as ki  # noqa: E402
 
 try:
-    import aiv_design as ad  # noqa: E402
+    import skillverket_design as ad  # noqa: E402
 except ImportError:  # källträdet: shared/scripts
-    sys.path.insert(0, str(find_resource("scripts/aiv_design.py").parent))
-    import aiv_design as ad  # noqa: E402
+    sys.path.insert(0, str(find_resource("scripts/skillverket_design.py").parent))
+    import skillverket_design as ad  # noqa: E402
 
 PROJ_NOTE = "Projektion: SWEREF 99 TM (EPSG:3006)."
 BOUNDARY_NOTE = "Gränser: SCB, Digitala gränser (CC0), förenklade."
@@ -77,7 +78,7 @@ class Geo:
         fname = {"kommun": "kommuner.json", "lan": "lan.json"}[niva]
         gj = json.loads(find_resource(f"assets/geodata/{fname}").read_text(encoding="utf-8"))
         self.niva = niva
-        self.meta = gj.get("aiv", {})
+        self.meta = gj.get("skillverket", {})
         self.features = []
         for f in gj["features"]:
             rings = [ring for poly in f["geometry"]["coordinates"] for ring in poly]
@@ -839,7 +840,7 @@ def to_svg(sc: Scene, meta: dict, interactive=False) -> str:
            f'font-family="{html.escape(font)}" role="{"group" if interactive else "img"}" aria-labelledby="kt kd">',
            f'<title id="kt">{html.escape(meta.get("title", "Karta"))}</title>',
            f'<desc id="kd">{html.escape(alt_text(meta))}</desc>',
-           '<metadata id="aiv-karta">' + html.escape(json.dumps(_meta_public(meta), ensure_ascii=False)) + '</metadata>',
+           '<metadata id="skillverket-karta">' + html.escape(json.dumps(_meta_public(meta), ensure_ascii=False)) + '</metadata>',
            '<defs><pattern id="skyddat" patternUnits="userSpaceOnUse" width="4" height="4" patternTransform="rotate(45)">'
            '<rect width="4" height="4" fill="#FFFFFF"/><line x1="0" y1="0" x2="0" y2="4" stroke="' + HATCH_COLOR + '" stroke-width="1.1"/></pattern>']
     clips = {}

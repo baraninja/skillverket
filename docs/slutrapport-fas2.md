@@ -12,7 +12,7 @@ Datum: 2026-12-08. Gren: `fas2-visuell`. Inget är publicerat, driftsatt eller i
 | Distribution | Personliga zip-filer och plugins | Dessutom 29 organisationspaket i tre former: Agent Builder, deklarativ agent och plugin-app. Alla kontrolleras mot Microsofts scheman |
 | Distributionsmetadata | Plattformsstatus | Åtta distributionsformer med installationsnivå, administratörskrav, licens, kostnad och behörigheter (`registry/platform-profiles.yaml`). Externa integrationer per skill (`integrations`) |
 | Geodata | Saknades | SCB:s kommun- och länsgränser (CC0), LA-regioner, kodlista med Kolada-id och indelningsändringar sedan 1992 |
-| Designkärna | Saknades | `shared/scripts/aiv_design.py`: nio designuttryck, färgskalor, WCAG-kontrast, simulering av nedsatt färgseende, grid, textmått och svensk sifferformatering. `aiv_ritning.py`: ritscen för SVG, PPTX och draw.io. `pptx_forhandsvisning.py`: förhandsrenderare för pptx |
+| Designkärna | Saknades | `shared/scripts/skillverket_design.py`: nio designuttryck, färgskalor, WCAG-kontrast, simulering av nedsatt färgseende, grid, textmått och svensk sifferformatering. `skillverket_ritning.py`: ritscen för SVG, PPTX och draw.io. `pptx_forhandsvisning.py`: förhandsrenderare för pptx |
 | Marknadsplats | Katalog med filter för kategori och plattform | Galleri med 47 verkliga resultat, filter för format, Office-program, installationsform och "kräver ingen administratör", en IT-sida, samt tabeller för miljöer och distribution på varje skills sida |
 | Utvärdering | Textbaserade jämförelser | Dessutom körs alla demos som produktionstester (47 st), granskningsskript, rendering och rubrik för visuell kvalitet (`docs/testmetodik.md`), och jämförelse mellan CLI- och M365-utgåvan (`skill-m365`) |
 
@@ -20,7 +20,7 @@ Datum: 2026-12-08. Gren: `fas2-visuell`. Inget är publicerat, driftsatt eller i
 
 - **Bygg-, validerings-, säkerhets- och kvalitetssystemet från fas 1.** Det är utökat, inte ersatt. Inga parallella register har skapats.
 - **Taxonomi, metadataschema, källregistret (`sources/`), verktygslådor och roadmap.** De är utökade.
-- **Utvärderingsramverket (`aiv eval`).** Det har fått villkoren `skill-m365` och `skill-refs-m365`.
+- **Utvärderingsramverket (`skillverket eval`).** Det har fått villkoren `skill-m365` och `skill-refs-m365`.
 - **Befintliga metodskills.** De är kopplade till produktionsskillsen genom `related` och avsnittet *Visuell produktion*: statistikvisualisering, processkartläggning, kommunanalys, rapportskrivning, tillgänglighetsgranskning, svenska datakällor, workshopdesign, intressentanalys, projektplanering och verksamhetsuppföljning.
 
 ## 3. Nya och förbättrade skills
@@ -64,10 +64,10 @@ Ingen form är provad i en riktig Microsoft 365-tenant. Status för M365 är dä
 
 ## 6. Testresultat och visuella exempel
 
-- `aiv validate`: 95 skills och 337 källor, 0 fel och 0 varningar. `aiv scan` hittar inget.
+- `skillverket validate`: 95 skills och 337 källor, 0 fel och 0 varningar. `skillverket scan` hittar inget.
 - `pytest`: 93 tester godkända. Det omfattar 47 demos som körs och vars filer öppnas med python-pptx, python-docx eller openpyxl eller tolkas som XML, HTML, JSON eller PNG, 14 enhetstester för kartskripten och 32 verktygstester.
-- `aiv m365-check`: 53 app-paket kontrollerade mot Microsofts scheman (teams 1.28 och deklarativ agent v1.9), 0 fel. Ett negativt test bekräftade att kontrollen fångar fel.
-- `aiv check-reproducible`: 335 filer med identiska kontrollsummor.
+- `skillverket m365-check`: 53 app-paket kontrollerade mot Microsofts scheman (teams 1.28 och deklarativ agent v1.9), 0 fel. Ett negativt test bekräftade att kontrollen fångar fel.
+- `skillverket check-reproducible`: 335 filer med identiska kontrollsummor.
 - **Galleriet:** 47 demos och 42 förhandsbilder (`website/gallery/`, webbplatsens sida *Galleri*). Jag har granskat alla bilder visuellt. Stickprov på siffror (SCB-presentationen: 34 %, 146 000, "tre gånger") stämmer mot underlaget.
 - **Jämförande modellutvärdering** (`docs/testresultat/2026-12-08-visuella-skills.md`)
   - Upplägg: kartvisualisering, presentationsdesign och visuell-granskning, 42 körningar per villkor, en upprepning. Haiku är testad modell och Sonnet är blindad bedömare. Körningarna gjordes utan verktyg.

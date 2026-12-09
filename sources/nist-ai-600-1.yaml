@@ -11,7 +11,7 @@ last_checked: '2026-12-08'
 next_check: '2027-06-08'
 supports_skills:
 - ai-agentutvardering
-- aiv-security-reviewer
+- skillverket-security-reviewer
 - ai-riskbedomning
 supports_claims:
 - Generativ AI medför särskilda risker som konfabulering, informationsintegritet, informationssäkerhet och skadligt innehåll

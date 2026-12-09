@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Klassindelning för tematiska kartor (koropleter).
 
 Metoder: kvantiler, lika intervall, naturliga brytpunkter (Fisher-Jenks, exakt optimering),

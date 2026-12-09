@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 """Baksidor som ritar en Scene: SVG (CLI), fristående interaktiv HTML (inline SVG + JS, utan CDN) och
 PNG/PDF via matplotlib (fungerar i Copilots kodmiljö). Licens CC BY 4.0, Skillverket.
 """
@@ -51,7 +52,7 @@ def svg_body(sc: Scene) -> str:
         ma = _meta_attrs(it)
         tc = _title_child(it)
         if k == "rect":
-            fill = "url(#aiv-hatch)" if it.get("hatch") else it["fill"]
+            fill = "url(#skillverket-hatch)" if it.get("hatch") else it["fill"]
             st = f' stroke="{it["stroke"]}" stroke-width="{_f(it["sw"])}"' if it.get("stroke") else ""
             rx = f' rx="{_f(it["rx"])}"' if it.get("rx") else ""
             el = (f'<rect x="{_f(it["x"])}" y="{_f(it["y"])}" width="{_f(max(it["w"], 0))}" height="{_f(max(it["h"], 0))}"'
@@ -78,7 +79,7 @@ def svg_body(sc: Scene) -> str:
             st = f' stroke="{it["stroke"]}" stroke-width="{_f(it["sw"])}"' if it.get("stroke") else ""
             el = f'<circle cx="{_f(it["cx"])}" cy="{_f(it["cy"])}" r="{_f(it["r"])}" fill="{it["fill"]}"{st}{op}{ma}'
         elif k == "text":
-            fam = ' font-family="var(--aiv-heading, inherit)"' if it.get("role") == "heading" else ""
+            fam = ' font-family="var(--skillverket-heading, inherit)"' if it.get("role") == "heading" else ""
             w = ' font-weight="700"' if it["weight"] == "bold" else ""
             itl = ' font-style="italic"' if it.get("italic") else ""
             rot = f' transform="rotate({it["rotate"]} {_f(it["x"])} {_f(it["y"])})"' if it.get("rotate") else ""
@@ -93,20 +94,20 @@ def svg_body(sc: Scene) -> str:
     return "\n".join(out)
 
 
-def svg_document(sc: Scene, title: str, desc: str, animate: bool = False, standalone: bool = True, uid: str = "aiv") -> str:
+def svg_document(sc: Scene, title: str, desc: str, animate: bool = False, standalone: bool = True, uid: str = "skillverket") -> str:
     t = sc.t
     anim = ""
     if animate:
         anim = """@media (prefers-reduced-motion: no-preference) {
-  .mark { animation: aiv-in .7s cubic-bezier(.2,.7,.2,1) both; transform-box: fill-box; transform-origin: center bottom; }
-  @keyframes aiv-in { from { opacity: 0; transform: scaleY(.6); } to { opacity: 1; transform: none; } }
+  .mark { animation: skillverket-in .7s cubic-bezier(.2,.7,.2,1) both; transform-box: fill-box; transform-origin: center bottom; }
+  @keyframes skillverket-in { from { opacity: 0; transform: scaleY(.6); } to { opacity: 1; transform: none; } }
 }"""
     xmlns = ' xmlns="http://www.w3.org/2000/svg"' if standalone else ""
     head_font = t.get("font_web")
-    return f"""<svg{xmlns} viewBox="0 0 {_f(sc.w)} {_f(sc.h)}" width="{_f(sc.w)}" height="{_f(sc.h)}" role="img" aria-labelledby="{uid}-t {uid}-d" font-family="{_esc(t['font'])}" style="--aiv-heading:{_esc(head_font)}">
+    return f"""<svg{xmlns} viewBox="0 0 {_f(sc.w)} {_f(sc.h)}" width="{_f(sc.w)}" height="{_f(sc.h)}" role="img" aria-labelledby="{uid}-t {uid}-d" font-family="{_esc(t['font'])}" style="--skillverket-heading:{_esc(head_font)}">
 <title id="{uid}-t">{_esc(title)}</title>
 <desc id="{uid}-d">{_esc(desc)}</desc>
-<defs><pattern id="aiv-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="{t['context_light']}"/><line x1="0" y1="0" x2="0" y2="6" stroke="{t['context']}" stroke-width="1.6"/></pattern></defs>
+<defs><pattern id="skillverket-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="{t['context_light']}"/><line x1="0" y1="0" x2="0" y2="6" stroke="{t['context']}" stroke-width="1.6"/></pattern></defs>
 <style>text {{ font-variant-numeric: tabular-nums; }} .halo, text.mark {{ paint-order: stroke; stroke: {t['bg']}; stroke-width: 3px; stroke-linejoin: round; }} {anim}</style>
 <rect width="100%" height="100%" fill="{t['bg']}"/>
 {svg_body(sc)}
@@ -135,8 +136,8 @@ def html_document(res, spec: dict) -> str:
     sc = res.scene
     fmt = Fmt(spec.get("format"))
     title = spec.get("titel", "Diagram")
-    svg = svg_document(sc, title, res.alt, animate=bool(spec.get("animera")), standalone=False, uid="aivc")
-    frames = [svg_document(s, title, res.alt, standalone=False, uid="aivc") for _, s in res.frames] if res.frames else []
+    svg = svg_document(sc, title, res.alt, animate=bool(spec.get("animera")), standalone=False, uid="svdiag")
+    frames = [svg_document(s, title, res.alt, standalone=False, uid="svdiag") for _, s in res.frames] if res.frames else []
     labels = [str(l) for l, _ in res.frames]
     series = list(dict.fromkeys((it.get("meta") or {}).get("series") for it in sc.items if (it.get("meta") or {}).get("series")))
     tbl = res.table
@@ -202,11 +203,11 @@ thead th {{ border-bottom: 2px solid var(--text); }}
 <details><summary>Beskrivning av diagrammet</summary><p>{_esc(res.alt)}</p></details>
 <details><summary>Datatabell</summary><div style="overflow-x:auto"><table><caption class="sr">{_esc(title)}</caption><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div><p class="hint">{_esc(src)}</p></details>
 </main>
-<script type="application/json" id="aiv-data">{data_json}</script>
+<script type="application/json" id="skillverket-data">{data_json}</script>
 <script>
 (function () {{
   "use strict";
-  var D = JSON.parse(document.getElementById("aiv-data").textContent);
+  var D = JSON.parse(document.getElementById("skillverket-data").textContent);
   var chart = document.getElementById("chart"), tip = document.getElementById("tip"), live = document.getElementById("live");
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var hidden = {{}};

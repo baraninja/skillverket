@@ -18,20 +18,20 @@ Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skil
 Claude Code:
 
 ```
-/plugin install finance-procurement --marketplace baraninja/ai-verkstaden
+/plugin install finance-procurement --marketplace baraninja/skillverket
 ```
 
 Codex:
 
 ```
-codex plugin marketplace add baraninja/ai-verkstaden
+codex plugin marketplace add baraninja/skillverket
 codex plugin add finance-procurement@skillverket
 ```
 
 Gemini CLI:
 
 ```
-gemini skills install https://github.com/baraninja/ai-verkstaden.git --path plugins/finance-procurement/skills
+gemini skills install https://github.com/baraninja/skillverket.git --path plugins/finance-procurement/skills
 ```
 
 Övriga plattformar och detaljer: `docs/installation.md`.

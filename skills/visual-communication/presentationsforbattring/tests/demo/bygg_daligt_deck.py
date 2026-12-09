@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Bygger en avsiktligt dålig "innan"-presentation för demonstration och test av presentationsforbattring.
 
 Innehållet är FIKTIVT (Exempelkommun). Presentationen har typiska problem: punktväggar i tre nivåer,

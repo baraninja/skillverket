@@ -1,0 +1,29 @@
+Skillverket använder olika licenser för olika delar av repositoryt
+(licensmodell A, beslutad 2026-12-09). Se docs/licensmodell.md.
+
+  Programkod      Apache-2.0    LICENSES/Apache-2.0.txt
+                  tooling/, scripts i skills, shared/scripts/, tester,
+                  webbplatsens CSS och JavaScript, CI. Varje kodfil har
+                  huvudet "SPDX-License-Identifier: Apache-2.0".
+
+  Innehåll        CC-BY-4.0     LICENSES/CC-BY-4.0.txt
+                  SKILL.md, references/, mallar, exempel, testfall,
+                  dokumentation, källregistret i sources/ och galleriets
+                  texter. Varje skill anger sin licens i metadata.yaml.
+
+  Data            Källans villkor
+                  Geodata från SCB (CC0) och värden från SCB och Kolada.
+                  Projektets licenser omfattar inte datan. Se NOTICE.
+
+  Namn och logotyp
+                  Omfattas inte av licenserna. Se docs/varumarkespolicy.md.
+
+Bidrag tas emot enligt Developer Certificate of Origin 1.1 (DCO),
+se CONTRIBUTING.md.
+
+----------------------------------------------------------------------
+
+Skillverket uses different licences for different parts of the
+repository: Apache-2.0 for code, CC BY 4.0 for content, and each source's
+own terms for data. The project name is not licensed; see
+docs/varumarkespolicy.md. Contributions are accepted under the DCO 1.1.

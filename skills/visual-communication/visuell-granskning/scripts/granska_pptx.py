@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Strukturell och visuell granskning av en PowerPoint-presentation (pptx).
 
 Kontrollerar med python-pptx, utan att PowerPoint behövs:
@@ -49,7 +50,7 @@ except ImportError:  # pragma: no cover
     sys.exit(2)
 
 import pptx_forhandsvisning as pf  # noqa: E402  (delad: shared/scripts)
-from aiv_design import confusable_pairs, contrast_ratio, hex_to_rgb  # noqa: E402
+from skillverket_design import confusable_pairs, contrast_ratio, hex_to_rgb  # noqa: E402
 from siffror import compare, extract_numbers, read_expected  # noqa: E402
 
 EMU = pf.EMU_PT

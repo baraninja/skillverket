@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 """Enhetstester för visuell_brief.py."""
 from __future__ import annotations
 
@@ -59,7 +60,7 @@ def test_okant_uttryck_ger_fel_och_kontrastvarning():
     errors, warns = vb.review(spec, None)
     assert any("barock" in x for x in errors)
     assert any("ord" in x for x in warns)
-    import aiv_design as ad
+    import skillverket_design as ad
     t = ad.theme("institutionell", {"colors": {"text": "#BBBBBB"}})
     _, w2 = vb.review({"budskap": {"karnbudskap": "a", "uppmaning": "b"}, "malgrupper": [{}], "kanaler": [{"typ": "webb"}],
                        "uttryck": "institutionell", "motivering": "m", "granskning": [{}]}, t)

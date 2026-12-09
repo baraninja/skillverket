@@ -54,7 +54,7 @@ python scripts/workshopmaterial.py spec.json --pdf blad.pdf --svg-mapp ut/ --ppt
     --drawio blad.drawio --png-mapp ut/ --facilitator facilitator.pptx
 ```
 
-Skriptet använder de gemensamma modulerna `scripts/aiv_design.py`, `scripts/aiv_ritning.py` (scen som ritas till SVG, PPTX och draw.io) och `scripts/aiv_tryck.py` (PDF med inbäddade typsnitt och exakt textmätning via matplotlib). Rendera alltid resultatet och titta på det innan du lämnar över, till exempel PNG-filerna eller SVG med headless Chrome.
+Skriptet använder de gemensamma modulerna `scripts/skillverket_design.py`, `scripts/skillverket_ritning.py` (scen som ritas till SVG, PPTX och draw.io) och `scripts/skillverket_tryck.py` (PDF med inbäddade typsnitt och exakt textmätning via matplotlib). Rendera alltid resultatet och titta på det innan du lämnar över, till exempel PNG-filerna eller SVG med headless Chrome.
 :::
 
 ::: plattform m365

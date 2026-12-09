@@ -52,7 +52,7 @@ python scripts/utbildningsmodul.py --exempel > modul.json
 python scripts/utbildningsmodul.py modul.json --html modul.html --md modul.md --rapport kontroll.md
 ```
 
-Skriptet använder bara standardbiblioteket och `scripts/aiv_design.py` (färger, typsnitt, kontroll av kontrast). Det kontrollerar att varje scenario går att nå och avsluta, att termer finns i ordlistan och att källor finns, och stoppar vid fel. Öppna resultatet i en webbläsare (eller headless Chrome) och skriv ut till PDF för att kontrollera utskriftsläget.
+Skriptet använder bara standardbiblioteket och `scripts/skillverket_design.py` (färger, typsnitt, kontroll av kontrast). Det kontrollerar att varje scenario går att nå och avsluta, att termer finns i ordlistan och att källor finns, och stoppar vid fel. Öppna resultatet i en webbläsare (eller headless Chrome) och skriv ut till PDF för att kontrollera utskriftsläget.
 
 ## Utan verktyg
 

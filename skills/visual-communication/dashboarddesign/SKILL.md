@@ -114,5 +114,5 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: varje mått har definition
 - `references/kvalitetskriterier.md` – checklista inför leverans. Läs vid steg 6.
 - `references/excel-och-powerbi.md` – dashboards i Excel med Copilot (pivottabeller, diagram, utsnitt, villkorsstyrd formatering) och när Power BI passar bättre. Läs när användaren arbetar i Excel eller Power BI.
 - `templates/dashboardplan.md` – mall för syfte, målgrupp, nyckeltal och förvaltning.
-- `scripts/bygg_dashboard.py` – bygger dashboarden; `scripts/aiv_design.py` – gemensamma designuttryck, färger och kontrast.
+- `scripts/bygg_dashboard.py` – bygger dashboarden; `scripts/skillverket_design.py` – gemensamma designuttryck, färger och kontrast.
 - `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

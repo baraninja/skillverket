@@ -69,7 +69,7 @@ environments:
     produces: [text, md]
     fallback: Diagramval, färdig specifikation, färger, alt-text, tabell och integritetskontroller räknade för hand – inget diagram ritas.
 shared_files:
-  - scripts/aiv_design.py
+  - scripts/skillverket_design.py
 capability:
   base: 2
   enhanced: 3

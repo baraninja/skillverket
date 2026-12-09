@@ -1,6 +1,6 @@
 # Skillverket
 
-**En öppen, kvalitetssäkrad och leverantörsoberoende marketplace för AI-skills i offentlig sektor.**
+**Skillverket – en öppen, kvalitetssäkrad och leverantörsoberoende marketplace för AI-färdigheter i offentlig sektor.**
 
 Skillverket samlar arbetsmetoder, så kallade *skills*, för utredning, analys, statistik, styrning, kommunikation och verksamhetsutveckling i svenska kommuner, regioner och myndigheter. En skill är en mapp med instruktioner, metodstöd, mallar och exempel. En AI-assistent läser in skillen när den behövs. Samma metod fungerar i:
 
@@ -20,21 +20,21 @@ Se [docs/plattformar.md](docs/plattformar.md) för detaljer om vad som är verif
 **Claude Code**
 
 ```text
-/plugin marketplace add baraninja/ai-verkstaden
+/plugin marketplace add baraninja/skillverket
 /plugin install utredarens-verktygslada@skillverket
 ```
 
 **Codex**
 
 ```bash
-codex plugin marketplace add baraninja/ai-verkstaden
+codex plugin marketplace add baraninja/skillverket
 codex plugin add utredarens-verktygslada@skillverket
 ```
 
 **Gemini CLI**
 
 ```bash
-gemini skills install https://github.com/baraninja/ai-verkstaden.git --path plugins/utredarens-verktygslada/skills
+gemini skills install https://github.com/baraninja/skillverket.git --path plugins/utredarens-verktygslada/skills
 ```
 
 **Microsoft 365 Copilot:** ladda ner skillens zip från releasen eller webbplatsen. Välj sedan *Agenter → Fler agenter → Lägg till → Ladda upp skill* i Copilot Chat.
@@ -58,7 +58,7 @@ shared/policies/                Gemensamma principer som följer med varje paket
 sources/                        Källregister – en fil per metodkälla
 registry/                       Taxonomi, verktygslådor, roadmap, upstream-register, projektinställningar
 schemas/                        JSON-scheman för metadata, källor, testfall och upstream
-tooling/aiv/                    Validering, bygge, export, säkerhetsskanning, utvärdering, webbplats
+tooling/skillverket/                    Validering, bygge, export, säkerhetsskanning, utvärdering, webbplats
 plugins/                        GENERERAD: plugin-mappar för Claude Code, Codex och Gemini CLI
 .claude-plugin/, .agents/       GENERERAD: marketplace-manifest
 website/                        Webbplatsens stilmall, skript och textsidor
@@ -70,11 +70,11 @@ tests/                          Tester av verktygen och jämförande testkörnin
 
 ```bash
 uv venv .venv && uv pip install --python .venv/bin/python -r requirements.txt
-.venv/bin/python -m tooling.aiv validate            # strukturella kontroller
-.venv/bin/python -m tooling.aiv build               # register, paket, plugins, webbplats
-.venv/bin/python -m tooling.aiv check-reproducible  # bygg två gånger och jämför kontrollsummor
+.venv/bin/python -m tooling.skillverket validate            # strukturella kontroller
+.venv/bin/python -m tooling.skillverket build               # register, paket, plugins, webbplats
+.venv/bin/python -m tooling.skillverket check-reproducible  # bygg två gånger och jämför kontrollsummor
 .venv/bin/python -m pytest tests                    # tester av verktygen
-.venv/bin/python -m tooling.aiv eval --provider dry-run   # budgetuppskattning för modelltester
+.venv/bin/python -m tooling.skillverket eval --provider dry-run   # budgetuppskattning för modelltester
 ```
 
 Webbplatsen byggs till `dist/stable/site/` och kan öppnas direkt i en webbläsare eller hostas statiskt (GitHub Pages, Cloudflare Pages).
@@ -87,7 +87,13 @@ Varje skill har en statusnivå: kandidat, under utveckling, strukturellt verifie
 
 ## Licens
 
-**Föreslagen, inte beslutad:** CC BY 4.0 för innehåll (skills, dokumentation) och Apache-2.0 för verktyg. Se [docs/licensmodell.md](docs/licensmodell.md). Tills licensen är beslutad är repositoryt privat.
+- **Kod:** Apache-2.0 ([LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt)).
+- **Innehåll** (skills, referenser, mallar, dokumentation): CC BY 4.0 ([LICENSES/CC-BY-4.0.txt](LICENSES/CC-BY-4.0.txt)).
+- **Data** följer källans villkor, se [NOTICE](NOTICE).
+- **Namnet Skillverket** omfattas inte av licenserna, se [varumärkespolicyn](docs/varumarkespolicy.md).
+- **Bidrag** tas emot enligt Developer Certificate of Origin (DCO).
+
+Se [LICENSE](LICENSE) och [docs/licensmodell.md](docs/licensmodell.md).
 
 ## Styrning
 

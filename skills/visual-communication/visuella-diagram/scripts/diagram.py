@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Ritar visuella diagram från en JSON-specifikation med automatisk layout.
 
 Diagramtyper (fältet "typ"):
@@ -25,7 +26,7 @@ Exempel:
   python diagram.py spec.json --pptx diagram.pptx            # M365: bara PowerPoint
   python diagram.py --exempel simbana                         # skriv ut en exempelspecifikation
 
-Kräver Pythons standardbibliotek, aiv_design.py och aiv_ritning.py (samma mapp) samt python-pptx för PPTX.
+Kräver Pythons standardbibliotek, skillverket_design.py och skillverket_ritning.py (samma mapp) samt python-pptx för PPTX.
 Gör inga nätverksanrop och raderar inga filer. Licens CC BY 4.0 (Skillverket).
 """
 from __future__ import annotations
@@ -37,8 +38,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from aiv_design import check_theme, contrast_ratio, load_profile, mix, readable_text, text_width_pt, theme  # noqa: E402
-from aiv_ritning import Scene  # noqa: E402
+from skillverket_design import check_theme, contrast_ratio, load_profile, mix, readable_text, text_width_pt, theme  # noqa: E402
+from skillverket_ritning import Scene  # noqa: E402
 
 TYPER = ["flode", "simbana", "hierarki", "beslutstrad", "matris", "ekosystem", "kundresa", "tjanstekarta",
          "orsakslopp", "gantt", "fardplan", "beroenden", "raci"]

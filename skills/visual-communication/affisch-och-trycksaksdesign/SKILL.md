@@ -52,7 +52,7 @@ python scripts/trycksak.py affisch.json --pdf tryck.pdf --pdf-skarm skarm.pdf --
     --pptx redigerbar.pptx --rapport tryckrapport.md --text textversion.md
 ```
 
-Skriptet använder de gemensamma modulerna `scripts/aiv_design.py`, `scripts/aiv_ritning.py`, `scripts/aiv_tryck.py` (PDF med TrimBox och BleedBox, skär- och falsmärken, inbäddade typsnitt, exakt textmätning) och `scripts/aiv_qr.py` (QR-kodare utan externa paket). Grafisk profil läses med `--profil profil.json`.
+Skriptet använder de gemensamma modulerna `scripts/skillverket_design.py`, `scripts/skillverket_ritning.py`, `scripts/skillverket_tryck.py` (PDF med TrimBox och BleedBox, skär- och falsmärken, inbäddade typsnitt, exakt textmätning) och `scripts/skillverket_qr.py` (QR-kodare utan externa paket). Grafisk profil läses med `--profil profil.json`.
 :::
 
 ::: plattform m365

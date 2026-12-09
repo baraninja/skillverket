@@ -99,5 +99,5 @@ Minst: rubrikkedjan berättar historien, varje siffra finns i underlaget och har
 - `references/rorelse-och-interaktion.md` – övergångar, animationer, länkad dagordning, zoomliknande navigering och när rörelse ska undvikas. Läs vid steg 6.
 - `references/specifikation.md` – JSON-specifikationen för `scripts/bygg_presentation.py`, alla layouter och fält. Läs vid steg 6.
 - `references/kvalitetskriterier.md` – checklista för innehåll, design, tillgänglighet och rörelse. Läs vid steg 7.
-- `scripts/bygg_presentation.py` och `scripts/disposition.py` – skripten (python-pptx och `scripts/aiv_design.py`).
+- `scripts/bygg_presentation.py` och `scripts/disposition.py` – skripten (python-pptx och `scripts/skillverket_design.py`).
 - `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

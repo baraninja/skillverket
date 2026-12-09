@@ -12,7 +12,7 @@ Innehåll
 
 ```json
 {"type": "FeatureCollection",
- "aiv": {"format": "aiv-omradesextrakt-1", "niva": "deso", "indelning": "DeSO 2025",
+ "skillverket": {"format": "skillverket-omradesextrakt-1", "niva": "deso", "indelning": "DeSO 2025",
          "version": "2025_v2", "referensdatum": "20250101", "kalla": "SCB …",
          "forenkling_m": 12, "avrundning_m": 1, "antal": 159},
  "features": [{"type": "Feature",
@@ -64,7 +64,7 @@ Flaggor: `--kommun` (kan upprepas), `--lan`, `--regso` (RegSO-namn till DeSO), `
 | `etiketter` | `regso` = RegSO-namn i inzoomningen | inga |
 | `kontext` | Visa omgivande kommuner | `true` |
 | `registerrubrik` | Rubrik för registret i översiktskartan | "Områden" |
-| `uttryck` | Designuttryck i `aiv_design` | `datadriven` |
+| `uttryck` | Designuttryck i `skillverket_design` | `datadriven` |
 | `storlek` | `[bredd, höjd]` i punkter | `[1200, 840]` |
 | `metadata` | Fritt: tabell, URL, hämtdatum, beräkning | – |
 

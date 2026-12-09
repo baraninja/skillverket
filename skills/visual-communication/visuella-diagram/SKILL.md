@@ -74,7 +74,7 @@ python scripts/diagram.py spec.json --out diagram.svg --drawio diagram.drawio --
 python scripts/diagram.py spec.json --pptx diagram.pptx --pptx-format exakt   # bild i diagrammets storlek
 ```
 
-Layout och dragning finns i `scripts/dia_layout.py` (lagerlayout, träd, ortogonal dragning), diagramtyperna i `scripts/dia_typer.py`. Gemensamma moduler: `scripts/aiv_design.py` och `scripts/aiv_ritning.py`. SVG, draw.io och Mermaid kräver bara standardbiblioteket; PPTX kräver `python-pptx`.
+Layout och dragning finns i `scripts/dia_layout.py` (lagerlayout, träd, ortogonal dragning), diagramtyperna i `scripts/dia_typer.py`. Gemensamma moduler: `scripts/skillverket_design.py` och `scripts/skillverket_ritning.py`. SVG, draw.io och Mermaid kräver bara standardbiblioteket; PPTX kräver `python-pptx`.
 
 Rendera alltid SVG-filen till PNG och titta på den innan du lämnar över, till exempel med Chrome i headless-läge. Kontrollera att kopplingarna är lätta att följa, att etiketter sitter vid rätt koppling och att inget klipps.
 :::
@@ -147,5 +147,5 @@ Innehållet förs över oförändrat – placeringar, datum och beroenden ändra
 - `references/kvalitetskriterier.md` – checklista för innehåll, typspecifika krav, layout och tillgänglighet. Läs vid steg 6.
 - `references/powerpoint-copilot.md` – skriptvägen, SmartArt i PowerPoint och Gantt i Excel. Läs när användaren arbetar i Microsoft 365.
 - `templates/processintervju.md` – frågor för att samla underlag till simbanor och flöden.
-- `scripts/diagram.py`, `scripts/dia_typer.py`, `scripts/dia_layout.py` – skripten. `scripts/aiv_design.py` och `scripts/aiv_ritning.py` är gemensamma moduler.
+- `scripts/diagram.py`, `scripts/dia_typer.py`, `scripts/dia_layout.py` – skripten. `scripts/skillverket_design.py` och `scripts/skillverket_ritning.py` är gemensamma moduler.
 - `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 """Tester för deso-regso-kartors skript. Kör: python -m pytest skills/visual-communication/deso-regso-kartor/tests"""
 from __future__ import annotations
 
@@ -10,7 +11,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "scripts"))
 sys.path.insert(0, str(HERE.parents[3] / "shared" / "scripts"))
 
-import aiv_lokalkarta as L  # noqa: E402
+import skillverket_lokalkarta as L  # noqa: E402
 import deso_extrakt as de  # noqa: E402
 import deso_karta as dk  # noqa: E402
 import deso_koder as kod  # noqa: E402

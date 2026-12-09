@@ -22,8 +22,8 @@ Tack för att du vill bidra! Skillverket ska kunna utvecklas gemensamt av kommun
 2. Följ [docs/skillstandard.md](docs/skillstandard.md) och [docs/forfattarguide.md](docs/forfattarguide.md).
 3. Kör lokalt:
    ```bash
-   .venv/bin/python -m tooling.aiv validate
-   .venv/bin/python -m tooling.aiv build
+   .venv/bin/python -m tooling.skillverket validate
+   .venv/bin/python -m tooling.skillverket build
    .venv/bin/python -m pytest tests
    ```
 4. Checka in de genererade filerna (`plugins/`, `.claude-plugin/`, `.agents/`, `UPSTREAM_SOURCES.md`, `THIRD_PARTY_NOTICES.md`, `docs/katalog.md`, `docs/kompatibilitet.md`). CI kontrollerar att de är i synk.
@@ -50,7 +50,7 @@ Statusnivåer och vad som krävs för varje nivå beskrivs i [docs/kvalitetssyst
 
 ## Upphovsrätt för bidrag
 
-Genom att bidra intygar du att du har rätt att lämna bidraget och att det får licensieras under projektets licens (föreslagen: CC BY 4.0 för innehåll, Apache-2.0 för kod). Projektet använder Developer Certificate of Origin (DCO): signera dina commits med `git commit -s`. Om du bidrar i tjänsten ska din arbetsgivare ha godkänt det.
+Genom att bidra intygar du att du har rätt att lämna bidraget och att det får licensieras under projektets licenser: CC BY 4.0 för innehåll och Apache-2.0 för kod. Nya kodfiler ska börja med `SPDX-License-Identifier: Apache-2.0`. Projektet använder [Developer Certificate of Origin 1.1](https://developercertificate.org/) (DCO): signera varje commit med `git commit -s`. Raden `Signed-off-by` intygar att du har rätt att lämna bidraget enligt DCO. Om du bidrar i tjänsten ska din arbetsgivare ha godkänt det.
 
 ## Uppförandekod
 

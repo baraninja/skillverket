@@ -26,11 +26,11 @@ supports_skills:
 - malgruppsanpassning
 - workshopdesign
 - ai-agentutvardering
-- aiv-license-reviewer
-- aiv-method-reviewer
-- aiv-skill-creator
-- aiv-skill-importer
-- aiv-source-maintainer
+- skillverket-license-reviewer
+- skillverket-method-reviewer
+- skillverket-skill-creator
+- skillverket-skill-importer
+- skillverket-source-maintainer
 - visuell-kommunikationsstrategi
 supports_claims:
 - Författningar och myndighetsbeslut är inte upphovsrättsskyddade (1 kap. 9 §)

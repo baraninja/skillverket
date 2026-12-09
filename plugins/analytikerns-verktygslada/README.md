@@ -22,20 +22,20 @@ Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skil
 Claude Code:
 
 ```
-/plugin install analytikerns-verktygslada --marketplace baraninja/ai-verkstaden
+/plugin install analytikerns-verktygslada --marketplace baraninja/skillverket
 ```
 
 Codex:
 
 ```
-codex plugin marketplace add baraninja/ai-verkstaden
+codex plugin marketplace add baraninja/skillverket
 codex plugin add analytikerns-verktygslada@skillverket
 ```
 
 Gemini CLI:
 
 ```
-gemini skills install https://github.com/baraninja/ai-verkstaden.git --path plugins/analytikerns-verktygslada/skills
+gemini skills install https://github.com/baraninja/skillverket.git --path plugins/analytikerns-verktygslada/skills
 ```
 
 Övriga plattformar och detaljer: `docs/installation.md`.

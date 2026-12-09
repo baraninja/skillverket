@@ -10,9 +10,9 @@ license_or_reuse: Licenstexten är CC0 enligt Creative Commons policy; återge i
 last_checked: '2026-12-08'
 next_check: '2027-12-08'
 supports_skills:
-- aiv-license-reviewer
-- aiv-skill-importer
-- aiv-marketplace-publisher
+- skillverket-license-reviewer
+- skillverket-skill-importer
+- skillverket-marketplace-publisher
 supports_claims:
 - Vid delning ska upphovspersoner, upphovsrättsnotis, licenshänvisning, ansvarsfriskrivning och länk behållas om licensgivaren angett dem (avsnitt 3(a))
 - Den som bearbetar ska ange att materialet ändrats och att det licensieras under CC BY 4.0

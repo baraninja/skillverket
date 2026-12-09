@@ -9,13 +9,13 @@
                  │                          examples/ · scripts/ · tests/     │
                  │ shared/policies/   sources/   registry/*.yaml   schemas/   │
                  └───────────────┬──────────────────────────────────────────┘
-                                 │  python -m tooling.aiv validate
+                                 │  python -m tooling.skillverket validate
                                  ▼
                  ┌──────────────────────────────────────────────────────────┐
   KONTROLL       │ Agent Skills-spec · metadataschema · referenser · källor │
                  │ testfall · statusbelägg · säkerhetsskanning · storlekar   │
                  └───────────────┬──────────────────────────────────────────┘
-                                 │  python -m tooling.aiv build
+                                 │  python -m tooling.skillverket build
                                  ▼
                  ┌──────────────────────────────────────────────────────────┐
   NORMALISERAT   │ build/<kanal>/skills/<id>/  SKILL.md + resurser +          │
@@ -46,7 +46,7 @@ Arkitekturbesluten finns som korta ADR:er i `docs/adr/`. Här är de viktigaste:
 
 - **En plugin per kategori**, till exempel `research-analysis` och `public-administration`.
 - **En plugin per verktygslåda** (`registry/collections.yaml`), till exempel `utredarens-verktygslada`.
-- **`aiv-forvaltning`** innehåller interna förvaltningsskills. Den ingår inte i den publika katalogen.
+- **`skillverket-forvaltning`** innehåller interna förvaltningsskills. Den ingår inte i den publika katalogen.
 
 En skill kan ingå i flera plugins. Innehållet kopieras vid bygget och dupliceras aldrig i källan. I Claude Code får skills namnrymd per plugin (`plugin:skill`), så dubbletter krockar inte.
 
@@ -63,7 +63,7 @@ Varje skill har en källa men kan ha flera utgåvor (ADR-0008):
 ```text
 skills/<kat>/<id>/SKILL.md ── plattformsblock (::: plattform cli|m365) filtreras per grupp
                  platforms/<grupp>/  ── filer som bara ingår i gruppens utgåva
-shared/scripts, shared/assets ──── delade filer (shared_files), t.ex. aiv_design.py, geodata
+shared/scripts, shared/assets ──── delade filer (shared_files), t.ex. skillverket_design.py, geodata
 registry/platform-profiles.yaml ── filtyper och gränser per grupp + distributionsformer
         │
         ├─ build/<kanal>/cli/skills/<id>/  → plugins/ (Claude Code, Codex, Gemini CLI)
@@ -71,22 +71,22 @@ registry/platform-profiles.yaml ── filtyper och gränser per grupp + distrib
                                             dist/…/packages/m365-agent-builder|m365-app|m365-plugin/
 ```
 
-Demonstrationer (`tests/demo.yaml`) körs i det byggda CLI-paketet av `aiv demos` (galleriet `website/gallery/`) och av `pytest` (`tests/skills/`), som kontrollerar att filerna går att öppna.
+Demonstrationer (`tests/demo.yaml`) körs i det byggda CLI-paketet av `skillverket demos` (galleriet `website/gallery/`) och av `pytest` (`tests/skills/`), som kontrollerar att filerna går att öppna.
 
 ## Verktyg
 
 | Modul | Ansvar |
 |---|---|
-| `tooling/aiv/core.py` | Läsa skills, källor och taxonomi |
-| `tooling/aiv/validate.py` | Strukturella kontroller och statusbelägg |
-| `tooling/aiv/security.py` | Säkerhetsskanning |
-| `tooling/aiv/build.py` | Normaliserade paket, register, kontrollsummor, reproducerbarhet |
-| `tooling/aiv/platforms.py` | Plattformsadaptrar och marketplace-manifest |
-| `tooling/aiv/docsgen.py` | Genererade dokument (upstream, notices, katalog, kompatibilitet) |
-| `tooling/aiv/website.py` | Statisk webbplats |
-| `tooling/aiv/evaluate.py` | Funktionella och jämförande modelltester |
-| `tooling/aiv/watch.py` | Bevakning av upstream, länkar och källor |
-| `tooling/aiv/profiles.py` | Exportprofiler per plattformsgrupp: filurval, filtyper och gränser (ADR-0008) |
-| `tooling/aiv/m365check.py` | Kontroll av M365-app-paket, valfritt mot Microsofts JSON-scheman |
-| `tooling/aiv/geodata.py` | Genererar `shared/assets/geodata` från SCB:s öppna gränser och kodlistor |
-| `tooling/aiv/demos.py` | Kör skillsens demonstrationer och renderar galleriet |
+| `tooling/skillverket/core.py` | Läsa skills, källor och taxonomi |
+| `tooling/skillverket/validate.py` | Strukturella kontroller och statusbelägg |
+| `tooling/skillverket/security.py` | Säkerhetsskanning |
+| `tooling/skillverket/build.py` | Normaliserade paket, register, kontrollsummor, reproducerbarhet |
+| `tooling/skillverket/platforms.py` | Plattformsadaptrar och marketplace-manifest |
+| `tooling/skillverket/docsgen.py` | Genererade dokument (upstream, notices, katalog, kompatibilitet) |
+| `tooling/skillverket/website.py` | Statisk webbplats |
+| `tooling/skillverket/evaluate.py` | Funktionella och jämförande modelltester |
+| `tooling/skillverket/watch.py` | Bevakning av upstream, länkar och källor |
+| `tooling/skillverket/profiles.py` | Exportprofiler per plattformsgrupp: filurval, filtyper och gränser (ADR-0008) |
+| `tooling/skillverket/m365check.py` | Kontroll av M365-app-paket, valfritt mot Microsofts JSON-scheman |
+| `tooling/skillverket/geodata.py` | Genererar `shared/assets/geodata` från SCB:s öppna gränser och kodlistor |
+| `tooling/skillverket/demos.py` | Kör skillsens demonstrationer och renderar galleriet |

@@ -2,13 +2,13 @@
 
 **Datum:** 2026-12-08
 **Förslagsfil (inte införd i registret):** `upstream-visual.json` i agentens scratchpad. Den innehåller 22 poster: 19 nya repon och 3 tillägg till redan registrerade repon (`anthropics--skills`, `github--awesome-copilot`, `kesslernity--awesome-copilot-agent-skills`).
-**Status:** Preliminärt. Klassningen `ateranvandbar-efter-anpassning` gäller först efter att aiv-license-reviewer och aiv-security-reviewer har granskat materialet.
+**Status:** Preliminärt. Klassningen `ateranvandbar-efter-anpassning` gäller först efter att skillverket-license-reviewer och skillverket-security-reviewer har granskat materialet.
 
 **Omfång:** infografik, illustration, diagram, kartor/GIS, avancerad datavisualisering, instrumentpaneler (dashboards), scrollberättelser, visuell tillgänglighet, visuell granskning och distribution av skills i organisationer. Repon för PowerPoint, Excel och Word ingår inte, eftersom en annan inventering täcker dem.
 
 ## 1. Metod
 
-- Arbetssättet följer `aiv-upstream-scout` och `aiv-license-reviewer`. Allt hämtades via `gh api`: metadata, HEAD-SHA, rekursivt filträd, licensfil och innehåll. Inget har klonats, installerats eller körts.
+- Arbetssättet följer `skillverket-upstream-scout` och `skillverket-license-reviewer`. Allt hämtades via `gh api`: metadata, HEAD-SHA, rekursivt filträd, licensfil och innehåll. Inget har klonats, installerats eller körts.
 - Sex repon var förutbestämda. Övriga kandidater kom fram genom `gh search repos`, `gh search code --filename SKILL.md` och webbsökning. Sökorden var bland annat choropleth, mapclassify, colorbrewer, vega-lite, observable plot, echarts, scrollytelling, infographic, excalidraw, d2lang, d3-geo, maplibre, Gantt och plotly dashboard.
 - Kodsökningen avbröts av GitHubs gräns på 10 anrop per minut. Sökningarna på graphviz, wcag contrast, colorblind, alt text, service blueprint och isometric gav därför inga resultat och bör göras om.
 - Varje fynd är märkt med hur långt verifieringen gick:

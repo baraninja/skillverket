@@ -117,5 +117,5 @@ Gå igenom `references/kvalitetskriterier.md`. Minst:
 ::: plattform m365
 - `references/copilot-i-excel.md` – skills i Copilot i Excel, färdiga uppmaningar och begränsningar.
 :::
-- `scripts/bygg_excel.py` och `scripts/granska_xlsx.py` – skripten (openpyxl). `scripts/aiv_design.py` – gemensamma designtokens och färger.
+- `scripts/bygg_excel.py` och `scripts/granska_xlsx.py` – skripten (openpyxl). `scripts/skillverket_design.py` – gemensamma designtokens och färger.
 - `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

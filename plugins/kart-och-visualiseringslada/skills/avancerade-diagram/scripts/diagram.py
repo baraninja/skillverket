@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Avancerade diagram från en JSON-specifikation: SVG, interaktiv HTML, PNG och PDF.
 
 Diagramtyper: sankey, treemap, heatmap, kalender, befolkningspyramid, solfjader, scenarier, intervall,

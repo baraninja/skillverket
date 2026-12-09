@@ -2,7 +2,7 @@
 
 ## Uttryck
 
-Uttrycken kommer från `scripts/aiv_design.py` och är desamma som för PowerPoint (se `presentationsdesign`). För webben passar särskilt:
+Uttrycken kommer från `scripts/skillverket_design.py` och är desamma som för PowerPoint (se `presentationsdesign`). För webben passar särskilt:
 
 | Uttryck | Användning | Känsla |
 |---|---|---|

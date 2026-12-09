@@ -95,5 +95,5 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: kärnbudskap i en mening, 
 - `references/tillganglighet-och-klarsprak-i-bild.md` – kontrast, alt-text, text i bild, lättläst och språk. Läs i steg 6.
 - `references/kvalitetskriterier.md` – checklista före beställning. Läs i steg 7.
 - `templates/visuell-brief.md` och `templates/visuell-brief.json` – mallar för briefen.
-- `scripts/visuell_brief.py` – gör briefen till HTML och granskar den. `scripts/aiv_design.py` – designuttryck, kontrast och färger.
+- `scripts/visuell_brief.py` – gör briefen till HTML och granskar den. `scripts/skillverket_design.py` – designuttryck, kontrast och färger.
 - `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

@@ -58,7 +58,7 @@ environments:
     produces: [md, text]
     fallback: Bladplan, exakta formler, regler för villkorsstyrd formatering, diagramval, text till Om data och färdig specifikation – ingen arbetsbok skapas.
 shared_files:
-  - scripts/aiv_design.py
+  - scripts/skillverket_design.py
 capability:
   base: 2
   enhanced: 3

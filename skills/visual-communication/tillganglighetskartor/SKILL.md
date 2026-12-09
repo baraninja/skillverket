@@ -112,6 +112,6 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: metod och antaganden i bil
 ::: plattform m365
 - `references/office-tillganglighet.md` – tabeller i Excel, bilder i PowerPoint och Word. Läs när användaren arbetar i en Office-app.
 :::
-- `scripts/tillganglighetskarta.py`, `scripts/avstand.py` – skillens skript; `scripts/aiv_lokalkarta.py`, `scripts/aiv_design.py` – delade moduler (kartmotor och design).
+- `scripts/tillganglighetskarta.py`, `scripts/avstand.py` – skillens skript; `scripts/skillverket_lokalkarta.py`, `scripts/skillverket_design.py` – delade moduler (kartmotor och design).
 - `assets/geodata/kommuner.json` – omgivande kommuner (SCB, CC0).
 - `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

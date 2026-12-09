@@ -5,7 +5,7 @@
 
 | Kontroll | Resultat | Kommentar |
 |---|---|---|
-| Automatisk skanning (`python -m tooling.aiv scan`) utan fel | | |
+| Automatisk skanning (`python -m tooling.skillverket scan`) utan fel | | |
 | Inga dolda instruktioner, manipulerande formuleringar eller osynliga tecken | | |
 | Instruktioner kan inte få modellen att kringgå behörigheter eller läcka data | | |
 | Hantering av personuppgifter och sekretess beskrivs | | |

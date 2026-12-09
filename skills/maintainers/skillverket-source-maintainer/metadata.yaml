@@ -1,0 +1,47 @@
+id: skillverket-source-maintainer
+version: 0.1.1
+name:
+  sv: Källförvaltning (förvaltning)
+  en: Source maintainer (maintainers)
+summary:
+  sv: Bevakar källregistret – förfallna kontroller, länkar, lagändringar och myndighetsombildningar – och föreslår granskningsbara uppdateringar samt flaggar berörda skills.
+  en: Monitors the source register – overdue checks, links, legal changes and agency reorganisations – proposes reviewable updates and flags affected skills.
+category: maintainers
+tags: [källregister, bevakning, next_check, lagändringar, myndighetsombildning, länkkontroll, behover-uppdateras]
+audiences: [ai-utvecklare, verksamhetsutvecklare, utredare, jurister]
+example_prompts:
+  - Kör källbevakningen och föreslå uppdateringar.
+  - MSB har bytt namn – vilka skills och källor berörs?
+  - Har förordningen om konsekvensutredningar ändrats sedan senaste kontrollen?
+inputs:
+  - Bevakningsrapport eller känd förändring
+  - Tillgång till skal och webb (valfritt)
+outputs:
+  - Föreslagna ändringar i sources/*.yaml
+  - Lista över berörda skills med statusförslag
+  - Bevakningsrapport
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [shell, web_search, web_fetch, gh]
+risk:
+  class: medel
+  notes: Felaktiga uppdateringar av rättsliga källor sprids till många skills. Hanteras med krav på primärkällor och verifiering i sessionen, bevarad historik, förslag i stället för automatiska ändringar och juristgranskning av rättsliga förändringar.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [forordning-2024-183-konsekvensutredningar, forordning-2007-1244-upphavd, regeringen-pm-msb-blir-mcf-2025, regeringen-pm-nya-statskontoret-2025, regeringen-pm-digitaliseringsmyndigheten-2026, eu-ai-omnibus-2026-1744, upphovsrattslagen-1960-729]
+upstream: []
+related: [skillverket-upstream-scout, skillverket-method-reviewer, skillverket-public-sector-adapter, skillverket-skill-creator]
+license: CC-BY-4.0
+languages: [sv]
+internal: true
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.1, date: 2026-12-09, change: "Bytt id från aiv-* till skillverket-* och verktyget till tooling.skillverket."}
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

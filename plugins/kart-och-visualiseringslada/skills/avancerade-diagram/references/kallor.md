@@ -55,7 +55,7 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
 - **Color Universal Design (CUD) – How to make figures and presentations that are friendly to Colorblind people**, Ändrad 2008-02-15 och 2008-09-24. Masataka Okabe (Jikei Medical School) och Kei Ito (University of Tokyo) (2002-11-20) – https://jfly.uni-koeln.de/color/
   - Stöder: En palett med blått, himmelsblått, blågrönt, gult, orange, vermiljon och rödlila går att särskilja för personer med de vanligaste formerna av nedsatt färgseende
   - Stöder: Färg bör kompletteras med form, mönster eller direktetiketter
-  - Begränsning: Paletten visas som bild på sidan; hexvärdena i aiv_design.py (OKABE_ITO) är de allmänt använda värdena och har inte stämts av mot bilden pixel för pixel.
+  - Begränsning: Paletten visas som bild på sidan; hexvärdena i skillverket_design.py (OKABE_ITO) är de allmänt använda värdena och har inte stämts av mot bilden pixel för pixel.
 - **The Inflation Report projections: understanding the fan chart**, Bank of England Quarterly Bulletin 1998 Q1. Erik Britton, Paul Fisher och John Whitley, Bank of England (1998-03-01) – https://www.bankofengland.co.uk/quarterly-bulletin/1998/q1/the-inflation-report-projections-understanding-the-fan-chart
   - Stöder: Bank of England införde solfjäderdiagrammet (fan chart) för att visa en prognos som en sannolikhetsfördelning med band kring en central bana i stället för en enda linje
   - Begränsning: Kontrollerat via sidans sammanfattning; detaljer om bandens sannolikheter har inte lästs i fulltext. Ett band av scenarier (t.ex. SCB:s alternativa antaganden) är inte ett sannolikhetsintervall och ska märkas så.

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" font-family="&#x27;Segoe UI&#x27;, system-ui, Arial, sans-serif" role="img" aria-labelledby="kt kd">
 <title id="kt">Pendlingen i Skåne går mot Malmö, Lund och Helsingborg</title>
 <desc id="kd">Flödeskarta över Sveriges kommuner: Pendlare 2021. Källa: SCB, Förvärvsarbetande pendlare över kommungräns (tabell TAB5850, AM0207), 2021.</desc>
-<metadata id="aiv-karta">{&quot;typ&quot;: &quot;flode&quot;, &quot;niva&quot;: &quot;kommun&quot;, &quot;expected&quot;: 290, &quot;kalla&quot;: &quot;Källa: SCB, Förvärvsarbetande pendlare över kommungräns (tabell TAB5850, AM0207), 2021.&quot;, &quot;projektion&quot;: &quot;Projektion: SWEREF 99 TM (EPSG:3006).&quot;, &quot;warnings&quot;: [], &quot;unknown_codes&quot;: [], &quot;legend_entries&quot;: [&quot;10 000&quot;, &quot;5 000&quot;, &quot;1 000&quot;], &quot;flows&quot;: {&quot;n&quot;: 40}, &quot;drawn_codes&quot;: [&quot;0763&quot;, &quot;0764&quot;, &quot;0765&quot;, &quot;0767&quot;, &quot;1060&quot;, &quot;1082&quot;, &quot;1083&quot;, &quot;1214&quot;, &quot;1230&quot;, &quot;1231&quot;, &quot;1233&quot;, &quot;1256&quot;, &quot;1257&quot;, &quot;1260&quot;, &quot;1261&quot;, &quot;1262&quot;, &quot;1263&quot;, &quot;1264&quot;, &quot;1265&quot;, &quot;1266&quot;, &quot;1267&quot;, &quot;1270&quot;, &quot;1272&quot;, &quot;1273&quot;, &quot;1275&quot;, &quot;1276&quot;, &quot;1277&quot;, &quot;1278&quot;, &quot;1280&quot;, &quot;1281&quot;, &quot;1282&quot;, &quot;1283&quot;, &quot;1284&quot;, &quot;1285&quot;, &quot;1286&quot;, &quot;1287&quot;, &quot;1290&quot;, &quot;1291&quot;, &quot;1292&quot;, &quot;1293&quot;, &quot;1380&quot;, &quot;1381&quot;], &quot;footer&quot;: [&quot;Källa: SCB, Förvärvsarbetande pendlare över kommungräns (tabell TAB5850, AM0207), 2021.&quot;, &quot;Pendling inom kommunen och till kommuner utanför Skåne ingår inte.&quot;, &quot;Linjerna går mellan kommunernas etikettpunkter, inte mellan bostad och arbetsplats.&quot;, &quot;Gränser: SCB, Digitala gränser (CC0), förenklade. Projektion: SWEREF 99 TM (EPSG:3006).&quot;], &quot;unit&quot;: &quot;&quot;, &quot;title&quot;: &quot;Pendlingen i Skåne går mot Malmö, Lund och Helsingborg&quot;, &quot;variabel&quot;: &quot;Pendlare 2021&quot;, &quot;panels&quot;: [{&quot;namn&quot;: &quot;&quot;, &quot;missing&quot;: 0, &quot;suppressed&quot;: 0, &quot;n_values&quot;: 0}], &quot;values&quot;: {&quot;&quot;: {}}}</metadata>
+<metadata id="skillverket-karta">{&quot;typ&quot;: &quot;flode&quot;, &quot;niva&quot;: &quot;kommun&quot;, &quot;expected&quot;: 290, &quot;kalla&quot;: &quot;Källa: SCB, Förvärvsarbetande pendlare över kommungräns (tabell TAB5850, AM0207), 2021.&quot;, &quot;projektion&quot;: &quot;Projektion: SWEREF 99 TM (EPSG:3006).&quot;, &quot;warnings&quot;: [], &quot;unknown_codes&quot;: [], &quot;legend_entries&quot;: [&quot;10 000&quot;, &quot;5 000&quot;, &quot;1 000&quot;], &quot;flows&quot;: {&quot;n&quot;: 40}, &quot;drawn_codes&quot;: [&quot;0763&quot;, &quot;0764&quot;, &quot;0765&quot;, &quot;0767&quot;, &quot;1060&quot;, &quot;1082&quot;, &quot;1083&quot;, &quot;1214&quot;, &quot;1230&quot;, &quot;1231&quot;, &quot;1233&quot;, &quot;1256&quot;, &quot;1257&quot;, &quot;1260&quot;, &quot;1261&quot;, &quot;1262&quot;, &quot;1263&quot;, &quot;1264&quot;, &quot;1265&quot;, &quot;1266&quot;, &quot;1267&quot;, &quot;1270&quot;, &quot;1272&quot;, &quot;1273&quot;, &quot;1275&quot;, &quot;1276&quot;, &quot;1277&quot;, &quot;1278&quot;, &quot;1280&quot;, &quot;1281&quot;, &quot;1282&quot;, &quot;1283&quot;, &quot;1284&quot;, &quot;1285&quot;, &quot;1286&quot;, &quot;1287&quot;, &quot;1290&quot;, &quot;1291&quot;, &quot;1292&quot;, &quot;1293&quot;, &quot;1380&quot;, &quot;1381&quot;], &quot;footer&quot;: [&quot;Källa: SCB, Förvärvsarbetande pendlare över kommungräns (tabell TAB5850, AM0207), 2021.&quot;, &quot;Pendling inom kommunen och till kommuner utanför Skåne ingår inte.&quot;, &quot;Linjerna går mellan kommunernas etikettpunkter, inte mellan bostad och arbetsplats.&quot;, &quot;Gränser: SCB, Digitala gränser (CC0), förenklade. Projektion: SWEREF 99 TM (EPSG:3006).&quot;], &quot;unit&quot;: &quot;&quot;, &quot;title&quot;: &quot;Pendlingen i Skåne går mot Malmö, Lund och Helsingborg&quot;, &quot;variabel&quot;: &quot;Pendlare 2021&quot;, &quot;panels&quot;: [{&quot;namn&quot;: &quot;&quot;, &quot;missing&quot;: 0, &quot;suppressed&quot;: 0, &quot;n_values&quot;: 0}], &quot;values&quot;: {&quot;&quot;: {}}}</metadata>
 <defs><pattern id="skyddat" patternUnits="userSpaceOnUse" width="4" height="4" patternTransform="rotate(45)"><rect width="4" height="4" fill="#FFFFFF"/><line x1="0" y1="0" x2="0" y2="4" stroke="#6B6B6B" stroke-width="1.1"/></pattern>
 <clipPath id="c0"><rect x="368.7" y="30" width="560.6" height="560"/></clipPath>
 </defs>
@@ -166,29 +166,29 @@
 <polygon points="516,468.4 525.5,455.4 531.3,463.5" fill="#005A8D" fill-opacity="0.9"/>
 <path d="M516 468.4Q576.6 468.1 614.4 440.9" fill="none" stroke="#005A8D" stroke-width="10.00" stroke-opacity="0.72" stroke-linecap="round" data-kod="1280-1281" data-namn="Malmö → Lund" data-v="12 740" aria-label="Malmö till Lund: 12 740"/>
 <polygon points="625.8,432.7 616,446 610,437.7" fill="#005A8D" fill-opacity="0.9"/>
+<circle cx="430.2" cy="175.9" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
 <circle cx="800.5" cy="150.2" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
+<circle cx="712.3" cy="512.8" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
+<circle cx="709.1" cy="433.9" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
+<circle cx="465.1" cy="244.8" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
+<circle cx="532.4" cy="440.7" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
+<circle cx="648.6" cy="512" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
+<circle cx="526" cy="372.6" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
 <circle cx="509.2" cy="518.9" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
-<circle cx="508.8" cy="217.9" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
+<circle cx="808.9" cy="269.6" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
+<circle cx="470.7" cy="95.7" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
+<circle cx="509.2" cy="254.8" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
+<circle cx="572.9" cy="532.5" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
+<circle cx="565.3" cy="431.5" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
+<circle cx="532" cy="412.7" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
 <circle cx="625.8" cy="432.7" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
 <circle cx="512.8" cy="166.3" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
-<circle cx="565.3" cy="431.5" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
-<circle cx="526" cy="372.6" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
-<circle cx="709.1" cy="433.9" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
-<circle cx="584.5" cy="346.2" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
-<circle cx="648.6" cy="512" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
-<circle cx="430.2" cy="175.9" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
-<circle cx="712.3" cy="512.8" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
-<circle cx="470.7" cy="95.7" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
-<circle cx="572.9" cy="532.5" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
-<circle cx="532.4" cy="440.7" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
-<circle cx="516" cy="468.4" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
-<circle cx="808.9" cy="269.6" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
-<circle cx="489.9" cy="326.9" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
-<circle cx="572.9" cy="479.2" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
 <circle cx="695.5" cy="199.1" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
-<circle cx="532" cy="412.7" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
-<circle cx="465.1" cy="244.8" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
-<circle cx="509.2" cy="254.8" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
+<circle cx="489.9" cy="326.9" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
+<circle cx="584.5" cy="346.2" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
+<circle cx="508.8" cy="217.9" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
+<circle cx="516" cy="468.4" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
+<circle cx="572.9" cy="479.2" r="2.20" fill="#FFFFFF" stroke="#16202A" stroke-width="0.8"/>
 </g>
 <circle cx="516" cy="468.4" r="1.60" fill="#16202A" stroke="#FFFFFF" stroke-width="0.6"/>
 <text x="520" y="465.4" font-size="8.5" fill="#16202A" text-anchor="start" font-weight="700" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" paint-order="stroke">Malmö</text>

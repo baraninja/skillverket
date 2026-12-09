@@ -1,4 +1,4 @@
-<!-- Genererad av `python -m tooling.aiv build`. Redigera inte för hand. -->
+<!-- Genererad av `python -m tooling.skillverket build`. Redigera inte för hand. -->
 
 # Tredjepartsmaterial (Third-party notices)
 

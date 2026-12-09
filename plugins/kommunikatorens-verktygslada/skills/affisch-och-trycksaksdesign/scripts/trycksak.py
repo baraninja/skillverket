@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Bygger affischer, flygblad, roll-ups och foldrar som tryckfärdig PDF från en JSON-specifikation.
 
 Produkter (fältet "produkt"):
@@ -17,7 +18,7 @@ Utdata:
   --text FIL        textversion i Markdown (för webben och skärmläsare)
   --exempel         skriv ut en exempelspecifikation
 
-Kräver aiv_design.py, aiv_ritning.py, aiv_tryck.py och aiv_qr.py (samma mapp), matplotlib för PDF/PNG och
+Kräver skillverket_design.py, skillverket_ritning.py, skillverket_tryck.py och skillverket_qr.py (samma mapp), matplotlib för PDF/PNG och
 python-pptx för PPTX. Gör inga nätverksanrop och raderar inga filer. Licens CC BY 4.0 (Skillverket).
 
 Ärlig begränsning: PDF:en är RGB utan utdataprofil (inte PDF/X). Se tryckrapporten för vad tryckeriet behöver göra.
@@ -34,10 +35,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from aiv_design import check_theme, contrast_ratio, load_profile, mix, readable_text, theme  # noqa: E402
-from aiv_ritning import Scene  # noqa: E402
-import aiv_qr  # noqa: E402
-import aiv_tryck as tr  # noqa: E402
+from skillverket_design import check_theme, contrast_ratio, load_profile, mix, readable_text, theme  # noqa: E402
+from skillverket_ritning import Scene  # noqa: E402
+import skillverket_qr  # noqa: E402
+import skillverket_tryck as tr  # noqa: E402
 
 PRODUKTER = {"affisch": "A3", "flygblad": "A5", "rollup": "rollup-850", "folder": "A4"}
 PT_MM = 25.4 / 72
@@ -81,7 +82,7 @@ def min_storlek_for(avstand_m: float) -> float:
 
 def qr_min_mm(avstand_m: float, moduler: int) -> float:
     """QR-kodens minsta sida inklusive tyst zon: störst av 20 mm, avstånd/10 och 0,5 mm per modul."""
-    return max(20.0, avstand_m * 1000 / 10, aiv_qr.min_size_mm(moduler))
+    return max(20.0, avstand_m * 1000 / 10, skillverket_qr.min_size_mm(moduler))
 
 
 # ---------------------------------------------------------------- validering
@@ -248,12 +249,12 @@ class Layout:
         q = self.inn.get("qr")
         if not q:
             return 0
-        m = aiv_qr.qr_matrix(q["url"], q.get("niva", "M"))
+        m = skillverket_qr.qr_matrix(q["url"], q.get("niva", "M"))
         need = tr.mm(qr_min_mm(avstand, len(m)))
         if size_pt < need:
             size_pt = need
-        aiv_qr.draw_qr(sc, m, x, y, size_pt, dark="#000000", light="#FFFFFF")
-        self.qr_info = {"url": q["url"], **aiv_qr.info(q["url"], q.get("niva", "M")),
+        skillverket_qr.draw_qr(sc, m, x, y, size_pt, dark="#000000", light="#FFFFFF")
+        self.qr_info = {"url": q["url"], **skillverket_qr.info(q["url"], q.get("niva", "M")),
                         "storlek_mm": round(size_pt * PT_MM, 1), "min_mm": round(need * PT_MM, 1), "avstand_m": avstand}
         cy = y + size_pt + cap_size * 0.4
         if q.get("text"):
@@ -532,7 +533,7 @@ def rapport_md(spec, lay: Layout, k: dict, pdfk: dict | None, varn: list[str]) -
         L += ["", "## QR-kod", "", f"- Adress: {q['url']}",
               f"- Version {q['version']} ({q['moduler']} × {q['moduler']} moduler), felkorrigering {q['nivå']} ({q['återställning']})",
               f"- Tryckt storlek {q['storlek_mm']} mm inklusive tyst zon (minst {q['min_mm']} mm för läsavstånd {q['avstand_m']} m)",
-              "- Kodad med Skillverkets egen kodare (aiv_qr.py). **Testa den tryckta koden med minst två mobiler före tryck.**",
+              "- Kodad med Skillverkets egen kodare (skillverket_qr.py). **Testa den tryckta koden med minst två mobiler före tryck.**",
               "- Adressen står också i klartext under koden, så att den fungerar utan kamera."]
     L += ["", "## Före tryck – checklista", "",
           "- [ ] Fakta (datum, tider, adresser, telefonnummer) kontrollerade mot underlaget av ansvarig",
