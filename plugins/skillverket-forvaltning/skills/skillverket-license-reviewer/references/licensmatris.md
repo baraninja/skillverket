@@ -1,6 +1,6 @@
 # Licensmatris för Skillverket
 
-Utgångspunkt: projektets innehåll föreslås CC BY 4.0 och verktyg/kod Apache-2.0 (`docs/licensmodell.md`, ej beslutat).
+Utgångspunkt: projektets innehåll är CC BY 4.0 och verktyg/kod Apache-2.0 (licensmodell A, beslutad 2026-12-09, `docs/licensmodell.md`).
 
 | SPDX | Bearbeta in i CC BY 4.0-skill? | Villkor att uppfylla |
 |---|---|---|

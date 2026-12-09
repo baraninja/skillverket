@@ -14,7 +14,7 @@ Exempel:
     python pbi_tema.py skapa --profil profil.json --spec tillagg.json --ut tema.json
     python pbi_tema.py kontrollera tema.json [--schema reportThemeSchema-2.160.json]
 
-Endast Pythons standardbibliotek och skillverket_design. Inga nätverksanrop. Licens CC BY 4.0, Skillverket.
+Endast Pythons standardbibliotek och skillverket_design. Inga nätverksanrop. Licens Apache-2.0, Skillverket.
 """
 from __future__ import annotations
 

@@ -309,6 +309,8 @@ def validate_spdx(rep: Report):
             head = f.read_text(encoding="utf-8", errors="replace")[:400]
             if "SPDX-License-Identifier: Apache-2.0" not in head:
                 rep.err(str(f.relative_to(core.ROOT)), "saknar SPDX-huvud 'SPDX-License-Identifier: Apache-2.0'")
+            elif re.search(r"[Ll]icens(en)? CC[ -]BY", f.read_text(encoding="utf-8", errors="ignore")):
+                rep.err(str(f.relative_to(core.ROOT)), "kodfilen anger CC BY i texten men Apache-2.0 i SPDX-huvudet (licensmodell A: kod är Apache-2.0)")
 
 
 CHANGELOG_KEYS = {"version", "date", "change"}

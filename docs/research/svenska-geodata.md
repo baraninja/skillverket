@@ -26,7 +26,7 @@ Naturvårdsverket undersöktes inte närmare, eftersom SCB och Lantmäteriet är
 
 ## Nedladdade filer
 
-Filerna ligger i scratchpad (`/private/tmp/claude-501/s/870473572109/scratchpad/geodata/raw/`), en undermapp per nedladdning. De har bara lästs som data.
+Filerna ligger i scratchpad (en lokal arbetskatalog utanför repot), en undermapp per nedladdning. De har bara lästs som data.
 
 ### SCB Digitala gränser (`scb-digitala-granser-shape/`)
 
@@ -118,4 +118,4 @@ Regler:
 4. **Lantmäteriet** bör användas om någon med Geotorget-konto kan hämta årgångsfiler (CC BY 4.0, ange "© Lantmäteriet"). Det behövs för historiska län före 2007 och för exakta gränser.
 5. **GISCO** paketeras inte, eftersom villkoren bara tillåter icke-kommersiell användning. **Natural Earth** används bara som reserv för översiktskartor över län.
 
-Utkast till källregister (enligt `schemas/source.schema.json`, validerade) ligger i `/private/tmp/claude-501/s/870473572109/scratchpad/geodata/sources/`: `scb-digitala-granser`, `scb-lan-och-kommuner`, `scb-deso-regso`, `lantmateriet-kommun-lan-rike`, `eurostat-gisco-lau`, `natural-earth-admin1`. Kolada och PxWebApi finns redan i `sources/` (`kolada-api-v3`, `scb-pxwebapi-2`).
+Utkast till källregister (enligt `schemas/source.schema.json`, validerade) ligger i en lokal arbetskatalog: `scb-digitala-granser`, `scb-lan-och-kommuner`, `scb-deso-regso`, `lantmateriet-kommun-lan-rike`, `eurostat-gisco-lau`, `natural-earth-admin1`. Kolada och PxWebApi finns redan i `sources/` (`kolada-api-v3`, `scb-pxwebapi-2`).

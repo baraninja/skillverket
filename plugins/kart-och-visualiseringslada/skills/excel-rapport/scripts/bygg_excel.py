@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Bygg en Excel-rapport med dashboard (.xlsx) från en JSON-specifikation och en CSV-fil.
 
-Del av Skillverkets skill excel-rapport. Licens CC BY 4.0.
+Del av Skillverkets skill excel-rapport. Licens Apache-2.0.
 
 Arbetsboken får:
   - ett datablad som formaterad Excel-tabell (pivotklar, med namngivna områden per kolumn)

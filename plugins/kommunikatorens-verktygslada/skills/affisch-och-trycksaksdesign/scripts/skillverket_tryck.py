@@ -16,7 +16,7 @@ cmyk_naiv() ger bara en grov, profillös uppskattning för att hitta riskfärger
 Endast standardbiblioteket krävs för format, mått och färgberäkningar; matplotlib krävs för PDF/PNG
 och för exakt textmätning (annars används skillverket_design-uppskattningen).
 
-Licens CC BY 4.0 (Skillverket).
+Licens Apache-2.0 (Skillverket).
 """
 from __future__ import annotations
 

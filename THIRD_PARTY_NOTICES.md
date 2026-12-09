@@ -6,7 +6,9 @@ Skillverkets eget innehåll är självständigt utvecklat. Den här filen förte
 
 ## Bearbetat material som ingår i paket
 
-Inget externt material har kopierats eller bearbetats in i nuvarande skills.
+| Skill | Källa | Sökväg | Commit | Licens |
+|---|---|---|---|---|
+| affisch-och-trycksaksdesign | nayuki/QR-Code-generator | python/qrcodegen.py | `9a217d443937` | MIT |
 
 ## Externa skills som använts som inspiration eller metodreferens (inget kopierat innehåll)
 

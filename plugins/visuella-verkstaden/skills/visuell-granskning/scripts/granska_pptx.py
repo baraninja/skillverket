@@ -22,7 +22,7 @@ tydlig kvalitetsbrist), förbättring (rekommendation). Gränsvärden som inte �
 Skillverkets rekommendationer och kan ändras med flaggor.
 
 Inga nätverksanrop. Skriver bara till de filer och den mapp som anges.
-Källa: Skillverket, skills/visual-communication/visuell-granskning. Licens CC BY 4.0.
+Källa: Skillverket, skills/visual-communication/visuell-granskning. Licens Apache-2.0.
 """
 from __future__ import annotations
 

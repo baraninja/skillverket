@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Bygg ett professionellt och tillgängligt Word-dokument (.docx) från en JSON- eller Markdown-specifikation.
 
-Del av Skillverkets skill dokumentdesign. Licens CC BY 4.0.
+Del av Skillverkets skill dokumentdesign. Licens Apache-2.0.
 
 Dokumentet får riktig Word-struktur: inbyggda rubrikformat (Rubrik 1–3) med automatisk numrering,
 innehållsförteckning som fält (uppdateras när dokumentet öppnas), omslag, sidhuvud och sidfot med

@@ -16,7 +16,7 @@ Exempel:
   python bygg_infografik.py --exempel         # skriv ut en exempelspecifikation
 
 Kräver: Pythons standardbibliotek, skillverket_design.py och skillverket_ritning.py (samma mapp), python-pptx för PPTX.
-Gör inga nätverksanrop och raderar inga filer. Licens CC BY 4.0 (Skillverket).
+Gör inga nätverksanrop och raderar inga filer. Licens Apache-2.0 (Skillverket).
 """
 from __future__ import annotations
 

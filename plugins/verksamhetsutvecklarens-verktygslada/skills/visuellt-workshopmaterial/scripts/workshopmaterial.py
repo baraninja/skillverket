@@ -26,7 +26,7 @@ Exempel:
   python workshopmaterial.py spec.json --svg-mapp ut/ --drawio blad.drawio --png-mapp ut/
 
 Kräver skillverket_design.py, skillverket_ritning.py och skillverket_tryck.py (samma mapp), matplotlib för PDF/PNG och
-python-pptx för PPTX. Gör inga nätverksanrop och raderar inga filer. Licens CC BY 4.0 (Skillverket).
+python-pptx för PPTX. Gör inga nätverksanrop och raderar inga filer. Licens Apache-2.0 (Skillverket).
 """
 from __future__ import annotations
 
@@ -234,7 +234,7 @@ class Ritare:
         sc.line([(M, fot_y - tr.mm(2.5)), (W - M, fot_y - tr.mm(2.5))], stroke="#D9D9D9", sw=0.5)
         vanster = " · ".join(x for x in [self.ws.get("arrangor"), self.ws.get("titel"), self.ws.get("datum")] if x)
         tr.put_text(sc, M, fot_y, W * 0.5, vanster, self.s(8), color=t["muted"])
-        hoger = "Mall: Skillverket, CC BY 4.0" + (f" · Metod: {m['metod']}" if m.get("metod") else "")
+        hoger = "Mall: Skillverket" + (f" · Metod: {m['metod']}" if m.get("metod") else "")
         tr.put_text(sc, W * 0.45, fot_y, W * 0.55 - M, hoger, self.s(8), color=t["muted"], align="right")
         return M, top, W - 2 * M, fot_y - tr.mm(5) - top
 

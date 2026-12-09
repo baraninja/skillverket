@@ -3,7 +3,7 @@
 
 Egenritade, enkla geometriska ikoner (cirklar, rektanglar och polygoner i ett rutnät på 24 × 24).
 Eftersom ikonerna bara består av sådana grundformer kan de ritas likadant i SVG och som
-redigerbara former i PowerPoint. Licens CC BY 4.0 (Skillverket), ingen extern förlaga.
+redigerbara former i PowerPoint. Licens Apache-2.0 (Skillverket), ingen extern förlaga.
 
 Varje ikon är en lista av delar:
     ("c", cx, cy, r, roll)            cirkel

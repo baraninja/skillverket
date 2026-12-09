@@ -11,7 +11,7 @@ Exempel:
     python visuell_brief.py brief.json --html brief.html [--md brief.md]
     python visuell_brief.py --exempel > brief.json
 
-Endast Pythons standardbibliotek och skillverket_design. Inga nätverksanrop. Licens CC BY 4.0, Skillverket.
+Endast Pythons standardbibliotek och skillverket_design. Inga nätverksanrop. Licens Apache-2.0, Skillverket.
 """
 from __future__ import annotations
 

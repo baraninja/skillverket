@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Validera en grafisk profil (designtokens i JSON) och exportera den till Office, webb och diagram.
 
-Del av Skillverkets skill grafisk-profil. Licens CC BY 4.0.
+Del av Skillverkets skill grafisk-profil. Licens Apache-2.0.
 
 Underkommandon:
   validera   Kontrollerar kontrast (WCAG 2.2), färgseende i paletten, typsnitt med reserv och obligatoriska fält.

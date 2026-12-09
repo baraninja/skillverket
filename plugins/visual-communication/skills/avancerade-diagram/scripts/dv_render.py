@@ -2,7 +2,7 @@
 """Diagramtyper för avancerade diagram. Varje renderare tar en validerad specifikation och returnerar
 en Result med scen, datatabell, alt-text och varningar. Baksidorna (SVG, HTML, matplotlib) ritar scenen.
 
-Licens CC BY 4.0, Skillverket.
+Licens Apache-2.0, Skillverket.
 """
 from __future__ import annotations
 

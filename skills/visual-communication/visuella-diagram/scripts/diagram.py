@@ -27,7 +27,7 @@ Exempel:
   python diagram.py --exempel simbana                         # skriv ut en exempelspecifikation
 
 Kräver Pythons standardbibliotek, skillverket_design.py och skillverket_ritning.py (samma mapp) samt python-pptx för PPTX.
-Gör inga nätverksanrop och raderar inga filer. Licens CC BY 4.0 (Skillverket).
+Gör inga nätverksanrop och raderar inga filer. Licens Apache-2.0 (Skillverket).
 """
 from __future__ import annotations
 

@@ -18,7 +18,7 @@ Ut: mapp/slide-01.svg … + mapp/index.html (+ slide-01.png … med --png) + map
 Chrome söks i miljövariabeln SKILLVERKET_CHROME och i /Applications/Google Chrome.app. Inga
 nätverksanrop görs; Chrome startas med nätverksfunktioner avstängda och läser bara lokala filer.
 
-Källa: shared/scripts/pptx_forhandsvisning.py i Skillverket. Licens CC BY 4.0.
+Källa: shared/scripts/pptx_forhandsvisning.py i Skillverket. Licens Apache-2.0.
 """
 from __future__ import annotations
 

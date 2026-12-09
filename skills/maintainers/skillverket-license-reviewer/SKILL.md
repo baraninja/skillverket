@@ -19,7 +19,7 @@ Passar: inför import av en extern skill, när externa referenser, mallar eller 
 Passar inte:
 - Hela importflödet → `skillverket-skill-importer` (som använder denna granskning som grind).
 - Upphovsrättsfrågor i en kommuns eller myndighets egen verksamhet → jurist.
-- Själva licensvalet för Skillverket → förvaltningsgruppen (`docs/licensmodell.md` är en rekommendation, inte ett beslut).
+- Ändringar av Skillverkets licensmodell → ägaren och förvaltningsgruppen (modell A beslutades 2026-12-09, se `docs/licensmodell.md`).
 
 ## Grundregler
 

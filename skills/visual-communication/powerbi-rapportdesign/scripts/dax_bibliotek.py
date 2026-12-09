@@ -18,7 +18,7 @@ Exempel:
     python dax_bibliotek.py --exempel > spec.json
 
 Hittar aldrig på målvärden eller tröskelvärden: mål och skyddsgränser måste anges med källa i specifikationen.
-Endast Pythons standardbibliotek. Inga nätverksanrop. Licens CC BY 4.0, Skillverket.
+Endast Pythons standardbibliotek. Inga nätverksanrop. Licens Apache-2.0, Skillverket.
 """
 from __future__ import annotations
 

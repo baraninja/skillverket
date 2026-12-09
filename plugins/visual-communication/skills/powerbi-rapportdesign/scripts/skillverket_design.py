@@ -5,7 +5,7 @@ Endast Pythons standardbibliotek, så att modulen fungerar både i CLI-miljöer 
 Microsoft 365 Copilots kodmiljö (utan nätverk och utan paketinstallation).
 
 Används av skripten för presentationer, infografik, diagram, kartor, dashboards och
-visuell granskning. Källa: shared/scripts/skillverket_design.py i Skillverket. Licens CC BY 4.0.
+visuell granskning. Källa: shared/scripts/skillverket_design.py i Skillverket. Licens Apache-2.0.
 
 Exempel:
     from skillverket_design import theme, contrast_ratio, sequential

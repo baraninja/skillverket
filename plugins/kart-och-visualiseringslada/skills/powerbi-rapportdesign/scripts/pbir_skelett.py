@@ -20,7 +20,7 @@ versionMetadata 1.0.0 och definitionProperties 2.0.0. Men:
 Exempel:
     python pbir_skelett.py rapport.json --tema tema.json --modell ../Hemtjanst.SemanticModel --ut projekt/
 
-Endast Pythons standardbibliotek. Inga nätverksanrop. Licens CC BY 4.0, Skillverket.
+Endast Pythons standardbibliotek. Inga nätverksanrop. Licens Apache-2.0, Skillverket.
 """
 from __future__ import annotations
 

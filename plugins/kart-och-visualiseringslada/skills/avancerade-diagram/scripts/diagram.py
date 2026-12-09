@@ -16,7 +16,7 @@ Formatet styrs av filändelsen: .svg (vektor, direktetiketter), .html (friståen
 tooltips, tangentbordsnavigering, serieväxling, datatabell, CSV-nedladdning, ev. animering),
 .png och .pdf (matplotlib – fungerar utan webbläsare, t.ex. i Microsoft 365 Copilots kodmiljö).
 
-Endast Pythons standardbibliotek och matplotlib (för PNG/PDF). Inga nätverksanrop. Licens CC BY 4.0.
+Endast Pythons standardbibliotek och matplotlib (för PNG/PDF). Inga nätverksanrop. Licens Apache-2.0.
 """
 from __future__ import annotations
 
