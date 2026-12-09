@@ -166,7 +166,7 @@ def page(title: str, body: str, depth: int, current: str = "", description: str 
     content = body if full else f'<div class="wrap page">{body}</div>'
     year_note = E(S("generated"))
     return f"""<!DOCTYPE html>
-<html lang="{E(st['lang'])}" data-assets="{up}assets/">
+<html lang="{E(st['lang'])}" data-assets="{up}assets/" data-sprite="{asset(up, 'icons.svg')}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -185,11 +185,11 @@ def page(title: str, body: str, depth: int, current: str = "", description: str 
 <meta name="theme-color" content="#0e1512" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="{up}assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{up}assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{up}assets/tokens.css">
-<link rel="stylesheet" href="{up}assets/style.css">
+<link rel="stylesheet" href="{asset(up, 'tokens.css')}">
+<link rel="stylesheet" href="{asset(up, 'style.css')}">
 <link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="{up}assets/site.webmanifest">
-<script src="{up}assets/theme.js"></script>
+<script src="{asset(up, 'theme.js')}"></script>
 </head>
 <body>
 <a class="skip" href="#innehall">{E(S("skip"))}</a>
@@ -216,7 +216,7 @@ def page(title: str, body: str, depth: int, current: str = "", description: str 
 <div class="legal"><span>{E(S("licence_line"))}</span><span>{year_note}</span></div>
 </div></footer>
 <script type="application/json" id="sv-i18n">{json.dumps(js_strings, ensure_ascii=False).replace("</", "<\\/")}</script>
-<script src="{up}assets/site.js" defer></script>
+<script src="{asset(up, 'site.js')}" defer></script>
 </body>
 </html>
 """
@@ -301,7 +301,7 @@ def card_html(v: dict, sprite: str) -> str:
 
 
 def card(r: dict, tax: dict, up: str) -> str:
-    return card_html({k: E(str(v)) for k, v in card_values(r, tax, up).items()}, f"{up}assets/icons.svg")
+    return card_html({k: E(str(v)) for k, v in card_values(r, tax, up).items()}, asset(up, "icons.svg"))
 
 
 def cards(rs: list[dict], tax: dict, up: str, cls: str = "grid") -> str:
@@ -548,7 +548,7 @@ def catalog_page(records, tax) -> str:
     cats = [c for c in tax["categories"] if not c.get("internal")]
     cat_links = "".join(f'<li><a class="task" href="{E(c["id"])}/index.html"><span class="tile acc-{design.accent(c)}">{design.icon(design.icon_name(c))}</span>{E(loc(c))}'
                         f'<span class="arrow">{len([r for r in public if r["category"] == c["id"]])}</span></a></li>' for c in cats)
-    tpl = card_html({k: "{{" + k + "}}" for k in card_values(public[0], tax, "../")}, "../assets/icons.svg") if public else ""
+    tpl = card_html({k: "{{" + k + "}}" for k in card_values(public[0], tax, "../")}, asset("../", "icons.svg")) if public else ""
     issues = f"https://github.com/{core.project()['github_repo']}/issues/new/choose"
     skeleton = "".join('<li class="js-only"><div class="skeleton"></div></li>' for _ in range(6))
     return f"""
@@ -1015,6 +1015,18 @@ def designsystem_page(tax: dict, sample: dict | None) -> str:
 
 # ---------------------------------------------------------------- bygget
 
+# Filer under /assets/ cachas länge av webbläsare och CDN. Adressen får därför en version som räknas
+# fram ur innehållet, så att en ändrad fil alltid hämtas på nytt.
+VERSIONED_ASSETS = ("tokens.css", "style.css", "theme.js", "site.js", "icons.svg")
+_VERSIONS: dict[str, str] = {}
+
+
+def asset(up: str, name: str) -> str:
+    """Relativ adress till en fil i assets/, med innehållsversion om filen versioneras."""
+    v = _VERSIONS.get(name)
+    return f"{up}assets/{name}" + (f"?v={v}" if v else "")
+
+
 def write_assets(site: Path):
     """Kopierar statiska tillgångar och skriver genererade (tokens, ikoner, logotyper, manifest)."""
     assets = site / "assets"
@@ -1063,6 +1075,9 @@ def build_site(records: list[dict], out: Path):
         shutil.rmtree(site)
     site.mkdir(parents=True)
     write_assets(site)
+    _VERSIONS.clear()
+    for name in VERSIONED_ASSETS:
+        _VERSIONS[name] = core.sha256_file(site / "assets" / name)[:10]
     tax = core.taxonomy()
     reg = json.loads((out / "registry" / "collections.json").read_text(encoding="utf-8"))
     cols = reg["collections"]

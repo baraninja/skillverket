@@ -9,8 +9,9 @@
   try { T = JSON.parse(document.getElementById("sv-i18n").textContent); } catch (e) { /* standardtexter nedan */ }
   function t(k, fallback) { return T[k] || fallback || k; }
   var ASSETS = doc.getAttribute("data-assets") || "assets/";
+  var SPRITE = doc.getAttribute("data-sprite") || ASSETS + "icons.svg";
   function ico(name, size) {
-    return '<svg class="ico" width="' + (size || 16) + '" height="' + (size || 16) + '" aria-hidden="true" focusable="false"><use href="' + ASSETS + "icons.svg#i-" + name + '"></use></svg>';
+    return '<svg class="ico" width="' + (size || 16) + '" height="' + (size || 16) + '" aria-hidden="true" focusable="false"><use href="' + SPRITE + "#i-" + name + '"></use></svg>';
   }
   var live = document.createElement("div");
   live.className = "visually-hidden"; live.setAttribute("aria-live", "polite");

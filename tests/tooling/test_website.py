@@ -164,3 +164,12 @@ def test_omslag_och_accent_ar_stabila():
     assert design.accent({"id": "abc"}) == design.accent({"id": "abc"})
     assert design.accent({"id": "x", "accent": "plum"}) == "plum"
     assert design.icon_name({"id": "okand", "icon": "finns-inte"}) == "blocks"
+
+
+def test_assets_har_innehallsversion(tmp_path, monkeypatch, base_record):
+    """Långt cachade filer får en version ur innehållet, så att ändringar alltid når besökaren."""
+    site, pages = build_site(tmp_path, monkeypatch, [base_record])
+    for name in website.VERSIONED_ASSETS:
+        v = core.sha256_file(site / "assets" / name)[:10]
+        assert f"assets/{name}?v={v}" in pages["index.html"]
+    assert re.search(r'href="\.\./\.\./assets/style\.css\?v=[0-9a-f]{10}"', pages[f"skills/{base_record['id']}/index.html"])

@@ -482,3 +482,6 @@ html:not(.js) .js-only { display: none !important; }
   .toolbar .tools select { max-width: 9.5rem; }
   .topnote .wrap { gap: .2rem .6rem; }
 }
+@media (max-width: 479px) {
+  .pill-note { border-radius: var(--r-md); }
+}
