@@ -428,6 +428,69 @@ def category_illustration(cat: dict, fmt: str = "card", cls: str = "ill") -> str
             f'<g transform="translate({mx:.0f} {my:.0f}) scale({sc})">{_motif_svg(cat)}</g></svg>')
 
 
+def _m_map():
+    """Stiliserad karta (ingen verklig geografi): fält, väg och kartnålar."""
+    fields = ["M14 18 L70 10 L84 46 L30 58 Z", "M84 46 L70 10 L150 14 L160 52 Z", "M30 58 L84 46 L96 98 L20 100 Z",
+              "M84 46 L160 52 L166 100 L96 98 Z"]
+    fills = ["var(--c2)", "var(--ill-paper)", "var(--ill-paper)", "var(--c3)"]
+    out = (f'<rect x="16" y="14" width="154" height="92" rx="4" fill="var(--c2)" opacity=".6"/>'
+           + "".join(f'<path d="{d}" fill="{f}" stroke="var(--ill-line)" stroke-width="1.5" stroke-linejoin="round"/>' for d, f in zip(fields, fills))
+           + '<path d="M10 104 L10 8 L166 8 L170 104 Z" fill="none" stroke="none"/>')
+    out += _link("M40 84 C60 70 70 76 90 62 S130 40 140 30", True)
+    for x, y, f in ((40, 84, "var(--c1)"), (140, 30, "var(--c1)")):
+        out += f'<path d="M{x} {y} c-9 -10 -9 -22 0 -22 c9 0 9 12 0 22z" fill="{f}" {_LN}/><circle cx="{x}" cy="{y - 15}" r="3" fill="var(--ill-paper)"/>'
+    return out
+
+
+MOTIFS["map"] = _m_map
+
+
+def _toolbox(tones: list[str]) -> str:
+    """Öppen verktygslåda i ett 120×96-fält med ett block per skill."""
+    n = max(len(tones), 1)
+    tones = tones or ["var(--c3)"]
+    gap = 3
+    wb = min(14.0, (100 - (n - 1) * gap) / n)
+    x0 = 60 - (n * wb + (n - 1) * gap) / 2
+    out = '<path d="M42 50 V20 a6 6 0 0 1 6 -6 h24 a6 6 0 0 1 6 6 V50" fill="none" stroke="var(--ill-line)" stroke-width="4" stroke-linecap="round"/>'
+    for i, t in enumerate(tones):
+        h = 18 + (i * 7) % 20
+        out += f'<rect x="{x0 + i * (wb + gap):.1f}" y="{50 - h}" width="{wb:.1f}" height="{h + 20}" rx="2" fill="{t}" {_LN}/>'
+    out += _paper(4, 50, 112, 42) + '<rect x="48" y="64" width="24" height="9" rx="2" fill="var(--c1)" ' + _LN + '/>'
+    return out
+
+
+def collection_illustration(col: dict, member_categories: list[dict], fmt: str = "card", cls: str = "ill") -> str:
+    """Verktygslåda: motiv ur lådans huvudkategori (eller ``motif``) + en låda med ett block per skill.
+
+    ``member_categories`` är kategorin för varje skill i lådan, i lådans ordning. Blocken färgas efter
+    kategori: huvudkategorin i accentfärg, den näst vanligaste i mellanton, övriga neutralt.
+    """
+    from collections import Counter
+    ranked = [cid for cid, _ in Counter(c.get("id", "") for c in member_categories).most_common()]
+    main = next((c for c in member_categories if ranked and c.get("id") == ranked[0]), {"id": col.get("id", "")})
+    motif = col.get("motif") if col.get("motif") in MOTIFS else motif_name(main)
+    art = _m_icon(motif[5:]) if motif.startswith("icon:") else MOTIFS[motif]()
+    tone = {cid: ("var(--c1)", "var(--c2)")[i] if i < 2 else "var(--c3)" for i, cid in enumerate(ranked)}
+    box = _toolbox([tone[c.get("id", "")] for c in member_categories][:14])
+    if fmt == "banner":
+        w, h, sc = 1200, 200, 1.2      # motiv och låda ryms i de högra ~450 enheterna, som syns även på mobil
+        tx = w - 50 - 120 * sc
+        mx = tx - 30 - 180 * sc
+        par = "xMaxYMid slice"
+    else:
+        w, h, sc = 400, 140, .8
+        mx = 54
+        tx = mx + 180 * sc + 14
+        par = "xMidYMid slice"
+    my, ty = (h - 110 * sc) / 2 + 2, (h - 96 * sc) / 2 + 2
+    return (f'<svg class="{cls}" viewBox="0 0 {w} {h}" preserveAspectRatio="{par}" aria-hidden="true" focusable="false">'
+            f'{_backdrop(col.get("id", ""), w, h, (mx - 30, tx + 120 * sc + 30))}'
+            f'<g transform="translate({mx:.0f} {my:.0f}) scale({sc})">{art}</g>'
+            f'<g transform="translate({tx:.0f} {ty:.0f}) scale({sc})">{box}</g></svg>')
+
+
+
 # ---------------------------------------------------------------- isometrisk illustration
 
 _A = 26.0          # halv rutbredd

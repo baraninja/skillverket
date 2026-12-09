@@ -61,7 +61,8 @@ Typsnitten ligger lokalt i `website/assets/fonts/` med licenstexter, så att ing
 
 - **Hjältebilden** är en isometrisk verkstadsbänk med byggblock, dokument och diagram, ritad i kod (`design.hero_svg`). Ett block svävar långsamt över en tom plats. Animeringen stängs av vid `prefers-reduced-motion`.
 - **Kategoriillustrationerna** (`design.category_illustration`) följer formeln *glest geometriskt underlag + integrerat motiv + kategorins accentfärg*. Se nästa avsnitt.
-- **Omslagen** för verktygslådor (`design.cover`) är generativa: kvarts- och halvcirklar och block i lådans accentfärger. Samma id ger alltid samma bild.
+- **Verktygslådorna** (`design.collection_illustration`) använder samma system, kompletterat med en verktygslåda. Se nedan.
+- **Det geometriska omslaget** (`design.cover`) finns kvar som dekor i bidragsbandet på startsidan.
 - **Ikonerna** är ett eget linjeset med 36 ikoner på ett rutnät om 24 px. De samlas i en SVG-sprite (`assets/icons.svg`) och ärver textfärgen.
 
 ## Kategoriillustrationer
@@ -105,6 +106,18 @@ De första generativa omslagen för verksamhetsområdena var snygga men sa för 
 - En helt ny kategori får automatiskt ett reservmotiv: sin ikon på ett pappersark med modulblock, i sin accentfärg.
 
 Inget av detta kräver ändringar i komponentkoden, och `test_kategoriillustrationer` kontrollerar det.
+
+### Verktygslådor
+
+En verktygslådas illustration är **motiv + låda**:
+- **Motivet** hämtas från lådans huvudkategori, alltså den kategori som flest av lådans skills tillhör. Det kan också sättas med fältet `motif` i `registry/collections.yaml`.
+- **Lådan** innehåller ett block per skill. Blocken färgas efter skillens kategori: huvudkategorin i accentfärg, den näst vanligaste i mellanton och övriga neutralt. Lådans innehåll syns därmed i bilden.
+
+Två lådor delade huvudkategori och har därför fått egna motiv i `collections.yaml`:
+- **Kart- och visualiseringslådan** har en stiliserad karta. Den är dekorativ och visar ingen verklig geografi.
+- **Verksamhetsutvecklarens låda** har ett processflöde.
+
+Testet `test_verktygsladeillustrationer` stoppar bygget om två lådor skulle få samma motiv. En ny låda utan skills eller metadata får ändå en fungerande illustration.
 
 ## Designsystemet
 

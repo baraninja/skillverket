@@ -311,9 +311,16 @@ def cards(rs: list[dict], tax: dict, up: str, cls: str = "grid") -> str:
     return f'<ul class="{cls}">' + "".join(f"<li>{card(r, tax, up)}</li>" for r in rs) + "</ul>"
 
 
-def cover_card(obj: dict, href: str, title: str, text: str, meta: str, cls: str = "", key: str = "") -> str:
-    # Kategorier får en motivillustration, verktygslådor ett geometriskt omslag.
-    art = design.cover(key or obj["id"]) if cls == "kit" else design.category_illustration(obj)
+def kit_art(c: dict, records_by_id: dict, tax: dict, fmt: str = "card") -> str:
+    """Illustration för en verktygslåda, räknad ur kategorierna för lådans skills."""
+    cats = {x["id"]: x for x in tax["categories"]}
+    members = [cats.get(records_by_id[s]["category"], {"id": records_by_id[s]["category"]}) for s in c["skills"] if s in records_by_id]
+    return design.collection_illustration(c, members, fmt)
+
+
+def cover_card(obj: dict, href: str, title: str, text: str, meta: str, cls: str = "", key: str = "", art: str = "") -> str:
+    # Kategorier och verktygslådor får motivillustrationer; ``art`` skickas in för lådor.
+    art = art or (design.collection_illustration(obj, []) if cls == "kit" else design.category_illustration(obj))
     return (f'<article class="card cover-card {cls} acc-{design.accent(obj)}"{f" id={E(obj["id"])}" if cls == "kit" else ""}>{art}'
             f'<div class="body"><span class="count">{meta}</span><h3><a href="{E(href)}">{E(title)}</a></h3><p>{E(text)}</p></div></article>')
 
@@ -360,7 +367,7 @@ def home(records, tax, cols, roadmap, demos, platform_pages: set[str]) -> str:
     task_html = "".join(f'<li><a class="task" href="katalog/index.html?q={E(t["q"])}"><span class="tile acc-{design.ACCENTS[i % len(design.ACCENTS)]}">{design.icon(t.get("icon", "blocks"))}</span>'
                         f'{E(loc(t))}<span class="arrow">{design.icon("arrow", 18)}</span></a></li>' for i, t in enumerate(tasks))
     cat_html = "".join(f"<li>{cover_card(c, f'katalog/{c['id']}/index.html', loc(c), loc_field(c, 'description'), f'{len(by_cat[c['id']])} skills')}</li>" for c in cats)
-    kit_html = "".join(f"<li>{cover_card(c, f'verktygslador/{c['id']}/index.html', loc(c), loc_field(c, 'description'), f'{len([s for s in c['skills'] if s in by_id])} skills', 'kit')}</li>" for c in cols[:6])
+    kit_html = "".join(f"<li>{cover_card(c, f'verktygslador/{c['id']}/index.html', loc(c), loc_field(c, 'description'), f'{len([s for s in c['skills'] if s in by_id])} skills', 'kit', art=kit_art(c, by_id, tax))}</li>" for c in cols[:6])
     cases = []
     for uc in cfg.get("use_cases", []):
         used = [by_id[x] for x in uc.get("skills", []) if x in by_id]
@@ -784,7 +791,7 @@ def skill_page(r, tax, records_by_id, install_html, srcs, skill_dir: Path | None
 
 def collections_page(cols, records_by_id, tax) -> str:
     items = "".join(
-        f"<li>{cover_card(c, f'{c['id']}/index.html', loc(c), loc_field(c, 'description'), f'{len([s for s in c['skills'] if s in records_by_id])} skills · ' + ', '.join(tax['audiences'].get(a, a) for a in c.get('audiences', [])), 'kit')}</li>"
+        f"<li>{cover_card(c, f'{c['id']}/index.html', loc(c), loc_field(c, 'description'), f'{len([s for s in c['skills'] if s in records_by_id])} skills · ' + ', '.join(tax['audiences'].get(a, a) for a in c.get('audiences', [])), 'kit', art=kit_art(c, records_by_id, tax))}</li>"
         for c in cols)
     return (page_head("Verktygslådor", "Färdiga samlingar av skills för yrkesroller, verksamheter och arbetsprocesser. Installera en hel låda i stället för hela biblioteket.", "Samlingar")
             + f'<h2 class="visually-hidden">Alla verktygslådor</h2><ul class="grid">{items}</ul>')
@@ -805,7 +812,7 @@ def collection_page(c: dict, records_by_id: dict, tax: dict, m365_index: list[di
                f'<div role="tabpanel" id="kp-zip" aria-labelledby="kt-zip" hidden><p><a class="btn secondary" href="../../packages/collections/{E(c["id"])}.zip" download>{design.icon("download", 18)} {E(c["id"])}.zip</a></p></div>'
                + (f'<div role="tabpanel" id="kp-m365" aria-labelledby="kt-m365" hidden><p>{m365}</p><p class="small">Se <a href="../../administrator/index.html">sidan för IT-administratörer</a>.</p></div>' if m365 else "")
                + "</div>")
-    return (f'<div class="banner-cover acc-{design.accent(c)}">{design.cover(c["id"], 8, 2)}</div>'
+    return (f'<div class="banner-ill acc-{design.accent(c)}">{kit_art(c, records_by_id, tax, "banner")}</div>'
             + page_head(loc(c), E(loc_field(c, "description")), f"Verktygslåda · {len(rs)} skills",
                         [("../../index.html", "Start"), ("../index.html", "Verktygslådor"), ("", loc(c))],
                         f'<p class="small muted" style="margin-top:var(--s-3)">För: {E(roles)}</p>' if roles else "")
@@ -1000,7 +1007,7 @@ def designsystem_page(tax: dict, sample: dict | None) -> str:
 <h2>Ikoner</h2><ul class="swatches">{icons}</ul>
 <h2>Knappar</h2><div class="specimen btn-row"><a class="btn" href="#">Primär</a><a class="btn secondary" href="#">Sekundär</a><a class="btn ghost" href="#">Diskret</a><a class="btn sm" href="#">Liten</a></div>
 <h2>Status: mognad och risk</h2><div class="specimen"><p>{tiers}</p><p style="display:flex;gap:1rem;flex-wrap:wrap">{risks}</p></div>
-<h2>Kort</h2><ul class="grid"><li>{sample_card}</li><li>{cover_card({"id": "exempel-kategori"}, "#", "Ny kategori", "Omslag, ikon och färg genereras automatiskt.", "0 skills")}</li><li>{cover_card({"id": "exempel-lada"}, "#", "Ny verktygslåda", "Samma komponent, annan nyckel.", "Verktygslåda", "kit")}</li></ul>
+<h2>Kort</h2><ul class="grid"><li>{sample_card}</li><li>{cover_card({"id": "exempel-kategori"}, "#", "Ny kategori", "Omslag, ikon och färg genereras automatiskt.", "0 skills")}</li><li>{cover_card({"id": "exempel-lada"}, "#", "Ny verktygslåda", "Motiv och block räknas fram ur lådans skills.", "Verktygslåda", "kit")}</li></ul>
 <h2>Sökfält och filter</h2><div class="specimen"><form class="searchbar" role="search">{design.icon("search", 20)}<label class="visually-hidden" for="ds-q">Sök</label><input id="ds-q" type="search" placeholder="Sök …"><button class="btn sm" type="button">Sök</button></form>
 <div class="chips" style="margin-top:1rem"><button class="chip" type="button">Data och statistik {design.icon("close", 14)}</button><button class="chip" type="button">Risk: låg {design.icon("close", 14)}</button></div></div>
 <h2>Informationsrutor</h2>

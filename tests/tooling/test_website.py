@@ -196,3 +196,24 @@ def test_oberoendenotis_bara_pa_startsidan(tmp_path, monkeypatch, base_record):
     assert 'class="topnote"' in pages["index.html"]
     assert 'class="topnote"' not in pages["katalog/index.html"]
     assert "ingen myndighet" in pages["katalog/index.html"].lower() or "inte en myndighet" in pages["katalog/index.html"].lower()  # sidfoten
+
+
+def test_verktygsladeillustrationer():
+    """Varje verktygslåda får ett eget motiv och en låda med ett block per skill, utan bildfiler."""
+    import json
+    from collections import Counter
+    recs = {r["id"]: r for r in json.loads((core.ROOT / "dist" / "stable" / "registry" / "catalog.json").read_text(encoding="utf-8"))["skills"]} \
+        if (core.ROOT / "dist" / "stable" / "registry" / "catalog.json").exists() else {}
+    cats = {c["id"]: c for c in core.taxonomy()["categories"]}
+    motifs = []
+    for col in core.collections()["collections"]:
+        members = [cats[recs[s]["category"]] for s in col["skills"] if s in recs]
+        svg = design.collection_illustration(col, members)
+        assert svg == design.collection_illustration(col, members) and 'aria-hidden="true"' in svg
+        if members:
+            main = Counter(m["id"] for m in members).most_common(1)[0][0]
+            motifs.append(col.get("motif") or design.motif_name(cats[main]))
+    assert len(motifs) == len(set(motifs)), "två verktygslådor får samma motiv – sätt 'motif' i collections.yaml"
+    # Ny låda utan skills och utan metadata fungerar också.
+    assert design.collection_illustration({"id": "ny-lada"}, []).startswith("<svg")
+    assert design.collection_illustration({"id": "ny-lada"}, [{"id": "data-statistics"}] * 3, "banner").count("<rect") > 3
