@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Plockar ut siffror ur visuellt material och jämför dem med ett källunderlag.
 
 Läser pptx, docx, svg, html, md och txt. Känner igen svenska talformat: "12 345",

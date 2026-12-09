@@ -15,7 +15,7 @@
 - `--kontroll` räknar och skriver ut sammanfattning och varningar utan att skriva filer. `--help` visar alla flaggor.
 - Felkod 2 = fel i specifikationen (meddelandet säger vad som saknas).
 - Befolkning anges per kön som listor: `{"man": [...], "kvinnor": [...]}` med 101 värden (0, 1, …, 99, 100+) eller femårsklasser (0–4, …, öppen sista klass).
-- `designuttryck` (standard `institutionell`) väljer färger och typsnitt från `aiv_design`.
+- `designuttryck` (standard `institutionell`) väljer färger och typsnitt från `skillverket_design`.
 - Lägg `kalla` (källrad i diagrammet) och `datakalla` (tabell-id, hämtdatum, bearbetning) i varje specifikation.
 
 ## 2. komponenter.py

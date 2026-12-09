@@ -10,9 +10,9 @@ license_or_reuse: Licenstexten får återges oförändrad.
 last_checked: '2026-12-08'
 next_check: '2027-12-08'
 supports_skills:
-- aiv-license-reviewer
-- aiv-skill-importer
-- aiv-marketplace-publisher
+- skillverket-license-reviewer
+- skillverket-skill-importer
+- skillverket-marketplace-publisher
 supports_claims:
 - Vid vidarespridning ska mottagaren få en kopia av licensen, ändrade filer märkas, befintliga notiser behållas och innehållet i en NOTICE-fil följa med (avsnitt 4(a)–(d))
 - Licensen innehåller ett patentvillkor som upphör vid patentprocess (avsnitt 3)

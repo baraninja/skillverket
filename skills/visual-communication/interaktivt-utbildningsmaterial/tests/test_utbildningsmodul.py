@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 """Tester för utbildningsmodul.py. Kör: python -m pytest skills/visual-communication/interaktivt-utbildningsmaterial/tests"""
 from __future__ import annotations
 

@@ -1,6 +1,6 @@
 # Skillverkets skillstandard
 
-Version 1.0 · Gäller alla skills i `skills/`. Kontrolleras automatiskt av `python -m tooling.aiv validate`.
+Version 1.0 · Gäller alla skills i `skills/`. Kontrolleras automatiskt av `python -m tooling.skillverket validate`.
 
 Standarden bygger på den öppna specifikationen [Agent Skills](https://agentskills.io) och lägger till ett metadata-, käll-, test- och granskningskontrakt för offentlig sektor. En skill skrivs en gång och exporteras till alla målplattformar av byggsystemet.
 
@@ -105,7 +105,7 @@ Se `schemas/skill-metadata.schema.json` för fullständigt schema. Viktiga fält
 | `sources` | Id:n i `sources/`. Minst de källor som bär metodens centrala påståenden. |
 | `upstream` | Externa skills som använts, med commit-SHA och licens. |
 | `related` | Relaterade skills (befintliga eller i `registry/roadmap.yaml`). |
-| `license` | `CC-BY-4.0` för eget innehåll (föreslagen licens, se `docs/licensmodell.md`). |
+| `license` | `CC-BY-4.0` för eget innehåll. Kod i skillen licensieras Apache-2.0 via SPDX-huvud i filen, se `docs/licensmodell.md`. |
 
 ## 4. Källor
 
@@ -163,7 +163,7 @@ En skill har en källmapp men exporteras i en utgåva per plattformsgrupp. `cli`
 
 - **Plattformsblock.** Text som bara gäller en grupp står mellan markörerna `::: plattform cli` (eller `m365`, eller `cli m365`) och `:::`, var och en på egen rad. Det gemensamma står utanför blocken. Blocken kan inte nästlas.
 - **Plattformsspecifika filer.** Filer i `platforms/<grupp>/` kommer bara med i den gruppens utgåva, på samma relativa sökväg. Exempel: `platforms/m365/references/i-powerpoint.md` blir `references/i-powerpoint.md`.
-- **Delade filer.** Med `shared_files` i `metadata.yaml` tas filer från `shared/` med, till exempel `scripts/aiv_design.py` eller `assets/geodata/kommuner.json`. De hamnar på samma relativa sökväg i paketet. Kopiera aldrig delade filer in i skillmappen.
+- **Delade filer.** Med `shared_files` i `metadata.yaml` tas filer från `shared/` med, till exempel `scripts/skillverket_design.py` eller `assets/geodata/kommuner.json`. De hamnar på samma relativa sökväg i paketet. Kopiera aldrig delade filer in i skillmappen.
 - **Gränser.** De tillämpas vid export enligt `registry/platform-profiles.yaml`.
   - M365-utgåvan innehåller bara filtyper som både Copilot Chat och PowerPoint och Excel accepterar: `.md .txt .csv .json .xml .html .py .js`.
   - Andra filer, som `.svg`, `.png` och `.yaml`, utesluts automatiskt.
@@ -180,7 +180,7 @@ Visuella skills ska producera professionella, redigerbara resultat, inte bara ge
 
 1. **Metod eller produktion.** Ange om skillen är en metodskill eller en produktionsskill. En metodskill, som `processkartlaggning`, beskriver arbetssättet. En produktionsskill, som `visuella-diagram`, producerar filen. Hänvisa mellan dem med `related`.
 2. **Redigerbart först.** Föredra native-objekt: former, diagram och tabeller i pptx, docx och xlsx, eller SVG, draw.io och Mermaid. Använd rasterbilder bara när inget redigerbart alternativ finns.
-3. **Designuttryck.** Använd `shared/scripts/aiv_design.py` för designuttryck, färgskalor, kontrast, grid och svensk sifferformatering:
+3. **Designuttryck.** Använd `shared/scripts/skillverket_design.py` för designuttryck, färgskalor, kontrast, grid och svensk sifferformatering:
    - Designuttrycken är `institutionell`, `minimalistisk`, `vetenskaplig`, `redaktionell`, `pedagogisk`, `illustrativ`, `kreativ`, `datadriven` och `cinematisk`.
    - En grafisk profil i JSON ersätter färger och typsnitt. Se `grafisk-profil`.
 4. **Skript.** Skripten följer de här kraven:
@@ -196,7 +196,7 @@ Visuella skills ska producera professionella, redigerbara resultat, inte bara ge
    - läsordning
    - rörelse som respekterar `prefers-reduced-motion`
 7. **Rendera och granska.** I CLI-miljöer ska skillen be modellen rendera resultatet och granska det innan det lämnas över. Det kan göras med `scripts/` i `visuell-granskning`, eller till PNG via webbläsare.
-8. **Demonstrationer.** `tests/demo.yaml` listar kommandon som tar fram demonstrationsresultat för galleriet från specifikationer i `tests/demo/`. Byggsteget `aiv demos` kör dem och renderar förhandsvisningar. Demodata ska vara offentliga data med angiven källa eller tydligt märkta fiktiva exempel.
+8. **Demonstrationer.** `tests/demo.yaml` listar kommandon som tar fram demonstrationsresultat för galleriet från specifikationer i `tests/demo/`. Byggsteget `skillverket demos` kör dem och renderar förhandsvisningar. Demodata ska vara offentliga data med angiven källa eller tydligt märkta fiktiva exempel.
 
 ```yaml
 # tests/demo.yaml

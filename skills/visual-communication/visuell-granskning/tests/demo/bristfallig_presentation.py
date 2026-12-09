@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Demo: skapar en AVSIKTLIGT bristfällig presentation (fiktiv "Exempelkommun") och granskar den.
 
 Bristerna är inplanterade för att visa vad visuell-granskning hittar: saknad rubrik, textvägg,

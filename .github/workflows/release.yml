@@ -20,11 +20,11 @@ jobs:
         with:
           python-version: "3.13"
       - run: pip install -r requirements.txt
-      - run: python -m tooling.aiv validate
-      - run: python -m tooling.aiv build
-      - run: python -m tooling.aiv check-reproducible
+      - run: python -m tooling.skillverket validate
+      - run: python -m tooling.skillverket build
+      - run: python -m tooling.skillverket check-reproducible
       - name: Ändringslogg sedan förra taggen
-        run: python -m tooling.aiv.release_notes > release-notes.md
+        run: python -m tooling.skillverket.release_notes > release-notes.md
       - name: Paketera artefakter
         run: |
           cd dist/stable

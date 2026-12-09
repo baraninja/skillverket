@@ -15,7 +15,7 @@ Kör `python scripts/bygg_infografik.py --exempel` för en startfil och `--ikone
 | `fotnot` | nej | Beräkningar, avrundningar, definitioner. |
 | `avsandare` | nej | Organisation eller enhet i sidfoten. |
 | `format` | nej | `bild` eller `16:9` (960 × 540 pt), `kvadrat`, `a4-staende`, `a4-liggande`, `a3-staende`, `a3-liggande`, `lang` (flödande höjd). Standard `a4-staende`. |
-| `uttryck` | nej | Designuttryck från `aiv_design`: `institutionell`, `minimalistisk`, `vetenskaplig`, `redaktionell`, `pedagogisk`, `illustrativ`, `kreativ`, `datadriven`, `cinematisk`. |
+| `uttryck` | nej | Designuttryck från `skillverket_design`: `institutionell`, `minimalistisk`, `vetenskaplig`, `redaktionell`, `pedagogisk`, `illustrativ`, `kreativ`, `datadriven`, `cinematisk`. |
 | `profil` | nej | Grafisk profil i samma format som skillen `grafisk-profil`: `{"name": "…", "colors": {"primary": "#hex", "secondary": "#hex", "text": "#hex", "background": "#hex"}, "fonts": {"heading": "…", "body": "…"}}` eller en sökväg till en sådan JSON-fil. Kontrasten kontrolleras. |
 | `rubrikstil` | nej | `band` ger rubriken på färgat fält. |
 | `moduler` | ja | Lista med moduler (se nedan). |

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Approximativ förhandsvisning av PowerPoint-filer: pptx → en SVG per bild + kontaktark (HTML).
 
 Byggd för miljöer utan PowerPoint och LibreOffice. Läser presentationen med python-pptx
@@ -14,7 +15,7 @@ Användning:
     python pptx_forhandsvisning.py deck.pptx --out mapp/ --bilder 1,3-4 --skala 2
 
 Ut: mapp/slide-01.svg … + mapp/index.html (+ slide-01.png … med --png) + mapp/forhandsvisning.json.
-Chrome söks i miljövariabeln AIV_CHROME och i /Applications/Google Chrome.app. Inga
+Chrome söks i miljövariabeln SKILLVERKET_CHROME och i /Applications/Google Chrome.app. Inga
 nätverksanrop görs; Chrome startas med nätverksfunktioner avstängda och läser bara lokala filer.
 
 Källa: shared/scripts/pptx_forhandsvisning.py i Skillverket. Licens CC BY 4.0.
@@ -38,9 +39,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 try:  # gemensam textmätning om den finns bredvid skriptet
-    from aiv_design import text_width_pt as _aiv_text_width
+    from skillverket_design import text_width_pt as _skillverket_text_width
 except Exception:  # pragma: no cover - fristående användning
-    _aiv_text_width = None
+    _skillverket_text_width = None
 
 try:
     from lxml import etree
@@ -641,8 +642,8 @@ def measure(text: str, size: float, font: str, bold: bool) -> float:
             return f.getlength(text) * size / 100 * (1.06 if bold else 1.0)
         except Exception:
             pass
-    if _aiv_text_width:
-        return _aiv_text_width(text, size, font or "Calibri", bold)
+    if _skillverket_text_width:
+        return _skillverket_text_width(text, size, font or "Calibri", bold)
     return len(text) * size * 0.53 * (1.07 if bold else 1)
 
 
@@ -2085,8 +2086,8 @@ class ChartRenderer:
                 if showp:
                     parts.append(fmt_val(v / tot, "0%"))
                 lx, ly = cx + rr * math.cos(mid), cy + rr * math.sin(mid)
-                from_aiv = "#FFFFFF"
-                lbls.append(self.text(lx, ly + fs * 0.35, "; ".join(parts), fs, color=from_aiv))
+                from_skillverket = "#FFFFFF"
+                lbls.append(self.text(lx, ly + fs * 0.35, "; ".join(parts), fs, color=from_skillverket))
             a += sweep
         return "\n".join(out + lbls)
 
@@ -2206,7 +2207,7 @@ def render_slide(prs, slide, index: int, label_band: bool = True):
 # ------------------------------------------------------------------ PNG via Chrome
 
 def find_chrome() -> str | None:
-    env = os.environ.get("AIV_CHROME")
+    env = os.environ.get("SKILLVERKET_CHROME")
     for cand in ([env] if env else []) + ["/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
                                            "/Applications/Chromium.app/Contents/MacOS/Chromium"]:
         if cand and Path(cand).exists():
@@ -2286,7 +2287,7 @@ def main(argv=None) -> int:
                     "och valfritt PNG via lokal headless Chrome. " + ETIKETT + ".")
     ap.add_argument("pptx", help="presentation (.pptx)")
     ap.add_argument("--out", required=True, help="utmapp (skapas vid behov)")
-    ap.add_argument("--png", action="store_true", help="rendera även PNG med headless Chrome (AIV_CHROME eller standardsökväg)")
+    ap.add_argument("--png", action="store_true", help="rendera även PNG med headless Chrome (SKILLVERKET_CHROME eller standardsökväg)")
     ap.add_argument("--skala", type=float, default=1.0, help="pixeltäthet för PNG (1 = 96 dpi, 2 = 192 dpi)")
     ap.add_argument("--bilder", help="urval, t.ex. 1,3-5 (standard: alla)")
     ap.add_argument("--utan-markering", action="store_true", help="utelämna etikettremsan under varje bild")
@@ -2307,8 +2308,8 @@ def main(argv=None) -> int:
     chosen = parse_range(a.bilder, len(slides))
     chrome = find_chrome() if a.png else None
     if a.png and not chrome:
-        print("Varning: Chrome hittades inte (sätt AIV_CHROME). Bara SVG skrivs.", file=sys.stderr)
-    profile = tempfile.mkdtemp(prefix="aiv-chrome-") if chrome else ""
+        print("Varning: Chrome hittades inte (sätt SKILLVERKET_CHROME). Bara SVG skrivs.", file=sys.stderr)
+    profile = tempfile.mkdtemp(prefix="skillverket-chrome-") if chrome else ""
     summary = []
     total_warn = Counter()
     for i in chosen:

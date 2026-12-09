@@ -14,7 +14,7 @@ Läs när du skriver JSON-specifikationen (steg 3). `python scripts/workshopmate
 | Fält | Krav | Beskrivning |
 |---|---|---|
 | `workshop.titel`, `workshop.datum`, `workshop.arrangor`, `workshop.plats` | valfria | Visas i bladens sidfot och på titelbilden |
-| `uttryck` | valfritt | Designuttryck ur `aiv_design` (standard `pedagogisk`) |
+| `uttryck` | valfritt | Designuttryck ur `skillverket_design` (standard `pedagogisk`) |
 | `format` | valfritt | `A3` (standard), `A4`, `A2`, `A1` eller t.ex. `500x700mm` |
 | `liggande` | valfritt | `true` (standard) eller `false` |
 | `material` | krav | Lista med blad, se nedan |

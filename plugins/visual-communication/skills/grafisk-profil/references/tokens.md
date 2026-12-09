@@ -65,7 +65,7 @@ Office byter tyst ut ett typsnitt som saknas. Ange därför alltid reservtypsnit
 
 ## Hur andra skills använder profilen
 
-- `aiv_design.theme(uttryck, profil)` ersätter uttryckets accentfärg (primary), andrafärg (secondary), text, dämpad text, bakgrund, panel, typsnitt och palett med profilens värden. Det gäller alla visuella skills som använder den gemensamma modulen.
+- `skillverket_design.theme(uttryck, profil)` ersätter uttryckets accentfärg (primary), andrafärg (secondary), text, dämpad text, bakgrund, panel, typsnitt och palett med profilens värden. Det gäller alla visuella skills som använder den gemensamma modulen.
 - `dokumentdesign`: `bygg_dokument.py --profil profil.json` sätter formatmallar, tema och typografisk skala.
 - `excel-rapport`: `bygg_excel.py --profil profil.json` sätter färger, typsnitt och diagrampalett.
 - matplotlib: `plt.style.use("<namn>.mplstyle")`, eller läs `<namn>-matplotlib.json` och `rcParams.update(...)`.

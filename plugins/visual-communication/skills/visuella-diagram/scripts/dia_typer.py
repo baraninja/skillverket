@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 """Byggare per diagramtyp för diagram.py. Varje byggare ritar i d.c (lokala koordinater) och sätter d.mermaid.
 
 Licens CC BY 4.0 (Skillverket).
@@ -8,8 +9,8 @@ import math
 from collections import defaultdict
 from datetime import date, timedelta
 
-from aiv_design import fmt_number, mix, readable_text, text_width_pt, wrap
-from aiv_ritning import Scene, bezier, box_overlap, segment_hits_box
+from skillverket_design import fmt_number, mix, readable_text, text_width_pt, wrap
+from skillverket_ritning import Scene, bezier, box_overlap, segment_hits_box
 
 
 def _seg_hits(u, v, box):

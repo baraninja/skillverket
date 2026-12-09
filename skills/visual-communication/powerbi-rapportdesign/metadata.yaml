@@ -65,7 +65,7 @@ environments:
     produces: [text, md]
     fallback: Rapportplan, tema-JSON, DAX-mått, handräknad kontrasttabell och steg i Power BI Desktop som text – inga filer kontrolleras.
 shared_files:
-  - scripts/aiv_design.py
+  - scripts/skillverket_design.py
 capability:
   base: 2
   enhanced: 3

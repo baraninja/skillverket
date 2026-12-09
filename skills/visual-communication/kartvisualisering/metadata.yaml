@@ -65,7 +65,7 @@ environments:
     produces: [text, md]
     fallback: Kodmatchningsplan, klassgränser beräknade på givna värden, färger, teckenförklaringstext, tabell och färdig specifikation – ingen karta ritas.
 shared_files:
-  - scripts/aiv_design.py
+  - scripts/skillverket_design.py
   - scripts/klassindelning.py
   - assets/geodata/kommuner.json
   - assets/geodata/lan.json

@@ -22,7 +22,7 @@ jobs:
       - name: Kontrollera upstream, länkar och förfallna källkontroller
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python -m tooling.aiv.watch --out watch-report.md
+        run: python -m tooling.skillverket.watch --out watch-report.md
       - uses: actions/upload-artifact@v5
         with:
           name: watch-report

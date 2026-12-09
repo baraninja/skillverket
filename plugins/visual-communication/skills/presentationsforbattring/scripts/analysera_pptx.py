@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Analyserar en befintlig PowerPoint-presentation (.pptx) och föreslår förbättringar i prioritetsordning.
 
 Per bild: antal ord och textmängd, minsta teckenstorlek (ärvd storlek och autopassning räknas in),
@@ -28,13 +29,13 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 for _p in HERE.parents:
-    if (_p / "shared" / "scripts" / "aiv_design.py").exists():
+    if (_p / "shared" / "scripts" / "skillverket_design.py").exists():
         sys.path.append(str(_p / "shared" / "scripts"))
         break
 try:
-    from aiv_design import contrast_ratio, mix
+    from skillverket_design import contrast_ratio, mix
 except ImportError:  # pragma: no cover
-    sys.exit("Fel: aiv_design.py saknas. Den ska ligga i samma mapp som skriptet (scripts/).")
+    sys.exit("Fel: skillverket_design.py saknas. Den ska ligga i samma mapp som skriptet (scripts/).")
 try:
     from lxml import etree
     from pptx import Presentation

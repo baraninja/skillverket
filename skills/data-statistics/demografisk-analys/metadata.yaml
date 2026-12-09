@@ -69,7 +69,7 @@ environments:
     produces: [text, md]
     fallback: Komponenter och försörjningskvot räknade på givna tal, antagandetabell, scenarioplan och färdig specifikation – ingen framskriven folkmängd.
 shared_files:
-  - scripts/aiv_design.py
+  - scripts/skillverket_design.py
 capability:
   base: 2
   enhanced: 3

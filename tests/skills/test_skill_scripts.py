@@ -1,7 +1,8 @@
+# SPDX-License-Identifier: Apache-2.0
 """Kör varje skills demonstrationer (tests/demo.yaml) som produktionstester.
 
 Varje demo körs i en kopia av skillens byggda CLI-paket (med delade filer på plats), precis som
-`aiv demos`, men utan galleri och utan rendering. Testet kontrollerar att skriptet lyckas och att
+`skillverket demos`, men utan galleri och utan rendering. Testet kontrollerar att skriptet lyckas och att
 utfilerna går att öppna: pptx/docx/xlsx med respektive bibliotek, SVG som XML, HTML som HTML,
 PNG som PNG och JSON som JSON. Skillsens egna enhetstester (skills/**/tests/test_*.py) körs separat.
 """
@@ -19,8 +20,8 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 sys.dont_write_bytecode = True
 
-from tooling.aiv import core  # noqa: E402
-from tooling.aiv.build import normalized_package  # noqa: E402
+from tooling.skillverket import core  # noqa: E402
+from tooling.skillverket.build import normalized_package  # noqa: E402
 
 DEMOS = []
 for s in core.discover_skills():
@@ -67,7 +68,7 @@ def test_demo_produces_valid_files(skill, demo, tmp_path):
     out.mkdir()
     cmd = [str(c).replace("{python}", sys.executable).replace("{out}", str(out)) for c in demo["command"]]
     env = {**os.environ, "PYTHONPATH": os.pathsep.join([str(pkg / "scripts"), str(core.SHARED_DIR / "scripts")]),
-           "PYTHONDONTWRITEBYTECODE": "1", "MPLBACKEND": "Agg", "AIV_DEMO": "1"}
+           "PYTHONDONTWRITEBYTECODE": "1", "MPLBACKEND": "Agg", "SKILLVERKET_DEMO": "1"}
     r = subprocess.run(cmd, cwd=pkg, capture_output=True, text=True, timeout=600, env=env)
     assert r.returncode == 0, f"{' '.join(cmd)}\n{r.stdout[-2000:]}\n{r.stderr[-2000:]}"
     for name in demo.get("outputs", []):

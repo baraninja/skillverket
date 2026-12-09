@@ -20,7 +20,7 @@ Varje skill har en riskklass (låg, medel, hög). Högriskskills berör personup
 
 ## Automatiska kontroller
 
-`tooling/aiv/security.py` körs i valideringen och i CI. Den letar efter:
+`tooling/skillverket/security.py` körs i valideringen och i CI. Den letar efter:
 - Hemligheter (API-nycklar, tokens, privata nycklar) och svenska personnummer.
 - Promptinjektionsmönster och dolda HTML-kommentarer i skillfiler. Testunderlag i `tests/` undantas avsiktligt, eftersom testerna prövar att skillen motstår injektion.
 - Osynliga och riktningsstyrande Unicode-tecken.

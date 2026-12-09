@@ -160,5 +160,5 @@ Rubrikfärgen sänks automatiskt till textfärg om kontrasten understiger 4,5:1.
 - `references/layoutprinciper.md` – typografi, hierarki, luft, rutor, tabeller och diagram i dokument, visuella beslutsunderlag och presentation till dokument. Läs vid steg 2–3.
 - `references/spec-format.md` – alla fält och blocktyper i JSON och Markdown med exempel. Läs vid steg 4.
 - `references/kvalitetskriterier.md` – checklista för struktur, tillgänglighet, källor och utskrift. Läs vid steg 6.
-- `scripts/bygg_dokument.py` och `scripts/granska_docx.py` – skripten (python-docx; matplotlib för diagram). `scripts/aiv_design.py` – gemensamma designtokens och kontrastberäkning.
+- `scripts/bygg_dokument.py` och `scripts/granska_docx.py` – skripten (python-docx; matplotlib för diagram). `scripts/skillverket_design.py` – gemensamma designtokens och kontrastberäkning.
 - `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

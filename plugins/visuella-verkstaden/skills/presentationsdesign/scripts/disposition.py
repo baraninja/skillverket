@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Gör om en disposition eller rapport i Markdown till ett utkast till presentationsspecifikation (JSON).
 
 Utkastet är en startpunkt för bygg_presentation.py – inte en färdig presentation. Skriptet

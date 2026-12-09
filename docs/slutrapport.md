@@ -21,13 +21,13 @@ skills/<kategori>/<skill>/   SKILL.md, metadata.yaml, references/, templates/, e
 sources/*.yaml               källregister, en fil per källa
 registry/                    taxonomi, roadmap, verktygslådor, upstream-register
 shared/policies/             gemensamma principer som byggs in i varje skill
-tooling/aiv/                 validering, säkerhetsskanning, bygg, export, webbplats, utvärdering, bevakning
+tooling/skillverket/                 validering, säkerhetsskanning, bygg, export, webbplats, utvärdering, bevakning
 plugins/                     genererade plugins (Claude Code, Codex, Gemini), incheckade
 .claude-plugin/, .agents/    genererade marknadsplatsmanifest
 dist/                        byggresultat: zip-paket, M365-paket, register, webbplats (ej incheckat)
 ```
 
-Kommandon: `python -m tooling.aiv validate | scan | build | eval | check-reproducible` och `python -m tooling.aiv.watch`. Se [arkitektur.md](arkitektur.md).
+Kommandon: `python -m tooling.skillverket validate | scan | build | eval | check-reproducible` och `python -m tooling.skillverket.watch`. Se [arkitektur.md](arkitektur.md).
 
 ## 3. Viktiga designbeslut
 
@@ -77,7 +77,7 @@ Externa repositories lästes bara via README och API. Inget klonades eller körd
 | HR och kompetensförsörjning | 4 | kompetensförsörjningsanalys, sjukfrånvaroanalys, arbetsmiljöanalys, rekryteringsprofil |
 | Välfärd och samhällsservice | 3 | risk- och sårbarhetsanalys, äldreomsorgsanalys, skolresultatanalys |
 | Samarbete och vardagsproduktivitet | 2 | workshopdesign, mötessammanfattning |
-| Intern förvaltning | 11 | aiv-skill-creator, aiv-upstream-scout, aiv-skill-importer, aiv-method-reviewer, aiv-public-sector-adapter, aiv-license-reviewer, aiv-security-reviewer, aiv-skill-evaluator, aiv-platform-exporter, aiv-source-maintainer, aiv-marketplace-publisher |
+| Intern förvaltning | 11 | skillverket-skill-creator, skillverket-upstream-scout, skillverket-skill-importer, skillverket-method-reviewer, skillverket-public-sector-adapter, skillverket-license-reviewer, skillverket-security-reviewer, skillverket-skill-evaluator, skillverket-platform-exporter, skillverket-source-maintainer, skillverket-marketplace-publisher |
 
 ### Kvalitetsnivå och riskklass
 

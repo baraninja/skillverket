@@ -1,0 +1,31 @@
+Skillverket
+Copyright 2026 Skillverkets bidragsgivare
+
+Programkoden är licensierad under Apache License 2.0 (LICENSES/Apache-2.0.txt).
+Innehållet är licensierat under Creative Commons Erkännande 4.0
+(LICENSES/CC-BY-4.0.txt). Se LICENSE för vad som räknas som kod och innehåll.
+
+Skillverket är ett självständigt projekt och ingen myndighet. Det är inte
+godkänt av eller ett samarbete med någon myndighet, SKR, RKA, SCB eller
+AI-leverantör.
+
+Data från tredje part
+---------------------
+
+Statistiska centralbyrån (SCB)
+  shared/assets/geodata/ är härledd från SCB:s Digitala gränser och kodlistor
+  (DeSO, RegSO, kommuner, län, lokala arbetsmarknader). SCB:s öppna data
+  tillhandahålls under CC0 1.0. SCB:s förbehåll: gränserna är inte lämpliga
+  för analyser. Värden från SCB anges "Källa: SCB" när de återges oförändrade
+  och "Egen bearbetning av data från SCB" när de är bearbetade.
+
+Kolada (RKA)
+  Galleriet innehåller värden hämtade från Koladas öppna API. Koladas villkor
+  gäller: källangivelsen är "Källa: Kolada" för oförändrade värden och
+  "Egen bearbetning av data från Kolada" för egna bearbetningar. Projektets
+  licenser omfattar inte Koladas data.
+
+Tredjepartsbibliotek och upstream-material
+------------------------------------------
+
+Se THIRD_PARTY_NOTICES.md och UPSTREAM_SOURCES.md.

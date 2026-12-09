@@ -5,7 +5,7 @@ Gemini CLI har Agent Skills påslaget som standard och frågar om samtycke varje
 ## Installera skills
 
 ```bash
-gemini skills install https://github.com/baraninja/ai-verkstaden.git --path plugins/analytikerns-verktygslada/skills
+gemini skills install https://github.com/baraninja/skillverket.git --path plugins/analytikerns-verktygslada/skills
 ```
 
 Kommandot installerar alla skills i mappen. Lägg till `--scope workspace` för att installera i det aktuella projektet i stället för för din användare.

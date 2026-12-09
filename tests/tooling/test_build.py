@@ -1,8 +1,9 @@
+# SPDX-License-Identifier: Apache-2.0
 import zipfile
 
 from conftest import PILOT, load
-from tooling.aiv import profiles, build, platforms
-from tooling.aiv.evaluate import case_passed, run_checks
+from tooling.skillverket import profiles, build, platforms
+from tooling.skillverket.evaluate import case_passed, run_checks
 
 
 def test_normalized_package_injects_shared_files(tmp_path):

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Bygg ett professionellt och tillgängligt Word-dokument (.docx) från en JSON- eller Markdown-specifikation.
 
 Del av Skillverkets skill dokumentdesign. Licens CC BY 4.0.
@@ -28,7 +29,7 @@ from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from aiv_design import contrast_ratio, fmt_number, readable_text, theme  # noqa: E402
+from skillverket_design import contrast_ratio, fmt_number, readable_text, theme  # noqa: E402
 
 try:
     from docx import Document
@@ -437,8 +438,8 @@ class Builder:
         line = hexval(c["text"])
         grid = "D9D9D9"
         band = hexval(c["panel"] if self.profile else _tint(c["panel"], 0.5))
-        xml = f"""<w:style {nsdecls('w')} w:type="table" w:customStyle="1" w:styleId="AIVTabell">
-  <w:name w:val="AIV Tabell"/><w:basedOn w:val="TableNormal"/><w:uiPriority w:val="40"/><w:qFormat/>
+        xml = f"""<w:style {nsdecls('w')} w:type="table" w:customStyle="1" w:styleId="SkillverketTabell">
+  <w:name w:val="Skillverket Tabell"/><w:basedOn w:val="TableNormal"/><w:uiPriority w:val="40"/><w:qFormat/>
   <w:pPr><w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/></w:pPr>
   <w:tblPr><w:tblStyleRowBandSize w:val="1"/>
     <w:tblBorders><w:top w:val="single" w:sz="8" w:space="0" w:color="{line}"/><w:bottom w:val="single" w:sz="8" w:space="0" w:color="{line}"/>
@@ -450,8 +451,8 @@ class Builder:
   <w:tblStylePr w:type="lastRow"><w:rPr><w:b/></w:rPr><w:tblPr/><w:tcPr><w:tcBorders><w:top w:val="single" w:sz="8" w:space="0" w:color="{line}"/></w:tcBorders></w:tcPr></w:tblStylePr>
   <w:tblStylePr w:type="band2Horz"><w:tblPr/><w:tcPr><w:shd w:val="clear" w:color="auto" w:fill="{band}"/></w:tcPr></w:tblStylePr>
 </w:style>"""
-        layout = f"""<w:style {nsdecls('w')} w:type="table" w:customStyle="1" w:styleId="AIVLayout">
-  <w:name w:val="AIV Layout utan linjer"/><w:basedOn w:val="TableNormal"/><w:uiPriority w:val="41"/>
+        layout = f"""<w:style {nsdecls('w')} w:type="table" w:customStyle="1" w:styleId="SkillverketLayout">
+  <w:name w:val="Skillverket Layout utan linjer"/><w:basedOn w:val="TableNormal"/><w:uiPriority w:val="41"/>
   <w:tblPr><w:tblBorders><w:top w:val="nil"/><w:left w:val="nil"/><w:bottom w:val="nil"/><w:right w:val="nil"/><w:insideH w:val="nil"/><w:insideV w:val="nil"/></w:tblBorders>
   <w:tblCellMar><w:top w:w="0" w:type="dxa"/><w:left w:w="0" w:type="dxa"/><w:bottom w:w="0" w:type="dxa"/><w:right w:w="170" w:type="dxa"/></w:tblCellMar></w:tblPr>
 </w:style>"""
@@ -673,7 +674,7 @@ class Builder:
             return
         n = len(items)
         table = self.doc.add_table(rows=2, cols=n)
-        table.style = self.doc.styles["AIV Layout utan linjer"]
+        table.style = self.doc.styles["Skillverket Layout utan linjer"]
         table.alignment = WD_TABLE_ALIGNMENT.LEFT
         self._tbl_look(table, first_row=False)
         self._tbl_caption(table, b.get("title") or "Nyckeltal", "Nyckeltal: " + "; ".join(
@@ -710,7 +711,7 @@ class Builder:
         numeric = [all(_is_num(r[i]) for r in rows if i < len(r) and r[i] not in (None, "", "..")) and
                    any(_is_num(r[i]) for r in rows if i < len(r)) for i in range(len(cols))]
         table = self.doc.add_table(rows=1 + len(rows), cols=len(cols))
-        table.style = self.doc.styles["AIV Tabell"]
+        table.style = self.doc.styles["Skillverket Tabell"]
         table.alignment = WD_TABLE_ALIGNMENT.LEFT
         total = bool(b.get("total_row"))
         self._tbl_look(table, first_row=True, last_row=total)
@@ -1018,7 +1019,7 @@ def open_template(path: str):
 
 
 def _tint(h: str, t: float) -> str:
-    from aiv_design import mix
+    from skillverket_design import mix
     return mix(h, "#FFFFFF", t)
 
 

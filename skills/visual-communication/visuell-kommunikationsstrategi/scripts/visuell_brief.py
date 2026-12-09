@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Visuell brief som HTML från en JSON-specifikation: budskap, målgrupper, kanaler, designuttryck,
 moodboard med färg och typografi, bildetik, tillgänglighet och granskning.
 
@@ -10,7 +11,7 @@ Exempel:
     python visuell_brief.py brief.json --html brief.html [--md brief.md]
     python visuell_brief.py --exempel > brief.json
 
-Endast Pythons standardbibliotek och aiv_design. Inga nätverksanrop. Licens CC BY 4.0, Skillverket.
+Endast Pythons standardbibliotek och skillverket_design. Inga nätverksanrop. Licens CC BY 4.0, Skillverket.
 """
 from __future__ import annotations
 
@@ -22,13 +23,13 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 try:
-    import aiv_design as ad  # noqa: E402
+    import skillverket_design as ad  # noqa: E402
 except ImportError:  # källträdet: shared/scripts
     for _p in Path(__file__).resolve().parents:
-        if (_p / "shared" / "scripts" / "aiv_design.py").exists():
+        if (_p / "shared" / "scripts" / "skillverket_design.py").exists():
             sys.path.insert(0, str(_p / "shared" / "scripts"))
             break
-    import aiv_design as ad  # noqa: E402
+    import skillverket_design as ad  # noqa: E402
 
 e = html.escape
 

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Åldersstruktur, demografisk försörjningskvot och åldersgruppernas utveckling – utfall och framskrivning åtskilda.
 
 Läser en JSON-specifikation med folkmängd per ålder och kön för flera år, där varje år är märkt som

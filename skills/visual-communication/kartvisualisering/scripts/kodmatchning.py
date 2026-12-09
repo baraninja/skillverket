@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Kodmatchning: koppla användarens tabell till kommun- eller länskoder innan kartan ritas.
 
 Läser CSV eller Excel (openpyxl eller pandas om de finns, annars bara CSV), hittar kolumnen med

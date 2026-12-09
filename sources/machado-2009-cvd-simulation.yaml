@@ -6,12 +6,12 @@ type: forskning-peer-reviewed
 normative_status: forskningsbaserad-metodik
 published: '2009-11'
 version: null
-license_or_reuse: Copyright IEEE – återge inte text. Simuleringsmatriserna publiceras av författarna på https://www.inf.ufrgs.br/~oliveira/pubs_files/CVD_Simulation/CVD_Simulation.html och används som tal (fakta) i aiv_design.py.
+license_or_reuse: Copyright IEEE – återge inte text. Simuleringsmatriserna publiceras av författarna på https://www.inf.ufrgs.br/~oliveira/pubs_files/CVD_Simulation/CVD_Simulation.html och används som tal (fakta) i skillverket_design.py.
 last_checked: '2026-12-08'
 next_check: '2028-12-08'
 supports_skills:
 - visuell-granskning
 supports_claims:
-- Nedsatt färgseende (protanopi, deuteranopi, tritanopi) kan simuleras med en linjär transformation i linjärt RGB; matriserna för svårighetsgrad 1,0 används i aiv_design.cvd_delta_e
+- Nedsatt färgseende (protanopi, deuteranopi, tritanopi) kan simuleras med en linjär transformation i linjärt RGB; matriserna för svårighetsgrad 1,0 används i skillverket_design.cvd_delta_e
 limitations: Bibliografiska uppgifter kontrollerade mot Crossref och matrisvärdena (svårighetsgrad 1,0) mot författarnas webbsida 2026-12-08. Artikeltexten har inte lästs i sin helhet. Gränsvärdet ΔE 12 för förväxlingsrisk är Skillverkets tumregel, inte artikelns.
 verification_status: verified

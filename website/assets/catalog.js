@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 // Skillverket – katalogsökning. Fungerar utan server; datat bäddas in i sidan.
 // Utan JavaScript visas hela katalogen som vanlig lista.
 (function () {

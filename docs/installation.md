@@ -2,7 +2,7 @@
 
 > Repositoryt är privat under förhandsversionen. Installation från GitHub kräver då att du har läsbehörighet och är inloggad i git (`gh auth login`). För Claude Code kan `CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1` behövas om du saknar SSH-nyckel.
 
-Ersätt `baraninja/ai-verkstaden` med aktuell sökväg om repositoryt har flyttats.
+Ersätt `baraninja/skillverket` med aktuell sökväg om repositoryt har flyttats.
 
 ## Välj vad du installerar
 
@@ -15,7 +15,7 @@ Fullständig lista finns i [katalog.md](katalog.md). Verktygslådorna finns i `r
 ## Claude Code
 
 ```text
-/plugin marketplace add baraninja/ai-verkstaden
+/plugin marketplace add baraninja/skillverket
 /plugin install analytikerns-verktygslada@skillverket
 /reload-plugins
 ```
@@ -23,11 +23,11 @@ Fullständig lista finns i [katalog.md](katalog.md). Verktygslådorna finns i `r
 I terminalen:
 
 ```bash
-claude plugin marketplace add baraninja/ai-verkstaden
+claude plugin marketplace add baraninja/skillverket
 claude plugin install analytikerns-verktygslada@skillverket
 ```
 
-- **Dela med teamet:** `claude plugin marketplace add baraninja/ai-verkstaden --scope project`. Det skriver `.claude/settings.json` i projektet.
+- **Dela med teamet:** `claude plugin marketplace add baraninja/skillverket --scope project`. Det skriver `.claude/settings.json` i projektet.
 - **Uppdatera:** `claude plugin marketplace update skillverket` och därefter `claude plugin update <plugin>@skillverket`. Automatisk uppdatering är avstängd som standard för tredjepartsmarknadsplatser.
 - **Använda:** skills aktiveras automatiskt när frågan passar. Du kan också anropa en skill direkt med `/<plugin>:<skill>`.
 - **Enskild skill utan plugin:** kopiera mappen `plugins/<plugin>/skills/<skill>/` till `~/.claude/skills/` (användarnivå) eller `.claude/skills/` (projektnivå).
@@ -35,13 +35,13 @@ claude plugin install analytikerns-verktygslada@skillverket
 ## OpenAI Codex
 
 ```bash
-codex plugin marketplace add baraninja/ai-verkstaden
+codex plugin marketplace add baraninja/skillverket
 codex plugin add analytikerns-verktygslada@skillverket
 ```
 
 - **Enskild skill**, i en Codex-session:
   ```text
-  $skill-installer install https://github.com/baraninja/ai-verkstaden/tree/main/plugins/data-statistics/skills/statistisk-analys
+  $skill-installer install https://github.com/baraninja/skillverket/tree/main/plugins/data-statistics/skills/statistisk-analys
   ```
 - **Manuellt:** kopiera skillmappen till `~/.agents/skills/<skill>/` eller `<repo>/.agents/skills/<skill>/` och starta om Codex.
 - **Uppdatera:** `codex plugin marketplace upgrade skillverket`.
@@ -51,9 +51,9 @@ codex plugin add analytikerns-verktygslada@skillverket
 Skills, alla i en kategori eller verktygslåda:
 
 ```bash
-gemini skills install https://github.com/baraninja/ai-verkstaden.git --path plugins/analytikerns-verktygslada/skills
+gemini skills install https://github.com/baraninja/skillverket.git --path plugins/analytikerns-verktygslada/skills
 # projektnivå:
-gemini skills install https://github.com/baraninja/ai-verkstaden.git --path plugins/analytikerns-verktygslada/skills --scope workspace
+gemini skills install https://github.com/baraninja/skillverket.git --path plugins/analytikerns-verktygslada/skills --scope workspace
 ```
 
 - **Som extension:** ladda ner `<plugin>-<version>.zip` från releasen och packa upp den. Kör sedan `gemini extensions install ./<katalog>` (eller `gemini extensions link`). Extensions installeras utanför den interaktiva sessionen och kräver omstart.

@@ -134,5 +134,5 @@ Toppnivå: `titel`, `lage` (`bildspel` eller `scrollytelling`), `uttryck`, `moti
 - `references/design-och-rorelse.md` – uttryck, typografi och färg för webben, rörelse och `prefers-reduced-motion`, räknare, fragment och övergångar. Läs vid steg 3.
 - `references/specifikation.md` – JSON-specifikationen för båda lägena med alla layouter och fält. Läs vid steg 4.
 - `references/kvalitetskriterier.md` – checklista för innehåll, tillgänglighet, rörelse, teknik och publicering. Läs vid steg 6.
-- `scripts/bygg_webbpresentation.py` – skriptet (Pythons standardbibliotek och `scripts/aiv_design.py`).
+- `scripts/bygg_webbpresentation.py` – skriptet (Pythons standardbibliotek och `scripts/skillverket_design.py`).
 - `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

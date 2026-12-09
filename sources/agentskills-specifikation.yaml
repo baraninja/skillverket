@@ -10,11 +10,11 @@ license_or_reuse: Hänvisa och beskriv med egna ord.
 last_checked: '2026-12-08'
 next_check: '2027-03-08'
 supports_skills:
-- aiv-skill-creator
-- aiv-upstream-scout
-- aiv-skill-importer
-- aiv-platform-exporter
-- aiv-marketplace-publisher
+- skillverket-skill-creator
+- skillverket-upstream-scout
+- skillverket-skill-importer
+- skillverket-platform-exporter
+- skillverket-marketplace-publisher
 supports_claims:
 - En skill är en mapp med minst SKILL.md med YAML-frontmatter; name (max 64 tecken, a–z, 0–9, bindestreck, = mappnamnet) och description (max 1 024 tecken) är obligatoriska
 - Valfria fält är license, compatibility, metadata (sträng till sträng) och allowed-tools (experimentellt)

@@ -10,9 +10,9 @@ license_or_reuse: CC0 1.0 (listdata)
 last_checked: '2026-12-08'
 next_check: '2027-06-08'
 supports_skills:
-- aiv-license-reviewer
-- aiv-skill-importer
-- aiv-upstream-scout
+- skillverket-license-reviewer
+- skillverket-skill-importer
+- skillverket-upstream-scout
 supports_claims:
 - Standardiserade licensidentifierare, t.ex. CC-BY-4.0, CC-BY-SA-4.0, CC-BY-NC-4.0, CC0-1.0, Apache-2.0 och MIT
 limitations: Listan anger identifierare och licenstexter, inte kompatibilitet mellan licenser. NOASSERTION (används av GitHubs API) definieras inte på listsidan.

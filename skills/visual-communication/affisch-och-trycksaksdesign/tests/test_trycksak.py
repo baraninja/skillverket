@@ -1,4 +1,5 @@
-"""Tester för trycksak.py och de delade modulerna aiv_qr och aiv_tryck.
+# SPDX-License-Identifier: Apache-2.0
+"""Tester för trycksak.py och de delade modulerna skillverket_qr och skillverket_tryck.
 Kör: python -m pytest skills/visual-communication/affisch-och-trycksaksdesign/tests"""
 from __future__ import annotations
 
@@ -15,8 +16,8 @@ ROOT = HERE.parents[3]
 sys.path.insert(0, str(ROOT / "shared" / "scripts"))
 sys.path.insert(0, str(HERE.parent / "scripts"))
 
-import aiv_qr  # noqa: E402
-import aiv_tryck as tr  # noqa: E402
+import skillverket_qr  # noqa: E402
+import skillverket_tryck as tr  # noqa: E402
 import trycksak as ts  # noqa: E402
 
 AFFISCH = HERE / "demo" / "oppet-hus-affisch.json"
@@ -41,12 +42,12 @@ def _format_bits(m):
 
 @pytest.mark.parametrize("ecl, mask, varde", [("M", 0, 0b101010000010010), ("L", 0, 0b111011111000100)])
 def test_qr_formatinformation_kanda_varden(ecl, mask, varde):
-    m = aiv_qr.qr_matrix("https://www.example.org/", ecl=ecl, mask=mask)
+    m = skillverket_qr.qr_matrix("https://www.example.org/", ecl=ecl, mask=mask)
     assert _format_bits(m) == varde
 
 
 def test_qr_versionsinformation_version_7():
-    m = aiv_qr.qr_matrix("x", version=7)
+    m = skillverket_qr.qr_matrix("x", version=7)
     s = len(m)
     bits = 0
     for i in range(18):
@@ -55,7 +56,7 @@ def test_qr_versionsinformation_version_7():
 
 
 def test_qr_struktur_och_storlek():
-    m = aiv_qr.qr_matrix("https://www.exempelkommun.se/bibliotek")
+    m = skillverket_qr.qr_matrix("https://www.exempelkommun.se/bibliotek")
     s = len(m)
     assert (s - 17) % 4 == 0
     finder = [[m[y][x] for x in range(7)] for y in range(7)]
@@ -66,23 +67,23 @@ def test_qr_struktur_och_storlek():
 
 def test_qr_reed_solomon_rest_ar_noll():
     data = [32, 91, 11, 120, 209, 114, 220, 77, 67, 64, 236, 17, 236, 17, 236, 17]
-    div = aiv_qr.rs_divisor(10)
-    ec = aiv_qr.rs_remainder(data, div)
+    div = skillverket_qr.rs_divisor(10)
+    ec = skillverket_qr.rs_remainder(data, div)
     assert len(ec) == 10
-    assert aiv_qr.rs_remainder(data + ec, div) == [0] * 10
+    assert skillverket_qr.rs_remainder(data + ec, div) == [0] * 10
 
 
 def test_qr_kapacitet_och_grans():
-    assert aiv_qr.byte_capacity(1, "M") == 14
-    assert aiv_qr.byte_capacity(10, "M") == 213
-    assert aiv_qr.info("a" * 14)["version"] == 1
-    assert aiv_qr.info("a" * 15)["version"] == 2
+    assert skillverket_qr.byte_capacity(1, "M") == 14
+    assert skillverket_qr.byte_capacity(10, "M") == 213
+    assert skillverket_qr.info("a" * 14)["version"] == 1
+    assert skillverket_qr.info("a" * 15)["version"] == 2
     with pytest.raises(ValueError):
-        aiv_qr.qr_matrix("a" * 300)
+        skillverket_qr.qr_matrix("a" * 300)
 
 
 def test_qr_min_storlek():
-    assert aiv_qr.min_size_mm(25) == pytest.approx(16.5)
+    assert skillverket_qr.min_size_mm(25) == pytest.approx(16.5)
     assert ts.qr_min_mm(0.15, 25) == 20
     assert ts.qr_min_mm(0.5, 25) == 50
     assert ts.qr_min_mm(3, 25) == 300

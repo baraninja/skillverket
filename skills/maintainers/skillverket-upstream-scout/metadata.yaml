@@ -1,0 +1,48 @@
+id: skillverket-upstream-scout
+version: 0.2.1
+name:
+  sv: Upstream-bevakning (förvaltning)
+  en: Upstream scout (maintainers)
+summary:
+  sv: Söker nya relevanta externa skills och projekt och registrerar kandidater med licens, commit-SHA och preliminär klassning – utan att klona eller köra något.
+  en: Searches for relevant external skills and projects and records candidates with licence, commit SHA and preliminary classification – without cloning or executing anything.
+category: maintainers
+tags: [upstream, GitHub, gh search, inventering, licens, klassning, backlogg]
+audiences: [ai-utvecklare, verksamhetsutvecklare]
+example_prompts:
+  - Scouta GitHub efter nya skills för remisshantering.
+  - Uppdatera upstream-inventeringen med nya repos från senaste kvartalet.
+  - Vilka externa skills överlappar skillverket-skill-evaluator?
+inputs:
+  - Tema, roadmap-id eller bevakningsuppdrag
+  - Tillgång till gh (valfritt)
+outputs:
+  - Kandidatposter i registry/upstream.json-format
+  - Backlogg-rader för docs/research/upstream-inventering.md
+  - Licens- och säkerhetsflaggor
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [gh, web_search, shell]
+risk:
+  class: lag
+  notes: Läser externt, otillförlitligt innehåll. Risker är promptinjektion, felaktig licensklassning och påhittade uppgifter; hanteras med API-läsning utan körning, licens per fil och krav på commit-SHA.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [agentskills-specifikation, spdx-license-list, choosealicense-no-permission, owasp-llm-top10-2025, owasp-agentic-top10-2026]
+upstream: []
+related: [skillverket-skill-importer, skillverket-license-reviewer, skillverket-security-reviewer, skillverket-source-maintainer]
+license: CC-BY-4.0
+languages: [sv]
+internal: true
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.2.1, date: 2026-12-09, change: "Bytt id från aiv-* till skillverket-* och verktyget till tooling.skillverket."}
+  - {version: 0.2.0, date: 2026-12-08, change: "Bevakning av visuella projekt, licensbyten i dokumentskills, Microsofts Office-dokumentation och SCB:s geodata."}
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

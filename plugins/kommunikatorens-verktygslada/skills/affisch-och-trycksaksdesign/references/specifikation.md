@@ -18,7 +18,7 @@ Läs när du skriver JSON-specifikationen (steg 3). `python scripts/trycksak.py 
 | `liggande` | `false` | Liggande format (affisch) |
 | `utfall_mm` | `3` | Utfall på alla sidor (0–20) |
 | `skarmarken` | `true` | Skär- och falsmärken i tryck-PDF:en |
-| `uttryck` | `redaktionell` | Designuttryck ur `aiv_design`; `--profil` ersätter färger och typsnitt |
+| `uttryck` | `redaktionell` | Designuttryck ur `skillverket_design`; `--profil` ersätter färger och typsnitt |
 | `rubriktypsnitt`, `brodtypsnitt` | temats | Ersätter typsnitt (måste finnas på datorn) |
 | `lasavstand_m` | – | `{"rubrik": 4, "fakta": 2, "brodtext": 1, "qr": 0.5}` – mål för tryckrapporten |
 | `fotzon_mm`, `visa_fotzon` | `200`, `true` | Roll-up: höjd på fotzonen och om en streckad hjälplinje ritas |

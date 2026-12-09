@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Komponentuppdelning av befolkningsförändringen: födelseöverskott, inrikes och utrikes flyttnetto.
 
 Läser en JSON-specifikation med årliga uppgifter (folkmängd 31 december, födda, döda, inrikes in- och

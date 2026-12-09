@@ -134,7 +134,7 @@
    "security_notes": "Ingen rotlicens; licens per skill i LICENSE.txt (18 st, alla Apache-2.0 vid kontroll 2026-12-08). doc-coauthoring saknar egen LICENSE-fil. Dokument-skills (docx/pdf/pptx/xlsx) och skill-creator har Python-skript som körs lokalt (filmanipulation, eval-körning) – granska innan körning.",
    "public_sector_relevance": "medium",
    "classification": "ateranvandbar-efter-anpassning",
-   "recommended_use": "Referens för skill-format och verktygsskills (skill-creator för aiv-skill-creator/aiv-skill-evaluator; doc-coauthoring för gemensamt-forfattande). Kopiera endast skills med verifierad LICENSE.txt och behåll Apache-NOTICE.",
+   "recommended_use": "Referens för skill-format och verktygsskills (skill-creator för skillverket-skill-creator/skillverket-skill-evaluator; doc-coauthoring för gemensamt-forfattande). Kopiera endast skills med verifierad LICENSE.txt och behåll Apache-NOTICE.",
    "skills": [
     {
      "path": "skills/skill-creator/SKILL.md",
@@ -143,8 +143,8 @@
      "method_basis": "Anthropics skill-designpraxis, eval-loop",
      "license_spdx": "Apache-2.0",
      "overlap": [
-      "aiv-skill-creator",
-      "aiv-skill-evaluator",
+      "skillverket-skill-creator",
+      "skillverket-skill-evaluator",
       "skillutveckling"
      ],
      "classification": "ateranvandbar-efter-anpassning",
@@ -346,7 +346,7 @@
      "license_spdx": "Apache-2.0",
      "overlap": [
       "sakerhetsgranskning",
-      "aiv-security-reviewer"
+      "skillverket-security-reviewer"
      ],
      "classification": "metodreferens",
      "notes": "Endast trädverifierad."
@@ -358,8 +358,8 @@
      "method_basis": "OpenAI-praxis",
      "license_spdx": "Apache-2.0",
      "overlap": [
-      "aiv-skill-creator",
-      "aiv-platform-exporter"
+      "skillverket-skill-creator",
+      "skillverket-platform-exporter"
      ],
      "classification": "teknisk-referens",
      "notes": "Visar Codex-specifika fält."
@@ -455,7 +455,7 @@
      "method_basis": "Ej verifierad",
      "license_spdx": "NOASSERTION",
      "overlap": [
-      "aiv-skill-evaluator"
+      "skillverket-skill-evaluator"
      ],
      "classification": "ej-tillaten-licens",
      "notes": "Endast trädverifierad."
@@ -479,7 +479,7 @@
    "security_notes": "Endast skills-dokumentation och exempelskills i codex-rs/skills/src/assets/samples granskade. Inga risker för Skillverket då ingen kod importeras.",
    "public_sector_relevance": "low",
    "classification": "teknisk-referens",
-   "recommended_use": "Referens för hur Codex laddar skills (exempel: skill-creator, review-agent, openai-docs) inför aiv-platform-exporter.",
+   "recommended_use": "Referens för hur Codex laddar skills (exempel: skill-creator, review-agent, openai-docs) inför skillverket-platform-exporter.",
    "skills": [
     {
      "path": "codex-rs/skills/src/assets/samples/skill-creator/SKILL.md",
@@ -488,7 +488,7 @@
      "method_basis": "OpenAI-praxis",
      "license_spdx": "Apache-2.0",
      "overlap": [
-      "aiv-platform-exporter"
+      "skillverket-platform-exporter"
      ],
      "classification": "teknisk-referens",
      "notes": "Endast trädverifierad."
@@ -543,7 +543,7 @@
      "overlap": [
       "ai-agentutvardering",
       "rag-utvardering",
-      "aiv-skill-evaluator"
+      "skillverket-skill-evaluator"
      ],
      "classification": "ateranvandbar-efter-anpassning",
      "notes": "Stark grund för ai-agentutvardering; frikoppla från Copilot Studio-referensfil."
@@ -1352,7 +1352,7 @@
    "security_notes": "955 skript. Stickprov (process-mapper/bottleneck_detector.py, data-quality-auditor/data_profiler.py) endast lokal beräkning. Repot innehåller även säkerhetsskills (skill-security-auditor, incident-response, agent-run-forensics) som nämner injektion/exfiltrering/rm -rf som detektionsmönster. Stor volym, ojämn kvalitet, kommersiell 'C-level'-ton.",
    "public_sector_relevance": "medium",
    "classification": "ateranvandbar-efter-anpassning",
-   "recommended_use": "Selektiv återanvändning av process-mapper (BPMN, Lean Six Sigma, Theory of Constraints, deterministiska skript), data-quality-auditor, statistical-analyst, change-management, eu-ai-act-specialist och skill-security-auditor (för aiv-security-reviewer). Granska varje skript.",
+   "recommended_use": "Selektiv återanvändning av process-mapper (BPMN, Lean Six Sigma, Theory of Constraints, deterministiska skript), data-quality-auditor, statistical-analyst, change-management, eu-ai-act-specialist och skill-security-auditor (för skillverket-security-reviewer). Granska varje skript.",
    "skills": [
     {
      "path": "business-operations/skills/process-mapper/SKILL.md",
@@ -1412,7 +1412,7 @@
      "method_basis": "Hotmodell i references/threat-model.md",
      "license_spdx": "MIT",
      "overlap": [
-      "aiv-security-reviewer"
+      "skillverket-security-reviewer"
      ],
      "classification": "metodreferens",
      "notes": "Endast delvis läst via kodsökning."
@@ -1897,7 +1897,7 @@
    "security_notes": "Utvecklat av UK AI Security Institute. Sandboxing för agentuppgifter finns inbyggt.",
    "public_sector_relevance": "high",
    "classification": "teknisk-referens",
-   "recommended_use": "Myndighetsförankrat eval-ramverk; rekommenderad metod- och teknikreferens för ai-agentutvardering och aiv-skill-evaluator.",
+   "recommended_use": "Myndighetsförankrat eval-ramverk; rekommenderad metod- och teknikreferens för ai-agentutvardering och skillverket-skill-evaluator.",
    "skills": []
   },
   {
@@ -2057,7 +2057,7 @@
    "security_notes": "API anger NOASSERTION; rot-LICENSE är MIT, enskilda skills anger egen licens i frontmatter (plain-language-notice-rewriter: CC0-1.0). Förebildlig metadata: civic.data-sensitivity, civic.human-review, compatibility 'No network access'.",
    "public_sector_relevance": "high",
    "classification": "ateranvandbar-efter-anpassning",
-   "recommended_use": "Närmast jämförbara initiativ till Skillverket (civic skill-katalog). Studera metadata-schemat (civic.*) och localize-skill/generalize-skill för aiv-public-sector-adapter. plain-language-notice-rewriter (CC0) kan anpassas till klarsprak.",
+   "recommended_use": "Närmast jämförbara initiativ till Skillverket (civic skill-katalog). Studera metadata-schemat (civic.*) och localize-skill/generalize-skill för skillverket-public-sector-adapter. plain-language-notice-rewriter (CC0) kan anpassas till klarsprak.",
    "skills": [
     {
      "path": "skills/civic-skills/plain-language-notice-rewriter/skills/plain-language-notice-rewriter/SKILL.md",
@@ -2080,8 +2080,8 @@
      "method_basis": "Ej verifierad",
      "license_spdx": "NOASSERTION",
      "overlap": [
-      "aiv-public-sector-adapter",
-      "aiv-skill-importer"
+      "skillverket-public-sector-adapter",
+      "skillverket-skill-importer"
      ],
      "classification": "otillrackligt-verifierad",
      "notes": "Endast trädverifierad."
@@ -2155,7 +2155,7 @@
      "license_spdx": "MIT",
      "overlap": [
       "dataskyddsgranskning",
-      "aiv-security-reviewer"
+      "skillverket-security-reviewer"
      ],
      "classification": "otillrackligt-verifierad",
      "notes": "Endast trädverifierad."
@@ -2498,7 +2498,7 @@
    "security_notes": "Ramverk för att utvärdera skills/plugins med kvalitetsgrindar, säkerhetsskanning och licensvalidering (validators/license.py). Kräver körning av kod – utvärdera i isolerad miljö.",
    "public_sector_relevance": "medium",
    "classification": "teknisk-referens",
-   "recommended_use": "Kandidat för Skillverkets CI (aiv-skill-evaluator, aiv-security-reviewer, aiv-license-reviewer).",
+   "recommended_use": "Kandidat för Skillverkets CI (skillverket-skill-evaluator, skillverket-security-reviewer, skillverket-license-reviewer).",
    "skills": []
   },
   {
@@ -2518,7 +2518,7 @@
    "security_notes": "Statisk analys- och policyverktyg för agenttilläggs leveranskedja. 35 SKILL.md är troligen testfixturer (kan medvetet innehålla skadliga mönster) – importera aldrig dessa.",
    "public_sector_relevance": "medium",
    "classification": "teknisk-referens",
-   "recommended_use": "Kandidat för statisk säkerhetsskanning av importerade skills i aiv-security-reviewer.",
+   "recommended_use": "Kandidat för statisk säkerhetsskanning av importerade skills i skillverket-security-reviewer.",
    "skills": []
   },
   {

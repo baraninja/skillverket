@@ -64,7 +64,7 @@ python scripts/bygg_infografik.py --ikoner                       # ikonlista
 python scripts/bygg_infografik.py spec.json --out infografik.svg --pptx infografik.pptx --beskrivning alt.md
 ```
 
-Skriptet använder `scripts/aiv_design.py` (uttryck, färger, kontrast, textbrytning, svenskt sifferformat) och `scripts/aiv_ritning.py` (ritning till SVG och PPTX). SVG kräver bara standardbiblioteket; PPTX kräver `python-pptx`.
+Skriptet använder `scripts/skillverket_design.py` (uttryck, färger, kontrast, textbrytning, svenskt sifferformat) och `scripts/skillverket_ritning.py` (ritning till SVG och PPTX). SVG kräver bara standardbiblioteket; PPTX kräver `python-pptx`.
 
 Rendera alltid SVG-filen till PNG och titta på den innan du lämnar över, till exempel med Chrome i headless-läge (`--headless --screenshot --window-size=…`). Kontrollera att inga texter överlappar eller klipps, att tal inte bryts och att läsordningen fungerar. Öppna PPTX-filen eller en förhandsvisning av den om den ska levereras.
 
@@ -104,5 +104,5 @@ Rendera alltid SVG-filen till PNG och titta på den innan du lämnar över, till
 - `references/bildgenerering.md` – generativa bilder som dekor, riktlinjer och promptmallar. Läs när användaren vill ha illustrationer.
 - `references/powerpoint-copilot.md` – skriptvägen och instruktionsvägen i PowerPoint, promptmall och kontroller. Läs när användaren arbetar i Microsoft 365.
 - `templates/infografikbrief.md` – brief för större uppdrag.
-- `scripts/bygg_infografik.py`, `scripts/ikoner.py` – byggskriptet och det egna ikonbiblioteket (fria att använda, CC BY 4.0). `scripts/aiv_design.py` och `scripts/aiv_ritning.py` är gemensamma moduler.
+- `scripts/bygg_infografik.py`, `scripts/ikoner.py` – byggskriptet och det egna ikonbiblioteket (fria att använda, CC BY 4.0). `scripts/skillverket_design.py` och `scripts/skillverket_ritning.py` är gemensamma moduler.
 - `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

@@ -7,7 +7,7 @@ Claude Code har inbyggt stöd för Agent Skills och plugin-marknadsplatser. Skil
 Skriv i Claude Code:
 
 ```text
-/plugin marketplace add baraninja/ai-verkstaden
+/plugin marketplace add baraninja/skillverket
 /plugin install utredarens-verktygslada@skillverket
 /reload-plugins
 ```
@@ -15,7 +15,7 @@ Skriv i Claude Code:
 Eller i terminalen:
 
 ```bash
-claude plugin marketplace add baraninja/ai-verkstaden
+claude plugin marketplace add baraninja/skillverket
 claude plugin install utredarens-verktygslada@skillverket
 ```
 
@@ -34,7 +34,7 @@ claude plugin update utredarens-verktygslada@skillverket
 
 ## Dela med ett team
 
-`claude plugin marketplace add baraninja/ai-verkstaden --scope project` lägger till marknadsplatsen i projektets `.claude/settings.json`, så att alla i projektet får den.
+`claude plugin marketplace add baraninja/skillverket --scope project` lägger till marknadsplatsen i projektets `.claude/settings.json`, så att alla i projektet får den.
 
 ## Enskild skill utan plugin
 

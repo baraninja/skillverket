@@ -3,11 +3,11 @@
 **Datum:** 2026-12-08
 **Område:** PowerPoint, Excel, Word och HTML-presentationer inom fas 2 (visuell kommunikation)
 **Maskinläsbart förslag:** `upstream-office.json` (förslagsfil för granskning, inte införd i `registry/upstream.json`)
-**Status:** Preliminärt. Klassningarna `ateranvandbar-efter-anpassning` gäller tills `aiv-license-reviewer` och `aiv-security-reviewer` har granskat varje skill före import.
+**Status:** Preliminärt. Klassningarna `ateranvandbar-efter-anpassning` gäller tills `skillverket-license-reviewer` och `skillverket-security-reviewer` har granskat varje skill före import.
 
 ## 1. Metod
 
-- Arbetsgången följer `aiv-upstream-scout`. Vi har bara läst via `gh api` (repo-metadata, HEAD-SHA, rekursivt filträd, enskilda filer vid pinnad commit). Inget har klonats, installerats eller körts.
+- Arbetsgången följer `skillverket-upstream-scout`. Vi har bara läst via `gh api` (repo-metadata, HEAD-SHA, rekursivt filträd, enskilda filer vid pinnad commit). Inget har klonats, installerats eller körts.
 - Licensen har vi kontrollerat på tre nivåer: API, rotens licensfil och licensfil per skillmapp eller submission. För anthropics/skills har vi också läst licenshistoriken per mapp.
 - Vi har läst SKILL.md och relevanta referenser, och gjort stickprov i skript (`deck_qa.py`, `attribution_guard.py`, `visual.py`, `slides_test.py`, PowerShell-skript). Där vi bara har sett filträdet står det **”Endast trädverifierad”** i JSON-filen.
 - Fyra namngivna repon är redan registrerade (anthropics/skills, openai/skills, microsoft/cat-agent-skills, github/awesome-copilot). För dem levereras bara nya skill-poster med samma `id`. HEAD var oförändrad mot registret i alla fyra.

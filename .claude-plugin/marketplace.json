@@ -1,13 +1,13 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "skillverket",
-  "description": "Skillverket – kvalitetssäkrade metodskills för svensk offentlig sektor.",
+  "description": "Skillverket – en öppen, kvalitetssäkrad och leverantörsoberoende marketplace för AI-färdigheter i offentlig sektor.",
   "owner": {
     "name": "Skillverket (förvaltningsgrupp under bildande)"
   },
   "metadata": {
     "version": "0.1.0",
-    "description": "Kvalitetssäkrade metodskills för svensk offentlig sektor."
+    "description": "Skillverket – en öppen, kvalitetssäkrad och leverantörsoberoende marketplace för AI-färdigheter i offentlig sektor."
   },
   "plugins": [
     {
@@ -167,8 +167,8 @@
       ]
     },
     {
-      "name": "aiv-forvaltning",
-      "source": "./plugins/aiv-forvaltning",
+      "name": "skillverket-forvaltning",
+      "source": "./plugins/skillverket-forvaltning",
       "description": "Interna skills för att utveckla, granska, testa och publicera Skillverket. Visas inte i den publika katalogen som verksamhetsskills.",
       "category": "internal",
       "tags": [

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 """Andelar med Wilson-intervall och flaggning av små grupper.
 
 Användning:

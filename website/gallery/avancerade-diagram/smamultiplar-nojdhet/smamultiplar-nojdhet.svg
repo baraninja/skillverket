@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 680" width="1100" height="680" role="img" aria-labelledby="aiv-t aiv-d" font-family="&#x27;Segoe UI&#x27;, system-ui, Arial, sans-serif" style="--aiv-heading:&#x27;Segoe UI&#x27;, system-ui, Arial, sans-serif">
-<title id="aiv-t">Nöjdheten med hemtjänsten har sjunkit i alla sex kommunerna</title>
-<desc id="aiv-d">Småmultiplar med 6 paneler och samma skala: Nöjdheten med hemtjänsten har sjunkit i alla sex kommunerna. Senaste värde högst i Jönköping (89 %) och lägst i Örebro (83 %). Källa: Kolada (RKA), nyckeltal U21468.</desc>
-<defs><pattern id="aiv-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#DADBDD"/><line x1="0" y1="0" x2="0" y2="6" stroke="#B4B8BB" stroke-width="1.6"/></pattern></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 680" width="1100" height="680" role="img" aria-labelledby="skillverket-t skillverket-d" font-family="&#x27;Segoe UI&#x27;, system-ui, Arial, sans-serif" style="--skillverket-heading:&#x27;Segoe UI&#x27;, system-ui, Arial, sans-serif">
+<title id="skillverket-t">Nöjdheten med hemtjänsten har sjunkit i alla sex kommunerna</title>
+<desc id="skillverket-d">Småmultiplar med 6 paneler och samma skala: Nöjdheten med hemtjänsten har sjunkit i alla sex kommunerna. Senaste värde högst i Jönköping (89 %) och lägst i Örebro (83 %). Källa: Kolada (RKA), nyckeltal U21468.</desc>
+<defs><pattern id="skillverket-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#DADBDD"/><line x1="0" y1="0" x2="0" y2="6" stroke="#B4B8BB" stroke-width="1.6"/></pattern></defs>
 <style>text { font-variant-numeric: tabular-nums; } .halo, text.mark { paint-order: stroke; stroke: #FFFFFF; stroke-width: 3px; stroke-linejoin: round; } </style>
 <rect width="100%" height="100%" fill="#FFFFFF"/>
-<text x="32" y="61" font-size="23" fill="#16202A" text-anchor="start" font-weight="700" font-family="var(--aiv-heading, inherit)">Nöjdheten med hemtjänsten har sjunkit i alla sex kommunerna</text>
+<text x="32" y="61" font-size="23" fill="#16202A" text-anchor="start" font-weight="700" font-family="var(--skillverket-heading, inherit)">Nöjdheten med hemtjänsten har sjunkit i alla sex kommunerna</text>
 <text x="32" y="88.58" font-size="14.5" fill="#5B6B7A" text-anchor="start">Andel (%) av hemtjänsttagare 65+ som är mycket eller ganska nöjda, 2018–2025. Streckad linje: riket.</text>
 <line x1="32" y1="110.58" x2="50" y2="110.58" stroke="#005A8D" stroke-width="2.5" data-series="Värde"/>
 <text x="56" y="114.58" font-size="12.5" fill="#16202A" text-anchor="start" data-series="Värde" data-legend="1">Värde</text>

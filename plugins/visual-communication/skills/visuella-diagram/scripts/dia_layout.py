@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 """Layoutalgoritmer för visuella diagram (endast standardbiblioteket).
 
 * layered()   – skiktad layout ("Sugiyama-lite") för flöden och beroenden: cykelbrytning,
@@ -13,7 +14,7 @@ from __future__ import annotations
 
 from collections import defaultdict
 
-from aiv_ritning import segment_hits_box
+from skillverket_ritning import segment_hits_box
 
 
 # ---------------------------------------------------------------- skiktad layout

@@ -87,5 +87,5 @@ Rendera före och efter och titta på resultatet, till exempel med förhandsvisn
 - `references/kontrollpunkter.md` – vad analysen kontrollerar, gränsvärden och prioriteringar, och vad som måste granskas manuellt. Läs vid steg 2.
 - `references/omarbetning.md` – metoden för att omarbeta: rubrikkedja, delning av bilder, val av bildtyp, före–efter-exempel och arbetet med specifikationsutkastet. Läs vid steg 4.
 - `examples/lagesrapport-efter.json` – exempel på en omarbetad presentation (fiktiv) i presentationsdesigns format, med en karta över vad som ändrades och varför.
-- `scripts/analysera_pptx.py` och `scripts/forbattra_pptx.py` – skripten (python-pptx och `scripts/aiv_design.py`).
+- `scripts/analysera_pptx.py` och `scripts/forbattra_pptx.py` – skripten (python-pptx och `scripts/skillverket_design.py`).
 - `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

@@ -83,7 +83,7 @@ Regler i skriptet och *vår rekommendation*:
 
 *Forskningsbaserat (Harrower & Brewer 2003):* välj skaltyp efter datatyp – sekventiell för värden med en riktning, divergerande för avvikelser från ett mittvärde, kvalitativ för kategorier.
 
-- **Sekventiell:** en kulör från ljus till mörk, jämna steg i upplevd ljushet (skriptet använder L* via `aiv_design.sequential(..., method="mix")`). Mörkt = mer.
+- **Sekventiell:** en kulör från ljus till mörk, jämna steg i upplevd ljushet (skriptet använder L* via `skillverket_design.sequential(..., method="mix")`). Mörkt = mer.
 - **Divergerande:** två kulörer som möts i en ljus neutral mitt. Undvik röd–grön (nedsatt färgseende). Brun–blågrön, orange–lila och röd–blå fungerar. Rött läses som "dåligt" – använd det bara när högt eller lågt verkligen är sämre.
 - **Saknat och skyddat:** grått för "Uppgift saknas", vit med grå skraffering för "Skyddat värde (..)". De ska inte kunna förväxlas med någon klassfärg.
 - **Kontrast:** text minst 4,5:1 mot bakgrunden, grafiska element minst 3:1 (WCAG 2.2). Information får inte bära enbart av färg – klasserna har etiketter och HTML-versionen har tabell och verktygstips.

@@ -12,8 +12,8 @@ next_check: '2027-12-08'
 supports_skills:
 - risk-och-sarbarhetsanalys
 - riskanalys
-- aiv-public-sector-adapter
-- aiv-source-maintainer
+- skillverket-public-sector-adapter
+- skillverket-source-maintainer
 supports_claims:
 - Myndigheten för samhällsskydd och beredskap (MSB) bytte namn till Myndigheten för civilt försvar (MCF) den 1 januari 2026
 - MCF:s instruktion finns i förordning (2008:1002) med instruktion för Myndigheten för civilt försvar

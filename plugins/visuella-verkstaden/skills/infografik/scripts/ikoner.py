@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 """Skillverkets ikonbibliotek för infografik.
 
 Egenritade, enkla geometriska ikoner (cirklar, rektanglar och polygoner i ett rutnät på 24 × 24).
@@ -189,7 +190,7 @@ def preview_svg(path: str, cols: int = 8) -> None:
     import sys
     from pathlib import Path
     sys.path.insert(0, str(Path(__file__).resolve().parent))
-    from aiv_ritning import Scene
+    from skillverket_ritning import Scene
     names = icon_names()
     rows = math.ceil(len(names) / cols)
     sc = Scene(cols * 90 + 20, rows * 96 + 20, title="Ikonbibliotek", desc="Alla ikoner i Skillverkets infografikbibliotek")

@@ -149,10 +149,10 @@
       "category": "Productivity"
     },
     {
-      "name": "aiv-forvaltning",
+      "name": "skillverket-forvaltning",
       "source": {
         "source": "local",
-        "path": "./plugins/aiv-forvaltning"
+        "path": "./plugins/skillverket-forvaltning"
       },
       "policy": {
         "installation": "AVAILABLE",

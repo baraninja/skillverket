@@ -20,20 +20,20 @@ Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skil
 Claude Code:
 
 ```
-/plugin install management-operations --marketplace baraninja/ai-verkstaden
+/plugin install management-operations --marketplace baraninja/skillverket
 ```
 
 Codex:
 
 ```
-codex plugin marketplace add baraninja/ai-verkstaden
+codex plugin marketplace add baraninja/skillverket
 codex plugin add management-operations@skillverket
 ```
 
 Gemini CLI:
 
 ```
-gemini skills install https://github.com/baraninja/ai-verkstaden.git --path plugins/management-operations/skills
+gemini skills install https://github.com/baraninja/skillverket.git --path plugins/management-operations/skills
 ```
 
 Övriga plattformar och detaljer: `docs/installation.md`.

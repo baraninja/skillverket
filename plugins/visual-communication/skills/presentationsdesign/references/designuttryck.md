@@ -1,6 +1,6 @@
 # Designuttryck, typografi och färg
 
-Designuttrycken kommer från den gemensamma designkärnan (`scripts/aiv_design.py`). De bestämmer färger, typsnitt, typskala, marginaler, hörnradie och standard för rörelse. En grafisk profil i JSON (`--profil`, se skillen `grafisk-profil`) ersätter färger och typsnitt men behåller uttryckets grid och rytm.
+Designuttrycken kommer från den gemensamma designkärnan (`scripts/skillverket_design.py`). De bestämmer färger, typsnitt, typskala, marginaler, hörnradie och standard för rörelse. En grafisk profil i JSON (`--profil`, se skillen `grafisk-profil`) ersätter färger och typsnitt men behåller uttryckets grid och rytm.
 
 ## De nio uttrycken
 

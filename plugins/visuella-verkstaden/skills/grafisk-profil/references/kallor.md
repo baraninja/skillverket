@@ -35,7 +35,7 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
 - **Color Universal Design (CUD) – How to make figures and presentations that are friendly to Colorblind people**, Ändrad 2008-02-15 och 2008-09-24. Masataka Okabe (Jikei Medical School) och Kei Ito (University of Tokyo) (2002-11-20) – https://jfly.uni-koeln.de/color/
   - Stöder: En palett med blått, himmelsblått, blågrönt, gult, orange, vermiljon och rödlila går att särskilja för personer med de vanligaste formerna av nedsatt färgseende
   - Stöder: Färg bör kompletteras med form, mönster eller direktetiketter
-  - Begränsning: Paletten visas som bild på sidan; hexvärdena i aiv_design.py (OKABE_ITO) är de allmänt använda värdena och har inte stämts av mot bilden pixel för pixel.
+  - Begränsning: Paletten visas som bild på sidan; hexvärdena i skillverket_design.py (OKABE_ITO) är de allmänt använda värdena och har inte stämts av mot bilden pixel för pixel.
 - **python-pptx**, 1.0.0 (skripten testade med 1.0.2). Steve Canny m.fl. (öppen källkod, MIT-licens) – https://python-pptx.readthedocs.io/en/latest/
   - Stöder: python-pptx skapar och ändrar PowerPoint-presentationer (.pptx) och har uppräkningen MSO_THEME_COLOR för temafärger
   - Begränsning: Dokumentationen beskriver inte hur temat (färgschema och teckensnitt) ändras; det görs genom att skriva temadelens XML direkt.

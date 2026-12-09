@@ -59,7 +59,7 @@ environments:
     produces: [md, text]
     fallback: Disposition med formatmall per block, texter till rutor, tabeller i Markdown, alt-texter och färdig specifikation – ingen fil skapas.
 shared_files:
-  - scripts/aiv_design.py
+  - scripts/skillverket_design.py
 capability:
   base: 2
   enhanced: 3

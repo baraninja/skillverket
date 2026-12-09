@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 """Tester för kartvisualiseringens skript. Kör: python -m pytest skills/visual-communication/kartvisualisering/tests"""
 from __future__ import annotations
 
@@ -107,7 +108,7 @@ def test_karta_ritar_alla_kommuner_och_skyddade_varden():
     assert p["suppressed"] == 1 and p["missing"] == 2
     assert sum(p["counts"]) + p["suppressed"] + p["missing"] == 290
     svg = karta.to_svg(sc, meta)
-    assert 'id="aiv-karta"' in svg and "url(#skyddat)" in svg
+    assert 'id="skillverket-karta"' in svg and "url(#skyddat)" in svg
     F = kartgranskning.check(meta, _spec(), svg)
     assert not [f for f in F if f["niva"] == "FEL"]
 

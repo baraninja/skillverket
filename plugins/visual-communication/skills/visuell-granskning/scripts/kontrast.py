@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Kontrast enligt WCAG 2.2 och särskiljbarhet vid nedsatt färgseende för färgpar och paletter.
 
 Användning:
     python kontrast.py "#1F4E79:#FFFFFF" "#999999:#FFFFFF"        # par förgrund:bakgrund
     python kontrast.py --palett "#0072B2,#E69F00,#009E73" --bakgrund "#FFFFFF"
     python kontrast.py --profil profil.json                          # grafisk profil (se grafisk-profil)
-    python kontrast.py --uttryck institutionell --json kontrast.json  # designuttryck i aiv_design
+    python kontrast.py --uttryck institutionell --json kontrast.json  # designuttryck i skillverket_design
 
 Bedömning:
   - Text (WCAG 2.2, 1.4.3): minst 4,5:1, stor text (minst 18 pt eller 14 pt fet) minst 3:1. AAA: 7:1 / 4,5:1.
   - Grafiska objekt och gränssnittskomponenter (1.4.11): minst 3:1 mot angränsande färg.
   - Palett: par som riskerar att förväxlas vid protanopi/deuteranopi/tritanopi (simulering enligt
-    Machado m.fl. 2009 och färgskillnad ΔE i Lab, aiv_design.confusable_pairs). Riktvärde ΔE ≥ 12.
+    Machado m.fl. 2009 och färgskillnad ΔE i Lab, skillverket_design.confusable_pairs). Riktvärde ΔE ≥ 12.
     Kriterium 1.4.1: information får inte förmedlas med enbart färg – direktetiketter eller mönster behövs ändå.
 
 Inga nätverksanrop. Skriver bara till filen som anges med --json.
@@ -26,7 +27,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from aiv_design import (confusable_pairs, contrast_ratio, cvd_delta_e, load_profile, simulate_cvd,  # noqa: E402
+from skillverket_design import (confusable_pairs, contrast_ratio, cvd_delta_e, load_profile, simulate_cvd,  # noqa: E402
                         theme, wcag_level)
 
 HEX = re.compile(r"^#?[0-9A-Fa-f]{6}$|^#?[0-9A-Fa-f]{3}$")
@@ -74,7 +75,7 @@ def main(argv=None) -> int:
     ap.add_argument("--palett", help="kommaseparerade färger för diagramserier/kategorier")
     ap.add_argument("--bakgrund", default="#FFFFFF", help="bakgrund för paletten (standard vit)")
     ap.add_argument("--profil", help="grafisk profil i JSON (colors, palette)")
-    ap.add_argument("--uttryck", help="designuttryck i aiv_design (t.ex. institutionell)")
+    ap.add_argument("--uttryck", help="designuttryck i skillverket_design (t.ex. institutionell)")
     ap.add_argument("--min-de", type=float, default=12.0, help="minsta färgskillnad (ΔE) mellan kategorier (standard 12)")
     ap.add_argument("--json", help="skriv rapport som JSON hit")
     a = ap.parse_args(argv)

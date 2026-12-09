@@ -68,8 +68,8 @@ environments:
     produces: [text, md]
     fallback: Frågeställning, gränser, datakällor med licens, metodval, tabellmall och färdig specifikation – ingen karta ritas.
 shared_files:
-  - scripts/aiv_design.py
-  - scripts/aiv_lokalkarta.py
+  - scripts/skillverket_design.py
+  - scripts/skillverket_lokalkarta.py
   - assets/geodata/kommuner.json
 capability:
   base: 2

@@ -41,7 +41,7 @@ Skriv en exempelspecifikation med fiktiva värden: `python scripts/karta.py --ex
 | `matt` | `andel`, `kvot`, `forandring`, `antal` – `antal` på koroplet ger varning och not | – |
 | `kalla` | Källrad. Krävs – granskningen ger FEL utan källa | – |
 | `anmarkningar` | Lista med noter under kartan | – |
-| `uttryck` | Designuttryck från `aiv_design`: `datadriven`, `institutionell`, `vetenskaplig`, `redaktionell`, `minimalistisk` m.fl. | `datadriven` |
+| `uttryck` | Designuttryck från `skillverket_design`: `datadriven`, `institutionell`, `vetenskaplig`, `redaktionell`, `minimalistisk` m.fl. | `datadriven` |
 | `format` | `staende` (640 × 900) eller `liggande` (1000 × 620, sidokolumn till vänster) | `staende`; `liggande` för små multiplar |
 | `storlek` | `[bredd, höjd]` i punkter | – |
 | `referens` | `{"varde": 78.9, "etikett": "Riket"}` – visas i teckenförklaringen och används av divergerande klassning | – |

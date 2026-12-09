@@ -1,6 +1,6 @@
 # Förslag till licensmodell inför publicering
 
-Status: **förslag, inget beslut.** Underlaget med källor finns i `docs/research/licensunderlag.md` (verifierat 2026-12-08). Publicering, licensval och namnfrågan är separata beslut som du fattar.
+Status: **modell A beslutades 2026-12-09.** Genomförandet beskrivs i [licensmodell.md](licensmodell.md). Underlaget med källor finns i `docs/research/licensunderlag.md` (verifierat 2026-12-08). Publicering är fortfarande ett separat beslut.
 
 ## Rekommendation: modell A
 
@@ -31,10 +31,11 @@ Om en myndighet eller kommunsektorn ska äga och förvalta projektet som en geme
 3. **Ingen påstådd samverkan:** varken SCB, RKA eller Kolada får framställas som partner. Det följer redan av projektets principer.
 4. **Kontrollera ursprung:** inget upstream-material är kopierat. Ikoner och kod är skrivna inom projektet. THIRD_PARTY_NOTICES behöver bara omfatta beroenden och data.
 
-## Om modell A väljs
+## Genomfört 2026-12-09
 
-- [ ] Lägg till SPDX-huvud (`# SPDX-License-Identifier: Apache-2.0`) i alla `.py`- och `.js`-filer. Det kan automatiseras och kontrolleras i `aiv validate`.
-- [ ] Skapa `NOTICE` med upphovsangivelse och dataattribution för SCB och Kolada.
-- [ ] Uppdatera README, `docs/licensmodell.md`, `docs/villkor.md` och `CONTRIBUTING.md` med DCO.
-- [ ] Skriv en kort varumärkespolicy, när namnet är bestämt.
-- [ ] Ta bort markeringen "förslag" från `license:` i skillsen och på webbplatsen.
+- [x] SPDX-huvud `Apache-2.0` i alla kodfiler. `skillverket validate` stoppar kodfiler utan huvud.
+- [x] `NOTICE` med upphovsangivelse och dataattribution för SCB och Kolada, och `LICENSE` som förklarar uppdelningen.
+- [x] README, `docs/licensmodell.md`, `docs/villkor.md`, `CONTRIBUTING.md` och PR-mallen uppdaterade med DCO.
+- [x] Varumärkespolicy: `docs/varumarkespolicy.md`.
+- [x] Markeringen "föreslagen" borttagen i byggets `licenses.json`. Paketens `LICENSE.txt` anger CC BY 4.0 för innehåll och Apache-2.0 för kod.
+- [ ] Sök i PRV:s och EUIPO:s varumärkesregister före publicering.

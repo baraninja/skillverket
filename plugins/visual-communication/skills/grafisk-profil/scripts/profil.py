@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Validera en grafisk profil (designtokens i JSON) och exportera den till Office, webb och diagram.
 
 Del av Skillverkets skill grafisk-profil. Licens CC BY 4.0.
@@ -26,7 +27,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from aiv_design import (contrast_ratio, distinguishable, diverging, readable_text,  # noqa: E402
+from skillverket_design import (contrast_ratio, distinguishable, diverging, readable_text,  # noqa: E402
                         sequential, simulate_cvd, wcag_level)
 
 HEX_RE = re.compile(r"^#[0-9A-Fa-f]{6}$")

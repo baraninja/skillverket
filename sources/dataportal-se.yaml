@@ -11,7 +11,7 @@ last_checked: '2026-12-08'
 next_check: '2027-02-08'
 supports_skills:
 - svenska-datakallor
-- aiv-public-sector-adapter
+- skillverket-public-sector-adapter
 supports_claims:
 - Dataportal.se är Sveriges nationella portal för att hitta öppna och delade data, API:er och specifikationer från offentliga och andra organisationer
 limitations: Startsidan gick inte att läsa automatiskt; uppgifterna bygger på Digg-dokument och EU:s Interoperable Europe. Förvaltningen flyttar till Digitaliseringsmyndigheten 2027-01-01 – kontrollera länkar efter sammanslagningen.

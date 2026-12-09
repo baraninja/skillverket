@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Enkel, transparent kohortkomponentframskrivning för en kommun eller region – med scenarier och jämförelser.
 
 Läser en JSON-specifikation med startbefolkning och antingen färdiga antaganden eller ett underlag

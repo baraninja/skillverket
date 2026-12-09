@@ -1,0 +1,16 @@
+{
+  "name": "skillverket-forvaltning",
+  "version": "0.1.0",
+  "description": "Interna skills för att utveckla, granska, testa och publicera Skillverket. Visas inte i den publika katalogen som verksamhetsskills.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Förvaltning av Skillverket (intern)",
+    "shortDescription": "Interna skills för att utveckla, granska, testa och publicera Skillverket. Visas inte i den publika katalogen som verksamhetsskills.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

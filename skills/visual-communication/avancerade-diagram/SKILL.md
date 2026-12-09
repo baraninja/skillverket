@@ -139,5 +139,5 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: rubriken stöds av data, k
 ::: plattform m365
 - `references/office-och-m365.md` – diagram i PowerPoint, Excel och Word och vad Copilot kan och inte kan. Läs när användaren arbetar i en Office-app.
 :::
-- `scripts/diagram.py` – kommandoradsverktyget; `scripts/dv_core.py`, `scripts/dv_render.py`, `scripts/dv_backends.py` – layout, diagramtyper och utdata; `scripts/aiv_design.py` – gemensamma designuttryck, färger och kontrast.
+- `scripts/diagram.py` – kommandoradsverktyget; `scripts/dv_core.py`, `scripts/dv_render.py`, `scripts/dv_backends.py` – layout, diagramtyper och utdata; `scripts/skillverket_design.py` – gemensamma designuttryck, färger och kontrast.
 - `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

@@ -11,9 +11,9 @@ last_checked: '2026-12-08'
 next_check: '2027-06-08'
 supports_skills:
 - ai-agentutvardering
-- aiv-security-reviewer
-- aiv-skill-importer
-- aiv-upstream-scout
+- skillverket-security-reviewer
+- skillverket-skill-importer
+- skillverket-upstream-scout
 - promptdesign
 supports_claims:
 - Prompt injection är den främsta säkerhetsrisken för LLM-applikationer (LLM01:2025)

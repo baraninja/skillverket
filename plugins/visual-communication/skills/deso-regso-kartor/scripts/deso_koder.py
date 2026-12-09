@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Kodlogik för SCB:s statistikområden DeSO och RegSO.
 
 DeSO-kod (demografiskt statistikområde):  KKKK T NNNN, t.ex. 0380C1010

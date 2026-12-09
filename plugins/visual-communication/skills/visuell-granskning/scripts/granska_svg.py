@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Granskning av SVG-grafik (diagram, kartor, infografik) utan webbläsare.
 
 Kontrollerar:
@@ -35,7 +36,7 @@ from xml.etree import ElementTree as ET
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from aiv_design import confusable_pairs, contrast_ratio, hex_to_rgb, text_width_pt  # noqa: E402
+from skillverket_design import confusable_pairs, contrast_ratio, hex_to_rgb, text_width_pt  # noqa: E402
 from siffror import compare, extract_numbers, parse_number, read_expected  # noqa: E402
 
 PRIO = {"kritiskt": 0, "viktigt": 1, "förbättring": 2}

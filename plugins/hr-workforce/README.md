@@ -16,20 +16,20 @@ Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skil
 Claude Code:
 
 ```
-/plugin install hr-workforce --marketplace baraninja/ai-verkstaden
+/plugin install hr-workforce --marketplace baraninja/skillverket
 ```
 
 Codex:
 
 ```
-codex plugin marketplace add baraninja/ai-verkstaden
+codex plugin marketplace add baraninja/skillverket
 codex plugin add hr-workforce@skillverket
 ```
 
 Gemini CLI:
 
 ```
-gemini skills install https://github.com/baraninja/ai-verkstaden.git --path plugins/hr-workforce/skills
+gemini skills install https://github.com/baraninja/skillverket.git --path plugins/hr-workforce/skills
 ```
 
 Övriga plattformar och detaljer: `docs/installation.md`.

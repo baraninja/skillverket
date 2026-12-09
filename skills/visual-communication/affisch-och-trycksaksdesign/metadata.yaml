@@ -65,10 +65,10 @@ environments:
     produces: [text, md]
     fallback: Text i hierarkisk ordning, teckengrader för läsavståndet, färgval med kontrast, tryckbeställning och färdig JSON-specifikation – ingen fil skapas.
 shared_files:
-  - scripts/aiv_design.py
-  - scripts/aiv_ritning.py
-  - scripts/aiv_tryck.py
-  - scripts/aiv_qr.py
+  - scripts/skillverket_design.py
+  - scripts/skillverket_ritning.py
+  - scripts/skillverket_tryck.py
+  - scripts/skillverket_qr.py
 capability:
   base: 2
   enhanced: 3
@@ -91,4 +91,4 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
-  - {version: 0.1.0, date: 2026-12-08, change: Första version med skript för affisch, flygblad, roll-up och folder, tryck-PDF via den nya delade modulen aiv_tryck, egen QR-kodare (aiv_qr), tryckrapport och två demos.}
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med skript för affisch, flygblad, roll-up och folder, tryck-PDF via den nya delade modulen skillverket_tryck, egen QR-kodare (skillverket_qr), tryckrapport och två demos.}

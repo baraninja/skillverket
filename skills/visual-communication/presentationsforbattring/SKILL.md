@@ -100,5 +100,5 @@ Rendera före och efter och titta på resultatet, till exempel med förhandsvisn
 - `references/copilot-powerpoint.md` – förbättra en presentation med Copilot i PowerPoint: promptmönster, granskning och vad användaren gör själv. Läs när användaren arbetar i PowerPoint-appen.
 :::
 - `examples/lagesrapport-efter.json` – exempel på en omarbetad presentation (fiktiv) i presentationsdesigns format, med en karta över vad som ändrades och varför.
-- `scripts/analysera_pptx.py` och `scripts/forbattra_pptx.py` – skripten (python-pptx och `scripts/aiv_design.py`).
+- `scripts/analysera_pptx.py` och `scripts/forbattra_pptx.py` – skripten (python-pptx och `scripts/skillverket_design.py`).
 - `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

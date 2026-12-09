@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Bygger en fristående webbpresentation eller scrollytelling-sida (EN .html-fil) från en JSON-specifikation.
 
 Två lägen:
@@ -11,13 +12,13 @@ Två lägen:
 Allt ligger i filen: CSS, JavaScript, diagram (inline-SVG) och bilder (data-URI). Inga CDN, inga externa
 typsnitt, inga nätverksanrop. Rörelse följer 'motion' i specifikationen och prefers-reduced-motion.
 Tillgänglighet: semantiska rubriker, fokusmarkering, aria-live-meddelanden vid bildbyte, datatabeller
-till alla diagram och kontroll av kontrast (WCAG 2.2) via aiv_design.
+till alla diagram och kontroll av kontrast (WCAG 2.2) via skillverket_design.
 
 Användning:
     python bygg_webbpresentation.py spec.json --out presentation.html
     python bygg_webbpresentation.py spec.json --out artikel.html --uttryck redaktionell
 
-Endast Pythons standardbibliotek (+ aiv_design.py i samma mapp). Skillverket, licens CC BY 4.0.
+Endast Pythons standardbibliotek (+ skillverket_design.py i samma mapp). Skillverket, licens CC BY 4.0.
 """
 from __future__ import annotations
 
@@ -34,13 +35,13 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 for _p in HERE.parents:
-    if (_p / "shared" / "scripts" / "aiv_design.py").exists():
+    if (_p / "shared" / "scripts" / "skillverket_design.py").exists():
         sys.path.append(str(_p / "shared" / "scripts"))
         break
 try:
-    from aiv_design import check_theme, contrast_ratio, fmt_number, load_profile, mix, readable_text, theme
+    from skillverket_design import check_theme, contrast_ratio, fmt_number, load_profile, mix, readable_text, theme
 except ImportError:  # pragma: no cover
-    sys.exit("Fel: aiv_design.py saknas. Den ska ligga i samma mapp som skriptet (scripts/).")
+    sys.exit("Fel: skillverket_design.py saknas. Den ska ligga i samma mapp som skriptet (scripts/).")
 
 E = html.escape
 WARN: list[str] = []

@@ -1,8 +1,9 @@
+# SPDX-License-Identifier: Apache-2.0
 import re
 
 from conftest import PILOT, load
-from tooling.aiv import core
-from tooling.aiv.validate import Report, validate_skill
+from tooling.skillverket import core
+from tooling.skillverket.validate import Report, validate_skill
 
 IDS = {s.id for s in core.discover_skills()}
 

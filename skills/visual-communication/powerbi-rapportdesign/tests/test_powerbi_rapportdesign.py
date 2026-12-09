@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 """Enhetstester för powerbi-rapportdesigns skript (tema, DAX, skiss, PBIR-skelett)."""
 from __future__ import annotations
 
@@ -11,7 +12,7 @@ import pytest
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "scripts"))
 
-import aiv_design as ad  # noqa: E402
+import skillverket_design as ad  # noqa: E402
 import dax_bibliotek as dax  # noqa: E402
 import pbi_tema  # noqa: E402
 import pbir_skelett  # noqa: E402
@@ -54,9 +55,9 @@ def test_tema_strukturkontroll_hittar_fel():
 
 
 def test_tema_mot_microsofts_schema_om_tillgangligt():
-    path = os.environ.get("AIV_PBI_TEMASCHEMA")
+    path = os.environ.get("SKILLVERKET_PBI_TEMASCHEMA")
     if not path or not Path(path).exists():
-        pytest.skip("Sätt AIV_PBI_TEMASCHEMA till reportThemeSchema-2.160.json för full validering")
+        pytest.skip("Sätt SKILLVERKET_PBI_TEMASCHEMA till reportThemeSchema-2.160.json för full validering")
     pytest.importorskip("jsonschema")
     for expr in sorted(ad.EXPRESSIONS):
         theme, _ = pbi_tema.build_theme(expr, None, {})
@@ -168,9 +169,9 @@ def test_pbir_skelett_struktur():
 
 
 def test_pbir_mot_microsofts_scheman_om_tillgangliga(tmp_path):
-    root = os.environ.get("AIV_PBIR_SCHEMAS")  # spegel av github.com/microsoft/json-schemas (mappen json-schemas)
+    root = os.environ.get("SKILLVERKET_PBIR_SCHEMAS")  # spegel av github.com/microsoft/json-schemas (mappen json-schemas)
     if not root or not Path(root).exists():
-        pytest.skip("Sätt AIV_PBIR_SCHEMAS till en lokal kopia av Microsofts json-schemas för full validering")
+        pytest.skip("Sätt SKILLVERKET_PBIR_SCHEMAS till en lokal kopia av Microsofts json-schemas för full validering")
     jsonschema = pytest.importorskip("jsonschema")
     from referencing import Registry, Resource
 

@@ -1,0 +1,47 @@
+id: skillverket-license-reviewer
+version: 0.1.1
+name:
+  sv: Licensgranskning (förvaltning)
+  en: Licence reviewer (maintainers)
+summary:
+  sv: Granskar licens och distribution för externt material – SPDX, förenlighet med CC BY 4.0 och Apache-2.0, ShareAlike, NonCommercial, saknad licens och NOTICE – enligt projektets mall.
+  en: Reviews licensing and distribution of external material – SPDX, compatibility with CC BY 4.0 and Apache-2.0, ShareAlike, NonCommercial, missing licences and NOTICE – using the project template.
+category: maintainers
+tags: [licens, SPDX, CC BY 4.0, Apache-2.0, upphovsrätt, attribution, NOTICE, ShareAlike]
+audiences: [ai-utvecklare, verksamhetsutvecklare, jurister]
+example_prompts:
+  - Får vi bearbeta in skill-creator från anthropics/skills?
+  - Licensgranska repot exempel-org/gov-skills inför import.
+  - Behöver vi ta med en NOTICE-fil för den här Apache-skillen?
+inputs:
+  - Repo, sökväg och commit för materialet
+  - Avsedd användning och målskill
+outputs:
+  - Ifylld licensgranskning (reviews/license-<datum>.md)
+  - Slutsats och åtgärdslista
+  - Öppna frågor till förvaltare eller jurist
+capability:
+  base: 1
+  enhanced: 3
+  optional_tools: [gh, shell]
+risk:
+  class: medel
+  notes: Felaktig slutsats kan leda till otillåten spridning. Hanteras med licens per nivå, försiktiga standardregler (ingen licens = nej), osäkerhet lyft till människa och förvaltarens godkännande av varje ja.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [spdx-license-list, cc-by-4-0-legal-code, apache-license-2-0, choosealicense-no-permission, upphovsrattslagen-1960-729]
+upstream: []
+related: [skillverket-skill-importer, skillverket-upstream-scout, skillverket-marketplace-publisher, skillverket-security-reviewer]
+license: CC-BY-4.0
+languages: [sv]
+internal: true
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.1, date: 2026-12-09, change: "Bytt id från aiv-* till skillverket-* och verktyget till tooling.skillverket."}
+  - {version: 0.1.0, date: 2026-12-08, change: Första version.}

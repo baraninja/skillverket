@@ -1,6 +1,6 @@
-# Skillverket (AI Workshop)
+# Skillverket
 
-**An open, quality-assured, vendor-neutral marketplace of AI skills for the public sector.**
+**Skillverket – an open, quality-assured and vendor-independent marketplace for AI skills in the public sector.**
 
 Skillverket collects method skills for investigation, analysis, statistics, governance, communication and service development in Swedish municipalities, regions and government agencies. Skills follow the open [Agent Skills](https://agentskills.io) specification and are written once, then exported by a build system to:
 
@@ -17,11 +17,11 @@ User-facing content (skills, examples, user guides) is in Swedish. Technical doc
 
 ```bash
 uv venv .venv && uv pip install --python .venv/bin/python -r requirements.txt
-.venv/bin/python -m tooling.aiv validate             # structural checks (Agent Skills spec + metadata contract)
-.venv/bin/python -m tooling.aiv build                # registries, packages, plugins, docs, static website
-.venv/bin/python -m tooling.aiv check-reproducible   # build twice, compare SHA-256 sums
+.venv/bin/python -m tooling.skillverket validate             # structural checks (Agent Skills spec + metadata contract)
+.venv/bin/python -m tooling.skillverket build                # registries, packages, plugins, docs, static website
+.venv/bin/python -m tooling.skillverket check-reproducible   # build twice, compare SHA-256 sums
 .venv/bin/python -m pytest tests                     # tooling tests
-.venv/bin/python -m tooling.aiv eval --skills forskningsoversikt --conditions baseline skill --provider dry-run
+.venv/bin/python -m tooling.skillverket eval --skills forskningsoversikt --conditions baseline skill --provider dry-run
 ```
 
 ## Architecture in brief
@@ -31,10 +31,10 @@ uv venv .venv && uv pip install --python .venv/bin/python -r requirements.txt
 - **Registries**: generated as static JSON (`dist/<channel>/registry/`): catalogue, per-platform, per-category, collections, compatibility matrix, sources, licences, versions and roadmap. No server needed.
 - **Quality gates**: the validator enforces evidence for every claimed status, for example that functional test results exist and that human review is documented.
 - **Reproducible builds**: deterministic zips (fixed timestamps, sorted entries), verified in CI.
-- **Evaluation**: `tooling/aiv/evaluate.py` runs comparative tests (baseline, generic instruction, upstream skill, Skillverket skill, skill plus references) with deterministic checks and a blinded LLM judge.
+- **Evaluation**: `tooling/skillverket/evaluate.py` runs comparative tests (baseline, generic instruction, upstream skill, Skillverket skill, skill plus references) with deterministic checks and a blinded LLM judge.
 
 See [docs/arkitektur.md](docs/arkitektur.md) (Swedish) and the architecture decision records in `docs/adr/`.
 
 ## License
 
-Proposed and not yet decided: CC BY 4.0 for content and Apache-2.0 for tooling. See [docs/licensmodell.md](docs/licensmodell.md).
+Apache-2.0 for code and CC BY 4.0 for content (skills, references, templates, documentation). Data follows each source's terms (see [NOTICE](NOTICE)). The name Skillverket is not licensed (see [docs/varumarkespolicy.md](docs/varumarkespolicy.md)). Contributions are accepted under the Developer Certificate of Origin. See [LICENSE](LICENSE).

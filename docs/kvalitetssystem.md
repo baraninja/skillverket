@@ -4,7 +4,7 @@ Skillverket skiljer på vad som är **påstått**, **kontrollerat maskinellt**, 
 
 ## Statusnivåer
 
-Definieras i `registry/taxonomy.yaml` och kontrolleras av `tooling/aiv/validate.py`.
+Definieras i `registry/taxonomy.yaml` och kontrolleras av `tooling/skillverket/validate.py`.
 
 | Status | Kriterier | Kontrolleras maskinellt |
 |---|---|---|
@@ -31,12 +31,12 @@ Definieras i `registry/taxonomy.yaml` och kontrolleras av `tooling/aiv/validate.
 | Typ | Vem | Mall | Resultat |
 |---|---|---|---|
 | Strukturell | CI | – | Valideringsrapport |
-| Funktionell | `tooling/aiv/evaluate.py` | – | `tests/results/*.json` |
+| Funktionell | `tooling/skillverket/evaluate.py` | – | `tests/results/*.json` |
 | Jämförande | `evaluate.py` med flera villkor | – | `docs/testresultat/*.md` |
-| AI-metodgranskning | Förvaltningsskill `aiv-method-reviewer` | `docs/mallar/metodgranskning.md` | `reviews/ai-*.md` |
+| AI-metodgranskning | Förvaltningsskill `skillverket-method-reviewer` | `docs/mallar/metodgranskning.md` | `reviews/ai-*.md` |
 | Mänsklig metodgranskning | Ämnesexpert | `docs/mallar/metodgranskning.md` | `reviews/human-*.md` |
 | Säkerhetsgranskning | `security.py` + människa för hög risk och scripts | `docs/mallar/sakerhetsgranskning.md` | `reviews/security-*.md` |
-| Licensgranskning | `aiv-license-reviewer` + förvaltare | `docs/mallar/licensgranskning.md` | `reviews/license-*.md` |
+| Licensgranskning | `skillverket-license-reviewer` + förvaltare | `docs/mallar/licensgranskning.md` | `reviews/license-*.md` |
 | Plattformstest | Människa i plattformen | `docs/plattformstester/` | `tests/platform/*.md` |
 
 ## Kvarstående behov av mänsklig granskning

@@ -672,57 +672,57 @@ items:
   category: welfare-public-services
   wave: 5
   priority: 3
-- id: aiv-skill-creator
+- id: skillverket-skill-creator
   sv: Skill Creator
   category: maintainers
   wave: 3
   priority: 1
-- id: aiv-upstream-scout
+- id: skillverket-upstream-scout
   sv: Upstream Scout
   category: maintainers
   wave: 3
   priority: 1
-- id: aiv-skill-importer
+- id: skillverket-skill-importer
   sv: Skill Importer
   category: maintainers
   wave: 3
   priority: 1
-- id: aiv-method-reviewer
+- id: skillverket-method-reviewer
   sv: Method Reviewer
   category: maintainers
   wave: 3
   priority: 1
-- id: aiv-public-sector-adapter
+- id: skillverket-public-sector-adapter
   sv: Public Sector Adapter
   category: maintainers
   wave: 3
   priority: 1
-- id: aiv-license-reviewer
+- id: skillverket-license-reviewer
   sv: License Reviewer
   category: maintainers
   wave: 3
   priority: 1
-- id: aiv-security-reviewer
+- id: skillverket-security-reviewer
   sv: Skill Security Reviewer
   category: maintainers
   wave: 3
   priority: 1
-- id: aiv-skill-evaluator
+- id: skillverket-skill-evaluator
   sv: Skill Evaluator
   category: maintainers
   wave: 3
   priority: 1
-- id: aiv-platform-exporter
+- id: skillverket-platform-exporter
   sv: Platform Exporter
   category: maintainers
   wave: 3
   priority: 1
-- id: aiv-source-maintainer
+- id: skillverket-source-maintainer
   sv: Source Maintainer
   category: maintainers
   wave: 3
   priority: 1
-- id: aiv-marketplace-publisher
+- id: skillverket-marketplace-publisher
   sv: Marketplace Publisher
   category: maintainers
   wave: 3

@@ -100,6 +100,6 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: metod och antaganden i bil
 - `references/datakallor-och-licenser.md` – SCB:s rutor och förskolor, DeSO, GTFS Sverige 2, Lantmäteriet, OpenStreetMap och kommunens egna register, med licenser. Läs vid steg 2.
 - `references/specifikation.md` – alla fält i specifikationen. Läs vid steg 4.
 - `references/kvalitetskriterier.md` – checklista före leverans. Läs vid steg 5.
-- `scripts/tillganglighetskarta.py`, `scripts/avstand.py` – skillens skript; `scripts/aiv_lokalkarta.py`, `scripts/aiv_design.py` – delade moduler (kartmotor och design).
+- `scripts/tillganglighetskarta.py`, `scripts/avstand.py` – skillens skript; `scripts/skillverket_lokalkarta.py`, `scripts/skillverket_design.py` – delade moduler (kartmotor och design).
 - `assets/geodata/kommuner.json` – omgivande kommuner (SCB, CC0).
 - `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

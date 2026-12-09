@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Kärnberäkningar för tillgänglighetsanalys: avstånd och restid till närmaste servicepunkt,
 nätverksavstånd i ett vägnät som användaren tillhandahåller och befolkningsviktad täckning.
 
@@ -35,10 +36,10 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 for _p in [HERE, *HERE.parents]:
-    if (_p / "shared" / "scripts" / "aiv_lokalkarta.py").exists():
+    if (_p / "shared" / "scripts" / "skillverket_lokalkarta.py").exists():
         sys.path.insert(0, str(_p / "shared" / "scripts"))
         break
-import aiv_lokalkarta as L  # noqa: E402
+import skillverket_lokalkarta as L  # noqa: E402
 
 # ---------------------------------------------------------------- punkter
 

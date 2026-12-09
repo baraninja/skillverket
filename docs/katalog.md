@@ -1,4 +1,4 @@
-<!-- Genererad av `python -m tooling.aiv build`. Redigera inte för hand. -->
+<!-- Genererad av `python -m tooling.skillverket build`. Redigera inte för hand. -->
 
 # Katalog
 
@@ -160,14 +160,14 @@
 
 | Skill | Id | Version | Status | Nivå | Risk | Testfall |
 |---|---|---|---|---|---|---|
-| AI-metodgranskning (förvaltning) | `aiv-method-reviewer` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 10 |
-| Anpassning till offentlig sektor (förvaltning) | `aiv-public-sector-adapter` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 10 |
-| Importera extern skill (förvaltning) | `aiv-skill-importer` | 0.1.0 | Strukturellt verifierad | 2–4 | medel | 10 |
-| Källförvaltning (förvaltning) | `aiv-source-maintainer` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 10 |
-| Licensgranskning (förvaltning) | `aiv-license-reviewer` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 10 |
-| Plattformsexport (förvaltning) | `aiv-platform-exporter` | 0.2.0 | Strukturellt verifierad | 2–3 | lag | 10 |
-| Releaseförberedelse (förvaltning) | `aiv-marketplace-publisher` | 0.2.0 | Strukturellt verifierad | 2–3 | medel | 10 |
-| Skapa skill (förvaltning) | `aiv-skill-creator` | 0.2.0 | Strukturellt verifierad | 2–4 | lag | 10 |
-| Säkerhetsgranskning (förvaltning) | `aiv-security-reviewer` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 10 |
-| Upstream-bevakning (förvaltning) | `aiv-upstream-scout` | 0.2.0 | Strukturellt verifierad | 2–3 | lag | 10 |
-| Utvärdera skill (förvaltning) | `aiv-skill-evaluator` | 0.2.0 | Strukturellt verifierad | 2–4 | medel | 10 |
+| AI-metodgranskning (förvaltning) | `skillverket-method-reviewer` | 0.1.1 | Strukturellt verifierad | 2–3 | medel | 10 |
+| Anpassning till offentlig sektor (förvaltning) | `skillverket-public-sector-adapter` | 0.1.1 | Strukturellt verifierad | 1–3 | medel | 10 |
+| Importera extern skill (förvaltning) | `skillverket-skill-importer` | 0.1.1 | Strukturellt verifierad | 2–4 | medel | 10 |
+| Källförvaltning (förvaltning) | `skillverket-source-maintainer` | 0.1.1 | Strukturellt verifierad | 2–3 | medel | 10 |
+| Licensgranskning (förvaltning) | `skillverket-license-reviewer` | 0.1.1 | Strukturellt verifierad | 1–3 | medel | 10 |
+| Plattformsexport (förvaltning) | `skillverket-platform-exporter` | 0.2.1 | Strukturellt verifierad | 2–3 | lag | 10 |
+| Releaseförberedelse (förvaltning) | `skillverket-marketplace-publisher` | 0.2.1 | Strukturellt verifierad | 2–3 | medel | 10 |
+| Skapa skill (förvaltning) | `skillverket-skill-creator` | 0.2.1 | Strukturellt verifierad | 2–4 | lag | 10 |
+| Säkerhetsgranskning (förvaltning) | `skillverket-security-reviewer` | 0.1.1 | Strukturellt verifierad | 2–3 | medel | 10 |
+| Upstream-bevakning (förvaltning) | `skillverket-upstream-scout` | 0.2.1 | Strukturellt verifierad | 2–3 | lag | 10 |
+| Utvärdera skill (förvaltning) | `skillverket-skill-evaluator` | 0.2.1 | Strukturellt verifierad | 2–4 | medel | 10 |

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Måttbibliotek i DAX för uppföljning i Power BI, från en måttspecifikation i JSON.
 
 Skriptet skriver

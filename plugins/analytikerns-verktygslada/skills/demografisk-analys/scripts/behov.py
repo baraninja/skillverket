@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Behovsberäkning per verksamhet: befolkning i målgruppen × täckningsgrad, med scenarier.
 
 Befolkningen hämtas från en framskrivning (kör framskrivning.py internt), en CSV från framskrivning.py

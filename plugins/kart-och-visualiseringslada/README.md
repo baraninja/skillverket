@@ -24,20 +24,20 @@ Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skil
 Claude Code:
 
 ```
-/plugin install kart-och-visualiseringslada --marketplace baraninja/ai-verkstaden
+/plugin install kart-och-visualiseringslada --marketplace baraninja/skillverket
 ```
 
 Codex:
 
 ```
-codex plugin marketplace add baraninja/ai-verkstaden
+codex plugin marketplace add baraninja/skillverket
 codex plugin add kart-och-visualiseringslada@skillverket
 ```
 
 Gemini CLI:
 
 ```
-gemini skills install https://github.com/baraninja/ai-verkstaden.git --path plugins/kart-och-visualiseringslada/skills
+gemini skills install https://github.com/baraninja/skillverket.git --path plugins/kart-och-visualiseringslada/skills
 ```
 
 Övriga plattformar och detaljer: `docs/installation.md`.

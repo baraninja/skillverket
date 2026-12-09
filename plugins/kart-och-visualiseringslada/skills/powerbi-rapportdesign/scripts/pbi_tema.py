@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Rapporttema för Power BI (.json) från ett designuttryck eller en grafisk profil.
 
 Temat följer Microsofts dokumenterade temaformat (Microsoft Learn, "Create custom report themes in
@@ -13,7 +14,7 @@ Exempel:
     python pbi_tema.py skapa --profil profil.json --spec tillagg.json --ut tema.json
     python pbi_tema.py kontrollera tema.json [--schema reportThemeSchema-2.160.json]
 
-Endast Pythons standardbibliotek och aiv_design. Inga nätverksanrop. Licens CC BY 4.0, Skillverket.
+Endast Pythons standardbibliotek och skillverket_design. Inga nätverksanrop. Licens CC BY 4.0, Skillverket.
 """
 from __future__ import annotations
 
@@ -26,13 +27,13 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 try:
-    import aiv_design as ad  # noqa: E402
+    import skillverket_design as ad  # noqa: E402
 except ImportError:  # källträdet: shared/scripts
     for _p in Path(__file__).resolve().parents:
-        if (_p / "shared" / "scripts" / "aiv_design.py").exists():
+        if (_p / "shared" / "scripts" / "skillverket_design.py").exists():
             sys.path.insert(0, str(_p / "shared" / "scripts"))
             break
-    import aiv_design as ad  # noqa: E402
+    import skillverket_design as ad  # noqa: E402
 
 SCHEMA_VERSION = "2.160"
 

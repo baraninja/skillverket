@@ -55,7 +55,7 @@ environments:
     produces: [text, md]
     fallback: Storyline, bildplan eller scrollsekvenser med text per steg, diagramdata med källor och färdig specifikation – ingen fil skapas.
 shared_files:
-  - scripts/aiv_design.py
+  - scripts/skillverket_design.py
 capability:
   base: 2
   enhanced: 3
