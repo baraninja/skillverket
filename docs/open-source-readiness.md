@@ -19,7 +19,7 @@ Säkerhet och licens, som var de högsta prioriteringarna, är åtgärdade:
 Fyra saker återstår innan repot görs publikt, och alla kräver ditt beslut eller en åtgärd i ett GitHub-gränssnitt (se [Beslut](#beslut-som-kräver-ditt-godkännande) och [Exakta steg](#exakta-steg-för-att-göra-repot-publikt)):
 
 1. Merga arbetsgrenen till `main`.
-2. Ta ställning till de kvarstående licensfrågorna, särskilt arbetsgivarfrågan.
+2. ~~Ta ställning till licensfrågorna~~ (klart: modell A, och materialet är framtaget på fritiden).
 3. Göra repot publikt och direkt därefter slå på de skydd som bara finns för publika repon.
 4. Godkänna produktionslanseringen av skillverket.se.
 
@@ -66,7 +66,7 @@ Licensmodell A (Apache-2.0 för kod, CC BY 4.0 för innehåll, DCO) är genomfö
 - Inget NC-, SA- eller GPL-material och inga varumärkeslogotyper har hittats.
 - De 392 referensfilerna är stickprovsgranskade, inte lästa i sin helhet.
 
-Licensgranskningen rekommenderar att behålla modell A. Alternativen är att erbjuda skillinnehållet under "CC-BY-4.0 OR Apache-2.0", eller att använda Apache-2.0 för hela skillmappen som anthropics/skills gör. Ett eventuellt byte bör beslutas **innan externa bidrag tas emot**.
+Licensgranskningen rekommenderade att behålla modell A, och ägaren beslutade det 2026-12-09. Alternativen är att erbjuda skillinnehållet under "CC-BY-4.0 OR Apache-2.0", eller att använda Apache-2.0 för hela skillmappen som anthropics/skills gör. Ett eventuellt byte bör beslutas **innan externa bidrag tas emot**.
 
 ## Verifierade distributionspaket
 
@@ -118,8 +118,8 @@ Inga i repots innehåll. Det som återstår före publicering är ägarbeslut oc
 ## Beslut som kräver ditt godkännande
 
 1. **Merga arbetsgrenen** `cloudflare-och-oppen-kallkod` till `main`. Det startar också den automatiska driftsättningen till dev.skillverket.se.
-2. **Licensmodell:** behåll modell A (rekommenderas), eller byt innan externa bidrag tas emot.
-3. **Arbetsgivarfrågan:** enligt 40 a § upphovsrättslagen tillfaller rätten till datorprogram som skapas i tjänsten arbetsgivaren. Inget arbetsgivarmaterial har hittats, men om delar av Skillverket har tagits fram på arbetstid bör rätten att licensiera klargöras. Det bör granskas av jurist.
+2. ~~Licensmodell~~ **Beslutat 2026-12-09:** modell A behålls (Apache-2.0 för kod, CC BY 4.0 för innehåll, DCO).
+3. ~~Arbetsgivarfrågan~~ **Klarlagt 2026-12-09:** ägaren har tagit fram allt material på fritiden och med egna AI-verktyg. Det finns inget arbetsgivarmaterial och ingen rättighet som tillfaller en arbetsgivare.
 4. **Göra repot publikt.** Det är ett separat beslut. Se stegen nedan.
 5. **Produktionslansering av skillverket.se,** inklusive att sökmotorer får indexera (`--index`) och att texten "Förhandsversion" tas bort.
 6. **Versionsnummer** för den första publika releasen, till exempel v0.1.0 (nuvarande `registry/project.yaml`) eller v1.0.0.
