@@ -91,6 +91,8 @@ def test_2_ny_kategori_far_ikon_farg_och_sida(tmp_path, monkeypatch, base_record
     assert acc in design.ACCENTS and f"acc-{acc}" in page          # automatisk accentfärg
     assert "#i-blocks" in pages["skills/klimatskill/index.html"] or "blocks" in design.icon_name({"id": "klimat-miljo"})
     assert 'value="klimat-miljo"' in pages["katalog/index.html"]    # nytt filterval
+    assert design.motif_name({"id": "klimat-miljo"}).startswith("icon:")   # reservmotiv utan metadata
+    assert 'class="banner-ill' in page and 'class="ill"' in page    # illustration på kategorisidan
     assert links_ok(site, pages) == []
 
 
@@ -173,3 +175,24 @@ def test_assets_har_innehallsversion(tmp_path, monkeypatch, base_record):
         v = core.sha256_file(site / "assets" / name)[:10]
         assert f"assets/{name}?v={v}" in pages["index.html"]
     assert re.search(r'href="\.\./\.\./assets/style\.css\?v=[0-9a-f]{10}"', pages[f"skills/{base_record['id']}/index.html"])
+
+
+def test_kategoriillustrationer():
+    """Alla befintliga kategorier har ett eget motiv; okända kategorier får ett fungerande reservmotiv."""
+    cats = [c for c in core.taxonomy()["categories"] if not c.get("internal")]
+    motifs = [design.motif_name(c) for c in cats]
+    assert all(not m.startswith("icon:") for m in motifs) and len(set(motifs)) == len(motifs)
+    for c in cats + [{"id": "helt-ny"}, {"id": "med-ikon", "icon": "coins"}, {"id": "med-motiv", "motif": "data"}]:
+        for fmt in ("card", "banner"):
+            svg = design.category_illustration(c, fmt)
+            assert svg == design.category_illustration(c, fmt)          # deterministisk
+            assert svg.startswith("<svg") and 'aria-hidden="true"' in svg and "#" not in svg.split("<text")[0].replace("&#", "")  # bara CSS-färger
+    assert design.motif_name({"id": "med-motiv", "motif": "data"}) == "data"
+    assert design.motif_name({"id": "med-ikon", "icon": "coins"}) == "icon:coins"
+
+
+def test_oberoendenotis_bara_pa_startsidan(tmp_path, monkeypatch, base_record):
+    site, pages = build_site(tmp_path, monkeypatch, [base_record])
+    assert 'class="topnote"' in pages["index.html"]
+    assert 'class="topnote"' not in pages["katalog/index.html"]
+    assert "ingen myndighet" in pages["katalog/index.html"].lower() or "inte en myndighet" in pages["katalog/index.html"].lower()  # sidfoten

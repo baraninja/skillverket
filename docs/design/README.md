@@ -60,8 +60,51 @@ Typsnitten ligger lokalt i `website/assets/fonts/` med licenstexter, så att ing
 ## Illustrationer och ikoner
 
 - **Hjältebilden** är en isometrisk verkstadsbänk med byggblock, dokument och diagram, ritad i kod (`design.hero_svg`). Ett block svävar långsamt över en tom plats. Animeringen stängs av vid `prefers-reduced-motion`.
-- **Omslagen** (`design.cover`) är generativa: kvarts- och halvcirklar och block i kategorins accentfärger. Samma id ger alltid samma bild.
+- **Kategoriillustrationerna** (`design.category_illustration`) följer formeln *glest geometriskt underlag + integrerat motiv + kategorins accentfärg*. Se nästa avsnitt.
+- **Omslagen** för verktygslådor (`design.cover`) är generativa: kvarts- och halvcirklar och block i lådans accentfärger. Samma id ger alltid samma bild.
 - **Ikonerna** är ett eget linjeset med 36 ikoner på ett rutnät om 24 px. De samlas i en SVG-sprite (`assets/icons.svg`) och ärver textfärgen.
+
+## Kategoriillustrationer
+
+De första generativa omslagen för verksamhetsområdena var snygga men sa för lite om innehållet. De ersattes av ett eget illustrationssystem.
+
+**Tre alternativ jämfördes** i skärmbilder, i ljust och mörkt läge:
+
+| Alternativ | Beskrivning | Bedömning |
+|---|---|---|
+| A. Vinjett | Glest geometriskt underlag med ett motiv i "papper och accentfärg": ytor med kontur och förskjuten skugga | **Valt.** Säger mest om området, har samma formspråk som hjältebilden och fungerar i båda lägena. |
+| B. Emblem | Stor ikon ur ikonbiblioteket i en cirkel | Enklast, men generiskt och svårt att skilja områdena åt. |
+| C. Ritning | Motivet som ren linjeteckning | Elegant men platt och blek, särskilt i ljust läge. |
+
+**Uppbyggnad:**
+- Varje motiv ritas i ett fält om 180×110 med samma formspråk: papper, textrader, accentytor, tunna kopplingar och linjebredd 2.
+- Underlaget delas i kvadratiska celler. Varje cell får en form ur ett litet bibliotek: kvartscirkel, halvcirkel, ring, block eller punktnät. Formen väljs med kategori-id:t som frö, och ytan bakom motivet hålls lugn.
+- Formaten är `card` (kort, motivet centrerat) och `banner` (kategorisidor, motivet till höger). Båda beskärs responsivt med `preserveAspectRatio`.
+- Alla färger är CSS-variabler från accentklassen (`--c0`–`--c3`, `--ill-paper`, `--ill-line`). Därför fungerar samma SVG i ljust och mörkt läge.
+
+**Motiv per verksamhetsområde:**
+
+| Kategori | Motiv |
+|---|---|
+| Utredning och analys | Dokument, förstoringsglas och samband |
+| Data och statistik | Stapeldiagram, datapunkter och rutnät |
+| Offentlig förvaltning och styrning | Beslutsflöde: underlag, beslutspunkt och utfall |
+| Ledning och verksamhetsutveckling | Mål, riktning och trappsteg |
+| Kommunikation och tillgänglighet | Dialog, budskap och informationsflöde |
+| HR och kompetensförsörjning | Personprofiler, kompetensblock och matchning |
+| Ekonomi och upphandling | Myntstapel och underlag med summa |
+| Juridik, informationshantering och regelefterlevnad | Dokument med paragraf och verifieringssköld |
+| Digitalisering och AI | Sammankopplade moduler och noder |
+| Samarbete och vardagsproduktivitet | Planeringstavla och sammanlänkade ringar |
+| Välfärd och samhällsservice | Hus, människor och mark |
+| Visuell kommunikation och design | Layoutblock, bild och färgprover |
+
+**Nya kategorier:**
+- En kategori kan välja motiv med fältet `motif` i taxonomin.
+- Utan det används standardtabellen.
+- En helt ny kategori får automatiskt ett reservmotiv: sin ikon på ett pappersark med modulblock, i sin accentfärg.
+
+Inget av detta kräver ändringar i komponentkoden, och `test_kategoriillustrationer` kontrollerar det.
 
 ## Designsystemet
 
@@ -124,7 +167,7 @@ Briefen bad om en översyn av formuleringen. Den används inte på webbplatsen o
 
 ## Oberoende
 
-Oberoende-notisen ligger kvar överst på varje sida, men som en smal rad i stället för en gul varningsruta: "Oberoende öppet projekt · Ingen myndighet, trots namnet · Förhandsversion", med länk till den nya sidan /om/. Den fullständiga formuleringen ("inte en myndighet och inte godkänt av någon myndighet, SKR eller AI-leverantör") finns i sidfoten på varje sida och på /om/.
+Oberoende-notisen ligger överst på startsidan som en smal rad i stället för en gul varningsruta: "Oberoende öppet projekt · Ingen myndighet, trots namnet · Förhandsversion", med länk till den nya sidan /om/. Under rubriken står "Öppen källkod · Oberoende projekt". Övriga sidor upprepar inte notisen. Den fullständiga formuleringen ("inte en myndighet och inte godkänt av någon myndighet, SKR eller AI-leverantör") finns i sidfoten på varje sida och på /om/.
 
 ## Tillgänglighet
 

@@ -74,7 +74,7 @@ nav.main a[aria-current="page"] { color: var(--ink); background: var(--surface-2
 
 /* ---------- huvudyta och sektioner */
 main { display: block; }
-.page { padding: var(--s-5) 0 var(--s-7); }
+.page { padding-top: var(--s-5); padding-bottom: var(--s-7); }
 .section { padding: var(--s-8) 0 0; }
 .section-head { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); align-items: end; justify-content: space-between; margin-bottom: var(--s-5); }
 .section-head h2 { margin: 0; }
@@ -193,6 +193,11 @@ main { display: block; }
 .cover-card .body { padding: var(--s-4) var(--s-5) var(--s-5); display: flex; flex-direction: column; gap: var(--s-2); flex: 1; }
 .cover-card .count { font-size: var(--fs-xs); color: var(--ink-3); font-variant-numeric: tabular-nums; font-weight: 550; }
 .kit .cover { height: 116px; }
+/* Kategoriillustrationer (design.category_illustration): färgerna kommer från accentklassen. */
+.ill { display: block; width: 100%; --c0: var(--acc-soft); --c1: var(--acc); --c2: var(--acc-mid); --c3: var(--surface-3); --ill-paper: var(--surface); --ill-line: var(--ink); }
+.cover-card .ill { height: 124px; border-bottom: 1px solid var(--line); }
+.banner-ill { border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; margin-bottom: var(--s-5); }
+.banner-ill .ill { height: clamp(150px, 22vw, 210px); }
 .kit .roles { font-size: var(--fs-xs); color: var(--ink-3); }
 .banner-cover { --c0: var(--acc-soft); --c1: var(--acc); --c2: var(--acc-mid); --c3: var(--surface-3); border-radius: var(--r-lg); overflow: hidden; height: 140px; margin-bottom: var(--s-5); }
 .banner-cover svg { width: 100%; height: 100%; display: block; }

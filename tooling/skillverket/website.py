@@ -157,6 +157,9 @@ def md(text: str, shift: int = 1) -> str:
 
 def page(title: str, body: str, depth: int, current: str = "", description: str = "", rel: str = "", full: bool = False) -> str:
     up = "../" * depth
+    # Oberoende-notisen överst visas på startsidan. Övriga sidor har den i sidfoten och på /om/.
+    topnote = (f'<aside class="topnote" aria-label="{E(S("about_link"))}"><div class="wrap"><span>{S("topnote")}</span>'
+               f'<a href="{up}om/index.html">{E(S("about_link"))}</a></div></aside>') if rel == "index.html" else ""
     url = f"{BASE_URL}/{rel[:-len('index.html')] if rel.endswith('index.html') else rel}"
     st = strings()
     nav = "".join(
@@ -193,7 +196,7 @@ def page(title: str, body: str, depth: int, current: str = "", description: str 
 </head>
 <body>
 <a class="skip" href="#innehall">{E(S("skip"))}</a>
-<aside class="topnote" aria-label="{E(S('about_link'))}"><div class="wrap"><span>{S("topnote")}</span><a href="{up}om/index.html">{E(S("about_link"))}</a></div></aside>
+{topnote}
 <header class="site"><div class="wrap">
 <a class="brand" href="{up}index.html" aria-label="Skillverket – startsidan">{design.logo_inline(30)}<span>Skillverket</span></a>
 <nav class="main" id="huvudmeny" aria-label="{E(S('nav_label'))}"><ul>{nav}</ul></nav>
@@ -309,7 +312,9 @@ def cards(rs: list[dict], tax: dict, up: str, cls: str = "grid") -> str:
 
 
 def cover_card(obj: dict, href: str, title: str, text: str, meta: str, cls: str = "", key: str = "") -> str:
-    return (f'<article class="card cover-card {cls} acc-{design.accent(obj)}"{f" id={E(obj["id"])}" if cls == "kit" else ""}>{design.cover(key or obj["id"])}'
+    # Kategorier får en motivillustration, verktygslådor ett geometriskt omslag.
+    art = design.cover(key or obj["id"]) if cls == "kit" else design.category_illustration(obj)
+    return (f'<article class="card cover-card {cls} acc-{design.accent(obj)}"{f" id={E(obj["id"])}" if cls == "kit" else ""}>{art}'
             f'<div class="body"><span class="count">{meta}</span><h3><a href="{E(href)}">{E(title)}</a></h3><p>{E(text)}</p></div></article>')
 
 
@@ -380,7 +385,7 @@ def home(records, tax, cols, roadmap, demos, platform_pages: set[str]) -> str:
     return f"""
 <section class="hero"><div class="wrap">
 <div class="hero-copy">
-<p class="pill-note"><span class="dot">Öppen källkod</span> Oberoende projekt · <a href="om/index.html">inte en myndighet</a></p>
+<p class="pill-note"><span class="dot">Öppen källkod</span> Oberoende projekt</p>
 <h1>Bättre AI.<span>För hela offentlig sektor.</span></h1>
 <p class="lead">Skills är återanvändbara arbetsmetoder som gör AI-assistenter bättre på verkliga uppgifter – från beslutsunderlag och enkätanalys till statistik och kommunikation. Fria att använda, granska och förbättra.</p>
 <form class="searchbar" action="katalog/index.html" method="get" role="search">{design.icon("search", 20)}
@@ -592,7 +597,7 @@ def category_page(c: dict, public: list[dict], tax: dict) -> str:
     head = page_head(loc(c), E(loc_field(c, "description")), f"{len(rs)} skills",
                      [("../../index.html", "Start"), ("../index.html", "Katalog"), ("", loc(c))],
                      f'<p style="margin-top:var(--s-4)"><a class="btn secondary sm" href="../index.html?category={E(c["id"])}">{design.icon("filter", 16)} Filtrera och sök i kategorin</a></p>')
-    return f'<div class="banner-cover acc-{design.accent(c)}">{design.cover(c["id"], 8, 2)}</div>{head}<h2 class="visually-hidden">Skills i kategorin</h2>{cards(rs, tax, "../../")}'
+    return f'<div class="banner-ill acc-{design.accent(c)}">{design.category_illustration(c, "banner")}</div>{head}<h2 class="visually-hidden">Skills i kategorin</h2>{cards(rs, tax, "../../")}'
 
 
 # ---------------------------------------------------------------- skillsidan

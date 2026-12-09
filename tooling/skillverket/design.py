@@ -215,6 +215,219 @@ def cover(key: str, cols: int = 4, rows: int = 2, cls: str = "cover") -> str:
             f'<rect width="{cols * s}" height="{rows * s}" fill="var(--c0)"/>{"".join(shapes)}</svg>')
 
 
+# ---------------------------------------------------------------- kategoriillustrationer
+#
+# Formel: glest geometriskt underlag + integrerat motiv + kategorins accentfärg.
+# Motiven ritas med ett litet gemensamt formspråk: "papper" (yta med kontur och förskjuten skugga),
+# textrader, accentytor och tunna kopplingar. Allt i ett 180×110-fält, linjebredd 2.
+# Färger kommer från CSS: --c0 bakgrund, --c1 accent, --c2 mellanton, --c3 neutral,
+# --ill-paper och --ill-line. Därför fungerar samma SVG i ljust och mörkt läge.
+
+_LN = 'stroke="var(--ill-line)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"'
+
+
+def _paper(x, y, w, h, r=5, fill="var(--ill-paper)"):
+    return (f'<rect x="{x + 6}" y="{y + 6}" width="{w}" height="{h}" rx="{r}" fill="var(--c2)" opacity=".6"/>'
+            f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{fill}" {_LN}/>')
+
+
+def _rows(x, y, w, n=3, gap=10, color="var(--ill-line)", op=".4"):
+    d = "".join(f"M{x} {y + i * gap}h{w if i < n - 1 else round(w * .6)}" for i in range(n))
+    return f'<path d="{d}" stroke="{color}" stroke-width="2" stroke-linecap="round" opacity="{op}" fill="none"/>'
+
+
+def _dot(x, y, r=5, fill="var(--ill-paper)"):
+    return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{fill}" {_LN}/>'
+
+
+def _link(d, dash=False):
+    return f'<path d="{d}" fill="none" {_LN}{" stroke-dasharray=\"4 5\"" if dash else ""} opacity=".7"/>'
+
+
+def _check(x, y, s=1.0, color="var(--c1)"):
+    return f'<path d="M{x} {y}l{6 * s} {6 * s} {12 * s} {-13 * s}" fill="none" stroke="{color}" stroke-width="{3 * s}" stroke-linecap="round" stroke-linejoin="round"/>'
+
+
+def _m_research():
+    return (_link("M98 34 L132 20 L164 44 L146 84", True) + _dot(132, 20) + _dot(164, 44) + _dot(146, 84, 5, "var(--c1)")
+            + _paper(18, 6, 80, 98) + '<rect x="30" y="20" width="36" height="8" rx="2" fill="var(--c1)"/>' + _rows(30, 42, 56, 5, 10)
+            + '<circle cx="96" cy="78" r="22" fill="var(--c1)" opacity=".28"/><circle cx="96" cy="78" r="22" fill="none" ' + _LN + '/>'
+            + '<path d="M112 94 L130 112" stroke="var(--ill-line)" stroke-width="6" stroke-linecap="round"/>')
+
+
+def _m_data():
+    bars = [(34, 30, "var(--c2)"), (64, 50, "var(--c1)"), (94, 38, "var(--c2)"), (124, 64, "var(--c1)")]
+    out = _paper(10, 4, 160, 102)
+    out += "".join(f'<path d="M24 {y}H156" stroke="var(--ill-line)" stroke-width="1" opacity=".18"/>' for y in (26, 46, 66))
+    out += "".join(f'<rect x="{x}" y="{92 - h}" width="18" height="{h}" rx="2" fill="{c}" {_LN}/>' for x, h, c in bars)
+    pts = [(43, 52), (73, 34), (103, 44), (133, 18)]
+    out += '<path d="M24 92H156" ' + _LN + '/>' + _link("M" + " L".join(f"{x} {y}" for x, y in pts))
+    return out + "".join(_dot(x, y, 4) for x, y in pts)
+
+
+def _m_flow():
+    return (_link("M54 58 H78") + _link("M118 58 H124 V26 H132") + _link("M118 58 H124 V84 H132")
+            + _paper(6, 30, 48, 58) + _rows(16, 46, 28, 4, 9)
+            + '<polygon points="98,38 118,58 98,78 78,58" fill="var(--c1)" ' + _LN + '/>'
+            + _paper(132, 6, 42, 40) + _check(144, 26) + _paper(132, 64, 42, 40) + _rows(141, 78, 24, 2, 10))
+
+
+def _m_target():
+    return ('<circle cx="62" cy="60" r="44" fill="var(--ill-paper)" ' + _LN + '/>'
+            '<circle cx="62" cy="60" r="29" fill="var(--c2)" ' + _LN + '/>'
+            '<circle cx="62" cy="60" r="14" fill="var(--c1)" ' + _LN + '/>'
+            + _link("M66 56 L156 12") + '<path d="M146 10 L158 11 L154 22" fill="none" ' + _LN + '/>'
+            + '<path d="M118 104 V88 H136 V74 H154 V60 H172" fill="none" ' + _LN + '/>' + _dot(172, 60, 4, "var(--c1)"))
+
+
+def _m_dialog():
+    b1 = '<path d="M14 12 h92 a6 6 0 0 1 6 6 v38 a6 6 0 0 1 -6 6 h-62 l-14 12 v-12 h-16 a6 6 0 0 1 -6 -6 v-38 a6 6 0 0 1 6 -6z" '
+    b2 = '<path d="M76 52 h86 a6 6 0 0 1 6 6 v34 a6 6 0 0 1 -6 6 h-12 v12 l-14 -12 h-60 a6 6 0 0 1 -6 -6 v-34 a6 6 0 0 1 6 -6z" '
+    return (b1.replace('" ', '" transform="translate(6 6)" ', 1) + 'fill="var(--c2)" opacity=".6"/>' + b1 + f'fill="var(--ill-paper)" {_LN}/>'
+            + _rows(24, 28, 70, 3, 10) + b2 + f'fill="var(--c1)" {_LN}/>' + _rows(88, 68, 64, 3, 10, "var(--ill-paper)", ".9")
+            + '<path d="M150 14a14 14 0 0 1 0 20M158 8a24 24 0 0 1 0 32" fill="none" ' + _LN + ' opacity=".55"/>')
+
+
+def _person(x, y, fill):
+    return (f'<circle cx="{x}" cy="{y}" r="10" fill="{fill}" {_LN}/>'
+            f'<path d="M{x - 18} {y + 32} a18 16 0 0 1 36 0z" fill="{fill}" {_LN}/>')
+
+
+def _m_people():
+    out = _paper(8, 10, 66, 94) + _paper(106, 10, 66, 94) + _person(41, 34, "var(--c2)") + _person(139, 34, "var(--c1)")
+    for x0, fills in ((18, ("var(--c1)", "var(--c3)", "var(--c2)")), (116, ("var(--c1)", "var(--c2)", "var(--c3)"))):
+        out += "".join(f'<rect x="{x0 + i * 16}" y="80" width="12" height="12" rx="2" fill="{f}" {_LN}/>' for i, f in enumerate(fills))
+    return out + _link("M74 58 H106", True) + '<circle cx="90" cy="58" r="9" fill="var(--c1)" ' + _LN + '/>'
+
+
+def _m_finance():
+    out = ""
+    for i in range(4):
+        y = 92 - i * 14
+        f = "var(--c1)" if i % 2 else "var(--c2)"
+        out += f'<path d="M14 {y} v10 a26 8 0 0 0 52 0 v-10" fill="{f}" {_LN}/><ellipse cx="40" cy="{y}" rx="26" ry="8" fill="{f}" {_LN}/>'
+    out += _paper(92, 6, 76, 100) + _rows(104, 24, 52, 4, 11)
+    out += '<path d="M104 78 H156" ' + _LN + '/><rect x="134" y="86" width="22" height="8" rx="2" fill="var(--c1)"/>'
+    return out
+
+
+def _m_law():
+    return (_paper(14, 6, 82, 100) + '<text x="34" y="76" font-family="Fraunces, Georgia, serif" font-size="58" font-weight="600" fill="var(--c1)">§</text>'
+            + _rows(66, 30, 18, 3, 10) + _rows(26, 92, 58, 1)
+            + '<path d="M138 26 l28 10 v20 c0 20 -14 32 -28 38 c-14 -6 -28 -18 -28 -38 v-20z" fill="var(--ill-paper)" ' + _LN + '/>'
+            + _check(127, 58, 1.0))
+
+
+def _m_modules():
+    pos = [(16 + c * 56, 10 + r * 54) for r in range(2) for c in range(3)]
+    fills = ["var(--ill-paper)", "var(--c1)", "var(--ill-paper)", "var(--c2)", "var(--ill-paper)", "var(--c1)"]
+    out = _link("M31 25 H143 M31 79 H143 M31 25 V79 M87 25 V79 M143 25 V79")
+    for (x, y), f in zip(pos, fills):
+        out += f'<rect x="{x}" y="{y}" width="30" height="30" rx="6" fill="{f}" {_LN}/>'
+    return out + "".join(f'<circle cx="{x}" cy="{y}" r="2.5" fill="var(--ill-line)"/>' for x, y in ((59, 25), (115, 79), (31, 52), (143, 52)))
+
+
+def _m_board():
+    out = _paper(10, 8, 104, 96) + '<rect x="10" y="8" width="104" height="18" rx="5" fill="var(--c1)" ' + _LN + '/>'
+    for r in range(3):
+        for c in range(3):
+            x, y = 20 + c * 30, 36 + r * 21
+            out += f'<rect x="{x}" y="{y}" width="24" height="15" rx="2" fill="{"var(--c2)" if (r + c) % 3 == 0 else "none"}" stroke="var(--ill-line)" stroke-width="1.5" opacity=".8"/>'
+    return out + '<circle cx="142" cy="44" r="20" fill="var(--c1)" opacity=".35"/><circle cx="142" cy="44" r="20" fill="none" ' + _LN + '/>' \
+        + '<circle cx="158" cy="68" r="20" fill="none" ' + _LN + '/>' + _check(140, 80, .8)
+
+
+def _m_home():
+    return ('<path d="M4 104 H176" ' + _LN + ' opacity=".5"/>'
+            + '<rect x="24" y="48" width="70" height="56" fill="var(--c2)" opacity=".6" transform="translate(6 0)"/>'
+            + '<rect x="24" y="48" width="70" height="56" fill="var(--ill-paper)" ' + _LN + '/>'
+            + '<polygon points="16,52 59,14 102,52" fill="var(--c1)" ' + _LN + '/>'
+            + '<rect x="50" y="72" width="18" height="32" fill="var(--c2)" ' + _LN + '/>' + '<rect x="32" y="62" width="12" height="12" fill="none" ' + _LN + '/>'
+            + _person(126, 60, "var(--c1)") + _person(158, 66, "var(--c2)"))
+
+
+def _m_layout():
+    return (_paper(8, 6, 106, 98) + '<rect x="18" y="16" width="86" height="40" rx="3" fill="var(--c2)"/>'
+            + '<path d="M18 56 L46 32 L64 46 L78 36 L104 56Z" fill="var(--c1)"/><circle cx="88" cy="28" r="6" fill="var(--ill-paper)"/>'
+            + '<rect x="18" y="16" width="86" height="40" rx="3" fill="none" ' + _LN + '/>' + _rows(18, 70, 86, 3, 10)
+            + "".join(f'<circle cx="148" cy="{20 + i * 34}" r="13" fill="{f}" {_LN}/>' for i, f in enumerate(("var(--c1)", "var(--c2)", "var(--c3)"))))
+
+
+def _m_icon(name):
+    """Reserv för kategorier utan eget motiv: kategorins ikon på ett pappersark, med modulblock."""
+    return (_paper(40, 8, 100, 94) + f'<g transform="translate(60 25) scale(2.5)" fill="none" stroke="var(--c1)" stroke-width="1.6" '
+            f'stroke-linecap="round" stroke-linejoin="round">{ICONS.get(name, ICONS["blocks"])}</g>'
+            + '<rect x="150" y="70" width="22" height="22" rx="4" fill="var(--c1)" ' + _LN + '/><rect x="8" y="22" width="22" height="22" rx="4" fill="var(--c2)" ' + _LN + '/>')
+
+
+MOTIFS = {
+    "research": _m_research, "data": _m_data, "flow": _m_flow, "target": _m_target, "dialog": _m_dialog,
+    "people": _m_people, "finance": _m_finance, "law": _m_law, "modules": _m_modules, "board": _m_board,
+    "home": _m_home, "layout": _m_layout,
+}
+DEFAULT_CATEGORY_MOTIFS = {
+    "research-analysis": "research", "data-statistics": "data", "public-administration": "flow",
+    "management-operations": "target", "communication-accessibility": "dialog", "hr-workforce": "people",
+    "finance-procurement": "finance", "governance-compliance": "law", "digital-ai": "modules",
+    "collaboration-productivity": "board", "welfare-public-services": "home", "visual-communication": "layout",
+}
+
+
+def motif_name(cat: dict) -> str:
+    """Motiv ur kategorins metadata (``motif``), standardtabellen eller – för nya kategorier – ikonen."""
+    m = cat.get("motif") or DEFAULT_CATEGORY_MOTIFS.get(cat.get("id", ""))
+    return m if m in MOTIFS else f"icon:{icon_name(cat)}"
+
+
+def _motif_svg(cat: dict) -> str:
+    m = motif_name(cat)
+    return _m_icon(m[5:]) if m.startswith("icon:") else MOTIFS[m]()
+
+
+def _backdrop(key: str, w: int, h: int, keep: tuple[float, float]) -> str:
+    """Glest underlag: en form per kvadratisk cell, ur ett litet formbibliotek. Ytan bakom motivet hålls lugn."""
+    d = _digest(key)
+    out = [f'<rect width="{w}" height="{h}" fill="var(--c0)"/>']
+    cells = max(1, round(w / h))
+    s = w / cells
+    for i in range(cells):
+        x = i * s
+        calm = x + s > keep[0] and x < keep[1]
+        kind = d[i % 32] % 5 if not calm else (5 if d[i % 32] % 2 else 4)
+        k = d[(i + 7) % 32]
+        if kind == 0:   # kvartscirkel i ett hörn
+            cx, cy = (x, 0) if k % 4 == 0 else (x + s, 0) if k % 4 == 1 else (x, h) if k % 4 == 2 else (x + s, h)
+            out.append(f'<circle cx="{cx:.0f}" cy="{cy:.0f}" r="{h * .62:.0f}" fill="var(--c2)" opacity=".3"/>')
+        elif kind == 1:  # halvcirkel mot underkanten
+            out.append(f'<circle cx="{x + s / 2:.0f}" cy="{h}" r="{h * .34:.0f}" fill="var(--c3)"/>')
+        elif kind == 2:  # ring
+            out.append(f'<circle cx="{x + s * .5:.0f}" cy="{h * .45:.0f}" r="{h * .24:.0f}" fill="none" stroke="var(--c2)" stroke-width="2" opacity=".7"/>')
+        elif kind == 3:  # block
+            out.append(f'<rect x="{x + s * .2:.0f}" y="{h * .55:.0f}" width="{s * .45:.0f}" height="{h * .45:.0f}" fill="var(--c3)"/>')
+        elif kind == 4:  # punktnät
+            dots = "".join(f'<circle cx="{x + s * .15 + c * 12:.0f}" cy="{h * .18 + r * 12:.0f}" r="1.4"/>' for r in range(int(h * .66 // 12)) for c in range(int(s * .7 // 12)))
+            out.append(f'<g fill="var(--ill-line)" opacity=".16">{dots}</g>')
+        # kind 5: tom cell (bara bakom motivet)
+    out.append(f'<path d="M0 {h * .86:.0f}H{w}" stroke="var(--ill-line)" stroke-width="1" opacity=".12"/>')
+    return "".join(out)
+
+
+def category_illustration(cat: dict, fmt: str = "card", cls: str = "ill") -> str:
+    """Kategoriillustration: underlag + motiv. ``card`` för kort (centrerat), ``banner`` för kategorisidor (motiv till höger)."""
+    if fmt == "banner":
+        w, h, sc = 1200, 200, 1.45
+        mx = w - 180 * sc - 120
+        par = "xMaxYMid slice"
+    else:
+        w, h, sc = 400, 140, .88
+        mx = (w - 180 * sc) / 2
+        par = "xMidYMid slice"
+    my = (h - 110 * sc) / 2 + 2
+    return (f'<svg class="{cls}" viewBox="0 0 {w} {h}" preserveAspectRatio="{par}" aria-hidden="true" focusable="false">'
+            f'{_backdrop(cat.get("id", ""), w, h, (mx - 30, mx + 180 * sc + 30))}'
+            f'<g transform="translate({mx:.0f} {my:.0f}) scale({sc})">{_motif_svg(cat)}</g></svg>')
+
+
 # ---------------------------------------------------------------- isometrisk illustration
 
 _A = 26.0          # halv rutbredd
