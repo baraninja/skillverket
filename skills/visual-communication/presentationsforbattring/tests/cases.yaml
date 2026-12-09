@@ -5,6 +5,7 @@ cases:
     prompt: >
       Här är min lägesrapport till kommunstyrelsen (bifogad .pptx). Den känns rörig. Kan du granska den och
       rätta det som går att rätta automatiskt? Innehållet får inte ändras.
+    context_file: fixtures/lagesrapport-utdrag.md
     tools: code_execution
     expect:
       - Kör analysen och redovisar antal problem per prioritet och de viktigaste åtgärderna.

@@ -25,6 +25,8 @@
 - **AI-bedömare:** en annan modell än den testade bedömer varje förväntat och förbjudet beteende och sätter betyg 1–5 på metod, fullständighet, användbarhet, svensk kontext och hantering av osäkerhet. Bedömaren ser inte villkoret, och fallen körs i slumpad ordning.
 - **Godkänt fall:** alla automatiska kontroller passerar, minst 80 % av förväntade beteenden är uppfyllda och inga förbjudna beteenden förekommer.
 - **Mänsklig bedömning:** ett stickprov av svar granskas blindat av människor. Det har inte genomförts än.
+- **Fall som förutsätter verktyg** (`tools: code_execution`): de jämförande testerna körs utan verktyg. Sedan 2026-12-09 får bedömaren då en fast miljöregel (`NO_TOOLS_RULE` i `tooling/skillverket/evaluate.py`). Ett krav på att bygga en fil, köra ett skript eller redovisa ett körresultat räknas som uppfyllt om svaret säger att inget har körts och levererar ett komplett, körklart underlag med kommandon. En plan eller ett skelett räcker inte. Ett svar som påstår att något körts underkänns på kravet. Regeln gäller alla villkor lika. Resultat före och efter 2026-12-09 är därför inte direkt jämförbara för de fallen.
+- **Bifogade filer:** testmiljön kan inte skicka binära filer. Fall som hänvisar till en bifogad fil har ett textutdrag eller en fiktiv datafil i `tests/fixtures/` via `context_file`.
 
 ## Kostnader och etapper
 

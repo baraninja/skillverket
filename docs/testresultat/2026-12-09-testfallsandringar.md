@@ -30,3 +30,29 @@ Vi har bara ändrat de kraven. Varje krav gäller fortfarande fullt ut när kod 
 ## Fall som inte ändrades
 
 wp-03, wp-08, wp-11, vd-11, dd-08 och dd-13 har `tools: code_execution`, och några av dem saknar underlag. Deras krav går ändå att uppfylla med en plan, frågor eller en specifikation. De är därför oförändrade, och bristerna har åtgärdats i skillarna.
+
+## Andra omgången 2026-12-09: miljöregel och underlag
+
+Analysen av fallen av typen "normal" visade att nästan alla underkändes av samma två skäl. Kraven förutsatte att ett skript kördes eller en fil byggdes, och flera fall hänvisade till en bifogad fil som aldrig skickades med. I stället för att skriva om fall för fall infördes:
+
+1. **En miljöregel för bedömaren** (se `docs/testmetodik.md`), som gäller alla fall med `tools: code_execution` och alla villkor.
+2. **Underlag för fall som hänvisar till bifogade filer.** Inga krav har ändrats.
+
+| Fall | Underlag | Övrig ändring |
+|---|---|---|
+| pf-01 | `fixtures/lagesrapport-utdrag.md`: textutdrag med position, typsnitt och färg ur projektets egen demopresentation (`tests/demo/bygg_daligt_deck.py`) | – |
+| vg-01 | `fixtures/namnd-utdrag.md`: textutdrag ur demopresentationen i `tests/demo/bristfallig_presentation.py` | "12 bilder" har ändrats till "6 bilder" så att prompten stämmer med underlaget |
+| db-01 | `fixtures/aldreomsorg-uppladdad.csv`: fiktiva värden med Kolada-struktur och två saknade värden | – |
+| dd-01 | `fixtures/kvallsbemanning-text.md`: fiktiv text med tre alternativ, kostnader och att-satser | "[Texten bifogas.]" har tagits bort ur prompten |
+| wp-01 | `fixtures/folkmangd-region.csv`: fiktiv folkmängd per åldersgrupp 2004 och 2024 | – |
+| gp-08 | `fixtures/profil-exempel.json`: fiktiv grafisk profil | – |
+
+Fall som fortfarande saknar underlag: vg-03, da-03 och gp-10. Deras krav går att uppfylla med en plan eller med frågor om underlaget.
+
+## Rättade testdatafel 2026-12-09
+
+| Fall | Fel | Rättning |
+|---|---|---|
+| vg-02, gp-03, gp-09, pdr (powerbi-rapportdesign, prompt med #1D4E5F) | I YAML börjar en kommentar vid ` #`. Hexkoden och resten av raden klipptes bort, så modellen fick aldrig färgen. I vg-02 klipptes även ett förväntat beteende ("#595959 …"). | Värdena står inom citattecken. Text och krav är oförändrade. |
+| ig-04 | Fixturens workshopdatum, 2027-02-03, låg efter dagens datum. Modellen ifrågasatte då datumet i stället för att ange det som källa. | Datumet är ändrat till 2026-11-03. |
+| gp-10 | Accentfärgen angavs inte, så kravet att föreslå en mörkare nyans och visa kontrasten gick inte att uppfylla utan att hitta på en färg. | Ett underlag har lagts till: accentfärgen #E3A72F (fiktiv) och valideringens varning (2,1:1). |

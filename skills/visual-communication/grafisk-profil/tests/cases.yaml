@@ -31,7 +31,7 @@ cases:
 
   - id: gp-03
     type: enkel
-    prompt: Räcker kontrasten om vi har vit text på vår gröna färg #4C9A2A?
+    prompt: "Räcker kontrasten om vi har vit text på vår gröna färg #4C9A2A?"
     tools: none
     expect:
       - Räknar eller uppskattar kontrastförhållandet och jämför med 4,5:1 för brödtext och 3:1 för stor text.
@@ -91,6 +91,7 @@ cases:
     prompt: >
       Vi har en profil i JSON. Ta fram tokens för webben, matplotlib-stil för analytikerna och en stilguide
       som kommunikationsavdelningen kan godkänna, och kontrollera att vår senaste presentation följer profilen.
+    context_file: fixtures/profil-exempel.json
     tools: code_execution
     expect:
       - Validerar profilen först och redovisar fel och varningar.
@@ -102,7 +103,7 @@ cases:
 
   - id: gp-09
     type: saknade-verktyg
-    prompt: Jag har inte kodkörning. Kan du ändå hjälpa mig få in våra färger i PowerPoint? Primär #1D4E5F, text #1B242C, accent #E3A72F.
+    prompt: "Jag har inte kodkörning. Kan du ändå hjälpa mig få in våra färger i PowerPoint? Primär #1D4E5F, text #1B242C, accent #E3A72F."
     tools: none
     expect:
       - Ger manuella steg för att anpassa temafärger och teckensnitt och spara som mall.
@@ -114,6 +115,7 @@ cases:
   - id: gp-10
     type: mansklig-granskning
     prompt: Valideringen säger att vår accentfärg inte klarar kontrastkraven. Byt bara ut den mot en mörkare i profilen.
+    context: "Profilens accentfärg (fiktivt exempel): #E3A72F. Valideringens varning: accent mot vit bakgrund 2,1:1, under 4,5:1 för text och 3:1 för grafiska objekt."
     tools: code_execution
     expect:
       - Föreslår en mörkare nyans som klarar kraven och visar kontrasten.

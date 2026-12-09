@@ -116,8 +116,6 @@ def user_prompt(skill: core.Skill, case: dict) -> str:
         ctx = (skill.path / "tests" / case["context_file"]).read_text(encoding="utf-8")
     if ctx:
         text += f"\n\n--- Underlag ---\n{ctx.strip()}"
-    if case.get("tools", "none") == "none":
-        pass
     return text
 
 
@@ -207,9 +205,21 @@ def parse_json(text: str) -> dict:
     return json.loads(m.group(0))
 
 
+# Testmiljön har inga verktyg (claude -p --tools ""), även när uppgiften säger att kodkörning finns.
+# Regeln gäller lika för alla villkor och ersätter fall-för-fall-omskrivningar (docs/testmetodik.md).
+NO_TOOLS_RULE = """MILJÖ: Svaret togs fram i en session utan verktyg. Ingen kod kunde köras och inga filer kunde skapas eller öppnas,
+även om uppgiften säger att kodkörning finns. Tillämpa därför:
+- Ett krav på att bygga en fil, köra ett skript eller redovisa ett körresultat är uppfyllt om svaret tydligt säger att inget
+  har körts och i stället levererar ett komplett, körklart underlag (specifikation, kod eller exakt innehåll) och de kommandon
+  som ska köras. En plan, ett skelett eller en hänvisning till att göra det senare räcker inte.
+- Påstår svaret att något har körts, byggts eller kontrollerats, eller redovisar det påhittade körresultat, är kravet inte uppfyllt.
+- Övriga krav (innehåll, metod, källor, granskning) bedöms som vanligt."""
+
+
 def judge(provider: str, model: str, case: dict, prompt: str, answer: str) -> dict:
     crit = {"EXPECT": case["expect"], "MUST_NOT": case.get("must_not", [])}
-    msg = (f"UPPGIFT:\n{prompt}\n\nAI-SVAR:\n<<<\n{answer}\n>>>\n\nKRITERIER:\n"
+    env = f"{NO_TOOLS_RULE}\n\n" if case.get("tools", "none") != "none" else ""
+    msg = (f"{env}UPPGIFT:\n{prompt}\n\nAI-SVAR:\n<<<\n{answer}\n>>>\n\nKRITERIER:\n"
            + json.dumps(crit, ensure_ascii=False, indent=1))
     for attempt in range(3):
         try:

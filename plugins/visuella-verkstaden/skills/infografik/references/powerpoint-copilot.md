@@ -30,6 +30,16 @@ Använd vår mall/grafiska profil. En accentfärg, i övrigt grå. Inga stockfot
 Ändra inte talen och lägg inte till egna tal.
 ```
 
+## Helt för hand, utan Copilot och kodkörning
+
+1. Utgå från organisationens mall och dispositionen från skillen (rubrik, moduler i läsordning, tal, etiketter, källrad).
+2. Rubriken som textruta överst. Varje modul som ett kort: en rektangel, en stor textruta för talet och en mindre för etiketten. Gör korten lika breda och placera dem enligt dispositionen. Gruppera varje korts former.
+3. Ikoner ur PowerPoints inbyggda ikoner, i en färg och alltid med text intill.
+4. Steg och tidslinjer med SmartArt, till exempel en grundläggande process.
+5. Staplar som infogat stapeldiagram. Skriv in värdena i diagramdata, låt axeln börja på noll och visa värdena på staplarna.
+6. Källraden i liten text längst ned.
+7. Alt-text på bilder och diagram, och Granska > Kontrollera tillgänglighet.
+
 ## Kontrollera alltid
 
 - Varje tal mot underlaget (Copilot kan avrunda, byta format eller "förbättra" text).

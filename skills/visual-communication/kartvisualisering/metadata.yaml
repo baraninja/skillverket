@@ -1,5 +1,5 @@
 id: kartvisualisering
-version: 0.1.1
+version: 0.2.0
 name:
   sv: Kartvisualisering
   en: Thematic maps of Swedish municipalities and counties
@@ -93,5 +93,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.2.0, date: 2026-12-09, change: 'Nytt avsnitt för arbete utan kodkörning – manuell kodmatchning med skriptets regler och frågor för omatchade rader, täckning, klassgränser med antal per klass, hexfärger, texter, körklar JSON-specifikation och kommandon – samt SCB:s länskoder i SKILL.md. Nya regler om täckning och tunt underlag, klassval vid jämförelser över år, att färgklasser inte är rangordningar, adresslistor och extern geokodning, och ett samverkansavsnitt som namnger angränsande skills.'}
   - {version: 0.1.1, date: 2026-12-09, change: Delad klassindelning.py via shared_files; DeSO/RegSO hänvisar till deso-regso-kartor.}
   - {version: 0.1.0, date: 2026-12-08, change: Första version med skript för kodmatchning, klassindelning, kartritning (SVG, HTML, PNG, PDF) och kartgranskning samt demos med SCB- och Kolada-data.}

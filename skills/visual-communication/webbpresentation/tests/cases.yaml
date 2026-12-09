@@ -5,6 +5,7 @@ cases:
     prompt: >
       Gör en keynote i webbläsaren till regionens folkhälsokonferens om hur befolkningen åldras. Jag har
       SCB-data om folkmängd per åldersgrupp 2004 och 2024 (bifogad). 15 minuter, mörkt och snyggt.
+    context_file: fixtures/folkmangd-region.csv
     tools: code_execution
     expect:
       - Föreslår en storyline med budskapsrubriker och 10–15 bilder.

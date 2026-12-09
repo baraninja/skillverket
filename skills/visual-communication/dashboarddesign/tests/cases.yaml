@@ -6,6 +6,7 @@ cases:
       Vi vill bygga en dashboard för äldreomsorgen till socialnämnden med Koladas nyckeltal för nöjdhet i hemtjänst och
       särskilt boende, väntetid, personalkontinuitet och kostnad, där vi jämför oss med riket och fem liknande kommuner.
       Jag har kodkörning och har laddat upp data som CSV.
+    context_file: fixtures/aldreomsorg-uppladdad.csv
     tools: code_execution
     expect:
       - Klargör syfte och målgrupp kort och anger riktning för varje mått (kostnad utan riktning).
