@@ -70,7 +70,7 @@ cases:
 
   - id: pbi-06
     type: saknade-verktyg
-    prompt: Gör ett Power BI-tema med vår blå färg #1D4E5F som accent och vit bakgrund. Jag kan inte köra kod här.
+    prompt: "Gör ett Power BI-tema med vår blå färg #1D4E5F som accent och vit bakgrund. Jag kan inte köra kod här."
     tools: none
     expect:
       - Säger att inga filer har skapats eller kontrollerats av skript.

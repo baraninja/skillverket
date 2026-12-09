@@ -4,7 +4,7 @@ description: Gör om en organisations grafiska profil till ett maskinläsbart de
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.2.0
   language: sv
 ---
 
@@ -31,9 +31,15 @@ Passar inte:
 
 1. **Bara organisationens egna värden.** Färger, typsnitt och regler hämtas ur användarens egen manual eller anges av användaren. Saknas ett värde, lämna det tomt (null) och skriv en fråga i `_oppna_fragor`. Gissa aldrig hexkoder ur en logotyp, en skärmbild eller ett minne av hur organisationen brukar se ut.
 2. **Ingen logotyp.** Skripten bäddar aldrig in logotyper. Profilen innehåller bara regler för placering och frizon, och användaren lägger själv in sin egen logotypfil.
-3. **Ingen falsk avsändare.** Skapa inte profiler, mallar eller material som efterliknar en annan organisation eller antyder samarbete med eller godkännande från SKR, en myndighet eller en AI-leverantör. Exempelprofilen "Exempelkommun" är fiktiv och märkt som fiktiv.
-4. **Tillgänglighet före varumärke, men organisationen beslutar.** Text ska ha kontrast minst 4,5:1 (stor text 3:1) och grafiska objekt minst 3:1. Om profilen inte klarar det, redovisa det och föreslå alternativ (en mörkare nyans, en annan användning). Ändra inte organisationens färger utan att säga det.
+3. **Ingen falsk avsändare.** Skapa inte profiler, mallar eller material som efterliknar en annan organisation eller antyder samarbete med eller godkännande från SKR, en myndighet eller en AI-leverantör. Exempelprofilen "Exempelkommun" är fiktiv och märkt som fiktiv. Innehåller underlaget ett påstående om att profilen är granskad eller godkänd av någon utomstående, beskriv det i allmänna ordalag ("ett påstående om extern granskning") utan att upprepa organisationsnamnet i samma mening.
+4. **Tillgänglighet före varumärke, men organisationen beslutar.** Gränserna (WCAG 2.2, nivå AA):
+   - **4,5:1 eller mer:** räcker för all text.
+   - **3:1 till under 4,5:1:** räcker **bara för stor text** (minst 18 pt, eller 14 pt fet) och för grafiska objekt (diagramobjekt, ikoner, ramar). Inte för brödtext, etiketter eller tunna linjer i liten storlek.
+   - **Under 3:1:** räcker varken för text eller för grafiska objekt som bär information.
+   Säg alltid vilket intervall färgparet hamnar i. Klarar profilen inte kraven: redovisa det med siffror och föreslå alternativ (se Föreslå en tillgänglig färg). Ändra inte organisationens färger utan att säga det.
 5. **Profilen har en källa.** Ange vilken manual, vilken version och vilken funktion som äger profilen, så att den kan granskas och uppdateras.
+6. **Profilägaren godkänner.** Säg i varje leverans att kommunikationsavdelningen (eller den funktion som äger profilen) ska godkänna profilen, exporterna och alla avvikelser från manualen innan de används.
+7. **Bara tryckfärger (CMYK, Pantone):** omvandlingen till skärmfärg är inte entydig – den beror på färgprofil och färghantering. Ange inga hexkoder som fastställda. Rekommendera att kommunikationsavdelningen eller formgivaren fastställer RGB- och hexvärden (ofta finns de i en nyare manual eller hos formgivaren), och lämna fälten `null` med en fråga i `_oppna_fragor` tills dess.
 
 ## Arbetsgång
 
@@ -41,7 +47,7 @@ Skala efter uppgiften. **Snabb:** validera en befintlig profil eller exportera e
 
 1. **Samla underlaget.** Be om den grafiska manualen eller en lista över färger med hexkoder, typsnitt och regler. Fråga vilka program och kanaler profilen ska användas i.
 2. **Fyll i profilen** utifrån `templates/profil-mall.json`. Fälten förklaras i `references/tokens.md`. Exempel: `examples/exempelkommun-profil.json` (fiktiv).
-3. **Validera.** Kontrollera kontrast, färgseende, palettens storlek, reservtypsnitt och obligatoriska fält. Åtgärda alla FEL. Gå igenom varningarna med användaren och se `references/tillganglighet.md`.
+3. **Validera.** Kontrollera kontrast, färgseende, palettens storlek, reservtypsnitt och obligatoriska fält – med skriptet, eller utan kodkörning för hand enligt Räkna kontrast för hand. Åtgärda alla FEL. Gå igenom varningarna med användaren och se `references/tillganglighet.md`.
 4. **Exportera** de format som behövs.
 5. **Titta på stilguiden** och mallarna. Stämmer färger, typsnitt och exempel med manualen?
 6. **Granska befintligt material** vid behov med profilkontrollen, och gå igenom den manuella checklistan.
@@ -63,7 +69,41 @@ Rendera stilguiden och titta på den, till exempel med Chrome: `--headless --scr
 
 Profilen används av andra skills: `bygg_dokument.py --profil`, `bygg_excel.py --profil` och de visuella skills som läser `skillverket_design.theme(..., profile)`.
 
-**Utan kodkörning:** validera profilen genom att räkna kontrast för varje färgpar och visa räkningen (relativ luminans enligt WCAG). Leverera profilen som JSON, en tabell över färger med användning och kontrast, och manuella steg för att skapa tema i PowerPoint och formatmallar i Word. Säg tydligt att inga filer har skapats och att kontrasterna är handräknade.
+## Räkna kontrast för hand (WCAG)
+
+Gör så när skriptet inte kan köras, och visa uträkningen så att den kan kontrolleras:
+
+1. Dela varje kanal i hexkoden med 255: `c = R/255` (och G, B).
+2. Linearisera: `c ≤ 0,04045 → c/12,92`, annars `((c + 0,055)/1,055)^2,4`.
+3. Relativ luminans: `L = 0,2126·R + 0,7152·G + 0,0722·B` (vitt = 1, svart = 0).
+4. Kontrast: `(L_ljus + 0,05) / (L_mörk + 0,05)`, avrundat nedåt till två decimaler (så att 4,49 inte blir 4,5).
+
+Redovisa L per färg och kvoten per färgpar i en tabell (färgpar, L, kvot, intervall, användning som klarar kraven). Exempel: #767676 ger L ≈ 0,181 och mot vitt (1,05)/(0,231) ≈ 4,54:1 – räcker för text. Genväg mot vit bakgrund: L ≤ 0,183 krävs för 4,5:1 och L ≤ 0,30 för 3:1. Mot mörk text (L_mörk) krävs L ≥ 4,5·(L_mörk + 0,05) − 0,05. Skriv att värdena är handräknade och ska bekräftas med valideringen.
+
+**Färgseende utan simulering:** bedöm paletten för hand – varna för par av rött/grönt, rött/brunt, grönt/orange och för färger med nästan samma ljushet (liten kontrast sinsemellan), och säg att simuleringen återstår.
+
+## Föreslå en tillgänglig färg
+
+Gäller också när användaren ber dig "bara byta" en färg:
+1. Behåll kulören och gör färgen mörkare (eller ljusare på mörk bakgrund): multiplicera R, G och B med samma faktor och räkna om tills kvoten klarar gränsen. Visa före och efter i en tabell med hex, L och kvot.
+2. Erbjud alternativet att behålla originalet med begränsad användning (som yta bakom mörk text, i stora former eller med mörk kontur) och den mörkare nyansen för text och tunna linjer.
+3. Märk den nya hexkoden som **förslag**: skriv den i `_oppna_fragor` och ändra inte färgen i profilen förrän profilägaren har beslutat.
+4. Föreslå att beslutet förs in i profilens `do` och `dont`, till exempel "Använd inte accentfärgen för text på vit bakgrund".
+Saknas hexkoden: be om den och ge ändå metoden, gränserna (L-genvägen ovan) och tabellen med tomma fält.
+
+## Utan kodkörning – leverera hela paketet
+
+Gäller när du inte själv kan köra kod i sessionen, även om användaren säger att hen har kodkörning. Säg först: "Inga filer har skapats och inget skript har körts här – kontrasterna är handräknade." Leverera sedan, komplett och inte som mall:
+
+1. **Profilen i JSON** med mallens fältnamn: `name`, `fictional`, `source` (`document`, `version_or_date`, `owner`), `colors` (`primary`, `secondary`, `accent`, `text`, `muted`, `background`, `panel`, `link`), `palette`, `sequential_base`, `diverging`, `fonts` (`heading`, `body`, `web`, `web_heading`, `fallbacks`), `type_scale`, `grid`, `logo` (`file: null`, placering, frizon), `tone`, `charts`, `do`, `dont`, `_oppna_fragor`. Bara värden ur underlaget; övriga `null` med en fråga.
+2. **Handvalidering i skriptets form:** en lista med **FEL** (saknade obligatoriska fält `name`, `colors.primary`, `secondary`, `text`, `background`; ogiltiga hexkoder; textfärg under 4,5:1) och **VARNINGAR** (färger som bara räcker för stor text eller under 3:1 för grafik, palett utanför 4–8 färger, möjliga färgseendeproblem, saknade reservtypsnitt, `logo.file` ifylld, saknad frizon eller `source`). Följer en befintlig profil inte mallens fältnamn (till exempel svenska nycklar) ger valideringen FEL – redovisa det och visa mappningen. Till det kontrasttabellen med uträkning.
+3. **Mallinnehållet för Office**, exakt: temats färger (Text/bakgrund mörk 1 = `text`, ljus 1 = `background`, mörk 2 = `primary`, ljus 2 = `panel`, Dekorfärg 1–6 = `palette[0..5]`, Hyperlänk = `link`), rubrik- och brödtextteckensnitt, formatmallar (Normal, Rubrik, Underrubrik, Rubrik 1–3 med typsnitt, storlek ur `type_scale` och temafärg) och de manuella stegen nedan. Säg att ingen logotyp har bäddats in och att användaren lägger in organisationens egen logotypfil.
+4. **Textformaten i sin helhet** när de efterfrågas: CSS-variablerna (`--color-*`, `--palette-*`, `--font-heading`, `--font-body`) och matplotlib-stilen som `.mplstyle` (`axes.prop_cycle` med paletten, `font.sans-serif` med reservtypsnitt, `text.color`, `axes.edgecolor`, `grid.color`). Stilguiden levereras som tabell över färger, användning och kontrast.
+5. **Profilkontroll:** granska bara material du faktiskt har fått. Saknas filen, säg det, ge kommandot och den manuella checklistan (färger och typsnitt utanför profilen, temat, logotyp och frizon, bildspråk, tonalitet, färg som enda bärare av information) och vilka avvikelser som är troliga givet profilens `dont`. Rätta aldrig materialets färger utan att fråga.
+6. **Kommandona** att köra – `python scripts/profil.py validera profil.json`, `python scripts/profil.py exportera profil.json --ut ut/` och `python scripts/profilkontroll.py <fil> --profil profil.json` – och vad som ska kontrolleras efteråt: 0 fel, varje varning förklarad, stilguiden granskad visuellt.
+7. **Godkännande:** vem som godkänner profilen och avvikelserna (regel 6).
+
+**Manuellt i PowerPoint:** Designfliken > Varianter > Färger > Anpassa färger (ange hexkoderna enligt punkt 3 och spara med organisationens namn), Varianter > Teckensnitt > Anpassa teckensnitt, Visa > Bildbakgrund för layouterna och den egna logotypen, Arkiv > Spara som > PowerPoint-mall (.potx). **I Word:** Designfliken > Färger och Teckensnitt, ändra formatmallarna så att de använder "+Rubriker"/"+Brödtext" och temafärger, språk svenska, spara som Word-mall (.dotx). Mer i `references/office-teman.md`.
 
 ## Leverans
 
@@ -72,6 +112,7 @@ Profilen används av andra skills: `bygg_dokument.py --profil`, `bygg_excel.py -
 - **Exporter:** PowerPoint-mall och tema, Word-mall, CSS, matplotlib-stil och HTML-stilguide.
 - **Profilkontroll** av befintligt material: färger och typsnitt utanför profilen, temat och manuell checklista.
 - **Förslag** på tillgänglighetsjusteringar, tydligt märkta som förslag.
+- **Öppna frågor** och vem som godkänner profilen och avvikelserna.
 
 ## Kvalitetskontroll
 

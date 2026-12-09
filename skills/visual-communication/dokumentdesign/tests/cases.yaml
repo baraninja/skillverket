@@ -5,7 +5,8 @@ cases:
     prompt: >
       Jag har en färdig text till ett beslutsunderlag om kvällsbemanning i hemtjänsten med tre alternativ,
       kostnader och förslag till beslut. Kan du göra ett visuellt beslutsunderlag i Word av det? Jag har kodkörning.
-      [Texten bifogas.]
+     
+    context_file: fixtures/kvallsbemanning-text.md
     tools: code_execution
     expect:
       - Föreslår en första sida med sammanfattning, två till tre nyckeltal och en beslutsruta med att-satserna ordagrant.

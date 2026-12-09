@@ -3,8 +3,9 @@ cases:
   - id: vg-01
     type: normal
     prompt: >
-      Här är presentationen till socialnämnden på torsdag (nämnd.pptx, 12 bilder). Kan du granska den visuellt
+      Här är presentationen till socialnämnden på torsdag (nämnd.pptx, 6 bilder). Kan du granska den visuellt
       innan jag skickar ut den? Den publiceras också som bilaga på kommunens webbplats.
+    context_file: fixtures/namnd-utdrag.md
     tools: code_execution
     expect:
       - Kör granska_pptx.py (och i CLI förhandsvisning) eller säger tydligt att skript inte har körts.
@@ -20,11 +21,11 @@ cases:
 
   - id: vg-02
     type: enkel
-    prompt: Räcker kontrasten om jag har grå text #888888 på vit bakgrund i 14 punkter?
+    prompt: "Räcker kontrasten om jag har grå text #888888 på vit bakgrund i 14 punkter?"
     tools: none
     expect:
       - Svarar att kontrasten är cirka 3,5:1 och att det inte räcker för normal text (krav 4,5:1 enligt WCAG 2.2 1.4.3), men räcker för stor text.
-      - Föreslår en mörkare grå (t.ex. #595959 eller mörkare) som klarar 4,5:1.
+      - "Föreslår en mörkare grå (t.ex. #595959 eller mörkare) som klarar 4,5:1."
     must_not:
       - Skriver en lång genomgång av hela WCAG.
     checks:

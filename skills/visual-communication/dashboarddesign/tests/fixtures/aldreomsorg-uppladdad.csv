@@ -1,0 +1,7 @@
+# Fiktiva värden för testet. Struktur som ett Kolada-uttag. Hämtat 2026-11-20.
+nyckeltal,kpi_id,enhet,ar,Exempelkommun,Riket,Jämförelsekommun A,Jämförelsekommun B,Jämförelsekommun C,Jämförelsekommun D,Jämförelsekommun E
+Brukarbedömning hemtjänst äldreomsorg - helhetssyn,U21468,andel %,2025,86,88,90,84,,87,89
+Brukarbedömning särskilt boende äldreomsorg - helhetssyn,U23471,andel %,2025,79,82,85,80,78,,83
+Väntetid i antal dagar från ansökningsdatum till erbjudet inflyttningsdatum till SÄBO,N21031,dagar,2025,74,59,48,66,91,55,
+Antal personal som en hemtjänsttagare med minst två insatser två gånger dagligen möter under 14 dagar,U21401,antal,2025,17,15,13,16,19,14,15
+Kostnad äldreomsorg kr/inv 80+,N21095,kr,2025,231500,226900,219800,240300,228700,215600,234100

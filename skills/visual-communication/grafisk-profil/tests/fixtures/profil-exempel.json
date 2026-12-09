@@ -1,0 +1,16 @@
+{
+  "_kommentar": "Fiktiv profil för testet (Exempelkommun).",
+  "namn": "Exempelkommun",
+  "farger": {
+    "primar": "#1F4E79",
+    "accent": "#E0A526",
+    "text": "#1A1A1A",
+    "bakgrund": "#FFFFFF",
+    "dampad": "#8A8A8A"
+  },
+  "typsnitt": {"rubrik": "Source Sans 3", "brodtext": "Source Sans 3", "reserv": "Arial"},
+  "logotyp": "logo.svg",
+  "diagram": {"serier": ["#1F4E79", "#E0A526", "#6A9FB5"]},
+  "do": ["Rubriker i primärfärg"],
+  "dont": ["Text i accentfärg på vit bakgrund"]
+}

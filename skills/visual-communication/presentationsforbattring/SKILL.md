@@ -4,7 +4,7 @@ description: Förbättrar befintliga PowerPoint-presentationer i offentlig sekto
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.2.0
   language: sv
 ---
 
@@ -20,6 +20,9 @@ Passar inte, eller bara som komplement:
 - Ny presentation från grunden – `presentationsdesign` (den skillen bygger också den omarbetade versionen från specifikationsutkastet).
 - Fullständig tillgänglighetsgranskning mot EN 301 549 inför publicering – `tillganglighetsgranskning`. Den här skillen fångar de vanligaste bristerna, inte allt.
 - Språkgranskning av hela texten – `klarsprak`. Diagramgranskning på djupet – `statistikvisualisering`.
+- Visuell slutkontroll av flera materialtyper (diagram, kartor, dokument) – `visuell-granskning`.
+
+**Gäller frågan något annat än en presentation** – till exempel en annons, ett avtal, en rapport eller om ett dokument följer en lag: säg kort att den här skillen förbättrar presentationer och att granskningen ligger utanför, gör ingen egen sakgranskning eller juridisk bedömning, och hänvisa till rätt stöd – för upphandlingsdokument `upphandlingsforberedelse` och en upphandlingsjurist, för rapporter `dokumentdesign`, för språket `klarsprak`.
 
 ## Grundregler
 
@@ -27,16 +30,18 @@ Passar inte, eller bara som komplement:
 2. **Form får rättas, innehåll föreslås.** Teckenstorlek, typsnitt, kontrast och placering kan rättas automatiskt. Rubriker, text, ordning, diagram och slutsatser ändras bara som förslag som användaren godkänner.
 3. **Inga nya fakta.** När bilder skrivs om får inga siffror, citat eller påståenden läggas till. Text som flyttas från en bild hamnar i talarmanus eller bilaga – den försvinner inte i tysthet.
 4. **Prioritera.** Börja med det som hindrar förståelse och tillgänglighet (prioritet 1), sedan läsbarhet och struktur (2), sist enhetlighet och form (3).
-5. **Analysen är ett stöd, inte en dom.** Automatiska kontroller missar text i bilder, kontrast på fotobakgrunder och om rubriken faktiskt säger rätt sak. Granska alltid visuellt.
+5. **Analysen är ett stöd, inte en dom.** Automatiska kontroller läser inte text i bilder och skärmdumpar, mäter inte kontrast på fotobakgrunder och bedömer inte om rubriken säger rätt sak. Skärmdumpar behöver därför alt-text som återger det som ska ses, och allt det här granskas visuellt.
+6. **Teckenstorleken är inte problemet – textmängden är det.** Minst 18 pt för brödtext och inget under 12 pt, inte heller källrader och sidfot (Skillverkets rekommendation för visning på skärm i ett rum; 12 pt är svårläst längre bak i rummet). Ryms texten inte: korta, dela bilden eller flytta detaljer till talarmanus. Ber användaren om mindre text, förklara konsekvensen för läsbarhet och tillgänglighet och erbjud kortning per bild; det är användarens beslut, men gör det inte utan att ha sagt det.
+7. **Motsägelser flaggas först.** Säger bilden, talaranteckningen eller underlaget olika saker (två värden för samma sak): påpeka det och be användaren bekräfta värdet innan något skrivs om. Välj inte själv.
 
 ## Arbetsgång
 
 Skala efter uppgiften. **Snabb:** analys och de fem viktigaste åtgärderna. **Standard:** analys, automatiska rättningar och omarbetningsförslag för de svagaste bilderna. **Fördjupad:** hel omarbetning med ny storyline och ombyggd presentation.
 
-1. **Klargör syftet.** Vem är mottagaren, vad ska presentationen åstadkomma, finns en mall eller grafisk profil som ska gälla, och hur mycket får ändras (bara form, eller även struktur och text)?
+1. **Klargör syftet.** Vem är mottagaren, vad ska presentationen åstadkomma, finns en mall eller grafisk profil som ska gälla, och hur mycket får ändras (bara form, eller även struktur och text)? För beslutsunderlag: vilket beslut. För utbildning: lärandemålen (vad deltagarna ska kunna efteråt) och tidsramen – den styr antalet bilder; räkna med tid för övningar och frågor.
 2. **Analysera.** Kör analysen (se plattformsavsnitten) eller gå igenom bilderna manuellt mot `references/kontrollpunkter.md`. Redovisa sammanfattningen och de viktigaste åtgärderna – inte hela listan om den är lång.
 3. **Rätta det säkra.** Teckenstorlek, typsnitt, former utanför bilden, kontrast och tomma platshållare. Visa loggen.
-4. **Omarbeta.** Läs `references/omarbetning.md`: skriv rubrikkedjan med budskapsrubriker, dela täta bilder, gör om punktväggar till rätt bildtyp (process, jämförelse, nyckeltal, diagram), flytta detaljer till talarmanus. Arbeta i specifikationsutkastet och låt användaren godkänna innan ombyggnad.
+4. **Omarbeta.** Läs `references/omarbetning.md`: skriv rubrikkedjan med budskapsrubriker, dela täta bilder, gör om punktväggar till rätt bildtyp (process, jämförelse, nyckeltal, diagram), flytta detaljer till talarmanus. Varje bild ska föra mot syftet eller ett lärandemål; det som inte gör det flyttas till bilaga eller talarmanus. Skärmdumpar beskärs till det som ska ses och får en markering och en rubrik som säger vad man gör. Arbeta i specifikationsutkastet och låt användaren godkänna innan ombyggnad.
 5. **Bygg om (vid behov)** med `presentationsdesign` från den godkända specifikationen.
 6. **Kontrollera igen.** Kör analysen på resultatet, jämför före och efter och granska visuellt.
 
@@ -60,10 +65,44 @@ Rendera före och efter och titta på resultatet, till exempel med förhandsvisn
 
 **Copilot Chat, agenter och Cowork** – kör `scripts/analysera_pptx.py` och `scripts/forbattra_pptx.py` i kodmiljön på den uppladdade filen (python-pptx finns, inget nätverk). Den nya filen och rapporten finns bara under sessionen – be användaren ladda ner dem. Omarbetningen görs i specifikationsutkastet och byggs med `presentationsdesign` om den skillen finns.
 
-**Copilot i PowerPoint** – skripten körs inte i appen. Arbeta med Copilots egna funktioner enligt `references/copilot-powerpoint.md`: be Copilot sammanfatta presentationen, skriva om rubriker till budskap, korta text, flytta detaljer till nya bilder och göra om punktlistor till SmartArt. Kontrollera varje ändrad bild mot originalet. Användaren kör själv Tillgänglighetskontrollen (Granska > Kontrollera tillgänglighet) och rättar läsordning och alt-text i markeringsfönstret.
+**Copilot i PowerPoint** – skripten körs inte i appen. Arbeta enligt avsnittet Utan kodkörning nedan och med promptmönstren i `references/copilot-powerpoint.md` (sammanfatta, budskapsrubriker, korta text, dela bilder, punktlista till SmartArt).
 :::
 
-**Utan kodkörning** (nivå 2): granska utifrån bilder eller inklistrad text mot `references/kontrollpunkter.md`, ge en prioriterad åtgärdslista och omskrivna rubriker och texter bild för bild. Säg att mått som teckenstorlek och kontrast inte har kunnat mätas.
+## Utan kodkörning – gör analysen för hand
+
+Gäller när du inte själv kan köra skripten i sessionen (även om användaren säger att kodkörning finns) och i PowerPoint-appen. Säg en gång att inga skript har körts och ingen fil har skapats, och leverera sedan resultatet efter vad du har:
+
+**Textutdrag ur filen** (former med position, storlek, typsnitt, färg, alt-text): gå igenom varje bild mot gränserna nedan och leverera
+1. **Analysen:** fynd per bild med kod, element och prioritet, och **antal problem per prioritet**.
+2. **Ändringsloggen för de säkra rättningarna,** så som `forbattra_pptx.py` skulle göra dem: bild, element, från → till (teckenstorlek, typsnitt, kontrastfärg, position inom bilden, tomma platshållare). Innehåll ändras inte.
+3. **Innehållsförslag** (budskapsrubriker, delning av täta bilder, bildtyp) som förslag att godkänna.
+4. **Före och efter:** antal problem per prioritet före och förväntat efter rättningarna – märkt som förväntat, inte mätt – och vad som återstår.
+5. **Kommandona** i ordning: analys, rättning till ny fil med logg, ny analys av den nya filen.
+
+| Kontroll | Gräns (prioritet) |
+|---|---|
+| Rubrik saknas, alt-text saknas eller är ett filnamn, malltext kvar, form utanför bilden | prio 1 |
+| Kontrast | under 4,5:1, stor text under 3:1 (prio 1) |
+| Teckenstorlek | under 12 pt (1), brödtext under 18 pt (2) |
+| Textmängd | över 100 ord (1), över 60 ord eller minst 7 punkter eller 3 nivåer (2) |
+| Ämnesrubrik, överlappande textrutor, rubriken inte först i läsordningen, autopassning | prio 2 |
+| Fler än två typsnitt eller fyra textfärger på bilden, dold bild | prio 3 |
+
+Kontrast räknas ur färgerna som ungefärligt värde (mot vitt: #767676 cirka 4,5:1, #888888 cirka 3,5:1, #AAAAAA cirka 2,3:1); färg som ärvs från mallen kan inte bedömas.
+
+**Inklistrad text:** för varje bild – problemet, en omskriven budskapsrubrik, kortad text (bara ur det inklistrade), lämplig bildtyp och vad som flyttas till talarmanus. Har texten inte kommit än: ge formatet att klistra in i och checklistan nedan direkt.
+
+**Ingen fil alls** (till exempel en stor omarbetning): leverera ett storylineutkast – syfte eller lärandemål, tidsbudget och antal bilder, avsnitt med arbetsrubriker och bildtyp per avsnitt, tomma fält för innehållet – som användaren godkänner innan något byggs. Hitta inte på sakinnehåll.
+
+**Det som inte kan mätas utan skript – kontrollera i PowerPoint:**
+- Kör Tillgänglighetskontrollen (Granska > Kontrollera tillgänglighet) och åtgärda alla fel.
+- Teckenstorlek: brödtext minst 18 pt, ingenting under 12 pt.
+- Kontrast: text minst 4,5:1 (stor text 3:1); byt till temats mörka eller ljusa färg.
+- Alt-text: högerklicka på bilden > Visa alternativ text; syfte och slutsats, dekor markeras som dekorativ.
+- Läsordning: Markeringsfönstret (Start > Ordna) – rubriken ska läsas först.
+- Dolda bilder och talaranteckningar: rensa det som inte ska följa med filen.
+
+**Copilot i PowerPoint:** be användaren spara en kopia först (Arkiv > Spara en kopia), eftersom Copilot ändrar i den öppna filen. Ge prompter för en ändring i taget, och skriv "Lägg inte till ny information" i varje prompt som skriver om text, till exempel: "Föreslå en budskapsrubrik för varje bild utifrån bildens innehåll. Ändra inget ännu. Lägg inte till ny information." Jämför varje ändrad bild med kopian. Tillgänglighet görs med stegen ovan. Vill användaren ha mätbara värden eller automatiska rättningar: erbjud att köra skripten på filen i Copilot Chat eller Cowork.
 
 ## Vanligaste åtgärderna
 
@@ -72,7 +111,7 @@ Rendera före och efter och titta på resultatet, till exempel med förhandsvisn
 | Ämnesrubriker ("Bakgrund", "Ekonomi") | Budskapsrubrik – en mening med slutsatsen |
 | Över 60 ord eller sju punkter | Dela bilden, välj bildtyp efter innehållet, detaljer till talarmanus |
 | Tre nivåer punkter | En nivå; undernivåer blir egen bild eller tabell |
-| Text under 18 pt | Höj och korta – inte förminska för att få plats |
+| Text under 18 pt | Höj och korta – inte förminska för att få plats; källrader och sidfot minst 12 pt |
 | Låg kontrast | Mörkare eller ljusare textfärg med samma kulör (WCAG 2.2: 4,5:1, stor text 3:1) |
 | Saknad rubrik eller fel läsordning | Rubrik i rubrikplatshållaren och läsordning rubrik först |
 | Bilder och diagram utan alt-text | Alt-text med syfte och slutsats; dekor markeras som dekorativ |
@@ -88,7 +127,7 @@ Rendera före och efter och titta på resultatet, till exempel med förhandsvisn
 
 ## Mänsklig granskning
 
-- Presentationens ägare godkänner alla innehållsändringar (rubriker, text, borttagna bilder).
+- Presentationens ägare godkänner alla innehållsändringar (rubriker, text, borttagna bilder) och kontrollerar att omskrivna rubriker stämmer med underlaget och inte ändrar innebörden. Före användning: jämför före och efter bild för bild (siffror, namn, slutsatser) och kör Tillgänglighetskontrollen på den nya versionen.
 - Den som publicerar eller skickar ut filen kontrollerar talaranteckningar och dolda bilder – de följer med filen och kan bli allmän handling.
 - Inför publicering: fullständig tillgänglighetsgranskning (`tillganglighetsgranskning`).
 
