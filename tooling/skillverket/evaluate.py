@@ -121,6 +121,12 @@ def user_prompt(skill: core.Skill, case: dict) -> str:
 
 # ---------------------------------------------------------------- leverantörer
 
+def looks_like_tool_calls(text: str) -> bool:
+    """Sant om svaret mest är utskrivna verktygsanrop (händer när en modell försöker använda verktyg som saknas)."""
+    calls = text.count("<invoke") + text.count("<function_calls")
+    return calls > 0 and len(text.split()) < 400
+
+
 def call_model(provider: str, model: str, system: str, prompt: str, max_tokens: int = 4000) -> dict:
     t0 = time.time()
     if provider == "claude-cli":
@@ -312,7 +318,12 @@ def main(argv: list[str]) -> int:
         s, c, cond, rep = job
         prompt = user_prompt(s, c)
         try:
-            ans = call_model(a.provider, a.model, system_prompt(cond, s, a.upstream_file), prompt)
+            for attempt in range(3):
+                ans = call_model(a.provider, a.model, system_prompt(cond, s, a.upstream_file), prompt)
+                if not looks_like_tool_calls(ans["text"]):
+                    break
+            else:
+                raise RuntimeError("svaret bestod av verktygsanrop som text i en miljö utan verktyg (tre försök)")
         except Exception as e:  # noqa: BLE001
             return {"skill": s.id, "case": c["id"], "type": c["type"], "condition": cond, "repeat": rep, "error": str(e), "passed": False}
         checks = run_checks(ans["text"], c.get("checks"))
