@@ -478,6 +478,8 @@ footer.site .legal { border-top: 1px solid color-mix(in srgb, var(--on-band) 18%
 }
 @media (forced-colors: active) { .badge, .chip, .btn, .card { border: 1px solid CanvasText; } .bars .fill, .progress > span { background: Highlight; } }
 html:not(.js) .js-only { display: none !important; }
+/* Med JavaScript döljer hidden alltid elementet, även när en komponent sätter display (t.ex. galleriets kort). */
+.js [hidden] { display: none !important; }
 @media (max-width: 639px) {
   .page-head { padding: var(--s-3) 0 var(--s-4); margin-bottom: var(--s-4); }
   .page-head .lead { font-size: 1.02rem; }
