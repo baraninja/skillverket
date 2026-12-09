@@ -25,7 +25,7 @@ import shutil
 from pathlib import Path
 
 from . import core
-from .build import build_date, deterministic_zip
+from .build import build_date, deterministic_zip, skill_date
 
 E = html.escape
 AGENT_PLUGINS_SCHEMA = "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json"
@@ -219,7 +219,7 @@ def build_m365_packages(bundles: list[dict], m365_root: Path, records: dict, pk:
             ab = work / "agent-builder" / pid
             ab.mkdir(parents=True)
             for sid in part:
-                deterministic_zip(m365_root / sid, ab / f"{sid}.zip", prefix=None)
+                deterministic_zip(m365_root / sid, ab / f"{sid}.zip", prefix=None, date=records.get(sid, {}).get("updated"))
             instr = agent_instructions(disp_short, part, records)
             (ab / "agent-instruktioner.txt").write_text(instr + "\n", encoding="utf-8")
             (ab / "LASMIG.md").write_text("\n".join([
@@ -321,7 +321,7 @@ def export_all(skills: list[core.Skill], records: list[dict], roots: dict, out: 
     m365_report = {}
     for s in m365_skills:
         pkg = roots["m365"] / s.id
-        deterministic_zip(pkg, pk / "m365" / f"{s.id}-{s.meta['version']}.zip", prefix=None)
+        deterministic_zip(pkg, pk / "m365" / f"{s.id}-{s.meta['version']}.zip", prefix=None, date=skill_date(s.meta))
         files = {p.relative_to(pkg).as_posix(): p.stat().st_size for p in pkg.rglob("*") if p.is_file()}
         problems = profiles.check_package("m365", files, (pkg / "SKILL.md").read_text(encoding="utf-8"))
         if any((pkg / r).read_bytes()[:3] == b"\xef\xbb\xbf" for r in files):
