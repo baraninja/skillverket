@@ -3,7 +3,7 @@
 **Skill och version:**
 **Datum:**
 **Testmiljö (plattform, modell, version):**
-**Villkor:** ☐ utan skill ☐ generell instruktion ☐ extern skill ☐ AI-verkstadens skill ☐ med referenser ☐ med verktyg
+**Villkor:** ☐ utan skill ☐ generell instruktion ☐ extern skill ☐ Skillverkets skill ☐ med referenser ☐ med verktyg
 **Antal upprepningar:**
 **Bedömning:** ☐ automatisk ☐ AI-bedömare (modell) ☐ människa (blindad?)
 

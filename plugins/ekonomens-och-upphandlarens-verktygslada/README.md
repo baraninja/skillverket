@@ -1,8 +1,8 @@
-# AI-verkstaden: Ekonomens och upphandlarens verktygslåda
+# Skillverket: Ekonomens och upphandlarens verktygslåda
 
 Kostnadsnyttoanalys, investeringsbedömning, upphandlingsförberedelse och kravspecifikation.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -24,7 +24,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add ekonomens-och-upphandlarens-verktygslada@ai-verkstaden
+codex plugin add ekonomens-och-upphandlarens-verktygslada@skillverket
 ```
 
 Gemini CLI:

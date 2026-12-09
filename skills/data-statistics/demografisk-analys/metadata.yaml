@@ -1,0 +1,95 @@
+id: demografisk-analys
+version: 0.1.0
+name:
+  sv: Demografisk analys
+  en: Demographic analysis
+summary:
+  sv: Befolkningsstruktur och förändring för kommuner och regioner – komponentuppdelning, försörjningskvot, åldersgrupper, behovsberäkning för förskola, skola och äldreomsorg och en enkel, genomskinlig kohortkomponentframskrivning med scenarier och jämförelse med SCB:s framskrivningar.
+  en: Population structure and change for municipalities and regions – components of change, dependency ratio, age groups, service needs for preschool, school and elderly care, and a simple, transparent cohort-component projection with scenarios and comparison with Statistics Sweden's projections.
+category: data-statistics
+tags: [demografi, befolkning, befolkningsprognos, befolkningsframskrivning, kohortkomponentmetoden, födda, döda, flyttningar, invandring, födelseöverskott, flyttnetto, försörjningskvot, åldersstruktur, behovsprognos, förskola, äldreomsorg, scenarier, SCB, Kolada]
+audiences: [analytiker, statistiker, utredare, ekonomer, verksamhetsutvecklare, chefer, politiker]
+sectors: [kommun, region]
+example_prompts:
+  - Varför minskar befolkningen i vår kommun – är det fler som dör än föds eller flyttar folk?
+  - Hur många barn behöver förskoleplats 2035 om vi räknar med samma täckningsgrad som i dag?
+  - Gör en enkel befolkningsframskrivning för kommunen till 2040 med scenarier för inflyttningen.
+  - Hur utvecklas försörjningskvoten jämfört med riket?
+  - Granska konsultens befolkningsprognos – är antagandena rimliga?
+inputs:
+  - Folkmängd per ålder och kön samt födda, döda och flyttningar (SCB) för område och år
+  - Täckningsgrader per verksamhet (Kolada eller egen statistik)
+  - Planer och antaganden (bostadsbyggande), befintliga prognoser att jämföra med
+outputs:
+  - Komponentuppdelning, åldersstruktur och försörjningskvot med kontroller
+  - Framskrivning med antagandetabell, scenarier och jämförelse med SCB
+  - Behov per verksamhet med alternativa täckningsgrader
+  - Excel- och CSV-tabeller, diagram (PNG/PDF) och diagramspecifikationer för avancerade-diagram
+output_formats: [xlsx, csv, png, pdf, md, text]
+environments:
+  cli:
+    mode: full
+    produces: [xlsx, csv, png, pdf, md]
+    requires: [Python 3.10+, openpyxl för xlsx, matplotlib för PNG/PDF]
+    fallback: CSV och textsammanfattning med enbart standardbiblioteket (--kontroll och .csv).
+  m365-chat:
+    mode: skript
+    produces: [xlsx, csv, png, md]
+    requires: [Kodtolken (Code Interpreter) med openpyxl och matplotlib, data uppladdade av användaren]
+    fallback: Antagandetabell, formler och specifikation som text (rad).
+    notes: Skripten hämtar inga data; användaren laddar upp uttag från SCB:s statistikdatabas och Kolada.
+  m365-agent:
+    mode: skript
+    produces: [xlsx, csv, png, md]
+    requires: [Kodtolken aktiverad i agenten]
+    fallback: Antagandetabell, formler och specifikation som text.
+  m365-cowork:
+    mode: skript
+    produces: [xlsx, csv, png, md]
+    requires: [Cowork med kodkörning]
+    fallback: Antagandetabell, formler och specifikation som text.
+  m365-excel:
+    mode: instruktion
+    produces: [xlsx]
+    requires: [Excel för Microsoft 365 med Copilot]
+    fallback: Modellen som formler enligt references/i-excel.md, eller skriptens Excelfil från Copilot Chat eller Cowork.
+    notes: Copilot i Excel kör inte skillens Python-skript; den bygger tabeller, formler och diagram i arbetsboken.
+  m365-powerpoint:
+    mode: instruktion
+    produces: [pptx]
+    requires: [Färdiga diagram (PNG) från Copilot Chat, Cowork eller CLI]
+    fallback: Budskapsrubriker, alt-text och källrader för diagram som användaren infogar.
+  m365-word:
+    mode: instruktion
+    produces: [docx]
+    requires: [Färdiga tabeller och diagram]
+    fallback: Text enligt mallen för antaganden och resultat.
+  begransad:
+    mode: rad
+    produces: [text, md]
+    fallback: Komponenter och försörjningskvot räknade på givna tal, antagandetabell, scenarioplan och färdig specifikation – ingen framskriven folkmängd.
+shared_files:
+  - scripts/aiv_design.py
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: medel
+  notes: Befolkningsframskrivningar påverkar lokalplanering, investeringar och budget. Risk för att en enkel modell uppfattas som officiell prognos, att prognos och utfall blandas och att små tal övertolkas hanteras med märkning, kontroller, scenarier och krav på granskning av statistiker och berörda förvaltningar. Bygger på aggregerad statistik; inga personuppgifter. Skripten läser bara lokala filer, gör inga nätverksanrop och raderar inget.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [scb-befolkningsstatistik, scb-befolkningsframskrivning-2026, scb-regional-befolkningsframskrivning-2024, scb-demografisk-forsorjningskvot, scb-skyddsmetoder-rojandekontroll, scb-pxwebapi-2, kolada-api-v3, smith-tayman-swanson-2013, hyndman-fpp3, uk-aqua-book-2025]
+upstream: []
+related: [prognosmetodik, statistisk-analys, kommunanalys, svenska-datakallor, avancerade-diagram, kartvisualisering, datakvalitetsgranskning, statistikvisualisering, aldreomsorgsanalys, scenarioanalys, budgetanalys, kompetensforsorjningsanalys, beslutsunderlag]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med komponentanalys, åldersstruktur och försörjningskvot, kohortkomponentframskrivning med scenarier, behovsberäkning, enhetstester och demos med SCB- och Kolada-data.}

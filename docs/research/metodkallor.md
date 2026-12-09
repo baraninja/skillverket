@@ -1,4 +1,4 @@
-# Metodkällor för AI-verkstaden – källregister och läget 2026-12-08
+# Metodkällor för Skillverket – källregister och läget 2026-12-08
 
 Detta dokument sammanfattar källregistret `registry/sources.json` (140 källor). Varje källa har typ, normativ status, licens, verifieringsstatus och datum för nästa kontroll. Kontrollen gjordes 2026-12-08 mot officiella webbplatser (riksdagen.se, regeringen.se/arkiv.regeringen.se, myndigheternas webbplatser, EUR-Lex, gov.uk, NIST, OWASP med flera) och med automatisk kontroll av alla URL:er.
 

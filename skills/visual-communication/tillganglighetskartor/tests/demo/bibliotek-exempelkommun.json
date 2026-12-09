@@ -1,0 +1,65 @@
+{
+ "kicker": "Exempelkommun · fiktiva data",
+ "titel": "Ån gör biblioteket längre bort än det ser ut för Östra Ekby",
+ "undertitel": "Cykeltid (15 km/h) i ett fiktivt gång- och cykelnät till närmaste bibliotek. Båda de fiktiva biblioteken ligger väster om ån, som bara kan korsas i norr och söder. Alla data är påhittade för att visa metoden.",
+ "uttryck": "datadriven",
+ "kontext": false,
+ "omrade": {
+  "extrakt": "exempelkommun-omraden.json"
+ },
+ "service": {
+  "punkter": [
+   {
+    "namn": "Stadsbiblioteket (fiktivt)",
+    "lage": [
+     702400,
+     6102000
+    ]
+   },
+   {
+    "namn": "Filialen (fiktiv)",
+    "lage": [
+     701000,
+     6100800
+    ]
+   }
+  ],
+  "etikett": "Bibliotek",
+  "kalla": "Fiktiva servicepunkter."
+ },
+ "befolkning": {
+  "rutor_fil": "exempelkommun-befolkning.json",
+  "kolumn": "befolkning",
+  "enhet_text": "invånare",
+  "ruta_text": "ruta 200 m"
+ },
+ "metod": "natverk",
+ "natverk": {
+  "fil": "exempelkommun-gangnat.json",
+  "hastighet_kmh": 15,
+  "anslutning_kmh": 5,
+  "max_anslutning_m": 400,
+  "kalla": "Fiktivt gångnät (Exempelkommun), skapat för demonstrationen."
+ },
+ "band_min": [
+  5,
+  10,
+  15,
+  20
+ ],
+ "upplosning_m": 50,
+ "rubrik_huvudkarta": "Exempelkommun (fiktiv)",
+ "kalla": "Källa: fiktiva exempeldata (Exempelkommun) – ingen verklig plats.",
+ "anmarkningar": [
+  "Jämför med fågelvägen: östra delen ligger nära biblioteken på kartan men ån kan bara korsas vid två broar."
+ ],
+ "extra_lager": [
+  {
+   "fil": "exempelkommun-a.json",
+   "etikett": "Å (fiktiv, korsas vid två broar)",
+   "farg": "#7FB3DA",
+   "bredd_m": 60
+  }
+ ],
+ "max_radie": 4.2
+}

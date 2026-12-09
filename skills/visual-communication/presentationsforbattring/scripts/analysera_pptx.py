@@ -14,7 +14,7 @@ Användning:
 tabeller, diagramdata och talarmanus) som kan skrivas om och byggas om med bygg_presentation.py.
 
 Kräver python-pptx (finns i Microsoft 365 Copilots kodmiljö). Inga nätverksanrop.
-AI-verkstaden, licens CC BY 4.0.
+Skillverket, licens CC BY 4.0.
 """
 from __future__ import annotations
 

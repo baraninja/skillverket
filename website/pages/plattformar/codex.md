@@ -1,12 +1,12 @@
 # OpenAI Codex
 
-Codex läser Agent Skills och har plugin-marknadsplatser. AI-verkstaden publicerar en Codex-marknadsplats i `.agents/plugins/marketplace.json`.
+Codex läser Agent Skills och har plugin-marknadsplatser. Skillverket publicerar en Codex-marknadsplats i `.agents/plugins/marketplace.json`.
 
 ## Installera en plugin
 
 ```bash
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add analytikerns-verktygslada@ai-verkstaden
+codex plugin add analytikerns-verktygslada@skillverket
 ```
 
 ## Installera en enskild skill
@@ -22,10 +22,10 @@ Eller manuellt: kopiera skillmappen till `~/.agents/skills/<skill>/` (användarn
 ## Uppdatera
 
 ```bash
-codex plugin marketplace upgrade ai-verkstaden
+codex plugin marketplace upgrade skillverket
 ```
 
 ## Begränsningar
 
-- Codex stöder relativa sökvägar och git-källor i marknadsplatsen, men inte källtyperna `github`, `archive` eller `command`. AI-verkstaden använder relativa sökvägar.
+- Codex stöder relativa sökvägar och git-källor i marknadsplatsen, men inte källtyperna `github`, `archive` eller `command`. Skillverket använder relativa sökvägar.
 - Scripts i skills kör i Codex sandbox enligt dina inställningar för godkännande.

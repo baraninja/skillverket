@@ -1,6 +1,6 @@
 # Claude Code
 
-Claude Code har inbyggt stöd för Agent Skills och plugin-marknadsplatser. AI-verkstaden är en marknadsplats med en plugin per kategori och per verktygslåda.
+Claude Code har inbyggt stöd för Agent Skills och plugin-marknadsplatser. Skillverket är en marknadsplats med en plugin per kategori och per verktygslåda.
 
 ## Installera
 
@@ -8,7 +8,7 @@ Skriv i Claude Code:
 
 ```text
 /plugin marketplace add baraninja/ai-verkstaden
-/plugin install utredarens-verktygslada@ai-verkstaden
+/plugin install utredarens-verktygslada@skillverket
 /reload-plugins
 ```
 
@@ -16,7 +16,7 @@ Eller i terminalen:
 
 ```bash
 claude plugin marketplace add baraninja/ai-verkstaden
-claude plugin install utredarens-verktygslada@ai-verkstaden
+claude plugin install utredarens-verktygslada@skillverket
 ```
 
 Under förhandsversionen är repositoryt privat. Du behöver läsbehörighet och git-inloggning (till exempel `gh auth login`).
@@ -28,8 +28,8 @@ Skills aktiveras automatiskt när din fråga passar beskrivningen. Du kan också
 ## Uppdatera
 
 ```bash
-claude plugin marketplace update ai-verkstaden
-claude plugin update utredarens-verktygslada@ai-verkstaden
+claude plugin marketplace update skillverket
+claude plugin update utredarens-verktygslada@skillverket
 ```
 
 ## Dela med ett team

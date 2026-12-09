@@ -1,6 +1,6 @@
 # Metodik för remissvar
 
-Fördjupning till SKILL.md steg 3–4. Råden om struktur och ställningstaganden bygger på Statsrådsberedningens promemoria *Svara på remiss* (SB PM 2021:1, rev. 2026). Övriga råd är etablerad praxis eller AI-verkstadens rekommendationer och anges som sådana.
+Fördjupning till SKILL.md steg 3–4. Råden om struktur och ställningstaganden bygger på Statsrådsberedningens promemoria *Svara på remiss* (SB PM 2021:1, rev. 2026). Övriga råd är etablerad praxis eller Skillverkets rekommendationer och anges som sådana.
 
 ## 1. Ställningstaganden – fasta uttryck
 

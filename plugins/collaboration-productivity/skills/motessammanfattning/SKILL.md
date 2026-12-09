@@ -3,7 +3,7 @@ name: motessammanfattning
 description: Gör mötesanteckningar, transkript och stödord till en mötessammanfattning med beslut, åtgärdspunkter (vem gör vad till när), öppna frågor och en beslutslogg som går att följa upp. Används när någon vill sammanfatta ett möte, skriva minnesanteckningar, renskriva anteckningar från ett ledningsmöte, en arbetsgrupp eller ett samverkansmöte, föra en beslutslogg eller göra en att-göra-lista av ett Teams-transkript. Skiljer minnesanteckningar från formella protokoll (nämnd, styrelse, myndighetsbeslut), hittar aldrig på beslut eller citat och markerar det som är osäkert.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -110,4 +110,4 @@ Gå igenom `references/kvalitetskriterier.md`. Minst:
 - `templates/protokollsutkast-kontroll.md` – kontrollista för protokollsutkast i kommun och region.
 - `examples/exempel.md` – exempel: transkript från ledningsgrupp i fiktiv kommun.
 - `references/kallor.md` – källor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.

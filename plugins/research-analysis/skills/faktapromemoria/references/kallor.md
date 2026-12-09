@@ -1,6 +1,6 @@
 # Källor för Faktapromemorior
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Rättsliga krav
@@ -37,4 +37,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Regeringskansliets faktapromemorior om EU-förslag har beteckningen riksmöte:FPM-nummer (t.ex. 2023/24:FPM50) och en fast disposition: sammanfattning, förslaget (bakgrund, innehåll, gällande svenska regler, budgetära konsekvenser/konsekvensanalys), ståndpunkter (preliminär svensk ståndpunkt, medlemsstaternas, institutionernas och remissinstansernas), förslagets förutsättningar (rättslig grund, subsidiaritet och proportionalitet) och övrigt (fortsatt behandling, fackuttryck).
   - Begränsning: Dispositionen är kontrollerad i ett exempel, inte i en publicerad mall. Tidsfrister för överlämnande till riksdagen har inte verifierats.
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

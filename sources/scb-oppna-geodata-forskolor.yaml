@@ -1,0 +1,19 @@
+id: scb-oppna-geodata-forskolor
+title: Förskolor – geokodade arbetsställen (öppna geodata)
+author_org: SCB – Statistiska centralbyrån
+url: https://www.scb.se/hitta-statistik/regional-statistik-och-kartor/geodata/oppna-geodata/forskolor/
+type: statistik
+normative_status: etablerad-praxis
+published: '2025-12'
+version: 'forskolor_2025_sweref.zip (GeoPackage, SWEREF 99 TM), hämtad 2026-12-08'
+license_or_reuse: 'SCB:s öppna data, CC0 (https://www.scb.se/vara-tjanster/oppna-data/)'
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- tillganglighetskartor
+supports_claims:
+- Förskolor visas som en koordinatsatt punkt per arbetsställe utifrån belägenhetsadressen i SCB:s företagsregister (SNI 85100)
+- En del verksamheter anger huvudkontorets adress, och alla adresser kan inte koordinatsättas, vilket ger bortfall
+- Geokodningen uppdateras en gång per år
+limitations: 'Punkterna visar registrerad adress, inte nödvändigtvis förskolans faktiska läge; bortfall förekommer. Kommunens egen förteckning över förskoleenheter är bättre för beslut.'
+verification_status: verified

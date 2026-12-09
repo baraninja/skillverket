@@ -24,7 +24,7 @@
 
 - **Kan ta in:** MIT, Apache-2.0, BSD, CC BY 4.0 och CC0. Det kräver attribution i `THIRD_PARTY_NOTICES.md` och i paketets `LICENSE.txt`. Apache-2.0 kräver att ändringar anges och att eventuell NOTICE-fil följer med.
 - **Kan inte ta in** utan att licensen för den skillen ändras: CC BY-SA och GPL/AGPL, på grund av copyleft. CC BY-NC och material utan licens kan inte tas in alls.
-- **Varumärken:** licensen ger ingen rätt att använda namnet "AI-verkstaden" eller logotypen. Det bör regleras i en separat varumärkespolicy om projektet publiceras.
+- **Varumärken:** licensen ger ingen rätt att använda namnet "Skillverket" eller logotypen. Det bör regleras i en separat varumärkespolicy om projektet publiceras.
 - **Offentliga organisationers bidrag:** anställda som bidrar i tjänsten behöver arbetsgivarens godkännande. Svenska myndigheters allmänna handlingar har inget upphovsrättsligt skydd enligt 9 § URL bara när det gäller författningar och beslut. Annat myndighetsmaterial kan vara skyddat.
 - **Bidragsmodell:** Developer Certificate of Origin (DCO) föreslås i stället för CLA, eftersom det ger lägre tröskel.
 

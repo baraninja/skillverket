@@ -1,0 +1,44 @@
+# Demonstrationer med verkliga offentliga data från SCB (PxWebApi 2) och Kolada (API v3), hämtade 2026-12-08.
+# Tabell-id, hämtdatum och bearbetning står under 'datakalla' i varje specifikation. Framskrivningarna är skillens
+# enkla demonstrationsmodell – inte kommunernas eller SCB:s prognoser.
+demos:
+  - id: gavle-framskrivning
+    title: Gävle 2025–2040 – kohortkomponentframskrivning med fem scenarier
+    description: Ettårsklasser, antaganden skattade 2021–2025 (rikets dödsrisker med Gävles SMR), scenarier för inflyttning, invandring och dödlighet, jämfört med SCB:s regionala framskrivning 2024 och riksframskrivningen 2026. PNG och Excel med antaganden, komponenter och kontroller.
+    command: ["{python}", "scripts/framskrivning.py", "tests/demo/gavle-framskrivning.json", "--out", "{out}/gavle-framskrivning.png", "--out", "{out}/gavle-framskrivning.xlsx", "--out", "{out}/gavle-befolkning.csv"]
+    outputs: [gavle-framskrivning.png, gavle-framskrivning.xlsx, gavle-befolkning.csv]
+    preview: gavle-framskrivning.png
+    expression: institutionell
+    data_sources: [scb-pxwebapi-2, scb-befolkningsstatistik, scb-regional-befolkningsframskrivning-2024, scb-befolkningsframskrivning-2026]
+  - id: gavle-behov
+    title: Gävle – behov i förskola, skola och äldreomsorg 2025–2040
+    description: Målgrupp × täckningsgrad från Kolada, befolkningsscenarier som band och alternativa täckningsgrader som streckade linjer. Småmultiplar i PNG och Excel.
+    command: ["{python}", "scripts/behov.py", "tests/demo/gavle-behov.json", "--out", "{out}/gavle-behov.png", "--out", "{out}/gavle-behov.xlsx"]
+    outputs: [gavle-behov.png, gavle-behov.xlsx]
+    preview: gavle-behov.png
+    expression: institutionell
+    data_sources: [scb-pxwebapi-2, scb-befolkningsstatistik, kolada-api-v3]
+  - id: ragunda-komponenter
+    title: Ragunda 2001–2025 – befolkningsförändringens komponenter
+    description: Födelseöverskott, inrikes och utrikes flyttnetto per år och per period, med kontroll av balansekvationen och varning för små tal. PNG, Excel och vattenfallsspecifikation för avancerade-diagram.
+    command: ["{python}", "scripts/komponenter.py", "tests/demo/ragunda-komponenter.json", "--out", "{out}/ragunda-komponenter.png", "--out", "{out}/ragunda-komponenter.xlsx", "--diagramspec", "{out}"]
+    outputs: [ragunda-komponenter.png, ragunda-komponenter.xlsx, vattenfall.json]
+    preview: ragunda-komponenter.png
+    expression: institutionell
+    data_sources: [scb-pxwebapi-2, scb-befolkningsstatistik]
+  - id: ragunda-struktur
+    title: Ragunda – försörjningskvot och åldersgrupper, utfall och SCB:s framskrivning
+    description: Publicerad försörjningskvot 2000–2025, SCB:s regionala framskrivning skrafferad till 2040, kontroll mot SCB:s värden och index per åldersgrupp. PNG och Excel.
+    command: ["{python}", "scripts/struktur.py", "tests/demo/ragunda-struktur.json", "--out", "{out}/ragunda-struktur.png", "--out", "{out}/ragunda-struktur.xlsx"]
+    outputs: [ragunda-struktur.png, ragunda-struktur.xlsx]
+    preview: ragunda-struktur.png
+    expression: institutionell
+    data_sources: [scb-pxwebapi-2, scb-demografisk-forsorjningskvot, scb-regional-befolkningsframskrivning-2024]
+  - id: ragunda-framskrivning
+    title: Ragunda 2025–2040 – femårsklasser för en liten kommun
+    description: Referensbaserad dödlighet och fruktsamhet, utjämnade flyttningar, kalibrering till publicerad folkmängd (SCB:s röjandeskydd 2025) och tre scenarier. PNG och Excel.
+    command: ["{python}", "scripts/framskrivning.py", "tests/demo/ragunda-framskrivning.json", "--out", "{out}/ragunda-framskrivning.png", "--out", "{out}/ragunda-framskrivning.xlsx"]
+    outputs: [ragunda-framskrivning.png, ragunda-framskrivning.xlsx]
+    preview: ragunda-framskrivning.png
+    expression: institutionell
+    data_sources: [scb-pxwebapi-2, scb-befolkningsstatistik, scb-regional-befolkningsframskrivning-2024, scb-befolkningsframskrivning-2026]

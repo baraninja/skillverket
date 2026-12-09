@@ -3,7 +3,7 @@ name: konsekvensbedomning-dataskydd
 description: Stöd för konsekvensbedömning avseende dataskydd (DPIA) enligt artikel 35 i dataskyddsförordningen – bedömer om en konsekvensbedömning krävs (IMY:s förteckning och EDPB:s kriterier), beskriver behandlingen systematiskt, prövar rättslig grund, nödvändighet och proportionalitet, identifierar risker för de registrerades rättigheter och friheter, föreslår åtgärder och förbereder samråd med dataskyddsombud och eventuellt förhandssamråd med IMY. Används när någon ska "göra en DPIA", "konsekvensbedömning enligt GDPR", undrar om en DPIA krävs för ett nytt system, en AI-tjänst, kameraövervakning eller ett utvecklingsprojekt i kommun, region eller myndighet. Stödjer processen – den personuppgiftsansvariga gör bedömningen och fattar beslut.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -81,4 +81,4 @@ Ett utkast till konsekvensbedömning enligt mallen, tydligt märkt **"Utkast –
 - `references/begransningar.md` – vad AI-stödet inte ska göra.
 - `templates/dpia-mall.md` – mall för konsekvensbedömning.
 - `examples/exempel.md` – exempel: AI-stöd för sammanfattning av ärenden i Norrby kommuns socialtjänst.
-- `references/kallor.md` och `references/ai-verkstaden-principer.md` – källor och gemensamma principer.
+- `references/kallor.md` och `references/skillverket-principer.md` – källor och gemensamma principer.

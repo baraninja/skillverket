@@ -1,0 +1,94 @@
+id: affisch-och-trycksaksdesign
+version: 0.1.0
+name:
+  sv: Affisch- och trycksaksdesign
+  en: Poster and print design
+summary:
+  sv: Affischer, flygblad, roll-ups och tredelade foldrar som tryck-PDF med utfall, skär- och falsmärken och inbäddade typsnitt, plus redigerbar PowerPoint, tryckrapport med läsavstånd, kontrast och färgrisker, QR-kod med klartextadress och textversion.
+  en: Posters, flyers, roll-up banners and tri-fold leaflets as print PDF with bleed, crop and fold marks and embedded fonts, plus editable PowerPoint, a print report covering viewing distance, contrast and colour risks, a QR code with a plain-text address and a text version.
+category: visual-communication
+tags: [affisch, flygblad, roll-up, folder, trycksak, tryck-PDF, utfall, skärmärken, falsning, QR-kod, läsavstånd, typografi, CMYK, klarspråk, språkversioner, tillgänglighet]
+audiences: [kommunikatorer, formgivare, verksamhetsutvecklare, administratorer, projektledare, medarbetare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör en A3-affisch om öppet hus på biblioteket den 17 april kl. 11–15, med QR-kod till programmet.
+  - Gör ett flygblad i A5 om vattenavstängningen nästa vecka, med text på engelska och arabiska också.
+  - Vi ska ha en roll-up till mässan om våra e-tjänster. Tryckeriet vill ha 5 mm utfall.
+  - Gör en tredelad folder om hur man begär ut allmänna handlingar.
+  - Hur stor måste texten vara för att läsas på fyra meters avstånd?
+inputs:
+  - Budskap, fakta (datum, tider, plats, kontakt) och avsändare
+  - Produkt, format, placering och läsavstånd
+  - Tryckeriets krav (utfall, märken, färgprofil), grafisk profil och språkversioner om sådana finns
+outputs:
+  - Tryck-PDF med utfall, skär- och falsmärken, TrimBox och BleedBox och inbäddade typsnitt
+  - Skärm-PDF, PNG-förhandsvisning, SVG och redigerbar PowerPoint
+  - Tryckrapport och textversion i Markdown
+  - Text i hierarkisk ordning, teckengrader och tryckbeställning när verktyg saknas
+output_formats: [pdf, pptx, svg, png, md, text]
+environments:
+  cli:
+    mode: full
+    produces: [pdf, pptx, svg, png, md]
+    requires: [Python 3.10+, matplotlib för PDF och PNG, python-pptx för PPTX]
+    fallback: SVG, tryckrapport och textversion med enbart standardbiblioteket om matplotlib saknas.
+  m365-chat:
+    mode: skript
+    produces: [pdf, pptx, png, md]
+    requires: [Kodtolken (Code Interpreter) med matplotlib och python-pptx]
+    fallback: Text, teckengrader och tryckbeställning samt färdig JSON-specifikation (rad).
+    notes: Typsnitt ersätts med det sandlådan har; tryckrapporten listar de inbäddade. SVG tillåts inte som paketfil men kan skrivas under sessionen.
+  m365-agent:
+    mode: skript
+    produces: [pdf, pptx, png, md]
+    requires: [Kodtolken aktiverad i agenten]
+    fallback: Text, teckengrader och tryckbeställning samt färdig JSON-specifikation.
+  m365-cowork:
+    mode: skript
+    produces: [pdf, pptx, png, md]
+    requires: [Cowork med kodkörning]
+    fallback: Text, teckengrader och tryckbeställning samt färdig JSON-specifikation.
+  m365-powerpoint:
+    mode: instruktion
+    produces: [pptx]
+    requires: [Copilot i PowerPoint med skills]
+    fallback: Bygg filen med skriptet i Copilot Chat eller Cowork och redigera texten i PowerPoint.
+    notes: PowerPoint ger ingen tryck-PDF med utfall och skärmärken; passar för kontorsutskrift och redigering.
+  m365-word:
+    mode: instruktion
+    produces: [docx]
+    requires: [Copilot i Word]
+    fallback: Enkel A4-affisch eller flygblad för kontorsutskrift.
+    notes: Skills i Word är inte dokumenterade (docs/research/office-copilot.md); nivån avser instruktioner som användaren ger Copilot.
+  begransad:
+    mode: rad
+    produces: [text, md]
+    fallback: Text i hierarkisk ordning, teckengrader för läsavståndet, färgval med kontrast, tryckbeställning och färdig JSON-specifikation – ingen fil skapas.
+shared_files:
+  - scripts/aiv_design.py
+  - scripts/aiv_ritning.py
+  - scripts/aiv_tryck.py
+  - scripts/aiv_qr.py
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: lag
+  notes: Trycksaker sprids i upplaga och går inte att rätta i efterhand; fel datum, adresser eller felaktiga QR-koder får genomslag. Skillen använder bara fakta från underlaget, kräver klartextadress och test av QR-koden, är ärlig om att PDF:en är RGB och inte PDF/X, varnar för höger-till-vänster-skrift, stoppar personnummer och gör inga nätverksanrop.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [wcag-2-2, pdf-ua-iso-14289, spraklagen-2009-600, klarsprak-isof, myndigheternas-skrivregler, okabe-ito-2008-cud, python-pptx, tf-1949-105, osl-2009-400]
+upstream: []
+related: [infografik, grafisk-profil, dokumentdesign, klarsprak, lattlast, malgruppsanpassning, kommunikationsplanering, visuell-granskning, tillganglighetsgranskning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med skript för affisch, flygblad, roll-up och folder, tryck-PDF via den nya delade modulen aiv_tryck, egen QR-kodare (aiv_qr), tryckrapport och två demos.}

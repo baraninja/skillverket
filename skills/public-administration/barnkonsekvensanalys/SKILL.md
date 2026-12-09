@@ -3,7 +3,7 @@ name: barnkonsekvensanalys
 description: Stödjer barnkonsekvensanalys och prövning av barnets bästa i beslut som berör barn på ett generellt plan eller som grupp – planer, budget, taxor, skolorganisation, trafik, lokaler, riktlinjer, lagförslag och remisser. Utgår från barnkonventionen som svensk lag (2018:1197) och grundprinciperna i artiklarna 2, 3, 6 och 12, Barnombudsmannens stöd för prövning av barnets bästa, barns delaktighet anpassad efter ålder och mognad, berörda grupper av barn, effekter på kort och lång sikt och dokumentation i beslutsunderlaget. Används när någon säger "barnkonsekvensanalys", "barnrättsanalys", "prövning av barnets bästa", "barnperspektivet i ärendet" eller "hur påverkas barnen". Omfattar inte bedömningar av enskilda barn i socialtjänst, skola eller vård.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -96,4 +96,4 @@ Se `references/kvalitetskriterier.md`. Minst: grupper av barn är differentierad
 - `templates/barnkonsekvensanalys.md` – mall för fördjupad prövning.
 - `examples/exempel.md` – exempel: förslag om att stänga en kommunal fritidsgård.
 - `references/kallor.md` – källor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.

@@ -3,7 +3,7 @@ name: arbetsmiljoanalys
 description: Stöder arbetsmiljöanalys och riskbedömning i det systematiska arbetsmiljöarbetet (SAM, AFS 2023:1) och den organisatoriska och sociala arbetsmiljön (OSA, AFS 2023:2) – särskilt riskbedömning inför förändringar som omorganisation, flytt, nya arbetssätt, nedskärningar eller nya IT-system. Tar fram riskbedömning och handlingsplan, analyserar medarbetarenkäter och andra arbetsmiljöuppgifter på gruppnivå och beskriver samverkan med skyddsombud och förhandling enligt MBL. Används när någon frågar efter riskbedömning vid förändring, arbetsmiljökonsekvenser, handlingsplan för arbetsmiljön, arbetsbelastning, kränkande särbehandling eller årlig uppföljning av SAM.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -98,4 +98,4 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: rätt föreskrifter; riskb
 - `references/begransningar.md` – vad AI-stödet inte gör, individärenden, kända felrisker.
 - `templates/riskbedomning-handlingsplan.md` – mall för riskbedömning och handlingsplan.
 - `examples/exempel.md` – exempel: sammanslagning av två kontaktcenter i en fiktiv kommun.
-- `references/kallor.md` och `references/ai-verkstaden-principer.md` – källförteckning och gemensamma principer.
+- `references/kallor.md` och `references/skillverket-principer.md` – källförteckning och gemensamma principer.

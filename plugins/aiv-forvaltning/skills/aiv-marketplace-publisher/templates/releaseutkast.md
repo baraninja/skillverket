@@ -1,4 +1,4 @@
-# Release-PM: AI-verkstaden vX.Y.Z (utkast)
+# Release-PM: Skillverket vX.Y.Z (utkast)
 
 **Förberedd av:** (AI-modell på uppdrag av förvaltare) · **Datum:** · **Gren/commit:**
 
@@ -34,6 +34,6 @@
 
 ## Väntande kommandon (körs först efter godkännande)
 ```
-git tag -a vX.Y.Z -m "AI-verkstaden vX.Y.Z"
+git tag -a vX.Y.Z -m "Skillverket vX.Y.Z"
 git push origin vX.Y.Z
 ```

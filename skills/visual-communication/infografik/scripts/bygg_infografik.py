@@ -15,7 +15,7 @@ Exempel:
   python bygg_infografik.py --exempel         # skriv ut en exempelspecifikation
 
 Kräver: Pythons standardbibliotek, aiv_design.py och aiv_ritning.py (samma mapp), python-pptx för PPTX.
-Gör inga nätverksanrop och raderar inga filer. Licens CC BY 4.0 (AI-verkstaden).
+Gör inga nätverksanrop och raderar inga filer. Licens CC BY 4.0 (Skillverket).
 """
 from __future__ import annotations
 

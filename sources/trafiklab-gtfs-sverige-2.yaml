@@ -1,0 +1,18 @@
+id: trafiklab-gtfs-sverige-2
+title: GTFS Sverige 2 – nationella tidtabelldata för kollektivtrafik
+author_org: Trafiklab (Samtrafiken)
+url: https://www.trafiklab.se/api/gtfs-datasets/gtfs-sverige-2/
+type: verktyg
+normative_status: etablerad-praxis
+published: null
+version: null
+license_or_reuse: 'CC0 1.0 Universal enligt Trafiklabs sida för GTFS Sverige 2 (kontrollerad 2026-12-08). Kräver API-nyckel från Trafiklab för nedladdning.'
+last_checked: '2026-12-08'
+next_check: '2027-03-08'
+supports_skills:
+- tillganglighetskartor
+supports_claims:
+- Data från GTFS Sverige 2 är tillgängliga under CC0 1.0
+- Datamängden följer GTFS-formatet med bl.a. hållplatser (stops.txt med stop_lat och stop_lon)
+limitations: 'Hållplatslägen ger inte turtäthet eller restid; restid med kollektivtrafik kräver tidtabellsberäkning (t.ex. r5, OpenTripPlanner) utanför skillens skript. Nedladdning kräver registrering.'
+verification_status: partially-verified

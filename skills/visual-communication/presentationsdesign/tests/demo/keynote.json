@@ -2,7 +2,7 @@
   "titel": "Tio och en halv miljon – keynote om Sveriges befolkning",
   "uttryck": "cinematisk",
   "motion": "uttrycksfull",
-  "forfattare": "AI-verkstaden (demonstration)",
+  "forfattare": "Skillverket (demonstration)",
   "sidfot": "Demonstration · data från SCB",
   "_kalla": "SCB, Folkmängden efter region, civilstånd, ålder och kön (tabell BefolkningNy), folkmängd 31 december. Hämtad via SCB:s PxWebApi 2026-12-08. Procent och andelar är egna beräkningar på SCB:s tal.",
   "bilder": [
@@ -118,7 +118,7 @@
       "layout": "avslutning",
       "rubrik": "Tack",
       "text": "Alla siffror kommer från SCB:s öppna statistik och kan kontrolleras.",
-      "kontakt": "Bildspelet är en demonstration från AI-verkstaden"
+      "kontakt": "Bildspelet är en demonstration från Skillverket"
     }
   ]
 }

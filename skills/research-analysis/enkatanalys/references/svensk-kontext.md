@@ -24,4 +24,4 @@
 | Officiell rekommendation | SCB:s handböcker, Eurostat/ESS-kvalitetsramverk |
 | Forskningsbaserad metodik | Wilson-intervall, viktningsmetoder, bortfallsforskning, Likertdebatten |
 | Etablerad praxis | Röjandegränser på 5–10, AAPOR:s definitioner, andel positiva som huvudmått |
-| AI-verkstadens rekommendation | Visa alltid fördelning för Likert; metodruta först |
+| Skillverkets rekommendation | Visa alltid fördelning för Likert; metodruta först |

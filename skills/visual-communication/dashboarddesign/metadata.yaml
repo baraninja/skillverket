@@ -81,7 +81,7 @@ platforms:
   m365-copilot: paketerad
 sources: [uk-af-building-dashboards, uk-af-testing-dashboards, uk-af-data-visualisation-charts, uk-af-colours-in-charts, uk-analysis-function-guidance, okabe-ito-2008-cud, wcag-2-2, dos-lagen-2018-1937, microsoft-copilot-excel, kolada-api-v3, kolada-rka, socialstyrelsen-vad-tycker-de-aldre, skolverket-statistik, myndigheternas-skrivregler]
 upstream: []
-related: [verksamhetsuppfoljning, nyckeltalsanalys, excel-rapport, avancerade-diagram, statistikvisualisering, kommunanalys, svenska-datakallor, grafisk-profil, presentationsdesign, tillganglighetsgranskning, rojanderiskbedomning, datakvalitetsgranskning]
+related: [verksamhetsuppfoljning, nyckeltalsanalys, excel-rapport, avancerade-diagram, statistikvisualisering, kommunanalys, svenska-datakallor, grafisk-profil, presentationsdesign, tillganglighetsgranskning, rojanderiskbedomning, datakvalitetsgranskning, powerbi-rapportdesign]
 license: CC-BY-4.0
 languages: [sv]
 review:

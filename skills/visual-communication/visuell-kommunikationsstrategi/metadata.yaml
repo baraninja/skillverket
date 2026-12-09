@@ -1,0 +1,90 @@
+id: visuell-kommunikationsstrategi
+version: 0.1.0
+name:
+  sv: Visuell identitet i kommunikationsplanering
+  en: Visual identity in communication planning
+summary:
+  sv: Planerar den visuella delen av offentlig kommunikation – kedjan budskap, målgrupp, kanal och visuellt uttryck, val bland de nio designuttrycken, enhetlighet mellan kanaler, tillgänglighet och klarspråk i bild, bildetik (AI-genererade bilder och märkning, representation, samtycke, rättigheter) och grafisk profil i praktiken – med mall och skript för en visuell brief i HTML med uttrycksjämförelse, moodboard och granskning.
+  en: Plans the visual side of public sector communication – the chain of message, audience, channel and visual expression, choosing among nine design expressions, consistency across channels, accessibility and plain language in images, image ethics (AI-generated images and labelling, representation, consent, rights) and the visual identity in practice – with a template and script for an HTML visual brief with expression comparison, moodboard and review.
+category: visual-communication
+tags: [visuell brief, kommunikationsplanering, designuttryck, bildspråk, moodboard, kanalplan, kampanj, grafisk profil, AI-genererade bilder, märkning, bildetik, samtycke, representation, tillgänglighet, alt-text, klarspråk, kriskommunikation, rekrytering]
+audiences: [kommunikatorer, formgivare, projektledare, chefer, verksamhetsutvecklare, hr-specialister]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vi ska göra en rekryteringskampanj för hemtjänsten. Vilket visuellt uttryck passar, och hur får vi affisch, sociala medier och webb att hänga ihop?
+  - Skriv en visuell brief till byrån för vår kampanj om källsortering.
+  - Får vi använda AI-genererade bilder på kommunens webb, och hur ska de märkas?
+  - Det har blivit en vattenläcka och vi måste gå ut med kokningsrekommendation. Hur ska materialet se ut?
+  - Jämför uttrycken pedagogisk och illustrativ för en broschyr om hemtjänst till äldre.
+  - Gör en moodboard och bildbrief för vår årsberättelse.
+inputs:
+  - Syfte, kärnbudskap och målgrupper
+  - Kanaler och format
+  - Grafisk profil (JSON enligt grafisk-profil) om den finns
+  - Planerade bilder med källa, personer och samtycke
+outputs:
+  - Visuell brief (HTML och Markdown) med budskap, målgrupper, kanaler, valt uttryck och alternativ, moodboard, bildtabell, tillgänglighet och granskning
+  - Granskning av briefen med fel och varningar (budskap, kontrast, licens, samtycke, märkning, alt-text, krisläge)
+  - Motiverat val av designuttryck
+output_formats: [html, md, text, docx, pptx]
+environments:
+  cli:
+    mode: full
+    produces: [html, md]
+    requires: [Python 3.10+, webbläsare för förhandsgranskning]
+    fallback: Briefen som Markdown enligt mallen.
+  m365-chat:
+    mode: skript
+    produces: [html, md]
+    requires: [Kodtolken (Code Interpreter)]
+    fallback: Briefen som text enligt mallen (rad).
+    notes: Skriptet använder bara standardbiblioteket; filerna laddas ner under sessionen.
+  m365-agent:
+    mode: skript
+    produces: [html, md]
+    requires: [Kodtolken aktiverad i agenten]
+    fallback: Briefen som text enligt mallen.
+  m365-cowork:
+    mode: skript
+    produces: [html, md]
+    requires: [Cowork med kodkörning]
+    fallback: Briefen som text enligt mallen.
+  m365-word:
+    mode: instruktion
+    produces: [docx]
+    requires: [Copilot i Word]
+    fallback: Briefen som text att klistra in.
+  m365-powerpoint:
+    mode: instruktion
+    produces: [pptx]
+    requires: [Copilot i PowerPoint]
+    fallback: Bildspel för beslut med en bild per avsnitt, beskrivet som text.
+  begransad:
+    mode: rad
+    produces: [text, md]
+    fallback: Briefen som text, med färgpar som behöver kontrastkontroll listade.
+shared_files:
+  - scripts/aiv_design.py
+capability:
+  base: 1
+  enhanced: 2
+  optional_tools: [code_execution, file_access]
+risk:
+  class: medel
+  notes: Visuell kommunikation når invånare och kan påverka förtroende. Felaktiga bildval kan kränka personer (samtycke, utpekande), göra intrång i upphovsrätt eller vilseleda (AI-bilder som ser verkliga ut). Skillen kräver källa och licens, dokumenterat samtycke, märkning av AI-genererade bilder och tillgänglighet, skapar inga bilder, hittar inte på fakta, använder aldrig andra organisationers profil och kräver granskning av kommunikationsansvarig och verksamhet. Skriptet läser bara lokala filer, gör inga nätverksanrop och raderar inget.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [eu-ai-act-2024-1689, digg-imy-riktlinjer-generativ-ai, imy-gdpr-generativ-ai, gdpr-2016-679, upphovsrattslagen-1960-729, wcag-2-2, dos-lagen-2018-1937, spraklagen-2009-600, klarsprak-isof, mtm-lattlast, mcf-kriskommunikation-i-samverkan, okabe-ito-2008-cud]
+upstream: []
+related: [grafisk-profil, presentationsdesign, infografik, dokumentdesign, affisch-och-trycksaksdesign, webbpresentation, powerbi-rapportdesign, dashboarddesign, klarsprak, malgruppsanpassning, tillganglighetsgranskning, visuell-granskning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med metod för budskap, målgrupp, kanal och uttryck, bildetik med AI-förordningens artikel 50, mallar och skript för visuell brief samt demos för rekrytering och kris (fiktiva).}

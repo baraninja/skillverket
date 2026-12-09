@@ -28,8 +28,8 @@ jobs:
       - name: Paketera artefakter
         run: |
           cd dist/stable
-          zip -qr ../ai-verkstaden-site.zip site
-          zip -qr ../ai-verkstaden-registry.zip registry
+          zip -qr ../skillverket-site.zip site
+          zip -qr ../skillverket-registry.zip registry
       - name: Skapa GitHub-release (utkast)
         env:
           GH_TOKEN: ${{ github.token }}
@@ -37,4 +37,4 @@ jobs:
           gh release create "$GITHUB_REF_NAME" --draft --notes-file release-notes.md \
             dist/stable/skills/*.zip dist/stable/packages/m365/*.zip dist/stable/packages/gemini/*.zip \
             dist/stable/packages/collections/*.zip dist/stable/packages/m365-agent-builder/*.zip dist/stable/packages/m365-app/*.zip dist/stable/packages/m365-plugin/*.zip dist/stable/registry/m365-packages.json dist/stable/SHA256SUMS \
-            dist/ai-verkstaden-site.zip dist/ai-verkstaden-registry.zip
+            dist/skillverket-site.zip dist/skillverket-registry.zip

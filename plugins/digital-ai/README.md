@@ -1,8 +1,8 @@
-# AI-verkstaden: Digitalisering och AI
+# Skillverket: Digitalisering och AI
 
 AI-strategi, AI-risker, agentutveckling, AI-utvärdering, digitalisering och automatisering.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -24,7 +24,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add digital-ai@ai-verkstaden
+codex plugin add digital-ai@skillverket
 ```
 
 Gemini CLI:

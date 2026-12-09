@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Kontrollera en PowerPoint-, Word- eller SVG-fil mot en grafisk profil.
 
-Del av AI-verkstadens skill grafisk-profil. Licens CC BY 4.0.
+Del av Skillverkets skill grafisk-profil. Licens CC BY 4.0.
 
 Kontrollerar:
   - färger som används men inte finns i profilen (med tolerans för nästan lika färger)

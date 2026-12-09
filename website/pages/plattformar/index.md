@@ -1,6 +1,6 @@
-# Installera AI-verkstaden
+# Installera Skillverket
 
-AI-verkstadens skills fungerar på fyra plattformar. Metoden är densamma överallt, men sättet att installera skiljer sig åt.
+Skillverkets skills fungerar på fyra plattformar. Metoden är densamma överallt, men sättet att installera skiljer sig åt.
 
 | Plattform | Så installerar du | Kräver |
 |---|---|---|

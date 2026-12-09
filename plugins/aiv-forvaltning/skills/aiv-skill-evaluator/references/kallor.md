@@ -1,6 +1,6 @@
 # Källor för Utvärdera skill (förvaltning)
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Forskningsbaserad metodik
@@ -27,4 +27,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Pålitlig AI kännetecknas bl.a. av validitet, säkerhet, transparens, förklarbarhet, integritetsskydd och rättvisa
   - Begränsning: Frivilligt amerikanskt ramverk; ingen rättslig verkan i Sverige.
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

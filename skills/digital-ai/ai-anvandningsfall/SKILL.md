@@ -3,7 +3,7 @@ name: ai-anvandningsfall
 description: Analyserar och prioriterar AI-användningsfall i offentlig sektor med problemet först, inte tekniken – problembeskrivning, nyttohypotes, data och datakvalitet, genomförbarhet, preliminär risktriage, rättslig grund, kostnader (licenser, tokens, förvaltning), alternativ utan AI, pilotdesign med framgångskriterier och prioritering av en portfölj av idéer. Används när någon undrar "kan vi använda AI till det här?", har en lista med AI-idéer att sortera, ska ta fram ett underlag för en AI-pilot, behöver bedöma ett användningsfall som registratur, klarspråk, sammanfattning av remissvar eller kundtjänst, eller vill veta om en leverantörs AI-förslag löser rätt problem. Flaggar myndighetsutövning och automatiserade beslut och fattar inte beslut om införande.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -95,5 +95,5 @@ Ange alltid att: (1) **verksamheten** bekräftar problembeskrivning, volymer och
 - `references/metodik.md` – problemformulering, bedömningskriterier, risktriage, kostnadsmodell, portföljprioritering, pilotdesign. Läs vid steg 1–9.
 - `references/svensk-kontext.md` – typiska offentliga användningsfall med möjligheter och fallgropar, röda flaggor, rättsliga ramar och vägledningar. Läs vid steg 4–5 och när du bedömer vanliga användningsfall.
 - `references/kvalitetskriterier.md` – checklista före leverans och kända felrisker.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.
 - `examples/exempel.md` – exempel: fyra AI-idéer i en mellanstor kommun prioriteras.

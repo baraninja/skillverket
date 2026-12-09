@@ -2,7 +2,7 @@
 
 # Upstream-källor
 
-Externa repositories som har inventerats för AI-verkstaden. Maskinläsbar version: `registry/upstream.json`. Fullständig bedömning, säkerhetsfynd och backlog: `docs/research/upstream-inventering.md`.
+Externa repositories som har inventerats för Skillverket. Maskinläsbar version: `registry/upstream.json`. Fullständig bedömning, säkerhetsfynd och backlog: `docs/research/upstream-inventering.md`.
 
 Inventerat: 2026-12-08. 81 repositories, 196 granskade skills.
 
@@ -104,7 +104,7 @@ Inventerat: 2026-12-08. 81 repositories, 196 granskade skills.
 ## Rekommenderad användning per repository
 
 - **45ck/business-analysis-skills**: Bred BA-metodbank: stakeholder-analysis, power-interest-grid, raci, pestle-analysis, ssm-analysis/catwoe, as-is/to-be-process, interview-design, questionnaire-design, evidence-gap-review, critical-thinking-bias-check. Tunna procedurer; använd som checklistor.
-- **AI-Lab-for-Cities-at-Harvard/civic-skill-exchange**: Närmast jämförbara initiativ till AI-verkstaden (civic skill-katalog). Studera metadata-schemat (civic.*) och localize-skill/generalize-skill för aiv-public-sector-adapter. plain-language-notice-rewriter (CC0) kan anpassas till klarsprak.
+- **AI-Lab-for-Cities-at-Harvard/civic-skill-exchange**: Närmast jämförbara initiativ till Skillverket (civic skill-katalog). Studera metadata-schemat (civic.*) och localize-skill/generalize-skill för aiv-public-sector-adapter. plain-language-notice-rewriter (CC0) kan anpassas till klarsprak.
 - **GeoDaCenter/geoda**: Teknisk referens för rumslig analys (Moran's I, LISA, utjämning av andelar, regionalisering) bakom koropletkartor. Använd som verktyg, kopiera inget (GPL-3.0).
 - **Hack23/riksdagsmonitor**: Svensk domänkunskap (swedish-political-system, riksdag-regering-mcp, economic-policy-analysis) som faktaunderlag för lagstiftningsprocess och politisk-implementering – faktagranska mot riksdagen.se. Ej underhållet; importera inte.
 - **JPeetz/agent-skills**: Endast metodreferens för agent-evaluation (promptfoo/DeepEval/Inspect-översikt) och eu-ai-act-compliance. Kopiera inte utan att verifiera ursprungslicensen för varje skill.
@@ -114,10 +114,10 @@ Inventerat: 2026-12-08. 81 repositories, 196 granskade skills.
 - **KalarisLabs/research-agent-skills**: Använd systematic-review-prisma, statistical-power, statistical-analysis, literature-review och peer-review som grund för forskningsoversikt/evidensgradering/statistisk-analys. Behåll MIT-attribution och kontrollera upstream-licenser per skill.
 - **KirKruglov/claude-skills-kit**: Enkla PM-skills för icke-tekniska användare. stakeholder-adapter är idéunderlag för malgruppsanpassning (tre målgruppsversioner). Survey-results-analyzer, decision-log, generate-risk-register är tunna.
 - **Klimabevaegelsen/landbruget.dk**: Nordiskt exempel (Danmark, ideell organisation) på hur en datavisualiseringsskill används i ett publikt dataförmedlingsprojekt. data-viz förenar Tufte, datajournalistik och tillgänglighet först. Tabellen över analysmål (första val, andra val, undvik) och regeln '<5 värden: använd tabell' är bra. Se impeccable för de kopierade design-skills.
-- **MicrosoftDocs/Agent-Skills**: Azure-specifika utvecklarskills; inte relevant för AI-verkstadens metodskills. Exempel på dokumentationsgrundade skills med CC-BY.
+- **MicrosoftDocs/Agent-Skills**: Azure-specifika utvecklarskills; inte relevant för Skillverkets metodskills. Exempel på dokumentationsgrundade skills med CC-BY.
 - **MiniMax-AI/skills**: Teknisk referens för PptxGenJS-produktion och designtoken-recept (rundning och avstånd i fyra stilar: Sharp, Soft, Rounded, Pill), XML-först-arbetsflöde för xlsx (formler i stället för hårdkodade tal) och docx med XSD-grind. Ingen offentlig sektor-metodik.
 - **NTCoding/claude-skillz**: data-visualization/SKILL.md träffades vid sökning på choropleth, colorbrewer, echarts och observable plot. Utan licens får innehållet inte kopieras; används högst som idé.
-- **NVIDIA/SkillEvaluator**: Kandidat för AI-verkstadens CI (aiv-skill-evaluator, aiv-security-reviewer, aiv-license-reviewer).
+- **NVIDIA/SkillEvaluator**: Kandidat för Skillverkets CI (aiv-skill-evaluator, aiv-security-reviewer, aiv-license-reviewer).
 - **PlanetMarc/AgentSkills**: Endast idénivå (policymognadspoäng). Ej relevant för svensk arbetsrätt (LAS, MBL, AML, DiskL).
 - **QinghongLin/data2story-skill**: Metodreferens för datadriven-berattelse: en linjär rollkedja (detektiv → analytiker → redaktör → designer → programmerare → granskare → inspektör) med ID-spårning från varje mening i HTML-sidan till beräkningskod (det_/ana_/edt_/des_). Spårbarhetsidén är mycket relevant för myndighetspublicering. Kravet att alla fem mediekanaler (diagram, bild, video, ljud, interaktiv/karta) ska användas är olämpligt. dataviz-craft (avsikt → diagramtyp enligt FT Visual Vocabulary, Cleveland–McGill, BBC bbplot) kan anpassas för avancerad-datavisualisering.
 - **SlideSpeak/slide-design-skill**: Bra teknisk referens för att genomdriva designregler med kod i stället för prompttext: token-kompilator (JSON-tokens → CSS-variabler), innehållslint (fyllnadsfraser, påhittat precisa siffror, rubriker som bara anger ämne), mätning av fyllnadsgrad (största tomma vertikala band på 230 px av 1080) och varumärkesvakt. Idéerna kan återanvändas i visuell-granskning och grafisk-profil.
@@ -170,17 +170,17 @@ Inventerat: 2026-12-08. 81 repositories, 196 granskade skills.
 - **openai/skills**: Referens för Codex-format (.system/.curated, agents/openai.yaml) i plattformsexport. define-goal och security-threat-model kan ge idéer. Få domänskills av relevans.
 - **pbakaus/impeccable**: Spritt designvokabulär för kodagenter (audit, critique, polish, distill, quieter, colorize, typeset, harden). Reference/audit.md och critique-rubric.md kan vara metodunderlag för visuell-granskning. Apache-2.0 tillåter bearbetning, men upplägget är produktdesign och inte offentlig information.
 - **presenton/presenton**: Öppen, självhostbar presentationsgenerator (alternativ till Gamma). Relevant endast som teknisk referens för HTML→PPTX-export och mallsystem, och som möjlig plattform för egen drift. Inte en skillkälla.
-- **promptfoo/promptfoo**: Kandidat för AI-verkstadens tests/ (plattformsövergripande regressionstest av skills) och metodreferens för ai-agentutvardering och red teaming.
+- **promptfoo/promptfoo**: Kandidat för Skillverkets tests/ (plattformsövergripande regressionstest av skills) och metodreferens för ai-agentutvardering och red teaming.
 - **py-why/EconML**: Heterogena effekter (CATE, double ML) – avancerad referens för effektutvardering.
 - **py-why/dowhy**: Metodreferens för kausal inferens (modellera-identifiera-skatta-refutera) i effektutvardering.
 - **robonuggets/excalidraw-skill**: Populär Excalidraw-skill med tio visuella tekniker, men utan licens. Använd github/awesome-copilot (MIT) eller diagram-design i stället.
 - **scdenney/open-science-skills**: Metodiskt högkvalitativt (publicerade samhällsvetenskapliga metodkällor: survey-data-audit, survey-design, literature-review, open-text-validation). NonCommercial-villkoret gör att innehållet inte kan ingå i en plattformsneutral marknadsplats som kan användas kommersiellt (konsulter, leverantörer). Endast idénivå/metodreferens; kontakta upphovspersonen för separat licens.
-- **sector-skills/nonprofit-skills**: Hög metodkvalitet och tydliga gränser mellan skills. Återanvänd outcomes-measurement (SMART/CREAM, output vs outcome, utvärderingsdesign), policy-analysis, change-management, needs-assessment, risk-management. Byt USA-specifika delar (Form 990, c3/c4). Supervision-metadata är förebild för AI-verkstadens granskningsnivåer.
+- **sector-skills/nonprofit-skills**: Hög metodkvalitet och tydliga gränser mellan skills. Återanvänd outcomes-measurement (SMART/CREAM, output vs outcome, utvärderingsdesign), policy-analysis, change-management, needs-assessment, risk-management. Byt USA-specifika delar (Form 990, c3/c4). Supervision-metadata är förebild för Skillverkets granskningsnivåer.
 - **seifreed/skill-veil**: Kandidat för statisk säkerhetsskanning av importerade skills i aiv-security-reviewer.
 - **sgarcese/Civic-Analytics-Agent-Workflow-Claude-Skill**: Arkitekturreferens för kommunanalys: fem faser FRAME (Bloomberg Center), ANALYZE (J-PAL), COMMUNICATE (GovLab/InnovateUS), BENCHMARK, PERFORM (PerformanceStat/CitiStat). Byt datakällor till Kolada/SCB och jämförelsekommuner (RKA:s liknande kommuner).
 - **statsmodels/statsmodels**: Standardreferens för regression, tidsserier och styrkeberäkning i statistisk-analys och effektutvardering.
 - **unionai-oss/pandera**: Schema-/statistisk datavalidering i Python; lämpligt exempel i datakvalitetsgranskning och databearbetning.
-- **vercel-labs/skills**: Teknisk referens för organisationsövergripande distribution: låsfil med computedHash och commit-SHA, install --frozen-lockfile, check och update. AI-verkstadens paketering kan exportera till samma format. Telemetrin måste stängas av i myndighetsmiljö.
+- **vercel-labs/skills**: Teknisk referens för organisationsövergripande distribution: låsfil med computedHash och commit-SHA, install --frozen-lockfile, check och update. Skillverkets paketering kan exportera till samma format. Telemetrin måste stängas av i myndighetsmiljö.
 - **wai-kwan/risk-discovery**: Idé för riskanalys/workshopdesign: tidsboxad riskupptäcktsintervju eller workshop. Läs och metodgranska innan användning.
 - **yoanbernabeu/slidev-skills**: Teknisk referens om html-presentation ska stödja Slidev (Markdown → presentation, export till PDF, PPTX och PNG). Slidev passar utvecklare. Den bärande delen för myndigheter är en fristående HTML-fil.
 - **zarazhangrui/frontend-slides**: Mycket populär (cirka 34 000 stjärnor) skill för HTML-presentationer i en enda fil. Värdefulla invarianter: fast scen 1920×1080 som skalas som helhet, synlighet via klasser i stället för display:none, prefers-reduced-motion, lägen för innehållstäthet (talarstyrd kontra läsning), stilförhandsvisning innan bygget. Bearbeta till html-presentation men stryk Vercel-steget och designmanifestet mot 'AI slop'.

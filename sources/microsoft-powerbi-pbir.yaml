@@ -1,0 +1,22 @@
+id: microsoft-powerbi-pbir
+title: Power BI Desktop projects (PBIP) och Power BI Desktop project report folder (PBIR)
+author_org: Microsoft
+url: https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-report
+type: officiell-vagledning
+normative_status: etablerad-praxis
+published: '2026-09-23'
+version: ms.date 2026-09-23 (projects-report, projects-overview, projects-external-editing), kontrollerade 2026-12-08
+license_or_reuse: Microsofts dokumentation – hänvisa, återge inte. JSON-scheman i github.com/microsoft/json-schemas.
+last_checked: '2026-12-08'
+next_check: '2027-03-08'
+supports_skills:
+- powerbi-rapportdesign
+supports_claims:
+- PBIP och PBIR är allmänt tillgängliga och PBIR är standardformatet för rapporter
+- PBIR är ett publikt dokumenterat format som stöder ändringar från andra program; varje fil har ett publikt JSON-schema
+- En PBIR-rapport består av definition.pbir (med datasetReference byPath eller byConnection), definition/version.json, definition/report.json, pages/pages.json, page.json per sida och visual.json per visuellt element
+- Anpassade teman kan läggas i StaticResources/RegisteredResources och ska ha en motsvarande post i report.json
+- Externa ändringar som bryter mot schemat ger blockerande fel när Power BI Desktop läser in rapporten
+- Att upptäcka och läsa in externa ändringar i en öppen Power BI Desktop-session är en förhandsversion (preview)
+limitations: Beskriver inte innehållet i enskilda visuella elements objects (t.ex. textrutors stycken); sådant måste provas i Power BI Desktop. Översiktssidan finns på https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-overview.
+verification_status: verified

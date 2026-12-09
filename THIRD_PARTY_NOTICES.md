@@ -2,7 +2,7 @@
 
 # Tredjepartsmaterial (Third-party notices)
 
-AI-verkstadens eget innehåll är självständigt utvecklat. Den här filen förtecknar externt material som har bearbetats och ingår i distribuerade paket, med licens och attribution. Varje paket innehåller dessutom en `LICENSE.txt` med motsvarande uppgifter.
+Skillverkets eget innehåll är självständigt utvecklat. Den här filen förtecknar externt material som har bearbetats och ingår i distribuerade paket, med licens och attribution. Varje paket innehåller dessutom en `LICENSE.txt` med motsvarande uppgifter.
 
 ## Bearbetat material som ingår i paket
 

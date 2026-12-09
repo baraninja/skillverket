@@ -2,7 +2,7 @@
 
 # Katalog
 
-95 skills i den stabila kanalen.
+103 skills i den stabila kanalen.
 
 ## Utredning och analys
 
@@ -28,6 +28,7 @@
 | Skill | Id | Version | Status | Nivå | Risk | Testfall |
 |---|---|---|---|---|---|---|
 | Datakvalitetsgranskning | `datakvalitetsgranskning` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 14 |
+| Demografisk analys | `demografisk-analys` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 15 |
 | Effektutvärdering | `effektutvardering` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 14 |
 | Nyckeltalsanalys och benchmarking | `nyckeltalsanalys` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 12 |
 | Prognosmetodik | `prognosmetodik` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 12 |
@@ -135,20 +136,27 @@
 
 | Skill | Id | Version | Status | Nivå | Risk | Testfall |
 |---|---|---|---|---|---|---|
+| Affisch- och trycksaksdesign | `affisch-och-trycksaksdesign` | 0.1.0 | Strukturellt verifierad | 2–3 | lag | 14 |
 | Avancerad datavisualisering | `avancerade-diagram` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 14 |
 | Avancerade Excel-rapporter och Excel-dashboards | `excel-rapport` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 13 |
 | Dashboards för verksamhetsuppföljning | `dashboarddesign` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 14 |
-| Dokumentdesign och rapportlayout i Word | `dokumentdesign` | 0.1.0 | Strukturellt verifierad | 2–3 | lag | 13 |
+| Dokumentdesign och rapportlayout i Word | `dokumentdesign` | 0.2.0 | Strukturellt verifierad | 2–3 | lag | 13 |
 | Förbättring av befintliga presentationer | `presentationsforbattring` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 13 |
 | Grafisk profil och designsystem | `grafisk-profil` | 0.1.0 | Strukturellt verifierad | 2–3 | lag | 13 |
 | Infografik, visuella sammanfattningar och illustration | `infografik` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 13 |
-| Kartvisualisering | `kartvisualisering` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 14 |
+| Interaktivt utbildningsmaterial | `interaktivt-utbildningsmaterial` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 14 |
+| Kartor på DeSO och RegSO | `deso-regso-kartor` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 14 |
+| Kartvisualisering | `kartvisualisering` | 0.1.1 | Strukturellt verifierad | 2–3 | medel | 14 |
 | Presentationsdesign och visuell berättelse | `presentationsdesign` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 14 |
+| Rapportdesign i Power BI | `powerbi-rapportdesign` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 13 |
+| Tillgänglighets- och restidskartor | `tillganglighetskartor` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 14 |
+| Visuell identitet i kommunikationsplanering | `visuell-kommunikationsstrategi` | 0.1.0 | Strukturellt verifierad | 1–2 | medel | 13 |
 | Visuell kvalitetsgranskning | `visuell-granskning` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 14 |
-| Visuella processkartor, organisationsscheman och systemdiagram | `visuella-diagram` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 14 |
-| Webbpresentationer och scrollytelling | `webbpresentation` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 13 |
+| Visuella processkartor, organisationsscheman och systemdiagram | `visuella-diagram` | 0.2.0 | Strukturellt verifierad | 2–3 | medel | 14 |
+| Visuellt workshop- och mötesmaterial | `visuellt-workshopmaterial` | 0.1.0 | Strukturellt verifierad | 2–3 | lag | 14 |
+| Webbpresentationer och scrollytelling | `webbpresentation` | 0.2.0 | Strukturellt verifierad | 2–3 | medel | 13 |
 
-## Förvaltning av AI-verkstaden (intern)
+## Förvaltning av Skillverket (intern)
 
 | Skill | Id | Version | Status | Nivå | Risk | Testfall |
 |---|---|---|---|---|---|---|

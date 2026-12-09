@@ -3,7 +3,7 @@ name: riskanalys
 description: Genomför och granskar riskanalyser i offentlig verksamhet – riskidentifiering, orsaker och konsekvenser (fluga/bow-tie), sannolikhet och konsekvens på definierade verbala skalor, riskvärdering, befintliga och nya kontroller, riskägare, åtgärder, kvarstående risk, scenarier, antaganden och uppföljning. Används vid intern styrning och kontroll (internkontrollplan, riskanalys enligt förordningen om intern styrning och kontroll eller kommunallagen), inför projekt, förändringar, upphandlingar och beslut, när någon behöver en risklista, riskmatris eller riskregister, eller vill granska en befintlig riskanalys. Undviker falsk numerisk precision, förklarar riskmatrisers svagheter och pekar vidare till risk- och sårbarhetsanalys, arbetsmiljö och informationssäkerhet där särskilda regler gäller.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.1
   language: sv
 ---
@@ -101,6 +101,6 @@ Ange alltid att:
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `references/begransningar.md` – vad AI-stödet inte kan göra i en riskanalys.
 - `references/kallor.md` – metodkällor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.
 - `templates/riskregister.md`, `templates/skalor.md`, `templates/bow-tie.md` – mallar.
 - `examples/exempel.md` – exempel: byte av verksamhetssystem i en kommuns hemtjänst.

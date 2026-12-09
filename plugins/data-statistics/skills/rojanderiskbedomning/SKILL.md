@@ -3,7 +3,7 @@ name: rojanderiskbedomning
 description: Stöd för röjandekontroll av statistik (statistical disclosure control) innan tabeller, diagram, kartor eller mikrodata lämnas ut eller publiceras – små celler och tröskelvärden, dominansregler, differensröjande och sekundär undertryckning, avrundning, sammanslagning, risker i fritext och små kommuner, mikrodata kontra tabeller. Används när någon frågar om en tabell kan publiceras, om små tal måste döljas, hur man maskerar eller sekretessmarkerar, om data är anonyma eller bara pseudonymiserade, eller behöver dokumentera en röjandekontroll. Ger metod och kontrollprotokoll med koppling till statistiksekretess i OSL och GDPR men gör ingen slutlig sekretess- eller dataskyddsbedömning.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -96,4 +96,4 @@ Gå igenom `references/kvalitetskriterier.md`. Ange alltid att (1) röjandekontr
 - `templates/kontrollprotokoll.md` – protokoll för dokumentation.
 - `examples/exempel.md` – exempel: ekonomiskt bistånd per stadsdel och åldersgrupp.
 - `references/kallor.md` – metodkällor.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.

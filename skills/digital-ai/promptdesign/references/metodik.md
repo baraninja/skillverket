@@ -9,7 +9,7 @@
 5. Uppgifter som passar och inte passar
 6. Enkel utvärdering av prompter
 
-Metoden sammanfattar etablerad praxis som beskrivs i flera leverantörers tekniska dokumentation (Anthropic, OpenAI, Google, Microsoft) och i AI-verkstadens egna rekommendationer. Leverantörsguiderna är tekniska referenser, inte normerande källor, och skiljer sig i detaljer mellan modeller. Teknikerna nedan är formulerade så att de fungerar i alla vanliga assistenter.
+Metoden sammanfattar etablerad praxis som beskrivs i flera leverantörers tekniska dokumentation (Anthropic, OpenAI, Google, Microsoft) och i Skillverkets egna rekommendationer. Leverantörsguiderna är tekniska referenser, inte normerande källor, och skiljer sig i detaljer mellan modeller. Teknikerna nedan är formulerade så att de fungerar i alla vanliga assistenter.
 
 ## 1. De sex delarna
 

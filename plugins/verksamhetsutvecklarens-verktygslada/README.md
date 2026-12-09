@@ -1,8 +1,8 @@
-# AI-verkstaden: Verksamhetsutvecklarens verktygslåda
+# Skillverket: Verksamhetsutvecklarens verktygslåda
 
 Processer, rotorsaker, workshops, intressenter, projekt och nyttorealisering.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -14,6 +14,7 @@ Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `sk
 - `nyttorealisering` – Stödjer nyttorealisering i offentlig verksamhet – identifierar nyttor och negativa effekter med nyttokedjor, tar fram nyttoprofiler med indikatorer, nollmätning…
 - `forandringsledning` – Planerar och stödjer förändringar i offentlig verksamhet – förändringsbehov, nulägesanalys, målbild, förändringsberedskap, intressenter, förankring och delaktig…
 - `motessammanfattning` – Gör mötesanteckningar, transkript och stödord till en mötessammanfattning med beslut, åtgärdspunkter (vem gör vad till när), öppna frågor och en beslutslogg som…
+- `visuellt-workshopmaterial` – Producerar visuellt material för workshoppar och möten i offentlig sektor – arbetsblad och canvas i A3 eller A4 (intressentkarta, påverkan–intresse, kundresa me…
 
 ## Installation
 
@@ -27,7 +28,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add verksamhetsutvecklarens-verktygslada@ai-verkstaden
+codex plugin add verksamhetsutvecklarens-verktygslada@skillverket
 ```
 
 Gemini CLI:

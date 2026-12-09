@@ -3,7 +3,7 @@ name: datakvalitetsgranskning
 description: Granskar kvaliteten i data och statistik innan de används i en analys – fullständighet, korrekthet, giltighet, aktualitet, konsistens, dubbletter, saknade värden, extremvärden, definitioner och metadata, jämförbarhet över tid och mellan kommuner, klassificeringsbyten, bortfall, täckning och röjanderisk i små tal. Används när någon undrar "kan vi lita på de här siffrorna", "är data tillräckligt bra", ska använda ett kalkylblad, en CSV-fil, Kolada- eller SCB-data i ett underlag, eller behöver en kvalitetslogg. Utgår från SCB:s kvalitetsbegrepp och ESS uppförandekod och avslutar alltid med en bedömning av om data duger för den aktuella analysfrågan.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -144,5 +144,5 @@ Ange alltid att: (1) dataägaren eller systemförvaltaren ska bekräfta definiti
 - `references/begransningar.md` – vad AI-stöd och skriptet kan och inte kan.
 - `templates/kvalitetslogg.md` – mall för kvalitetslogg och lämplighetsbedömning.
 - `references/kallor.md` – metodkällor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.
 - `examples/exempel.md` – exempel: hemtjänstdata inför en kostnadsjämförelse.

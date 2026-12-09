@@ -58,7 +58,7 @@ Tillsynsmyndigheten har en mall och vägledning. Kontrollera aktuell mall – de
 - **EN 301 549** är den harmoniserade standard som DOS-lagens krav och webbtillgänglighetsdirektivet hänvisar till. Kapitel 9 gäller webbinnehåll, kapitel 10 dokument som inte är webbsidor och kapitel 11 programvara.
 - **V3.2.1 (2021)** hänvisar till WCAG 2.1 nivå AA.
 - **V4.1.1** publicerades hösten 2026 och har WCAG 2.2 nivå AA som grund. När den hänvisas till i Europeiska unionens officiella tidning (och därmed ger presumtion om överensstämmelse) var inte bekräftat 2026-12-08.
-- **Praktisk rekommendation (AI-verkstadens):** granska mot WCAG 2.2 AA. Den täcker alla krav i WCAG 2.1 AA utom den borttagna 4.1.1 Parsning, och den är grunden i den nya versionen av standarden.
+- **Praktisk rekommendation (Skillverkets):** granska mot WCAG 2.2 AA. Den täcker alla krav i WCAG 2.1 AA utom den borttagna 4.1.1 Parsning, och den är grunden i den nya versionen av standarden.
 
 ## 5. Tillsyn och den nya Digitaliseringsmyndigheten
 

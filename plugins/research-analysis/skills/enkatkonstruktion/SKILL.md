@@ -3,7 +3,7 @@ name: enkatkonstruktion
 description: Konstruerar och granskar enkäter för offentlig sektor – syfte och analysplan först, population och urval, frågeformulering (undvik ledande och dubbla frågor), balanserade svarsskalor, frågeordning, pilottest och kognitiva intervjuer, tillgänglighet och lättläst, GDPR (information, rättslig grund, uppgiftsminimering, känsliga personuppgifter), bortfall samt val mellan webb, papper och blandade metoder. Används när någon ska "göra en enkät", "skriva enkätfrågor", "granska vårt frågeformulär", "brukarundersökning", "medborgarenkät", "medarbetarenkät", "invånarundersökning" eller undrar "är frågorna bra?", "vilken skala ska vi ha?" eller "hur får vi fler att svara?".
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -122,4 +122,4 @@ Se `references/kvalitetskriterier.md`. Minst: varje fråga är kopplad till anal
 - `references/kvalitetskriterier.md` – checklista för fråga för fråga och för hela enkäten.
 - `templates/analysplan-och-fragebatteri.md`, `templates/missiv.md` – mallar.
 - `examples/exempel.md` – exempel: invånarenkät om kollektivtrafik.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer.

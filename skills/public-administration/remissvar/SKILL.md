@@ -3,7 +3,7 @@ name: remissvar
 description: Hjälper till att skriva remissvar och remissyttranden på betänkanden (SOU, Ds), promemorior och andra förslag från Regeringskansliet, myndigheter, regioner eller kommuner. Läser remissunderlaget, föreslår disposition efter underlagets avsnitt, formulerar sammanfattning, ställningstaganden (tillstyrker, avstyrker, tillstyrker med invändningar, inga synpunkter) med motiveringar och konsekvenser för den egna organisationen, och planerar beredning, beslut i nämnd eller styrelse och svarstid. Används när någon säger "vi har fått en remiss", "skriv ett remissyttrande", "svara på remissen" eller "yttrande över betänkandet". Tar aldrig ställning åt organisationen – ståndpunkter som användaren inte har angett lämnas som markerade platshållare.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -114,4 +114,4 @@ Ange alltid att:
 - `templates/remissvar.md` – mall för remissvar med platshållare.
 - `examples/exempel.md` – exempel: kommun svarar på ett betänkande om ändrat ansvar för skolskjuts.
 - `references/kallor.md` – källor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.

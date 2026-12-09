@@ -1,8 +1,8 @@
-# AI-verkstaden: Juridik, informationshantering och regelefterlevnad
+# Skillverket: Juridik, informationshantering och regelefterlevnad
 
 Informationshantering, dataskydd, rättslig analys, intern kontroll, informationssäkerhet och regelefterlevnad.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -23,7 +23,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add governance-compliance@ai-verkstaden
+codex plugin add governance-compliance@skillverket
 ```
 
 Gemini CLI:

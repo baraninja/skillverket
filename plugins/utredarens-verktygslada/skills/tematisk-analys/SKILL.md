@@ -3,7 +3,7 @@ name: tematisk-analys
 description: Genomför tematisk analys av kvalitativt material – intervjuer, fokusgrupper, fritextsvar i enkäter, remissvar, synpunkter och dokument. Kodar induktivt eller deduktivt, bygger kodbok, utvecklar och granskar teman, lyfter avvikande fall och redovisar en spårbar kedja från data via koder och teman till slutsatser. Används när någon vill "analysera intervjuerna", "sammanställa fritextsvaren", "hitta teman", "koda materialet" eller "vad säger remissinstanserna". Skiljer reflexiv tematisk analys från kodboks- och reliabilitetsansatser, citerar bara ordagrant ur materialet med platsangivelse och anger antal i stället för vaga majoritetsord.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -125,5 +125,5 @@ Ange alltid att: (1) en ansvarig utredare ska läsa ett urval av originalmateria
 - `templates/kodbok.md` – mall för kodbok.
 - `templates/sparbarhetstabell.md` – mall för spårbarhet från data till slutsats.
 - `references/kallor.md` – metodkällor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.
 - `examples/exempel.md` – exempel: intervjuer med hemtjänstpersonal om ny planeringsmodell.

@@ -26,4 +26,4 @@
 - Rättsliga krav: offentlighetsprincipen (TF), upphovsrättslagen 1 kap. 9 § och 2 kap. 22 §.
 - Forskningsbaserad metodik: innehållsanalys (Hsieh & Shannon; Graneheim & Lundman), idé- och ideologianalys samt argumentationsanalys (Bergström & Boréus).
 - Etablerad praxis: källkritiska kriterier, jämförelsematris.
-- AI-verkstadens rekommendation: platsangivelse till varje belägg, "inte funnet" i stället för "saknas".
+- Skillverkets rekommendation: platsangivelse till varje belägg, "inte funnet" i stället för "saknas".

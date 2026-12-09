@@ -1,0 +1,21 @@
+id: microsoft-copilot-powerbi
+title: Copilot for Power BI overview
+author_org: Microsoft
+url: https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-introduction
+type: officiell-vagledning
+normative_status: etablerad-praxis
+published: '2026-08-24'
+version: ms.date 2026-08-24, kontrollerad 2026-12-08
+license_or_reuse: Microsofts dokumentation – hänvisa, återge inte.
+last_checked: '2026-12-08'
+next_check: '2027-03-08'
+supports_skills:
+- powerbi-rapportdesign
+supports_claims:
+- Copilot i Power BI kräver betald Fabric-kapacitet (F2 eller högre) eller Power BI Premium (P1 eller högre); Pro eller PPU räcker inte, och testkapacitet stöds inte
+- Administratörsinställningen för Copilot och Azure OpenAI måste vara på, och kapaciteten måste ligga i en region som stöds
+- Copilot-fönstret i rapporter är allmänt tillgängligt; den fristående Copilot-upplevelsen och Copilot i appar avvecklas
+- Rapportförfattare kan låta Copilot skapa och redigera rapportsidor, sammanfatta den semantiska modellen, skapa ett sammanfattande visuellt element, skriva DAX-frågor och föreslå måttbeskrivningar
+- Microsoft rekommenderar att den semantiska modellen förbereds för AI innan Copilot används
+limitations: Förmågorna ändras snabbt; kontrollera sidan före användning. Flerspråkigt stöd anges inte som officiellt för fristående Copilot.
+verification_status: verified

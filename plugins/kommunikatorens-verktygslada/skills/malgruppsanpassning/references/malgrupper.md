@@ -1,6 +1,6 @@
 # Profiler för vanliga målgrupper
 
-Profilerna är utgångspunkter, inte sanningar om grupper. Anpassa efter den konkreta situationen och testa gärna med målgruppen. Råden är AI-verkstadens rekommendationer om inte annat anges.
+Profilerna är utgångspunkter, inte sanningar om grupper. Anpassa efter den konkreta situationen och testa gärna med målgruppen. Råden är Skillverkets rekommendationer om inte annat anges.
 
 ## Innehåll
 

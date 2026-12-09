@@ -28,4 +28,4 @@ Indirekthet i GRADE fångar en del av detta, men redovisa överförbarhetsbedöm
 | Officiell rekommendation | SBU:s metodbok, Socialstyrelsens riktlinjearbete, What Works-centrens standarder |
 | Forskningsbaserad metodik | GRADE, GRADE-CERQual |
 | Etablerad praxis | OCEBM-nivåer, Maryland SMS |
-| AI-verkstadens rekommendation | Redovisa tillförlitlighet, effektstorlek och förslag separat |
+| Skillverkets rekommendation | Redovisa tillförlitlighet, effektstorlek och förslag separat |

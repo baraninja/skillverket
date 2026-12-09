@@ -15,7 +15,7 @@
   "security_notes": "Scripts, nätverk, externa tjänster, inbäddade instruktioner – med datum för stickprov.",
   "public_sector_relevance": "high | medium | low",
   "classification": "otillrackligt-verifierad",
-  "recommended_use": "Vad AI-verkstaden kan använda repot till, och vad som krävs först.",
+  "recommended_use": "Vad Skillverket kan använda repot till, och vad som krävs först.",
   "skills": [
     {"path": "skills/NAMN/SKILL.md", "name": "NAMN", "functionality": "", "method_basis": "", "license_spdx": "", "overlap": ["roadmap-id"], "classification": "otillrackligt-verifierad", "notes": "trädverifierad | läst"}
   ]

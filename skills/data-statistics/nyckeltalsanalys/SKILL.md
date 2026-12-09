@@ -3,7 +3,7 @@ name: nyckeltalsanalys
 description: Stöd för nyckeltalsanalys och benchmarking i kommuner, regioner och myndigheter – granskning av nyckeltalets definition (täljare, nämnare, period), val av jämförelsegrupp, normalisering (per invånare, åldersstandardisering, strukturjustering), samlad bild av kostnad, kvalitet och resultat, jämförelser för lärande snarare än rankning, användning av Kolada och RKA:s definitioner samt fallgropar som små tal, definitionsändringar och skillnader i organisation och regi. Används när någon ska jämföra sin kommun med andra, förklara varför ett nyckeltal avviker, välja nyckeltal till uppföljning, tolka en ranking eller Öppna jämförelser, eller presentera nyckeltal för en nämnd.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -95,4 +95,4 @@ Gå igenom `references/kvalitetskriterier.md`. Ange att (1) verksamhetsföreträ
 - `templates/nyckeltalsgranskning.md` – mall för granskning av ett nyckeltal.
 - `examples/exempel.md` – exempel: kostnad per brukare i hemtjänsten.
 - `references/kallor.md` – metodkällor.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.

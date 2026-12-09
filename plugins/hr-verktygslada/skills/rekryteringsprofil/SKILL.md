@@ -3,7 +3,7 @@ name: rekryteringsprofil
 description: Ger metodstöd för kompetensbaserad rekrytering i offentlig sektor – behovs- och kravanalys, kravprofil med skilda krav och meriter, annonsunderlag, strukturerade kompetensbaserade intervjufrågor, bedömningsmall och bedömningsskala, referenstagning och dokumentation – med hänsyn till diskrimineringslagen, aktiva åtgärder, sakliga grunder (förtjänst och skicklighet) och offentlighetsprincipen. Används när någon ska ta fram en kravprofil, skriva intervjuguide, bygga en bedömningsmatris, förbereda referenstagning eller granska en rekryteringsprocess för diskrimineringsrisker. Rangordnar, poängsätter eller bedömer aldrig verkliga sökande – det gör rekryteringsgruppen.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -99,4 +99,4 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: krav motiverade av uppgift
 - `templates/kravprofil.md` – mall för behovsanalys och kravprofil.
 - `templates/intervjuguide-bedomning.md` – mall för intervjuguide, skala och bedömningsmatris.
 - `examples/exempel.md` – exempel: socialsekreterare i en fiktiv kommun.
-- `references/kallor.md` och `references/ai-verkstaden-principer.md` – källförteckning och gemensamma principer.
+- `references/kallor.md` och `references/skillverket-principer.md` – källförteckning och gemensamma principer.

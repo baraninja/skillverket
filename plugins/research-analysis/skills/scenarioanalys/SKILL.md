@@ -3,7 +3,7 @@ name: scenarioanalys
 description: Leder scenario- och framtidsanalys för offentlig sektor – väljer mellan explorativa och normativa scenarier, identifierar drivkrafter och kritiska osäkerheter, bygger scenariokors (2x2), skriver scenarioberättelser, genomför backcasting från en önskad framtid och vindtunneltestar strategier och planer mot flera framtider, med horisontspaning som underlag. Används när någon vill "ta fram scenarier", "göra en framtidsanalys", "framtidsspaning", "scenarioworkshop", "hur kan kommunen se ut 2040?", "stresstesta strategin", "backcasting" eller "robusta beslut under osäkerhet". Presenterar aldrig scenarier som prognoser.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -104,4 +104,4 @@ Se `references/kvalitetskriterier.md`. Minst: scenarierna är rimliga, olika och
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `templates/scenariokors.md`, `templates/vindtunnel.md` – mallar.
 - `examples/exempel.md` – exempel: lokalförsörjning för skolan 2040.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer.

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "AI-verkstaden upstream register (registry/upstream.json)",
+  "title": "Skillverket upstream register (registry/upstream.json)",
   "type": "object",
   "required": ["generated", "repositories"],
   "properties": {

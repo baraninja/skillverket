@@ -1,6 +1,6 @@
 # Källor för Forskningsöversikt
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Officiella rekommendationer och vägledningar
@@ -48,4 +48,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Kvaliteten i systematiska översikter granskas med 16 punkter varav vissa är kritiska.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

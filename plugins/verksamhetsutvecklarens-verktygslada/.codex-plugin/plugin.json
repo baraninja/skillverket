@@ -3,14 +3,14 @@
   "version": "0.1.0",
   "description": "Processer, rotorsaker, workshops, intressenter, projekt och nyttorealisering.",
   "author": {
-    "name": "AI-verkstaden"
+    "name": "Skillverket"
   },
   "license": "CC-BY-4.0",
   "skills": "./skills/",
   "interface": {
-    "displayName": "AI-verkstaden: Verksamhetsutvecklarens verktygslåda",
+    "displayName": "Skillverket: Verksamhetsutvecklarens verktygslåda",
     "shortDescription": "Processer, rotorsaker, workshops, intressenter, projekt och nyttorealisering.",
-    "developerName": "AI-verkstaden",
+    "developerName": "Skillverket",
     "category": "Productivity"
   }
 }

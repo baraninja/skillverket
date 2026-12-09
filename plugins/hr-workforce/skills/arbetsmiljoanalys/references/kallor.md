@@ -1,6 +1,6 @@
 # Källor för Arbetsmiljöanalys och riskbedömning vid förändring
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Rättsliga krav
@@ -48,4 +48,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Prevent är partsgemensamt (Svenskt Näringsliv, LO, PTK) och tillhandahåller kostnadsfria verktyg för systematiskt arbetsmiljöarbete, riskbedömning och OSA
   - Begränsning: Riktar sig främst till privat sektor; verktygen är stöd, inte föreskrifter.
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

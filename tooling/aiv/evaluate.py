@@ -8,7 +8,7 @@ Villkor (jämförande tester, avsnitt 21 i projektuppdraget):
   baseline    modellen utan skill
   generic     modellen med en enkel generell instruktion
   upstream    modellen med en extern skill (sökväg anges med --upstream-file; endast om licensen tillåter)
-  skill       modellen med AI-verkstadens SKILL.md (+ gemensamma principer)
+  skill       modellen med Skillverkets SKILL.md (+ gemensamma principer)
   skill-refs  som skill, plus alla referensfiler inlästa i kontexten
   skill-m365, skill-refs-m365  som ovan men med M365-utgåvans text (plattformsspecifik implementation, ADR-0008)
   (skill med verktyg körs i plattformstester, se docs/testmetodik.md)
@@ -72,11 +72,11 @@ PRICE_TABLE = {"haiku": (1.0, 5.0), "sonnet": (3.0, 15.0), "opus": (5.0, 25.0), 
 def skill_context(skill: core.Skill, with_refs: bool, group: str = "cli") -> str:
     """Skillens text i plattformsgruppens utgåva (ADR-0008), med eller utan referensfiler."""
     from . import profiles
-    principles = (core.SHARED_DIR / "policies" / "ai-verkstaden-principer.md").read_text(encoding="utf-8")
+    principles = (core.SHARED_DIR / "policies" / "skillverket-principer.md").read_text(encoding="utf-8")
     parts = [
-        "Du har tillgång till följande skill från AI-verkstaden. Följ den när den är relevant för uppgiften.",
+        "Du har tillgång till följande skill från Skillverket. Följ den när den är relevant för uppgiften.",
         f"<skill name=\"{skill.id}\">\n{core.render_platform(skill.body, group).strip()}\n</skill>",
-        f"<fil sokvag=\"references/ai-verkstaden-principer.md\">\n{principles}\n</fil>",
+        f"<fil sokvag=\"references/skillverket-principer.md\">\n{principles}\n</fil>",
     ]
     if with_refs:
         files, _ = profiles.package_files(skill, group)

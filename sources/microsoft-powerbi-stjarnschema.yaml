@@ -1,0 +1,19 @@
+id: microsoft-powerbi-stjarnschema
+title: Understand star schema and the importance for Power BI
+author_org: Microsoft
+url: https://learn.microsoft.com/en-us/power-bi/guidance/star-schema
+type: officiell-vagledning
+normative_status: etablerad-praxis
+published: '2024-12-30'
+version: ms.date 2024-12-30, kontrollerad 2026-12-08
+license_or_reuse: Microsofts dokumentation – hänvisa, återge inte.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- powerbi-rapportdesign
+supports_claims:
+- Modelltabeller bör vara antingen dimensionstabeller (filtrering och gruppering) eller faktatabeller (summering) med konsekvent granularitet
+- Explicita mått i DAX ger kontroll över hur kolumner summeras
+- Rollspelande dimensioner (t.ex. flera datum) löses med inaktiva relationer och USERELATIONSHIP eller med en dimensionstabell per roll
+limitations: Inte en fullständig genomgång av dimensionsmodellering.
+verification_status: verified

@@ -9,7 +9,7 @@
 5. Portföljprioritering
 6. Pilotdesign
 
-Metoden är AI-verkstadens rekommendation. Den bygger på etablerad praxis för nyttoanalys (Diggs vägledning i nyttorealisering), alternativjämförelse med nollalternativ (som i HM Treasurys Green Book), principerna om att förstå problemet och AI:s begränsningar i UK AI Playbook och Digg/IMY:s riktlinjer för generativ AI. Den är inte en standard.
+Metoden är Skillverkets rekommendation. Den bygger på etablerad praxis för nyttoanalys (Diggs vägledning i nyttorealisering), alternativjämförelse med nollalternativ (som i HM Treasurys Green Book), principerna om att förstå problemet och AI:s begränsningar i UK AI Playbook och Digg/IMY:s riktlinjer för generativ AI. Den är inte en standard.
 
 ## 1. Från idé till problem
 

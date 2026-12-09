@@ -1,9 +1,9 @@
 ---
 name: aiv-platform-exporter
-description: Bygger och kontrollerar AI-verkstadens plattformspaket – python -m tooling.aiv build för plugins, marketplace-manifest för Claude Code och Codex, Gemini CLI-extensions och Microsoft 365 Copilot-zippar – validerar med claude plugin validate och M365-gränserna, kontrollerar att genererade filer är i synk med källan och att bygget är reproducerbart, och förbereder manuella plattformstester enligt docs/plattformstester. Används när förvaltare säger "bygg paketen", "exportera till plattformarna", "validera pluginen", "varför failar synk-kontrollen i CI", "funkar det i M365" eller "förbered plattformstest". Intern förvaltningsskill; publicerar inget.
+description: Bygger och kontrollerar Skillverkets plattformspaket – python -m tooling.aiv build för plugins, marketplace-manifest för Claude Code och Codex, Gemini CLI-extensions och Microsoft 365 Copilot-zippar – validerar med claude plugin validate och M365-gränserna, kontrollerar att genererade filer är i synk med källan och att bygget är reproducerbart, och förbereder manuella plattformstester enligt docs/plattformstester. Används när förvaltare säger "bygg paketen", "exportera till plattformarna", "validera pluginen", "varför failar synk-kontrollen i CI", "funkar det i M365" eller "förbered plattformstest". Intern förvaltningsskill; publicerar inget.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.2.0
   language: sv
 ---

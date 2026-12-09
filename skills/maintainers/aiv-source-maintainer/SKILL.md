@@ -1,9 +1,9 @@
 ---
 name: aiv-source-maintainer
-description: Förvaltar AI-verkstadens källregister i sources/ – kör bevakningen (python -m tooling.aiv.watch) för förfallna next_check, döda länkar och upstream-ändringar, kontrollerar lagändringar, upphävda författningar, myndighetsombildningar och nya versioner av vägledningar, föreslår uppdateringar av källfiler som granskningsbara ändringar och flaggar berörda skills med status behover-uppdateras. Används när förvaltare säger "kör källbevakningen", "vilka källor har förfallit", "har lagen ändrats", "myndigheten har bytt namn", "uppdatera källregistret" eller "vilka skills berörs av …". Intern förvaltningsskill; ändrar aldrig skillinnehåll automatiskt.
+description: Förvaltar Skillverkets källregister i sources/ – kör bevakningen (python -m tooling.aiv.watch) för förfallna next_check, döda länkar och upstream-ändringar, kontrollerar lagändringar, upphävda författningar, myndighetsombildningar och nya versioner av vägledningar, föreslår uppdateringar av källfiler som granskningsbara ändringar och flaggar berörda skills med status behover-uppdateras. Används när förvaltare säger "kör källbevakningen", "vilka källor har förfallit", "har lagen ändrats", "myndigheten har bytt namn", "uppdatera källregistret" eller "vilka skills berörs av …". Intern förvaltningsskill; ändrar aldrig skillinnehåll automatiskt.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---

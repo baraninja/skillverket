@@ -2,7 +2,7 @@
 
 Endast Pythons standardbibliotek plus aiv_design (delad designkärna). Samma scen ritas av
 SVG-, HTML- och matplotlib-baksidorna i dv_backends.py, så att alla format visar exakt samma diagram.
-Licens CC BY 4.0, AI-verkstaden.
+Licens CC BY 4.0, Skillverket.
 """
 from __future__ import annotations
 

@@ -2,8 +2,8 @@
 title: Kostnaden för hemtjänsten i sex kommuner
 subtitle: Kortrapport med nyckeltal ur Kolada 2019–2025
 document_type: Kortrapport
-organisation: AI-verkstaden (demonstration)
-author: AI-verkstaden
+organisation: Skillverket (demonstration)
+author: Skillverket
 date: 2026-12-08
 keywords: hemtjänst, Kolada, kortrapport
 expression: vetenskaplig
@@ -34,7 +34,7 @@ Tabell: Kostnad hemtjänst äldreomsorg, tusen kronor per hemtjänsttagare
 | Västerås | 250 | 334 | 34 |
 | Örebro | 364 | 336 | -8 |
 | Riket | 291 | 385 | 33 |
-Källa: Kolada (RKA), N21006. Egen bearbetning: avrundat till tusen kronor.
+Egen bearbetning av data från Kolada (RKA), nyckeltal N21006: avrundat till tusen kronor.
 
 ```diagram
 {"chart": "bar", "caption": "Kostnad per hemtjänsttagare 2025, tusen kronor",
@@ -49,7 +49,7 @@ Källa: Kolada (RKA), N21006. Egen bearbetning: avrundat till tusen kronor.
 
 Antalet beviljade timmar per hemtjänsttagare och månad varierar mer mellan kommunerna än över tid. Örebro låg på drygt 49 timmar både 2019 och 2025, medan Linköping minskade från 30 till 22 timmar. För Norrköping saknas värde för 2025.
 
-> Ett nyckeltal är en signal att ställa frågor om, inte ett svar i sig. -- Demonstrationstext, AI-verkstaden
+> Ett nyckeltal är en signal att ställa frågor om, inte ett svar i sig. -- Demonstrationstext, Skillverket
 
 # Tolkning och förbehåll
 

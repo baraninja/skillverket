@@ -5,7 +5,7 @@ Den här guiden kompletterar `docs/skillstandard.md` med en praktisk arbetsgång
 ## Läs först
 
 1. `docs/skillstandard.md` – kontraktet som valideringen kontrollerar.
-2. `shared/policies/ai-verkstaden-principer.md` – gemensamma principer som följer med varje skill. Upprepa dem inte i skillen.
+2. `shared/policies/skillverket-principer.md` – gemensamma principer som följer med varje skill. Upprepa dem inte i skillen.
 3. Referensexemplet `skills/research-analysis/forskningsoversikt/` – alla filer. Det visar ambitionsnivå, ton och struktur.
 4. `registry/taxonomy.yaml` – giltiga kategorier, målgrupper, riskklasser och statusar.
 5. `registry/roadmap.yaml` – id:n för befintliga och planerade skills (för `related` och hänvisningar).

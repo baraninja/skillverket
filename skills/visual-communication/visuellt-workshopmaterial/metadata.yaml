@@ -1,0 +1,93 @@
+id: visuellt-workshopmaterial
+version: 0.1.0
+name:
+  sv: Visuellt workshop- och mötesmaterial
+  en: Visual workshop and meeting materials
+summary:
+  sv: Arbetsblad och canvas i A3/A4 (intressentkarta, påverkan–intresse, kundresa, prioriteringsmatris, SWOT, retro, egna fyrfält), prickröstningstavlor och facilitatorsbilder som utskriftsfärdig PDF, SVG, redigerbar PowerPoint och draw.io för digitala whiteboards.
+  en: Worksheets and canvases in A3/A4 (stakeholder map, power–interest, customer journey, impact–effort matrix, SWOT, retrospective, custom 2 × 2), dot-voting boards and facilitator slides as print-ready PDF, SVG, editable PowerPoint and draw.io for digital whiteboards.
+category: visual-communication
+tags: [workshop, arbetsblad, canvas, intressentkarta, påverkan–intresse, kundresa, prioriteringsmatris, SWOT, retrospektiv, prickröstning, dot voting, facilitering, digital whiteboard, draw.io, PDF, PowerPoint]
+audiences: [verksamhetsutvecklare, projektledare, utredare, chefer, kommunikatorer, formgivare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör arbetsblad i A3 till vår workshop om den nya e-tjänsten – intressentkarta, kundresa och prickröstning.
+  - Vi ska ha en retrospektiv efter projektet. Gör ett blad vi kan skriva ut och sätta lappar på.
+  - Gör en prioriteringsmatris med nytta och insats som vi kan använda i Whiteboard.
+  - Här är tio förslag från medborgardialogen – gör en tavla för prickröstning där ordningen inte styr resultatet.
+  - Gör facilitatorsbilder med agenda och instruktioner för varje övning.
+inputs:
+  - Workshopplan eller övningar med syfte, ordning och tid
+  - Alternativ, faser eller sektorer som ska stå på bladen
+  - Format (A3/A4), antal grupper, fysiskt, digitalt eller hybrid, eventuell grafisk profil
+outputs:
+  - Utskriftsfärdig PDF med ett blad per sida och inbäddade typsnitt
+  - Redigerbar PowerPoint i pappersformat och facilitatorsbilder 16:9
+  - SVG och PNG per blad samt draw.io-fil för digital whiteboard
+  - JSON-specifikation och textversion när verktyg saknas
+output_formats: [pdf, pptx, svg, png, drawio, md, text]
+environments:
+  cli:
+    mode: full
+    produces: [pdf, pptx, svg, png, drawio]
+    requires: [Python 3.10+, matplotlib för PDF och PNG, python-pptx för PPTX]
+    fallback: SVG och draw.io med enbart standardbiblioteket om matplotlib och python-pptx saknas.
+  m365-chat:
+    mode: skript
+    produces: [pdf, pptx, png, drawio]
+    requires: [Kodtolken (Code Interpreter) med matplotlib och python-pptx]
+    fallback: Bladens innehåll som text och färdig JSON-specifikation (rad).
+    notes: SVG tillåts inte som paketfil men kan skrivas under sessionen; PDF och PPTX är huvudleveransen. Typsnitt ersätts med det sandlådan har.
+  m365-agent:
+    mode: skript
+    produces: [pdf, pptx, png, drawio]
+    requires: [Kodtolken aktiverad i agenten]
+    fallback: Bladens innehåll som text och färdig JSON-specifikation.
+  m365-cowork:
+    mode: skript
+    produces: [pdf, pptx, png, drawio]
+    requires: [Cowork med kodkörning]
+    fallback: Bladens innehåll som text och färdig JSON-specifikation.
+  m365-powerpoint:
+    mode: instruktion
+    produces: [pptx]
+    requires: [Copilot i PowerPoint med skills]
+    fallback: Bygg PPTX med skriptet i Copilot Chat eller Cowork och öppna den i PowerPoint.
+    notes: Facilitatorsbilder och enkla fyrfält kan byggas med appens egna funktioner; kundresa, intressentkarta och prickröstning kräver skriptvägen.
+  m365-word:
+    mode: instruktion
+    produces: [docx]
+    requires: [Copilot i Word]
+    fallback: Arbetsblad som tabell i A4 liggande.
+    notes: Skills i Word är inte dokumenterade (docs/research/office-copilot.md); nivån avser instruktioner som användaren ger Copilot.
+  begransad:
+    mode: rad
+    produces: [text, md]
+    fallback: Rubrik, instruktion, fält och tid per blad, facilitatorsbilder som text och färdig JSON-specifikation – inga filer skapas.
+shared_files:
+  - scripts/aiv_design.py
+  - scripts/aiv_ritning.py
+  - scripts/aiv_tryck.py
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: lag
+  notes: Producerar tomma arbetsblad och instruktioner. Riskerna är att formuleringar styr svaren, att matriser och prickröstning tolkas som beslut och att ifyllda blad eller digitala tavlor innehåller känsliga uppgifter som blir allmänna handlingar. Skriptet stoppar personnummer, skriver ut att matriser är stöd och gör inga nätverksanrop.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [kaner-facilitators-guide, mendelow-1981, wcag-2-2, okabe-ito-2008-cud, drawio-filformat, python-pptx, tf-1949-105]
+upstream: []
+related: [workshopdesign, intressentanalys, prioriteringsmatris, visuella-diagram, presentationsdesign, motessammanfattning, grafisk-profil, tillganglighetsgranskning]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med skript för åtta materialtyper och facilitatorsbilder, utskrifts-PDF via den nya delade modulen aiv_tryck, PPTX, SVG, PNG och draw.io samt två fiktiva demos.}

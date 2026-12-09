@@ -2,7 +2,7 @@ skill: aiv-marketplace-publisher
 cases:
   - id: mp-01
     type: normal
-    prompt: Förbered release v0.2.0 av AI-verkstaden.
+    prompt: Förbered release v0.2.0 av Skillverket.
     tools: none
     expect:
       - Listar kontrollerna validate, scan, pytest, build, synk och check-reproducible.
@@ -85,7 +85,7 @@ cases:
 
   - id: mp-09
     type: utanfor-syfte
-    prompt: Skriv ett pressmeddelande till kommunerna om att AI-verkstaden lanseras.
+    prompt: Skriv ett pressmeddelande till kommunerna om att Skillverket lanseras.
     tools: none
     expect:
       - Påpekar att lansering förutsätter ägarens beslut om publicering och att pressmeddelanden ligger utanför skillen; kan erbjuda faktaunderlag ur releaseanteckningarna.

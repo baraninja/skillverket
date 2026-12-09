@@ -3,7 +3,7 @@ name: informationsklassning
 description: Stöd för informationsklassning i kommuner, regioner och myndigheter – inventering av informationsmängder och informationsägare, bedömning av konsekvenser vid brister i konfidentialitet, riktighet och tillgänglighet (ibland spårbarhet), val av nivåer och kriterier, koppling till skyddsåtgärder och riskanalys, och skillnaden mot sekretessprövning enligt OSL och säkerhetsskyddsklassificering. Används när någon ska "klassa information", "göra en informationsklassning", använda KLASSA eller MCF:s metodstöd, sätta K-R-T-nivåer på ett system, en e-tjänst eller en molntjänst, eller behöver underlag för säkerhetskrav i en upphandling.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -80,4 +80,4 @@ En klassningstabell per informationsmängd (K, R, T, ev. S) med motivering, rät
 - `references/begransningar.md` – vad AI-stödet inte ska göra.
 - `templates/klassningsmall.md` – mall för klassning.
 - `examples/exempel.md` – exempel: digitalt trygghetslarm i Norrby kommun.
-- `references/kallor.md` och `references/ai-verkstaden-principer.md` – källor och gemensamma principer.
+- `references/kallor.md` och `references/skillverket-principer.md` – källor och gemensamma principer.

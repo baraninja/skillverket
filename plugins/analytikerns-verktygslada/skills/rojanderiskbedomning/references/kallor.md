@@ -1,6 +1,6 @@
 # Källor för Röjandekontroll av statistik
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Rättsliga krav
@@ -53,4 +53,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Skyddsmetoder för tabeller omfattar bland annat primär och sekundär cellundertryckning samt Cell Key Method och riktad record swapping
   - Begränsning: Metodhandbok, inte rättsligt bindande i Sverige. Exakta tröskelvärden för känslighetsregler är parametrar som varje statistikproducent själv fastställer.
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

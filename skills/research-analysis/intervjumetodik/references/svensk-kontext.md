@@ -31,6 +31,6 @@
 | Officiell rekommendation | Etikprövningsmyndighetens vägledning, IMY:s vägledningar |
 | Forskningsbaserad metodik | Kvale & Brinkmann, Krueger & Casey, COREQ (rapportering) |
 | Etablerad praxis | 8–15 intervjuer per målgrupp, fokusgrupper med 4–8 deltagare, informera vårdnadshavare utanför forskning |
-| AI-verkstadens rekommendation | Neutral intervjuare vid beroendeförhållanden; utlova inte anonymitet |
+| Skillverkets rekommendation | Neutral intervjuare vid beroendeförhållanden; utlova inte anonymitet |
 
 *Den nya socialtjänstlagen (2025:400) ersatte den tidigare lagen (2001:453). Äldre texter hänvisar till 14 kap. 1 § i den upphävda lagen.*

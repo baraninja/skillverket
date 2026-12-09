@@ -20,7 +20,7 @@ SCHEMAS_DIR = ROOT / "schemas"
 # Filer som byggsteget lägger in i varje exporterad skill. De får refereras från
 # SKILL.md utan att finnas i källträdet.
 INJECTED_FILES = {
-    "references/ai-verkstaden-principer.md": SHARED_DIR / "policies" / "ai-verkstaden-principer.md",
+    "references/skillverket-principer.md": SHARED_DIR / "policies" / "skillverket-principer.md",
     "references/kallor.md": None,  # genereras från metadata.sources + sources/
     "LICENSE.txt": None,  # genereras från licensfilen
 }

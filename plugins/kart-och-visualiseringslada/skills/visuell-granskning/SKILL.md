@@ -3,7 +3,7 @@ name: visuell-granskning
 description: Visuell kvalitetsgranskning av presentationer, diagram, kartor, dokument, dashboards och infografik innan de lämnas ut. Kontrollerar layout och grid, typografi, textmängd, kontrast och färgblindhet, alt-text och läsordning, konsekvens och grafisk profil, statistisk korrekthet i diagram (trunkerade axlar, cirkeldiagram som inte summerar, saknad källa) och stämmer av siffror mot källunderlaget. Kör skript på pptx- och SVG-filer, renderar förhandsvisningar och tittar på dem, och levererar prioriterade fynd (kritiskt, viktigt, förbättring) med bild- och elementhänvisning, konkret åtgärd och en JSON-rapport. Används när någon säger "granska presentationen", "kolla diagrammen innan nämnden", "är bilderna tillgängliga", "stämmer siffrorna i bildspelet", "följer det vår grafiska profil" eller "gör en sista kontroll innan publicering".
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -32,7 +32,7 @@ Hittar det som gör visuellt material svårt att läsa, otillgängligt eller vil
 2. **Förhandsvisningen är approximativ.** `pptx_forhandsvisning.py` ritar om bilderna med webbläsarens typsnitt – radbrytning och exakt placering kan skilja sig från PowerPoint. Bekräfta fynd som bara syns i förhandsvisningen med skriptens mätvärden eller be användaren kontrollera i PowerPoint.
 3. **Hitta aldrig på siffror eller rätta värden.** Säg att en siffra avviker från underlaget och vad underlaget säger. Utan underlag: lista siffrorna som okontrollerade, gissa inte.
 4. **Varje fynd har plats och åtgärd.** Bild/sida, element och en konkret åtgärd ("mörka texten till #595959", inte "förbättra kontrasten").
-5. **Krav och rekommendationer hålls isär.** WCAG 2.2 AA är krav för offentlig sektor vid digital publicering (DOS-lagen). Gränser som "högst 6 punkter per bild" är AI-verkstadens rekommendationer – skriv det.
+5. **Krav och rekommendationer hålls isär.** WCAG 2.2 AA är krav för offentlig sektor vid digital publicering (DOS-lagen). Gränser som "högst 6 punkter per bild" är Skillverkets rekommendationer – skriv det.
 6. **Ändra inte materialet i tysthet.** Föreslå ändringar. Gör ändringar bara på begäran och granska igen efteråt.
 
 ## Prioritering

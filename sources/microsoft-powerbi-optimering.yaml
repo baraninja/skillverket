@@ -1,0 +1,19 @@
+id: microsoft-powerbi-optimering
+title: Optimization guide for Power BI
+author_org: Microsoft
+url: https://learn.microsoft.com/en-us/power-bi/guidance/power-bi-optimization
+type: officiell-vagledning
+normative_status: etablerad-praxis
+published: '2024-12-30'
+version: ms.date 2024-12-30, kontrollerad 2026-12-08
+license_or_reuse: Microsofts dokumentation – hänvisa, återge inte.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- powerbi-rapportdesign
+supports_claims:
+- Begränsa antalet visuella element per rapportsida och använd detaljgenomgång eller knappbeskrivningssidor för detaljer
+- Använd så snäva filter som möjligt, till exempel Top N i stora tabeller
+- Beskrivande namn, beskrivningar, dolda kolumner och explicita mått gör modellen lättare att använda
+limitations: Anger ingen siffra för högsta antal visuella element.
+verification_status: verified

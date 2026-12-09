@@ -3,7 +3,7 @@ name: internationell-jamforelse
 description: Planerar och genomför internationella jämförelser för offentlig sektor – val av jämförelseländer (mest lika eller mest olika fall), jämförbar statistik från OECD, Eurostat och nordisk statistik (Nordic Statistics, NOSOSCO/NOMESCO), begreppslig likvärdighet, institutionell kontext, risker vid policyöverföring och språkbarriärer, samt redovisning med tydliga reservationer. Används när någon frågar "hur gör man i Danmark och Norge?", "vad kan vi lära av Finland?", "hur ligger Sverige till internationellt?", ska "göra en internationell utblick", "jämföra med andra länder" eller "hitta goda exempel från utlandet". Varnar för att jämföra siffror med olika definitioner och för att föra över lösningar utan att pröva förutsättningarna.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -99,5 +99,5 @@ Ange alltid att: (1) uppgifter om andra länders lagstiftning och organisation s
 - `references/datakallor.md` – OECD, Eurostat, nordisk statistik och andra källor, med fallgropar. Läs vid steg 3.
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `templates/jamforelsematris.md` – mall för land × aspekt med kontext och reservationer.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer.
 - `examples/exempel.md` – exempel: hemtjänst i Sverige, Danmark och Norge.

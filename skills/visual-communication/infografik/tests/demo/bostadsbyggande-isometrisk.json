@@ -5,8 +5,8 @@
   "format": "a4-liggande",
   "rubrikstil": "band",
   "kalla": "SCB, Bostadsbyggande: tabell TAB2538 (färdigställda lägenheter i nybyggda hus efter region och hustyp, år 1938–2025, uppdaterad 2026-05-11). Hämtat via SCB:s PxWebApi 2026-12-08.",
-  "fotnot": "Summor och förändring är beräknade av AI-verkstaden från SCB:s tal (se 'berakningar' i specifikationen).",
-  "avsandare": "AI-verkstaden – demo",
+  "fotnot": "Summor och förändring är beräknade av Skillverket från SCB:s tal (se 'berakningar' i specifikationen).",
+  "avsandare": "Skillverket – demo",
   "hamtat": "2026-12-08",
   "data_url": [
     "https://statistikdatabasen.scb.se/api/v2/tables/TAB2538/data?lang=sv"

@@ -1,9 +1,9 @@
 ---
 name: aiv-skill-evaluator
-description: Utvärderar skills i AI-verkstaden funktionellt och jämförande – designar och förbättrar testfall i tests/cases.yaml, kör alltid en torrkörning för budget först, dokumenterar budget och får godkännande före kostsamma körningar, kör python -m tooling.aiv eval under villkor som baseline, generic, upstream, skill och skill-refs med blindad AI-bedömare, analyserar resultaten med osäkerhet och skriver rapport i docs/testresultat. Används när förvaltare säger "testa skillen", "kör evals", "jämför med och utan skill", "är skillen bättre än baslinjen", "skriv fler testfall" eller "inför funktionellt-testad". Intern förvaltningsskill.
+description: Utvärderar skills i Skillverket funktionellt och jämförande – designar och förbättrar testfall i tests/cases.yaml, kör alltid en torrkörning för budget först, dokumenterar budget och får godkännande före kostsamma körningar, kör python -m tooling.aiv eval under villkor som baseline, generic, upstream, skill och skill-refs med blindad AI-bedömare, analyserar resultaten med osäkerhet och skriver rapport i docs/testresultat. Används när förvaltare säger "testa skillen", "kör evals", "jämför med och utan skill", "är skillen bättre än baslinjen", "skriv fler testfall" eller "inför funktionellt-testad". Intern förvaltningsskill.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.2.0
   language: sv
 ---

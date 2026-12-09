@@ -1,6 +1,6 @@
 # Källor för Verksamhetsplanering
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Rättsliga krav
@@ -59,4 +59,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: SKR har stödmaterial för att identifiera risker för välfärdsbrottslighet inom ramen för intern kontroll
   - Begränsning: SKR är en intresse- och arbetsgivarorganisation, inte en myndighet. Uppgiften om kontrollplan som praxis kommer från SKR:s skrift Intern kontroll – för tillit, trygghet och utveckling (2024).
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

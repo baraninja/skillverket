@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="sv"><head><meta charset="utf-8"><title>Hemtjänstuppföljning – måttbibliotek (Exempelkommun)</title>
+<style>
+body{margin:0;background:#F4F6F7;color:#1B242C;font-family:'Segoe UI',system-ui,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:32px 36px 60px}
+h1{font-family:Georgia,serif;font-size:30px;margin:0 0 6px} .lead{color:#55626B;margin:0 0 6px;max-width:80ch}
+.fict{display:inline-block;background:#FFF4D6;border-left:4px solid #E3A72F;padding:6px 10px;font-size:13px}
+h2{font-family:Georgia,serif;font-size:20px;margin:30px 0 10px;border-bottom:2px solid #1D4E5F;padding-bottom:4px}
+.grid{display:block} article{background:#fff;border:1px solid #DCE2E5;padding:14px 18px;margin:0 0 12px;break-inside:avoid}
+article header{display:flex;justify-content:space-between;gap:12px;align-items:baseline} h3{margin:0;font-size:16px}
+article header span{font-size:12px;color:#55626B;white-space:nowrap} article p{margin:6px 0;font-size:14px}
+.src{color:#9C3D1E;font-size:13px}
+pre{background:#F7F8F9;border-left:3px solid #1D4E5F;padding:10px 12px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:12.5px;line-height:1.45;margin:8px 0 0}
+code{font-family:Consolas,'SF Mono',Menlo,monospace} .k{color:#1D4E5F;font-weight:700} .s{color:#9C3D1E}
+.warn{background:#fff;border:1px solid #DCE2E5;padding:12px 18px;font-size:14px}
+@media (min-width:1100px){.cols{columns:2;column-gap:18px}}
+</style></head><body><main>
+<h1>Hemtjänstuppföljning – måttbibliotek (Exempelkommun)</h1><p class="lead">Mått för månadsuppföljning av hemtjänst: volymer, andel utförd tid, kontinuitet, förändring mot föregående år, rullande 12 månader, jämförelse med riket och status mot mål. Modellen är ett stjärnschema med faktatabellerna Hemtjänst, Kontinuitet och Brukarundersökning och dimensionerna Datum, Enhet, Område och Mål.</p><p class="fict">Fiktivt exempel – namn, mål och toleranser är påhittade för demonstration.</p>
+<p class="lead">19 mått i tabellen <code>Mått</code>. Klistra in .dax-filen i DAX-frågevyn i Power BI Desktop och välj <em>Update model with changes</em>.</p>
+<div class="cols"><h2>Volym</h2><article><header><h3>Beviljad tid (h)</h3><span>summa · format #,0 · Ingen riktning</span></header><p>Summa beviljade timmar hemtjänst i vald period.</p><pre><code>Beviljad tid (h) = <span class="k">SUM</span> ( &#x27;Hemtjänst&#x27;[Beviljade timmar] )</code></pre></article><article><header><h3>Utförd tid (h)</h3><span>summa · format #,0 · Ingen riktning</span></header><p>Summa utförda timmar hemtjänst i vald period.</p><pre><code>Utförd tid (h) = <span class="k">SUM</span> ( &#x27;Hemtjänst&#x27;[Utförda timmar] )</code></pre></article><article><header><h3>Antal brukare</h3><span>antal_unika · format #,0 · Ingen riktning</span></header><p>Antal unika brukare med utförd tid. Brukarnyckeln är pseudonymiserad i källsystemet.</p><pre><code>Antal brukare = <span class="k">DISTINCTCOUNT</span> ( &#x27;Hemtjänst&#x27;[Brukarnyckel] )</code></pre></article><h2>Andelar</h2><article><header><h3>Andel utförd tid</h3><span>andel · format 0.0 % · Högt är bra</span></header><p>Utförda timmar i förhållande till beviljade timmar (kvot av summor).</p><pre><code>Andel utförd tid = <span class="k">DIVIDE</span> ( [Utförd tid (h)], [Beviljad tid (h)] )</code></pre></article><h2>Kontinuitet</h2><article><header><h3>Personalkontinuitet</h3><span>medel · format 0.0 · Lågt är bra</span></header><p>Genomsnittligt antal personal som en brukare möter under 14 dagar.</p><pre><code>Personalkontinuitet = <span class="k">AVERAGE</span> ( &#x27;Kontinuitet&#x27;[Antal personal 14 dagar] )</code></pre></article><h2>Förändring</h2><article><header><h3>Utförd tid (h), föregående år</h3><span>foregaende_ar · format #,0 · Ingen riktning</span></header><p>Samma period föregående år</p><pre><code>Utförd tid (h), föregående år = <span class="k">CALCULATE</span> ( [Utförd tid (h)], <span class="k">SAMEPERIODLASTYEAR</span> ( &#x27;Datum&#x27;[Datum] ) )</code></pre></article><article><header><h3>Utförd tid, förändring mot fg år (%)</h3><span>forandring_procent · format +0.0 %;-0.0 %;0.0 % · Ingen riktning</span></header><p>Relativ förändring av utförda timmar mot samma period föregående år. Tom om något av åren saknar värde.</p><pre><code>Utförd tid, förändring mot fg år (%) =
+        <span class="k">VAR</span> Nu = [Utförd tid (h)]
+        <span class="k">VAR</span> Fore = <span class="k">CALCULATE</span> ( [Utförd tid (h)], <span class="k">SAMEPERIODLASTYEAR</span> ( &#x27;Datum&#x27;[Datum] ) )
+        <span class="k">RETURN</span>
+            <span class="k">IF</span> ( <span class="k">NOT</span> <span class="k">ISBLANK</span> ( Nu ) &amp;&amp; <span class="k">NOT</span> <span class="k">ISBLANK</span> ( Fore ), <span class="k">DIVIDE</span> ( Nu - Fore, Fore ) )</code></pre></article><article><header><h3>Andel utförd tid, förändring (procentenheter)</h3><span>forandring · format +0.0;-0.0;0.0 · Ingen riktning</span></header><p>Skillnad i andel utförd tid mot samma period föregående år, i procentenheter (multiplicerad med 100).</p><pre><code>Andel utförd tid, förändring (procentenheter) =
+        <span class="k">VAR</span> Nu = [Andel utförd tid]
+        <span class="k">VAR</span> Fore = <span class="k">CALCULATE</span> ( [Andel utförd tid], <span class="k">SAMEPERIODLASTYEAR</span> ( &#x27;Datum&#x27;[Datum] ) )
+        <span class="k">RETURN</span>
+            <span class="k">IF</span> ( <span class="k">NOT</span> <span class="k">ISBLANK</span> ( Nu ) &amp;&amp; <span class="k">NOT</span> <span class="k">ISBLANK</span> ( Fore ), ( Nu - Fore ) * 100 )</code></pre></article><h2>Rullande och ackumulerat</h2><article><header><h3>Utförd tid (h), rullande 12 mån</h3><span>rullande_12 · format #,0 · Ingen riktning</span></header><p>Utförda timmar de senaste 12 månaderna till och med periodens sista datum.</p><pre><code>Utförd tid (h), rullande 12 mån =
+        <span class="k">CALCULATE</span> (
+            [Utförd tid (h)],
+            <span class="k">DATESINPERIOD</span> ( &#x27;Datum&#x27;[Datum], <span class="k">MAX</span> ( &#x27;Datum&#x27;[Datum] ), -12, <span class="k">MONTH</span> )
+        )</code></pre></article><article><header><h3>Andel utförd tid, rullande 12 mån</h3><span>rullande_12_kvot · format 0.0 % · Högt är bra</span></header><p>Andel utförd tid beräknad på summor för de senaste 12 månaderna – jämnar ut säsongsvariation.</p><pre><code>Andel utförd tid, rullande 12 mån =
+        <span class="k">VAR</span> Period = <span class="k">DATESINPERIOD</span> ( &#x27;Datum&#x27;[Datum], <span class="k">MAX</span> ( &#x27;Datum&#x27;[Datum] ), -12, <span class="k">MONTH</span> )
+        <span class="k">RETURN</span>
+            <span class="k">DIVIDE</span> (
+                <span class="k">CALCULATE</span> ( [Utförd tid (h)], Period ),
+                <span class="k">CALCULATE</span> ( [Beviljad tid (h)], Period )
+            )</code></pre></article><article><header><h3>Utförd tid (h), hittills i år</h3><span>ackumulerat_ar · format #,0 · Ingen riktning</span></header><p>Ackumulerat hittills i år</p><pre><code>Utförd tid (h), hittills i år = <span class="k">CALCULATE</span> ( [Utförd tid (h)], <span class="k">DATESYTD</span> ( &#x27;Datum&#x27;[Datum] ) )</code></pre></article><h2>Jämförelse med riket</h2><article><header><h3>Nöjdhet</h3><span>medel · format 0 % · Högt är bra</span></header><p>Andel brukare som är nöjda med hemtjänsten i stort, ur den nationella brukarundersökningen (ett värde per område och år).</p><pre><code>Nöjdhet = <span class="k">AVERAGE</span> ( &#x27;Brukarundersökning&#x27;[Andel nöjda] )</code></pre></article><article><header><h3>Nöjdhet, riket</h3><span>jamforelse · format 0 % · Ingen riktning</span></header><p>Nöjdhet för riket oavsett vilket område som är valt i rapporten.</p><pre><code>Nöjdhet, riket =
+        <span class="k">CALCULATE</span> (
+            [Nöjdhet],
+            <span class="k">REMOVEFILTERS</span> ( &#x27;Område&#x27; ),
+            &#x27;Område&#x27;[Områdeskod] = <span class="s">&quot;0000&quot;</span>
+        )</code></pre></article><article><header><h3>Nöjdhet, skillnad mot riket</h3><span>skillnad · format +0;-0;0 · Högt är bra</span></header><p>Skillnad i procentenheter mellan valt område och riket (multiplicerad med 100).</p><pre><code>Nöjdhet, skillnad mot riket =
+        <span class="k">VAR</span> A = [Nöjdhet]
+        <span class="k">VAR</span> B = [Nöjdhet, riket]
+        <span class="k">RETURN</span>
+            <span class="k">IF</span> ( <span class="k">NOT</span> <span class="k">ISBLANK</span> ( A ) &amp;&amp; <span class="k">NOT</span> <span class="k">ISBLANK</span> ( B ), ( A - B ) * 100 )</code></pre></article><h2>Mål och status</h2><article><header><h3>Mål andel utförd tid</h3><span>mal · format 0 % · Ingen riktning</span></header><p>Målvärde</p><p class="src">Källa: Nämndens verksamhetsplan (fiktiv) – målvärdet läses från tabellen Mål.</p><pre><code>Mål andel utförd tid = <span class="k">MAX</span> ( &#x27;Mål&#x27;[Målvärde andel utförd tid] )</code></pre></article><article><header><h3>Andel utförd tid, avvikelse mot mål (procentenheter)</h3><span>skillnad · format +0.0;-0.0;0.0 · Ingen riktning</span></header><p>Avvikelse från målet i procentenheter (multiplicerad med 100).</p><pre><code>Andel utförd tid, avvikelse mot mål (procentenheter) =
+        <span class="k">VAR</span> A = [Andel utförd tid]
+        <span class="k">VAR</span> B = [Mål andel utförd tid]
+        <span class="k">RETURN</span>
+            <span class="k">IF</span> ( <span class="k">NOT</span> <span class="k">ISBLANK</span> ( A ) &amp;&amp; <span class="k">NOT</span> <span class="k">ISBLANK</span> ( B ), ( A - B ) * 100 )</code></pre></article><article><header><h3>Status andel utförd tid</h3><span>status · Högt är bra</span></header><p>Returnerar temafärgens namn good, neutral eller bad för villkorsstyrd formatering (Fältvärde). Tom när värde eller mål saknas.</p><p class="src">Källa: Fiktiv tolerans på 2 procentenheter för exemplet – ska beslutas av verksamheten.</p><pre><code>Status andel utförd tid =
+        <span class="k">VAR</span> Varde = [Andel utförd tid]
+        <span class="k">VAR</span> Mal = [Mål andel utförd tid]
+        <span class="k">RETURN</span>
+            <span class="k">SWITCH</span> (
+                <span class="k">TRUE</span> (),
+                <span class="k">ISBLANK</span> ( Varde ) || <span class="k">ISBLANK</span> ( Mal ), <span class="k">BLANK</span> (),
+                Varde &gt;= Mal, <span class="s">&quot;good&quot;</span>,
+                <span class="k">ABS</span> ( Varde - Mal ) &lt;= 0.02, <span class="s">&quot;neutral&quot;</span>,
+                <span class="s">&quot;bad&quot;</span>
+            )</code></pre></article><article><header><h3>Statustext andel utförd tid</h3><span>statustext · Ingen riktning</span></header><p>Status som symbol och ord, så att status inte bara visas med färg.</p><pre><code>Statustext andel utförd tid =
+        <span class="k">SWITCH</span> (
+            [Status andel utförd tid],
+            <span class="s">&quot;good&quot;</span>, <span class="s">&quot;▲ Bättre än målet&quot;</span>,
+            <span class="s">&quot;neutral&quot;</span>, <span class="s">&quot;● Nära målet&quot;</span>,
+            <span class="s">&quot;bad&quot;</span>, <span class="s">&quot;▼ Sämre än målet&quot;</span>,
+            <span class="s">&quot;Uppgift saknas&quot;</span>
+        )</code></pre></article><h2>Tillgänglighet</h2><article><header><h3>Alt-text andel utförd tid</h3><span>alttext · Ingen riktning</span></header><p>Dynamisk alt-text för nyckeltalskortet (villkorsstyrd alt-text). Högst 250 tecken.</p><pre><code>Alt-text andel utförd tid =
+        <span class="s">&quot;Andel utförd tid är &quot;</span>
+            &amp; <span class="k">IF</span> ( <span class="k">ISBLANK</span> ( [Andel utförd tid] ), <span class="s">&quot;uppgift saknas&quot;</span>, <span class="k">FORMAT</span> ( [Andel utförd tid], <span class="s">&quot;0.0 %&quot;</span>, <span class="s">&quot;sv-SE&quot;</span> ) )
+            &amp; <span class="s">&quot; mot målet &quot;</span>
+            &amp; <span class="k">IF</span> ( <span class="k">ISBLANK</span> ( [Mål andel utförd tid] ), <span class="s">&quot;uppgift saknas&quot;</span>, <span class="k">FORMAT</span> ( [Mål andel utförd tid], <span class="s">&quot;0 %&quot;</span>, <span class="s">&quot;sv-SE&quot;</span> ) )
+            &amp; <span class="s">&quot;. Rullande tolv månader: &quot;</span>
+            &amp; <span class="k">IF</span> ( <span class="k">ISBLANK</span> ( [Andel utförd tid, rullande 12 mån] ), <span class="s">&quot;uppgift saknas&quot;</span>, <span class="k">FORMAT</span> ( [Andel utförd tid, rullande 12 mån], <span class="s">&quot;0.0 %&quot;</span>, <span class="s">&quot;sv-SE&quot;</span> ) )
+            &amp; <span class="s">&quot;.&quot;</span></code></pre></article></div>
+<h2>Att kontrollera</h2><div class="warn"><ul>
+<li>Tabell- och kolumnnamn mot modellen; datumtabellen markerad som datumtabell.</li>
+<li>Mål och toleranser beslutade, med källa. Saknade värden blir tomma, inte noll.</li>
+<li>Små tal skyddas enligt organisationens regler för röjandekontroll.</li></ul></div>
+</main></body></html>

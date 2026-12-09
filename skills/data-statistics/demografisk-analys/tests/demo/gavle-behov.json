@@ -1,0 +1,99 @@
+{
+ "titel": "Gävle 2025–2040: färre barn i förskola och skola – betydligt fler över 80 med omsorgsbehov",
+ "underrubrik": "Gävle kommun. Beräknat behov = folkbokförda i målgruppen × täckningsgrad 2025, egen framskrivning.",
+ "omrade": "Gävle",
+ "designuttryck": "institutionell",
+ "kalla": "Källa: SCB (befolkning). Täckningsgrader: egen bearbetning av data från Kolada (N11801, N21704, N23801; 2015 och 2025). Hämtat 2026-12-08.",
+ "fotnot": "Grundskola: alla folkbokförda 6–15 år (skolplikt) oavsett huvudman och skolkommun; platser i kommunens skolor påverkas av fristående huvudmän och pendling.",
+ "befolkning": {
+  "framskrivning": "gavle-framskrivning.json",
+  "scenarier": [
+   "Huvudalternativ",
+   "Fler inflyttare",
+   "Färre inflyttare",
+   "Låg invandring"
+  ]
+ },
+ "verksamheter": [
+  {
+   "namn": "Förskola",
+   "aldrar": [
+    1,
+    5
+   ],
+   "tackningsgrad": 0.8864,
+   "enhet": "barn",
+   "kalla": "Kolada N11801 Barn 1–5 år inskrivna i förskola och pedagogisk omsorg, andel (%), Gävle 2025: 88,6",
+   "alternativ": [
+    {
+     "namn": "Rikets nivå (87,3 %)",
+     "tackningsgrad": 0.8726
+    }
+   ]
+  },
+  {
+   "namn": "Grundskola inkl. förskoleklass",
+   "aldrar": [
+    6,
+    15
+   ],
+   "tackningsgrad": 1.0,
+   "enhet": "elever",
+   "kalla": "Skolplikt – alla folkbokförda 6–15 år"
+  },
+  {
+   "namn": "Hemtjänst 80+",
+   "aldrar": [
+    80,
+    null
+   ],
+   "tackningsgrad": 0.1401,
+   "enhet": "personer",
+   "kalla": "Kolada N21704 Invånare 80+ med hemtjänst i ordinärt boende, andel (%), Gävle 2025: 14,0",
+   "alternativ": [
+    {
+     "namn": "Rikets nivå (15,8 %)",
+     "tackningsgrad": 0.1576
+    }
+   ]
+  },
+  {
+   "namn": "Särskilt boende 80+",
+   "aldrar": [
+    80,
+    null
+   ],
+   "tackningsgrad": 0.1303,
+   "enhet": "personer",
+   "kalla": "Kolada N23801 Invånare 80+ i särskilt boende, andel (%), Gävle 2025: 13,0 (2015: 14,2)",
+   "alternativ": [
+    {
+     "namn": "Fortsatt minskning som 2015–2025",
+     "tackningsgrad": {
+      "2025": 0.1303,
+      "2040": 0.1133
+     }
+    }
+   ]
+  }
+ ],
+ "datakalla": {
+  "kalla": "Kolada API v3 (https://api.kolada.se/v3/), hämtat 2026-12-08",
+  "hamtad": "2026-12-08",
+  "nyckeltal": {
+   "N11801": {
+    "2180_2025": 88.636364,
+    "0000_2025": 87.258084
+   },
+   "N21704": {
+    "2180_2025": 14.007782,
+    "0000_2025": 15.764472
+   },
+   "N23801": {
+    "2180_2015": 14.160209,
+    "2180_2025": 13.027814
+   }
+  },
+  "bearbetning": "Täckningsgrader som andelar. Trendalternativet för särskilt boende förlänger den linjära minskningen 2015–2025 (−0,11 procentenheter per år) till 2040 – en känslighetsanalys, inte ett antagande om politik."
+ }
+}

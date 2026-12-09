@@ -3,7 +3,7 @@ name: ai-riskbedomning
 description: Gör en preliminär AI-riskbedömning av en konkret AI-användning i offentlig sektor – klassning enligt AI-förordningen (förbjudna AI-praktiker, högrisk enligt bilaga I och III, transparenskrav, AI-modeller för allmänna ändamål), roll som leverantör eller tillhandahållare, skyldigheter för offentliga organ som konsekvensbedömning avseende grundläggande rättigheter och AI-kunnighet, samt riskanalys av träffsäkerhet, bias, säkerhet, dataskydd, transparens, mänsklig kontroll och leverantörsberoende. Används när någon frågar om ett AI-verktyg är högrisk, vad AI-förordningen kräver av oss, ska riskbedöma en AI-tjänst, chattbot, Copilot eller AI-agent före pilot eller införande, eller behöver ett riskregister eller klassnings-PM. Resultatet är alltid preliminärt och kräver juridisk bedömning.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -102,5 +102,5 @@ Ange alltid att:
 - `references/svensk-kontext.md` – GDPR, IMY, OSL, förvaltningslagen, kommunallagen, Digg/IMY:s riktlinjer, upphandling. Läs när svenska regler berörs.
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `references/begransningar.md` – vad AI-stödet inte kan göra här och kända felrisker.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.
 - `examples/exempel.md` – exempel: AI-stöd för prioritering av ansökningar om försörjningsstöd.

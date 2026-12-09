@@ -10,6 +10,7 @@ license_or_reuse: Offentlig publikation – fri att citera med källangivelse.
 last_checked: '2026-12-08'
 next_check: '2027-12-08'
 supports_skills:
+- deso-regso-kartor
 - enkatanalys
 - svenska-datakallor
 - rojanderiskbedomning
@@ -18,6 +19,7 @@ supports_skills:
 - kompetensforsorjningsanalys
 - sjukfranvaroanalys
 - kartvisualisering
+- powerbi-rapportdesign
 supports_claims:
 - Statistik som redovisas i tabeller kan röja uppgifter om enskilda, särskilt vid små celler, dominanta uppgiftslämnare och länkade tabeller.
 - Skyddsmetoder omfattar bland annat undertryckning av celler, sammanslagning av kategorier och störningsmetoder.

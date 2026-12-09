@@ -1,6 +1,6 @@
 # Källor för Analys av skolresultat
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Rättsliga krav
@@ -47,4 +47,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Jämförelser mellan liknande kommuner bör göras inom samma kommungrupp eller med andra strukturjusterade jämförelser
   - Begränsning: SKR:s egen djuplänk gav 404 vid kontroll; SCB:s sida och PDF (skl-kommungrupper-2023.pdf) fungerar.
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

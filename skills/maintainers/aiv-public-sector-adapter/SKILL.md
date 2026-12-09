@@ -1,9 +1,9 @@
 ---
 name: aiv-public-sector-adapter
-description: Anpassar en metod eller skill till svensk offentlig sektor – skillnaderna mellan kommun, region och statlig myndighet, kommunal självstyrelse, lagstöd (KL, FL, RF, TF, OSL, GDPR och dataskyddslagen, språklagen, arkivlagen), aktuella myndighetsnamn, svenska datakällor (SCB, Kolada, Socialstyrelsen, dataportal.se), klarspråk och ansvarsgränser mot myndighetsutövning – med en checklista och ett ändringsförslag. Används av förvaltare när de säger "anpassa till svensk offentlig sektor", "försvenska skillen", "gör den här metoden relevant för kommuner", "byt ut amerikanska exempel" eller "lokalisera upstream-skillen". Intern förvaltningsskill för AI-verkstadens skills, inte rättslig rådgivning.
+description: Anpassar en metod eller skill till svensk offentlig sektor – skillnaderna mellan kommun, region och statlig myndighet, kommunal självstyrelse, lagstöd (KL, FL, RF, TF, OSL, GDPR och dataskyddslagen, språklagen, arkivlagen), aktuella myndighetsnamn, svenska datakällor (SCB, Kolada, Socialstyrelsen, dataportal.se), klarspråk och ansvarsgränser mot myndighetsutövning – med en checklista och ett ändringsförslag. Används av förvaltare när de säger "anpassa till svensk offentlig sektor", "försvenska skillen", "gör den här metoden relevant för kommuner", "byt ut amerikanska exempel" eller "lokalisera upstream-skillen". Intern förvaltningsskill för Skillverkets skills, inte rättslig rådgivning.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -26,7 +26,7 @@ Passar inte:
 
 1. **Lagrum bara om du har underlag.** Hänvisa till lag och paragraf när källan finns i `sources/` eller har lästs i sessionen. Annars: beskriv principen och märk "lagrum ej kontrollerat". Hitta aldrig på SFS-nummer eller paragrafer.
 2. **Kontrollera aktualitet** mot `docs/research/metodkallor.md` innan du skriver myndighetsnamn eller författningar. Exempel per 2026-12-08: MCF (f.d. MSB) sedan 2026-01-01; ESV uppgick i Statskontoret 2026-01-01; förordning (2007:1244) ersatt av (2024:183); RSA-föreskrifterna för kommuner och regioner (MSBFS 2015:4 och 2015:5) upphävda 2026-06-15; Digg och PTS blir Digitaliseringsmyndigheten 2027-01-01; AI-förordningen ändrad genom (EU) 2026/1744.
-3. **Skilj normativ status.** Lag och förordning (krav), föreskrift (krav inom bemyndigande), myndighetsvägledning och SKR-stöd (rekommendation – SKR är en arbetsgivar- och intresseorganisation, inte en myndighet), forskning, praxis och AI-verkstadens rekommendation.
+3. **Skilj normativ status.** Lag och förordning (krav), föreskrift (krav inom bemyndigande), myndighetsvägledning och SKR-stöd (rekommendation – SKR är en arbetsgivar- och intresseorganisation, inte en myndighet), forskning, praxis och Skillverkets rekommendation.
 4. **Respektera självstyrelsen.** Staten styr kommuner och regioner genom lag. Skriv inte att en kommun "ska" följa en statlig vägledning om det inte finns lagstöd; skriv "kan" eller "rekommenderas".
 5. **Ingen myndighetsutövning i skillen.** Skillen får ta fram underlag, utkast och checklistor – aldrig besluta, pröva sekretess slutligt eller avgöra rätt till förmån.
 6. **Fiktiva exempel.** Norrby kommun, Region Västmark, Myndigheten för exempel. Inga verkliga personer, inga personnummer.

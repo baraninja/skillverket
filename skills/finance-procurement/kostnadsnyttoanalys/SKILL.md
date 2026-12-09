@@ -3,7 +3,7 @@ name: kostnadsnyttoanalys
 description: Planerar och genomför samhällsekonomiska kostnadsnyttoanalyser (CBA), kostnadseffektivitetsanalyser och multikriterieanalyser för offentlig sektor – problemformulering, alternativ inklusive nollalternativ, identifiering och kvantifiering av effekter, värdering i kronor där det är försvarbart, diskontering, känslighetsanalys, fördelningseffekter och icke-prissatta effekter. Används när någon frågar om samhällsekonomisk lönsamhet, kostnad och nytta, nettonuvärde, nyttokostnadskvot, om en åtgärd lönar sig för samhället, eller ska jämföra alternativ inför ett beslut. Bygger på svensk vägledning (ASEK, Naturvårdsverket, Statskontoret) och HM Treasury Green Book som internationell referens, och undviker falsk precision.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -103,4 +103,4 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: nollalternativ finns; tran
 - `references/begransningar.md` – vad analysen inte kan visa och vanliga fel.
 - `templates/kostnadsnyttokalkyl.md` – mall för effektmatris, kalkyl och känslighetsanalys.
 - `examples/exempel.md` – exempel: förebyggande fallprevention i en fiktiv kommun.
-- `references/kallor.md` och `references/ai-verkstaden-principer.md` – källförteckning och gemensamma principer.
+- `references/kallor.md` och `references/skillverket-principer.md` – källförteckning och gemensamma principer.

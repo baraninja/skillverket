@@ -23,10 +23,15 @@ supports_skills:
 - rekryteringsprofil
 - sjukfranvaroanalys
 - arbetsmiljoanalys
+- visuell-kommunikationsstrategi
 supports_claims:
 - AI-förordningen trädde i kraft den 1 augusti 2024
 - Förbjudna AI-praktiker och kravet på AI-kunnighet gäller från 2 februari 2025
 - Skyldigheter för AI-modeller för allmänna ändamål gäller från 2 augusti 2025
 - Efter AI-omnibusen gäller kraven för fristående högrisksystem (bilaga III) från 2 december 2027 och för högrisksystem i produkter (bilaga I) från 2 augusti 2028
+- 'Artikel 50.2: leverantörer av AI-system som genererar syntetiskt ljud, bild, video eller text ska se till att utdata märks maskinläsbart som artificiellt genererade eller manipulerade'
+- 'Artikel 50.4: den som tillhandahåller ett AI-system som genererar eller manipulerar bild-, ljud- eller videoinnehåll som utgör en deepfake ska upplysa om att innehållet genererats eller manipulerats artificiellt; för uppenbart konstnärliga eller satiriska verk begränsas kravet'
+- 'Artikel 50.4: AI-genererad text som offentliggörs för att informera allmänheten i frågor av allmänt intresse ska märkas, utom när den granskats av en människa och någon bär det redaktionella ansvaret'
+- 'Artikel 50.5: informationen ska ges tydligt senast vid första exponeringen och uppfylla tillgänglighetskraven'
 limitations: Datumen ändrades genom omnibusen 2026 – ange alltid källa och kontrollera konsoliderad version. Konsoliderad text saknar rättslig verkan; endast EUT gäller.
 verification_status: verified

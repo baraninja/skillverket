@@ -1,8 +1,8 @@
-# AI-verkstaden: Analytikerns verktygslåda
+# Skillverket: Analytikerns verktygslåda
 
 Datakvalitet, statistik, visualisering, effektutvärdering, kommunjämförelser och prognoser.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -15,6 +15,7 @@ Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `sk
 - `svenska-datakallor` – Vägvisare till svenska offentliga datakällor – SCB:s Statistikdatabas och API, Kolada, Socialstyrelsen, Skolverket, Försäkringskassan, Arbetsförmedlingen, Vårde…
 - `prognosmetodik` – Metodstöd för prognoser och framskrivningar i offentlig sektor – syfte och tidshorisont, enkla referensprognoser, trendframskrivning, exponentiell utjämning, AR…
 - `rojanderiskbedomning` – Stöd för röjandekontroll av statistik (statistical disclosure control) innan tabeller, diagram, kartor eller mikrodata lämnas ut eller publiceras – små celler o…
+- `demografisk-analys` – Demografisk analys för kommuner och regioner – befolkningsstruktur och förändring (födda, döda, flyttningar, invandring), komponentuppdelning av folkökningen, d…
 
 ## Installation
 
@@ -28,7 +29,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add analytikerns-verktygslada@ai-verkstaden
+codex plugin add analytikerns-verktygslada@skillverket
 ```
 
 Gemini CLI:

@@ -1,8 +1,8 @@
-# AI-verkstaden: Utredarens verktygslåda
+# Skillverket: Utredarens verktygslåda
 
 Från forskningsöversikt och faktagranskning till konsekvensanalys och färdigt beslutsunderlag.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -27,7 +27,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add utredarens-verktygslada@ai-verkstaden
+codex plugin add utredarens-verktygslada@skillverket
 ```
 
 Gemini CLI:

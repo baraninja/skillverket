@@ -16,7 +16,7 @@ Användning:
     python forbattra_pptx.py innan.pptx --out efter.pptx --logg andringar.md
     python forbattra_pptx.py innan.pptx --out efter.pptx --typsnitt Calibri --ingen-kontrast
 
-Kräver python-pptx. Inga nätverksanrop. AI-verkstaden, licens CC BY 4.0.
+Kräver python-pptx. Inga nätverksanrop. Skillverket, licens CC BY 4.0.
 """
 from __future__ import annotations
 

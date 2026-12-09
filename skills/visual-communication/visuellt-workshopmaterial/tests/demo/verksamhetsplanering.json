@@ -1,0 +1,17 @@
+{
+  "_kommentar": "Fiktivt exempel (Exempelkommun). Inga verkliga personer, siffror eller beslut.",
+  "workshop": {"titel": "Planeringsdag – biblioteksverksamheten 2028", "datum": "2027-09-16",
+               "arrangor": "Kultur- och fritidsförvaltningen, Exempelkommun (fiktivt exempel)"},
+  "uttryck": "institutionell",
+  "format": "A4",
+  "liggande": true,
+  "material": [
+    {"id": "retro", "typ": "retro", "rubrik": "Tillbakablick på året som gått",
+     "instruktion": "Skriv enskilt först, en sak per lapp. Läs upp och gruppera innan ni skriver åtgärder.", "tid_min": 25},
+    {"id": "swot", "typ": "swot", "rubrik": "Var står biblioteken inför 2028?",
+     "instruktion": "Utgå från uppföljningen och era egna erfarenheter. Skriv konkret.", "tid_min": 30},
+    {"id": "prioritering", "typ": "prioriteringsmatris", "rubrik": "Vilka utvecklingsidéer ska in i planen?",
+     "instruktion": "Placera varje idé efter gruppens bedömning av nytta för besökarna och insats för verksamheten.",
+     "tid_min": 25}
+  ]
+}

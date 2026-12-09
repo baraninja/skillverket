@@ -3,7 +3,7 @@ name: effektutvardering
 description: Planerar, granskar och tolkar utvärderingar av insatser, projekt, reformer och verksamheter i offentlig sektor – från förändringsteori och programlogik, utvärderingsfrågor och val mellan process-, resultat- och effektutvärdering till utvärderingsdesign (randomiserade försök, jämförelsegrupper, difference-in-differences, matchning, avbrutna tidsserier, regressionsdiskontinuitet, syntetisk kontroll), validitet, alternativa förklaringar och etik vid användning av registerdata. Används när någon vill veta om en insats gav effekt, ska skriva en utvärderingsplan, behöver välja metod, ska granska en utvärdering eller en effektsiffra, eller undrar om en förbättring beror på insatsen eller på något annat. Skiljer samband från orsak och redovisar osäkerhet.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -126,5 +126,5 @@ Ange alltid att:
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `references/begransningar.md` – vad AI-stödet inte kan göra i en effektutvärdering.
 - `references/kallor.md` – metodkällor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.
 - `examples/exempel.md` – exempel: arbetsmarknadsinsats för unga i en kommun.

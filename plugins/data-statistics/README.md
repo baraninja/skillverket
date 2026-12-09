@@ -1,12 +1,13 @@
-# AI-verkstaden: Data och statistik
+# Skillverket: Data och statistik
 
 Statistik, datakvalitet, visualisering, prognoser, effektutvärdering och officiella datakällor.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
 - `datakvalitetsgranskning` – Granskar kvaliteten i data och statistik innan de används i en analys – fullständighet, korrekthet, giltighet, aktualitet, konsistens, dubbletter, saknade värde…
+- `demografisk-analys` – Demografisk analys för kommuner och regioner – befolkningsstruktur och förändring (födda, döda, flyttningar, invandring), komponentuppdelning av folkökningen, d…
 - `effektutvardering` – Planerar, granskar och tolkar utvärderingar av insatser, projekt, reformer och verksamheter i offentlig sektor – från förändringsteori och programlogik, utvärde…
 - `nyckeltalsanalys` – Stöd för nyckeltalsanalys och benchmarking i kommuner, regioner och myndigheter – granskning av nyckeltalets definition (täljare, nämnare, period), val av jämfö…
 - `prognosmetodik` – Metodstöd för prognoser och framskrivningar i offentlig sektor – syfte och tidshorisont, enkla referensprognoser, trendframskrivning, exponentiell utjämning, AR…
@@ -27,7 +28,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add data-statistics@ai-verkstaden
+codex plugin add data-statistics@skillverket
 ```
 
 Gemini CLI:

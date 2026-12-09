@@ -1,6 +1,6 @@
 # Integritet
 
-AI-verkstadens skills och paket samlar inte in några personuppgifter.
+Skillverkets skills och paket samlar inte in några personuppgifter.
 
 - **Ingen insamling.** Paketen innehåller instruktioner, referensmaterial, mallar och skript. Ingen telemetri, inga API-anrop och inga anslutningar (connectors) ingår.
 - **Inget nätverk.** Skripten gör inga nätverksanrop. Det kontrolleras av säkerhetsskanningen i byggsteget.

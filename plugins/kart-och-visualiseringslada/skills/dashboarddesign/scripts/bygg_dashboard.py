@@ -12,7 +12,7 @@ Exempel:
 Data i långt format: en rad per enhet, period och mått (enhet;period;matt;varde). CSV med semikolon eller komma
 och decimalkomma eller decimalpunkt läses. Tomt värde eller '..' betyder att uppgift saknas (aldrig noll).
 
-Endast Pythons standardbibliotek + aiv_design. Inga nätverksanrop. Licens CC BY 4.0, AI-verkstaden.
+Endast Pythons standardbibliotek + aiv_design. Inga nätverksanrop. Licens CC BY 4.0, Skillverket.
 """
 from __future__ import annotations
 
@@ -197,7 +197,7 @@ def build_html(spec: dict, rows: list[dict], stats: dict) -> str:
     <div id="about"></div>
   </section>
 </main>
-<footer class="wrap foot"><p>{e(spec.get('kalla', ''))}</p><p>Dashboarden är byggd med AI-verkstadens skill dashboarddesign. Statusmarkeringar och mål är egen bearbetning.</p></footer>
+<footer class="wrap foot"><p>{e(spec.get('kalla', ''))}</p><p>Dashboarden är byggd med Skillverkets skill dashboarddesign. Statusmarkeringar och mål är egen bearbetning.</p></footer>
 <div class="tip" id="tip" role="status" hidden></div>
 <script type="application/json" id="cfg">{data_json}</script>
 <script>{JS}</script>

@@ -3,7 +3,7 @@ name: grafisk-profil
 description: Gör om en organisations grafiska profil till ett maskinläsbart designsystem – färger, palett för diagram, typsnitt, typografisk skala, rutnät, logotypregler och tonalitet som designtokens i JSON – och kontrollerar kontrast (WCAG 2.2) och färgseende. Exporterar profilen till PowerPoint-tema och mall, Word-formatmallar, CSS-variabler, matplotlib-stil och en HTML-stilguide, och kontrollerar om presentationer, dokument och SVG-filer följer profilen. Används när någon vill "lägga in vår grafiska profil", "göra en mall med våra färger", "ta fram ett designsystem", "kolla om bildspelet följer profilen", "göra färgerna tillgängliga" eller "få diagrammen att se ut som våra". Arbetar bara med organisationens egna värden ur dess manual, bäddar aldrig in logotyper och återskapar aldrig en annan organisations profil.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -107,4 +107,4 @@ Gå igenom `references/kvalitetskriterier.md`. Minst:
 - `references/kvalitetskriterier.md` – checklista för profil, exporter och profilkontroll. Läs vid steg 5–6.
 - `templates/profil-mall.json` – mall med förklaringar. `examples/exempelkommun-profil.json` – fiktiv exempelprofil.
 - `scripts/profil.py` och `scripts/profilkontroll.py` – skripten. `scripts/aiv_design.py` – gemensamma designtokens, kontrast och färgseendesimulering.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

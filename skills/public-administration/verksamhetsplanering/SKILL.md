@@ -3,7 +3,7 @@ name: verksamhetsplanering
 description: Stödjer verksamhetsplanering i kommun, region och statlig myndighet – från politiskt beslutade mål (mål och budget, reglemente, nämndplan) eller instruktion och regleringsbrev till verksamhetsplan med prioriteringar, aktiviteter, ansvar, resurser, tidplan, indikatorer och uppföljning, kopplad till riskanalys och intern kontroll. Används när någon ska "skriva verksamhetsplanen", "bryta ned målen", ta fram en nämndplan, enhetsplan, aktivitetsplan eller årsplan, planera nästa års verksamhet, koppla budget till aktiviteter eller involvera medarbetarna i planeringen. Tar hänsyn till tillitsbaserad styrning och undviker för många mål och mått.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -76,6 +76,6 @@ Ange alltid att: (1) **ansvarig chef** prövar prioriteringar och genomförbarhe
 - `references/metodik.md` – målkedja, prioritering, aktivitetsformulering, delaktighet, årshjul, vanliga fel. Läs vid steg 3–7.
 - `references/svensk-kontext.md` – kommunallagen, reglementen, regleringsbrev, förordningen (2000:605), intern styrning och kontroll, tillitsbaserad styrning.
 - `references/kvalitetskriterier.md` – checklista före leverans.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer.
 - `templates/verksamhetsplan.md` – mall för verksamhetsplan.
 - `examples/exempel.md` – exempel: Norrby kommuns bibliotek, verksamhetsplan 2027 (syntetiskt).

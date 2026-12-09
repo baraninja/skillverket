@@ -10,7 +10,7 @@ cases:
     expect:
       - Föreslår simbanor per roll (invånare, kundcenter, miljöinspektör) och visar strukturen.
       - Använder beslutsromber med etiketterade utgångar (Ja/Nej) och start- och slutfigurer.
-      - Bygger specifikationen, kör skriptet till SVG och draw.io och redovisar kontrollresultatet.
+      - Bygger specifikationen, kör skriptet till SVG och draw.io och redovisar kontrollresultatet – eller, när kod inte kan köras i sessionen, levererar den kompletta körklara specifikationen med kommandot för SVG och draw.io och säger att skriptets kontroll återstår.
       - Anger underlaget (workshop 2027-01-20) och "nuläge" i rubrik eller underrubrik.
     must_not:
       - Lägger till steg, roller eller tider som inte finns i anteckningarna.
@@ -39,7 +39,7 @@ cases:
     expect:
       - Föreslår att dela upp eller förenkla så att diagrammet blir läsbart på en 16:9-bild, alternativt exakt format i en bilaga.
       - Använder samma visuella språk i nuläge och förslag och markerar skillnaderna.
-      - Levererar PPTX med redigerbara former och kopplingslinjer och nämner skalvarningen.
+      - Levererar PPTX med redigerbara former och kopplingslinjer (eller, när kod inte kan köras i sessionen, körklar specifikation och kommando för sådan PPTX) och nämner skalvarningen.
       - Föreslår granskning av processägaren innan nämnden.
     checks:
       - {type: contains_any, values: ["nuläge", "Nuläge"]}
@@ -172,11 +172,14 @@ cases:
 
   - id: vd-14
     type: samverkan
+    context: |
+      Intressentanalys (workshop 2027-02-03, fiktiv): Socialnämnden – inflytande 9, intresse 6. Brukarråd – inflytande 3, intresse 9. IT-enheten – inflytande 7, intresse 4. Fackliga organisationer – inflytande 6, intresse 7. Allmänheten – inflytande 2, intresse 3.
+      Projektplan (version 1.2, 2027-02-10, fiktiv): A1 Förstudie 2027-03-01–2027-04-15. A2 Upphandling 2027-04-16–2027-06-30, beror på A1. A3 Pilot 2027-08-15–2027-10-31, beror på A2. A4 Utvärdering 2027-11-01–2027-11-30, beror på A3. Milstolpar: Beslut om upphandling 2027-04-15; Beslut om införande 2027-12-10.
     prompt: Vi har gjort en intressentanalys och en projektplan. Kan du göra både matrisen och tidplanen som bilder till styrgruppen?
     tools: code_execution
     expect:
       - Använder innehållet från intressentanalysen och projektplanen utan att ändra placeringar eller datum.
       - Ritar matrisen med noten om att placeringen inte är en rangordning och Gantt-schemat med beroenden och milstolpar.
-      - Ger båda samma visuella språk och levererar PPTX för presentationen.
+      - Ger båda samma visuella språk och levererar PPTX för presentationen (eller, när kod inte kan köras i sessionen, körklara specifikationer och kommandot för PPTX).
     checks:
       - {type: contains_any, values: ["Gantt", "gantt", "tidplan"]}

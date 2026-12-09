@@ -1,0 +1,20 @@
+# Demonstrationer för galleriet. Exempelkommun är fiktiv; profilen är en kopia av grafisk-profils fiktiva exempel.
+demos:
+  - id: rekrytering-hemtjanst
+    title: Visuell brief – rekrytering till hemtjänsten (fiktiv)
+    description: Brief för en kampanj i sociala medier, webb, stortavlor och infoskärmar med illustrativt uttryck inom Exempelkommuns profil, jämfört med redaktionellt och pedagogiskt, moodboard i ord och färg och bildtabell. Granskningen flaggar ett foto där samtycke inte är bekräftat.
+    command: ["{python}", "scripts/visuell_brief.py", "tests/demo/rekrytering-hemtjanst.json", "--html", "{out}/rekrytering-hemtjanst.html", "--md", "{out}/rekrytering-hemtjanst.md"]
+    outputs: [rekrytering-hemtjanst.html, rekrytering-hemtjanst.md]
+    preview: rekrytering-hemtjanst.html
+    viewport: [1300, 1800]
+    expression: illustrativ
+    data_sources: []
+  - id: kris-vattenlacka
+    title: Visuell brief – kokningsrekommendation efter vattenläcka (fiktiv)
+    description: Krisbrief med institutionellt uttryck, SMS, krissida, sociala medier och lappar i trapphus, språkversioner, karta med textbeskrivning och samordnad granskning.
+    command: ["{python}", "scripts/visuell_brief.py", "tests/demo/kris-vattenlacka.json", "--html", "{out}/kris-vattenlacka.html", "--md", "{out}/kris-vattenlacka.md"]
+    outputs: [kris-vattenlacka.html, kris-vattenlacka.md]
+    preview: kris-vattenlacka.html
+    viewport: [1300, 1800]
+    expression: institutionell
+    data_sources: []

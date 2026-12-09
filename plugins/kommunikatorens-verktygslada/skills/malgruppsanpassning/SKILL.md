@@ -3,7 +3,7 @@ name: malgruppsanpassning
 description: Anpassar innehåll från offentlig sektor till olika målgrupper och kanaler – förtroendevalda, invånare, professionella, media, barn och unga, personer som behöver lättläst eller information på andra språk. Gör målgruppsanalys, väljer språk, ton, kunskapsnivå och kanal, tar fram sammanfattningar på olika nivåer och kontrollerar med en trohetskontroll att fakta, siffror och viktiga reservationer finns kvar i varje version. Används när någon vill "göra om rapporten för invånare", skriva en version för nämnden eller pressen, förklara något för barn, anpassa information till nyanlända eller undrar hur samma budskap ska nå olika grupper.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -123,7 +123,7 @@ Ange alltid att:
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `references/begransningar.md` – vad AI-stödet inte kan göra i målgruppsanpassning.
 - `references/kallor.md` – metodkällor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.
 - `templates/malgruppsanalys.md` – mall för målgruppsanalys.
 - `templates/trohetskontroll.md` – mall för trohetskontroll av fakta och reservationer.
 - `examples/exempel.md` – exempel: mätning av luftkvalitet anpassad för fem målgrupper.

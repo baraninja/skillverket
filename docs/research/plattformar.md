@@ -1,4 +1,4 @@
-# Plattformsformat för Agent Skills – underlag för AI-verkstaden
+# Plattformsformat för Agent Skills – underlag för Skillverket
 
 Åtkomstdatum för samtliga källor: **2026-12-08** (om inget annat anges).
 Lokalt verifierade verktyg: `claude` v2.1.339 och `codex-cli` v0.167.0 (bara hjälpkommandon har körts). Gemini CLI är inte installerat lokalt; uppgifterna kommer från dokumentation och källkod (senaste release v0.72.1, 2026-12-07).
@@ -62,7 +62,7 @@ description: Sammanfattar nämndprotokoll till beslutslista och åtgärdspunkter
 license: CC-BY-4.0
 compatibility: Fungerar utan nätverk och skript.
 metadata:
-  author: ai-verkstaden
+  author: skillverket
   version: "1.0.0"
 ---
 
@@ -91,10 +91,10 @@ Källa: `github.com/agentplugins/agent-plugins-spec`. Den styrande kommittén ha
 ```json
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "ai-verkstaden-protokoll",
+  "name": "skillverket-protokoll",
   "version": "1.0.0",
   "description": "Metodskills för protokollarbete i kommuner",
-  "author": { "name": "AI-verkstaden" },
+  "author": { "name": "Skillverket" },
   "license": "CC-BY-4.0",
   "keywords": ["kommun", "protokoll"]
 }
@@ -156,7 +156,7 @@ Källor: code.claude.com/docs (skills, plugins/manifest-reference, plugins/marke
   "displayName": "Protokollmetoder",
   "version": "1.0.0",
   "description": "Metodskills för nämndprotokoll",
-  "author": { "name": "AI-verkstaden" },
+  "author": { "name": "Skillverket" },
   "license": "CC-BY-4.0",
   "keywords": ["kommun"]
 }
@@ -189,9 +189,9 @@ Toppfält som krävs: `name`, `owner{name}` och `plugins[]`. [OFFICIELL]
 
 ```json
 {
-  "name": "ai-verkstaden",
+  "name": "skillverket",
   "description": "Metodskills för svensk offentlig sektor",
-  "owner": { "name": "AI-verkstaden" },
+  "owner": { "name": "Skillverket" },
   "plugins": [
     { "name": "protokoll", "source": "./plugins/protokoll", "description": "Metodskills för nämndprotokoll", "category": "offentlig-forvaltning" }
   ]
@@ -265,13 +265,13 @@ Källor: learn.chatgpt.com/docs/build-skills (developers.openai.com/codex/skills
   "name": "protokoll",
   "version": "1.0.0",
   "description": "Metodskills för nämndprotokoll",
-  "author": { "name": "AI-verkstaden" },
+  "author": { "name": "Skillverket" },
   "license": "CC-BY-4.0",
   "skills": "./skills/",
   "interface": {
     "displayName": "Protokollmetoder",
     "shortDescription": "Sammanfatta och granska protokoll",
-    "developerName": "AI-verkstaden",
+    "developerName": "Skillverket",
     "category": "Productivity"
   }
 }
@@ -295,8 +295,8 @@ Plugin- och marknadsplatsnamn: ASCII-alfanumeriska tecken, `-` och `_` (och `.` 
 
 ```json
 {
-  "name": "ai-verkstaden",
-  "interface": { "displayName": "AI-verkstaden" },
+  "name": "skillverket",
+  "interface": { "displayName": "Skillverket" },
   "plugins": [
     {
       "name": "protokoll",
@@ -373,7 +373,7 @@ Källor: `github.com/google-gemini/gemini-cli` docs/cli/skills.md, docs/cli/usin
 
 ```json
 {
-  "name": "ai-verkstaden-protokoll",
+  "name": "skillverket-protokoll",
   "version": "1.0.0",
   "description": "Metodskills för nämndprotokoll"
 }
@@ -382,7 +382,7 @@ Källor: `github.com/google-gemini/gemini-cli` docs/cli/skills.md, docs/cli/usin
 Layout:
 
 ```text
-ai-verkstaden-protokoll/
+skillverket-protokoll/
 ├── gemini-extension.json
 └── skills/
     └── protokoll-sammanfattning/
@@ -499,8 +499,8 @@ Cowork- och plugin-app-paket, `manifest.json` (v1.28; schemat är strikt med `ad
   "manifestVersion": "1.28",
   "version": "1.0.0",
   "id": "00000000-0000-0000-0000-000000000000",
-  "developer": { "name": "AI-verkstaden", "websiteUrl": "https://example.se", "privacyUrl": "https://example.se/integritet", "termsOfUseUrl": "https://example.se/villkor" },
-  "name": { "short": "Protokollmetoder", "full": "AI-verkstaden Protokollmetoder" },
+  "developer": { "name": "Skillverket", "websiteUrl": "https://example.se", "privacyUrl": "https://example.se/integritet", "termsOfUseUrl": "https://example.se/villkor" },
+  "name": { "short": "Protokollmetoder", "full": "Skillverket Protokollmetoder" },
   "description": { "short": "Metodskills för protokoll", "full": "Metodskills för sammanfattning och granskning av nämndprotokoll." },
   "icons": { "color": "color.png", "outline": "outline.png" },
   "accentColor": "#2B579A",
@@ -518,7 +518,7 @@ Konverteringsverktyg [PREVIEW]:
 
 ### Mest praktiska väg för en svensk kommun med M365 Copilot utan Copilot Studio
 
-1. **Användare med M365 Copilot-licens ("Premium")**: ladda ned skill-zippen (eller SKILL.md) från AI-verkstaden och välj Copilot Chat > Agents > More agents > Upload skill. Det kräver ingen admin och ingen Studio, och skillen kan anropas automatiskt eller manuellt. [OFFICIELL]
+1. **Användare med M365 Copilot-licens ("Premium")**: ladda ned skill-zippen (eller SKILL.md) från Skillverket och välj Copilot Chat > Agents > More agents > Upload skill. Det kräver ingen admin och ingen Studio, och skillen kan anropas automatiskt eller manuellt. [OFFICIELL]
 2. **Dela med kollegor, inklusive Copilot Chat-användare utan add-on**: skapa en agent i **Agent Builder** och ladda upp samma zip under Configure > Skills. Dela sedan agenten. Add-on-licens krävs inte för Agent Builder, men kunskap från SharePoint eller inbäddade filer kräver PAYG eller licens. [OFFICIELL]/[MILJÖ]
 3. **Hela organisationen**: IT paketerar ett M365 app-paket (`manifest.json` med `agentSkills`) med wiqd eller Agents Toolkit. Paketet laddas upp i M365 admin center (Agents > Tools > Registry) eller sideloadas, beroende på tenantpolicy. [OFFICIELL]/[PREVIEW]
 4. **Om skills är avstängda** (Basic, Information Barriers eller tenantpolicy): klistra in en kortad version (högst 8 000 tecken) som instruktioner i en Agent Builder-agent. Det ger metodstöd men inte progressive disclosure eller skript. [OFFICIELL] (8 000-gränsen)
@@ -562,7 +562,7 @@ Konverteringsverktyg [PREVIEW]:
 ## 6. Rekommenderad repo- och exportlayout (slutsats, [OVERIFIERAT] som helhet)
 
 ```text
-ai-verkstaden/
+skillverket/
 ├── skills/<skill>/SKILL.md                     # kanonisk källa, endast spec-fält
 ├── .claude-plugin/marketplace.json             # Claude, och Codex legacy; relativa strängkällor
 ├── .agents/plugins/marketplace.json            # Codex (policy och category)

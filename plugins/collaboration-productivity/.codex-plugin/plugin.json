@@ -3,14 +3,14 @@
   "version": "0.1.0",
   "description": "Möten, workshops, kunskapsöverföring, dokumentarbete, planering och samverkan.",
   "author": {
-    "name": "AI-verkstaden"
+    "name": "Skillverket"
   },
   "license": "CC-BY-4.0",
   "skills": "./skills/",
   "interface": {
-    "displayName": "AI-verkstaden: Samarbete och vardagsproduktivitet",
+    "displayName": "Skillverket: Samarbete och vardagsproduktivitet",
     "shortDescription": "Möten, workshops, kunskapsöverföring, dokumentarbete, planering och samverkan.",
-    "developerName": "AI-verkstaden",
+    "developerName": "Skillverket",
     "category": "Productivity"
   }
 }

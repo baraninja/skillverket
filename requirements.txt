@@ -13,3 +13,4 @@ matplotlib>=3.9
 # Endast för att generera shared/assets/geodata (aiv geodata), inte för att använda den
 pyshp>=2.3
 shapely>=2.0
+pypdfium2>=4  # förhandsbilder i galleriet (aiv demos), valfritt

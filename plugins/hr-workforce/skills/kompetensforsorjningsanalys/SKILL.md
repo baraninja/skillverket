@@ -3,7 +3,7 @@ name: kompetensforsorjningsanalys
 description: Tar fram kompetensförsörjningsanalyser och kompetensförsörjningsplaner för kommuner, regioner och myndigheter – nuläge (åldersstruktur, pensionsavgångar, personalomsättning, heltid/deltid), framtida behov (demografi, verksamhetsförändringar, digitalisering), gapanalys, strategier för att attrahera, rekrytera, utveckla, behålla och ställa om samt scenarier. Används när någon ska skriva en kompetensförsörjningsplan, bedöma rekryteringsbehov, analysera pensionsavgångar eller bristyrken, eller ta fram underlag om personalförsörjning till nämnd eller ledning. Arbetar bara med aggregerade uppgifter, aldrig med slutsatser om enskilda medarbetare.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -109,4 +109,4 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: inga individuppgifter elle
 - `references/begransningar.md` – integritet, små grupper, vad AI-stödet inte gör.
 - `templates/kompetensforsorjningsplan.md` – mall för plan och gapanalys.
 - `examples/exempel.md` – exempel: äldreomsorgen i en fiktiv kommun.
-- `references/kallor.md` och `references/ai-verkstaden-principer.md` – källförteckning och gemensamma principer.
+- `references/kallor.md` och `references/skillverket-principer.md` – källförteckning och gemensamma principer.

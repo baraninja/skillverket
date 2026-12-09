@@ -3,7 +3,7 @@ name: aldreomsorgsanalys
 description: Analyserar äldreomsorgens kvalitet, kostnader och resultat på verksamhets- och kommunnivå – hemtjänst, särskilt boende och kommunal hälso- och sjukvård – med Kolada, Öppna jämförelser, Vad tycker de äldre om äldreomsorgen?, kostnad per brukare, kontinuitet i hemtjänsten, personal och kompetens och demografisk utveckling. Används när någon vill jämföra äldreomsorgen med andra kommuner, förklara höga kostnader eller låg nöjdhet, ta fram underlag till verksamhetsplan, budget eller äldreomsorgsplan, följa upp utförare eller bedöma framtida behov av platser. Endast aggregerad nivå – inte biståndsbedömning eller enskilda ärenden.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -85,4 +85,4 @@ Se `references/kvalitetskriterier.md`. Minst: alla värden har källa och år el
 - `templates/analysmall.md` – mall för verksamhetsanalys.
 - `examples/exempel.md` – exempel: höga hemtjänstkostnader i fiktiv kommun.
 - `references/kallor.md` – källor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.

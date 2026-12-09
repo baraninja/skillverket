@@ -1,8 +1,8 @@
-# AI-verkstaden: Kart- och visualiseringslådan
+# Skillverket: Kart- och visualiseringslådan
 
 Kommunkartor, avancerade diagram, dashboards och Excel-rapporter byggda på verifierade data – med kodmatchning, röjandekontroll och granskning.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -14,6 +14,10 @@ Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `sk
 - `svenska-datakallor` – Vägvisare till svenska offentliga datakällor – SCB:s Statistikdatabas och API, Kolada, Socialstyrelsen, Skolverket, Försäkringskassan, Arbetsförmedlingen, Vårde…
 - `rojanderiskbedomning` – Stöd för röjandekontroll av statistik (statistical disclosure control) innan tabeller, diagram, kartor eller mikrodata lämnas ut eller publiceras – små celler o…
 - `visuell-granskning` – Visuell kvalitetsgranskning av presentationer, diagram, kartor, dokument, dashboards och infografik innan de lämnas ut. Kontrollerar layout och grid, typografi,…
+- `deso-regso-kartor` – Gör kartor och analyser inom en kommun på SCB:s statistikområden DeSO (demografiska statistikområden) och RegSO (regionala statistikområden), 2025 års indelning…
+- `tillganglighetskartor` – Gör tillgänglighets- och restidskartor för kommuner och regioner – avstånd eller restid till närmaste vårdcentral, skola, förskola, bibliotek, hållplats eller a…
+- `powerbi-rapportdesign` – Utformar Power BI-rapporter för kommuner, regioner och myndigheter – sidlayout och informationshierarki, val av visuella element, färgtema, tillgänglighet (alt-…
+- `demografisk-analys` – Demografisk analys för kommuner och regioner – befolkningsstruktur och förändring (födda, döda, flyttningar, invandring), komponentuppdelning av folkökningen, d…
 
 ## Installation
 
@@ -27,7 +31,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add kart-och-visualiseringslada@ai-verkstaden
+codex plugin add kart-och-visualiseringslada@skillverket
 ```
 
 Gemini CLI:

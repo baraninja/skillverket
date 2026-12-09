@@ -1,6 +1,6 @@
 # Verktyg för tillgänglighetsgranskning
 
-AI-verkstaden rekommenderar inga enskilda leverantörer. Verktygen nedan nämns som exempel på typer. Kontrollera licens, version och informationssäkerhet innan ett verktyg används i organisationen.
+Skillverket rekommenderar inga enskilda leverantörer. Verktygen nedan nämns som exempel på typer. Kontrollera licens, version och informationssäkerhet innan ett verktyg används i organisationen.
 
 ## Vad automatiska verktyg kan och inte kan
 

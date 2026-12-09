@@ -3,7 +3,7 @@ name: rapportskrivning
 description: Stödjer skrivandet av rapporter i offentlig verksamhet – disposition med sammanfattning, inledning, metod, resultat, analys, slutsatser och rekommendationer, hållbar argumentation, tydlig åtskillnad mellan resultat och tolkning, figurer och tabeller, referenser och kortrapportformat – enligt Myndigheternas skrivregler och klarspråk. Används när någon ska skriva, strukturera, granska eller förbättra en rapport, utredningsrapport, uppföljningsrapport, utvärderingsrapport, kartläggning, förstudie eller PM, eller när ett utkast känns rörigt och slutsatserna inte hänger ihop med resultaten. Pekar på tillgänglighetskrav för Word och PDF.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.1
   language: sv
 ---
@@ -97,4 +97,4 @@ Ange att: (1) ansvarig utredare kontrollerar att alla resultat och siffror stäm
 - `references/kvalitetskriterier.md` – checklista för egen text och granskning.
 - `templates/rapportdisposition.md` och `templates/kortrapport.md` – mallar.
 - `examples/exempel.md` – exempel: granskning av uppföljningsrapport om sommarjobb.
-- `references/kallor.md` och `references/ai-verkstaden-principer.md`.
+- `references/kallor.md` och `references/skillverket-principer.md`.

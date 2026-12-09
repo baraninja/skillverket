@@ -1,5 +1,5 @@
 """Baksidor som ritar en Scene: SVG (CLI), fristående interaktiv HTML (inline SVG + JS, utan CDN) och
-PNG/PDF via matplotlib (fungerar i Copilots kodmiljö). Licens CC BY 4.0, AI-verkstaden.
+PNG/PDF via matplotlib (fungerar i Copilots kodmiljö). Licens CC BY 4.0, Skillverket.
 """
 from __future__ import annotations
 

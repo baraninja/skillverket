@@ -75,7 +75,7 @@
       "risk-och-sarbarhetsanalys"
      ],
      "classification": "metodreferens",
-     "notes": "Tunn; AI-verkstaden bör bygga på MSB:s RSA-vägledning/ISO 31000 i stället."
+     "notes": "Tunn; Skillverket bör bygga på MSB:s RSA-vägledning/ISO 31000 i stället."
     },
     {
      "path": "operations/skills/process-doc/SKILL.md",
@@ -476,7 +476,7 @@
    "category": "official",
    "skill_count": 6,
    "maintenance": "active",
-   "security_notes": "Endast skills-dokumentation och exempelskills i codex-rs/skills/src/assets/samples granskade. Inga risker för AI-verkstaden då ingen kod importeras.",
+   "security_notes": "Endast skills-dokumentation och exempelskills i codex-rs/skills/src/assets/samples granskade. Inga risker för Skillverket då ingen kod importeras.",
    "public_sector_relevance": "low",
    "classification": "teknisk-referens",
    "recommended_use": "Referens för hur Codex laddar skills (exempel: skill-creator, review-agent, openai-docs) inför aiv-platform-exporter.",
@@ -816,7 +816,7 @@
    "security_notes": "Innehåll CC-BY-4.0 (LICENSE) och kod MIT (LICENSE-CODE). Skills hänvisar till Microsoft Learn-dokumentation; inga riskabla skript identifierade.",
    "public_sector_relevance": "low",
    "classification": "teknisk-referens",
-   "recommended_use": "Azure-specifika utvecklarskills; inte relevant för AI-verkstadens metodskills. Exempel på dokumentationsgrundade skills med CC-BY.",
+   "recommended_use": "Azure-specifika utvecklarskills; inte relevant för Skillverkets metodskills. Exempel på dokumentationsgrundade skills med CC-BY.",
    "skills": []
   },
   {
@@ -1482,7 +1482,7 @@
    "security_notes": "5 skript för metadatakontroll (check_evals.py, check_supervision.py m.fl.), inga nätverksanrop. Bra praxis: metadata.supervision ('review') med motivering och spårbart date_added_source (git-SHA).",
    "public_sector_relevance": "high",
    "classification": "ateranvandbar-efter-anpassning",
-   "recommended_use": "Hög metodkvalitet och tydliga gränser mellan skills. Återanvänd outcomes-measurement (SMART/CREAM, output vs outcome, utvärderingsdesign), policy-analysis, change-management, needs-assessment, risk-management. Byt USA-specifika delar (Form 990, c3/c4). Supervision-metadata är förebild för AI-verkstadens granskningsnivåer.",
+   "recommended_use": "Hög metodkvalitet och tydliga gränser mellan skills. Återanvänd outcomes-measurement (SMART/CREAM, output vs outcome, utvärderingsdesign), policy-analysis, change-management, needs-assessment, risk-management. Byt USA-specifika delar (Form 990, c3/c4). Supervision-metadata är förebild för Skillverkets granskningsnivåer.",
    "skills": [
     {
      "path": "nonprofit-skills-library/skills/programs-impact/nonprofit-outcomes-measurement/SKILL.md",
@@ -1877,7 +1877,7 @@
    "security_notes": "Deklarativa YAML-tester, red teaming. Telemetri kan behöva stängas av i offentlig miljö.",
    "public_sector_relevance": "medium",
    "classification": "teknisk-referens",
-   "recommended_use": "Kandidat för AI-verkstadens tests/ (plattformsövergripande regressionstest av skills) och metodreferens för ai-agentutvardering och red teaming.",
+   "recommended_use": "Kandidat för Skillverkets tests/ (plattformsövergripande regressionstest av skills) och metodreferens för ai-agentutvardering och red teaming.",
    "skills": []
   },
   {
@@ -2057,7 +2057,7 @@
    "security_notes": "API anger NOASSERTION; rot-LICENSE är MIT, enskilda skills anger egen licens i frontmatter (plain-language-notice-rewriter: CC0-1.0). Förebildlig metadata: civic.data-sensitivity, civic.human-review, compatibility 'No network access'.",
    "public_sector_relevance": "high",
    "classification": "ateranvandbar-efter-anpassning",
-   "recommended_use": "Närmast jämförbara initiativ till AI-verkstaden (civic skill-katalog). Studera metadata-schemat (civic.*) och localize-skill/generalize-skill för aiv-public-sector-adapter. plain-language-notice-rewriter (CC0) kan anpassas till klarsprak.",
+   "recommended_use": "Närmast jämförbara initiativ till Skillverket (civic skill-katalog). Studera metadata-schemat (civic.*) och localize-skill/generalize-skill för aiv-public-sector-adapter. plain-language-notice-rewriter (CC0) kan anpassas till klarsprak.",
    "skills": [
     {
      "path": "skills/civic-skills/plain-language-notice-rewriter/skills/plain-language-notice-rewriter/SKILL.md",
@@ -2498,7 +2498,7 @@
    "security_notes": "Ramverk för att utvärdera skills/plugins med kvalitetsgrindar, säkerhetsskanning och licensvalidering (validators/license.py). Kräver körning av kod – utvärdera i isolerad miljö.",
    "public_sector_relevance": "medium",
    "classification": "teknisk-referens",
-   "recommended_use": "Kandidat för AI-verkstadens CI (aiv-skill-evaluator, aiv-security-reviewer, aiv-license-reviewer).",
+   "recommended_use": "Kandidat för Skillverkets CI (aiv-skill-evaluator, aiv-security-reviewer, aiv-license-reviewer).",
    "skills": []
   },
   {
@@ -4090,7 +4090,7 @@
    "security_notes": "CLI (npx skills) som installerar skills från git. Telemetri och 'security-audit requests' är påslagna som standard och stängs av med DISABLE_TELEMETRY=1 eller DO_NOT_TRACK=1. skills-lock.json version 2 har innehållshash och fastlåst commit.",
    "public_sector_relevance": "high",
    "classification": "teknisk-referens",
-   "recommended_use": "Teknisk referens för organisationsövergripande distribution: låsfil med computedHash och commit-SHA, install --frozen-lockfile, check och update. AI-verkstadens paketering kan exportera till samma format. Telemetrin måste stängas av i myndighetsmiljö.",
+   "recommended_use": "Teknisk referens för organisationsövergripande distribution: låsfil med computedHash och commit-SHA, install --frozen-lockfile, check och update. Skillverkets paketering kan exportera till samma format. Telemetrin måste stängas av i myndighetsmiljö.",
    "skills": []
   },
   {

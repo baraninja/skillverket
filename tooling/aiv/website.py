@@ -120,13 +120,13 @@ def page(title: str, body: str, depth: int, current: str = "", description: str 
     nav = "".join(
         f'<li><a href="{up}{href}"{" aria-current=\"page\"" if href == current else ""}>{E(label)}</a></li>' for href, label in NAV
     )
-    desc = E(description or "AI-verkstaden – en öppen, kvalitetssäkrad och leverantörsoberoende marketplace för AI-skills i offentlig sektor.")
+    desc = E(description or "Skillverket – en öppen, kvalitetssäkrad och leverantörsoberoende marketplace för AI-skills i offentlig sektor.")
     return f"""<!DOCTYPE html>
 <html lang="sv">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{E(title)} – AI-verkstaden</title>
+<title>{E(title)} – Skillverket</title>
 <meta name="description" content="{desc}">
 <link rel="stylesheet" href="{up}assets/style.css">
 <link rel="icon" href="{up}assets/logo.svg" type="image/svg+xml">
@@ -134,15 +134,15 @@ def page(title: str, body: str, depth: int, current: str = "", description: str 
 <body>
 <a class="skip" href="#innehall">Hoppa till innehållet</a>
 <header class="site"><div class="wrap">
-<a class="brand" href="{up}index.html">{LOGO}<span>AI-verkstaden</span></a>
+<a class="brand" href="{up}index.html">{LOGO}<span>Skillverket</span></a>
 <nav class="main" aria-label="Huvudmeny"><ul>{nav}</ul></nav>
 </div></header>
-<div class="notice" role="note"><div class="wrap">Förhandsversion. AI-verkstaden är ett självständigt öppet projekt och är inte godkänt av någon myndighet, SKR eller AI-leverantör. Skills är stöd för människor – inte beslut.</div></div>
+<div class="notice" role="note"><div class="wrap">Förhandsversion. Skillverket är ett självständigt öppet projekt och ingen myndighet, trots namnet. Det är inte godkänt av någon myndighet, SKR eller AI-leverantör. Skills är stöd för människor – inte beslut.</div></div>
 <main id="innehall"><div class="wrap">
 {body}
 </div></main>
 <footer class="site"><div class="wrap">
-<div><strong>AI-verkstaden</strong><br>Kvalitetssäkrade arbetsmetoder för AI i offentlig sektor – oberoende av AI-leverantör.</div>
+<div><strong>Skillverket</strong><br>Kvalitetssäkrade arbetsmetoder för AI i offentlig sektor – oberoende av AI-leverantör.</div>
 <div><a href="{up}api/index.html">Maskinläsbart register (JSON)</a><br><a href="{up}kvalitet/index.html">Kvalitets- och granskningsprinciper</a></div>
 <div>Innehåll: CC BY 4.0 (föreslagen). Verktyg: Apache-2.0 (föreslagen).<br>Genererad från skillregistret.</div>
 </div></footer>
@@ -185,10 +185,10 @@ def home(records, tax, cols, roadmap) -> str:
     return f"""
 <section class="hero" style="margin:-2rem calc(50% - 50vw) 0; padding:0 calc(50vw - 50%);"><div class="wrap" style="padding-left:0;padding-right:0">
 <h1>Kvalitetssäkrade AI-färdigheter för offentlig sektor</h1>
-<p class="lead">AI-verkstaden samlar arbetsmetoder – <em>skills</em> – som gör AI-assistenter bättre på utredning, analys, statistik, styrning och kommunikation i svensk offentlig förvaltning. Samma metod fungerar i Claude Code, Codex, Gemini CLI och Microsoft 365 Copilot.</p>
+<p class="lead">Skillverket samlar arbetsmetoder – <em>skills</em> – som gör AI-assistenter bättre på utredning, analys, statistik, styrning och kommunikation i svensk offentlig förvaltning. Samma metod fungerar i Claude Code, Codex, Gemini CLI och Microsoft 365 Copilot.</p>
 <div class="cta"><a class="btn" href="katalog/index.html">Utforska katalogen</a><a class="btn secondary" href="plattformar/index.html">Så installerar du</a></div>
 </div></section>
-<div class="stats" aria-label="AI-verkstaden i siffror">
+<div class="stats" aria-label="Skillverket i siffror">
 <div class="stat"><b>{len(public)}</b>verksamhetsskills</div>
 <div class="stat"><b>{len(cats)}</b>kategorier</div>
 <div class="stat"><b>4</b>AI-plattformar</div>
@@ -198,7 +198,7 @@ def home(records, tax, cols, roadmap) -> str:
 </div>
 <h2>Vad är en AI-skill?</h2>
 <p>En skill är en mapp med instruktioner, metodstöd, mallar och exempel som en AI-assistent läser in när den behövs. Den gör assistenten bättre på en viss typ av uppgift – till exempel att skriva ett beslutsunderlag enligt god förvaltningssed eller att granska datakvalitet innan statistik används. Du behöver inte skriva avancerade promptar: du ställer din fråga som vanligt, och assistenten använder skillen.</p>
-<p>Skills i AI-verkstaden följer den öppna standarden <a href="https://agentskills.io">Agent Skills</a>. Varje skill har källor, testfall, en riskklassning och en tydlig status som visar hur långt kvalitetssäkringen har kommit.</p>
+<p>Skills i Skillverket följer den öppna standarden <a href="https://agentskills.io">Agent Skills</a>. Varje skill har källor, testfall, en riskklassning och en tydlig status som visar hur långt kvalitetssäkringen har kommit.</p>
 <h2>Utvalda skills</h2>
 <ul class="grid" style="list-style:none;padding:0">{"".join(card(r, tax, "") for r in featured)}</ul>
 <h2>Kategorier</h2>
@@ -213,7 +213,7 @@ def home(records, tax, cols, roadmap) -> str:
 <div class="card"><h3>Människan beslutar</h3><p>Skills tar fram underlag och utkast. De fattar inte myndighetsbeslut och hittar inte på källor eller siffror.</p></div>
 </div>
 <h2>Bidra</h2>
-<p>AI-verkstaden är förberett för gemensam utveckling av kommuner, regioner, myndigheter och forskare. Föreslå nya skills, bidra med testfall eller granska metodik. <a href="bidra/index.html">Läs hur du bidrar</a>.</p>
+<p>Skillverket är förberett för gemensam utveckling av kommuner, regioner, myndigheter och forskare. Föreslå nya skills, bidra med testfall eller granska metodik. <a href="bidra/index.html">Läs hur du bidrar</a>.</p>
 """
 
 
@@ -351,7 +351,7 @@ def gallery_page(demos: list[dict]) -> str:
 <p class="lead">{len(ok)} verkliga resultat som skillsens skript har producerat: presentationer, kartor, infografik, diagram, dashboards och dokument.
 Alla filer går att ladda ner och redigera.</p>
 <p><small>Siffror i exemplen kommer från offentliga källor, som anges i varje fil, eller är tydligt märkta som fiktiva. Förhandsbilder av
-PowerPoint-filer ritas av AI-verkstadens egen förhandsrenderare och kan skilja sig något från PowerPoint.</small></p>
+PowerPoint-, Word- och Excel-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office. Varje kort anger hur bilden är framtagen.</small></p>
 <form class="filters inline" id="gallery-filter" aria-label="Filtrera galleriet"><fieldset><legend>Filformat</legend>{chips}</fieldset></form>
 <ul class="gallery" id="gallery">{gallery_cards(ok, "../")}</ul>"""
 
@@ -371,7 +371,7 @@ def admin_page(records: list[dict], m365_index: list[dict], tax: dict) -> str:
         for p in m365_index)
     return f"""<h1>För IT-administratörer</h1>
 <p class="lead">Här finns paketen som kan distribueras centralt i organisationen, och vad som krävs för varje distributionsform.
-Inget paket har ännu provats i en Microsoft 365-miljö av AI-verkstaden. Prova först i en testmiljö eller för en pilotgrupp.</p>
+Inget paket har ännu provats i en Microsoft 365-miljö av Skillverket. Prova först i en testmiljö eller för en pilotgrupp.</p>
 <div class="callout"><strong>Personlig eller central installation?</strong> En medarbetare med rätt licens kan själv ladda upp en skill i Copilot
 eller installera en plugin i Claude Code eller Codex. Central installation innebär att IT laddar upp ett app-paket i Microsoft 365 administrationscenter
 eller styr tillåtna plugins via hanterade inställningar. Då kan skillsen nå alla användare eller utvalda grupper och styras centralt.</div>
@@ -386,7 +386,7 @@ Plugin-app-paketet innehåller hela paketet och kan laddas upp av en administrat
 <li>Microsoft 365 administrationscenter → <strong>Agenter → Verktyg → Register → Ladda upp</strong>. Välj vilka användare eller grupper som ska få paketet.</li>
 <li>Kontrollera under <strong>Agenter → Inställningar</strong> att agenter och plugins från den egna organisationen är tillåtna.</li>
 <li>Prova med en testanvändare: PowerPoint (+ → Välj skills), Excel (@namn), Copilot Chat och Cowork.</li></ol>
-<p>Manifesten valideras mot Microsofts JSON-scheman (Teams-manifest 1.28 och deklarativ agent v1.9) i AI-verkstadens byggsteg. Utförlig guide: <code>docs/m365-organisationsdistribution.md</code> i repositoryt.</p>
+<p>Manifesten valideras mot Microsofts JSON-scheman (Teams-manifest 1.28 och deklarativ agent v1.9) i Skillverkets byggsteg. Utförlig guide: <code>docs/m365-organisationsdistribution.md</code> i repositoryt.</p>
 <div class="table-wrap"><table><thead><tr><th>Paket</th><th>Skills</th><th>Innehåll</th><th>Ladda ner</th></tr></thead><tbody>{pk_rows}</tbody></table></div>
 <h2>Claude Code, Codex och Gemini CLI</h2>
 <p>Marketplace-filerna i repositoryt (<code>.claude-plugin/marketplace.json</code> och <code>.agents/plugins/marketplace.json</code>) kan läggas till centralt.
@@ -481,7 +481,7 @@ def collections_page(cols, records_by_id, tax) -> str:
         items = "".join(card(records_by_id[s], tax, "../") for s in c["skills"] if s in records_by_id)
         missing = f"<p><small>Planerade men ännu inte klara: {E(', '.join(c['missing']))}</small></p>" if c.get("missing") else ""
         parts.append(f'<section id="{E(c["id"])}"><h2>{E(c["sv"])}</h2><p>{E(c["description_sv"])}</p>'
-                     f'<p>Installera i Claude Code: <code>/plugin install {E(c["id"])}@ai-verkstaden</code> · '
+                     f'<p>Installera i Claude Code: <code>/plugin install {E(c["id"])}@skillverket</code> · '
                      f'Ladda ner: <a href="../packages/collections/{E(c["id"])}.zip">{E(c["id"])}.zip</a></p>'
                      f'<ul class="grid" style="list-style:none;padding:0">{items}</ul>{missing}</section>')
     return "\n".join(parts)
@@ -504,7 +504,7 @@ def api_page(out_rel: list[str]) -> str:
     items = "".join(f'<li><a href="../registry/{E(p)}">{E(p)}</a></li>' for p in out_rel)
     return f"""<h1>Maskinläsbart register</h1>
 <p class="lead">Hela katalogen finns som statiska JSON-filer. De kan användas av andra applikationer utan server.</p>
-<p>Schema för metadata: <code>schemas/skill-metadata.schema.json</code> i repositoryt. Katalogformatet <code>ai-verkstaden/catalog/v1</code> beskrivs i <code>docs/register.md</code>.</p>
+<p>Schema för metadata: <code>schemas/skill-metadata.schema.json</code> i repositoryt. Katalogformatet <code>skillverket/catalog/v1</code> beskrivs i <code>docs/register.md</code>.</p>
 <ul>{items}</ul>"""
 
 
@@ -541,7 +541,7 @@ def build_site(records: list[dict], out: Path):
     if GALLERY_DIR.exists():
         shutil.copytree(GALLERY_DIR, site / "galleri", ignore=shutil.ignore_patterns("logg.txt"))
     write("galleri/index.html", "Galleri", gallery_page(demos), "galleri/index.html",
-          "Verkliga exempel på presentationer, kartor, infografik och diagram från AI-verkstadens skills.")
+          "Verkliga exempel på presentationer, kartor, infografik och diagram från Skillverkets skills.")
     write("administrator/index.html", "För IT-administratörer", admin_page(records, m365_index, tax), "administrator/index.html")
     skill_dirs = {s.id: s.path for s in core.discover_skills()}
     for r in records:

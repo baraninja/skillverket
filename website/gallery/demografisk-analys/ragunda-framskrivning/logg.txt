@@ -1,0 +1,16 @@
+Framskrivning Ragunda 2025–2040 (femårsklasser)
+  Antagandena är skattade ur åren 2021–2025 (poolade händelser och exponering).
+  Dödlighet: referensens dödsrisker justerade med kommunens standardiserade dödlighetskvot (SMR) – SMR män 1,11, kvinnor 1,08.
+  Fruktsamhet: referensens åldersmönster skalat till kommunens nivå; summerad fruktsamhet 1,42 barn per kvinna.
+  Flyttningar: inflyttade och invandrade som antal per år (271 totalt i basåret), utflyttning och utvandring som risker per ålder och kön.
+  Antagandena hålls konstanta i huvudalternativet om inget annat anges; scenarierna ändrar dem med faktorer.
+  Huvudalternativ: 5 151 → 4 913 (−238), balanskontroll 1e-12
+  Invandring som 2021–2023: 5 151 → 4 714 (−437), balanskontroll 5e-13
+  Färre utflyttare: 5 151 → 5 144 (−7), balanskontroll 8e-13
+  Jämförelse SCB:s regionala framskrivning 2024: 4 639 år 2040
+  Varning: Folkmängden 2025 per ålder summerade till 5 187; kalibrerad till publicerad total 5 151.
+  Varning: Balansekvationen går inte helt ihop i underlaget (folkökning minus födda − döda + flyttnetto) – 2021: +7, 2022: +4, 2025: +10. Vanliga orsaker: justeringsposter, rättelser och SCB:s slumpmässiga röjandeskydd från 2025 (summan av delar ≠ total). Små rester påverkar inte skattningen märkbart.
+  Varning: Flyttningar och fruktsamhet är utjämnade över 5 åldrar (summan bevarad).
+  Enkel kohortkomponentmodell (Skillverket) – inte en officiell prognos.
+Skrev /var/folders/vz/mxhyx6c54_9309vpy_hbmr6w0000gn/T/aiv-demo-demografisk-analys-d8xb2fw3/out/ragunda-framskrivning.png
+Skrev /var/folders/vz/mxhyx6c54_9309vpy_hbmr6w0000gn/T/aiv-demo-demografisk-analys-d8xb2fw3/out/ragunda-framskrivning.xlsx

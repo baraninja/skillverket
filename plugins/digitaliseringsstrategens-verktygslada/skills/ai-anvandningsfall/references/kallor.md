@@ -1,6 +1,6 @@
 # Källor för Analys av AI-användningsfall
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Rättsliga krav
@@ -60,4 +60,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Myndigheten för digital förvaltning (Digg) och Post- och telestyrelsen (PTS) slås ihop den 1 januari 2027 till Digitaliseringsmyndigheten
   - Begränsning: Aviserat beslut; kontrollera instruktion och nya URL:er efter 2027-01-01.
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

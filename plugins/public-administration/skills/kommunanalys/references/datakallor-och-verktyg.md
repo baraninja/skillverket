@@ -34,7 +34,7 @@ Kolada är en öppen databas med nyckeltal för kommuner, regioner och enheter (
 - **Svar:** värden per kön (`T` totalt, `K` kvinnor, `M` män) med fältet `status` (tomt för normalt värde, annars t.ex. saknat eller sekretess) och `count`. Resultaten är sidindelade (`next_url`).
 - **Koder:** kommuner fyra siffror (t.ex. 0180 Stockholm), regioner 0001–0099 i Kolada, `0000` = riket. Gotland finns både som kommun (0980) och region (0009) – ange vilken.
 - **Villkor:** fri användning utan avtal, även kommersiellt. Källangivelse "Källa: Kolada"; vid egen bearbetning ska Kolada inte anges som källa för de bearbetade talen. Tjänster får inte framställas som officiellt samarbete med RKA. Data kan revideras och nyckeltal tas bort utan förvarning.
-- **AI-verkstadens rekommendation:** skriv "Källa: Kolada (RKA)" för hämtade värden och "Egen bearbetning av data från Kolada (RKA)" för beräknade värden (gruppmedel, index, förändringar).
+- **Skillverkets rekommendation:** skriv "Källa: Kolada (RKA)" för hämtade värden och "Egen bearbetning av data från Kolada (RKA)" för beräknade värden (gruppmedel, index, förändringar).
 
 ### Kolada via MCP
 Det finns MCP-servrar som ger AI-assistenter tillgång till Kolada (sök nyckeltal, hämta värden, tidsserier, jämförelser mot riket eller grupper). Funktioner och namn varierar mellan servrar. Om en sådan server finns:

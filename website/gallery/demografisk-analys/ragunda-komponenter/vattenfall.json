@@ -1,0 +1,45 @@
+{
+ "typ": "vattenfall",
+ "designuttryck": "institutionell",
+ "titel": "Ragunda 2015–2025: invandringen vägde upp födelseunderskottet men inte utflyttningen",
+ "underrubrik": "Ragunda kommun. Befolkningsförändringens komponenter summerade 2016–2025, antal personer.",
+ "kalla": "Källa: SCB, Befolkningsstatistik per helår (TAB5169, TAB6481), hämtat 2026-12-08; egen bearbetning.",
+ "format": {
+  "decimaler": 0
+ },
+ "data": {
+  "y_titel": "Personer",
+  "steg": [
+   {
+    "namn": "Folkmängd 2015",
+    "typ": "start",
+    "varde": 5387
+   },
+   {
+    "namn": "Födda",
+    "varde": 444
+   },
+   {
+    "namn": "Döda",
+    "varde": -801
+   },
+   {
+    "namn": "Inrikes flyttnetto",
+    "varde": -453
+   },
+   {
+    "namn": "Utrikes flyttnetto",
+    "varde": 545
+   },
+   {
+    "namn": "Justering och rest",
+    "varde": 30
+   },
+   {
+    "namn": "Folkmängd 2025",
+    "typ": "summa",
+    "varde": 5152
+   }
+  ]
+ }
+}

@@ -136,6 +136,6 @@
 <text x="314.11" y="698.66" font-size="6.76" fill="#5B6B7A" text-anchor="start"><tspan x="314.11" dy="0">Obs! Y-axeln börjar inte på noll.</tspan></text>
 </g>
 <rect x="28" y="774.01" width="539.3" height="0.6" rx="0" fill="#B9BCBF"/>
-<text x="28" y="786.6" font-size="6.76" fill="#16202A" text-anchor="start"><tspan x="28" dy="0">Källa: SCB, Befolkningsstatistik: tabellerna TAB6667 (folkmängd efter ålder och kön 2025), TAB6642 (efter födelseland 2025)</tspan><tspan x="28" dy="9.12">och BefolkningNy (folkmängd 2015–2024). Hämtat via SCB:s PxWebApi 2026-12-08.</tspan></text>
-<text x="28" y="807.85" font-size="6.76" fill="#5B6B7A" text-anchor="start"><tspan x="28" dy="0">Andelar och summor är beräknade av AI-verkstaden från SCB:s tal (se 'berakningar' i specifikationen). Åldersgrupperna</tspan><tspan x="28" dy="9.12">summerar till 5 personer färre än totalen i SCB:s tabell.</tspan></text>
-<text x="567.3" y="786.1" font-size="6.76" fill="#5B6B7A" text-anchor="end" font-weight="700"><tspan x="567.3" dy="0">AI-verkstaden – demo</tspan></text></svg>
+<text x="28" y="786.6" font-size="6.76" fill="#16202A" text-anchor="start"><tspan x="28" dy="0">Källa: SCB, Befolkningsstatistik: tabellerna TAB6667 (folkmängd efter ålder och kön 2025), TAB6642 (efter födelseland 2025) och</tspan><tspan x="28" dy="9.12">BefolkningNy (folkmängd 2015–2024). Hämtat via SCB:s PxWebApi 2026-12-08.</tspan></text>
+<text x="28" y="807.85" font-size="6.76" fill="#5B6B7A" text-anchor="start"><tspan x="28" dy="0">Andelar och summor är beräknade av Skillverket från SCB:s tal (se 'berakningar' i specifikationen). Åldersgrupperna summerar till 5</tspan><tspan x="28" dy="9.12">personer färre än totalen i SCB:s tabell.</tspan></text>
+<text x="567.3" y="786.1" font-size="6.76" fill="#5B6B7A" text-anchor="end" font-weight="700"><tspan x="567.3" dy="0">Skillverket – demo</tspan></text></svg>

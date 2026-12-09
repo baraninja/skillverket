@@ -1,6 +1,6 @@
 # Kvalitetssystem
 
-AI-verkstaden skiljer på vad som är **påstått**, **kontrollerat maskinellt**, **bedömt av AI** och **granskat av människor**. Status visas per skill och per plattform på webbplatsen och i registret.
+Skillverket skiljer på vad som är **påstått**, **kontrollerat maskinellt**, **bedömt av AI** och **granskat av människor**. Status visas per skill och per plattform på webbplatsen och i registret.
 
 ## Statusnivåer
 

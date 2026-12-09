@@ -3,7 +3,7 @@ name: forskningsoversikt
 description: Planerar och genomför forskningsöversikter för offentlig sektor – från forskningsfråga, sökstrategi och urvalskriterier till kvalitetsgranskning, evidenssyntes och kunskapsluckor. Används när någon vill veta vad forskningen säger om en insats, ett problem eller en fråga, ska göra en litteraturöversikt, kunskapssammanställning eller scoping review, eller behöver granska och sammanfatta ett antal studier. Skiljer systematiska, kartläggande och narrativa översikter och hittar aldrig på referenser.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.2.0
   language: sv
 ---
@@ -111,5 +111,5 @@ Ange alltid att: (1) referenser och resultat ska kontrolleras mot originalkällo
 - `references/svensk-kontext.md` – svenska kunskapsproducenter, grå litteratur och överförbarhet.
 - `references/begransningar.md` – vad AI-stöd kan och inte kan i en översikt.
 - `references/kallor.md` – metodkällor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.
 - `examples/exempel.md` – exempel: förebyggande hembesök till äldre.

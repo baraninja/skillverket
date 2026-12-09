@@ -10,6 +10,8 @@ license_or_reuse: 'CC0 enligt SCB:s sida för Digitala gränser. Källangivelse 
 last_checked: '2026-12-08'
 next_check: '2027-03-08'
 supports_skills:
+- tillganglighetskartor
+- deso-regso-kartor
 - statistikvisualisering
 - svenska-datakallor
 - nyckeltalsanalys

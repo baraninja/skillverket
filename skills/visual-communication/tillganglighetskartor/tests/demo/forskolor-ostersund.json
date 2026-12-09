@@ -1,0 +1,15 @@
+{
+ "kicker": "Östersunds kommun · förskolor 2025",
+ "titel": "De flesta små barn bor inom en kilometer fågelvägen från en förskola",
+ "undertitel": "Avstånd fågelvägen från befolkningens km-rutor till närmaste förskola (geokodat arbetsställe). Barn 0–4 år, 2025.",
+ "uttryck": "datadriven",
+ "omrade": {"extrakt": "ostersund-deso-2025.json"},
+ "service": {"fil": "ostersund-forskolor-2025.json", "etikett": "Förskola",
+             "kalla": "SCB, öppna geodata Förskolor 2025 (SNI 85100), CC0. Vissa arbetsställen kan vara registrerade på huvudkontorets adress."},
+ "befolkning": {"rutor_fil": "ostersund-rutor-2025.json", "kolumn": "ald0_4", "enhet_text": "barn 0–4 år"},
+ "metod": "euklidisk",
+ "band": [500, 1000, 2000, 5000],
+ "inzoomning": {"typ": "centralort", "namn": "Östersunds tätort"},
+ "kalla": "Källa: SCB, öppna geodata (CC0), hämtade 2026-12-08; egen beräkning.",
+ "anmarkningar": ["SCB:s rutstatistik har slumpmässigt röjandeskydd; summan av rutorna kan avvika något från kommunens totala antal."]
+}

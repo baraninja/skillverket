@@ -1,4 +1,4 @@
-# AI-verkstadens skillstandard
+# Skillverkets skillstandard
 
 Version 1.0 · Gäller alla skills i `skills/`. Kontrolleras automatiskt av `python -m tooling.aiv validate`.
 
@@ -9,7 +9,7 @@ Standarden bygger på den öppna specifikationen [Agent Skills](https://agentski
 ```text
 skills/<kategori>/<skill-id>/
 ├── SKILL.md              obligatorisk – instruktioner till AI-modellen
-├── metadata.yaml         obligatorisk – AI-verkstadens metadatakontrakt
+├── metadata.yaml         obligatorisk – Skillverkets metadatakontrakt
 ├── README.md             valfri – kort beskrivning för människor
 ├── references/           fördjupning som läses vid behov (progressive disclosure)
 ├── templates/            mallar som modellen fyller i
@@ -26,7 +26,7 @@ Skapa bara filer som tillför verkligt värde. Lägg inte till tomma mappar.
 
 Byggsystemet lägger automatiskt till följande filer i varje exporterat paket. De ska **inte** finnas i källträdet, men SKILL.md får hänvisa till dem:
 
-- `references/ai-verkstaden-principer.md` – gemensamma principer (från `shared/policies/`).
+- `references/skillverket-principer.md` – gemensamma principer (från `shared/policies/`).
 - `references/kallor.md` – källförteckning genererad från `metadata.yaml` och `sources/`.
 - `LICENSE.txt` – licenstext.
 
@@ -42,7 +42,7 @@ name: skill-id               # = mappnamnet. a–z, 0–9, bindestreck. Max 64 t
 description: ...             # Max 1024 tecken. Inga < eller >.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0             # = version i metadata.yaml
   language: sv
 ---
@@ -72,7 +72,7 @@ Skrivregler:
 - Undvik upprepningar, utfyllnad och rigida mallar för enkla frågor.
 - Hänvisa till filer med relativa sökvägar i backticks: `references/metodik.md`. Valideringen kontrollerar att de finns.
 - Hänvisa till andra skills med deras id i backticks: `beslutsunderlag`.
-- Generella principer (källor, osäkerhet, mänskligt ansvar, informationssäkerhet) finns i `references/ai-verkstaden-principer.md`. Upprepa dem inte – skriv bara det som är specifikt för skillen.
+- Generella principer (källor, osäkerhet, mänskligt ansvar, informationssäkerhet) finns i `references/skillverket-principer.md`. Upprepa dem inte – skriv bara det som är specifikt för skillen.
 
 ### Referensfiler (rekommenderade, inte obligatoriska)
 
@@ -115,7 +115,7 @@ Varje metodkälla är en fil i `sources/<id>.yaml` (schema: `schemas/source.sche
 - `officiell-rekommendation` – vägledning från myndighet eller internationell organisation.
 - `forskningsbaserad-metodik` – sakkunniggranskad forskning och metodlitteratur.
 - `etablerad-praxis` – vedertagna arbetssätt utan stark forskningsgrund.
-- `ai-verkstadens-rekommendation` – projektets egna bedömningar.
+- `skillverkets-rekommendation` – projektets egna bedömningar.
 
 Skillens text ska göra samma åtskillnad när det spelar roll ("enligt kommunallagen ska…", "SBU rekommenderar…", "vi rekommenderar…").
 
@@ -168,7 +168,7 @@ En skill har en källmapp men exporteras i en utgåva per plattformsgrupp. `cli`
   - M365-utgåvan innehåller bara filtyper som både Copilot Chat och PowerPoint och Excel accepterar: `.md .txt .csv .json .xml .html .py .js`.
   - Andra filer, som `.svg`, `.png` och `.yaml`, utesluts automatiskt.
   - Valideringen underkänner en M365-text som hänvisar till en utesluten fil.
-  - Högst 20 kompletterande filer, djup 3 och SKILL.md under 20 000 tecken. Det inkluderar injicerade filer som `references/kallor.md`, `references/ai-verkstaden-principer.md` och `LICENSE.txt`.
+  - Högst 20 kompletterande filer, djup 3 och SKILL.md under 20 000 tecken. Det inkluderar injicerade filer som `references/kallor.md`, `references/skillverket-principer.md` och `LICENSE.txt`.
 - **Funktionsnivå per miljö** anges i `environments`. Nivåerna är `rad`, `instruktion`, `skript`, `full` och `ej-stodd`. För varje miljö anges också vad som produceras, vad som krävs och vilken fallback som gäller:
   - Miljöerna är `cli`, `m365-chat`, `m365-agent`, `m365-cowork`, `m365-powerpoint`, `m365-excel`, `m365-word` och `begransad`.
   - Byggsteget lägger in Office-taggar (`powerpoint`, `excel`, `word`) i M365-utgåvans frontmatter.

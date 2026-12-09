@@ -1,0 +1,169 @@
+{
+  "name": "Skillverket datadriven",
+  "dataColors": [
+    "#005A8D",
+    "#E07A1F",
+    "#009E73",
+    "#CC79A7",
+    "#000000",
+    "#4999C6"
+  ],
+  "foreground": "#16202A",
+  "firstLevelElements": "#16202A",
+  "secondLevelElements": "#5B6B7A",
+  "thirdLevelElements": "#E1E2E3",
+  "fourthLevelElements": "#949FA9",
+  "background": "#FFFFFF",
+  "secondaryBackground": "#C5C7CA",
+  "tableAccent": "#005A8D",
+  "hyperlink": "#005A8D",
+  "visitedHyperlink": "#353A94",
+  "good": "#1A7F4B",
+  "neutral": "#8A6D00",
+  "bad": "#B3261E",
+  "minimum": "#EDF3F7",
+  "center": "#5B95B6",
+  "maximum": "#003A5C",
+  "null": "#BDBDBD",
+  "textClasses": {
+    "callout": {
+      "fontSize": 32,
+      "fontFace": "Segoe UI",
+      "color": "#16202A"
+    },
+    "title": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI",
+      "color": "#16202A"
+    },
+    "largeTitle": {
+      "fontSize": 14,
+      "fontFace": "Segoe UI",
+      "color": "#16202A"
+    },
+    "header": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI",
+      "color": "#16202A"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#16202A"
+    },
+    "smallLightLabel": {
+      "fontSize": 9,
+      "fontFace": "Segoe UI",
+      "color": "#5B6B7A"
+    },
+    "lightLabel": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#5B6B7A"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "*": [
+          {
+            "wordWrap": true
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": {
+              "solid": {
+                "color": "#16202A"
+              }
+            },
+            "fontSize": 12,
+            "fontFamily": "Segoe UI",
+            "alignment": "left",
+            "titleWrap": true
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F1F4F7"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "lineStyles": [
+          {
+            "showMarker": true,
+            "strokeWidth": 2
+          }
+        ],
+        "valueAxis": [
+          {
+            "gridlineShow": true,
+            "gridlineStyle": "dotted"
+          }
+        ]
+      }
+    },
+    "clusteredColumnChart": {
+      "*": {
+        "valueAxis": [
+          {
+            "gridlineStyle": "dotted"
+          }
+        ]
+      }
+    },
+    "clusteredBarChart": {
+      "*": {
+        "valueAxis": [
+          {
+            "gridlineStyle": "dotted"
+          }
+        ]
+      }
+    }
+  }
+}

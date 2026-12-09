@@ -1,0 +1,96 @@
+{
+  "_kommentar": "Sakuppgifterna är kontrollerade 2026-12-08–09 mot SFS-texten (data.riksdagen.se): TF (1949:105) 2 kap. 1, 2, 4, 9, 10, 12, 15, 16, 18 §§ och OSL (2009:400) 3 kap. 1 §, 6 kap. 3, 4, 7, 8 §§, 15 kap. 1 §, 25 kap. 1 §. Scenariot och organisationen är fiktiva. Ska sakgranskas av jurist innan skarp användning.",
+  "titel": "Offentlighet och sekretess – grunder",
+  "undertitel": "En introduktion för dig som arbetar i en kommun",
+  "uttryck": "institutionell",
+  "sprak": "sv",
+  "tid_min": 20,
+  "malgrupp": "Nyanställda i kommunen",
+  "utgivare": "Exempelkommun (fiktivt exempel)",
+  "version": "0.1",
+  "granskad": null,
+  "spara_framsteg": false,
+  "larandemal": [
+    "förklara vad offentlighetsprincipen innebär och vem den gäller",
+    "avgöra när en handling är allmän",
+    "veta hur du hanterar en begäran om att få ta del av en allmän handling",
+    "förklara vad sekretess är och skillnaden mellan rakt och omvänt skaderekvisit"
+  ],
+  "ordlista": [
+    {"term": "Allmän handling", "forklaring": "En handling som förvaras hos en myndighet och som har kommit in dit eller upprättats där (2 kap. 4 § TF)."},
+    {"term": "Expediera", "forklaring": "Skicka i väg en handling från myndigheten, till exempel ett brev eller e-postmeddelande."},
+    {"term": "Sekretess", "forklaring": "Ett förbud att röja en uppgift, muntligt, genom att lämna ut en handling eller på annat sätt (3 kap. 1 § OSL)."},
+    {"term": "Skaderekvisit", "forklaring": "Villkoret i en sekretessbestämmelse som anger när en uppgift får lämnas ut. Rakt skaderekvisit utgår från offentlighet, omvänt från sekretess."},
+    {"term": "Minnesanteckning", "forklaring": "Anteckning som bara gjorts för att föredra eller bereda ett ärende och som inte tillför ärendet någon sakuppgift (2 kap. 12 § TF)."}
+  ],
+  "kallor": [
+    {"id": "tf", "titel": "Tryckfrihetsförordningen (1949:105), 2 kap.", "utgivare": "Riksdagen", "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/tryckfrihetsforordning-1949105_sfs-1949-105/", "kontrollerad": "2026-12-09"},
+    {"id": "osl", "titel": "Offentlighets- och sekretesslag (2009:400)", "utgivare": "Riksdagen", "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/offentlighets-och-sekretesslag-2009400_sfs-2009-400/", "kontrollerad": "2026-12-09"}
+  ],
+  "avsnitt": [
+    {"id": "principen", "rubrik": "Offentlighetsprincipen", "innehall": [
+      {"typ": "text", "text": "Offentlighetsprincipen gör det möjligt för allmänheten och medierna att granska hur kommunen arbetar. En viktig del är **handlingsoffentligheten**: var och en har rätt att ta del av allmänna handlingar. [källa:tf]\n\nRätten finns till för att främja ett fritt meningsutbyte, en fri och allsidig upplysning och ett fritt konstnärligt skapande (2 kap. 1 § TF)."},
+      {"typ": "faktaruta", "rubrik": "Grundlag", "text": "Handlingsoffentligheten står i tryckfrihetsförordningen, som är en av Sveriges grundlagar. Rätten får bara begränsas av de skäl som räknas upp i 2 kap. 2 § TF, och begränsningarna ska anges noga i lag – i första hand i offentlighets- och sekretesslagen. [källa:tf]"},
+      {"typ": "fraga", "fraga": "Vem har rätt att ta del av allmänna handlingar?",
+       "alternativ": [
+         {"text": "Var och en", "ratt": true, "aterkoppling": "Rätt. Lagen säger ”var och en”."},
+         {"text": "Bara journalister", "ratt": false, "aterkoppling": "Nej. Medierna använder rätten ofta, men den gäller alla."},
+         {"text": "Bara den som berörs av ärendet", "ratt": false, "aterkoppling": "Nej. Man behöver inte vara part eller berörd för att ta del av allmänna handlingar."}],
+       "forklaring": "Enligt 2 kap. 1 § TF ska var och en ha rätt att ta del av allmänna handlingar."}
+    ]},
+    {"id": "allman-handling", "rubrik": "Vad är en allmän handling?", "innehall": [
+      {"typ": "text", "text": "En handling är en [[allmän handling]] om den **förvaras** hos en myndighet och antingen har **kommit in** dit eller har **upprättats** där (2 kap. 4 § TF). Det gäller både papper och digitala uppgifter, till exempel e-post. [källa:tf]"},
+      {"typ": "lista", "punkter": [
+        "**Inkommen:** när handlingen har kommit fram till myndigheten eller till en behörig befattningshavare (2 kap. 9 § TF).",
+        "**Upprättad:** huvudregeln är när handlingen har [[expedierats|expediera]]. En handling som inte expedieras anses upprättad när ärendet den hör till har slutbehandlats (2 kap. 10 § TF).",
+        "**Utkast och [[minnesanteckningar|minnesanteckning]]** som inte har expedierats är i regel inte allmänna – men blir det om de tas om hand för arkivering (2 kap. 12 § TF)."]},
+      {"typ": "fraga", "fraga": "Vilka av handlingarna är allmänna?", "flerval": true,
+       "alternativ": [
+         {"text": "Ett e-postmeddelande från en invånare som har kommit till din jobbmejl", "ratt": true, "aterkoppling": "Rätt – det har kommit in till myndigheten och förvaras där."},
+         {"text": "Ett beslut som har skickats till sökanden", "ratt": true, "aterkoppling": "Rätt – beslutet har expedierats och är därmed upprättat."},
+         {"text": "Ett utkast till tjänsteskrivelse som bara finns i din dator och inte har skickats eller arkiverats", "ratt": false, "aterkoppling": "Ett utkast som inte har expedierats eller tagits om hand för arkivering är i regel inte allmänt (2 kap. 12 § TF)."}],
+       "forklaring": "Avgörande är om handlingen förvaras hos myndigheten och är inkommen eller upprättad. Utkast är ett undantag så länge de inte expedieras eller arkiveras."}
+    ]},
+    {"id": "begaran", "rubrik": "När någon begär ut en handling", "innehall": [
+      {"typ": "text", "text": "Den som begär ut en allmän handling som får lämnas ut ska få ta del av den **genast eller så snart det är möjligt**, och utan avgift om den läses på plats (2 kap. 15 § TF). Den som vill ha en kopia har rätt att få det mot en fastställd avgift (2 kap. 16 § TF). [källa:tf]\n\nMyndigheten får inte efterforska vem som begär handlingen eller varför, utom när det behövs för att pröva om något hindrar att handlingen lämnas ut (2 kap. 18 § TF)."},
+      {"typ": "faktaruta", "rubrik": "Vem prövar?", "text": "Den anställda som ansvarar för handlingen prövar i första hand om den ska lämnas ut. I tveksamma fall ska frågan gå till myndigheten, om det kan ske utan onödigt dröjsmål (6 kap. 3 § OSL). [källa:osl]"},
+      {"typ": "scenario", "rubrik": "Ett samtal till receptionen", "start": "n1",
+       "intro": "Du arbetar på samhällsbyggnadsförvaltningen. En person ringer och vill ta del av e-postväxlingen mellan förvaltningen och en entreprenör om ett pågående vägbygge.",
+       "noder": {
+         "n1": {"text": "Vad gör du först?", "val": [
+           {"text": "Frågar vem personen är och varför hen vill ha mejlen", "till": "n2"},
+           {"text": "Tar emot begäran och tar reda på var mejlen finns", "till": "n3"}]},
+         "n2": {"text": "Personen blir osäker. Myndigheten får inte efterforska vem som begär en handling eller varför – bara om det behövs för att pröva sekretess (2 kap. 18 § TF). Vad gör du nu?", "val": [
+           {"text": "Förklarar att hen inte behöver svara och tar emot begäran", "till": "n3"}]},
+         "n3": {"text": "Du hittar mejlen. De flesta handlar om tider och leveranser, men ett par innehåller uppgifter om entreprenörens prissättning i en pågående upphandling. Vad gör du?", "val": [
+           {"text": "Lämnar ut allt direkt – allmänna handlingar är offentliga", "till": "n4"},
+           {"text": "Lämnar ut det som är offentligt och låter myndigheten pröva de tveksamma delarna", "till": "n5"},
+           {"text": "Säger att hen får vänta tills vägbygget är klart", "till": "n6"}]},
+         "n4": {"slut": true, "utfall": "mindre-bra", "text": "Allmänna handlingar kan innehålla sekretessbelagda uppgifter. Du behöver pröva sekretess innan du lämnar ut – och i tveksamma fall låta myndigheten pröva (6 kap. 3 § OSL)."},
+         "n5": {"slut": true, "utfall": "bra", "text": "Bra. Personen får det som är offentligt så snart som möjligt, och de tveksamma delarna prövas av myndigheten. Om myndigheten säger nej får personen ett skriftligt beslut som går att överklaga (6 kap. 3 och 7 §§ OSL)."},
+         "n6": {"slut": true, "utfall": "mindre-bra", "text": "En allmän handling som får lämnas ut ska lämnas ut genast eller så snart det är möjligt (2 kap. 15 § TF). Att ett ärende pågår är inget skäl i sig att vänta."}}}
+    ]},
+    {"id": "sekretess", "rubrik": "Sekretess", "innehall": [
+      {"typ": "text", "text": "[[Sekretess]] är ett förbud att röja en uppgift – muntligt, genom att lämna ut en handling eller på något annat sätt (3 kap. 1 § OSL). Sekretessbestämmelserna finns i offentlighets- och sekretesslagen. [källa:osl]\n\nDe flesta bestämmelser har ett [[skaderekvisit]] som anger när uppgiften ändå får lämnas ut."},
+      {"typ": "lista", "punkter": [
+        "**Rakt skaderekvisit** – utgångspunkten är offentlighet. Sekretess gäller om det kan antas att det skadar om uppgiften röjs. Exempel: utrikessekretessen i 15 kap. 1 § OSL.",
+        "**Omvänt skaderekvisit** – utgångspunkten är sekretess. Uppgiften får lämnas ut bara om det står klart att den kan röjas utan att den enskilde eller någon närstående lider men. Exempel: hälso- och sjukvården i 25 kap. 1 § OSL."]},
+      {"typ": "fraga", "fraga": "Vad betyder omvänt skaderekvisit?",
+       "alternativ": [
+         {"text": "Uppgiften är hemlig om det inte står klart att den kan lämnas ut utan skada", "ratt": true, "aterkoppling": "Rätt – utgångspunkten är sekretess."},
+         {"text": "Uppgiften är offentlig om det inte kan antas att den skadar någon", "ratt": false, "aterkoppling": "Det beskriver rakt skaderekvisit, där utgångspunkten är offentlighet."},
+         {"text": "Uppgiften får aldrig lämnas ut", "ratt": false, "aterkoppling": "Nej. Även med omvänt skaderekvisit görs en prövning i varje enskilt fall."}],
+       "forklaring": "Med omvänt skaderekvisit är presumtionen sekretess, till exempel inom hälso- och sjukvården (25 kap. 1 § OSL)."}
+    ]},
+    {"id": "nej", "rubrik": "Om svaret blir nej", "innehall": [
+      {"typ": "text", "text": "Om du som anställd inte vill lämna ut en handling ska den som begärt den få veta att hen kan begära att myndigheten prövar frågan, och att det krävs ett skriftligt beslut från myndigheten för att kunna överklaga (6 kap. 3 § OSL). [källa:osl]\n\nMyndighetens beslut att inte lämna ut en handling kan överklagas till kammarrätten (6 kap. 7 och 8 §§ OSL)."},
+      {"typ": "fraga", "fraga": "En invånare är missnöjd med att du inte lämnar ut en handling. Vad ska du berätta?",
+       "alternativ": [
+         {"text": "Att hen kan begära att myndigheten prövar frågan och då få ett skriftligt beslut som kan överklagas", "ratt": true, "aterkoppling": "Rätt – det följer av 6 kap. 3 § OSL."},
+         {"text": "Att ditt besked är slutligt", "ratt": false, "aterkoppling": "Nej. Den enskilde har rätt att få myndighetens prövning."},
+         {"text": "Att hen får överklaga ditt muntliga besked direkt till kammarrätten", "ratt": false, "aterkoppling": "Nej. Det krävs ett skriftligt beslut av myndigheten för att kunna överklaga."}],
+       "forklaring": "Först myndighetens prövning och skriftliga beslut, sedan överklagande till kammarrätten."}
+    ]}
+  ],
+  "slutord": "Kontakta kommunens registratur eller jurist när du är osäker. Modulen är en introduktion och ersätter inte rättslig rådgivning i enskilda fall."
+}

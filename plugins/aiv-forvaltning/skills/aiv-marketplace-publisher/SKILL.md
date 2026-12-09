@@ -1,9 +1,9 @@
 ---
 name: aiv-marketplace-publisher
-description: Förbereder releaser av AI-verkstaden – kontrollerar att validering, säkerhetsskanning, verktygstester, bygge och reproducerbarhet passerar, föreslår versionshöjningar (semver) för skills och registry/project.yaml, sammanställer changelog och releaseanteckningar med python -m tooling.aiv.release_notes, förbereder tagg vX.Y.Z och utkast till GitHub-release, och listar beslut som krävs. Publicerar, pushar, taggar, driftsätter webbplatsen eller gör repositoryt publikt aldrig utan uttryckligt godkännande från ägaren. Används när förvaltare säger "förbered release", "skriv releaseanteckningar", "höj versionen", "vad är nytt sedan förra releasen", "gör ett release-utkast" eller "är vi redo att släppa". Intern förvaltningsskill.
+description: Förbereder releaser av Skillverket – kontrollerar att validering, säkerhetsskanning, verktygstester, bygge och reproducerbarhet passerar, föreslår versionshöjningar (semver) för skills och registry/project.yaml, sammanställer changelog och releaseanteckningar med python -m tooling.aiv.release_notes, förbereder tagg vX.Y.Z och utkast till GitHub-release, och listar beslut som krävs. Publicerar, pushar, taggar, driftsätter webbplatsen eller gör repositoryt publikt aldrig utan uttryckligt godkännande från ägaren. Används när förvaltare säger "förbered release", "skriv releaseanteckningar", "höj versionen", "vad är nytt sedan förra releasen", "gör ett release-utkast" eller "är vi redo att släppa". Intern förvaltningsskill.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.2.0
   language: sv
 ---
@@ -51,7 +51,7 @@ Passar inte:
 5. **Licens och attribution:** kontrollera att `THIRD_PARTY_NOTICES.md` (genererad) stämmer med `upstream`-poster med `relation: adapted` och att eventuella `NOTICE.txt` följer med. Vid tveksamhet: `aiv-license-reviewer`.
 6. **Förbered – men utför inte – publiceringssteg.** Skriv exakt vilka kommandon som skulle köras och vad de gör:
    ```bash
-   git tag -a vX.Y.Z -m "AI-verkstaden vX.Y.Z"   # lokal tagg
+   git tag -a vX.Y.Z -m "Skillverket vX.Y.Z"   # lokal tagg
    git push origin vX.Y.Z                         # startar release.yml → utkast till GitHub-release
    ```
    Be om uttryckligt godkännande för varje steg som lämnar den lokala maskinen. Utkastet publiceras sedan manuellt av ägaren i GitHub. Webbplatsen driftsätts bara via manuell körning av `pages.yml`.
@@ -60,7 +60,7 @@ Passar inte:
 ## Galleri och distributionspaket
 
 - Kör `aiv demos` före release så att galleriet (`website/gallery/`) speglar aktuella skript; checka in resultaten. Demos med status `fel` stoppar releasen.
-- Kontrollera att varje demo anger datakälla eller är märkt som fiktiv, och att förhandsvisningar av pptx är märkta som approximativa.
+- Kontrollera att varje demo anger datakälla eller är märkt som fiktiv, och att förhandsbilder av Office-filer anger renderaren (LibreOffice, eller Skillverkets approximativa pptx-renderare om LibreOffice saknas).
 - Kör `aiv m365-check` (med Microsofts scheman om möjligt) och bifoga resultatet i releaseanteckningen. Organisationspaket publiceras bara som filer i release-utkastet – ingen uppladdning till någon tenant utan uttryckligt godkännande.
 
 ## Utan verktyg

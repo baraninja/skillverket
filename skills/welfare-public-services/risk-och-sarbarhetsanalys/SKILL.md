@@ -3,7 +3,7 @@ name: risk-och-sarbarhetsanalys
 description: Stöder arbetet med risk- och sårbarhetsanalys (RSA) i kommuner, regioner och statliga myndigheter – planering, identifiering av samhällsviktig verksamhet och kritiska beroenden, hot och risker, sårbarheter, förmågebedömning, scenarier, åtgärder och redovisning, med koppling till civilt försvar och höjd beredskap. Används när någon ska ta fram, uppdatera eller granska en RSA, planera RSA-arbetet för mandatperioden, bedöma förmåga att upprätthålla samhällsviktig verksamhet eller förstå vad den nya lagen om kommuners och regioners grundläggande beredskap (ersätter LEH 2027) innebär. Hanterar sekretess – sårbarhetsdetaljer ska inte matas in i externa AI-tjänster.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -91,4 +91,4 @@ Se `references/kvalitetskriterier.md`. Minst: regelhänvisningar är aktuella (i
 - `templates/samhallsviktig-verksamhet.md` – arbetsblad för verksamhet, beroenden och förmåga.
 - `examples/exempel.md` – exempel: planering av RSA i fiktiv kommun inför 2027.
 - `references/kallor.md` – källor som skillen bygger på.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.

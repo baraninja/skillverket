@@ -1,6 +1,6 @@
 # Källor för Utredningsmetodik
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Rättsliga krav
@@ -49,4 +49,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: ESV:s tidigare webbplats esv.se är nedlagd (404 vid kontroll 2026-12-08); stödmaterialet finns på statskontoret.se och forum.statskontoret.se
   - Begränsning: Gamla ESV-länkar och -publikationer kan vara inaktuella; kontrollera att vägledningar flyttats och fortfarande gäller.
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

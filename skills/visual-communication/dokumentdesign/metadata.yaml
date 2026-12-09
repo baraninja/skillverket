@@ -1,5 +1,5 @@
 id: dokumentdesign
-version: 0.1.0
+version: 0.2.0
 name:
   sv: Dokumentdesign och rapportlayout i Word
   en: Document design and report layout in Word
@@ -82,4 +82,5 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.2.0, date: 2026-12-09, change: "Förbättrad efter jämförande utvärdering: komplett leverans utan kodkörning (disposition med formatmallar, rutor, tabeller, alt-texter, körklar JSON, kommandon, manuell förkontroll), steg och uppmaningar för Copilot i Word i huvudtexten, typografiska riktvärden (10,5–11,5 pt, radavstånd 1,15–1,35, 60–75 tecken, vänsterställt), visuellt beslutsunderlag, PDF/UA och WCAG vid mänsklig granskning, preliminära värden i alt-text, tydlig avgränsning mot rapportskrivning och beslutsunderlag, känsliga uppgifter och presentation till dokument."}
   - {version: 0.1.0, date: 2026-12-08, change: Första version med skript för att bygga Word-dokument från JSON eller Markdown (formatmallar, rutor, nyckeltal, tabeller, diagram, noter, mall och profil) och för strukturgranskning, samt demos med fiktivt beslutsunderlag och Kolada-data.}

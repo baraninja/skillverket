@@ -3,7 +3,7 @@ name: lattlast
 description: Skriver och granskar lättläst svenska för offentlig sektor enligt Myndigheten för tillgängliga mediers (MTM) råd – för personer med intellektuell eller neuropsykiatrisk funktionsnedsättning, dyslexi, afasi eller demens, för den som lär sig svenska och för ovana läsare. Väljer innehåll, ord, meningar, struktur, layout och bilder, gör lättlästa versioner av webbtexter, broschyrer, brev och information om rättigheter och skyldigheter, och kontrollerar att inget rättsligt viktigt försvinner. Används när någon vill "skriva på lättläst", "göra en lättläst version", "lättläst sida på webben", "enkel svenska" eller granska en text som ska vara lättläst. Skiljer lättläst från klarspråk och kräver test med läsare och granskning av erfaren lättlästskribent.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -80,6 +80,6 @@ Ange alltid att: (1) en **erfaren lättlästskribent** granskar texten, (2) **sa
 - `references/svensk-kontext.md` – MTM, språklagen, DOS-lagen och tillgänglighetsredogörelsen, målgrupper.
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `references/begransningar.md` – AI-fallgropar i lättläst.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer.
 - `templates/trohetskontroll.md` – trohetskontroll mot originalet.
 - `examples/exempel.md` – exempel: avgift för hemtjänst i Norrby kommun (syntetiskt).

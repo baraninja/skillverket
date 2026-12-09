@@ -3,7 +3,7 @@ name: enkatanalys
 description: Analyserar inkomna enkätsvar för offentlig sektor – datatvätt, svarsfrekvens och bortfallsanalys, viktning (när och hur, med reservationer), Likertfrågor (fördelningar och medianer kontra medelvärden), korstabeller, jämförelser mellan grupper och små grupper, konfidensintervall för andelar, öppna svar och redovisning som skyddar svarandes integritet. Används när någon har "fått in enkätsvaren", ska "sammanställa enkäten", "analysera brukarundersökningen", "tolka invånarenkäten", undrar "är skillnaden signifikant?", "hur många måste svara?", "kan vi lita på resultatet med 30 procents svarsfrekvens?" eller "ska vi redovisa medelvärde?". Säger vad svarsfrekvens och urval tillåter för slutsatser och redovisar aldrig små grupper så att svarande kan identifieras.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -105,5 +105,5 @@ Ange alltid att: (1) en person med statistikkompetens ska granska viktning, inte
 - `references/svensk-kontext.md` – dataskydd, sekretess, röjandegränser, etikprövning och svenska referenser.
 - `templates/enkatrapport.md` – disposition för enkätrapport med metodruta.
 - `scripts/andelar.py` – Wilson-intervall och flaggning av små grupper (Python, standardbibliotek).
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer.
 - `examples/exempel.md` – exempel: brukarenkät inom hemtjänst i Norrby kommun.

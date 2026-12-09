@@ -1,6 +1,6 @@
 # Källor för Datakvalitetsgranskning
 
-Genererad från AI-verkstadens källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
+Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.
 Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.
 
 ## Rättsliga krav
@@ -90,4 +90,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: pandas läser CSV- och Excelfiler och kan beräkna saknade värden, dubbletter och deskriptiv statistik per kolumn.
   - Begränsning: Excel-läsning kräver openpyxl. Från version 3 lagras text som datatypen str i stället för object.
 
-Senast genererad: 2026-12-08.
+Senast genererad: 2026-12-09.

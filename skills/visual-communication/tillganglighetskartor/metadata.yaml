@@ -1,0 +1,96 @@
+id: tillganglighetskartor
+version: 0.1.0
+name:
+  sv: Tillgänglighets- och restidskartor
+  en: Accessibility and travel-time maps
+summary:
+  sv: Avstånd och restid till närmaste service, avståndszoner och befolkningsviktad täckning för kommuner – fågelvägen eller kortaste väg i ett vägnät som användaren tillhandahåller, befolkning per km-ruta eller DeSO, med metodnot, kanteffekter och licenser för SCB, Trafiklab, Lantmäteriet och OpenStreetMap.
+  en: Distance and travel time to the nearest service, distance zones and population-weighted coverage for municipalities – straight-line or shortest path in a user-supplied road network, population by 1 km grid or DeSO, with method notes, edge effects and licence guidance.
+category: visual-communication
+tags: [tillgänglighet, restid, avstånd, isokron, buffert, täckningsgrad, närmaste service, förskola, vårdcentral, hållplats, GTFS, OpenStreetMap, vägnät, befolkningsviktning, lokalisering, SWEREF 99 TM]
+audiences: [analytiker, utredare, verksamhetsutvecklare, chefer]
+sectors: [kommun, region]
+example_prompts:
+  - Hur stor andel av barnen 0–5 år har mindre än en kilometer till närmaste förskola?
+  - Gör en karta över restid med cykel till biblioteken i kommunen.
+  - Vad händer med avstånden om vi stänger den här skolan?
+  - Hur långt har invånarna på landsbygden till närmaste hållplats?
+  - Vilka data kan vi använda för en tillgänglighetsanalys och vad gäller för licenserna?
+inputs:
+  - Servicepunkter med koordinater (egen förteckning, SCB:s förskolor, GTFS stops.txt)
+  - Befolkning per km-ruta eller per DeSO, och kommunens område (områdesextrakt)
+  - Vid nätverksanalys ett vägnät som GeoJSON med källa och licens
+  - Gränser i meter eller minuter, målgrupp och färdsätt
+outputs:
+  - Tillgänglighetskarta (SVG, HTML, PNG eller PDF) med zoner, befolkning, täckningsdiagram och metodnot
+  - Täckningstabell och tabell per befolkningsenhet (CSV, JSON)
+  - Granskning och alt-text
+output_formats: [svg, html, png, pdf, csv, md, text]
+environments:
+  cli:
+    mode: full
+    produces: [svg, html, png, pdf, csv, md]
+    requires: [Python 3.10+, matplotlib för PNG/PDF, headless webbläsare för förhandsgranskning]
+    fallback: SVG, HTML och CSV med enbart standardbiblioteket.
+  m365-chat:
+    mode: skript
+    produces: [png, html, csv, md]
+    requires: [Kodtolken med matplotlib, uppladdade punkter, befolkning och områdesextrakt]
+    fallback: Metodval, gränser, datakällor och specifikation som text; fågelvägen för hand för få punkter.
+  m365-agent:
+    mode: skript
+    produces: [png, html, csv, md]
+    requires: [Kodtolken aktiverad i agenten]
+    fallback: Metodval och specifikation som text.
+  m365-cowork:
+    mode: skript
+    produces: [png, html, csv, md]
+    requires: [Cowork med kodkörning]
+    fallback: Metodval och specifikation som text.
+  m365-excel:
+    mode: instruktion
+    produces: [xlsx]
+    requires: [Excel för Microsoft 365]
+    fallback: Avståndsformel fågelvägen och täckningstabell i kalkylbladet.
+    notes: Kartan och nätverksavstånd görs med skripten utanför Excel.
+  m365-powerpoint:
+    mode: instruktion
+    produces: [pptx]
+    requires: [Färdig kartbild (PNG)]
+    fallback: Bildtext, täckningsdiagram och metodfotnot.
+  m365-word:
+    mode: instruktion
+    produces: [docx]
+    requires: [Färdig kartbild (PNG)]
+    fallback: Figurtext, täckningstabell och metodnot som text.
+  begransad:
+    mode: rad
+    produces: [text, md]
+    fallback: Frågeställning, gränser, datakällor med licens, metodval, tabellmall och färdig specifikation – ingen karta ritas.
+shared_files:
+  - scripts/aiv_design.py
+  - scripts/aiv_lokalkarta.py
+  - assets/geodata/kommuner.json
+capability:
+  base: 2
+  enhanced: 3
+  optional_tools: [code_execution, file_access]
+risk:
+  class: medel
+  notes: Tillgänglighetskartor används som underlag för lokalisering och nedläggning; förenklade metoder kan ge fel bild av avstånd för grupper. Skillen kräver att metod, antaganden, befolkningsplacering och kanteffekter redovisas, att fiktiva data märks och att licenser följs. Skripten läser bara lokala filer och gör inga nätverksanrop.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [scb-oppna-geodata-rutor, scb-oppna-geodata-forskolor, scb-deso-regso, scb-digitala-granser, trafiklab-gtfs-sverige-2, lantmateriet-oppna-geodata, openstreetmap-odbl, lantmateriet-sweref99, wcag-2-2]
+upstream: []
+related: [deso-regso-kartor, kartvisualisering, statistikvisualisering, beslutsunderlag, konsekvensanalys, barnkonsekvensanalys, rojanderiskbedomning, svenska-datakallor]
+license: CC-BY-4.0
+languages: [sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: 2026-12-08, change: Första version med fågelvägen och nätverksavstånd, befolkningsviktad täckning, demos med SCB:s förskolor och km-rutor för Östersund samt en fiktiv nätverksdemo.}

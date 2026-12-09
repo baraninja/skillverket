@@ -1,8 +1,8 @@
-# AI-verkstaden: HR-specialistens verktygslåda
+# Skillverket: HR-specialistens verktygslåda
 
 Kompetensförsörjning, personalstatistik, arbetsmiljö, rekrytering och förändring.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -25,7 +25,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add hr-verktygslada@ai-verkstaden
+codex plugin add hr-verktygslada@skillverket
 ```
 
 Gemini CLI:

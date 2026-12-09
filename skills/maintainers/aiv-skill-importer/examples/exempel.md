@@ -12,6 +12,6 @@
 - Licens: `LICENSE.txt` i skillmappen = Apache-2.0; ingen NOTICE-fil. Beslut: får bearbetas.
 - Säkerhet: endast markdown, inga scripts; inga dolda tecken (kontrollerat med `scan` efter kopiering till en temporär skillmapp).
 - Metod: bra struktur för granskningssteg; saknar röjandekontroll, officiell statistik och små tal.
-- Anpassning: checklistan översätts och kompletteras med SCB:s kvalitetsbegrepp och röjandekontroll; affärsexempel byts mot Kolada-nyckeltal. Filen `references/granskningssteg.md` får märkningen "Bearbetad från anthropics/knowledge-work-plugins (data/skills/validate-data/SKILL.md, commit dd766e19e97d), licens Apache-2.0. Ändrad av AI-verkstaden."
+- Anpassning: checklistan översätts och kompletteras med SCB:s kvalitetsbegrepp och röjandekontroll; affärsexempel byts mot Kolada-nyckeltal. Filen `references/granskningssteg.md` får märkningen "Bearbetad från anthropics/knowledge-work-plugins (data/skills/validate-data/SKILL.md, commit dd766e19e97d), licens Apache-2.0. Ändrad av Skillverket."
 - `upstream`: `{repo: anthropics/knowledge-work-plugins, path: data/skills/validate-data/SKILL.md, commit: <40 tecken ur registret>, relation: adapted, license: Apache-2.0}`.
 - `build` → `THIRD_PARTY_NOTICES.md` listar bearbetningen. `validate`: 0 FEL.

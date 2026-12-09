@@ -3,14 +3,14 @@
   "version": "0.1.0",
   "description": "Kompetensförsörjning, personalanalys, rekrytering, arbetsmiljö, bemanning och organisationsutveckling.",
   "author": {
-    "name": "AI-verkstaden"
+    "name": "Skillverket"
   },
   "license": "CC-BY-4.0",
   "skills": "./skills/",
   "interface": {
-    "displayName": "AI-verkstaden: HR och kompetensförsörjning",
+    "displayName": "Skillverket: HR och kompetensförsörjning",
     "shortDescription": "Kompetensförsörjning, personalanalys, rekrytering, arbetsmiljö, bemanning och organisationsutveckling.",
-    "developerName": "AI-verkstaden",
+    "developerName": "Skillverket",
     "category": "Productivity"
   }
 }

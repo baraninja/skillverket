@@ -3,7 +3,7 @@ name: rotorsaksanalys
 description: Leder en rotorsaksanalys i offentlig verksamhet – från problemformulering och händelseförlopp till orsaksanalys med fiskbensdiagram, 5 varför och felträd, prövning av hypoteser mot data och åtgärder rangordnade efter styrka. Används när något har gått fel eller ett problem återkommer och man undrar varför det händer, ska göra en händelseanalys, avvikelseutredning, lex Maria- eller lex Sarah-utredning, analysera klagomål eller ta fram åtgärder som faktiskt förhindrar upprepning. Har ett systemperspektiv och letar inte efter skyldiga individer.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -107,4 +107,4 @@ Ange att: (1) orsaksanalysen ska prövas av ett analysteam med personer som kan 
 - `references/begransningar.md` – vad AI-stödet inte kan göra i en utredning.
 - `templates/rotorsaksrapport.md` – mall för rapport.
 - `examples/exempel.md` – exempel: felaktiga utbetalningar av försörjningsstöd.
-- `references/kallor.md` och `references/ai-verkstaden-principer.md` – källor och gemensamma principer.
+- `references/kallor.md` och `references/skillverket-principer.md` – källor och gemensamma principer.

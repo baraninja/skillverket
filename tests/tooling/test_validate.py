@@ -48,7 +48,7 @@ def test_missing_reference_file(skill_copy):
 
 def test_injected_files_may_be_referenced():
     errs = errors_for(PILOT)
-    assert not any("ai-verkstaden-principer.md" in e or "kallor.md" in e for e in errs)
+    assert not any("skillverket-principer.md" in e or "kallor.md" in e for e in errs)
 
 
 def test_version_mismatch(skill_copy):

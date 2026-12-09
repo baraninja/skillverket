@@ -1,5 +1,5 @@
 {
-  "_om": "Mall för en grafisk profil som designtokens (AI-verkstaden, grafisk-profil). Fält som börjar med _ är förklaringar och kan tas bort. Fyll i med värden ur organisationens egen grafiska manual. Hitta aldrig på värden: lämna fältet tomt (null) och skriv en fråga i _oppna_fragor.",
+  "_om": "Mall för en grafisk profil som designtokens (Skillverket, grafisk-profil). Fält som börjar med _ är förklaringar och kan tas bort. Fyll i med värden ur organisationens egen grafiska manual. Hitta aldrig på värden: lämna fältet tomt (null) och skriv en fråga i _oppna_fragor.",
   "name": "Organisationens namn",
   "version": "1.0",
   "fictional": false,

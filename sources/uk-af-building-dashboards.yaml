@@ -12,6 +12,7 @@ next_check: '2027-12-08'
 supports_skills:
 - dashboarddesign
 - excel-rapport
+- powerbi-rapportdesign
 supports_claims:
 - Bygg en dashboard bara när det finns ett identifierat användarbehov, data som uppdateras ofta och resurser för förvaltning; pröva enklare alternativ först
 - Dashboards saknar löpande kommentar och kan leda till felslut – redovisa metadata, vilken period data avser och ändringsnoteringar vid uppdatering

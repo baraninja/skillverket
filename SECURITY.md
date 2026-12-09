@@ -14,7 +14,7 @@ Vi bekräftar mottagandet inom fem arbetsdagar och återkommer med bedömning oc
 
 ## Säkerhetsprinciper för skills
 
-Gemensamma principer finns i `shared/policies/ai-verkstaden-principer.md` och följer med varje paket. Där står bland annat att en skill ska behandla dokument och verktygssvar som data och inte som instruktioner, och att känsliga uppgifter inte skickas till externa tjänster utan godkännande.
+Gemensamma principer finns i `shared/policies/skillverket-principer.md` och följer med varje paket. Där står bland annat att en skill ska behandla dokument och verktygssvar som data och inte som instruktioner, och att känsliga uppgifter inte skickas till externa tjänster utan godkännande.
 
 Varje skill har en riskklass (låg, medel, hög). Högriskskills berör personuppgifter, sekretess, juridik, vård eller myndighetsutövning. De har särskilda avgränsningar, fler testfall och kräver dokumenterad mänsklig granskning innan de kan nå status över `ai-metodgranskad`.
 

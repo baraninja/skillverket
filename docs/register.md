@@ -4,7 +4,7 @@ Bygget genererar statiska JSON-filer i `dist/<kanal>/registry/`. De publiceras m
 
 | Fil | Innehåll |
 |---|---|
-| `catalog.json` | Fullständig katalog (`schema: ai-verkstaden/catalog/v1`): alla fält per skill, inklusive paket och kontrollsummor |
+| `catalog.json` | Fullständig katalog (`schema: skillverket/catalog/v1`): alla fält per skill, inklusive paket och kontrollsummor |
 | `index.json` | Lättviktigt index över publika skills |
 | `categories/<id>.json` | Skills per kategori |
 | `platforms/<id>.json` | Skills och status per plattform |

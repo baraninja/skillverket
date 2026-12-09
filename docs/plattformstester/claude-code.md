@@ -9,7 +9,7 @@
 | Steg | Förväntat | Resultat (OK/Fel) | Kommentar |
 |---|---|---|---|
 | /plugin marketplace add <repo> | Marknadsplatsen läggs till | | |
-| /plugin install <plugin>@ai-verkstaden | Pluginen installeras utan fel | | |
+| /plugin install <plugin>@skillverket | Pluginen installeras utan fel | | |
 | /plugin (fliken Installed) | Skills listas | | |
 
 ## B. Upptäckt och aktivering

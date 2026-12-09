@@ -37,4 +37,4 @@ Det finns ingen reglerad genre för kommunala fakta-PM. Begreppet används för 
 | Rättsligt krav | Saklighet och opartiskhet (RF 1:9), språklagen 11 §, offentlighetsprincipen (TF 2 kap.) |
 | Officiell rekommendation | Myndigheternas skrivregler, Isofs klarspråksstöd |
 | Etablerad praxis | Regeringskansliets faktapromemoriedisposition; svaret först |
-| AI-verkstadens rekommendation | Avsnitt om osäkerhet och okunskap; neutralitetskontroll av annan person |
+| Skillverkets rekommendation | Avsnitt om osäkerhet och okunskap; neutralitetskontroll av annan person |

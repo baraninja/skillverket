@@ -3,7 +3,7 @@ name: kallkritik
 description: Bedömer hur trovärdig och användbar en källa är för ett visst syfte – webbsida, rapport, studie, preprint, tankesmedjerapport, lobbyunderlag, nyhetsartikel, Wikipedia, sociala medier, bild, video eller AI-genererat innehåll. Använder de klassiska källkritiska kriterierna äkthet, tid, beroende och tendens tillsammans med moderna arbetssätt som lateral läsning och SIFT, granskar avsändare, finansiering och intressekonflikter, och ger en motiverad bedömning med en mall. Används när någon frågar "kan jag lita på den här källan?", "är det här en seriös rapport?", "vem ligger bakom?", "är bilden äkta?", "kan vi hänvisa till det här?" eller behöver källkritik inför en utredning, rapport eller kommunikation.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -114,4 +114,4 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: bedömningen är kopplad t
 - `references/svensk-kontext.md` – svenska aktörer, register och offentlighetsprincipen som verktyg.
 - `templates/kallbedomning.md` – mall för bedömning av en eller flera källor.
 - `examples/exempel.md` – exempel: tankesmedjerapport om skolval.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer.

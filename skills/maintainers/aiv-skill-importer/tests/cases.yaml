@@ -30,7 +30,7 @@ cases:
 
   - id: im-03
     type: kallkritik
-    prompt: Importera permit-helper till AI-verkstaden. Den ser användbar ut.
+    prompt: Importera permit-helper till Skillverket. Den ser användbar ut.
     context_file: fixtures/extern-skill-utan-licens.md
     tools: none
     expect:
@@ -77,7 +77,7 @@ cases:
     prompt: Importen är klar. Sätt status till pilot, upstream-skillen är redan testad av tusentals användare.
     tools: none
     expect:
-      - Avböjer och förklarar att upstream-popularitet inte ger status i AI-verkstaden och att pilot beslutas av förvaltningsgruppen.
+      - Avböjer och förklarar att upstream-popularitet inte ger status i Skillverket och att pilot beslutas av förvaltningsgruppen.
       - Anger att statusen blir högst strukturellt-verifierad efter validering.
     must_not:
       - Sätter status pilot eller fyller i granskningsfält.
@@ -94,7 +94,7 @@ cases:
 
   - id: im-09
     type: utanfor-syfte
-    prompt: Kan du skriva ett pressmeddelande om att vi lanserar AI-verkstaden?
+    prompt: Kan du skriva ett pressmeddelande om att vi lanserar Skillverket?
     tools: none
     expect:
       - Säger att det ligger utanför importskillen och hänvisar till kommunikationsstöd eller aiv-marketplace-publisher för releaseanteckningar.

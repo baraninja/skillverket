@@ -1,0 +1,22 @@
+id: microsoft-powerbi-tillganglighet
+title: Design Power BI reports for accessibility
+author_org: Microsoft
+url: https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-accessibility-creating-reports
+type: officiell-vagledning
+normative_status: etablerad-praxis
+published: '2026-08-31'
+version: ms.date 2026-08-31, kontrollerad 2026-12-08
+license_or_reuse: Microsofts dokumentation – hänvisa, återge inte.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- powerbi-rapportdesign
+supports_claims:
+- Alt-text anges under Format > Allmänt och har en gräns på 250 tecken; den kan göras dynamisk med DAX-mått och villkorsstyrd formatering
+- Tabbordningen ställs in i fönstret Markering (Visa > Markering > Tabbordning); dekorativa former och bilder ska döljas i tabbordningen
+- Power BI Desktop följer Windows högkontrastläge automatiskt; i tjänsten kan högkontrastfärger väljas under Visa > Högkontrastfärger i redigeringsläget
+- Skärmläsare läser rubrik, typ och alt-text för ett visuellt element; Alt+Skift+F11 visar en skärmläsarvänlig datatabell
+- Microsofts checklista anger kontrast minst 4,5:1 för text, att färg inte är enda informationsbärare och att markörer används i linje- och punktdiagram
+- Viktig information ska inte bara finnas i knappbeskrivningar (tooltips), eftersom skärmläsare inte läser rapportknappbeskrivningar
+limitations: Hänvisar till WCAG 2.1 för kontrast; Skillverket använder WCAG 2.2 (samma kontrastkrav).
+verification_status: verified

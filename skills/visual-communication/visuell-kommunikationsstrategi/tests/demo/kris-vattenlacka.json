@@ -1,0 +1,49 @@
+{
+  "titel": "Visuell brief: Kokningsrekommendation efter vattenläcka i Norrby",
+  "fiktiv": true,
+  "avsandare": "Exempelkommun, VA-avdelningen och kommunikationsenheten (fiktiv)",
+  "datum": "2026-12-08",
+  "lage": "kris",
+  "profil": "exempelkommun-profil.json",
+  "syfte": "Alla som bor eller arbetar i Norrby ska koka dricksvattnet tills vidare, och veta var de hittar aktuell information.",
+  "budskap": {
+    "karnbudskap": "Koka vattnet innan du dricker det eller lagar mat.",
+    "stodbudskap": [
+      "Gäller hela Norrby tills vi meddelar att vattnet är säkert.",
+      "Låt vattnet koka upp ordentligt och svalna.",
+      "Duscha och spola toaletten som vanligt."
+    ],
+    "uppmaning": "Följ läget på exempelkommun.se/vatten"
+  },
+  "ton": ["lugn", "saklig", "tydlig"],
+  "malgrupper": [
+    {"namn": "Boende och verksamheter i Norrby", "behov": "Vad ska jag göra, hur länge, var får jag veta mer", "sprak": ["svenska", "lättläst svenska", "engelska", "arabiska", "somaliska"], "tillganglighet": "Äldre utan smarta telefoner, personer med synnedsättning"},
+    {"namn": "Förskolor, skolor och äldreboenden i området", "behov": "Rutiner för mat och dryck i verksamheten", "sprak": ["svenska"], "nas_via": "Direktkontakt från förvaltningen"}
+  ],
+  "kanaler": [
+    {"namn": "SMS till adresser i området", "typ": "sms", "format": "Högst 160 tecken", "roll": "Nå alla snabbt", "anpassning": "Kärnbudskap, område och webbadress"},
+    {"namn": "Krissida på webben", "typ": "webb", "format": "Sida med karta, frågor och svar och språkversioner", "roll": "Samlad och aktuell information", "anpassning": "Uppdateringstid överst, karta med textbeskrivning av området"},
+    {"namn": "Sociala medier", "typ": "sociala", "format": "Kvadratisk bild med budskap och ikon", "roll": "Sprida och hänvisa", "anpassning": "Samma bild och formulering som på webben"},
+    {"namn": "Lapp i trapphus och på anslagstavlor", "typ": "tryck", "format": "A4 stående, svartvit utskrift", "roll": "Nå dem som inte är digitala", "anpassning": "Stor text, ikon, datum och telefonnummer"}
+  ],
+  "uttryck": "institutionell",
+  "uttryck_alternativ": ["pedagogisk"],
+  "motivering": "I en kris ska avsändaren kännas igen direkt och budskapet gå att läsa på några sekunder. Det institutionella uttrycket med profilens färger signalerar att det är kommunen som informerar, och fungerar i svartvit utskrift. Inga dramatiska bilder.",
+  "moodboard": [
+    {"rubrik": "Lugn och igenkänning", "beskrivning": "Kommunens logotyp och färger, vit bakgrund, samma mall i alla kanaler.", "farg": "#1D4E5F"},
+    {"rubrik": "En ikon, ett budskap", "beskrivning": "Enkel ikon av kastrull med kokande vatten bredvid budskapet – aldrig ensam utan text."},
+    {"rubrik": "Tid och källa", "beskrivning": "Datum och klockslag för senaste uppdatering syns alltid.", "farg": "#F2F4F7"}
+  ],
+  "bilder": [
+    {"beskrivning": "Karta över området med kokningsrekommendation", "typ": "karta", "kalla_licens": "Kommunens egen baskarta (fiktiv)", "alttext": "Karta över Norrby. Kokningsrekommendationen gäller hela området norr om Storgatan till kommungränsen."},
+    {"beskrivning": "Ikon: kastrull med kokande vatten", "typ": "ikon", "kalla_licens": "Kommunens ikonbibliotek (fiktivt)", "alttext": "Ikon: kokande vatten."}
+  ],
+  "tillganglighet": ["Lättläst version och språkversioner publiceras samtidigt som den svenska", "Telefonnummer för den som inte kan läsa webben", "Karta beskrivs också i text"],
+  "granskning": [
+    {"roll": "VA-chef och smittskydd/miljöförvaltning", "vad": "Sakuppgifter och råd"},
+    {"roll": "Kommunikationschef i krisledningen", "vad": "Budskap och samordning med andra aktörer"},
+    {"roll": "Kontaktcenter", "vad": "Att svar och telefonnummer stämmer"}
+  ],
+  "tidplan": "Första utskick inom en timme efter beslut; uppdatering minst två gånger per dag.",
+  "uppfoljning": "Frågor till kontaktcenter, spridning i sociala medier och utvärdering efter avslutad händelse."
+}

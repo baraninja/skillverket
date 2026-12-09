@@ -16,7 +16,7 @@
 - **Separera regelefterlevnad och risk.** Att ett system inte är högrisk enligt AI-förordningen betyder inte att det är riskfritt för verksamheten eller de enskilda.
 - **Proportionalitet.** Ett internt skrivstöd utan personuppgifter behöver en halv sida; ett system som påverkar beslut om enskildas rättigheter behöver en fullständig bedömning.
 
-Metoden är AI-verkstadens rekommendation och bygger på NIST AI RMF 1.0 (frivillig vägledning), AI-förordningens riskbegrepp och etablerad riskhanteringspraxis. Den är inte en standard.
+Metoden är Skillverkets rekommendation och bygger på NIST AI RMF 1.0 (frivillig vägledning), AI-förordningens riskbegrepp och etablerad riskhanteringspraxis. Den är inte en standard.
 
 ## 2. Riskdimensioner och kontrollfrågor
 

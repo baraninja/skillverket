@@ -1,8 +1,8 @@
-# AI-verkstaden: HR och kompetensförsörjning
+# Skillverket: HR och kompetensförsörjning
 
 Kompetensförsörjning, personalanalys, rekrytering, arbetsmiljö, bemanning och organisationsutveckling.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -23,7 +23,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add hr-workforce@ai-verkstaden
+codex plugin add hr-workforce@skillverket
 ```
 
 Gemini CLI:

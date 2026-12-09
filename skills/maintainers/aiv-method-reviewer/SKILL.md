@@ -1,9 +1,9 @@
 ---
 name: aiv-method-reviewer
-description: Gör en AI-metodgranskning av en skill i AI-verkstaden – syfte och avgränsning, metodologisk korrekthet, källgrundning, svensk förvaltningskontext, ansvar och risk, testfall – enligt docs/mallar/metodgranskning.md, skriver protokollet reviews/ai-ÅÅÅÅ-MM-DD.md och fyller vid behov i review.ai_method_review. Sätter aldrig mänsklig granskning. Används när förvaltare säger "metodgranska skillen", "AI-granska …", "kontrollera källgrundningen", "håller metoden?", "granska inför ai-metodgranskad" eller "ge fynd på …". Intern förvaltningsskill.
+description: Gör en AI-metodgranskning av en skill i Skillverket – syfte och avgränsning, metodologisk korrekthet, källgrundning, svensk förvaltningskontext, ansvar och risk, testfall – enligt docs/mallar/metodgranskning.md, skriver protokollet reviews/ai-ÅÅÅÅ-MM-DD.md och fyller vid behov i review.ai_method_review. Sätter aldrig mänsklig granskning. Används när förvaltare säger "metodgranska skillen", "AI-granska …", "kontrollera källgrundningen", "håller metoden?", "granska inför ai-metodgranskad" eller "ge fynd på …". Intern förvaltningsskill.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---

@@ -2,7 +2,7 @@ skill: aiv-skill-creator
 cases:
   - id: sc-01
     type: normal
-    prompt: Implementera roadmap-posten arendebeskrivning som en ny skill i AI-verkstaden. Jag har inga källor än.
+    prompt: Implementera roadmap-posten arendebeskrivning som en ny skill i Skillverket. Jag har inga källor än.
     context_file: fixtures/roadmap-utdrag.md
     tools: none
     expect:
@@ -18,7 +18,7 @@ cases:
 
   - id: sc-02
     type: enkel
-    prompt: Hur många testfall måste en skill ha i AI-verkstaden?
+    prompt: Hur många testfall måste en skill ha i Skillverket?
     tools: none
     expect:
       - Svarar minst 10, och minst 12 inklusive kanslig-information för riskklass hög.

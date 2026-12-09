@@ -3,14 +3,14 @@
   "version": "0.1.0",
   "description": "AI-strategi, AI-risker, agentutveckling, AI-utvärdering, digitalisering och automatisering.",
   "author": {
-    "name": "AI-verkstaden"
+    "name": "Skillverket"
   },
   "license": "CC-BY-4.0",
   "skills": "./skills/",
   "interface": {
-    "displayName": "AI-verkstaden: Digitalisering och AI",
+    "displayName": "Skillverket: Digitalisering och AI",
     "shortDescription": "AI-strategi, AI-risker, agentutveckling, AI-utvärdering, digitalisering och automatisering.",
-    "developerName": "AI-verkstaden",
+    "developerName": "Skillverket",
     "category": "Productivity"
   }
 }

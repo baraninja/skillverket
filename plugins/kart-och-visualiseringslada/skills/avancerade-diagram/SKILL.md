@@ -3,7 +3,7 @@ name: avancerade-diagram
 description: Gör avancerade, publiceringsklara diagram för offentlig sektor från en JSON-specifikation – sankey, treemap, värmekarta och kalenderheatmap, befolkningspyramid med jämförelseår eller framskrivning, solfjäderdiagram och scenariojämförelse, prickdiagram med osäkerhetsintervall, lutningsdiagram, småmultiplar, svärmdiagram, rangdiagram, vattenfall och annoterade linjediagram. Ritar SVG, fristående interaktiv HTML (verktygstips, tangentbord, serieväxling, datatabell, CSV, animering som respekterar reducerad rörelse) samt PNG och PDF med matplotlib. Kontrollerar att summor går ihop, att staplar börjar på noll, att pyramidens andelar stämmer och att osäkerhet visas, och skriver alt-text. Används när någon vill "göra ett sankeydiagram", "visa flöden", "befolkningspyramid", "prognos med osäkerhet", "scenarier", "visa spridningen mellan kommuner", "rangordning över tid" eller vill ha ett interaktivt diagram till webben. Hittar aldrig på värden.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -128,4 +128,4 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: rubriken stöds av data, k
 - `references/interaktivitet-och-tillganglighet.md` – HTML-funktioner, tangentbord, animering, färger, alt-text och datatabell. Läs när diagrammet ska till webben.
 - `references/kvalitetskriterier.md` – checklista för integritet, design och tillgänglighet. Läs vid steg 6.
 - `scripts/diagram.py` – kommandoradsverktyget; `scripts/dv_core.py`, `scripts/dv_render.py`, `scripts/dv_backends.py` – layout, diagramtyper och utdata; `scripts/aiv_design.py` – gemensamma designuttryck, färger och kontrast.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer, gäller alltid.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer, gäller alltid.

@@ -3,14 +3,14 @@
   "version": "0.1.0",
   "description": "Forskning, utredning, omvärldsanalys, litteraturöversikter, kvalitativ analys och faktagranskning.",
   "author": {
-    "name": "AI-verkstaden"
+    "name": "Skillverket"
   },
   "license": "CC-BY-4.0",
   "skills": "./skills/",
   "interface": {
-    "displayName": "AI-verkstaden: Utredning och analys",
+    "displayName": "Skillverket: Utredning och analys",
     "shortDescription": "Forskning, utredning, omvärldsanalys, litteraturöversikter, kvalitativ analys och faktagranskning.",
-    "developerName": "AI-verkstaden",
+    "developerName": "Skillverket",
     "category": "Productivity"
   }
 }

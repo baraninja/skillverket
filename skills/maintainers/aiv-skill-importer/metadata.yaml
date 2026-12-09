@@ -12,7 +12,7 @@ audiences: [ai-utvecklare, verksamhetsutvecklare, jurister]
 example_prompts:
   - Importera validate-data från anthropics/knowledge-work-plugins till datakvalitetsgranskning.
   - Kan vi återanvända den här skillen från GitHub?
-  - Anpassa upstream-skillen localize-skill till AI-verkstaden.
+  - Anpassa upstream-skillen localize-skill till Skillverket.
 inputs:
   - Repo och sökväg till den externa skillen
   - Målskill (ny eller befintlig)

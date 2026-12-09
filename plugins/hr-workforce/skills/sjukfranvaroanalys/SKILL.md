@@ -3,7 +3,7 @@ name: sjukfranvaroanalys
 description: Analyserar sjukfrånvaro på gruppnivå för kommuner, regioner och statliga myndigheter – nyckeltal (sjukfrånvaro i procent av ordinarie arbetstid, korttid, långtid 60 dagar eller mer, frekvens), den lagstadgade redovisningen i årsredovisningen, jämförelser med SKR, Kolada och Försäkringskassan, orsaksanalys kopplad till organisatorisk och social arbetsmiljö samt åtgärder. Används när någon ska skriva sjukfrånvaroavsnittet i årsredovisning eller personalbokslut, förstå varför sjukfrånvaron ökar i en verksamhet, jämföra med andra eller ta fram en handlingsplan. Analyserar aldrig enskilda medarbetares hälsa eller frånvaro och redovisar inte små grupper.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -122,4 +122,4 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: ingen individdata; inga gr
 - `references/begransningar.md` – känsliga uppgifter, små grupper, vad skillen inte gör.
 - `templates/arsredovisning-sjukfranvaro.md` – tabell och text för årsredovisningen.
 - `examples/exempel.md` – exempel: ökande sjukfrånvaro i en fiktiv socialförvaltning.
-- `references/kallor.md` och `references/ai-verkstaden-principer.md` – källförteckning och gemensamma principer.
+- `references/kallor.md` och `references/skillverket-principer.md` – källförteckning och gemensamma principer.

@@ -3,7 +3,7 @@ name: prioriteringsmatris
 description: Stödjer transparent prioritering i offentlig verksamhet – val av metod (nytta/insats-matris, MoSCoW, Eisenhower, kriteriebaserad poängsättning och multikriterieanalys), formulering av kriterier och skalor, viktning med känslighetsanalys och redovisning av osäkerhet. Används när någon ska prioritera mellan projekt, utvecklingsidéer, åtgärder, satsningar eller krav, bygga en prioriteringsmatris eller bedömningsmodell, rangordna förslag inför budget eller verksamhetsplan, eller granska en befintlig prioritering. Varnar för falsk precision och räkneoperationer på ordinalskalor, och skiljer administrativ beredning från politiska avvägningar.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -89,4 +89,4 @@ Ange att: (1) kriterier och vikter ska fastställas av den som har mandat – i 
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `templates/bedomningsmatris.md` – mall.
 - `examples/exempel.md` – exempel: prioritering av digitaliseringsinitiativ.
-- `references/kallor.md` och `references/ai-verkstaden-principer.md`.
+- `references/kallor.md` och `references/skillverket-principer.md`.

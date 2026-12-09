@@ -3,7 +3,7 @@ name: prognosmetodik
 description: Metodstöd för prognoser och framskrivningar i offentlig sektor – syfte och tidshorisont, enkla referensprognoser, trendframskrivning, exponentiell utjämning, ARIMA, befolkningsprognoser (kohort-komponentmetoden), bedömningsmässiga justeringar, scenarier kontra prognos, prognosintervall, utvärdering av träffsäkerhet (MAE, MAPE och deras brister) och dokumentation av antaganden. Används när någon ska göra eller granska en prognos över elever, barn i förskola, äldre, ärenden, kostnader, skatteintäkter eller befolkning, undrar hur säker en prognos är, eller ska använda SCB:s, kommunens eller SKR:s prognoser i planering och budget. Kan ge kod (statsmodels) men redovisar aldrig prognosvärden som beräknade om ingen beräkning har gjorts.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -96,4 +96,4 @@ Gå igenom `references/kvalitetskriterier.md`. Ange att (1) prognosen granskas a
 - `templates/prognosdokumentation.md` – mall för dokumentation av prognos och antaganden.
 - `examples/exempel.md` – exempel: prognos för antal förskolebarn i en kommundel.
 - `references/kallor.md` – metodkällor.
-- `references/ai-verkstaden-principer.md` – gemensamma principer. Gäller alltid.
+- `references/skillverket-principer.md` – gemensamma principer. Gäller alltid.

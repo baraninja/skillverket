@@ -3,7 +3,7 @@ name: ledningssammanfattning
 description: Skriver ledningssammanfattningar på en sida för chefer och förtroendevalda – slutsatsen först, vilket beslut som behövs, viktigaste fakta, alternativ, risker och rekommendation – utan att tappa förbehåll, osäkerheter eller avvikande meningar. Används när någon vill ha en sammanfattning för ledningen, en executive summary, ett PM till ledningsgruppen, en kort version av en rapport eller utredning till nämnden, eller behöver korta ner ett långt underlag till det viktigaste. Kontrollerar siffror mot originalet och anpassar versionen efter om mottagaren är politiker eller tjänstemannaledning.
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -84,4 +84,4 @@ Ange att: (1) författaren eller ansvarig för originalunderlaget ska godkänna 
 - `references/kvalitetskriterier.md` – trohetschecklista och sifferkontroll.
 - `templates/ledningssammanfattning.md` – mall.
 - `examples/exempel.md` – exempel: utredning om lokalförsörjning för förskolan.
-- `references/kallor.md` och `references/ai-verkstaden-principer.md`.
+- `references/kallor.md` och `references/skillverket-principer.md`.

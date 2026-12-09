@@ -1,0 +1,53 @@
+{
+  "metod": "natverk",
+  "band": [
+    5.0,
+    10.0,
+    15.0,
+    20.0
+  ],
+  "enhet": "min",
+  "tackning": {
+    "total": 11044.0,
+    "band": [
+      {
+        "grans": 5.0,
+        "antal": 920.0,
+        "andel": 8.33031510322347
+      },
+      {
+        "grans": 10.0,
+        "antal": 4524.0,
+        "andel": 40.963419051068456
+      },
+      {
+        "grans": 15.0,
+        "antal": 6616.0,
+        "andel": 59.90583122057226
+      },
+      {
+        "grans": 20.0,
+        "antal": 9664.0,
+        "andel": 87.50452734516479
+      }
+    ],
+    "ej_nabar": 0
+  },
+  "median": 12.799999999999994,
+  "p90": 20.799999999999965,
+  "servicepunkter": 2,
+  "granskning": [
+    {
+      "niva": "VARNING",
+      "text": "Alla servicepunkter ligger inom kommunen. Invånare nära kommungränsen kan ha närmare till service i grannkommunen – ta med sådana punkter eller redovisa kanteffekten."
+    },
+    {
+      "niva": "OK",
+      "text": "Källor anges i kartan."
+    },
+    {
+      "niva": "OK",
+      "text": "2 servicepunkter, 576 befolkningspunkter, 11044 invånare."
+    }
+  ]
+}

@@ -3,7 +3,7 @@ name: omvarldsanalys
 description: Planerar omvärldsbevakning och genomför omvärldsanalys för kommun, region eller myndighet – bevakningsplan med områden, källor och frekvens, PESTEL/STEEP som stöd för bredd, svaga signaler, skillnaden mellan trender, drivkrafter och osäkerheter, påverkan–osäkerhetsmatris och syntes till konsekvenser och handlingsalternativ för den egna organisationen. Innehåller en lista över svenska och europeiska offentliga källor (regeringen.se, riksdagen.se, EUR-Lex, myndigheter, SKR, OECD, Eurostat). Används när någon vill "göra en omvärldsanalys", "starta omvärldsbevakning", "ta fram en bevakningsplan", "vilka trender påverkar oss?", "omvärldsanalys inför verksamhetsplanen" eller "sammanfatta vad som händer inom vårt område".
 license: CC-BY-4.0
 metadata:
-  publisher: AI-verkstaden
+  publisher: Skillverket
   version: 0.1.0
   language: sv
 ---
@@ -100,4 +100,4 @@ Se `references/kvalitetskriterier.md`. Minst: syftet styr urvalet; varje observa
 - `references/kvalitetskriterier.md` – checklista före leverans.
 - `templates/bevakningsplan.md`, `templates/omvarldsanalys.md` – mallar.
 - `examples/exempel.md` – exempel: omvärldsanalys för äldreomsorgen i en kommun.
-- `references/kallor.md` – metodkällor. `references/ai-verkstaden-principer.md` – gemensamma principer.
+- `references/kallor.md` – metodkällor. `references/skillverket-principer.md` – gemensamma principer.

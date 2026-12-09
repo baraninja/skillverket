@@ -1,8 +1,8 @@
-# AI-verkstaden: Ledning och verksamhetsutveckling
+# Skillverket: Ledning och verksamhetsutveckling
 
 Verksamhetsstyrning, riskhantering, processutveckling, projektledning, förändringsledning och kvalitetsarbete.
 
-Genererad av AI-verkstadens byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
+Genererad av Skillverkets byggsystem. Redigera inte för hand – ändra i `skills/` i repo-roten.
 
 ## Skills
 
@@ -27,7 +27,7 @@ Codex:
 
 ```
 codex plugin marketplace add baraninja/ai-verkstaden
-codex plugin add management-operations@ai-verkstaden
+codex plugin add management-operations@skillverket
 ```
 
 Gemini CLI:

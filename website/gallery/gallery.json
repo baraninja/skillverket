@@ -1,6 +1,196 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "demos": [
+  {
+   "skill": "demografisk-analys",
+   "skill_name": "Demografisk analys",
+   "category": "data-statistics",
+   "id": "gavle-behov",
+   "title": "Gävle – behov i förskola, skola och äldreomsorg 2025–2040",
+   "description": "Målgrupp × täckningsgrad från Kolada, befolkningsscenarier som band och alternativa täckningsgrader som streckade linjer. Småmultiplar i PNG och Excel.",
+   "expression": "institutionell",
+   "data_sources": [
+    "scb-pxwebapi-2",
+    "scb-befolkningsstatistik",
+    "kolada-api-v3"
+   ],
+   "files": [
+    "gavle-behov.png",
+    "gavle-behov.xlsx"
+   ],
+   "previews": [
+    "forhand-gavle-behov.png"
+   ],
+   "descriptions": {
+    "gavle-behov.xlsx": "Excel-arbetsbok: Sammanfattning (26×8, 0 diagram); Per år (307×8, 0 diagram)"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
+  },
+  {
+   "skill": "demografisk-analys",
+   "skill_name": "Demografisk analys",
+   "category": "data-statistics",
+   "id": "gavle-framskrivning",
+   "title": "Gävle 2025–2040 – kohortkomponentframskrivning med fem scenarier",
+   "description": "Ettårsklasser, antaganden skattade 2021–2025 (rikets dödsrisker med Gävles SMR), scenarier för inflyttning, invandring och dödlighet, jämfört med SCB:s regionala framskrivning 2024 och riksframskrivningen 2026. PNG och Excel med antaganden, komponenter och kontroller.",
+   "expression": "institutionell",
+   "data_sources": [
+    "scb-pxwebapi-2",
+    "scb-befolkningsstatistik",
+    "scb-regional-befolkningsframskrivning-2024",
+    "scb-befolkningsframskrivning-2026"
+   ],
+   "files": [
+    "gavle-framskrivning.png",
+    "gavle-framskrivning.xlsx",
+    "gavle-befolkning.csv"
+   ],
+   "previews": [
+    "forhand-gavle-framskrivning.png"
+   ],
+   "descriptions": {
+    "gavle-framskrivning.xlsx": "Excel-arbetsbok: Sammanfattning (19×6, 0 diagram); Åldersgrupper (85×11, 0 diagram); Komponenter (80×12, 0 diagram); Antaganden (110×12, 0 diagram); Per ålder (106×17, 0 diagram); Jämförelse (37×6, 0 diagram); Kontroller (16×3, 0 diagram)"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
+  },
+  {
+   "skill": "demografisk-analys",
+   "skill_name": "Demografisk analys",
+   "category": "data-statistics",
+   "id": "ragunda-framskrivning",
+   "title": "Ragunda 2025–2040 – femårsklasser för en liten kommun",
+   "description": "Referensbaserad dödlighet och fruktsamhet, utjämnade flyttningar, kalibrering till publicerad folkmängd (SCB:s röjandeskydd 2025) och tre scenarier. PNG och Excel.",
+   "expression": "institutionell",
+   "data_sources": [
+    "scb-pxwebapi-2",
+    "scb-befolkningsstatistik",
+    "scb-regional-befolkningsframskrivning-2024",
+    "scb-befolkningsframskrivning-2026"
+   ],
+   "files": [
+    "ragunda-framskrivning.png",
+    "ragunda-framskrivning.xlsx"
+   ],
+   "previews": [
+    "forhand-ragunda-framskrivning.png"
+   ],
+   "descriptions": {
+    "ragunda-framskrivning.xlsx": "Excel-arbetsbok: Sammanfattning (17×6, 0 diagram); Åldersgrupper (17×11, 0 diagram); Komponenter (14×12, 0 diagram); Antaganden (30×12, 0 diagram); Per ålder (26×5, 0 diagram); Jämförelse (13×6, 0 diagram); Kontroller (14×3, 0 diagram)"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
+  },
+  {
+   "skill": "demografisk-analys",
+   "skill_name": "Demografisk analys",
+   "category": "data-statistics",
+   "id": "ragunda-komponenter",
+   "title": "Ragunda 2001–2025 – befolkningsförändringens komponenter",
+   "description": "Födelseöverskott, inrikes och utrikes flyttnetto per år och per period, med kontroll av balansekvationen och varning för små tal. PNG, Excel och vattenfallsspecifikation för avancerade-diagram.",
+   "expression": "institutionell",
+   "data_sources": [
+    "scb-pxwebapi-2",
+    "scb-befolkningsstatistik"
+   ],
+   "files": [
+    "ragunda-komponenter.png",
+    "ragunda-komponenter.xlsx",
+    "vattenfall.json"
+   ],
+   "previews": [
+    "forhand-ragunda-komponenter.png"
+   ],
+   "descriptions": {
+    "ragunda-komponenter.xlsx": "Excel-arbetsbok: Per år (30×14, 0 diagram); Perioder (7×8, 0 diagram); Kontroller (4×1, 0 diagram)"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
+  },
+  {
+   "skill": "demografisk-analys",
+   "skill_name": "Demografisk analys",
+   "category": "data-statistics",
+   "id": "ragunda-struktur",
+   "title": "Ragunda – försörjningskvot och åldersgrupper, utfall och SCB:s framskrivning",
+   "description": "Publicerad försörjningskvot 2000–2025, SCB:s regionala framskrivning skrafferad till 2040, kontroll mot SCB:s värden och index per åldersgrupp. PNG och Excel.",
+   "expression": "institutionell",
+   "data_sources": [
+    "scb-pxwebapi-2",
+    "scb-demografisk-forsorjningskvot",
+    "scb-regional-befolkningsframskrivning-2024"
+   ],
+   "files": [
+    "ragunda-struktur.png",
+    "ragunda-struktur.xlsx"
+   ],
+   "previews": [
+    "forhand-ragunda-struktur.png"
+   ],
+   "descriptions": {
+    "ragunda-struktur.xlsx": "Excel-arbetsbok: Struktur (12×15, 0 diagram); Index (8×8, 0 diagram); Kontroll mot SCB (30×4, 0 diagram); Kontroller (4×1, 0 diagram)"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
+  },
+  {
+   "skill": "affisch-och-trycksaksdesign",
+   "skill_name": "Affisch- och trycksaksdesign",
+   "category": "visual-communication",
+   "id": "offentlighetsprincipen-folder",
+   "title": "Folder A4 tredelad – så tar du del av allmänna handlingar",
+   "description": "Rullfalsad folder med smalare infälld panel (97 mm), falsmärken och lagrumshänvisningar kontrollerade mot SFS-texten. Tryck-PDF med två sidor, PPTX, tryckrapport och textversion.",
+   "expression": "institutionell",
+   "data_sources": [
+    "tf-1949-105",
+    "osl-2009-400"
+   ],
+   "files": [
+    "folder-tryck.pdf",
+    "folder-utsida.png",
+    "folder.pptx",
+    "folder-tryckrapport.md",
+    "folder-text.md"
+   ],
+   "previews": [
+    "forhand-folder-utsida.png",
+    "forhand-folder-01.png",
+    "forhand-folder-02.png"
+   ],
+   "descriptions": {
+    "folder.pptx": "PowerPoint: 2 bilder, 11.93×8.5 tum"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
+  },
+  {
+   "skill": "affisch-och-trycksaksdesign",
+   "skill_name": "Affisch- och trycksaksdesign",
+   "category": "visual-communication",
+   "id": "oppet-hus-affisch",
+   "title": "Affisch A3 – öppet hus på biblioteket (fiktivt exempel)",
+   "description": "Typografisk affisch med färgfält, när/var i stor stil, uppmaning, QR-kod med adress i klartext och språkversioner på engelska och finska. Tryck-PDF med 3 mm utfall och skärmärken, skärm-PDF, SVG, redigerbar PPTX, tryckrapport och textversion.",
+   "expression": "redaktionell",
+   "data_sources": [],
+   "files": [
+    "oppet-hus-tryck.pdf",
+    "oppet-hus-skarm.pdf",
+    "oppet-hus.png",
+    "oppet-hus.svg",
+    "oppet-hus.pptx",
+    "oppet-hus-tryckrapport.md",
+    "oppet-hus-text.md"
+   ],
+   "previews": [
+    "forhand-oppet-hus.png"
+   ],
+   "descriptions": {
+    "oppet-hus.pptx": "PowerPoint: 1 bilder, 11.93×16.77 tum"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
+  },
   {
    "skill": "avancerade-diagram",
    "skill_name": "Avancerad datavisualisering",
@@ -382,6 +572,93 @@
    "renderer_note": null
   },
   {
+   "skill": "deso-regso-kartor",
+   "skill_name": "Kartor på DeSO och RegSO",
+   "category": "visual-communication",
+   "id": "ekonomisk-standard-regso",
+   "title": "Låg ekonomisk standard per RegSO i Uppsala kommun 2024",
+   "description": "Koroplet med naturliga brytpunkter på RegSO-nivå. PNG via matplotlib (fungerar i Copilots kodmiljö).",
+   "expression": "institutionell",
+   "data_sources": [
+    "scb-pxwebapi-2",
+    "scb-deso-regso"
+   ],
+   "files": [
+    "ekonomisk-standard-regso.png"
+   ],
+   "previews": [
+    "forhand-ekonomisk-standard-regso.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "deso-regso-kartor",
+   "skill_name": "Kartor på DeSO och RegSO",
+   "category": "visual-communication",
+   "id": "regso-oversikt",
+   "title": "Uppsala kommuns 61 RegSO – översiktskarta med register",
+   "description": "Numrerade RegSO med SCB:s namn, grannfärgning, inzoomning och register i två spalter. SVG.",
+   "expression": "datadriven",
+   "data_sources": [
+    "scb-deso-regso"
+   ],
+   "files": [
+    "regso-oversikt.svg"
+   ],
+   "previews": [
+    "forhand-regso-oversikt.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "deso-regso-kartor",
+   "skill_name": "Kartor på DeSO och RegSO",
+   "category": "visual-communication",
+   "id": "utbildning-deso",
+   "title": "Eftergymnasial utbildning per DeSO i Uppsala kommun 2025",
+   "description": "Koroplet med kvantiler, RegSO-gränser, inzoomning på centralorten med RegSO-namn, högsta och lägsta områden. SVG.",
+   "expression": "datadriven",
+   "data_sources": [
+    "scb-pxwebapi-2",
+    "scb-deso-regso"
+   ],
+   "files": [
+    "utbildning-deso.svg"
+   ],
+   "previews": [
+    "forhand-utbildning-deso.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "deso-regso-kartor",
+   "skill_name": "Kartor på DeSO och RegSO",
+   "category": "visual-communication",
+   "id": "utbildning-deso-interaktiv",
+   "title": "Eftergymnasial utbildning per DeSO – interaktiv HTML",
+   "description": "Samma karta som fristående HTML med verktygstips, tangentbordsfokus och datatabell.",
+   "expression": "datadriven",
+   "data_sources": [
+    "scb-pxwebapi-2",
+    "scb-deso-regso"
+   ],
+   "files": [
+    "utbildning-deso.html"
+   ],
+   "previews": [
+    "forhand-utbildning-deso.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
    "skill": "dokumentdesign",
    "skill_name": "Dokumentdesign och rapportlayout i Word",
    "category": "visual-communication",
@@ -393,12 +670,18 @@
    "files": [
     "beslutsunderlag-exempelkommun.docx"
    ],
-   "previews": [],
+   "previews": [
+    "forhand-beslutsunderlag-exempelkommun-01.png",
+    "forhand-beslutsunderlag-exempelkommun-02.png",
+    "forhand-beslutsunderlag-exempelkommun-03.png",
+    "forhand-beslutsunderlag-exempelkommun-04.png",
+    "forhand-beslutsunderlag-exempelkommun-05.png"
+   ],
    "descriptions": {
     "beslutsunderlag-exempelkommun.docx": "Word-dokument: 50 stycken, 2 tabeller, 2 bilder. Rubriker: Sammanfattning; Bakgrund; Alternativ; Kostnad per alternativ; Bedömning och rekommendation; Risker och osäkerheter; Konsekvenser; Noter"
    },
    "status": "ok",
-   "renderer_note": null
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "dokumentdesign",
@@ -414,12 +697,16 @@
    "files": [
     "hemtjanst-kortrapport.docx"
    ],
-   "previews": [],
+   "previews": [
+    "forhand-hemtjanst-kortrapport-01.png",
+    "forhand-hemtjanst-kortrapport-02.png",
+    "forhand-hemtjanst-kortrapport-03.png"
+   ],
    "descriptions": {
     "hemtjanst-kortrapport.docx": "Word-dokument: 30 stycken, 1 tabeller, 1 bilder. Rubriker: Sammanfattning; Kostnad per hemtjänsttagare; Beviljade timmar; Tolkning och förbehåll; Noter"
    },
    "status": "ok",
-   "renderer_note": null
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "excel-rapport",
@@ -433,12 +720,19 @@
    "files": [
     "budget-exempelkommun.xlsx"
    ],
-   "previews": [],
+   "previews": [
+    "forhand-budget-exempelkommun-01.png",
+    "forhand-budget-exempelkommun-02.png",
+    "forhand-budget-exempelkommun-03.png",
+    "forhand-budget-exempelkommun-04.png",
+    "forhand-budget-exempelkommun-05.png",
+    "forhand-budget-exempelkommun-06.png"
+   ],
    "descriptions": {
     "budget-exempelkommun.xlsx": "Excel-arbetsbok: Översikt (62×13, 4 diagram); Utfall (12×12, 1 diagram); Budget (12×12, 0 diagram); Avvikelse (13×12, 1 diagram); Data (101×4, 0 diagram); Om data (37×3, 0 diagram)"
    },
    "status": "ok",
-   "renderer_note": null
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "excel-rapport",
@@ -454,12 +748,19 @@
    "files": [
     "hemtjanst-kolada.xlsx"
    ],
-   "previews": [],
+   "previews": [
+    "forhand-hemtjanst-kolada-01.png",
+    "forhand-hemtjanst-kolada-02.png",
+    "forhand-hemtjanst-kolada-03.png",
+    "forhand-hemtjanst-kolada-04.png",
+    "forhand-hemtjanst-kolada-05.png",
+    "forhand-hemtjanst-kolada-06.png"
+   ],
    "descriptions": {
     "hemtjanst-kolada.xlsx": "Excel-arbetsbok: Översikt (59×13, 4 diagram); Kostnad (17×10, 1 diagram); Täckning 80+ (16×9, 1 diagram); Timmar (17×9, 1 diagram); Data (148×7, 0 diagram); Om data (42×3, 0 diagram)"
    },
    "status": "ok",
-   "renderer_note": null
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "grafisk-profil",
@@ -482,7 +783,7 @@
     "exempelkommun-mall.pptx": "PowerPoint: 3 bilder, 13.33×7.5 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "grafisk-profil",
@@ -518,12 +819,14 @@
    "files": [
     "exempelkommun-mall.docx"
    ],
-   "previews": [],
+   "previews": [
+    "forhand-exempelkommun-mall-01.png"
+   ],
    "descriptions": {
     "exempelkommun-mall.docx": "Word-dokument: 10 stycken, 0 tabeller, 0 bilder. Rubriker: Rubrik 1 – avsnitt; Rubrik 2 – underavsnitt; Rubrik 3 – del av underavsnitt"
    },
    "status": "ok",
-   "renderer_note": null
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "infografik",
@@ -547,7 +850,7 @@
     "befolkning-sverige-2025.pptx": "PowerPoint: 1 bilder, 8.27×11.69 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "infografik",
@@ -571,7 +874,7 @@
     "bostadsbyggande-isometrisk.pptx": "PowerPoint: 1 bilder, 11.69×8.27 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "infografik",
@@ -596,7 +899,55 @@
     "lagstiftningskedjan-tidslinje.pptx": "PowerPoint: 1 bilder, 13.33×7.5 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
+  },
+  {
+   "skill": "interaktivt-utbildningsmaterial",
+   "skill_name": "Interaktivt utbildningsmaterial",
+   "category": "visual-communication",
+   "id": "klarsprak-kort",
+   "title": "Skriv så att mottagaren förstår – kort klarspråksmodul",
+   "description": "Tre avsnitt med före/efter-exempel, frågor och ett scenario. Framsteg sparas valfritt i webbläsaren (localStorage) – aldrig på en server.",
+   "expression": "pedagogisk",
+   "data_sources": [
+    "spraklagen-2009-600",
+    "klarsprak-isof"
+   ],
+   "files": [
+    "klarsprak-kort.html",
+    "klarsprak-kort.md",
+    "klarsprak-kort-kontroll.md"
+   ],
+   "previews": [
+    "forhand-klarsprak-kort.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "interaktivt-utbildningsmaterial",
+   "skill_name": "Interaktivt utbildningsmaterial",
+   "category": "visual-communication",
+   "id": "offentlighet-och-sekretess",
+   "title": "Offentlighet och sekretess – grunder (utbildningsmodul)",
+   "description": "Fristående HTML-modul med fem avsnitt, kunskapsfrågor med återkoppling per alternativ, ett förgrenat scenario om en begäran om allmän handling, ordlista, källor, utskriftsläge med facit och utkastbanderoll tills modulen är sakgranskad. Ingen nätverkstrafik, ingen spårning.",
+   "expression": "institutionell",
+   "data_sources": [
+    "tf-1949-105",
+    "osl-2009-400"
+   ],
+   "files": [
+    "offentlighet-sekretess.html",
+    "offentlighet-sekretess.md",
+    "offentlighet-sekretess-kontroll.md"
+   ],
+   "previews": [
+    "forhand-offentlighet-sekretess.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
   },
   {
    "skill": "kartvisualisering",
@@ -746,6 +1097,103 @@
    "renderer_note": null
   },
   {
+   "skill": "powerbi-rapportdesign",
+   "skill_name": "Rapportdesign i Power BI",
+   "category": "visual-communication",
+   "id": "dax-hemtjanst",
+   "title": "DAX-måttbibliotek för hemtjänstuppföljning (fiktivt)",
+   "description": "19 mått – volym, andel utförd tid, kontinuitet, förändring i procentenheter, rullande 12 månader, hittills i år, jämförelse med riket, mål, status, statustext och dynamisk alt-text – som .dax för DAX-frågevyn med dokumentation.",
+   "expression": "institutionell",
+   "data_sources": [],
+   "files": [
+    "hemtjanst-matt.dax",
+    "hemtjanst-matt.md",
+    "hemtjanst-matt.html"
+   ],
+   "previews": [
+    "forhand-hemtjanst-matt.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "powerbi-rapportdesign",
+   "skill_name": "Rapportdesign i Power BI",
+   "category": "visual-communication",
+   "id": "pbir-hemtjanst",
+   "title": "Experimentellt PBIR-skelett för hemtjänstrapporten (fiktiv)",
+   "description": "EXPERIMENTELLT. Rapportmapp i PBIR-format med tema, tre sidor och 25 platshållare med position, alt-text och tabbordning, packad som zip. Validerad mot Microsofts PBIR-scheman men inte öppnad i Power BI Desktop.",
+   "expression": "institutionell",
+   "data_sources": [],
+   "files": [
+    "hemtjanstuppfoljning_exempelkommun.Report.zip"
+   ],
+   "previews": [],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "powerbi-rapportdesign",
+   "skill_name": "Rapportdesign i Power BI",
+   "category": "visual-communication",
+   "id": "skiss-hemtjanst",
+   "title": "Rapportskiss för hemtjänstrapporten (fiktiv)",
+   "description": "Tre sidor – översikt, kontinuitet och kvalitet, Om data – i rutnät med typsymboler, tabbordning, alt-texter och granskning av överlapp, utsnitt, status och tillgänglighet.",
+   "expression": "institutionell",
+   "data_sources": [],
+   "files": [
+    "hemtjanst-skiss.html"
+   ],
+   "previews": [
+    "forhand-hemtjanst-skiss.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "powerbi-rapportdesign",
+   "skill_name": "Rapportdesign i Power BI",
+   "category": "visual-communication",
+   "id": "tema-datadriven",
+   "title": "Power BI-tema från designuttrycket datadriven",
+   "description": "Rapporttema utan grafisk profil, gjort av Skillverkets uttryck datadriven, med dataColors kontrollerade för kontrast och förväxling vid nedsatt färgseende.",
+   "expression": "datadriven",
+   "data_sources": [],
+   "files": [
+    "tema-datadriven.json",
+    "tema-datadriven.html"
+   ],
+   "previews": [
+    "forhand-tema-datadriven.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "powerbi-rapportdesign",
+   "skill_name": "Rapportdesign i Power BI",
+   "category": "visual-communication",
+   "id": "tema-exempelkommun",
+   "title": "Power BI-tema från Exempelkommuns grafiska profil (fiktiv)",
+   "description": "Rapporttema (.json) gjort av den fiktiva profilen, kontrollerat mot fältlistan i Microsofts temaschema 2.160, med kontrasttabell, varningar och en förhandsvisad rapportsida.",
+   "expression": "institutionell",
+   "data_sources": [],
+   "files": [
+    "tema-exempelkommun.json",
+    "tema-exempelkommun.html"
+   ],
+   "previews": [
+    "forhand-tema-exempelkommun.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
    "skill": "presentationsdesign",
    "skill_name": "Presentationsdesign och visuell berättelse",
    "category": "visual-communication",
@@ -771,7 +1219,7 @@
     "keynote.pptx": "PowerPoint: 11 bilder, 13.33×7.5 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "presentationsdesign",
@@ -799,7 +1247,7 @@
     "namndunderlag.pptx": "PowerPoint: 11 bilder, 13.33×7.5 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "presentationsforbattring",
@@ -828,7 +1276,7 @@
     "innan.pptx": "PowerPoint: 7 bilder, 10.0×7.5 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "presentationsforbattring",
@@ -856,7 +1304,74 @@
     "efter-automatiskt.pptx": "PowerPoint: 7 bilder, 10.0×7.5 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
+  },
+  {
+   "skill": "tillganglighetskartor",
+   "skill_name": "Tillgänglighets- och restidskartor",
+   "category": "visual-communication",
+   "id": "bibliotek-exempelkommun",
+   "title": "Cykeltid till närmaste bibliotek i ett fiktivt gångnät med en älv som barriär",
+   "description": "Nätverksavstånd med Dijkstra, restid i minuter vid 15 km/h, rasteriserade isokroner och vägnätet ovanpå. Fiktiva data. Interaktiv HTML.",
+   "expression": "datadriven",
+   "data_sources": [],
+   "files": [
+    "bibliotek-exempelkommun.html",
+    "bibliotek-exempelkommun.json"
+   ],
+   "previews": [
+    "forhand-bibliotek-exempelkommun.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "tillganglighetskartor",
+   "skill_name": "Tillgänglighets- och restidskartor",
+   "category": "visual-communication",
+   "id": "forskolor-ostersund",
+   "title": "Avstånd fågelvägen till närmaste förskola i Östersunds kommun 2025",
+   "description": "Cirkelzoner klippta mot kommunen, barn 0–4 år per km-ruta, inzoomning på tätorten och befolkningsviktad täckning. SVG.",
+   "expression": "datadriven",
+   "data_sources": [
+    "scb-oppna-geodata-forskolor",
+    "scb-oppna-geodata-rutor",
+    "scb-deso-regso"
+   ],
+   "files": [
+    "forskolor-ostersund.svg",
+    "forskolor-ostersund-rutor.csv"
+   ],
+   "previews": [
+    "forhand-forskolor-ostersund.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "tillganglighetskartor",
+   "skill_name": "Tillgänglighets- och restidskartor",
+   "category": "visual-communication",
+   "id": "forskolor-ostersund-deso",
+   "title": "Samma analys med DeSO-befolkning jämnt fördelad – metodjämförelse",
+   "description": "Barn 0–4 år per DeSO (SCB TAB6574) fördelade på ett punktnät visar hur befolkningsplaceringen ändrar resultatet. PNG via matplotlib.",
+   "expression": "datadriven",
+   "data_sources": [
+    "scb-oppna-geodata-forskolor",
+    "scb-pxwebapi-2",
+    "scb-deso-regso"
+   ],
+   "files": [
+    "forskolor-ostersund-deso.png"
+   ],
+   "previews": [
+    "forhand-forskolor-ostersund-deso.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
   },
   {
    "skill": "visuell-granskning",
@@ -886,7 +1401,7 @@
     "bristfallig.pptx": "PowerPoint: 6 bilder, 13.33×7.5 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "visuell-granskning",
@@ -904,6 +1419,46 @@
    ],
    "previews": [
     "forhand-svg-granskning.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "visuell-kommunikationsstrategi",
+   "skill_name": "Visuell identitet i kommunikationsplanering",
+   "category": "visual-communication",
+   "id": "kris-vattenlacka",
+   "title": "Visuell brief – kokningsrekommendation efter vattenläcka (fiktiv)",
+   "description": "Krisbrief med institutionellt uttryck, SMS, krissida, sociala medier och lappar i trapphus, språkversioner, karta med textbeskrivning och samordnad granskning.",
+   "expression": "institutionell",
+   "data_sources": [],
+   "files": [
+    "kris-vattenlacka.html",
+    "kris-vattenlacka.md"
+   ],
+   "previews": [
+    "forhand-kris-vattenlacka.png"
+   ],
+   "descriptions": {},
+   "status": "ok",
+   "renderer_note": null
+  },
+  {
+   "skill": "visuell-kommunikationsstrategi",
+   "skill_name": "Visuell identitet i kommunikationsplanering",
+   "category": "visual-communication",
+   "id": "rekrytering-hemtjanst",
+   "title": "Visuell brief – rekrytering till hemtjänsten (fiktiv)",
+   "description": "Brief för en kampanj i sociala medier, webb, stortavlor och infoskärmar med illustrativt uttryck inom Exempelkommuns profil, jämfört med redaktionellt och pedagogiskt, moodboard i ord och färg och bildtabell. Granskningen flaggar ett foto där samtycke inte är bekräftat.",
+   "expression": "illustrativ",
+   "data_sources": [],
+   "files": [
+    "rekrytering-hemtjanst.html",
+    "rekrytering-hemtjanst.md"
+   ],
+   "previews": [
+    "forhand-rekrytering-hemtjanst.png"
    ],
    "descriptions": {},
    "status": "ok",
@@ -930,7 +1485,7 @@
     "arendesystem-gantt.pptx": "PowerPoint: 1 bilder, 13.33×7.5 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "visuella-diagram",
@@ -956,7 +1511,7 @@
     "bygglov-simbana.pptx": "PowerPoint: 1 bilder, 26.13×9.51 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "visuella-diagram",
@@ -979,7 +1534,7 @@
     "forsorjningsstod-tjanstekarta.pptx": "PowerPoint: 1 bilder, 13.33×7.5 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "visuella-diagram",
@@ -1003,7 +1558,72 @@
     "socialforvaltning-organisation.pptx": "PowerPoint: 1 bilder, 13.33×7.5 tum"
    },
    "status": "ok",
-   "renderer_note": "Förhandsvisning av pptx är AI-verkstadens approximativa rendering, inte PowerPoints."
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
+  },
+  {
+   "skill": "visuellt-workshopmaterial",
+   "skill_name": "Visuellt workshop- och mötesmaterial",
+   "category": "visual-communication",
+   "id": "etjanst-workshop",
+   "title": "Workshop om en ny e-tjänst – fyra arbetsblad och facilitatorsbilder",
+   "description": "Intressentkarta, påverkan–intresse, kundresa med känslokurva och prickröstning med slumpad ordning i A3 liggande. Utskriftsfärdig PDF, SVG per blad, redigerbar PPTX, draw.io för digital whiteboard och facilitatorsbilder 16:9.",
+   "expression": "pedagogisk",
+   "data_sources": [],
+   "files": [
+    "etjanst-arbetsblad.pdf",
+    "intressenter.svg",
+    "paverkan.svg",
+    "kundresa.svg",
+    "prickrostning.svg",
+    "etjanst-arbetsblad.pptx",
+    "etjanst-arbetsblad.drawio",
+    "etjanst-facilitator.pptx"
+   ],
+   "previews": [
+    "forhand-intressenter.png",
+    "forhand-kundresa.png",
+    "forhand-prickrostning.png",
+    "forhand-etjanst-facilitator-01.png",
+    "forhand-etjanst-facilitator-02.png",
+    "forhand-etjanst-facilitator-03.png",
+    "forhand-etjanst-facilitator-04.png",
+    "forhand-etjanst-facilitator-05.png",
+    "forhand-etjanst-facilitator-06.png"
+   ],
+   "descriptions": {
+    "etjanst-arbetsblad.pptx": "PowerPoint: 4 bilder, 16.54×11.69 tum",
+    "etjanst-facilitator.pptx": "PowerPoint: 6 bilder, 13.33×7.5 tum"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
+  },
+  {
+   "skill": "visuellt-workshopmaterial",
+   "skill_name": "Visuellt workshop- och mötesmaterial",
+   "category": "visual-communication",
+   "id": "planeringsdag-a4",
+   "title": "Planeringsdag – retro, SWOT och prioriteringsmatris i A4",
+   "description": "Tre arbetsblad i A4 liggande med institutionellt uttryck. Utskriftsfärdig PDF, redigerbar PPTX och draw.io.",
+   "expression": "institutionell",
+   "data_sources": [],
+   "files": [
+    "planeringsdag.pdf",
+    "retro.svg",
+    "swot.svg",
+    "prioritering.svg",
+    "planeringsdag.pptx",
+    "planeringsdag.drawio"
+   ],
+   "previews": [
+    "forhand-swot.png",
+    "forhand-prioritering.png",
+    "forhand-retro.png"
+   ],
+   "descriptions": {
+    "planeringsdag.pptx": "PowerPoint: 3 bilder, 11.69×8.27 tum"
+   },
+   "status": "ok",
+   "renderer_note": "Förhandsbilder av Office-filer är renderade med LibreOffice och kan skilja sig något från Microsoft Office."
   },
   {
    "skill": "webbpresentation",

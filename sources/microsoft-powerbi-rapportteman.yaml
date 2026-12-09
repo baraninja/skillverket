@@ -1,0 +1,22 @@
+id: microsoft-powerbi-rapportteman
+title: Use report themes in Power BI / Create custom report themes in Power BI Desktop
+author_org: Microsoft
+url: https://learn.microsoft.com/en-us/power-bi/create-reports/report-themes-create-custom
+type: officiell-vagledning
+normative_status: etablerad-praxis
+published: '2026-08-31'
+version: ms.date 2026-08-31 (båda sidorna), kontrollerade 2026-12-08
+license_or_reuse: Microsofts dokumentation – hänvisa, återge inte.
+last_checked: '2026-12-08'
+next_check: '2027-06-08'
+supports_skills:
+- powerbi-rapportdesign
+supports_claims:
+- En temafil i JSON kräver bara egenskapen name; övriga egenskaper ärvs från bastemat
+- Temat har fyra huvuddelar – temafärger (dataColors, good/neutral/bad, maximum/center/minimum/null), strukturfärger (t.ex. firstLevelElements, background, tableAccent), textklasser (callout, title, header, label m.fl.) och visualStyles
+- Power BI validerar temat mot ett JSON-schema vid import och avvisar fält som inte känns igen
+- Temafärgernas namn (t.ex. good, neutral, bad) kan returneras från ett DAX-mått för villkorsstyrd formatering med formatet Fältvärde
+- Visuella element som formaterats manuellt behåller sin formatering tills de återställs till standard
+- Villkorsstyrd formatering kan inte läggas i ett tema
+limitations: Beskriver inte alla visualStyles-egenskaper – de finns i JSON-schemat (källan microsoft-powerbi-temaschema). Sidan om att använda teman ligger på https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-report-themes.
+verification_status: verified

@@ -1,0 +1,25 @@
+{
+  "_kommentar": "Fiktivt exempel (Exempelkommun/Norrby). Datum, adress och telefonnummer är påhittade och märkta som exempel.",
+  "produkt": "affisch",
+  "format": "A3",
+  "utfall_mm": 3,
+  "skarmarken": true,
+  "uttryck": "redaktionell",
+  "lasavstand_m": {"rubrik": 4, "fakta": 2, "brodtext": 1, "qr": 0.5},
+  "innehall": {
+    "etikett": "Öppet hus",
+    "rubrik": "Välkommen till nya biblioteket i Norrby",
+    "underrubrik": "Se de nya lokalerna, låna en bok och träffa personalen.",
+    "nar": "Lördag 17 april 2027, kl. 11–15",
+    "var": "Norrby bibliotek, Torggatan 4",
+    "punkter": ["Sagostund kl. 11.30 och 13.30", "Visning av makerspace", "Kaffe och saft"],
+    "uppmaning": "Fri entré – ingen anmälan",
+    "qr": {"url": "https://www.exempelkommun.se/bibliotek", "text": "Hela programmet"},
+    "kontakt": "Frågor? Ring 0123-45 67 89 (exempelnummer)",
+    "avsandare": "Exempelkommun (fiktivt exempel)",
+    "sprakversioner": [
+      {"sprak": "English", "kod": "en", "text": "Open house at the new library, Saturday 17 April, 11 am – 3 pm. Free entry."},
+      {"sprak": "Suomi", "kod": "fi", "text": "Avoimet ovet uudessa kirjastossa lauantaina 17.4. klo 11–15. Vapaa pääsy."}
+    ]
+  }
+}

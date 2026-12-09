@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Validera en grafisk profil (designtokens i JSON) och exportera den till Office, webb och diagram.
 
-Del av AI-verkstadens skill grafisk-profil. Licens CC BY 4.0.
+Del av Skillverkets skill grafisk-profil. Licens CC BY 4.0.
 
 Underkommandon:
   validera   Kontrollerar kontrast (WCAG 2.2), färgseende i paletten, typsnitt med reserv och obligatoriska fält.
@@ -351,7 +351,7 @@ def export_pptx(t: dict, out: Path) -> list[str]:
                 key in {"display", "h1"}, font=font, color=c["text"] if key != "small" else c["muted"])
         y += Emu(int(Pt(size) * 1.75))
     prs.core_properties.title = f"{t['name']} – presentationsmall"
-    prs.core_properties.subject = "Mall genererad från grafisk profil (AI-verkstaden, grafisk-profil)"
+    prs.core_properties.subject = "Mall genererad från grafisk profil (Skillverket, grafisk-profil)"
     prs.core_properties.language = "sv-SE"
     prs.save(out)
     notes.append("Spara som PowerPoint-mall (.potx) i PowerPoint om ni vill dela den som organisationsmall.")
@@ -492,7 +492,7 @@ def export_docx(t: dict, out: Path) -> list[str]:
     doc.add_paragraph("Ett framhävt citat i formatmallen Quote.", style="Quote")
     doc.add_paragraph("Källa: formatmallen Källa för källhänvisningar under figurer och tabeller.", style="Källa")
     doc.core_properties.title = f"{t['name']} – dokumentmall"
-    doc.core_properties.subject = "Mall genererad från grafisk profil (AI-verkstaden, grafisk-profil)"
+    doc.core_properties.subject = "Mall genererad från grafisk profil (Skillverket, grafisk-profil)"
     doc.save(out)
     return ["Spara som Word-mall (.dotx) i Word om den ska användas som organisationsmall."]
 
@@ -501,7 +501,7 @@ def export_docx(t: dict, out: Path) -> list[str]:
 
 def export_css(t: dict) -> str:
     c, f = t["colors"], t["fonts"]
-    lines = [f"/* Designtokens för {t['name']} – genererade av AI-verkstadens grafisk-profil. */", ":root {"]
+    lines = [f"/* Designtokens för {t['name']} – genererade av Skillverkets grafisk-profil. */", ":root {"]
     for k, v in c.items():
         lines.append(f"  --color-{k}: {v};")
     lines.append(f"  --color-on-primary: {readable_text(c['primary'], c['text'], c['background'])};")
@@ -560,7 +560,7 @@ def mpl_style(t: dict) -> dict:
 
 
 def mplstyle_text(style: dict) -> str:
-    out = [f"# matplotlib-stil för {style['profil']} (AI-verkstaden, grafisk-profil)"]
+    out = [f"# matplotlib-stil för {style['profil']} (Skillverket, grafisk-profil)"]
     for k, v in style["rcParams"].items():
         if isinstance(v, list):
             v = ", ".join(v)
@@ -779,7 +779,7 @@ footer {{ margin-top: 56px; padding: 26px 0 40px; border-top: 1px solid var(--ch
 <tbody>{contrast_rows}</tbody></table>
 <h3>Anmärkningar</h3><ul class="issues">{issues}</ul></section>
 </main>
-<footer><div class="wrap">Genererad av AI-verkstadens skill grafisk-profil. Profilens källa: {src_line or 'ej angiven'}.
+<footer><div class="wrap">Genererad av Skillverkets skill grafisk-profil. Profilens källa: {src_line or 'ej angiven'}.
 Version {esc(str(t['version']))}. Kontrollera alltid mot organisationens egen grafiska manual.</div></footer>
 </body>
 </html>

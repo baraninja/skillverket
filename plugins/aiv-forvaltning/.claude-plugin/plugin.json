@@ -1,10 +1,10 @@
 {
   "name": "aiv-forvaltning",
   "version": "0.1.0",
-  "displayName": "AI-verkstaden: Förvaltning av AI-verkstaden (intern)",
-  "description": "Interna skills för att utveckla, granska, testa och publicera AI-verkstaden. Visas inte i den publika katalogen som verksamhetsskills.",
+  "displayName": "Skillverket: Förvaltning av Skillverket (intern)",
+  "description": "Interna skills för att utveckla, granska, testa och publicera Skillverket. Visas inte i den publika katalogen som verksamhetsskills.",
   "author": {
-    "name": "AI-verkstaden"
+    "name": "Skillverket"
   },
   "homepage": "https://github.com/baraninja/ai-verkstaden",
   "repository": "https://github.com/baraninja/ai-verkstaden",

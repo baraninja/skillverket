@@ -52,7 +52,7 @@ Utan statistiker eller kodverktyg: föreslå viktning som en möjlighet och besk
 
 - Svar på en Likertfråga är ordinala: ordningen är känd, men avståndet mellan stegen är det inte.
 - Debatten: en sida (t.ex. Jamieson 2004) betonar ordinala metoder (fördelning, median, icke-parametriska test). Norman (2010) visar att parametriska metoder ofta är robusta även för Likertdata, särskilt för index av flera frågor.
-- Praktisk rekommendation (AI-verkstadens): visa alltid fördelningen; sammanfatta med andel positiva (t.ex. 4–5 på en femgradig skala) – den är lätt att förstå; använd medelvärde som komplement och för index; säg vilken sammanfattning som använts och varför. Jämför inte medelvärden mellan frågor med olika antal skalsteg.
+- Praktisk rekommendation (Skillverkets): visa alltid fördelningen; sammanfatta med andel positiva (t.ex. 4–5 på en femgradig skala) – den är lätt att förstå; använd medelvärde som komplement och för index; säg vilken sammanfattning som använts och varför. Jämför inte medelvärden mellan frågor med olika antal skalsteg.
 - "Nöjd kund-index" och liknande omräkningar till 0–100 ska redovisas med formel.
 
 ## 5. Konfidensintervall för andelar
