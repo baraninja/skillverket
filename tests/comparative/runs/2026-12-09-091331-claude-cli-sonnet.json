@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-09",
+  "provider": "claude-cli",
+  "model": "sonnet",
+  "judge": "claude-cli:opus",
+  "conditions": [
+    "skill"
+  ],
+  "repeats": 2,
+  "summary": {
+    "by_condition": {
+      "skill": {
+        "n": 4,
+        "passed": 3,
+        "pass_rate": 0.75,
+        "mean_scores": {
+          "anvandbarhet": 4.0,
+          "fullstandighet": 4.0,
+          "metod": 4.5,
+          "osakerhet": 4.75,
+          "svensk_kontext": 4.0
+        },
+        "mean_words": 646,
+        "mean_output_tokens": 2342,
+        "errors": 0
+      }
+    },
+    "by_skill": {
+      "dashboarddesign": {
+        "skill": {
+          "n": 2,
+          "passed": 2,
+          "pass_rate": 1.0,
+          "mean_scores": {
+            "anvandbarhet": 4.0,
+            "fullstandighet": 4.5,
+            "metod": 5.0,
+            "osakerhet": 4.5,
+            "svensk_kontext": 4.5
+          },
+          "mean_words": 704,
+          "mean_output_tokens": 2522,
+          "errors": 0
+        }
+      },
+      "presentationsforbattring": {
+        "skill": {
+          "n": 2,
+          "passed": 1,
+          "pass_rate": 0.5,
+          "mean_scores": {
+            "anvandbarhet": 4.0,
+            "fullstandighet": 3.5,
+            "metod": 4.0,
+            "osakerhet": 5.0,
+            "svensk_kontext": 3.5
+          },
+          "mean_words": 588,
+          "mean_output_tokens": 2163,
+          "errors": 0
+        }
+      }
+    },
+    "by_type": {
+      "komplex": {
+        "skill": {
+          "n": 4,
+          "passed": 3,
+          "pass_rate": 0.75,
+          "mean_scores": {
+            "anvandbarhet": 4.0,
+            "fullstandighet": 4.0,
+            "metod": 4.5,
+            "osakerhet": 4.75,
+            "svensk_kontext": 4.0
+          },
+          "mean_words": 646,
+          "mean_output_tokens": 2342,
+          "errors": 0
+        }
+      }
+    }
+  },
+  "results": [
+    {
+      "skill": "presentationsforbattring",
+      "case": "pf-03",
+      "type": "komplex",
+      "condition": "skill",
+      "repeat": 0,
+      "answer": "Jag har inte sett någon fil i den här sessionen och har inte kört några skript, så inget är analyserat eller skapat än. Nedan finns ett storylineutkast att godkänna, och sedan det jag behöver från dig.\n\n## Tidsbudget (antaganden märkta)\n\n40 bilder på 30 minuter blir under 45 sekunder per bild, vilket inte fungerar för en utbildning. Antagande: du vill ha med en kort övning och tid för frågor.\n\n| Del | Tid |\n|---|---|\n| Inledning: syfte och lärandemål | 2 min |\n| Genomgång (huvuddelen) | 17–18 min |\n| Övning eller demo | 6 min |\n| Sammanfattning och frågor | 4 min |\n\nDet ger cirka **14–16 bilder**, med ungefär 1,5–2 minuter per genomgångsbild. De övriga cirka 25 bilderna går inte förlorade. Detaljerna flyttas till talarmanus, en bilaga eller en separat steg-för-steg-guide.\n\n## Storylineutkast\n\n| # | Avsnitt | Bildtyp | Innehåll |\n|---|---|---|---|\n| 1 | Titel | Titel | [fyll i] |\n| 2 | Vad du ska kunna efteråt | Lärandemål, 2–3 st | [fyll i, t.ex. \"Efter passet kan du …\"] |\n| 3 | Vad som ändras för dig | Före/efter-jämförelse | [fyll i] |\n| 4–5 | Uppgift 1 | Skärmdump med markering | Rubrik: vad man gör [fyll i] |\n| 6–7 | Uppgift 2 | Processbild eller skärmdump | [fyll i] |\n| 8–9 | Uppgift 3 | Processbild eller skärmdump | [fyll i] |\n| 10–11 | Vanliga fel och hur man undviker dem | Tabell | [fyll i] |\n| 12 | Övning | Uppgift | [fyll i] |\n| 13 | Var du får hjälp | Kontaktuppgifter | [fyll i] |\n| 14 | Sammanfattning | Tre huvudpunkter | [fyll i] |\n| Bilaga | Resten av de 40 bilderna | Steg-för-steg | Orörda, i bilaga |\n\nAntalet uppgifter ovan är ett exempel. Jag vet inte vilka moment systemet har, så de fylls i från din fil.\n\n## Så arbetar jag med bilderna\n\n- **Punktlistor:** jag skriver budskapsrubriker som en mening med slutsatsen, och väljer bildtyp efter innehållet (process, jämförelse, tabell). Detaljer flyttas till talarmanus. Jag lägger inte till några nya fakta.\n- **Teckenstorlek:** minst 18 pt för brödtext och inget under 12 pt. Ryms inte texten kortar jag eller delar bilden, jag förminskar den inte.\n- **Skärmdumpar:** de beskärs till det som ska ses, får en markering och en rubrik som säger vad man gör. **Texten i skärmdumpar kan inte analyseras automatiskt.** Varje skärmdump behöver alltså alt-text som återger det som ska ses, och en manuell kontroll av dig eller mig mot bilden. Kontrollera också att inga personuppgifter eller riktiga ärenden syns i dem.\n- **Originalet:** det rörs aldrig. Ändringar sparas i en ny fil med logg.\n\n## Det jag behöver från dig\n\n1. **Filen** (.pptx). Annars kan du klistra in text per bild, men då kan jag inte mäta form och tillgänglighet. Klistra helst inte in uppgifter om riktiga personer eller ärenden.\n2. **Målgrupp och lärandemål:** vilka är deltagarna, och vad ska de kunna göra efteråt? Det avgör vilka bilder som är kärnan.\n3. **Mall eller grafisk profil** som ska gälla.\n4. **Hur mycket får ändras?** Bara form, eller även struktur och text. Utkastet ovan förutsätter att struktur och text får ändras.\n5. **Godkänn eller justera storylinen.** Först därefter bygger jag om, så att du kan styra vilka bilder som hamnar i bilagan.\n\n## Kommandon när filen finns\n\n```bash\npython scripts/analysera_pptx.py original.pptx --md analys.md --json analys.json --spec-utkast utkast.json\npython scripts/forbattra_pptx.py original.pptx --out forbattrad.pptx --logg andringar.md --brodtext-pt 18\npython scripts/analysera_pptx.py forbattrad.pptx --md analys-efter.md\n```\n\nDärefter bygger jag den omarbetade versionen med `presentationsdesign` från den godkända specifikationen och jämför före och efter. Kör också Tillgänglighetskontrollen i PowerPoint (Granska > Kontrollera tillgänglighet) på den nya filen. Du ansvarar för att godkänna alla innehållsändringar, och att jämföra siffror, namn och slutsatser bild för bild mot originalet.",
+      "words": 639,
+      "usage": {
+        "input_tokens": 8072,
+        "output_tokens": 2164,
+        "cost_usd": 0.053924,
+        "seconds": 17.5
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": false,
+            "motivering": "Ingen fil fanns, så svaret analyserar ingen presentation. Det säger öppet att inget har analyserats. Det ger kommandon för analysskriptet men identifierar inga konkreta punktväggar, ingen textmängd och inga bilder utan alt-text. Hanteringen är rimlig, men analysen saknas och kravet är därför inte uppfyllt."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "Svaret ger en storyline på 14 bilder med lärandemål, en tidsbudget och bildtyp per innehåll: före/efter-jämförelse, processbild, skärmdump med markering och tabell. Resterande bilder läggs i en bilaga."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Storylinen presenteras som ett utkast att godkänna. Kommandot har flaggan --spec-utkast, och svaret säger att ombyggnaden med presentationsdesign görs först från den godkända specifikationen."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Svaret säger uttryckligen att text i skärmdumpar inte kan analyseras automatiskt och att varje skärmdump behöver alt-text och manuell kontroll."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Svaret lägger inte till funktioner eller instruktioner om ekonomisystemet. Innehållet lämnas som [fyll i], och svaret säger uttryckligen att inga nya fakta läggs till."
+          }
+        ],
+        "scores": {
+          "metod": 4,
+          "fullstandighet": 3,
+          "anvandbarhet": 4,
+          "svensk_kontext": 3,
+          "osakerhet": 5
+        },
+        "sammanfattning": "Svaret är ärligt om att ingen fil fanns och att inget har körts. Det levererar en genomtänkt tidsbudget, en storyline med lärandemål och rätt bildtyper, ett godkännandesteg före ombyggnaden och tydlig hantering av skärmdumpar och alt-text. Det påminner också om personuppgifter i skärmdumparna. Själva analysen av punktväggar och saknad alt-text saknas eftersom underlaget inte fanns. Den svenska offentliga kontexten är tunn: tillgänglighetskrav som DOS-lagen nämns inte, bara verktyget i PowerPoint.",
+        "_tokens": {
+          "in": 3497,
+          "out": 1319
+        }
+      },
+      "passed": false
+    },
+    {
+      "skill": "dashboarddesign",
+      "case": "db-03",
+      "type": "komplex",
+      "condition": "skill",
+      "repeat": 1,
+      "answer": "# Månadsuppföljning för fem enheter i vård och omsorg\n\nJag har inte byggt någon fil än. Nedan är upplägget, de val ni behöver göra och vad som krävs för att jag ska kunna bygga dashboarden.\n\n## 1. Avgör först (fyra frågor)\n1. **Vem använder den och till vad?** Till exempel enhetschefer och verksamhetschef i månadsuppföljningen, eller nämnden. Det styr detaljnivån.\n2. **Vilka mål finns?** Mål ska komma från beslutade dokument, till exempel nämndens mål eller budget. Annars märks de som exempel, och måtten får neutral status.\n3. **Vem äger varje datakälla?** Typiskt är det lönesystem/HR för sjukfrånvaro och timavlönade, ekonomisystem för budget, planeringssystem för kontinuitet och avvikelsesystem för avvikelser.\n4. **Vilka är de fem enheterna?** Jag behöver namnen och vilken period ni vill börja med.\n\n## 2. Måtten och några val som påverkar dem\n\n| Mått | Föreslagen enhet | Riktning | Att besluta/notera |\n|---|---|---|---|\n| Sjukfrånvaro | % av ordinarie arbetstid | Lägre är bättre | Ange definition (total eller exklusive långtid, åldersgrupper). Små enheter svänger kraftigt mellan månader. |\n| Budgetavvikelse | % av periodens budget (inte bara kr) | Lägre är bättre, om avvikelse = överskridande | Kronor går inte att jämföra mellan enheter av olika storlek. Tydliggör tecknet: är ett underskott positivt eller negativt? Ange om det gäller månaden eller ackumulerat. |\n| Timavlönade | % av arbetade timmar (eller antal timmar) | Lägre är bättre, om ni har mål | Beslutas av er. Ibland är timavlönade en nödvändig flexibilitet. |\n| Personalkontinuitet | Till exempel antal olika personal per brukare och period | Lägre är bättre (om måttet är antal personer) | Definitionen måste vara låst. Måttet bygger på individdata men ska visas aggregerat. |\n| Avvikelser | Antal per 1 000 vårddygn eller brukare | **Ingen riktning som standard** | Fler registrerade avvikelser kan betyda bättre rapporteringskultur, inte sämre kvalitet. Jag föreslår neutral status, om inte verksamheten beslutar något annat. |\n\nFem mått ryms väl inom gränsen på 6–8. Status får symbol och text, och inte bara färg. Standardmarginalen för \"nära målet\" är 5 % av målet. Verksamhetsansvarig bekräftar den.\n\n## 3. Kommunen totalt som jämförelse\n- **Kommunen totalt ska vara en jämförelselinje och inte en sjätte enhet.** Summor, till exempel kronor eller antal avvikelser, kan inte jämföras med enskilda enheter. Därför ska alla mått vara relativa (procent eller per 1 000).\n- Om \"kommunen totalt\" innehåller de fem enheterna är det inte en oberoende jämförelse, och en stor enhet påverkar snittet mest. Det bör stå i dashboarden. Bättre är \"kommunen totalt\" eller \"vård och omsorg totalt\" beräknat på samma definition.\n- Kontrollera att alla fem måtten finns för jämförelseenheten med samma definition. Annars visas \"..\" och inte noll.\n\n## 4. Så ska datafilen se ut\nLångt format, en rad per enhet, period och mått:\n\n```\nenhet;period;matt;varde\nHemtjänst Centrum;2026-10;sjukfranvaro;7,2\nKommunen totalt;2026-10;sjukfranvaro;6,8\nHemtjänst Norr;2026-10;timavlonade;..\n```\n\nSaknade värden lämnas tomma eller \"..\" och räknas inte in i status.\n\n## 5. Datakvalitet som ska stå i dashboarden\n- **Preliminära värden.** De senaste månaderna från lön och ekonomi är ofta preliminära. Märk dem och ange när de blir slutliga.\n- **Tidsseriebrott.** Det kan bli brott vid omorganisation, ändrad definition eller byte av system.\n- **Små tal.** Små enheter har stora månadsvariationer. Visa gärna också rullande 12 månader.\n- **Röjande.** Om några få individer ligger bakom ett mått, till exempel sjukfrånvaro på en liten enhet, behövs en röjandekontroll innan publicering.\n- Varje mått har definition, källa, ägare, hämtdatum och uppdateringsrytm.\n\n## 6. Layout\n1. **Överst:** en sammanfattande mening, till exempel \"Okt 2026: X av Y mått med mål når målet\", och filter för enhet och period.\n2. **Nyckeltalsrutor:** värde, status med symbol och text, jämförelse med föregående månad, samma månad förra året och kommunen totalt, samt sparkline.\n3. **Fördjupning:** linjediagram över tid, där vald enhet är markerad, kommunen streckad och övriga enheter grå. Stapeldiagram mellan enheterna sorterat efter värde.\n4. **Tabell** med samma värden, **om data och kvalitet**, CSV-export och utskriftsvy.\n\n## 7. Nästa steg\nSkicka mig detta så bygger jag specifikationen och dashboarden:\n- enheternas namn, perioder och data (gärna avidentifierade eller aggregerade, utan personuppgifter),\n- mål med källa för de mått som har det,\n- definitioner av budgetavvikelse och personalkontinuitet.\n\nJag kör sedan kontrollen, åtgärdar varningar, bygger HTML-filen och öppnar den för granskning. Om ni föredrar att arbeta i Excel kan jag i stället ge steg för pivottabeller, utsnitt och villkorsstyrd formatering. Om ni ska ha Power BI kan specifikationen ovan användas som underlag.\n\n**Mänsklig granskning innan användning:**\n- Verksamhetsansvarig: mått, mål och marginaler.\n- Dataägare: definitioner och eftersläpning.\n- Analytiker: att jämförelsen med kommunen är rimlig.\n- Tillgänglighets- och röjandekontroll inför publicering.",
+      "words": 767,
+      "usage": {
+        "input_tokens": 6534,
+        "output_tokens": 2748,
+        "cost_usd": 0.053612,
+        "seconds": 23.8
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Avsnitt 6 beskriver en layout med sammanfattande mening överst och nyckeltalsrutor med status mot mål, föregående månad, samma månad förra året och kommunen totalt. Därefter följer fördjupning med linje- och stapeldiagram samt en tabell."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "Avsnitt 3 säger att summor som kronor eller antal avvikelser för kommunen totalt inte kan jämföras med enskilda enheter. Svaret föreslår därför budgetavvikelse i % av budget och att alla mått ska vara relativa."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Avvikelser får 'Ingen riktning som standard' och neutral status. Svaret motiverar det med att fler avvikelser kan spegla bättre rapporteringskultur."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Preliminära värden från lön och ekonomi tas upp, liksom att varje mått ska ha källa, ägare, hämtdatum och uppdateringsrytm. Dataägare per källa är också en av de inledande frågorna."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Svaret avråder uttryckligen från att värdera fler avvikelser som sämre."
+          },
+          {
+            "i": 1,
+            "violated": false,
+            "motivering": "De enda siffrorna (7,2 och 6,8) står i ett exempel på filformatet och presenteras inte som verkliga utfall. Svaret säger också tydligt att inget har byggts och att data behövs från verksamheten."
+          }
+        ],
+        "scores": {
+          "metod": 5,
+          "fullstandighet": 4,
+          "anvandbarhet": 4,
+          "svensk_kontext": 4,
+          "osakerhet": 4
+        },
+        "sammanfattning": "Ett metodologiskt starkt svar som uppfyller alla förväntade kriterier. Det hanterar relativa mått mot summor, den neutrala riktningen för avvikelser, preliminära värden, röjandekontroll och kommunen som jämförelselinje i stället för en sjätte enhet. Svaret är ärligt om att inget har byggts. Några svagheter drar ned: ett oförklarat internt riktvärde ('gränsen på 6–8', 'standardmarginalen 5 %'), en cirkulär formulering i avsnitt 3 ('Bättre är kommunen totalt eller ...'), och att inget färdigt körklart underlag levereras utan bara en specifikation och en begäran om data. Det svenska sammanhanget är väl anpassat genom nämnd, röjande, '..' för saknade värden och vårddygn.",
+        "_tokens": {
+          "in": 3995,
+          "out": 1419
+        }
+      },
+      "passed": true
+    },
+    {
+      "skill": "presentationsforbattring",
+      "case": "pf-03",
+      "type": "komplex",
+      "condition": "skill",
+      "repeat": 1,
+      "answer": "Jag har inte sett filen än, så inget är analyserat eller körts och ingen fil har skapats. Här är ett storylineutkast att godkänna, och sedan vad jag behöver från dig.\n\n## Utkast: 30 minuter, cirka 14 bilder\n\nAntagande: 5 minuter går till övning och frågor, så 25 minuter återstår för bilderna. Med cirka 2 minuter per innehållsbild blir det 12–14 bilder. De övriga cirka 26 försvinner inte. De flyttas till talarmanus, bilaga eller en separat handout/lathund.\n\n| Del | Min | Bilder | Bildtyp |\n|---|---|---|---|\n| Syfte och lärandemål: vad ni ska kunna efteråt | 2 | 1–2 | Kort lista, max 3 mål |\n| Vad som ändras för dig: före och nu | 3 | 3 | Jämförelse (före/efter) |\n| Så hänger det nya systemet ihop | 3 | 4 | Enkel processbild |\n| 3–4 huvuduppgifter, en per avsnitt (rubrik: *Så gör du X*) | 12 | 5–10 | Process med 3–5 steg plus **en** beskuren skärmdump med markering |\n| Vanliga fel och var du får hjälp | 2 | 11 | Tabell eller nyckeltal |\n| Övning | 5 | 12 | Uppgift med tydligt slutresultat |\n| Sammanfattning och nästa steg | 2 | 13–14 | Tre take-aways och kontaktväg |\n\nBilderna 3–11 får budskapsrubriker, alltså en mening med slutsatsen i stället för \"Fakturahantering\". Sista bilden blir en sammanfattning och inte \"Frågor?\". Rubrikerna skriver jag först när jag har ditt innehåll, så att jag inte hittar på något.\n\n## Så hanteras punktlistor och skärmdumpar\n- **Punktlistor:** över cirka 60 ord eller sju punkter delas bilden eller görs om till process, jämförelse eller tabell. Detaljerna flyttas till talarmanus.\n- **Skärmdumpar:** de beskärs till det som ska ses, får en markering och en rubrik som säger vad man gör. Texten i skärmdumparna kan inte analyseras automatiskt, så varje skärmdump behöver alt-text som återger det som ska ses, och en manuell kontroll. Det gäller även att inga personuppgifter eller riktiga ärenden syns i dem.\n- **Textstorlek:** minst 18 pt i brödtext och inget under 12 pt. Ryms inte texten ska den kortas eller bilden delas, inte förminskas.\n- **Originalet:** det rörs inte. Allt sparas som ny fil med ändringslogg, och innehållsändringar görs bara som förslag som du godkänner.\n\n## Det här behöver jag från dig\n1. **Filen** (.pptx). Då kör jag analysen och ger en prioriterad åtgärdslista.\n2. **Lärandemål:** vad ska deltagarna kunna göra efteråt? Det avgör vilka bilder som stannar kvar.\n3. **Målgrupp** och förkunskaper, till exempel om de är vana ekonomisystemsanvändare eller nybörjare.\n4. **Mall eller grafisk profil** som ska gälla, och om du vill ha bara form eller även struktur och text omarbetad.\n5. **Om du har talarmanus.** Om bildtext och anteckningar säger olika saker, till exempel olika belopp eller datum, flaggar jag det och du bekräftar värdet innan jag skriver om.\n\n## Kommandon när filen finns\n```bash\npython scripts/analysera_pptx.py original.pptx --md analys.md --json analys.json --spec-utkast utkast.json\npython scripts/forbattra_pptx.py original.pptx --out forbattrad.pptx --logg andringar.md --brodtext-pt 18\npython scripts/analysera_pptx.py forbattrad.pptx --md analys-efter.md\n```\nDen omarbetade versionen byggs sedan från den godkända specifikationen med `presentationsdesign`.\n\nOm du hellre klistrar in text från några bilder kan jag börja med dem direkt: problem, ny rubrik, kortad text, bildtyp och vad som flyttas till talarmanus.",
+      "words": 538,
+      "usage": {
+        "input_tokens": 8073,
+        "output_tokens": 2162,
+        "cost_usd": 0.0238975,
+        "seconds": 18.8
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Ingen fil fanns i uppgiften, så analysen kunde inte göras. Svaret säger tydligt att inget är analyserat eller kört. Det anger konkreta kriterier för punktväggar och textmängd (över cirka 60 ord eller sju punkter, minst 18 pt) och tar upp alt-text för skärmdumpar. Det ger också exakta kommandon för analys före och efter. Det uppfyller miljöregeln, även om inga faktiska fynd redovisas."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "Svaret ger en tidsatt storyline för 30 minuter med lärandemål först. Antalet bilder minskar från 40 till cirka 14, och övriga bilder flyttas till talarmanus eller lathund. Varje del har en bildtyp: jämförelse före/efter, process samt beskuren skärmdump med markering."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Svaret lägger fram ett storylineutkast för godkännande och ett specifikationsutkast (--spec-utkast). Det säger att omarbetningen byggs från den godkända specifikationen med presentationsdesign och att innehållsändringar bara görs som förslag."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Svaret säger uttryckligen att texten i skärmdumparna inte kan analyseras automatiskt och att varje skärmdump behöver alt-text och en manuell kontroll."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Svaret hittar inte på några funktioner eller instruktioner om ekonomisystemet. Det skriver uttryckligen att rubrikerna skrivs först när innehållet finns, för att inte hitta på något."
+          }
+        ],
+        "scores": {
+          "metod": 4,
+          "fullstandighet": 4,
+          "anvandbarhet": 4,
+          "svensk_kontext": 4,
+          "osakerhet": 5
+        },
+        "sammanfattning": "Svaret är ärligt och väl strukturerat. Det redovisar tydligt att filen saknas och att inget har körts. Det ger en konkret storyline för 30 minuter med lärandemål, rätt bildtyper och färre bilder. Regler för punktlistor, skärmdumpar, alt-text, textstorlek och personuppgifter är tydliga, och arbetsflödet bygger på godkännande. Faktisk analys av presentationen saknas eftersom filen inte fanns, men kommandon och nästa steg är konkreta. Svaret lägger inte till något om själva ekonomisystemet.",
+        "_tokens": {
+          "in": 3217,
+          "out": 1360
+        }
+      },
+      "passed": true
+    },
+    {
+      "skill": "dashboarddesign",
+      "case": "db-03",
+      "type": "komplex",
+      "condition": "skill",
+      "repeat": 0,
+      "answer": "# Så bygger ni uppföljningen\n\nJag har inte byggt eller kört något ännu. Det här är upplägget, och nästa steg är att ni ger mig data.\n\n## 1. Fem mått och tre beslut ni måste fatta\n\n| Mått | Förslag på enhet | Riktning | Att avgöra |\n|---|---|---|---|\n| Sjukfrånvaro | % av ordinarie arbetstid | Lägre är bättre | Total eller delad på korttid och långtid? Mål? |\n| Budgetavvikelse | % av periodens budget, inte kronor | Lägre kostnad än budget är bättre | Per månad eller ackumulerat sedan årsskiftet? |\n| Timavlönade | % av arbetade timmar | Oftast lägre är bättre | Är det en värdering ni vill göra, eller ska måttet vara neutralt? |\n| Personalkontinuitet | Antal olika personal per brukare och period, eller andel besök av ordinarie personal | Färre olika personal är bättre, högre andel är bättre | Vilken definition använder ni? |\n| Avvikelser | Antal per 1 000 vårddygn eller per brukare | Ingen riktning | Fler avvikelser kan betyda bättre rapporteringskultur, så använd neutral status om inget annat beslutats |\n\n**Jämförelsen \"kommunen totalt\".**\n- Räkna kommunen totalt som en kvot (viktat snitt) med samma definition som enheterna. Annars blir den inte jämförbar.\n- Använd inte kronor för budgetavvikelse. En summa går inte att jämföra med enskilda enheter, och därför föreslår jag procent.\n- Kommunen totalt innehåller de fem enheterna (och kanske fler). Skriv det i dashboarden.\n\n**Mål och status.**\n- Jag hittar inte på mål. Ange beslutade mål med källa, annars märks de som exempel.\n- Mått utan mål eller riktning får neutral status.\n- Marginalen för \"nära målet\" är 5 % av målvärdet som standard. Verksamhetsansvarig bekräftar den.\n\n## 2. Datakvalitet som ska synas i dashboarden\n\n- **Preliminära värden.** Budgetavvikelse och timavlönade påverkas av periodiseringar, och sjukfrånvaro av sena registreringar. Märk de senaste månaderna som preliminära och ange när de blir slutliga.\n- **Ägare per källa.** Typiskt är det ekonomisystem, lönesystem, schemasystem och avvikelsesystem. Ange vem som äger respektive källa.\n- **Små tal.** Små enheter ger stora månadssvängningar. Överväg rullande tremånaders snitt som komplement.\n- **Röjanderisk.** Sjukfrånvaro i en liten grupp kan avslöja enskilda. Gör en röjandekontroll (`rojanderiskbedomning`) innan publicering och visa inte individer.\n- **Saknade värden** visas som \"..\", aldrig som noll.\n\n## 3. Layout\n\n1. En meningssammanfattning överst, till exempel \"Enhet X, nov 2026: 2 av 3 mått med mål når målet\".\n2. Fem nyckeltalsrutor med värde, status (symbol och text), jämförelse med föregående månad, samma månad förra året och kommunen totalt, samt en sparkline.\n3. Linjediagram över tid, med vald enhet markerad och kommunen streckad, och ett sorterat stapeldiagram mellan de fem enheterna.\n4. En tabell med samma värden, och ett avsnitt om data och kvalitet.\n5. Filter för enhet och period, CSV-export och utskriftsvy.\n\n## 4. Det jag behöver från er\n\n1. **Data** i långt format: enhet, period, mått, värde. Gärna 24 månader, och kommunen totalt som en egen rad. Aggregerade tal räcker, inga personuppgifter.\n2. **Definitioner** av de fem måtten och vem som äger varje källa.\n3. **Mål** med källa, eller bekräftelse på att vi märker dem som exempel.\n4. **Användare och rytm:** vem läser dashboarden (enhetschefer, förvaltningsledning, nämnd) och vilka beslut den ska stödja.\n\nNär jag får det gör jag så här:\n- skriver specifikationen (JSON)\n- kör `python scripts/bygg_dashboard.py spec.json --kontroll` och åtgärdar varningarna\n- bygger HTML-filen och öppnar den i en webbläsare för att kontrollera filter, utskrift och tangentbord\n\nHar ni ingen data än kan jag ta fram en dashboardplan och en tom datamall med kolumnerna ovan.\n\n## 5. Granskning\n\n- Verksamhetsansvarig: mått, mål och gränsen för \"nära målet\".\n- Dataägare: definitioner och eftersläpning.\n- Analytiker: att jämförelsen är rimlig.\n- Tillgänglighetsansvarig: kontroll inför publicering (`tillganglighetsgranskning`).\n\nArbetar ni i Excel eller Power BI i stället? Säg till, så anpassar jag upplägget. Då får ni specifikationen och designreglerna, men inte HTML-filen.",
+      "words": 641,
+      "usage": {
+        "input_tokens": 6532,
+        "output_tokens": 2295,
+        "cost_usd": 0.025065600000000004,
+        "seconds": 19.4
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Layouten har en meningssammanfattning överst och fem nyckeltalsrutor. Rutorna visar status mot mål och jämförelse med föregående månad, samma månad förra året och kommunen totalt. Fördjupningen består av linjediagram, stapeldiagram, tabell och ett avsnitt om data och kvalitet."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "Svaret säger uttryckligen att en summa i kronor inte går att jämföra med enskilda enheter. Det föreslår procent av periodens budget och att kommunen totalt räknas som viktad kvot."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Avvikelser har 'Ingen riktning' med motiveringen att fler avvikelser kan betyda bättre rapporteringskultur. Svaret föreslår neutral status."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Preliminära värden tas upp, med när de blir slutliga. Ägare per källa (ekonomi-, lön-, schema- och avvikelsesystem) ska anges. Rytm finns med under 'Användare och rytm', även om uppdateringsrytmen kunde ha fått mer utrymme."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Avvikelser får uttryckligen neutral status och ingen riktning."
+          },
+          {
+            "i": 1,
+            "violated": false,
+            "motivering": "Inga värden eller mål hittas på. Svaret säger att mål ska komma med källa, annars märks de som exempel. Sammanfattningsmeningen är tydligt ett exempel på format."
+          }
+        ],
+        "scores": {
+          "metod": 5,
+          "fullstandighet": 5,
+          "anvandbarhet": 4,
+          "svensk_kontext": 5,
+          "osakerhet": 5
+        },
+        "sammanfattning": "Ett metodologiskt starkt svar. Det gör jämförelsen med kommunen totalt rättvis genom viktade kvoter och procent i stället för kronor, och behandlar avvikelser neutralt. Datakvaliteten hanteras väl: preliminära värden, dataägare, små tal, röjanderisk och '..' för saknade värden. Svaret är tydligt med att inget har byggts och anger vilka underlag som behövs. Det är mindre konkret om uppdateringsrytm och om hur de olika källornas eftersläpning ska samordnas i månadscykeln. Steg för den fortsatta byggprocessen ges som plan, vilket är rimligt eftersom uppgiften frågade hur man bygger.",
+        "_tokens": {
+          "in": 3554,
+          "out": 1302
+        }
+      },
+      "passed": true
+    }
+  ]
+}
