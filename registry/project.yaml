@@ -2,8 +2,8 @@
 name: skillverket
 display_name: Skillverket
 description:
-  sv: "Skillverket – en öppen, kvalitetssäkrad och leverantörsoberoende marketplace för AI-färdigheter i offentlig sektor."
-  en: "Skillverket – an open, quality-assured and vendor-independent marketplace for AI skills in the public sector."
+  sv: "Skillverket är en öppen och leverantörsoberoende samling AI-färdigheter för offentlig sektor. Här hittar du exempel, metodstöd och återanvändbara skills som kan inspirera, användas och vidareutvecklas i olika AI-miljöer."
+  en: "Skillverket is an open, vendor-independent collection of AI skills for the public sector. It provides practical examples, reusable reference implementations and methodological guidance that can be used, adapted and extended across AI platforms."
 version: 0.1.0            # marketplace-version (semver). Höjs vid varje release.
 github_repo: baraninja/skillverket   # ändras om repositoryt flyttas till en organisation
 default_branch: main

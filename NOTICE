@@ -19,8 +19,14 @@ Statistiska centralbyrån (SCB)
   för analyser. Värden från SCB anges "Källa: SCB" när de återges oförändrade
   och "Egen bearbetning av data från SCB" när de är bearbetade.
 
+Sveriges Kommuner och Regioner (SKR)
+  shared/assets/geodata/omradeskoder.csv innehåller SKR:s kommungruppsindelning
+  (2023) och DEGURBA-klassning, hämtade via SCB:s kodkopplingar.
+
 Kolada (RKA)
-  Galleriet innehåller värden hämtade från Koladas öppna API. Koladas villkor
+  Galleriet (website/gallery/) och testunderlag (skills/visual-communication/
+  */tests/demo/) innehåller värden hämtade från Koladas öppna API, och
+  omradeskoder.csv innehåller Koladas regionnamn (kolumnen kolada_namn). Koladas villkor
   gäller: källangivelsen är "Källa: Kolada" för oförändrade värden och
   "Egen bearbetning av data från Kolada" för egna bearbetningar. Projektets
   licenser omfattar inte Koladas data.

@@ -8,7 +8,7 @@
                 många löv under samma förälder.
 * route_orth()– ortogonal ruttning som väljer den kandidat som inte korsar andra figurer.
 
-Licens CC BY 4.0 (Skillverket).
+Licens Apache-2.0 (Skillverket).
 """
 from __future__ import annotations
 

@@ -1,7 +1,37 @@
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: Apache-2.0 AND MIT
+# SPDX-FileCopyrightText: Project Nayuki (QR Code generator library, MIT)
+# SPDX-FileCopyrightText: Skillverkets bidragsgivare (bearbetning, Apache-2.0)
+#
+# Bearbetad från Project Nayukis "QR Code generator library", python/qrcodegen.py
+# (https://github.com/nayuki/QR-Code-generator, commit 9a217d443937f60cc56c1458c39a211d7f2d3af5).
+# Reed–Solomon-beräkningen, format- och versionsinformationen, placeringen av kodord och
+# maskvalet följer originalets struktur. Originalets licensnotis:
+#
+# Copyright (c) Project Nayuki. (MIT License)
+# https://www.nayuki.io/page/qr-code-generator-library
+#
+# Permission is hereby granted, free of charge, to any person obtaining a copy of
+# this software and associated documentation files (the "Software"), to deal in
+# the Software without restriction, including without limitation the rights to
+# use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+# the Software, and to permit persons to whom the Software is furnished to do so,
+# subject to the following conditions:
+#
+# * The above copyright notice and this permission notice shall be included in
+#   all copies or substantial portions of the Software.
+#
+# * The Software is provided "as is", without warranty of any kind, express or
+#   implied, including but not limited to the warranties of merchantability,
+#   fitness for a particular purpose and noninfringement. In no event shall the
+#   authors or copyright holders be liable for any claim, damages or other
+#   liability, whether in an action of contract, tort or otherwise, arising from,
+#   out of or in connection with the Software or the use or other dealings in the
+#   Software.
+
 """Skillverkets QR-kodare: QR-koder (modell 2) i byte-läge, version 1–10, utan externa paket.
 
-Skriven från grunden efter den publika beskrivningen av QR-formatet (ISO/IEC 18004): Reed–Solomon
+Bearbetad från Project Nayukis QR Code generator library (MIT, se filhuvudet). Implementerar QR-formatet
+(ISO/IEC 18004): Reed–Solomon
 över GF(256) med polynomet 0x11D, blockindelning och interfoliering per version och felkorrigerings-
 nivå, BCH-kodad format- och versionsinformation samt maskval med de fyra straffreglerna.
 
@@ -16,7 +46,7 @@ Exempel:
 Begränsning: högst version 10 (cirka 213 byte på nivå M). Längre innehåll ger ValueError –
 korta adressen i stället. Testa alltid den tryckta koden med två olika mobiler.
 
-Licens CC BY 4.0 (Skillverket).
+Licens: Apache-2.0 för Skillverkets bearbetning och MIT för originalet (se filhuvudet).
 """
 from __future__ import annotations
 

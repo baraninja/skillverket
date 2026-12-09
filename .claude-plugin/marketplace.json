@@ -1,13 +1,13 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "skillverket",
-  "description": "Skillverket – en öppen, kvalitetssäkrad och leverantörsoberoende marketplace för AI-färdigheter i offentlig sektor.",
+  "description": "Skillverket är en öppen och leverantörsoberoende samling AI-färdigheter för offentlig sektor. Här hittar du exempel, metodstöd och återanvändbara skills som kan inspirera, användas och vidareutvecklas i olika AI-miljöer.",
   "owner": {
     "name": "Skillverket (förvaltningsgrupp under bildande)"
   },
   "metadata": {
     "version": "0.1.0",
-    "description": "Skillverket – en öppen, kvalitetssäkrad och leverantörsoberoende marketplace för AI-färdigheter i offentlig sektor."
+    "description": "Skillverket är en öppen och leverantörsoberoende samling AI-färdigheter för offentlig sektor. Här hittar du exempel, metodstöd och återanvändbara skills som kan inspirera, användas och vidareutvecklas i olika AI-miljöer."
   },
   "plugins": [
     {

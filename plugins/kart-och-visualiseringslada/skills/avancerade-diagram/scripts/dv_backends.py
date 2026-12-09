@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: Apache-2.0
 """Baksidor som ritar en Scene: SVG (CLI), fristående interaktiv HTML (inline SVG + JS, utan CDN) och
-PNG/PDF via matplotlib (fungerar i Copilots kodmiljö). Licens CC BY 4.0, Skillverket.
+PNG/PDF via matplotlib (fungerar i Copilots kodmiljö). Licens Apache-2.0, Skillverket.
 """
 from __future__ import annotations
 

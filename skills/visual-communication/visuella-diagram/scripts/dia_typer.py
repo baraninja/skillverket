@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Byggare per diagramtyp för diagram.py. Varje byggare ritar i d.c (lokala koordinater) och sätter d.mermaid.
 
-Licens CC BY 4.0 (Skillverket).
+Licens Apache-2.0 (Skillverket).
 """
 from __future__ import annotations
 

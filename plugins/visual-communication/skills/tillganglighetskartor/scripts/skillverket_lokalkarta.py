@@ -12,7 +12,7 @@ Innehåll
 * Kartelement: rubrik, teckenförklaring, skalstock, norrpil och källrader.
 
 Används av skillsen deso-regso-kartor och tillganglighetskartor. Källa: shared/scripts/skillverket_lokalkarta.py
-i Skillverket. Licens CC BY 4.0.
+i Skillverket. Licens Apache-2.0.
 """
 from __future__ import annotations
 

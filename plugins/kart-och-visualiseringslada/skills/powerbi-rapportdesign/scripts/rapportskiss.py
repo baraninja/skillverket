@@ -14,7 +14,7 @@ Exempel:
     python rapportskiss.py --exempel > spec.json
 
 Specifikationens fält beskrivs i references/rapportspecifikation.md och templates/rapportspecifikation.json.
-Endast Pythons standardbibliotek och skillverket_design. Inga nätverksanrop. Licens CC BY 4.0, Skillverket.
+Endast Pythons standardbibliotek och skillverket_design. Inga nätverksanrop. Licens Apache-2.0, Skillverket.
 """
 from __future__ import annotations
 

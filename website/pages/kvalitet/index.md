@@ -1,8 +1,29 @@
 # Kvalitet och granskning
 
-Skillverket ska vara ett pålitligt stöd. Därför visar vi öppet hur långt kvalitetssäkringen har kommit för varje skill, och vi märker aldrig något som granskat utan belägg.
+Skillverket är ett öppet exempelbibliotek. En skill kan publiceras som exempel innan den är funktionellt testad eller granskad av människa – men det ska alltid framgå vad som är verifierat, vilka begränsningar som finns och hur mogen skillen är. Vi märker aldrig något som granskat utan belägg.
 
-## Statusnivåer
+## Fyra skilda frågor
+
+| Fråga | Hur den besvaras |
+|---|---|
+| Får skillen spridas publikt? | Bara skills som klarar säkerhetsskanning, licenskontroll och strukturell validering kommer med i den stabila kanalen och på webbplatsen. |
+| Hur mogen är skillen? | Mognadsnivån nedan, som bygger på dokumenterade tester och granskningar. |
+| Var fungerar den? | Plattformsstatus per plattform: paketerad, installationstestad, funktionellt testad eller verifierad. |
+| Passar den för verksamhetskritiskt arbete? | Bara skills på nivån *Rekommenderad*. Riskklassen avgör dessutom vilka försiktighetsåtgärder som gäller. |
+
+## Mognadsnivåer
+
+| Nivå | Vad det betyder | Status som ingår |
+|---|---|---|
+| Experimentell | Under utveckling. Bara i den experimentella kanalen. Kan ändras eller tas bort. | Under utveckling |
+| Exempel | Användbar referensimplementation. Klarar alla automatiska kontroller och har testfall, men är inte funktionellt testad eller granskad av människa. Testa och granska före användning. | Strukturellt verifierad |
+| Testad | Testfallen har körts mot en AI-modell med minst 80 % godkända. Inte granskad av människa. | Funktionellt testad, Metodgranskad av AI |
+| Granskad | Metodiken är granskad av en namngiven person med relevant kompetens. | Mänskligt metodgranskad, Plattformstestad |
+| Rekommenderad | Godkänd för pilot eller produktion efter dokumenterad prövning. | Rekommenderad för pilot, Produktionsklar |
+
+I december 2026 är nästan alla skills på nivån **Exempel**. Ingen skill är ännu granskad av människa.
+
+## Statusnivåer i detalj
 
 | Status | Vad det betyder |
 |---|---|

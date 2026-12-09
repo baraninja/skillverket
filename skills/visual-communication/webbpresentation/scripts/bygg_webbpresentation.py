@@ -18,7 +18,7 @@ Användning:
     python bygg_webbpresentation.py spec.json --out presentation.html
     python bygg_webbpresentation.py spec.json --out artikel.html --uttryck redaktionell
 
-Endast Pythons standardbibliotek (+ skillverket_design.py i samma mapp). Skillverket, licens CC BY 4.0.
+Endast Pythons standardbibliotek (+ skillverket_design.py i samma mapp). Skillverket, licens Apache-2.0.
 """
 from __future__ import annotations
 

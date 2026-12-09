@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Granska en Excel-arbetsbok (.xlsx) för vanliga fel i rapporter och dashboards.
 
-Del av Skillverkets skill excel-rapport. Licens CC BY 4.0.
+Del av Skillverkets skill excel-rapport. Licens Apache-2.0.
 
 Kontrollerar:
   - hårdkodade tal i områden som annars består av formler (någon har skrivit över en formel)

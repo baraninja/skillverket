@@ -11,7 +11,7 @@ Utkastet är en startpunkt för bygg_presentation.py – inte en färdig present
 Användning:
     python disposition.py rapport.md --out spec.json [--uttryck institutionell] [--sidfot "..."]
 
-Endast Pythons standardbibliotek. Skillverket, licens CC BY 4.0.
+Endast Pythons standardbibliotek. Skillverket, licens Apache-2.0.
 """
 from __future__ import annotations
 

@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Granska struktur, tillgänglighet och läsbarhet i ett Word-dokument (.docx).
 
-Del av Skillverkets skill dokumentdesign. Licens CC BY 4.0.
+Del av Skillverkets skill dokumentdesign. Licens Apache-2.0.
 
 Kontrollerar:
   - rubrikhierarki (hoppade nivåer, dokument utan rubriker, "falska rubriker" i fet direktformatering)

@@ -3,7 +3,7 @@
 
 Endast Pythons standardbibliotek plus skillverket_design (delad designkärna). Samma scen ritas av
 SVG-, HTML- och matplotlib-baksidorna i dv_backends.py, så att alla format visar exakt samma diagram.
-Licens CC BY 4.0, Skillverket.
+Licens Apache-2.0, Skillverket.
 """
 from __future__ import annotations
 

@@ -21,7 +21,7 @@ Utdata:
   --exempel       skriv ut en exempelspecifikation
 
 Kräver skillverket_design.py (samma mapp). Endast standardbiblioteket. Gör inga nätverksanrop och raderar inga filer.
-Licens CC BY 4.0 (Skillverket).
+Licens Apache-2.0 (Skillverket).
 """
 from __future__ import annotations
 
@@ -533,7 +533,7 @@ def bygg_html(spec: dict) -> str:
 <main id="innehall" tabindex="-1">{''.join(sektioner)}{facit_html(spec, termer, kallor)}</main></div>
 <footer><div class="inre"><p>{E(spec.get('utgivare', ''))} · {gr} Modulen gör inga nätverksanrop och spårar inte dig.
 {'Framsteg sparas bara i den här webbläsaren.' if spec.get('spara_framsteg') else 'Inget sparas när du stänger sidan.'}</p>
-<p>Byggd med Skillverkets mall (CC BY 4.0). Skriv ut sidan för en version med alla avsnitt och facit.</p></div></footer>
+<p>Byggd med Skillverkets mall. Skriv ut sidan för en version med alla avsnitt och facit.</p></div></footer>
 <script>{js}</script>
 </body>
 </html>

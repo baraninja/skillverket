@@ -12,7 +12,7 @@ ritar sedan samma scen i flera format:
 Enhet: punkter (pt). 1 pt = 12 700 EMU i PowerPoint. Endast standardbiblioteket krävs
 för SVG och draw.io; python-pptx krävs bara för PPTX.
 
-Källa: shared/scripts/skillverket_ritning.py i Skillverket. Licens CC BY 4.0.
+Källa: shared/scripts/skillverket_ritning.py i Skillverket. Licens Apache-2.0.
 """
 from __future__ import annotations
 

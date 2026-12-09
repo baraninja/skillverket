@@ -150,7 +150,8 @@ def normalized_package(skill: core.Skill, dest_root: Path, group: str = "cli") -
         + ("Programkod (filer med SPDX-huvud, t.ex. i scripts/): Apache-2.0. Licenstexten följer längst ned.\n" if has_code else "")
         + "Data följer källans villkor, se references/kallor.md.\n"
         "Namnet Skillverket omfattas inte av licensen, se projektets varumärkespolicy.\n"
-        "Källkod och ändringshistorik: se projektets repository.\n"
+        "Källkod och ändringshistorik: https://github.com/baraninja/skillverket\n"
+        f"Föreslagen attribution: \"{skill.meta['name']['sv']}\" från Skillverket (https://skillverket.se), {lic}.\n"
     )
     for u in skill.meta.get("upstream", []):
         if u.get("relation") == "adapted":
@@ -159,6 +160,9 @@ def normalized_package(skill: core.Skill, dest_root: Path, group: str = "cli") -
     body = notice + lic_file.read_text(encoding="utf-8")
     if has_code and lic != "Apache-2.0":
         body += "\n\n" + "=" * 72 + "\n\n" + (core.ROOT / "LICENSES" / "Apache-2.0.txt").read_text(encoding="utf-8")
+    for lic_id in sorted({u["license"] for u in skill.meta.get("upstream", []) if u.get("relation") == "adapted"} - {lic, "Apache-2.0"}):
+        if lic_id in LICENSE_FILES:  # licenstexten för bearbetat material ska följa med varje kopia
+            body += "\n\n" + "=" * 72 + f"\n\n{lic_id} (bearbetat material, se ovan och filhuvudena)\n\n" + (core.ROOT / "LICENSES" / LICENSE_FILES[lic_id]).read_text(encoding="utf-8")
     (dest / "LICENSE.txt").write_text(body, encoding="utf-8")
     return dest
 

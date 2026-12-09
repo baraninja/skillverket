@@ -19,7 +19,7 @@ Utdata:
   --exempel         skriv ut en exempelspecifikation
 
 Kräver skillverket_design.py, skillverket_ritning.py, skillverket_tryck.py och skillverket_qr.py (samma mapp), matplotlib för PDF/PNG och
-python-pptx för PPTX. Gör inga nätverksanrop och raderar inga filer. Licens CC BY 4.0 (Skillverket).
+python-pptx för PPTX. Gör inga nätverksanrop och raderar inga filer. Licens Apache-2.0 (Skillverket).
 
 Ärlig begränsning: PDF:en är RGB utan utdataprofil (inte PDF/X). Se tryckrapporten för vad tryckeriet behöver göra.
 """

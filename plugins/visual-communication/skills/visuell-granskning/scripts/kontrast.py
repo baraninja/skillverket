@@ -16,7 +16,7 @@ Bedömning:
     Kriterium 1.4.1: information får inte förmedlas med enbart färg – direktetiketter eller mönster behövs ändå.
 
 Inga nätverksanrop. Skriver bara till filen som anges med --json.
-Källa: Skillverket, skills/visual-communication/visuell-granskning. Licens CC BY 4.0.
+Källa: Skillverket, skills/visual-communication/visuell-granskning. Licens Apache-2.0.
 """
 from __future__ import annotations
 

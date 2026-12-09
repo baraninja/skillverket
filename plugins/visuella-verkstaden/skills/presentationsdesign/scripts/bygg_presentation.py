@@ -13,7 +13,7 @@ Användning:
     python bygg_presentation.py --layouter        # listar layouter och fält
 
 Kräver python-pptx (finns i Microsoft 365 Copilots kodmiljö). Inga nätverksanrop.
-Skillverket, licens CC BY 4.0.
+Skillverket, licens Apache-2.0.
 """
 from __future__ import annotations
 

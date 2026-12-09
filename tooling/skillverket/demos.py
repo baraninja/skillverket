@@ -208,6 +208,8 @@ def run_skill(s: core.Skill, cli_pkg: Path, only: str | None = None) -> list[dic
             dsc = describe(dest / f)
             if dsc:
                 descriptions[f] = dsc
+        # Temporära sökvägar ersätts så att loggen inte avslöjar lokal miljö.
+        log = re.sub(r"(?:/private)?(?:/var/folders/[^\s/]+/[^\s/]+/T|/tmp)/skillverket-demo-[^/\s]+", "<arbetskatalog>", log)
         (dest / "logg.txt").write_text(log + "\n", encoding="utf-8")
         status = "ok" if ok else "fel"
         print(f"  {s.id}/{demo['id']}: {status}, {len(files)} filer, {len(previews)} förhandsbilder")

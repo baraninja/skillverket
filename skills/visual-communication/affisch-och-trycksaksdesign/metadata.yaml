@@ -83,7 +83,13 @@ platforms:
   gemini-cli: paketerad
   m365-copilot: paketerad
 sources: [wcag-2-2, pdf-ua-iso-14289, spraklagen-2009-600, klarsprak-isof, myndigheternas-skrivregler, okabe-ito-2008-cud, python-pptx, tf-1949-105, osl-2009-400]
-upstream: []
+upstream:
+  - repo: nayuki/QR-Code-generator
+    path: python/qrcodegen.py
+    commit: 9a217d443937f60cc56c1458c39a211d7f2d3af5
+    relation: adapted
+    license: MIT
+    notes: "shared/scripts/skillverket_qr.py är bearbetad från originalet (Reed–Solomon, format- och versionsinformation, placering av kodord, maskval). Copyright (c) Project Nayuki. MIT-notisen finns i filhuvudet."
 related: [infografik, grafisk-profil, dokumentdesign, klarsprak, lattlast, malgruppsanpassning, kommunikationsplanering, visuell-granskning, tillganglighetsgranskning]
 license: CC-BY-4.0
 languages: [sv]

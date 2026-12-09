@@ -27,7 +27,7 @@ Skillverket är i dag ett självständigt projekt med en förvaltare (repository
 - **Vardagliga ändringar** (rättelser, nya testfall, språk) förs in av en förvaltare efter godkänd CI och en granskning.
 - **Ny skill eller ändrad metodik** kräver godkänd CI och en metodgranskning. För högriskskills krävs dessutom säkerhetsgranskning.
 - **Status `pilot` och `produktionsklar`** beslutas av förvaltningsgruppen utifrån kriterierna i `registry/taxonomy.yaml`.
-- **Licens, styrningsmodell och publicering** beslutas av förvaltningsgruppen. Projektet ska inte göras publikt och ingen licens ska slutgiltigt väljas utan uttryckligt beslut av ägaren.
+- **Licens, styrningsmodell och publicering** beslutas av förvaltningsgruppen. Licensmodell A (Apache-2.0 för kod, CC BY 4.0 för innehåll) beslutades av ägaren 2026-12-09. Byte av licens, att göra repositoryt publikt och publik lansering av webbplatsen kräver uttryckligt beslut av ägaren.
 - Beslut fattas i första hand i konsensus. Vid oenighet avgör förvaltningsgruppen med enkel majoritet.
 
 ## Utvecklingssteg för samverkan

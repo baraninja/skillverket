@@ -13,7 +13,7 @@ Exempel:
 Data i långt format: en rad per enhet, period och mått (enhet;period;matt;varde). CSV med semikolon eller komma
 och decimalkomma eller decimalpunkt läses. Tomt värde eller '..' betyder att uppgift saknas (aldrig noll).
 
-Endast Pythons standardbibliotek + skillverket_design. Inga nätverksanrop. Licens CC BY 4.0, Skillverket.
+Endast Pythons standardbibliotek + skillverket_design. Inga nätverksanrop. Licens Apache-2.0, Skillverket.
 """
 from __future__ import annotations
 
