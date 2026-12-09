@@ -459,7 +459,7 @@ def home(records, tax, cols, roadmap, demos, platform_pages: set[str]) -> str:
 <div class="cta-band band"><div class="txt"><p class="eyebrow">Bidra</p><h2>Byggt för att delas – och förbättras</h2>
 <p>Kommuner, regioner, myndigheter och forskare kan föreslå skills, bidra med testfall, granska metoder eller dela erfarenheter. Du behöver inte kunna programmera.</p>
 <div class="btn-row"><a class="btn" href="bidra/index.html">Så bidrar du</a><a class="btn secondary" href="https://github.com/{E(core.project()['github_repo'])}">{design.icon("github", 18)} GitHub</a></div></div>
-<div class="art">{design.cover("bidra-skillverket", 4, 3)}</div></div>
+<div class="art">{design.contribute_illustration()}</div></div>
 </div></section>
 """
 
@@ -897,7 +897,7 @@ def roadmap_page(roadmap, tax) -> str:
     waves = sorted({i["wave"] for i in items})
     wave_name = {1: "Våg 1 – pilot", 2: "Våg 2 – obligatoriska", 3: "Våg 3 – första expansionen", 4: "Våg 4 – nästa expansion", 5: "Våg 5 – senare"}
     rows = "".join(
-        f"<tr><td>{E(i['sv'])}</td><td><code>{E(i['id'])}</code></td><td>{E(cats.get(i['category'], i['category']))}</td>"
+        f"<tr><td>{E(i['sv'])}</td><td class='col-id'><code>{E(i['id'])}</code></td><td>{E(cats.get(i['category'], i['category']))}</td>"
         f"<td>{E(wave_name.get(i['wave'], f'Våg {i['wave']}'))}</td><td class=\"num\">{i['priority']}</td>"
         f"<td>{'<span class=\"badge tier-granskad\">Implementerad</span>' if i['implemented'] else '<span class=\"badge tier-planerad\">Planerad</span>'}</td></tr>"
         for i in sorted(items, key=lambda x: (x["wave"], x["category"], x["priority"], x["sv"])))
@@ -909,7 +909,7 @@ def roadmap_page(roadmap, tax) -> str:
                      extra=f'<div class="progress" role="img" aria-label="{pct} procent implementerat" style="max-width:40rem;margin-top:var(--s-4)"><span style="width:{pct}%"></span></div>') + f"""
 <h2 class="visually-hidden">Översikt</h2><div class="panels"><div class="panel"><h3>Implementerade per våg</h3>{per_wave}<p class="small muted">Planerade totalt per våg – {E(totals)}.</p></div></div>
 <h2>Alla planerade skills</h2>
-<div class="table-wrap"><table><thead><tr><th>Skill</th><th>Id</th><th>Kategori</th><th>Våg</th><th class="num">Prioritet</th><th>Status</th></tr></thead><tbody>{rows}</tbody></table></div>"""
+<div class="table-wrap"><table><thead><tr><th>Skill</th><th class="col-id">Id</th><th>Kategori</th><th>Våg</th><th class="num">Prioritet</th><th>Status</th></tr></thead><tbody>{rows}</tbody></table></div>"""
 
 
 def api_page(out_rel: list[str]) -> str:

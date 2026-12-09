@@ -289,6 +289,8 @@ label { cursor: pointer; }
 .callout.danger > .ico { color: var(--danger); }
 
 /* ---------- tabeller */
+.table-wrap td code { white-space: nowrap; }
+@media (max-width: 639px) { .col-id { display: none; } }
 .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--surface); margin: 0 0 var(--s-5); }
 table { border-collapse: collapse; width: 100%; font-size: .93rem; }
 th, td { padding: .65rem .85rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
@@ -449,9 +451,11 @@ footer.site .legal { border-top: 1px solid color-mix(in srgb, var(--on-band) 18%
 .cta-band { border-radius: var(--r-lg); overflow: hidden; display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: stretch; }
 .cta-band .txt { padding: clamp(1.5rem, 4vw, 3rem); }
 .cta-band .txt h2 { margin-top: 0; }
-.cta-band .art { --c0: #1f4a3b; --c1: #9fd0b4; --c2: #2c6e6a; --c3: #e2b25a; min-height: 200px; }
+.cta-band .art { min-height: 220px; background: #1f4a3b; }
+.cta-band .art .ill { --c0: #1f4a3b; --c1: #e2b25a; --c2: #2c6e6a; --c3: #9fd0b4; --ill-paper: #f3efe4; --ill-line: #0f2219; }
+@media (prefers-reduced-motion: no-preference) { .cta-band .art .float { animation: settle 6s ease-in-out infinite; } }
 .cta-band .art svg { width: 100%; height: 100%; display: block; }
-@media (max-width: 759px) { .cta-band { grid-template-columns: 1fr; } .cta-band .art { min-height: 110px; order: -1; } }
+@media (max-width: 759px) { .cta-band { grid-template-columns: 1fr; } .cta-band .art { min-height: 0; height: 190px; order: -1; } }
 
 /* ---------- textsidor från markdown */
 .doc > p, .doc > ul, .doc > ol, .doc > h2, .doc > h3 { max-width: 48rem; }

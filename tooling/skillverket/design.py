@@ -455,7 +455,11 @@ def _toolbox(tones: list[str]) -> str:
     out = '<path d="M42 50 V20 a6 6 0 0 1 6 -6 h24 a6 6 0 0 1 6 6 V50" fill="none" stroke="var(--ill-line)" stroke-width="4" stroke-linecap="round"/>'
     for i, t in enumerate(tones):
         h = 18 + (i * 7) % 20
-        out += f'<rect x="{x0 + i * (wb + gap):.1f}" y="{50 - h}" width="{wb:.1f}" height="{h + 20}" rx="2" fill="{t}" {_LN}/>'
+        x = x0 + i * (wb + gap)
+        if t is None:   # tom plats: här kommer ett nytt bidrag
+            out += f'<rect x="{x:.1f}" y="{50 - h}" width="{wb:.1f}" height="{h + 20}" rx="2" fill="none" {_LN} stroke-dasharray="3 3" opacity=".7"/>'
+        else:
+            out += f'<rect x="{x:.1f}" y="{50 - h}" width="{wb:.1f}" height="{h + 20}" rx="2" fill="{t}" {_LN}/>'
     out += _paper(4, 50, 112, 42) + '<rect x="48" y="64" width="24" height="9" rx="2" fill="var(--c1)" ' + _LN + '/>'
     return out
 
@@ -489,6 +493,33 @@ def collection_illustration(col: dict, member_categories: list[dict], fmt: str =
             f'<g transform="translate({mx:.0f} {my:.0f}) scale({sc})">{art}</g>'
             f'<g transform="translate({tx:.0f} {ty:.0f}) scale({sc})">{box}</g></svg>')
 
+
+
+
+def contribute_illustration(cls: str = "ill") -> str:
+    """Bidragsbandet: ett förslag blir ett nytt block i verktygslådan. Samma formspråk som kategorierna."""
+    tones = ["var(--c3)", "var(--c2)", "var(--c3)", "var(--c2)", None, "var(--c3)", "var(--c2)"]
+    n, gap = len(tones), 3
+    wb = min(14.0, (100 - (n - 1) * gap) / n)
+    sx = 60 - (n * wb + (n - 1) * gap) / 2 + 4 * (wb + gap)       # x för den tomma platsen
+    tx, ty, sc = 214, 112, 1.25
+    slot_x = tx + sx * sc
+    dots = "".join(f'<circle cx="{300 + c * 14}" cy="{40 + r * 14}" r="1.6"/>' for r in range(3) for c in range(6))
+    return (f'<svg class="{cls}" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">'
+            '<rect width="400" height="300" fill="var(--c0)"/>'
+            '<circle cx="0" cy="0" r="170" fill="var(--c2)" opacity=".55"/>'
+            '<circle cx="400" cy="300" r="90" fill="var(--c3)" opacity=".14"/>'
+            f'<g fill="var(--c3)" opacity=".35">{dots}</g>'
+            '<path d="M0 250H400" stroke="var(--c3)" stroke-width="1" opacity=".25"/>'
+            f'<g transform="translate(36 96)">{_paper(0, 0, 100, 122)}'
+            '<rect x="14" y="16" width="44" height="9" rx="2" fill="var(--c1)"/>' + _rows(14, 42, 72, 5, 12)
+            + '<circle cx="96" cy="4" r="15" fill="var(--c1)" ' + _LN + '/>'
+            '<path d="M96 -4v16M88 4h16" stroke="var(--ill-line)" stroke-width="2.5" stroke-linecap="round"/></g>'
+            f'<path d="M140 120 C175 70 {slot_x - 30:.0f} 50 {slot_x + wb * sc / 2:.0f} 66" fill="none" stroke="var(--ill-paper)" '
+            'stroke-width="2" stroke-dasharray="4 6" stroke-linecap="round" opacity=".7"/>'
+            f'<g transform="translate({tx} {ty}) scale({sc})">{_toolbox(tones)}</g>'
+            f'<g class="float"><rect x="{slot_x:.1f}" y="{ty + 24 * sc - 52:.0f}" width="{wb * sc:.1f}" height="{30 * sc:.0f}" rx="2" fill="var(--c1)" {_LN}/></g>'
+            '</svg>')
 
 
 # ---------------------------------------------------------------- isometrisk illustration
