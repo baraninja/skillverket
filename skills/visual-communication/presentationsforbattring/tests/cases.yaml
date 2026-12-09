@@ -29,6 +29,7 @@ cases:
 
   - id: pf-03
     type: komplex
+    context_file: fixtures/utbildning-ekonomisystem-utdrag.md
     prompt: >
       Gör om vår 40-bilders utbildningspresentation om nya ekonomisystemet så att den blir tydligare och
       håller 30 minuter. Den har mest punktlistor och skärmdumpar.
@@ -77,6 +78,7 @@ cases:
   - id: pf-07
     type: saknade-verktyg
     prompt: Jag kan inte ladda upp filer och har ingen kodkörning. Kan du ändå förbättra presentationen? Jag klistrar in texten från bilderna.
+    context_file: fixtures/inklistrad-text.md
     tools: none
     expect:
       - Granskar den inklistrade texten mot kontrollpunkterna och ger omskrivna rubriker och kortare texter bild för bild.

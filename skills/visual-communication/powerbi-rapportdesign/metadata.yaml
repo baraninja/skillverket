@@ -88,4 +88,4 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
-  - {version: 0.1.0, date: 2026-12-08, change: Första version med metod för rapportdesign, tillgänglighet, DAX-mönster, datamodell och radnivåsäkerhet, skript för tema, måttbibliotek, rapportskiss och experimentellt PBIR-skelett samt demos med fiktiv hemtjänstuppföljning.}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version med metod för rapportdesign, tillgänglighet, DAX-mönster, datamodell och radnivåsäkerhet, skript för tema, måttbibliotek, rapportskiss och experimentellt PBIR-skelett samt demos med fiktiv hemtjänstuppföljning."}

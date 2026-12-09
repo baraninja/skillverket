@@ -1,5 +1,5 @@
 id: demografisk-analys
-version: 0.1.0
+version: 0.2.0
 name:
   sv: Demografisk analys
   en: Demographic analysis
@@ -85,11 +85,12 @@ platforms:
   m365-copilot: paketerad
 sources: [scb-befolkningsstatistik, scb-befolkningsframskrivning-2026, scb-regional-befolkningsframskrivning-2024, scb-demografisk-forsorjningskvot, scb-skyddsmetoder-rojandekontroll, scb-pxwebapi-2, kolada-api-v3, smith-tayman-swanson-2013, hyndman-fpp3, uk-aqua-book-2025]
 upstream: []
-related: [prognosmetodik, statistisk-analys, kommunanalys, svenska-datakallor, avancerade-diagram, kartvisualisering, datakvalitetsgranskning, statistikvisualisering, aldreomsorgsanalys, scenarioanalys, budgetanalys, kompetensforsorjningsanalys, beslutsunderlag]
+related: [prognosmetodik, statistisk-analys, kommunanalys, svenska-datakallor, avancerade-diagram, kartvisualisering, datakvalitetsgranskning, statistikvisualisering, aldreomsorgsanalys, scenarioanalys, budgetanalys, kompetensforsorjningsanalys, beslutsunderlag, tjansteskrivelse, deso-regso-kartor, kostnadsanalys, nyckeltalsanalys, rojanderiskbedomning, konsekvensbedomning-dataskydd, informationsklassning, skolresultatanalys]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
-  - {version: 0.1.0, date: 2026-12-08, change: Första version med komponentanalys, åldersstruktur och försörjningskvot, kohortkomponentframskrivning med scenarier, behovsberäkning, enhetstester och demos med SCB- och Kolada-data.}
+  - {version: 0.2.0, date: 2026-12-09, change: "Kärninnehåll flyttat till SKILL.md: balansekvationen med restredovisning, försörjningskvotens definition, SCB:s röjandeskydd från 2025 med kalibrering till publicerad total, SCB:s riks- och regionala framskrivning och kommunens prognos, täckningsgrader med Kolada-nyckeltal. Nya avsnitt om personuppgifter (aggregerad nivå, informationssäkerhet och dataskyddsombud), arbete utan kodkörning (kräver beräkning, inga framskrivna tal, Excelstruktur märkt inte körd, exakta kommandon) och samverkan i ordning. Passar inte-listan namnger skills, bland annat prognosmetodik för tidsserieprognoser och kartvisualisering för kartor. Regler för korta svar på definitionsfrågor och för instruktioner i datafiler."}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version med komponentanalys, åldersstruktur och försörjningskvot, kohortkomponentframskrivning med scenarier, behovsberäkning, enhetstester och demos med SCB- och Kolada-data."}

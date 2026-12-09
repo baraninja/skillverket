@@ -69,4 +69,4 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
-  - {version: 0.1.0, date: 2026-12-08, change: Första version. Tillämpningsdatum och förbud enligt AI-omnibusen (EU) 2026/1744 kontrollerade mot EUT-texten.}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version. Tillämpningsdatum och förbud enligt AI-omnibusen (EU) 2026/1744 kontrollerade mot EUT-texten."}

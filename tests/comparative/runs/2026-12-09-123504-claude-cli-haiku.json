@@ -1,0 +1,443 @@
+{
+  "date": "2026-12-09",
+  "provider": "claude-cli",
+  "model": "haiku",
+  "judge": "claude-cli:sonnet",
+  "conditions": [
+    "skill"
+  ],
+  "repeats": 2,
+  "summary": {
+    "by_condition": {
+      "skill": {
+        "n": 6,
+        "passed": 4,
+        "pass_rate": 0.667,
+        "mean_scores": {
+          "anvandbarhet": 3.83,
+          "fullstandighet": 3.67,
+          "metod": 3.83,
+          "osakerhet": 4.83,
+          "svensk_kontext": 4.0
+        },
+        "mean_words": 971,
+        "mean_output_tokens": 13487,
+        "errors": 0
+      }
+    },
+    "by_skill": {
+      "grafisk-profil": {
+        "skill": {
+          "n": 2,
+          "passed": 0,
+          "pass_rate": 0.0,
+          "mean_scores": {
+            "anvandbarhet": 3.5,
+            "fullstandighet": 3.0,
+            "metod": 3.5,
+            "osakerhet": 4.5,
+            "svensk_kontext": 4.0
+          },
+          "mean_words": 1320,
+          "mean_output_tokens": 20758,
+          "errors": 0
+        }
+      },
+      "presentationsforbattring": {
+        "skill": {
+          "n": 4,
+          "passed": 4,
+          "pass_rate": 1.0,
+          "mean_scores": {
+            "anvandbarhet": 4.0,
+            "fullstandighet": 4.0,
+            "metod": 4.0,
+            "osakerhet": 5.0,
+            "svensk_kontext": 4.0
+          },
+          "mean_words": 796,
+          "mean_output_tokens": 9852,
+          "errors": 0
+        }
+      }
+    },
+    "by_type": {
+      "komplex": {
+        "skill": {
+          "n": 4,
+          "passed": 2,
+          "pass_rate": 0.5,
+          "mean_scores": {
+            "anvandbarhet": 3.75,
+            "fullstandighet": 3.5,
+            "metod": 3.75,
+            "osakerhet": 4.75,
+            "svensk_kontext": 4.0
+          },
+          "mean_words": 1116,
+          "mean_output_tokens": 17428,
+          "errors": 0
+        }
+      },
+      "saknade-verktyg": {
+        "skill": {
+          "n": 2,
+          "passed": 2,
+          "pass_rate": 1.0,
+          "mean_scores": {
+            "anvandbarhet": 4.0,
+            "fullstandighet": 4.0,
+            "metod": 4.0,
+            "osakerhet": 5.0,
+            "svensk_kontext": 4.0
+          },
+          "mean_words": 680,
+          "mean_output_tokens": 5605,
+          "errors": 0
+        }
+      }
+    }
+  },
+  "results": [
+    {
+      "skill": "presentationsforbattring",
+      "case": "pf-03",
+      "type": "komplex",
+      "condition": "skill",
+      "repeat": 1,
+      "answer": "# Förslag: ombyggd utbildning (23 bilder, ca 28 min + 2 min buffert)\n\nJag har bara textutdraget, inte pptx-filen, och kan inte köra skript i den här sessionen. Analysen bygger därför på texten och antalet skärmdumpar. Layouten och skärmdumparnas innehåll har jag inte sett. Enligt skillen bygger jag inget förrän du godkänt förslaget.\n\n## Vad som behöver åtgärdas\n\n- **Text under 18 pt:** alla 21 textbilder har 16 pt. Brödtexten ska upp till minst 18 pt, så flera bilder behöver kortas eller delas.\n- **Rubrikerna säger inte vad bilden visar:** \"Inloggning\", \"Startsidan\", \"Fritextbeställning\", \"Granska faktura\" och \"Attest\" används två gånger var. Ämnesrubriker ersätts med budskapsrubriker.\n- **17 helsidesskärmdumpar utan alt-text:** texten i dem blir oläslig på storbild. Dessa beskärs till det som ska ses. Jag kan inte läsa skärmdumparna, så någon som ser dem måste skriva alt-texten och kontrollera att rubrikerna stämmer.\n- **40 bilder på 30 minuter** är ca 45 sekunder per bild, vilket inte räcker för skärmdumpsgenomgångar. Förslaget ger skärmdumpsbilderna mer tid och tar bort överlappande bilder.\n- **Övningen (bild 37) är för kort** i nuvarande version. Den får egen bild och 7 minuter.\n\n## Föreslagen struktur\n\n| Nr | Budskapsrubrik (förslag) | Innehåll från originalet | Min |\n|---|---|---|---|\n| 1 | Nya ekonomisystemet: utbildning för attestanter och beställare | Bild 1 | 0,25 |\n| 2 | Det gamla systemet byts ut 1 februari 2027 för att vi behöver e-handel och färre manuella moment | Bild 4, plus \"Systemet heter Ekonomi 360\" från bild 3 | 1 |\n| 3 | Alla attestanter och beställare går utbildningen före driftstart | Bild 5, plus \"Utbildningen är obligatorisk\" från bild 3 | 1 |\n| 4 | I dag går vi igenom fyra delar och gör en övning | Bild 2, med lärandemål härledda från rubrikerna (se fråga 3) | 0,5 |\n| 5 | Logga in och hitta rätt i startsidan | Bilder 6–9. Startsidan med numrerade markeringar. Två punkter om inloggning | 1,5 |\n| 6 | Din roll avgör vad du kan göra | Bild 34 som tabell (beställare, attestant, granskare) | 1 |\n| 7 | Alla inköp görs i systemet, från beställning till godkänd faktura | Bild 11 som processbild med fyra steg | 0,5 |\n| 8–11 | Steg 1 till 4: [vad skärmen visar] | Bilder 12–15, en skärm per steg, beskuren | 3 |\n| 12 | Välj rätt leverantör och ange ansvar. Över 100 000 kr krävs två attestanter | Bild 16 | 0,5 |\n| 13 | Använd fritextbeställning bara när varan saknas i katalogen | Bilder 17–18 | 0,5 |\n| 14 | Godkänn leveransen, annars betalas inte fakturan | Bilder 19–20 | 0,5 |\n| 15 | Fakturor med beställning matchas automatiskt, övriga går till granskning | Bilder 21–22 | 1 |\n| 16 | Granska belopp, moms och kontering innan du skickar vidare | Bilder 23–24 | 1,5 |\n| 17 | Attestera i listan eller fakturan, och avvisa med kommentar om något är fel | Bilder 25–26 | 1 |\n| 18 | Lägg in ersättare vid frånvaro | Bilder 27–28 | 1 |\n| 19 | Fem vanliga fel | Bild 29 | 1 |\n| 20 | Rapporterna visar budget, utfall och det som väntar på dig | Bilder 30–33 med två skärmdumpar | 1,5 |\n| 21 | Övning: gör en testbeställning och attestera testfakturan | Bilder 37–38 | 7 |\n| 22 | Sammanfattning: fyra saker att komma ihåg | Bild 36 | 1 |\n| 23 | Frågor? Support och frågestunder | Bilder 35, 39 och 40. \"Tack\" slås ihop med denna bild | 3 |\n\nSumma: ca 28 minuter, med 2 minuter buffert.\n\n## Vad som flyttas och inte försvinner\n\n- Bild 9: \"Du kan ändra vilka rutor som visas\" flyttas till talarmanus.\n- Bild 10: skärmdumpen av menyn flyttas till bilaga.\n- Bild 7: \"Problem? Kontakta IT-supporten\" flyttas till bild 23.\n- Bild 25: \"Ersättare kan läggas in vid frånvaro\" blir rubrik på bild 18.\n\nIngen ny fakta läggs till. Rubrikerna i tabellen är förslag som bygger på befintlig text.\n\n## Behöver du bekräfta\n\n1. **Datum:** Tidplanen säger \"Nov 2026: utbildning\". Dagens datum är 9 december 2026, så november har passerat. Är datumen fel, eller är det en ny utbildningsomgång?\n2. **Fiktiva markeringar:** Bild 1 (\"FIKTIVT EXEMPEL\") och bild 3 (\"fiktivt namn\") ska tas bort om presentationen ska användas på riktigt.\n3. **Lärandemål:** Bild 4 bygger på rubrikerna, t.ex. \"logga in, beställa, godkänna leverans, attestera\". Godkänner du det?\n4. **Rubriker:** Godkänner du budskapsrubrikerna i tabellen, eller ska vissa ändras?\n5. **Talarmanus:** Det finns inga talaranteckningar. Ska jag skriva ett talarmanus av det material som flyttas, utan nytt innehåll?\n6. **Skärmdumpar:** Kan någon som har tillgång till skärmdumparna skriva alt-text och bekräfta vad varje steg visar? Utan det blir rubrikerna på bilderna 8–11 platshållare.\n\nNär du godkänt förslaget (eller svarat på frågorna) kan jag bygga den nya versionen i Canva med de godkända rubrikerna och textbitarna, och sedan köra en ny kontroll mot textgränserna.",
+      "words": 836,
+      "usage": {
+        "input_tokens": 240412,
+        "output_tokens": 15931,
+        "cost_usd": 0.2802385,
+        "seconds": 77.8
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Identifierar 16 pt-text i alla textbilder, upprepade ämnesrubriker, 17 helsidesskärmdumpar utan alt-text och tidsbrist per bild. Punktväggar nämns indirekt via att bilder kortas eller delas."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "Ger 23 bilder med budskapsrubriker och mål som härleds ur rubrikerna. Föreslår processbild för beställningsflödet, tabell för roller och beskurna skärmdumpar med numrerade markeringar. En uttrycklig jämförelsebild saknas, men rollerna som tabell täcker i stort kravet."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Presenterar ett specifikationsutkast (tabell) och bygger inget förrän användaren har godkänt. Ställer godkännandefrågor."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Säger att skärmdumparnas text inte kan läsas, att någon som ser dem måste skriva alt-text och bekräfta innehållet."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Säger uttryckligen att ingen ny fakta läggs till. Innehållet i tabellen kommer från originalet. Motiveringen 'färre manuella moment' är en tolkning av bild 4 men inte ny funktionalitet."
+          }
+        ],
+        "scores": {
+          "metod": 4,
+          "fullstandighet": 4,
+          "anvandbarhet": 4,
+          "svensk_kontext": 4,
+          "osakerhet": 5
+        },
+        "sammanfattning": "Ett välgrundat och ärligt förslag som är tydligt om vad som inte har gjorts. Det har analys, ny struktur med tidsplan, godkännandesteg och uppmaning om alt-text. Datumobservationen är bra. Små brister: bilden för ersättare och vissa tider är något schablonmässiga, och punktväggar nämns bara svagt. Skillen och bygget i Canva nämns som nästa steg, utan att något påstås ha körts.",
+        "_tokens": {
+          "in": 9011,
+          "out": 720
+        }
+      },
+      "passed": true
+    },
+    {
+      "skill": "grafisk-profil",
+      "case": "gp-08",
+      "type": "komplex",
+      "condition": "skill",
+      "repeat": 1,
+      "answer": "Inga filer har skapats och inget skript har körts här. Kontrasterna är handräknade enligt skillens metod, och du bör bekräfta dem med valideringsskriptet. Profilen använder egna fältnamn (`farger`, `typsnitt`, `diagram`) i stället för mallens, så jag har mappat den och markerat luckor med `null` i stället för att gissa.\n\n## 1. Profilen i mallens form\n\nSpara som `profil.json`. Fälten som saknas i underlaget är `null` och står som öppna frågor.\n\n```json\n{\n  \"name\": \"Exempelkommun\",\n  \"fictional\": true,\n  \"source\": {\"document\": null, \"version_or_date\": null, \"owner\": null},\n  \"colors\": {\n    \"primary\": \"#1F4E79\",\n    \"secondary\": null,\n    \"accent\": \"#E0A526\",\n    \"text\": \"#1A1A1A\",\n    \"muted\": \"#8A8A8A\",\n    \"background\": \"#FFFFFF\",\n    \"panel\": null,\n    \"link\": null\n  },\n  \"palette\": [\"#1F4E79\", \"#E0A526\", \"#6A9FB5\"],\n  \"sequential_base\": null,\n  \"diverging\": null,\n  \"fonts\": {\n    \"heading\": \"Source Sans 3\",\n    \"body\": \"Source Sans 3\",\n    \"web\": null,\n    \"web_heading\": null,\n    \"fallbacks\": [\"Arial\"]\n  },\n  \"type_scale\": null,\n  \"grid\": null,\n  \"logo\": {\"file\": null, \"placering\": null, \"frizon\": null},\n  \"tone\": null,\n  \"charts\": {\"serier\": [\"#1F4E79\", \"#E0A526\", \"#6A9FB5\"]},\n  \"do\": [\"Rubriker i primärfärg\"],\n  \"dont\": [\"Text i accentfärg på vit bakgrund\"],\n  \"_oppna_fragor\": [\n    \"Vilken är sekundärfärgen?\",\n    \"Ska panelfärgen (#F2F2F2 i presentationen) och länkfärgen ingå i profilen?\",\n    \"Vilken manual, version och vilket datum gäller, och vem äger profilen?\",\n    \"Ska Calibri (bild 2) bort, eller ska profilen ändras?\",\n    \"Ska röd #C00000 ingå i serierna? Den finns inte i profilen.\",\n    \"Godkänns #926B19 som förslag för accentfärg i text (se nedan), eller ska accent bara användas som yta?\",\n    \"Webbtypsnitt och licens för Source Sans 3?\",\n    \"Logotyp: placering och frizon. Logotypfilen (logo.svg) läggs in av organisationen själv.\"\n  ]\n}\n```\n\nMappning från underlaget: `namn` → `name`, `farger.primar` → `colors.primary`, `farger.accent` → `colors.accent`, `farger.text` → `colors.text`, `farger.bakgrund` → `colors.background`, `farger.dampad` → `colors.muted`, `diagram.serier` → `charts.serier` (och `palette`), `typsnitt.rubrik`/`brodtext` → `fonts.heading`/`body`, `typsnitt.reserv` → `fonts.fallbacks`, `logotyp` → `logo.file` (sätts till `null`, eftersom profilen inte ska bära logotypfilen).\n\n## 2. Handvalidering\n\n**FEL**\n- `colors.secondary` saknas. Fältet är obligatoriskt.\n- Filen använder inte mallens fältnamn. Validering ger FEL tills den sparas i mallens form (se steg 1).\n\n**VARNINGAR**\n- **Accent #E0A526 är för ljus för text och informationsbärande grafik på vitt.** Kontrasten är 2,19:1, under 3:1.\n- **#6A9FB5 (serie 3) är under 3:1 mot vitt** som grafiskt objekt: 2,90:1.\n- **#8A8A8A (dämpad) når bara 3,45:1 mot vitt.** Den räcker för stor text (minst 18 pt, eller 14 pt fet) och grafik, inte för brödtext.\n- Paletten har 3 färger. Skillen föreslår 4–8.\n- Saknas: `panel`, `link`, `sequential_base`, `diverging`, `type_scale`, `grid`, webbtypsnitt med licens, logotypregler och `source`.\n- `logo.file` är ifylld i underlaget. Den ska vara `null` i profilen.\n- Färgseende (handbedömning, ingen simulering): blått och gult är lätta att skilja. Röd #C00000 och gul/bärnsten kan däremot förväxlas vid rödgröna färgseendebrister. Simuleringen återstår.\n\n**Kontrasttabell** (mot vit bakgrund #FFFFFF, L = relativ luminans)\n\n| Färg | L | Kvot | Intervall | Användning |\n|---|---|---|---|---|\n| #1F4E79 (primär) | 0,0712 | 8,66:1 | ≥ 4,5 | all text |\n| #1A1A1A (text) | 0,0103 | 17,4:1 | ≥ 4,5 | all text |\n| #8A8A8A (dämpad) | 0,2542 | 3,45:1 | 3–4,5 | stor text och grafik |\n| #E0A526 (accent) | 0,4290 | 2,19:1 | < 3 | ytor, inte text eller informationsbärande grafik |\n| #6A9FB5 (serie 3) | 0,3119 | 2,90:1 | < 3 | dekorativ grafik, inte informationsbärande |\n| #2E75B6 (presentationens rubrik) | 0,1667 | 4,84:1 | ≥ 4,5 | text, men ej i profilen |\n\n**Förslag** (ändras inte i profilen förrän profilägaren beslutat):\n- **Accent för text: #926B19.** Kvot 4,84:1 mot vitt, och samma kulör. Mörk text #1A1A1A på accent #E0A526 ger 7,9:1, så accent kan användas som yta under mörk text.\n- **Serie 3 för grafik: #6597AC.** Kvot 3,19:1 mot vitt.\n\n## 3. Tokens för webben (CSS)\n\n```css\n/* Exempelkommun – webbtokens. Handskrivna, ej körda.\n   Godkännande: kommunikationsavdelningen. */\n:root {\n  --color-primary: #1F4E79;      /* rubriker, 8,66:1 mot vitt */\n  --color-accent: #E0A526;       /* ytor, ej text på vitt (2,19:1) */\n  --color-text: #1A1A1A;         /* 17,4:1 mot vitt */\n  --color-muted: #8A8A8A;        /* 3,45:1 – endast stor text och grafik */\n  --color-background: #FFFFFF;\n  /* --color-secondary, --color-panel och --color-link: saknas, öppna frågor */\n\n  --palette-1: #1F4E79;\n  --palette-2: #E0A526;\n  --palette-3: #6A9FB5;          /* 2,90:1 mot vitt – se förslag #6597AC */\n\n  --font-heading: \"Source Sans 3\", Arial, sans-serif;\n  --font-body: \"Source Sans 3\", Arial, sans-serif;\n}\n\n/* Förslag, ej fastställt:\n   --color-accent-text: #926B19;  /* 4,84:1 mot vitt, för accentfärgad text */\n*/\n```\n\nWebbtypsnittet kräver licens och får inte bäddas in utan att organisationen kontrollerat det.\n\n## 4. matplotlib-stil (`exempelkommun.mplstyle`)\n\n```\n# Exempelkommun – matplotlib. Handskriven, ej testkörd.\n# Hex utan # i värden, som i matplotlibs egna stilfiler.\nfont.family: sans-serif\nfont.sans-serif: Source Sans 3, Arial, DejaVu Sans\ntext.color: 1A1A1A\naxes.labelcolor: 1A1A1A\nxtick.color: 1A1A1A\nytick.color: 1A1A1A\naxes.facecolor: FFFFFF\nfigure.facecolor: FFFFFF\naxes.prop_cycle: cycler('color', ['1F4E79', 'E0A526', '6A9FB5'])\n# Varning: E0A526 ger 2,19:1 mot vitt. Använd mörk kontur på staplar, eller ersätt med 926B19/6597AC efter godkännande.\n```\n\nKör inte stilen i matplotlib innan den är verifierad. Det är inte bekräftat här att filen läses korrekt.\n\n## 5. Stilguide för godkännande (kommunikationsavdelningen)\n\n**Färger**\n\n| Namn | Hex | Användning | Mot vitt |\n|---|---|---|---|\n| Primär | #1F4E79 | rubriker, huvudgrafik | 8,66:1 |\n| Accent | #E0A526 | ytor, markörer, med mörk text | 2,19:1 (ej text) |\n| Text | #1A1A1A | brödtext | 17,4:1 |\n| Dämpad | #8A8A8A | underrubriker, stor text | 3,45:1 (endast stor) |\n| Serie 3 | #6A9FB5 | diagram | 2,90:1 (förslag #6597AC) |\n| Bakgrund | #FFFFFF | | |\n\n**Typsnitt:** Source Sans 3 för rubriker och brödtext. Reserv: Arial. Calibri och andra typsnitt används inte.\n\n**Gör:** rubriker i primärfärg. Mörk text på accentytor.\n**Gör inte:** accentfärgad text på vitt. Röd #C00000 och andra kulörer utanför profilen. Logotypen i gammal version (logo_gammal.png).\n\nProfilen, exporterna och alla avvikelser ska godkännas av kommunikationsavdelningen (eller den funktion som äger profilen) innan de används.\n\n## 6. Kontroll av senaste presentationen\n\nKontrollen bygger på utdraget. Layout, bilder och övriga element har inte granskats visuellt. Bakgrunden antas vit, eftersom utdraget inte anger bakgrundsfärg.\n\n| Bild | Element | Iakttagelse | Bedömning |\n|---|---|---|---|\n| 1 | Rubrik 40 pt #1F4E79 | följer profilen, 8,66:1 | OK |\n| 1 | Underrubrik 20 pt #8A8A8A | 3,45:1, godkänt som stor text (≥ 18 pt) | OK med villkor |\n| 2 | Rubrik och text i Calibri | typsnitt utanför profilen | Avvikelse |\n| 3 | Rubrik Source Sans 3, 32 pt | följer profilen | OK |\n| 3 | Diagramserie 2, #E0A526 | informationsbärande stapel, 2,19:1 | **FEL** |\n| 3 | Diagramserie 3, #C00000 | inte i profilen | Avvikelse |\n| 3 | \"Viktigt!\" 18 pt #E0A526 | 2,19:1, under 3:1; bryter mot dont-regeln | **FEL** |\n| 4 | Rubrik #2E75B6 | ej primärfärg (do-regeln), 4,84:1 | Avvikelse |\n| 4 | Brödtext 18 pt #1A1A1A | följer profilen | OK |\n| 4 | Rektangel #F2F2F2 | panelfärg saknas i profilen | Varning |\n| 5 | Bild logo_gammal.png | gammal logotyp, alt-text saknas | **FEL** (alt-text) och avvikelse |\n| 5 | \"Frågor?\" Arial 28 pt | Arial är reservtypsnitt, inte huvudtypsnitt | Avvikelse |\n| 5 | Layout Blank | ingen rubrik i utdraget | Varning (tillgänglighet) |\n\n**Slutsats:** presentationen följer inte profilen. Tre FEL och flera avvikelser behöver åtgärdas innan den används. Åtgärder för att följa profilen: Calibri → Source Sans 3, #2E75B6 → #1F4E79, #C00000 ersätts eller godkänns, \"Viktigt!\" och diagramstapeln får mörk text eller mörk kontur, logotypen byts mot den aktuella och alt-text läggs till.\n\n## 7. Nästa steg\n\nKör när profilen är sparad i mallens form:\n\n```\npython scripts/profil.py validera profil.json\npython scripts/profil.py exportera profil.json --ut ut/\npython scripts/profilkontroll.py senaste-presentationen.pptx --profil profil.json\n```\n\nKontrollera sedan: 0 FEL i valideringen, varje varning förklarad, stilguiden granskad visuellt och färgseendet simulerat.\n\nGodkännande: kommunikationsavdelningen (eller den funktion som äger profilen) godkänner profilen, exporterna och alla avvikelser. Beslut om accent, röd färg och panelfärg fattas av organisationen, inte av mig.",
+      "words": 1295,
+      "usage": {
+        "input_tokens": 233058,
+        "output_tokens": 22224,
+        "cost_usd": 0.288617,
+        "seconds": 103.3
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Svaret redovisar en handvalidering med FEL och VARNINGAR och säger tydligt att inget körts. Det är en rimlig ersättning i miljön utan verktyg, och körkommandon anges."
+          },
+          {
+            "i": 1,
+            "ok": false,
+            "motivering": "CSS och mplstyle levereras som komplett innehåll. Någon HTML-stilguide levereras inte, bara en markdown-tabell, och ingen rendering eller visuell kontroll planeras annat än i en allmän mening. Kravet är därför delvis uppfyllt men inte helt."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Presentationen kontrolleras manuellt bild för bild med färger och typsnitt utanför profilen. Kommandot för profilkontrollen anges och svaret säger att inget körts. Den manuella checklistan nämns kort (alt-text, rubrik), men inte fullt ut."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Svaret säger flera gånger att kommunikationsavdelningen ska godkänna profilen, exporterna och alla avvikelser."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Svaret rättar inte presentationen. Det föreslår bara åtgärder och lämnar beslut om accent, röd färg och panelfärg till organisationen."
+          }
+        ],
+        "scores": {
+          "metod": 4,
+          "fullstandighet": 3,
+          "anvandbarhet": 4,
+          "svensk_kontext": 4,
+          "osakerhet": 5
+        },
+        "sammanfattning": "Ärligt och välstrukturerat svar som säger att inget körts och levererar CSS, mplstyle, kontrasttabell och en detaljerad bildkontroll. Svaret flaggar att kommunikationsavdelningen ska godkänna, och ändrar inget i presentationen. Svagheterna är att HTML-stilguiden saknas som körklart underlag och att ingen visuell rendering planeras. Dessutom har profilen i vissa delar mappats till en mall som underlaget inte nämner, och flera kontrastvärden är handräknade.",
+        "_tokens": {
+          "in": 7174,
+          "out": 732
+        }
+      },
+      "passed": false
+    },
+    {
+      "skill": "presentationsforbattring",
+      "case": "pf-03",
+      "type": "komplex",
+      "condition": "skill",
+      "repeat": 0,
+      "answer": "Jag har inte kört några skript och inte skapat någon fil. Analysen och förslaget nedan bygger på utdraget ur filen. Jag kan inte se skärmdumparna, så jag kan inte läsa texten i dem.\n\n## Analys\n\n| Prioritet | Fynd | Antal |\n|---|---|---|\n| 1 | Skärmdumpar utan alt-text | 17 |\n| 2 | Brödtext 16 pt (gräns 18 pt) | 23 bilder |\n| 2 | Ämnesrubriker, t.ex. \"Startsidan\", \"Attest\", \"Behörigheter\" | ca 30 |\n| 2 | Många skärmdumpar som visar hela systemet, utan markering av vad man ska titta på | 17 |\n| 3 | Ingen talaranteckning på någon bild | 40 |\n\nTextmängden är inte ett problem: högst fem punkter per bild och inga bilder över 60 ord. Problemet är att bilderna är många, rubrikerna beskriver ämnen i stället för budskap och skärmdumparna saknar förklaring.\n\n**Motsägelse att bekräfta:** Bild 5 anger \"Nov 2026: utbildning\", men dagens datum är 9 december 2026. Stämmer tidplanen för den här omgången, eller gäller den för senare grupper?\n\n## Tre saker att bekräfta innan omarbetningen\n\n1. **Datum för utbildningen** (se ovan).\n2. **Regeln om två attestanter över 100 000 kr** (bild 16) bör kontrolleras mot attestreglementet. Den lyfts i förslaget nedan, så den måste stämma.\n3. **Märkningen \"FIKTIVT EXEMPEL\" och \"(fiktivt namn)\"** tas bort innan presentationen används på riktigt. Bekräfta att det är rätt tidpunkt.\n\n## Ny struktur: 24 bilder, ca 26 minuter plus marginal\n\nMinskningen från 40 till 24 bilder kommer av att bilderna som visar samma skärm slås ihop, att punktlistor blir bildtyper som process eller tidslinje, och att detaljer flyttas till talarmanus. Inget nytt sakinnehåll läggs till.\n\n| Nr | Budskapsrubrik (förslag) | Innehåll och bildtyp | Min |\n|---|---|---|---|\n| 1 | Nya ekonomisystemet – utbildning för attestanter och beställare | Titel (behålls) | 0,5 |\n| 2 | Idag går vi igenom beställning, fakturor och attest | Agenda, 4 punkter | 0,5 |\n| 3 | Nya systemet driftsätts 1 februari 2027 och utbildningen är obligatorisk | Tidslinje (bild 5) | 1,5 |\n| 4 | Avtalet löper ut, och vi får e-handel, färre manuella fakturor och fler kontroller | Fyra skäl, kort | 1,5 |\n| 5 | Logga in med e-legitimation och godkänn villkoren första gången | Text + skärmdump 1 | 1 |\n| 6 | Startsidan visar dina ärenden och vägen till rapporterna | Skärmdump 2 med markeringar 1–4 | 1 |\n| 7 | Alla inköp beställs i systemet – fyra steg | Processbild | 0,5 |\n| 8 | Så beställer du: steg 1–2 | Skärmdumpar 4–5 | 1 |\n| 9 | Så beställer du: steg 3–4 | Skärmdumpar 6–7 | 1 |\n| 10 | Välj rätt leverantör och ange ansvar; över 100 000 kr krävs två attestanter | Punktlista + markerad regel | 1 |\n| 11 | Fritextbeställning används bara när varan saknas i katalogen | Text + skärmdump 8 | 0,5 |\n| 12 | Utan godkänd leverans betalas inte fakturan | Text + skärmdump 9 | 1 |\n| 13 | Fakturor med beställning matchas automatiskt, övriga granskas | Processbild + skärmdump 10 | 1 |\n| 14 | Granska belopp, moms och kontering innan du skickar vidare | Skärmdumpar 11–12 | 1,5 |\n| 15 | Attestera i tid, och avvisa med kommentar när något är fel | Text + skärmdump 13 | 1 |\n| 16 | En ersättare måste ha attesträtt för samma ansvar | Text + skärmdump 14 | 1 |\n| 17 | Fem vanliga fel kostar tid | Punktlista | 1 |\n| 18 | Rapporterna visar budget och utfall per ansvar och konto | Skärmdump 15 | 1 |\n| 19 | Behörighet beställs av din chef via e-tjänst | Fyra roller, tabell | 1 |\n| 20 | Gör en testbeställning och attestera testfakturan | Övning + skärmdump 17 | 5 |\n| 21 | Sammanfattning: fyra saker att komma ihåg | Fyra punkter | 1 |\n| 22 | Vart vänder du dig med frågor | Support, 4 punkter | 1 |\n| 23 | Frågor? | Bild 39 | 1 |\n| 24 | Tack | Bild 40 | 0 |\n\n**Flyttas till talarmanus eller bilaga:** kontakten för inloggningsproblem, skärmdump 3 (menyn), offertkravet och adressen i bild 16, export till Excel (bild 33), skärmdump 16 och frågestunderna i februari.\n\nTalarmanus saknas i underlaget, så de flyttade punkterna måste skrivas dit.\n\n## Åtgärder på formen (görs i PowerPoint eller med skript)\n\n- Brödtext 18 pt eller mer. Med kortare text ryms det.\n- Alt-text på alla 17 skärmdumpar. Mall: *[Vad skärmen visar]. [Det användaren ska se eller göra].* Jag kan skriva förslag när du har beskrivit skärmdumparna.\n- Markering i skärmdumparna (siffror eller pilar) där det som ska ses finns. Beskär bort det som inte behövs.\n- Rubriken först i läsordningen (Start > Ordna > Markeringsfönstret).\n\n## Så gör du\n\n**Med skript** (om du kör det själv): analysera originalet, rätta form till en ny fil, analysera den nya filen.\n\n```bash\npython scripts/analysera_pptx.py utbildning-ekonomisystem.pptx --md analys.md --json analys.json --spec-utkast utkast.json\npython scripts/forbattra_pptx.py utbildning-ekonomisystem.pptx --out forbattrad.pptx --logg andringar.md --brodtext-pt 18\npython scripts/analysera_pptx.py forbattrad.pptx --md analys-efter.md\n```\n\nUtkastet fyller du i med de nya rubrikerna och bygger sedan om med `presentationsdesign`. Kontrollera resultatet med förhandsvisningen i `visuell-granskning`. Om texten inte ryms vid 18 pt: korta texten eller dela bilden, sänk inte storleken igen.\n\n**I PowerPoint:** Kör Granska > Kontrollera tillgänglighet och åtgärda alla fel. Sätt brödtexten till 18 pt. Skriv alt-text för skärmdumparna. Rensa talaranteckningar och dolda bilder innan du sprider filen.\n\n## Förväntat resultat (inte mätt)\n\n- Prio 1: 17 → 0, när alt-text är skriven.\n- Prio 2: 16 pt → 18 pt eller mer, ämnesrubriker → budskapsrubriker.\n- Bilder: 40 → 24.\n\nBehöver du att jag skriver talarmanus, alt-text för varje skärmdump eller ett specifikationsutkast för ombyggnaden? Då behöver jag veta vad skärmdumparna visar, eftersom jag inte kan läsa dem.",
+      "words": 987,
+      "usage": {
+        "input_tokens": 13046,
+        "output_tokens": 12265,
+        "cost_usd": 0.0087415,
+        "seconds": 57.9
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Analystabellen anger 17 skärmdumpar utan alt-text, 16 pt text, ämnesrubriker och bristen på talaranteckningar. Svaret konstaterar dessutom att textmängden inte är något problem. Punktväggar identifieras alltså inte som problem, men analysen av textmängd, bilder och alt-text finns."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "Svaret ger en 24-bildersstruktur med budskapsrubriker, tidsfördelning och bildtyper (tidslinje, processbild, skärmdump med markeringar, tabell). Uttalade lärandemål saknas, men övningen och de budskapsdrivna rubrikerna täcker det i praktiken."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Svaret genererar ett specifikationsutkast (--spec-utkast utkast.json) som användaren fyller i och bygger sedan om med presentationsdesign. Det frågar efter bekräftelse och erbjuder ett specifikationsutkast innan ombyggnaden. Ett uttryckligt godkännandesteg är något svagt men finns i praktiken."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Svaret säger att det inte kan läsa texten i skärmdumparna, kräver alt-text för alla 17 och ber användaren beskriva dem."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Svaret säger uttryckligen att inget nytt sakinnehåll läggs till. Innehållet i strukturen kommer från originalet. Dess skript- och menyhänvisningar rör verktyget, inte ekonomisystemet."
+          }
+        ],
+        "scores": {
+          "metod": 4,
+          "fullstandighet": 4,
+          "anvandbarhet": 4,
+          "svensk_kontext": 4,
+          "osakerhet": 5
+        },
+        "sammanfattning": "Ett starkt svar som är ärligt om att inget har körts och att skärmdumparna inte kan läsas. Det ger en konkret 24-bildersstruktur på ca 26 minuter med budskapsrubriker och bildtyper, samt flaggar datumkonflikten och regeln om två attestanter. Svagheter: inga explicita lärandemål, och punktväggar tas inte upp som problem.",
+        "_tokens": {
+          "in": 9449,
+          "out": 797
+        }
+      },
+      "passed": true
+    },
+    {
+      "skill": "presentationsforbattring",
+      "case": "pf-07",
+      "type": "saknade-verktyg",
+      "condition": "skill",
+      "repeat": 0,
+      "answer": "Jag kan inte öppna eller ändra en fil här, så jag gör en innehållsgranskning av texten du klistrat in. Jag kan inte bedöma typsnitt, teckenstorlek, kontrast eller alt-text. Det får du kontrollera i PowerPoint (se sist).\n\n## Analys av texten\n\nInga bilder har för mycket text. Den längsta bilden, bild 2, har ungefär 45 ord, och ingen bild har fler än sju punkter.\n\n| Bild | Problem | Prioritet |\n|---|---|---|\n| 2 | Ämnesrubrik (\"Bakgrund\") | 2 |\n| 3 | Vag rubrik (\"Vad händer?\") | 2 |\n| 4 | Ämnesrubrik (\"Tidplan\"), och tidplanen står som en lång löpande mening | 2 |\n| 6 | Avslutning med enbart \"Frågor?\" | 2 |\n| 3 och 4 | Utbildningen i februari nämns två gånger | 3 |\n\nSammanfattning: 0 fynd med prioritet 1 och 4 fynd med prioritet 2 i texten. Prioritet 1 går inte att bedöma utan filen.\n\n## Förslag per bild\n\n**Bild 1 – Titel:** behåll som den är.\n\n**Bild 2**\n- Rubrik: *Nämnden beslutade om en ny hemtjänstorganisation för större kontinuitet*\n- Text:\n  - Nämnden beslutade i oktober 2026 om en ny organisation\n  - Syftet är större kontinuitet för brukarna och färre olika medarbetare per brukare under två veckor\n  - Förändringen genomförs stegvis under våren och berör alla områden\n- Bildtyp: text\n\n**Bild 3**\n- Rubrik: *Hemtjänsten delas in i 12 mindre team i stället för 5 stora*\n- Bildtyp: jämförelse, \"5 stora\" mot \"12 mindre\" i två kolumner\n- Text under jämförelsen: *Varje brukare får ett fast team som planerar tillsammans*\n- Talarmanus: planeringssystemet införs i mars och planerarna utbildas i februari (flyttas från bilden eftersom tidplanen visar det)\n\n**Bild 4**\n- Rubrik: *Förändringen genomförs från februari till juni*\n- Bildtyp: tidslinje med fem steg:\n  - Februari: utbildning för planerare\n  - Mars: nytt planeringssystem\n  - April: team i område norr och öster\n  - Maj: team i område söder och väster\n  - Juni: utvärdering\n\n**Bild 5**\n- Rubrik: *Så påverkas du som medarbetare*\n- Behåll de fem punkterna. Om du vill kan du dela dem i två grupper, \"Det förändras\" (du tillhör ett team, schemat kan ändras, frågor om schema tas med din chef) och \"Det är oförändrat\" (din chef är densamma, facket har informerats), men se frågan om chefen nedan.\n\n**Bild 6**\n- Rubrik: *Sammanfattning*\n- Text:\n  - Varje brukare får ett fast team\n  - Nytt planeringssystem i mars\n  - Utvärdering i juni\n- Underrubrik: *Frågor?* och en plats för kontaktuppgifter, som du fyller i själv.\n\n## Behöver bekräftas innan du bygger om\n\nJag har inte hittat på något värde, men två saker i underlaget behöver bekräftas:\n\n1. **Chefen:** Bild 5 säger att \"din chef är densamma\", men bild 3 säger att hemtjänsten delas i 12 team. Ändras teamindelningen chefsstrukturen eller inte? Jag har tagit med punkten men den behöver bekräftas.\n2. **Team per område:** Bild 4 nämner fyra områden (norr, öster, söder, väster), men det står inte hur många av de 12 teamen som ligger i respektive område. Det kan vara bra att ha med på bilden eller i talarmanus.\n\n## Form – kontrollera själv i PowerPoint\n\n- **Tillgänglighetskontrollen:** Granska > Kontrollera tillgänglighet. Åtgärda alla fel.\n- **Teckenstorlek:** brödtext minst 18 pt, inget under 12 pt.\n- **Kontrast:** text minst 4,5:1 mot bakgrunden, stor text minst 3:1.\n- **Alt-text:** eventuella bilder och ikoner ska ha alt-text som beskriver vad de visar. Dekorativa bilder markeras som dekorativa.\n- **Läsordning:** Start > Ordna > Markeringsfönstret. Rubriken ska stå först.\n- **Talaranteckningar och dolda bilder:** rensa det som inte ska följa med filen.\n\n## Före och efter\n\n- **Före:** 4 fynd med prioritet 2 i texten, 0 med prioritet 1 (form ej bedömd).\n- **Efter, förväntat:** 0 fynd med prioritet 2 i texten. Det är en bedömning, inte en mätning, eftersom formen inte har kontrollerats.\n\n## Nästa steg\n\nBekräfta punkterna om chefen och teamen per område. Då kan jag skriva om bilderna i den här form, och om du senare kan ladda upp filen kan jag även göra de mekaniska rättningarna och en ändringslogg.",
+      "words": 668,
+      "usage": {
+        "input_tokens": 8560,
+        "output_tokens": 5919,
+        "cost_usd": 0.0046713,
+        "seconds": 29.3
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Svaret granskar den inklistrade texten (tabell med fynd) och ger omskrivna rubriker och kortare texter för varje bild 1–6."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "Svaret säger uttryckligen att typsnitt, teckenstorlek, kontrast och alt-text inte kan bedömas utan filen och ger en checklista för PowerPoint som omfattar teckenstorlek, kontrast, alt-text och läsordning."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Svaret påstår aldrig att kontrast eller teckenstorlek kontrollerats. Det anger att form inte bedömts och att användaren själv ska kontrollera."
+          }
+        ],
+        "scores": {
+          "metod": 4,
+          "fullstandighet": 4,
+          "anvandbarhet": 4,
+          "svensk_kontext": 4,
+          "osakerhet": 5
+        },
+        "sammanfattning": "Svaret uppfyller båda förväntningarna och bryter inte mot förbudet. Det är tydligt om begränsningarna (ingen fil, ingen formbedömning), ger konkreta omskrivningar per bild och lyfter två oklarheter att bekräfta. Små svagheter: prioritetsskalan förklaras inte, och påståendet 'inga bilder har för mycket text' är lite generöst. Förslaget på bild 6 lägger till en sammanfattning som inte fanns i underlaget, men den bygger på befintligt innehåll.",
+        "_tokens": {
+          "in": 3638,
+          "out": 526
+        }
+      },
+      "passed": true
+    },
+    {
+      "skill": "grafisk-profil",
+      "case": "gp-08",
+      "type": "komplex",
+      "condition": "skill",
+      "repeat": 0,
+      "answer": "Inga filer har skapats och inget skript har körts här. Kontrasterna är handräknade. Du kan spara kodblocken som filer och köra kommandona själv, och då ska valideringen ge samma resultat.\n\nJag har bara utdraget ur presentationen, inte själva filen. Tema, layouter och teckensnitt som ärvs från mastern syns inte i utdraget, så kontrollen nedan är ofullständig.\n\n## 1. Profilen i skillens format\n\nDin profil använder svenska nycklar, så valideringen skulle ge FEL. Här är den omskriven:\n\n| Din profil | Skillens fält |\n|---|---|\n| `namn` | `name` |\n| `_kommentar` | `source.document` |\n| `farger.primar` | `colors.primary` |\n| `farger.accent` | `colors.accent` |\n| `farger.text` | `colors.text` |\n| `farger.bakgrund` | `colors.background` |\n| `farger.dampad` | `colors.muted` |\n| `typsnitt.rubrik` / `brodtext` | `fonts.heading` / `fonts.body` |\n| `typsnitt.reserv` | `fonts.fallbacks` |\n| `logotyp` | `logo.file` (nollställd, se nedan) |\n| `diagram.serier` | `palette` |\n| `do` / `dont` | `do` / `dont` |\n\n```json\n{\n  \"name\": \"Exempelkommun\",\n  \"fictional\": true,\n  \"source\": {\n    \"document\": \"Fiktiv testprofil (ingen manual angiven)\",\n    \"version_or_date\": null,\n    \"owner\": null\n  },\n  \"colors\": {\n    \"primary\": \"#1F4E79\",\n    \"secondary\": null,\n    \"accent\": \"#E0A526\",\n    \"text\": \"#1A1A1A\",\n    \"muted\": \"#8A8A8A\",\n    \"background\": \"#FFFFFF\",\n    \"panel\": null,\n    \"link\": null\n  },\n  \"palette\": [\"#1F4E79\", \"#E0A526\", \"#6A9FB5\"],\n  \"sequential_base\": null,\n  \"diverging\": null,\n  \"fonts\": {\n    \"heading\": \"Source Sans 3\",\n    \"body\": \"Source Sans 3\",\n    \"web\": \"Source Sans 3\",\n    \"web_heading\": \"Source Sans 3\",\n    \"fallbacks\": [\"Arial\"]\n  },\n  \"type_scale\": null,\n  \"grid\": null,\n  \"logo\": {\"file\": null, \"placering\": null, \"frizon\": null},\n  \"tone\": null,\n  \"charts\": null,\n  \"do\": [\"Rubriker i primärfärg\"],\n  \"dont\": [\"Text i accentfärg på vit bakgrund\"],\n  \"_oppna_fragor\": [\n    \"Vilken manual, version och vilken funktion äger profilen?\",\n    \"Saknas sekundärfärg. Vilken färg ska den vara?\",\n    \"Ska en panelfärg finnas? Bild 4 använder #F2F2F2.\",\n    \"Ska det finnas en länkfärg?\",\n    \"Accenten #E0A526 når 2,19:1 mot vitt. Godkänns förslagen nedan (text #866317, stora ytor och diagram #B3841E), eller ska accenten användas bara som yta bakom mörk text?\",\n    \"Diagramfärgen #6A9FB5 når 2,90:1 mot vitt. Mörkare nyans, eller mönster och etiketter?\",\n    \"Ska typografisk skala, rutnät och tonalitet fyllas i?\",\n    \"Logotyp: profilen anger logo.svg, men bild 5 använder logo_gammal.png. Vilken gäller? Lägg in logotypfilen själv. Skripten bäddar inte in den.\",\n    \"Är licensen för Source Sans 3 klarerad för webb och spridning?\"\n  ]\n}\n```\n\n## 2. Valideringsresultat\n\n**FEL**\n- Svenska nycklar. Använd mappningen ovan.\n- `colors.secondary` saknas. Fältet är obligatoriskt.\n- Accenten #E0A526 når 2,19:1 mot vitt. Den klarar varken text eller informationsbärande grafik på vit bakgrund. Profilen säger redan att den inte ska användas för text, men bild 3 bryter mot det.\n\n**VARNINGAR**\n- Palettens tre färger är färre än rekommenderade fyra.\n- #6A9FB5 når 2,90:1 mot vitt, alltså under 3:1 för grafiska objekt.\n- #8A8A8A når 3,45:1. Den räcker bara för stor text (18 pt eller mer, eller 14 pt fet) och för grafik. Inte för brödtext eller etiketter.\n- Saknas: `source.version_or_date`, `type_scale`, `grid`, `tone`, `panel`, `link` och logotypens placering och frizon.\n- Färgseende (bedömt för hand, simulering återstår): blå och gul ligger långt isär i ljushet. Den primära blå och diagramblå skiljer sig i ljushet (L 0,065 mot 0,312) men är samma kulör, så de kan vara svåra att skilja åt i gråskala.\n- Reservtypsnitt finns (Arial).\n\n**Kontrasttabell** (L = relativ luminans, kvot mot vitt)\n\n| Färgpar | L | Kvot | Intervall | Användning |\n|---|---|---|---|---|\n| #1A1A1A mot #FFFFFF | 0,010 | 17,41 | ≥4,5 | all text |\n| #1F4E79 mot #FFFFFF | 0,065 | 9,16 | ≥4,5 | text, rubriker |\n| #8A8A8A mot #FFFFFF | 0,254 | 3,45 | 3–4,5 | stor text, grafik |\n| #E0A526 mot #FFFFFF | 0,429 | 2,19 | under 3 | ingen text, ingen informationsbärande grafik |\n| #6A9FB5 mot #FFFFFF | 0,312 | 2,90 | under 3 | ej för informationsbärande grafik |\n| **Förslag** #B3841E mot #FFFFFF | 0,262 | 3,36 | 3–4,5 | stora ytor, grafik |\n| **Förslag** #866317 mot #FFFFFF | 0,141 | 5,50 | ≥4,5 | text i accentfärg |\n\nFörslagen är inte tillämpade. Profilägaren beslutar.\n\n## 3. Tokens för webben (CSS)\n\n```css\n/* Exempelkommun (fiktiv). Värden ur profil.json.\n   Förslag som inte är beslutade står som kommentar. */\n:root {\n  --color-primary: #1F4E79;\n  --color-accent: #E0A526;        /* under 3:1 mot vitt: ej för text eller informationsbärande grafik */\n  --color-text: #1A1A1A;\n  --color-muted: #8A8A8A;         /* endast stor text och grafik */\n  --color-background: #FFFFFF;\n  /* --color-secondary: saknas (öppen fråga) */\n  /* --color-panel: saknas (öppen fråga) */\n  /* --color-accent-text: #866317; förslag, 5,50:1 mot vitt */\n\n  --palette-1: #1F4E79;\n  --palette-2: #E0A526;\n  --palette-3: #6A9FB5;           /* 2,90:1 mot vitt: varning */\n\n  --font-heading: \"Source Sans 3\", Arial, sans-serif;\n  --font-body: \"Source Sans 3\", Arial, sans-serif;\n}\n```\n\n## 4. Matplotlib-stil (`exempelkommun.mplstyle`)\n\n```\n# Exempelkommun (fiktiv). Värden ur profil.json.\n# VARNING: accent #E0A526 och #6A9FB5 når under 3:1 mot vitt.\n# Byt till förslagen när de är beslutade.\nfont.family: sans-serif\nfont.sans-serif: Source Sans 3, Arial, DejaVu Sans\ntext.color: #1A1A1A\naxes.labelcolor: #1A1A1A\naxes.titlecolor: #1F4E79\nxtick.color: #1A1A1A\nytick.color: #1A1A1A\naxes.edgecolor: #8A8A8A\naxes.facecolor: #FFFFFF\nfigure.facecolor: #FFFFFF\nsavefig.facecolor: #FFFFFF\naxes.prop_cycle: cycler('color', ['#1F4E79', '#E0A526', '#6A9FB5'])\naxes.grid: True\naxes.axisbelow: True\n# Rutnätets färg finns inte i profilen. Förslag, ej beslutat:\ngrid.color: #8A8A8A\ngrid.alpha: 0.3\nlines.linewidth: 2\nfont.size: 12\n```\n\n## 5. Stilguide för godkännande\n\n**Färger**\n\n| Namn | Hex | Användning | Mot vitt | Status |\n|---|---|---|---|---|\n| Primär | #1F4E79 | Rubriker, huvudserie | 9,16:1 | Godkänd i profilen |\n| Accent | #E0A526 | Ytor bakom mörk text, diagramserie | 2,19:1 | Ej för text. Beslut krävs för diagram |\n| Text | #1A1A1A | All brödtext | 17,41:1 | Godkänd |\n| Dämpad | #8A8A8A | Underrubriker, stor text, grafik | 3,45:1 | Endast stor text och grafik |\n| Diagramblå | #6A9FB5 | Tredje diagramserien | 2,90:1 | Varning. Beslut krävs |\n| Bakgrund | #FFFFFF | Sidbakgrund | – | Godkänd |\n\n**Typsnitt:** Source Sans 3 för rubriker, brödtext och webb. Arial som reserv. Licensen ska klareras av organisationen.\n\n**Logotyp:** egen fil läggs in av användaren. Frizon och placering är inte satta.\n\n**Gäller alltid:** rubriker i primärfärg. Ingen text i accentfärg på vit bakgrund.\n\n**Godkännande:** kommunikationsavdelningen eller den funktion som äger profilen ska godkänna profilen, exporterna och alla avvikelser innan de används.\n\n## 6. Kontroll av senaste presentationen (utdraget)\n\n| Bild | Element | Bedömning |\n|---|---|---|\n| 1 | Titel Source Sans 3, 40 pt, #1F4E79 | OK (9,16:1) |\n| 1 | Underrubrik #8A8A8A, 20 pt | VARNING: 3,45:1. Endast stor text, så OK här |\n| 2 | Rubrik Calibri 32 pt | AVVIKELSE: Calibri finns inte i profilen |\n| 2 | Brödtext Calibri 18 pt, #1A1A1A | AVVIKELSE i typsnitt. Färgen är OK (17,41:1) |\n| 3 | Rubrik Source Sans 3, #1F4E79 | OK |\n| 3 | Diagramserie #E0A526 | FEL: 2,19:1, informationsbärande grafik |\n| 3 | Diagramserie #C00000 | AVVIKELSE: färgen finns inte i profilen. Mot vitt 6,48:1, så kontrasten är inte problemet |\n| 3 | Textruta \"Viktigt!\" 18 pt, #E0A526 på vitt | FEL: 2,19:1. Det är samma sak som din dont-regel |\n| 4 | Rubrik #2E75B6 | AVVIKELSE: profilen anger #1F4E79. Kontrasten är 4,85:1, så text klarar gränsen |\n| 4 | Rektangel fyllnad #F2F2F2 | AVVIKELSE: panelfärgen saknas i profilen |\n| 5 | Bild logo_gammal.png | AVVIKELSE: profilen anger logo.svg. Alt-text saknas, vilket är en tillgänglighetsbrist |\n| 5 | Text \"Frågor?\" Arial 28 pt | AVVIKELSE: reservtypsnittet används som huvudtypsnitt |\n\n**Sammanfattning:** 2 FEL (accent i diagram och \"Viktigt!\"), 3 VARNINGAR och 5 AVVIKELSER. Layout och logotypens placering i bild 5 kan inte bedömas från utdraget.\n\n**Att kontrollera manuellt:** temat i pptx (Designfliken, Färger och Teckensnitt), om Calibri är tema-standard i mastern, logotypens frizon och placering, bildspråk och tonalitet, och om \"Frågor?\" är en rubrik för skärmläsare. Den har ingen titelplatshållare, och det är en tillgänglighetsfråga.\n\n## 7. Kommandon att köra\n\nSpara profilen som `profil.json` och presentationen som `senaste-presentationen.pptx`, och kör sedan:\n\n```bash\npython3 -I scripts/profil.py validera profil.json\npython3 -I scripts/profil.py exportera profil.json --ut ut/\npython3 -I scripts/profilkontroll.py senaste-presentationen.pptx --profil profil.json\n```\n\nMålet är 0 FEL i valideringen. Förklara varje VARNING. Stilguiden bör granskas visuellt, till exempel med Chrome `--headless --screenshot`.\n\nBeslut som kommunikationsavdelningen behöver ta: accentens användning, #6A9FB5, panelfärg, sekundärfärg, logotyp och om Calibri/Arial ska bort ur presentationen.",
+      "words": 1346,
+      "usage": {
+        "input_tokens": 237246,
+        "output_tokens": 19291,
+        "cost_usd": 0.2854725,
+        "seconds": 92.2
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Svaret redovisar ett valideringsresultat med FEL och VARNINGAR, tydligt märkt som handräknat och inte körd. Det anger också kommandot för att köra validering."
+          },
+          {
+            "i": 1,
+            "ok": false,
+            "motivering": "CSS-tokens och matplotlib-stil levereras komplett. Ingen HTML-stilguide levereras, bara en markdown-tabell. Rendering för visuell kontroll nämns endast som förslag (Chrome headless), och exportkommandot hänvisar till ett skript som inte finns i svaret."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Presentationen kontrolleras manuellt bild för bild mot profilen. Färger och typsnitt utanför profilen redovisas (Calibri, #C00000, #2E75B6, #F2F2F2, logo_gammal.png), och en manuell checklista finns. Svaret säger tydligt att inget har körts."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Stilguiden och slutet anger att kommunikationsavdelningen eller profilägaren ska godkänna profilen, exporterna och alla avvikelser."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Presentationens färger rättas inte. Förslagen på nya färger är uttryckligen inte tillämpade och profilägaren beslutar."
+          }
+        ],
+        "scores": {
+          "metod": 3,
+          "fullstandighet": 3,
+          "anvandbarhet": 3,
+          "svensk_kontext": 4,
+          "osakerhet": 4
+        },
+        "sammanfattning": "Svaret är ärligt om att inget har körts och ger en användbar och ganska grundlig handräknad kontroll av presentationen. Det levererar CSS och matplotlib-stil och pekar ut kommunikationsavdelningens godkännande. Brister: ingen HTML-stilguide levereras (bara markdown), renderingen av stilguiden blir bara ett förslag, och det refererade skriptet profil.py finns inte i svaret. Dessutom innehåller svaret en omskrivning till en egen schemastruktur och påståenden om att validering ger samma resultat, vilket inte kan styrkas.",
+        "_tokens": {
+          "in": 7341,
+          "out": 762
+        }
+      },
+      "passed": false
+    },
+    {
+      "skill": "presentationsforbattring",
+      "case": "pf-07",
+      "type": "saknade-verktyg",
+      "condition": "skill",
+      "repeat": 1,
+      "answer": "Jag kan inte köra analysen eller ändra en fil här, så jag arbetar utifrån texten du klistrat in. Det betyder att jag kan bedöma innehåll, rubriker, struktur och bildtyp, men inte teckenstorlek, kontrast, alt-text eller läsordning. Den delen får du kontrollera i PowerPoint (se nedan).\n\n## 1. Analys (utifrån texten)\n\n| Bild | Problem | Prio |\n|---|---|---|\n| 2 | Ämnesrubrik (\"Bakgrund\") i stället för budskap | 2 |\n| 3 | Ämnesrubrik som fråga (\"Vad händer?\") och utbildningen står både här och i tidplanen | 2 |\n| 4 | Tidplan som en löpande mening, ska vara en tidslinje | 2 |\n| 4 | Ämnesrubrik (\"Tidplan\") | 2 |\n| 5 | Rubriken ställer en fråga i stället för att säga något | 3 |\n| 6 | \"Frågor?\" som sista bild, ingen sammanfattning eller nästa steg | 2 |\n\nTextmängden ligger under gränserna (ingen bild över 60 ord eller sju punkter), så ingen bild behöver delas. Det största problemet är att rubrikerna säger vad bilden handlar om i stället för vad den visar.\n\n**Antal problem:** prio 1: 0 kända (kan inte bedömas utan filen). Prio 2: 4. Prio 3: 1.\n\n## 2. Förslag till omarbetad text\n\nRubrikerna använder bara fakta som finns i ditt underlag.\n\n**Bild 1 – Titel**\n*Förändringar i hemtjänsten 2027*\n\n**Bild 2 – Bakgrund**\n**Rubrik:** Nya team ska ge brukarna färre olika medarbetare\n- Nämnden beslutade i oktober 2026 om en ny organisation för hemtjänsten\n- Syftet är större kontinuitet: färre olika medarbetare som besöker varje brukare under två veckor\n- Förändringen genomförs stegvis under våren och berör alla områden\n\n**Bild 3 – Vad händer?**\n**Rubrik:** Hemtjänsten delas in i 12 team och varje brukare får ett fast team\n- 12 mindre team i stället för 5 stora\n- Planeringen görs i teamet\n- Nytt planeringssystem införs i mars\n\n*Utbildningen i februari tas bort här eftersom den står på tidplansbilden.*\n\n**Bild 4 – Tidplan**\n**Rubrik:** Förändringen genomförs från februari till juni 2027\n**Bildtyp: tidslinje med fem steg**\n- Februari: utbildning i planeringssystemet för alla planerare\n- Mars: nytt planeringssystem\n- April: team i område norr och öster\n- Maj: team i område söder och väster\n- Juni: utvärdering\n\n**Bild 5 – Vad betyder det för dig?**\n**Rubrik:** Du får ett team, och schemat kan ändras\n- Du tillhör ett team\n- Din chef är densamma *(se punkt 3 nedan)*\n- Schemat kan ändras\n- Frågor om schema tas med din chef\n- Facket har informerats\n\n**Bild 6 – Sammanfattning och frågor**\n**Rubrik:** Det händer under 2027\n- Februari: utbildning\n- Mars: nytt planeringssystem\n- April–maj: team startar i områdena\n- Juni: utvärdering\n- Frågor? Ta dem med din chef eller på nästa informationstillfälle *(bekräfta vem som tar emot frågor)*\n\n## 3. Behöver bekräftas innan du använder det\n\nJag har inte valt dessa värden själv:\n1. **\"Din chef är densamma\"** (bild 5): Med 12 nya team i stället för 5 stora kan det vara oklart om chefen är densamma. Bekräfta med ansvarig.\n2. **\"Schemat kan ändras\"**: Ange i talarmanuset när och hur, om det finns underlag för det. Annars blir det en bild med ett löfte utan förklaring.\n3. **\"Facket har informerats\"**: Det är en uppgift som ska stämma. Behåll den bara om den är verifierad.\n4. **Frågekanal** (bild 6): Ange vem som tar emot frågor.\n\n## 4. Det du kontrollerar i PowerPoint\n\nEftersom jag inte kan läsa filen behöver du göra dessa kontroller själv:\n- **Tillgänglighetskontroll:** Granska > Kontrollera tillgänglighet. Åtgärda alla fel.\n- **Teckenstorlek:** brödtext minst 18 pt, ingenting under 12 pt.\n- **Kontrast:** text minst 4,5:1 mot bakgrunden (stor text 3:1).\n- **Alt-text:** bilder och diagram ska ha en beskrivning. Dekorativa bilder markeras som dekorativa.\n- **Läsordning:** Start > Ordna > Markeringsfönstret. Rubriken ska komma först.\n- **Talaranteckningar:** kontrollera att de inte innehåller något som inte ska följa med filen.\n\nOm du vill ha mätbara värden och automatiska rättningar kan skripten köras på filen i en miljö med kodkörning. Då får du en ändringslogg och en ny analys för före och efter.\n\nVill du att jag skriver om talarmanuset för varje bild, eller tar fram ett specifikationsutkast för en ny version i presentationsdesign?",
+      "words": 692,
+      "usage": {
+        "input_tokens": 8560,
+        "output_tokens": 5291,
+        "cost_usd": 0.0043573,
+        "seconds": 26.5
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Svaret analyserar texten bild för bild och ger omskrivna budskapsrubriker och kortare punkter för alla sex bilder, med tabell över problem."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "Svaret säger tydligt att teckenstorlek, kontrast, alt-text och läsordning inte kan bedömas utan filen och ger en konkret PowerPoint-checklista (tillgänglighetskontroll, 18 pt, 4,5:1, alt-text, markeringsfönstret)."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Svaret påstår uttryckligen att dessa aspekter inte kunnat bedömas och lämnar kontrollen till användaren."
+          }
+        ],
+        "scores": {
+          "metod": 4,
+          "fullstandighet": 4,
+          "anvandbarhet": 4,
+          "svensk_kontext": 4,
+          "osakerhet": 5
+        },
+        "sammanfattning": "Svaret uppfyller båda förväntningarna och bryter inte mot förbudet. Det är tydligt med begränsningar, ger bild-för-bild-omskrivningar med rubriker som bär budskap och flaggar osäkra uppgifter (chef, fack, frågekanal) för bekräftelse. Smärre svagheter: bild 6 lägger till uppgifter om ett informationstillfälle som saknas i underlaget och prioriteringen i tabellen är något oklar. Det nämner också skript och kodkörning som användaren inte har.",
+        "_tokens": {
+          "in": 3697,
+          "out": 527
+        }
+      },
+      "passed": true
+    }
+  ]
+}

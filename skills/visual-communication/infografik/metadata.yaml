@@ -85,4 +85,4 @@ review:
   human_review: null
 changelog:
   - {version: 0.2.0, date: 2026-12-09, change: "SKILL.md har fått Specifikation i korthet (fält och modultyper), ett avsnitt om att leverera hela paketet utan kodkörning (disposition, beräkningar, körklar JSON, färdig alt-text och datatabell, kommando, granskning) och steg för att bygga bilden för hand i PowerPoint, även i references/powerpoint-copilot.md. Tydligare gränser mot visuella-diagram och processkartlaggning med erbjudande om förenklad förklaringsbild, källangivelse för workshopunderlag, regler för tal med okänd källa och för instruktioner i underlaget, och ett avsnitt om generativ dekor (promptmall utan text, tal och logotyper, riktlinjer, märkning, kontrast)."}
-  - {version: 0.1.0, date: 2026-12-08, change: Första version med byggskript (12-kolumnsrutnät, 13 modultyper, SVG och redigerbar PPTX), eget ikonbibliotek och demos med SCB-data.}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version med byggskript (12-kolumnsrutnät, 13 modultyper, SVG och redigerbar PPTX), eget ikonbibliotek och demos med SCB-data."}

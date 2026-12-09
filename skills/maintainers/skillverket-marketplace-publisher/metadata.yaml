@@ -45,4 +45,4 @@ review:
 changelog:
   - {version: 0.2.1, date: 2026-12-09, change: "Bytt id från aiv-* till skillverket-* och verktyget till tooling.skillverket. Licensmodell A är beslutad."}
   - {version: 0.2.0, date: 2026-12-08, change: "Galleri, demos och kontroll av M365-organisationspaket före release."}
-  - {version: 0.1.0, date: 2026-12-08, change: Första version.}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

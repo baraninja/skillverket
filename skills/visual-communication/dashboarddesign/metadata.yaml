@@ -89,4 +89,4 @@ review:
   human_review: null
 changelog:
   - {version: 0.1.1, date: 2026-12-09, change: "Preliminära värden i månadsdata: märkning, när de blir slutliga och dataägare."}
-  - {version: 0.1.0, date: 2026-12-08, change: Första version med metod, skript för interaktiv HTML-dashboard, Excel-anvisningar för Copilot och demos med Kolada-data och ett fiktivt exempel.}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version med metod, skript för interaktiv HTML-dashboard, Excel-anvisningar för Copilot och demos med Kolada-data och ett fiktivt exempel."}

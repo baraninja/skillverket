@@ -45,4 +45,4 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
-  - {version: 0.1.0, date: 2026-12-08, change: Första version. Protokollsregler kontrollerade mot kommunallagen (t.o.m. SFS 2026:1991), TF 2 kap. och förvaltningslagen 27 och 31 §§ 2026-12-08.}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version. Protokollsregler kontrollerade mot kommunallagen (t.o.m. SFS 2026:1991), TF 2 kap. och förvaltningslagen 27 och 31 §§ 2026-12-08."}

@@ -45,4 +45,4 @@ review:
 changelog:
   - {version: 0.2.1, date: 2026-12-09, change: "Bytt id från aiv-* till skillverket-* och verktyget till tooling.skillverket."}
   - {version: 0.2.0, date: 2026-12-08, change: "Plattformsutgåvor per grupp (ADR-0008), M365-organisationspaket, m365-check och demos."}
-  - {version: 0.1.0, date: 2026-12-08, change: Första version.}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

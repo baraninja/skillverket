@@ -59,4 +59,4 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
-  - {version: 0.1.0, date: 2026-12-08, change: Första version. Förvaltningslagen 28, 31, 32 §§ och kommunallagen 6 kap. 37–38, 40 §§ kontrollerade mot riksdagen.se.}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version. Förvaltningslagen 28, 31, 32 §§ och kommunallagen 6 kap. 37–38, 40 §§ kontrollerade mot riksdagen.se."}

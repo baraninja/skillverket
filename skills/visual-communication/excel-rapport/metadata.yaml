@@ -81,4 +81,4 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
-  - {version: 0.1.0, date: 2026-12-08, change: Första version med skript som bygger Excel-rapporter med dashboard, formler, villkorsstyrd formatering och Om data, och som granskar arbetsböcker, samt demos med Kolada-data och fiktiv budgetuppföljning.}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version med skript som bygger Excel-rapporter med dashboard, formler, villkorsstyrd formatering och Om data, och som granskar arbetsböcker, samt demos med Kolada-data och fiktiv budgetuppföljning."}

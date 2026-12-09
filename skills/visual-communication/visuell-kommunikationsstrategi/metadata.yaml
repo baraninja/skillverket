@@ -87,4 +87,4 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
-  - {version: 0.1.0, date: 2026-12-08, change: Första version med metod för budskap, målgrupp, kanal och uttryck, bildetik med AI-förordningens artikel 50, mallar och skript för visuell brief samt demos för rekrytering och kris (fiktiva).}
+  - {version: 0.1.0, date: 2026-12-08, change: "Första version med metod för budskap, målgrupp, kanal och uttryck, bildetik med AI-förordningens artikel 50, mallar och skript för visuell brief samt demos för rekrytering och kris (fiktiva)."}

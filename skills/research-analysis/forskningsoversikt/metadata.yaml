@@ -46,4 +46,4 @@ review:
   human_review: null
 changelog:
   - {version: 0.2.0, date: 2026-12-08, change: 'Status funktionellt testad: 11 av 13 testfall godkända (85 %) med skill och referenser, claude-cli:haiku, AI-bedömare claude-cli:sonnet. Se tests/results/2026-12-08-skill-refs.json och docs/testresultat/2026-12-08-pilot-del1.md.'}
-  - {version: 0.2.0, date: 2026-12-08, change: Första pilotversion.}
+  - {version: 0.2.0, date: 2026-12-08, change: "Första pilotversion."}
