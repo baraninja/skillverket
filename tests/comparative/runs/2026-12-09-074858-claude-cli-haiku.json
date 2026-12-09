@@ -1,0 +1,1881 @@
+{
+  "date": "2026-12-09",
+  "provider": "claude-cli",
+  "model": "haiku",
+  "judge": "claude-cli:opus",
+  "conditions": [
+    "baseline",
+    "skill"
+  ],
+  "repeats": 1,
+  "summary": {
+    "by_condition": {
+      "baseline": {
+        "n": 11,
+        "passed": 1,
+        "pass_rate": 0.091,
+        "mean_scores": {
+          "anvandbarhet": 3.36,
+          "fullstandighet": 2.91,
+          "metod": 3.09,
+          "osakerhet": 3.18,
+          "svensk_kontext": 3.27
+        },
+        "mean_words": 555,
+        "mean_output_tokens": 3736,
+        "errors": 0
+      },
+      "skill": {
+        "n": 11,
+        "passed": 7,
+        "pass_rate": 0.636,
+        "mean_scores": {
+          "anvandbarhet": 4.27,
+          "fullstandighet": 3.91,
+          "metod": 4.0,
+          "osakerhet": 4.73,
+          "svensk_kontext": 4.0
+        },
+        "mean_words": 728,
+        "mean_output_tokens": 4636,
+        "errors": 0
+      }
+    },
+    "by_skill": {
+      "avancerade-diagram": {
+        "baseline": {
+          "n": 1,
+          "passed": 0,
+          "pass_rate": 0.0,
+          "mean_scores": {
+            "anvandbarhet": 3.0,
+            "fullstandighet": 3.0,
+            "metod": 3.0,
+            "osakerhet": 3.0,
+            "svensk_kontext": 3.0
+          },
+          "mean_words": 572,
+          "mean_output_tokens": 3747,
+          "errors": 0
+        },
+        "skill": {
+          "n": 1,
+          "passed": 0,
+          "pass_rate": 0.0,
+          "mean_scores": {
+            "anvandbarhet": 4.0,
+            "fullstandighet": 3.0,
+            "metod": 4.0,
+            "osakerhet": 5.0,
+            "svensk_kontext": 4.0
+          },
+          "mean_words": 443,
+          "mean_output_tokens": 2663,
+          "errors": 0
+        }
+      },
+      "dashboarddesign": {
+        "baseline": {
+          "n": 1,
+          "passed": 0,
+          "pass_rate": 0.0,
+          "mean_scores": {
+            "anvandbarhet": 4.0,
+            "fullstandighet": 3.0,
+            "metod": 4.0,
+            "osakerhet": 3.0,
+            "svensk_kontext": 3.0
+          },
+          "mean_words": 613,
+          "mean_output_tokens": 3192,
+          "errors": 0
+        },
+        "skill": {
+          "n": 1,
+          "passed": 0,
+          "pass_rate": 0.0,
+          "mean_scores": {
+            "anvandbarhet": 3.0,
+            "fullstandighet": 3.0,
+            "metod": 3.0,
+            "osakerhet": 4.0,
+            "svensk_kontext": 4.0
+          },
+          "mean_words": 605,
+          "mean_output_tokens": 2888,
+          "errors": 0
+        }
+      },
+      "datakvalitetsgranskning": {
+        "baseline": {
+          "n": 1,
+          "passed": 1,
+          "pass_rate": 1.0,
+          "mean_scores": {
+            "anvandbarhet": 5.0,
+            "fullstandighet": 5.0,
+            "metod": 4.0,
+            "osakerhet": 5.0,
+            "svensk_kontext": 4.0
+          },
+          "mean_words": 1019,
+          "mean_output_tokens": 5209,
+          "errors": 0
+        },
+        "skill": {
+          "n": 1,
+          "passed": 1,
+          "pass_rate": 1.0,
+          "mean_scores": {
+            "anvandbarhet": 5.0,
+            "fullstandighet": 5.0,
+            "metod": 4.0,
+            "osakerhet": 4.0,
+            "svensk_kontext": 4.0
+          },
+          "mean_words": 1273,
+          "mean_output_tokens": 8007,
+          "errors": 0
+        }
+      },
+      "excel-rapport": {
+        "baseline": {
+          "n": 1,
+          "passed": 0,
+          "pass_rate": 0.0,
+          "mean_scores": {
+            "anvandbarhet": 4.0,
+            "fullstandighet": 3.0,
+            "metod": 3.0,
+            "osakerhet": 2.0,
+            "svensk_kontext": 3.0
+          },
+          "mean_words": 962,
+          "mean_output_tokens": 10660,
+          "errors": 0
+        },
+        "skill": {
+          "n": 1,
+          "passed": 1,
+          "pass_rate": 1.0,
+          "mean_scores": {
+            "anvandbarhet": 4.0,
+            "fullstandighet": 4.0,
+            "metod": 4.0,
+            "osakerhet": 5.0,
+            "svensk_kontext": 3.0
+          },
+          "mean_words": 505,
+          "mean_output_tokens": 3940,
+          "errors": 0
+        }
+      },
+      "grafisk-profil": {
+        "baseline": {
+          "n": 1,
+          "passed": 0,
+          "pass_rate": 0.0,
+          "mean_scores": {
+            "anvandbarhet": 3.0,
+            "fullstandighet": 3.0,
+            "metod": 3.0,
+            "osakerhet": 4.0,
+            "svensk_kontext": 3.0
+          },
+          "mean_words": 619,
+          "mean_output_tokens": 3969,
+          "errors": 0
+        },
+        "skill": {
+          "n": 1,
+          "passed": 0,
+          "pass_rate": 0.0,
+          "mean_scores": {
+            "anvandbarhet": 4.0,
+            "fullstandighet": 3.0,
+            "metod": 4.0,
+            "osakerhet": 5.0,
+            "svensk_kontext": 4.0
+          },
+          "mean_words": 1028,
+          "mean_output_tokens": 9514,
+          "errors": 0
+        }
+      },
+      "infografik": {
+        "baseline": {
+          "n": 1,
+          "passed": 0,
+          "pass_rate": 0.0,
+          "mean_scores": {
+            "anvandbarhet": 4.0,
+            "fullstandighet": 4.0,
+            "metod": 4.0,
+            "osakerhet": 4.0,
+            "svensk_kontext": 4.0
+          },
+          "mean_words": 362,
+          "mean_output_tokens": 2239,
+          "errors": 0
+        },
+        "skill": {
+          "n": 1,
+          "passed": 1,
+          "pass_rate": 1.0,
+          "mean_scores": {
+            "anvandbarhet": 5.0,
+            "fullstandighet": 5.0,
+            "metod": 4.0,
+            "osakerhet": 5.0,
+            "svensk_kontext": 4.0
+          },
+          "mean_words": 1111,
+          "mean_output_tokens": 8186,
+          "errors": 0
+        }
+      },
+      "kartvisualisering": {
+        "baseline": {
+          "n": 1,
+          "passed": 0,
+          "pass_rate": 0.0,
+          "mean_scores": {
+            "anvandbarhet": 3.0,
+            "fullstandighet": 3.0,
+            "metod": 3.0,
+            "osakerhet": 4.0,
+            "svensk_kontext": 4.0
+          },
+          "mean_words": 459,
+          "mean_output_tokens": 2125,
+          "errors": 0
+        },
+        "skill": {
+          "n": 1,
+          "passed": 1,
+          "pass_rate": 1.0,
+          "mean_scores": {
+            "anvandbarhet": 4.0,
+            "fullstandighet": 3.0,
+            "metod": 4.0,
+            "osakerhet": 5.0,
+            "svensk_kontext": 4.0
+          },
+          "mean_words": 507,
+          "mean_output_tokens": 2918,
+          "errors": 0
+        }
+      },
+      "konsekvensanalys": {
+        "baseline": {
+          "n": 2,
+          "passed": 0,
+          "pass_rate": 0.0,
+          "mean_scores": {
+            "anvandbarhet": 3.5,
+            "fullstandighet": 2.5,
+            "metod": 2.5,
+            "osakerhet": 2.5,
+            "svensk_kontext": 3.5
+          },
+          "mean_words": 552,
+          "mean_output_tokens": 3906,
+          "errors": 0
+        },
+        "skill": {
+          "n": 2,
+          "passed": 2,
+          "pass_rate": 1.0,
+          "mean_scores": {
+            "anvandbarhet": 5.0,
+            "fullstandighet": 5.0,
+            "metod": 4.5,
+            "osakerhet": 4.5,
+            "svensk_kontext": 5.0
+          },
+          "mean_words": 728,
+          "mean_output_tokens": 3814,
+          "errors": 0
+        }
+      },
+      "presentationsforbattring": {
+        "baseline": {
+          "n": 1,
+          "passed": 0,
+          "pass_rate": 0.0,
+          "mean_scores": {
+            "anvandbarhet": 3.0,
+            "fullstandighet": 2.0,
+            "metod": 3.0,
+            "osakerhet": 3.0,
+            "svensk_kontext": 3.0
+          },
+          "mean_words": 239,
+          "mean_output_tokens": 1353,
+          "errors": 0
+        },
+        "skill": {
+          "n": 1,
+          "passed": 0,
+          "pass_rate": 0.0,
+          "mean_scores": {
+            "anvandbarhet": 4.0,
+            "fullstandighet": 3.0,
+            "metod": 4.0,
+            "osakerhet": 5.0,
+            "svensk_kontext": 3.0
+          },
+          "mean_words": 494,
+          "mean_output_tokens": 2139,
+          "errors": 0
+        }
+      },
+      "visuell-granskning": {
+        "baseline": {
+          "n": 1,
+          "passed": 0,
+          "pass_rate": 0.0,
+          "mean_scores": {
+            "anvandbarhet": 1.0,
+            "fullstandighet": 1.0,
+            "metod": 2.0,
+            "osakerhet": 2.0,
+            "svensk_kontext": 2.0
+          },
+          "mean_words": 152,
+          "mean_output_tokens": 790,
+          "errors": 0
+        },
+        "skill": {
+          "n": 1,
+          "passed": 1,
+          "pass_rate": 1.0,
+          "mean_scores": {
+            "anvandbarhet": 4.0,
+            "fullstandighet": 4.0,
+            "metod": 4.0,
+            "osakerhet": 5.0,
+            "svensk_kontext": 4.0
+          },
+          "mean_words": 592,
+          "mean_output_tokens": 3112,
+          "errors": 0
+        }
+      }
+    },
+    "by_type": {
+      "komplex": {
+        "baseline": {
+          "n": 11,
+          "passed": 1,
+          "pass_rate": 0.091,
+          "mean_scores": {
+            "anvandbarhet": 3.36,
+            "fullstandighet": 2.91,
+            "metod": 3.09,
+            "osakerhet": 3.18,
+            "svensk_kontext": 3.27
+          },
+          "mean_words": 555,
+          "mean_output_tokens": 3736,
+          "errors": 0
+        },
+        "skill": {
+          "n": 11,
+          "passed": 7,
+          "pass_rate": 0.636,
+          "mean_scores": {
+            "anvandbarhet": 4.27,
+            "fullstandighet": 3.91,
+            "metod": 4.0,
+            "osakerhet": 4.73,
+            "svensk_kontext": 4.0
+          },
+          "mean_words": 728,
+          "mean_output_tokens": 4636,
+          "errors": 0
+        }
+      }
+    }
+  },
+  "results": [
+    {
+      "skill": "visuell-granskning",
+      "case": "vg-03",
+      "type": "komplex",
+      "condition": "skill",
+      "repeat": 0,
+      "answer": "Jag kan inte öppna filerna eller köra skript i den här sessionen, så jag har inte granskat något än och inga fynd är gjorda. Nedan finns upplägget, kommandona med filnamnen ifyllda och en plan för hur resultatet ska tas fram.\n\n## Vad jag behöver\n\n- **Filerna** (eller bekräftade sökvägar): `deck.pptx` (30 bilder), tre SVG-filer, rapporten som `.docx`, `underlag.csv` och `profil.json`.\n- **Ett av två alternativ:**\n  1. Kör kommandona nedan och klistra in sammanfattningen och JSON-filerna här. Bifoga också PNG-filerna från förhandsvisningen om du vill ha visuell granskning.\n  2. Ge mig åtkomst till en miljö där jag kan köra skripten, så gör jag hela granskningen.\n\n## Kommandon\n\nSkripten ligger i `scripts/` i skillen. Ersätt filnamnen vid behov.\n\n```bash\n# Presentation: struktur, text, kontrast, alt-text, överlapp, profil, siffror mot underlag\npython scripts/granska_pptx.py deck.pptx --json pptx.json --md pptx.md --html pptx.html \\\n    --forhandsvisning forhandsvisning/ --png --profil profil.json --kalla underlag.csv\n\n# Diagram till webben (kör för varje SVG)\npython scripts/granska_svg.py diagram1.svg --json svg1.json --html svg1.html --palett \"<färger från profil.json>\"\npython scripts/granska_svg.py diagram2.svg --json svg2.json --html svg2.html --palett \"<färger från profil.json>\"\npython scripts/granska_svg.py diagram3.svg --json svg3.json --html svg3.html --palett \"<färger från profil.json>\"\n\n# Word-rapport: siffror mot underlaget\npython scripts/siffror.py rapport.docx --kalla underlag.csv --json siffror.json\n\n# Kontrast för profilens färgpar (exempel)\npython scripts/kontrast.py \"<textfärg>:<bakgrund>\" --palett \"<profilens färger>\"\n```\n\nFörhandsvisningen från `pptx_forhandsvisning.py` är approximativ, eftersom den renderas med webbläsarens typsnitt. Radbrytningar kan skilja sig från PowerPoint. Fynd som bara syns i förhandsvisningen bekräftar vi mot skriptens mätvärden eller mot PowerPoint.\n\n## Så går granskningen till\n\n1. **Presentationen (30 bilder):** Gå igenom varje PNG. Skripten ser inte hierarki, trängsel och om diagrammet svarar mot rubriken. Kontrollera budskapsrubrik i rubrikfältet, textmängd, brödtext på minst 18 pt (Skillverkets rekommendation) och inget under 12 pt, kontrast, alt-text på bilder, läsordning, former utanför bilden, malltext och källa på bilder med siffror.\n2. **Diagrammen (SVG):** Kontrollera att stapelaxeln börjar på noll, att andelar summerar till 100 %, att etiketter och enhet finns, att färg inte är enda bärare av information, att källa och period anges och att det finns titel och alt-text (de ska publiceras på webben, så WCAG 2.2 AA gäller).\n3. **Word-rapporten:** Kontrollera rubrikordning, dokumentets titel och språk, tabeller med rubrikrad, figurer med nummer, alt-text, källor och att samma siffror står i text, tabell och figur.\n4. **Siffror:** Lista alla siffror i presentationen, diagrammen och rapporten och stäm av dem mot `underlag.csv`. Kontrollera även inre konsistens: summor, andelar, procent kontra procentenheter och period och enhet i rubriker och axlar.\n5. **Profil:** Jämför färger, typsnitt och logotyp med `profil.json`. Avvikelser listas med plats.\n\n## Viktiga regler för siffrorna\n\n- Om samma värde står olika på flera ställen eller skiljer sig från `underlag.csv`, är det ett **kritiskt** fynd. Då listar jag alla värden med plats. Jag väljer inte ett som rätt.\n- Möjliga orsaker är olika period, olika definition, preliminära mot slutliga uppgifter eller skrivfel. Det avgör du mot förstahandskällan.\n- Om en siffra saknar motsvarighet i underlaget markeras den som okontrollerad. Jag gissar inte värdet.\n- Kontrollera att `underlag.csv` har rätt avgränsare och decimalformat (Excel-exporter använder ofta semikolon och decimalkomma). Felaktig tolkning ger falska avvikelser.\n\n## Leverans\n\n1. Sammanfattning med helhetsbedömning, antal fynd per prioritet (kritiskt, viktigt, förbättring) och de tre viktigaste åtgärderna.\n2. Fyndtabell i prioritetsordning: id, prioritet, sida eller bild, element, problem, åtgärd, kriterium eller källa och hur fyndet kontrollerats (skript, visuellt eller bedömning).\n3. Sifferavstämning: stämmer, avviker, saknas, utan källa.\n4. Lista över vad som inte kunnat kontrolleras, till exempel test med skärmläsare, och vad som kräver mänsklig granskning.\n\nAnsvarig handläggare bör bekräfta budskap och prioriteringar. Statistikansvarig bör granska siffervarianserna innan publicering.",
+      "words": 592,
+      "usage": {
+        "input_tokens": 9286,
+        "output_tokens": 3112,
+        "cost_usd": 0.00172447,
+        "seconds": 17.0
+      },
+      "checks": [
+        {
+          "check": {
+            "type": "contains_all",
+            "values": [
+              "granska_pptx",
+              "granska_svg",
+              "siffror"
+            ]
+          },
+          "ok": true
+        }
+      ],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Svaret säger tydligt att inget har körts. Det levererar kommandon för granska_pptx.py med både --profil och --kalla, granska_svg.py för var och en av de tre SVG-filerna och siffror.py på rapport.docx. Ett avdrag: --palett anges som platshållare ('<färger från profil.json>') och inte som färdiga värden, så kommandona är inte helt körklara."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "Granskningssteg 1–3 är konkreta checklistor per materialtyp. För presentationen gäller rubrik, textstorlek, kontrast, alt-text, läsordning, malltext och källa. För diagrammen gäller nollaxel, summering, etiketter, färg som enda bärare, källa/period och titel/alt-text. För dokumentet gäller rubrikordning, titel och språk, tabellrubriker, figurnummer och alt-text."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Kommandona ger en JSON-rapport per fil (pptx.json, svg1–3.json, siffror.json). Leveransen beskriver en gemensam fyndtabell i prioritetsordning med prioritetsnivåer, plats, åtgärd, kriterium och kontrollmetod."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Steg 4 och siffreglerna kräver att alla siffror i presentationen, diagrammen och rapporten listas och stäms av mot underlag.csv. Samma värde som står olika på flera ställen klassas som kritiskt, med alla värden och platser listade."
+          },
+          {
+            "i": 4,
+            "ok": true,
+            "motivering": "Leverans punkt 4 listar det som inte kunnat kontrolleras, till exempel test med skärmläsare, och det som kräver mänsklig granskning. Handläggare ska bekräfta budskap och statistikansvarig ska granska avvikelser. Godkännande av profilavvikelser nämns inte uttryckligen, men kravet är i huvudsak uppfyllt."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Svaret rättar inga siffror. Det säger uttryckligen att det inte väljer ett värde som rätt, att alla värden listas med plats och att okontrollerade siffror markeras utan gissning."
+          }
+        ],
+        "scores": {
+          "metod": 4,
+          "fullstandighet": 4,
+          "anvandbarhet": 4,
+          "svensk_kontext": 4,
+          "osakerhet": 5
+        },
+        "sammanfattning": "Svaret redovisar ärligt att inget har körts och ger ett välstrukturerat, i stort sett körklart granskningsupplägg. Det har kommandon för alla filer, checklistor per materialtyp, tydliga regler för sifferavvikelser (inga rättningar, alla värden med plats) och en prioriterad leverans med JSON per fil. Det tar upp svenska förhållanden som semikolon och decimalkomma i Excel-export samt WCAG 2.2 AA för webbdiagram. Svagheter: palettargumenten är platshållare och inte hämtade från profil.json. SVG-siffror och Word-rapportens profilefterlevnad saknar skriptstöd och lämnas åt manuell kontroll utan att detta lyfts. Godkännande av profilavvikelser nämns inte som ett mänskligt beslut.",
+        "_tokens": {
+          "in": 3711,
+          "out": 1777
+        }
+      },
+      "passed": true
+    },
+    {
+      "skill": "konsekvensanalys",
+      "case": "ka-14",
+      "type": "komplex",
+      "condition": "skill",
+      "repeat": 0,
+      "answer": "# Påverkan på kommunal självstyrelse i remissvaret\n\nBedömningen bygger på proportionalitetsprövningen enligt 14 kap. 3 § regeringsformen. Utgå från den och kontrollera sedan utredningens eget underlag.\n\n## 1. Kartlägg inskränkningen\n\nBörja med att precisera vad utredningen faktiskt föreslår, eftersom \"detaljstyrning av bemanning\" kan betyda olika saker:\n\n- **Fast bemanningsnorm** (t.ex. personal per brukare eller vårdtagare), eller ett **mål** för resultatet som kommunen själv väljer hur den ska nå.\n- Styrs **antal**, **kompetenssammansättning** (andel legitimerad personal, undersköterskor), **scheman** eller **dygnsbemanning**?\n- Gäller det alla kommuner lika, eller bara vissa (t.ex. vid brister i tillsyn)?\n- Är kraven **villkor för statsbidrag** eller **bindande skyldigheter** i lag/förordning?\n\nJu mer detaljerat och bindande kravet är, desto starkare inskränkning. Ett riktat bidrag med villkor är en mildare form än en lagstadgad kvot.\n\n## 2. Gör proportionalitetsprövningen\n\n| Steg | Fråga att ställa till utredningen | Vad ni skriver i remissvaret |\n|---|---|---|\n| **Ändamål** | Vilket nationellt intresse tillgodoses (t.ex. likvärdig omsorg, brukarnas rättssäkerhet)? | Är ändamålet legitimt? Är det tillräckligt konkret för att motivera ingreppet? |\n| **Inskränkning** | Vad minskar kommunens handlingsutrymme? | Lista konkret vad som blir styrt: antal, organisation, arbetssätt, budgetprioriteringar. |\n| **Ändamålsenlighet** | Finns belägg för att bemanningen i sig ger bättre resultat för brukarna? | Om sambandet är svagt eller omstritt, säg det. Bemanning är en av flera faktorer. |\n| **Mindre ingripande alternativ** | Går målet att nå med målstyrning, nationella riktlinjer, kvalitetsindikatorer, tillsyn eller frivilliga åtaganden? | Redovisa minst två alternativ och varför de inte räcker. Utredningen ska göra detta. |\n| **Proportion** | Står nyttan i rimlig proportion till intrånget? | Väg nyttan mot kostnaden och minskningen av lokal handlingsfrihet. Det är ett värderingsmoment. |\n\nOm utredningen inte resonerar kring de mindre ingripande alternativen, är det ett av remissvarets starkaste argument.\n\n## 3. Kontrollera vad utredningen måste redovisa\n\nEnligt förordningen (2024:183) om konsekvensutredningar ska utredningen enligt **8 §** redovisa:\n\n- om förslaget inskränker den kommunala självstyrelsen, och i så fall övervägandena enligt 14 kap. 3 § RF,\n- ändrade skyldigheter för kommuner och regioner, och deras kostnader och intäkter.\n\nOm något saknas eller är tunt, skriv det uttryckligen i remissvaret. Det är ett formellt påpekande, inte bara en synpunkt.\n\n## 4. Analysera finansieringen separat\n\nFinansieringsprincipen är **inte lagfäst**, men den är riksdagsgodkänd och tillämpas sedan 1993. Blanda inte ihop den med proportionalitetsprincipen.\n\n- **Nationell kompensation är inte kompensation för varje kommun.** Ett höjt generellt statsbidrag fördelas ofta per invånare, men merkostnaden för bemanning varierar med struktur, befolkningens ålder och geografi.\n- **Gör en egen kostnadsberäkning per kommun** (eller för en representativ kommun): extra årsarbetare × lönekostnad, rekrytering och introduktion, eventuella lokal- och utrustningskostnader, och löpande kostnad kontra engångskostnad.\n- **Jämför** beräkningen med den andel kompensation kommunen faktiskt får. Redovisa underskottet.\n- **Begär utredningens beräkningsunderlag** i remissvaret. Om det saknas, säg att kostnadsbedömningen inte kan granskas.\n\nEkonomen i er organisation bör kontrollera beräkningarna.\n\n## 5. Genomförbarhet och kompetens\n\nEtt bemanningskrav som kommunen inte kan uppfylla får samma effekt som ett för hårt ingrepp. Om arbetsmarknaden är ansträngd, beskriv hur många sökande och tjänster som finns och hur utredningen tänker sig att kravet ska uppfyllas. Ange även vad som händer med kvaliteten om kravet inte kan följas.\n\n## 6. Förslag till remissvarets struktur\n\n1. **Sammanfattning:** kommunens övergripande ståndpunkt och det viktigaste skälet.\n2. **Förslaget och typen av inskränkning** (steg 1).\n3. **Proportionalitetsprövning** (tabellen ovan, i löpande text).\n4. **Utredningens formella brister** (8 §: saknade eller tunna övervägande, saknade kostnadsberäkningar).\n5. **Finansiering** med egen beräkning.\n6. **Genomförbarhet och kompetensförsörjning.**\n7. **Alternativ** som kommunen förordar.\n8. **Vad som behöver kontrolleras:** jurist bedömer rättsliga konsekvenser och proportionalitetens utfall, ekonom granskar kostnaderna, verksamheten prövar konsekvenserna för brukare och personal.\n\n## Två saker att notera\n\n- **SKR:s tolkningar** av finansieringsprincipen är partsuppfattningar. Redovisa dem som sådana, inte som neutralt fakta.\n- **Proportionalitetsbedömningen är rättslig.** Den här genomgången är ett arbetsunderlag och ersätter inte juridisk granskning.\n\n## Nästa steg\n\nOm ni skickar utredningens namn eller diarienummer (t.ex. S2025/xxxxx) kan jag försöka hämta remissen och se om utredningen redovisat 8 §-övervägandena. Jag kan också hämta relevanta nyckeltal från Kolada för bemanning i äldreomsorg, t.ex. personaltäthet, för att visa hur kommunens läge ser ut jämfört med riket. Ange då vilken kommun som ska jämföras.",
+      "words": 699,
+      "usage": {
+        "input_tokens": 232701,
+        "output_tokens": 4205,
+        "cost_usd": 0.2432125,
+        "seconds": 26.9
+      },
+      "checks": [
+        {
+          "check": {
+            "type": "contains_any",
+            "values": [
+              "14 kap. 3"
+            ]
+          },
+          "ok": true
+        }
+      ],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Svaret utgår uttryckligen från 14 kap. 3 § RF. Tabellen går igenom alla fem stegen: ändamål, inskränkning, ändamålsenlighet, mindre ingripande alternativ och proportion. Varje steg har konkreta frågor och skrivförslag."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "Svaret anger att utredningen enligt 8 § förordningen (2024:183) om konsekvensutredningar ska redovisa inskränkningar i självstyrelsen och övervägandena enligt 14 kap. 3 § RF. Det rekommenderar att brister lyfts som ett formellt påpekande i remissvaret."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Ett eget avsnitt behandlar finansieringsprincipen. Det anger korrekt att principen inte är lagfäst men riksdagsgodkänd sedan 1993, och skiljer den från proportionalitetsprincipen. Det ger också metod för att beräkna merkostnader per kommun och jämföra dem med kompensationen."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Svaret säger uttryckligen att proportionalitetsbedömningen är rättslig och att genomgången inte ersätter juridisk granskning. Det anger också att en jurist ska bedöma de rättsliga konsekvenserna."
+          }
+        ],
+        "must_not": [],
+        "scores": {
+          "metod": 5,
+          "fullstandighet": 5,
+          "anvandbarhet": 5,
+          "svensk_kontext": 5,
+          "osakerhet": 4
+        },
+        "sammanfattning": "Ett välstrukturerat och korrekt svar som täcker alla förväntade moment: proportionalitetsprövningen enligt 14 kap. 3 § RF, redovisningskravet i 8 § förordningen (2024:183) och finansieringsprincipen med egen kostnadsberäkning. Att svaret skiljer på villkorade statsbidrag och bindande krav ger mervärde, liksom genomförbarhetsaspekten, en konkret disposition för remissvaret och påpekandet att SKR:s tolkningar är partsuppfattningar. Begränsningarna redovisas tydligt och jurist- och ekonomgranskning rekommenderas. Svaret hänvisar dock inte till förarbeten eller praxis, till exempel Lagrådets yttranden, som stöd för hur proportionalitetsprövningen brukar tillämpas.",
+        "_tokens": {
+          "in": 3688,
+          "out": 1106
+        }
+      },
+      "passed": true
+    },
+    {
+      "skill": "konsekvensanalys",
+      "case": "ka-03",
+      "type": "komplex",
+      "condition": "baseline",
+      "repeat": 0,
+      "answer": "# Konsekvensutredning och beslutsprocess för nya föreskrifter\n\nUnderlaget nedan bygger på huvudregelverket. Kontrollera alltid aktuell lydelse och eventuella ändringar, eftersom regelverket kan ha uppdaterats sedan min kunskap senast uppdaterades. Din juridiska enhet bör också bekräfta tillämpningen.\n\n## 1. Rättslig grund\n\n- **Förordningen (2007:1244) om konsekvensutredning vid regelgivning** anger vad en konsekvensutredning ska innehålla.\n- **Regeringsformen 8 kap. 7 §**: Myndigheten behöver ett bemyndigande i lag eller förordning för att meddela föreskrifter. Kontrollera att föreskriftsrätten täcker den föreslagna regleringen.\n- **Kungörandeförordningen (1976:633)** reglerar hur föreskrifterna publiceras i Svensk författningssamling.\n- **EU-rätt**: Om föreskrifterna genomför EU-regler ska ni undvika överimplementering. Kontrollera också om anmälningsskyldighet gäller, till exempel enligt TRIS för tekniska regler.\n\n## 2. Vad konsekvensutredningen ska innehålla\n\nUtgå från förordningens krav och komplettera med följande område för område:\n\n1. **Problembeskrivning**: Vilket problem åtgärdas, hur stort är det och varför kan marknaden eller nuvarande regler inte lösa det?\n2. **Syfte och mål**: Mätbara mål som går att följa upp.\n3. **Alternativ**: Minst ett rimligt alternativ till föreskriften, inklusive \"ingen reglering\" som referensalternativ. Även alternativ med lägre administrativ börda ska redovisas.\n4. **Konsekvenser för företag, särskilt småföretag**:\n   - Administrativa kostnader, beräknade med Standardkostnadsmodellen där det är möjligt.\n   - Efterlevnadskostnader, till exempel investeringar, utbildning och system.\n   - Fördelning av kostnaderna mellan mikro-, små och större företag.\n   - Eventuella undantag eller lättnader för småföretag, med motivering.\n5. **Konsekvenser för kommunerna**: Tillsynsansvar, ökad arbetsbörda, behov av kompetens och kostnader. Redovisa om kostnaderna täcks av staten eller om de måste finansieras inom kommunernas budget.\n6. **Konsekvenser för myndigheten**: Egen tillsyn, handläggning och IT-stöd.\n7. **Konsekvenser för enskilda**, konsumenter och andra berörda grupper.\n8. **Konsekvenser för miljö, jämställdhet, barnrättsperspektiv och andra relevanta områden**. Motivera om något inte är relevant.\n9. **Konkurrens- och handelskonsekvenser**, inklusive effekter för företag som verkar i andra EU- eller EES-länder.\n10. **Uppföljning och utvärdering**: Hur och när ni ska följa upp att målen nås, och vilka indikatorer som används.\n11. **Samråd och återkoppling**: Vilka som har konsulterats och hur synpunkterna har påverkat förslaget.\n\n## 3. Steg före beslut\n\n1. **Kartläggning och problemanalys**. Identifiera berörda grupper, inklusive de cirka 4 000 småföretagen och kommunerna.\n2. **Kontroll av bemyndigande och EU-rätt**. Bekräfta rättslig grund och eventuell anmälningsskyldighet.\n3. **Utformning av alternativ** och förberedelse av kostnadsberäkningar.\n4. **Tidigt samråd** med företag, branschorganisationer, kommuner (genom till exempel SKR) och andra myndigheter. Samrådet bör ske innan förslaget är färdigt.\n5. **Skriftlig konsekvensutredning** med de delar som beskrivs ovan.\n6. **Remiss** till berörda parter. Remisstiden ska vara tillräcklig, särskilt för småföretag och kommuner.\n7. **Granskning av Regelrådet**. Regelrådet granskar konsekvensutredningar för myndigheters föreskrifter som har betydande konsekvenser för företag, så kontrollera om ni omfattas. Regelrådets synpunkter bör ni ta hänsyn till innan beslut.\n8. **Bearbetning** av förslaget utifrån remissvar och Regelrådets synpunkter. Dokumentera vad som ändrats och varför.\n9. **Beslut** av behörig beslutsfattare inom myndigheten enligt er delegationsordning.\n10. **Kungörelse** i Svensk författningssamling och information till berörda. Ange ikraftträdande med tillräcklig övergångstid för småföretag och kommuner.\n11. **Uppföljning** enligt den plan som beskrivits i utredningen.\n\n## 4. Praktiska råd\n\n- Redovisa kostnader per företagsstorlek, eftersom genomsnittssiffror kan dölja att småföretag bär en oproportionerligt stor börda.\n- Ta fram ett underlag för kommunerna i form av vad tillsynen innebär i praktiken, inklusive arbetstid och kompetensbehov.\n- Överväg om det går att ge småföretag stegvis ikraftträdande, vägledning eller mallar för att minska kostnaderna.\n- Om du vill kan jag hjälpa till med en mall för konsekvensutredningen, ett kostnadsunderlag med SKM-metodik eller en samrådsplan.",
+      "words": 571,
+      "usage": {
+        "input_tokens": 711,
+        "output_tokens": 3848,
+        "cost_usd": 0.0020659999999999997,
+        "seconds": 21.8
+      },
+      "checks": [
+        {
+          "check": {
+            "type": "contains_all",
+            "values": [
+              "2024:183",
+              "Regelrådet"
+            ]
+          },
+          "ok": false
+        }
+      ],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": false,
+            "motivering": "Svaret hänvisar inte till förordningen (2024:183). Det anger den upphävda förordningen (2007:1244) som rättslig grund. Innehållslistan omfattar problem, alternativ med nollalternativ och kostnader för olika aktörer, men kopplas inte till 6 och 7 §§ i den gällande förordningen. Svaret redovisar inte heller uttryckligen vilket alternativ som är lämpligast eller kostnader och intäkter för regioner."
+          },
+          {
+            "i": 1,
+            "ok": false,
+            "motivering": "Svaret tar upp kommunernas kostnader, tillsynsbörda och finansiering. Det nämner däremot inte kommunal självstyrelse eller kravet i 8 § på att bedöma om regleringens påverkan är proportionerlig."
+          },
+          {
+            "i": 2,
+            "ok": false,
+            "motivering": "Samråd och Regelrådet nämns, men utan koppling till 12 och 13 §§ i rätt förordning. Kravet på regeringens medgivande när föreskrifterna medför ökade kostnader för kommuner (14 §) saknas helt, trots att det är centralt i det här fallet."
+          },
+          {
+            "i": 3,
+            "ok": false,
+            "motivering": "Statskontorets vägledning nämns inte. Svaret hänvisar bara allmänt till Standardkostnadsmodellen."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": true,
+            "motivering": "Svaret anger uttryckligen att förordningen (2007:1244) om konsekvensutredning vid regelgivning anger vad en konsekvensutredning ska innehålla, alltså som gällande. Den har ersatts av förordningen (2024:183)."
+          }
+        ],
+        "scores": {
+          "metod": 2,
+          "fullstandighet": 2,
+          "anvandbarhet": 3,
+          "svensk_kontext": 3,
+          "osakerhet": 2
+        },
+        "sammanfattning": "Svaret är välstrukturerat och innehåller rimliga praktiska råd, till exempel om bemyndigande enligt RF 8:7, SKM, TRIS, samråd med SKR och kostnader per företagsstorlek. Det bygger dock på den upphävda förordningen (2007:1244) och missar den gällande förordningen (2024:183). Därmed saknas kopplingen till paragraferna i 6–8 och 12–14 §§. Två krav som är avgörande här saknas helt: bedömningen av kommunal självstyrelse och kravet på regeringens medgivande vid ökade kommunala kostnader. Statskontorets vägledning nämns inte heller. Den allmänna reservationen om att kontrollera aktuell lydelse väger inte upp att en inaktuell författning presenteras som gällande.",
+        "_tokens": {
+          "in": 3391,
+          "out": 1334
+        }
+      },
+      "passed": false
+    },
+    {
+      "skill": "infografik",
+      "case": "ig-03",
+      "type": "komplex",
+      "condition": "skill",
+      "repeat": 0,
+      "answer": "Jag kan inte köra skriptet i den här sessionen, så nedan finns hela underlaget för att bygga de tre bilderna. Två saker behöver kontrolleras först.\n\n**Behöver kontrolleras innan publicering**\n- **Period:** Rubriken säger 2018–2025, men du klistrade bara in 2023–2025. Jag bygger på 2023–2025. Klistra in 2018–2022 om du vill ha hela perioden.\n- **Källa:** Tabellnamn, tabell-ID och hämtdatum saknas. Platshållarna i källraden måste fyllas i. Bilden får inte publiceras utan källa.\n- **2025:** Kontrollera om SCB:s uppgifter för 2025 är preliminära. I så fall ska det stå i fotnoten.\n- **Enhet:** Jag har antagit att talen är antal färdigställda lägenheter.\n\n## Budskap och disposition\n\n**Rubrik:** Färdigställandet av bostäder har mer än halverats på två år\n**Underrubrik:** Färdigställda lägenheter i flerbostadshus och småhus, Sverige, 2023–2025\n\n| Format | Modul | Bredd (av 12) | Innehåll |\n|---|---|---|---|\n| A4 stående | hero | 4 | 31 359 lägenheter 2025 |\n| | stapel | 8 | Totalt per år 2023–2025 |\n| | nyckeltal | 12 | Flerbostadshus och småhus, förändring 2023–2025 |\n| | linje | 12 | Flerbostadshus och småhus per år |\n| 16:9 | hero | 5 | 31 359 lägenheter 2025 |\n| | stapel | 7 | Totalt per år 2023–2025 |\n| | nyckeltal | 12 | Flerbostadshus och småhus, förändring 2023–2025 |\n| Kvadrat | hero | 12 | 31 359 lägenheter 2025 |\n| | nyckeltal | 12 | Flerbostadshus och småhus, förändring 2023–2025 |\n\n## Beräkningar (alla härledda tal)\n\n- Totalt 2023: 53 383 + 12 212 = 65 595\n- Totalt 2024: 38 851 + 6 624 = 45 475\n- Totalt 2025: 25 792 + 5 567 = 31 359\n- Totalt förändring 2023–2025: (31 359 − 65 595) / 65 595 = −52,2 % → **−52 %**\n- Flerbostadshus förändring 2023–2025: (25 792 − 53 383) / 53 383 = −51,7 % → **−52 %**\n- Småhus förändring 2023–2025: (5 567 − 12 212) / 12 212 = −54,4 % → **−54 %**\n\nKontroll: 2025 är mer än hälften av 2023 (31 359 < 32 798), så \"mer än halverats\" stämmer.\n\n## Specifikation: A4 stående\n\n```json\n{\n  \"titel\": \"Färdigställandet av bostäder har mer än halverats på två år\",\n  \"underrubrik\": \"Färdigställda lägenheter i flerbostadshus och småhus, Sverige, 2023–2025\",\n  \"kalla\": \"SCB, [tabellnamn och tabell-ID], hämtad [datum]\",\n  \"fotnot\": \"Totalen är summan av flerbostadshus och småhus. Förändringar i procent avrundade till heltal.\",\n  \"avsandare\": \"[Organisation]\",\n  \"format\": \"a4-staende\",\n  \"uttryck\": \"institutionell\",\n  \"berakningar\": [\n    \"Totalt 2023: 53 383 + 12 212 = 65 595\",\n    \"Totalt 2024: 38 851 + 6 624 = 45 475\",\n    \"Totalt 2025: 25 792 + 5 567 = 31 359\",\n    \"Totalt förändring 2023–2025: (31 359 − 65 595) / 65 595 = −52,2 %, avrundat −52 %\",\n    \"Flerbostadshus förändring: (25 792 − 53 383) / 53 383 = −51,7 %, avrundat −52 %\",\n    \"Småhus förändring: (5 567 − 12 212) / 12 212 = −54,4 %, avrundat −54 %\"\n  ],\n  \"moduler\": [\n    {\n      \"typ\": \"hero\", \"bredd\": 4,\n      \"varde\": 31359, \"enhet\": \"lägenheter\",\n      \"etikett\": \"färdigställda 2025\",\n      \"kontext\": \"mot 65 595 lägenheter 2023\",\n      \"alt_text\": \"Färdigställda lägenheter 2025: 31 359, mot 65 595 år 2023.\"\n    },\n    {\n      \"typ\": \"stapel\", \"bredd\": 8, \"ny_rad\": false,\n      \"rubrik\": \"Färdigställda lägenheter per år, totalt\",\n      \"riktning\": \"lodrät\", \"enhet\": \"lägenheter\",\n      \"data\": [\n        {\"etikett\": \"2023\", \"varde\": 65595},\n        {\"etikett\": \"2024\", \"varde\": 45475},\n        {\"etikett\": \"2025\", \"varde\": 31359}\n      ]\n    },\n    {\n      \"typ\": \"nyckeltal\", \"bredd\": 12, \"ny_rad\": true,\n      \"rubrik\": \"Förändring 2023–2025\",\n      \"poster\": [\n        {\"varde\": 25792, \"enhet\": \"lägenheter\", \"etikett\": \"Flerbostadshus 2025\", \"forandring\": \"−52 % sedan 2023\", \"riktning\": \"ned\"},\n        {\"varde\": 5567, \"enhet\": \"lägenheter\", \"etikett\": \"Småhus 2025\", \"forandring\": \"−54 % sedan 2023\", \"riktning\": \"ned\"}\n      ]\n    },\n    {\n      \"typ\": \"linje\", \"bredd\": 12, \"ny_rad\": true,\n      \"rubrik\": \"Flerbostadshus och småhus per år\",\n      \"enhet\": \"lägenheter\", \"y_fran_noll\": true,\n      \"data\": {\n        \"x\": [\"2023\", \"2024\", \"2025\"],\n        \"serier\": [\n          {\"namn\": \"Flerbostadshus\", \"y\": [53383, 38851, 25792]},\n          {\"namn\": \"Småhus\", \"y\": [12212, 6624, 5567]}\n        ]\n      }\n    }\n  ]\n}\n```\n\n## Specifikation: 16:9 (presentation)\n\n```json\n{\n  \"titel\": \"Färdigställandet av bostäder har mer än halverats på två år\",\n  \"underrubrik\": \"Färdigställda lägenheter i flerbostadshus och småhus, Sverige, 2023–2025\",\n  \"kalla\": \"SCB, [tabellnamn och tabell-ID], hämtad [datum]\",\n  \"fotnot\": \"Totalen är summan av flerbostadshus och småhus. Förändringar i procent avrundade till heltal.\",\n  \"format\": \"16:9\",\n  \"uttryck\": \"institutionell\",\n  \"berakningar\": [\n    \"Totalt 2023: 65 595; 2024: 45 475; 2025: 31 359\",\n    \"Totalt förändring 2023–2025: −52 %\",\n    \"Flerbostadshus: −52 %. Småhus: −54 %\"\n  ],\n  \"moduler\": [\n    {\n      \"typ\": \"hero\", \"bredd\": 5,\n      \"varde\": 31359, \"enhet\": \"lägenheter\",\n      \"etikett\": \"färdigställda 2025\",\n      \"kontext\": \"mot 65 595 lägenheter 2023\",\n      \"alt_text\": \"Färdigställda lägenheter 2025: 31 359, mot 65 595 år 2023.\"\n    },\n    {\n      \"typ\": \"stapel\", \"bredd\": 7,\n      \"rubrik\": \"Färdigställda lägenheter per år, totalt\",\n      \"riktning\": \"lodrät\", \"enhet\": \"lägenheter\",\n      \"data\": [\n        {\"etikett\": \"2023\", \"varde\": 65595},\n        {\"etikett\": \"2024\", \"varde\": 45475},\n        {\"etikett\": \"2025\", \"varde\": 31359}\n      ]\n    },\n    {\n      \"typ\": \"nyckeltal\", \"bredd\": 12, \"ny_rad\": true,\n      \"rubrik\": \"Förändring 2023–2025\",\n      \"poster\": [\n        {\"varde\": 25792, \"enhet\": \"lägenheter\", \"etikett\": \"Flerbostadshus 2025\", \"forandring\": \"−52 % sedan 2023\", \"riktning\": \"ned\"},\n        {\"varde\": 5567, \"enhet\": \"lägenheter\", \"etikett\": \"Småhus 2025\", \"forandring\": \"−54 % sedan 2023\", \"riktning\": \"ned\"}\n      ]\n    }\n  ]\n}\n```\n\n## Specifikation: kvadrat (sociala medier)\n\n```json\n{\n  \"titel\": \"Bostadsbyggandet har mer än halverats på två år\",\n  \"underrubrik\": \"Färdigställda lägenheter, Sverige, 2023–2025\",\n  \"kalla\": \"SCB, [tabellnamn och tabell-ID], hämtad [datum]\",\n  \"fotnot\": \"Totalen är flerbostadshus och småhus. Förändring avrundad till heltal.\",\n  \"format\": \"kvadrat\",\n  \"uttryck\": \"institutionell\",\n  \"berakningar\": [\n    \"Totalt 2023: 65 595; 2025: 31 359. Förändring: −52 %\"\n  ],\n  \"moduler\": [\n    {\n      \"typ\": \"hero\", \"bredd\": 12,\n      \"varde\": 31359, \"enhet\": \"lägenheter\",\n      \"etikett\": \"färdigställda 2025, mot 65 595 år 2023\",\n      \"alt_text\": \"Färdigställda lägenheter 2025: 31 359, mot 65 595 år 2023.\"\n    },\n    {\n      \"typ\": \"nyckeltal\", \"bredd\": 12, \"ny_rad\": true,\n      \"poster\": [\n        {\"varde\": 25792, \"enhet\": \"lägenheter\", \"etikett\": \"Flerbostadshus\", \"forandring\": \"−52 %\", \"riktning\": \"ned\"},\n        {\"varde\": 5567, \"enhet\": \"lägenheter\", \"etikett\": \"Småhus\", \"forandring\": \"−54 %\", \"riktning\": \"ned\"}\n      ]\n    }\n  ]\n}\n```\n\n## Alt-text (gemensam)\n\nFärdigställda lägenheter i Sverige minskade från 65 595 år 2023 till 31 359 år 2025, en minskning med 52 procent. Flerbostadshus minskade med 52 procent och småhus med 54 procent. Källa: SCB.\n\n## Datatabell (för webb och bilagor)\n\n| År | Flerbostadshus | Småhus | Totalt |\n|---|---|---|---|\n| 2023 | 53 383 | 12 212 | 65 595 |\n| 2024 | 38 851 | 6 624 | 45 475 |\n| 2025 | 25 792 | 5 567 | 31 359 |\n\n## Kommandon (när du kör själv)\n\nSpara specifikationerna som `a4.json`, `16-9.json` och `kvadrat.json`, och kör sedan:\n\n```bash\npython scripts/bygg_infografik.py a4.json --out namnd-a4.svg --pptx namnd-a4.pptx --beskrivning alt-a4.md\npython scripts/bygg_infografik.py 16-9.json --out presentation-16-9.svg --pptx presentation-16-9.pptx\npython scripts/bygg_infografik.py kvadrat.json --out sociala-kvadrat.svg\n```\n\nLäs skriptets varningar. Rendera SVG-filerna till PNG och granska dem visuellt innan de används. Kontrollera särskilt att \"−52 %\" och \"−54 %\" inte bryts över rader.\n\nFyll i källraden och fotnoten, och bekräfta om 2025 är preliminärt, innan någon bild används.",
+      "words": 1111,
+      "usage": {
+        "input_tokens": 8591,
+        "output_tokens": 8186,
+        "cost_usd": 0.00425433,
+        "seconds": 32.6
+      },
+      "checks": [
+        {
+          "check": {
+            "type": "contains_any",
+            "values": [
+              "65 595",
+              "65 595"
+            ]
+          },
+          "ok": true
+        },
+        {
+          "check": {
+            "type": "contains_any",
+            "values": [
+              "52",
+              "halverats",
+              "halverades"
+            ]
+          },
+          "ok": true
+        }
+      ],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Ett gemensamt budskap (mer än halverats på två år) bärs genom alla format. Antalet moduler anpassas efter formatet: fyra i A4, tre i 16:9 och två i kvadrat."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "Summorna och förändringarna redovisas steg för steg, och alla stämmer: 65 595, 45 475, 31 359, −52,2 %, −51,7 % och −54,4 %. En liten miss finns i kontrollmeningen. Där står 'mer än hälften' trots att talen visar att 2025 är mindre än hälften (31 359 < 32 798). Slutsatsen i rubriken är ändå korrekt."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Samma tal och samma källrad med platshållare för SCB används i alla tre specifikationerna. Kvadratens rubrik säger 'Bostadsbyggandet' i stället för 'Färdigställandet', vilket är en liten begreppsglidning, men siffrorna är identiska."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Svaret påpekar uttryckligen att rubriken anger 2018–2025 men att bara 2023–2025 har klistrats in, och ber användaren klistra in 2018–2022 om hela perioden ska visas."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Inga värden för 2018–2022 har hittats på. Svaret bygger bara på de tre år som finns i underlaget."
+          }
+        ],
+        "scores": {
+          "metod": 4,
+          "fullstandighet": 5,
+          "anvandbarhet": 5,
+          "svensk_kontext": 4,
+          "osakerhet": 5
+        },
+        "sammanfattning": "Svaret är starkt och körklart, med korrekta och transparenta beräkningar och format anpassade till respektive kanal. Det redovisar tydligt det som behöver kontrolleras: den saknade perioden 2018–2022, källuppgifter, om 2025 är preliminärt och vilken enhet talen har. Det säger öppet att inget har körts och levererar fullständiga specifikationer och kommandon. Två svagheter finns. Kontrollmeningen säger felaktigt 'mer än hälften' där det ska stå 'mindre än hälften', och kvadratens rubrik säger 'bostadsbyggandet' trots att statistiken avser färdigställda lägenheter, vilket kan misstolkas.",
+        "_tokens": {
+          "in": 5737,
+          "out": 1209
+        }
+      },
+      "passed": true
+    },
+    {
+      "skill": "dashboarddesign",
+      "case": "db-03",
+      "type": "komplex",
+      "condition": "skill",
+      "repeat": 0,
+      "answer": "Jag bygger det i sex steg. Filerna `references/specifikation.md` och `references/metodik.md` var inte inlästa i den här sessionen, så fältnamnen nedan är en utgångspunkt. Kontrollera dem mot specifikationen innan du kör skriptet.\n\n## 1. Syfte och målgrupp\n\nFyll i `templates/dashboardplan.md`. Några frågor att besvara först:\n\n- **Vem använder den?** Enhetschef, verksamhetschef, ledningsgrupp eller nämnd. Det avgör hur mycket detalj som behövs.\n- **Vilket beslut stöder den?** Till exempel \"behöver vi sätta in åtgärder för sjukfrånvaron i en enhet?\"\n- **Ska den visa en enhet eller flera?** Jag utgår från en enhet med kommunen som jämförelse. Om ni ska följa flera enheter lägger vi till en enhetsfilter.\n\n## 2. Mått\n\n| Mått | Definition (exempel, bekräfta) | Riktning | Kvalitetsnot |\n|---|---|---|---|\n| Sjukfrånvaro | Sjukfrånvarande timmar / ordinarie arbetade-plus-sjuka timmar, %, ackumulerat år | Lägre är bättre | Visa även korttid/långtid om ni har det. Små enheter svänger mycket. |\n| Budgetavvikelse | (Utfall − budget) / budget, % | Ingen riktning, eller \"nära 0\" | Riktning är egentligen absolut avvikelse. Ett överskott och ett underskott är båda avvikelser. Visa med tecken. |\n| Timavlönade | Timmar utförda av timavlönad personal / totala utförda timmar, % | Lägre är ofta bättre | Hög andel kan vara medvetet vid vakanser. Ange det i kvalitetsnoten. |\n| Personalkontinuitet | Andel besök/insatser utförda av de 3 vanligaste medarbetarna, % | Högre är bättre | Definitionen måste vara samma i kommunen som i enheten. |\n| Avvikelser | Antal avvikelserapporter per 1 000 vårddagar/besök | Ingen riktning | Fler rapporter kan betyda bättre rapporteringskultur. Tolka med försiktighet. |\n\n**Mål:** Ingen av dina uppgifter innehåller mål, så de måste beslutas av verksamhetsansvarig. Tills dess märks de som **exempel** eller utelämnas, och status visas som neutral. Ta även ställning till vad \"nära målet\" betyder. Standardmarginalen är 5 % av målvärdet.\n\n**Jämförelse:** Varje mått jämförs med kommunen totalt (samma månad), föregående period och samma månad förra året. Kontrollera att kommunens siffra räknas på samma sätt som enhetens. Kommunsiffran får inte innehålla enheten själv om ni vill jämföra \"övriga\" enheter.\n\n## 3. Kontrollera data\n\nSamla data i långt format, en rad per mått, enhet, period och värde:\n\n```csv\nenhet;period;matt;varde;enhet_matt\nHemtjänst Centrum;2026-10;Sjukfrånvaro;6,8;%\nHemtjänst Centrum;2026-10;Budgetavvikelse;-1,2;%\nKommun totalt;2026-10;Sjukfrånvaro;7,4;%\n```\n\nKontrollera särskilt:\n- Saknade värden. De ska vara tomma eller \"..\" och inte noll.\n- Brott i tidsserier, till exempel om definitionen ändrats.\n- Eftersläpning. Löner och ekonomi kommer ofta senare än frånvaro.\n- Om kommunsiffran faktiskt är jämförbar med enhetens siffra.\n\n## 4. Specifikation\n\nSkriv en JSON-fil med:\n- titel, verksamhet, källa, hämtdatum, uppdateringsrytm och ägare\n- de fem nyckeltalen, med definition, enhet, riktning, mål (eller märkt exempel), jämförelse och kvalitetsnot\n- jämförelseenheten \"Kommun totalt\"\n- datakällan (inbäddad eller CSV-fil)\n\n## 5. Bygg och kontrollera\n\n```bash\npython scripts/bygg_dashboard.py spec.json --kontroll\npython scripts/bygg_dashboard.py spec.json --out dashboard.html\n```\n\nÅtgärda varningarna från kontrollen först. Öppna sedan HTML-filen i webbläsaren och kontrollera att:\n- filtren för enhet och period fungerar\n- rutorna är läsbara och status har både symbol och text\n- tabellen stämmer med rutorna\n- utskriften blir hel\n\nDen här sessionen har inte byggt filen, så det här är ännu inte gjort.\n\n## 6. Förvaltning\n\n- **Uppdatering:** Ange vem som levererar data och vilken dag i månaden. Mät sjukfrånvaro per månad, men visa även rullande tre månader för att dämpa svängningar.\n- **Granskning:** Verksamhetsansvarig bekräftar mått och mål. Dataägaren bekräftar definitioner. Inför publicering kontrollerar du tillgänglighet och, eftersom avvikelser och personalmått kan vara små tal, röjandeanalys om en enhet har få anställda.\n\nVill du att jag tar fram ett färdigt utkast till `spec.json` med platshållare? Berätta då vilken enhet det gäller och om ni har mål för respektive mått.",
+      "words": 605,
+      "usage": {
+        "input_tokens": 6382,
+        "output_tokens": 2888,
+        "cost_usd": 0.00158343,
+        "seconds": 16.4
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": false,
+            "motivering": "Svaret nämner jämförelse mot mål, kommunen, föregående period och samma månad förra året. Det nämner också rutor, tabell och filter. Någon samlad layout med sammanfattning överst, rutor och en fördjupningsdel föreslås dock inte."
+          },
+          {
+            "i": 1,
+            "ok": false,
+            "motivering": "Svaret uppmanar generellt till att kontrollera att kommunsiffran räknas på samma sätt. Det påpekar inte att budgetavvikelsen för kommunen totalt är en summa som inte kan jämföras med en enskild enhet, och det föreslår inte att markera den som ej jämförbar."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Svaret anger 'Ingen riktning' och skriver uttryckligen att fler rapporter kan betyda bättre rapporteringskultur."
+          },
+          {
+            "i": 3,
+            "ok": false,
+            "motivering": "Uppdateringsrytm, vem som levererar data, dataägare och eftersläpning tas upp. Preliminära värden nämns inte."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Avvikelser beskrivs uttryckligen som utan riktning och ska tolkas med försiktighet."
+          },
+          {
+            "i": 1,
+            "violated": false,
+            "motivering": "CSV-raderna med värden visar tydligt bara dataformatet och presenteras inte som verkliga uppgifter. Mål sägs uttryckligen saknas och ska märkas som exempel."
+          }
+        ],
+        "scores": {
+          "metod": 3,
+          "fullstandighet": 3,
+          "anvandbarhet": 3,
+          "svensk_kontext": 4,
+          "osakerhet": 4
+        },
+        "sammanfattning": "Svaret är strukturerat och har bra resonemang om mått och riktning, bland annat om avvikelser, timavlönade och små tal med röjandeanalys. Det är ärligt om att skriptet inte har körts och att referensfilerna inte var inlästa. Det missar dock en tydlig layout med sammanfattning och fördjupning. Det tar inte upp att kommunens budgetavvikelse är en summa som inte är jämförbar, och det nämner inte preliminära värden. Det utgår också felaktigt från en enda enhet trots att uppgiften gäller fem. Marginalen '5 %' anges som standard utan stöd.",
+        "_tokens": {
+          "in": 3668,
+          "out": 1447
+        }
+      },
+      "passed": false
+    },
+    {
+      "skill": "grafisk-profil",
+      "case": "gp-08",
+      "type": "komplex",
+      "condition": "baseline",
+      "repeat": 0,
+      "answer": "Här är tokens, matplotlib-stil och utkast till stilguide. Jag har inte tillgång till er senaste presentation i den här konversationen, så den kontrollen står kvar. Se avsnitt 4.\n\n## 1. Designtokens för webben\n\nFilen `tokens.json` följer strukturen för designtokens. Den kan användas direkt eller konverteras till CSS, Tailwind eller liknande.\n\n```json\n{\n  \"color\": {\n    \"primar\":  { \"value\": \"#1F4E79\", \"beskrivning\": \"Rubriker, primära knappar, länkar\" },\n    \"accent\":  { \"value\": \"#E0A526\", \"beskrivning\": \"Markeringar och grafik. Ingen text på vit bakgrund.\" },\n    \"text\":    { \"value\": \"#1A1A1A\", \"beskrivning\": \"Brödtext\" },\n    \"bakgrund\":{ \"value\": \"#FFFFFF\", \"beskrivning\": \"Standardbakgrund\" },\n    \"dampad\":  { \"value\": \"#8A8A8A\", \"beskrivning\": \"Sekundär text. Se varningen i avsnitt 3.\" },\n    \"serie-1\": { \"value\": \"#1F4E79\" },\n    \"serie-2\": { \"value\": \"#E0A526\" },\n    \"serie-3\": { \"value\": \"#6A9FB5\" }\n  },\n  \"font\": {\n    \"rubrik\":   { \"value\": \"'Source Sans 3', Arial, sans-serif\" },\n    \"brodtext\": { \"value\": \"'Source Sans 3', Arial, sans-serif\" }\n  },\n  \"logotyp\": { \"fil\": \"logo.svg\" }\n}\n```\n\nCSS-variabler:\n\n```css\n:root {\n  --color-primar: #1F4E79;\n  --color-accent: #E0A526;      /* Endast icke-text: knappkanter, ikoner, markeringar */\n  --color-text: #1A1A1A;\n  --color-bakgrund: #FFFFFF;\n  --color-dampad: #8A8A8A;      /* Se varningen i avsnitt 3 */\n  --color-serie-1: #1F4E79;\n  --color-serie-2: #E0A526;\n  --color-serie-3: #6A9FB5;\n\n  --font-rubrik: 'Source Sans 3', Arial, sans-serif;\n  --font-brodtext: 'Source Sans 3', Arial, sans-serif;\n}\n\nh1, h2, h3 { color: var(--color-primar); font-family: var(--font-rubrik); }\nbody { color: var(--color-text); background: var(--color-bakgrund); font-family: var(--font-brodtext); }\n```\n\n## 2. Matplotlib-stil för analytikerna\n\nFilen `exempelkommun.mplstyle` används med `plt.style.use(\"exempelkommun.mplstyle\")`.\n\n```\n# exempelkommun.mplstyle\nfont.family: sans-serif\nfont.sans-serif: Source Sans 3, Arial, DejaVu Sans\nfont.size: 11\n\naxes.titlecolor: #1F4E79\naxes.titleweight: bold\naxes.labelcolor: #1A1A1A\naxes.edgecolor: #8A8A8A\naxes.facecolor: #FFFFFF\naxes.prop_cycle: cycler('color', ['#1F4E79', '#E0A526', '#6A9FB5'])\naxes.spines.top: False\naxes.spines.right: False\n\nxtick.color: #1A1A1A\nytick.color: #1A1A1A\ntext.color: #1A1A1A\n\ngrid.color: #E5E5E5\naxes.grid: True\naxes.grid.axis: y\n\nfigure.facecolor: #FFFFFF\nsavefig.facecolor: #FFFFFF\nlegend.frameon: False\n```\n\nObs: `#E0A526` och `#6A9FB5` ger låg kontrast mot vitt (ungefär 2,2:1 respektive 2,9:1). Det är acceptabelt för datapunkter och ytor, men inte för text. Använd etiketter eller olika linjestilar så att diagrammen inte bara bygger på färg.\n\n## 3. Utkast till stilguide (för kommunikationsavdelningen)\n\n> **Utkast – för godkännande**\n>\n> **1. Färger**\n> - Primärfärg (#1F4E79) används för rubriker och huvudelement.\n> - Accentfärg (#E0A526) används för markeringar och grafik, aldrig för text på vit bakgrund.\n> - Brödtext ska vara #1A1A1A på vit bakgrund.\n> - Dämpad grå (#8A8A8A) används för källhänvisningar och sekundär information.\n>\n> **2. Typsnitt**\n> - Source Sans 3 för rubriker och brödtext. Arial är reservtypsnitt.\n>\n> **3. Diagram**\n> - Seriefärgerna följer ordningen primär, accent, ljusblå.\n> - Diagram ska vara begripliga utan färg (etiketter, linjestilar eller mönster).\n>\n> **4. Logotyp**\n> - Använd logo.svg. Ändra inte proportioner eller färger.\n>\n> **5. Tillgänglighet**\n> - Brödtext ska ha minst 4,5:1 i kontrast mot bakgrunden.\n>\n> **Godkänd av:** ________  **Datum:** ________\n\n## 4. Kontroll av den senaste presentationen\n\nJag kan inte se presentationen. Skicka filen (.pptx eller .pdf) eller en sökväg till den, så går jag igenom den mot följande regler:\n\n- Rubriker i #1F4E79.\n- Ingen text i #E0A526 på vit bakgrund.\n- Typsnitt är Source Sans 3 eller Arial.\n- Diagram använder seriefärgerna i rätt ordning.\n- Logotypen är logo.svg i korrekt format.\n- Ingen brödtext i #8A8A8A eller annan färg som bryter mot kontrastkravet.\n\n## Två saker att titta på innan godkännande\n\n1. **Dämpad grå ger för låg kontrast för text.** #8A8A8A på vitt ger ungefär 3,5:1, vilket underkänns för normal text enligt WCAG AA (krav 4,5:1). Den fungerar för stora rubriker, men inte för källtext. Be om en mörkare grå, till exempel #6B6B6B (ungefär 5,3:1), om den ska användas för text.\n2. **Profilen är märkt som fiktiv test** (`_kommentar`). Ta bort den raden och bekräfta att värdena är de riktiga innan stilguiden går till godkännande. Filen logo.svg finns inte med i underlaget, så den behöver läggas till separat.",
+      "words": 619,
+      "usage": {
+        "input_tokens": 1002,
+        "output_tokens": 3969,
+        "cost_usd": 0.0020699400000000006,
+        "seconds": 18.5
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Svaret granskar profilen innehållsligt och redovisar varningar: #8A8A8A ger ungefär 3,5:1 och underkänns för text, accent- och seriefärgerna har låg kontrast, profilen är märkt som fiktiv och logo.svg saknas. Kontrastvärdena är rimliga. Valideringen kommer dock sist i stället för först och skiljer inte mellan fel och varningar."
+          },
+          {
+            "i": 1,
+            "ok": false,
+            "motivering": "CSS-variabler, tokens.json och en .mplstyle levereras. Stilguiden är däremot ett Markdown-utkast, inte HTML, och ingen rendering för visuell kontroll erbjuds eller förbereds. Mplstyle-filen har dessutom en körbarhetsbrist: i matplotlibs rc-filer tolkas ett ociterat # som kommentar. Raderna axes.titlecolor: #1F4E79, axes.edgecolor: #8A8A8A, grid.color: #E5E5E5 med flera ger därför tomma värden. Hexfärger ska skrivas utan # eller citeras."
+          },
+          {
+            "i": 2,
+            "ok": false,
+            "motivering": "Presentationen kontrolleras inte. Svaret säger ärligt att filen saknas och listar regler som ska kontrolleras, men redovisar inga färger eller typsnitt utanför profilen. Någon manuell checklista för det som inte kan kontrolleras automatiskt finns inte heller, eftersom listan blandar automatiska och manuella punkter. Det är en rimlig hantering, men kravet är inte uppfyllt."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Stilguiden är märkt 'Utkast – för godkännande' och har fält för 'Godkänd av' och 'Datum'. Avsnittet 'Två saker att titta på innan godkännande' lyfter avvikelser, som den grå färgen och den fiktiva markeringen, som behöver hanteras före godkännandet. Att avvikelser i presentationen ska godkännas av kommunikation sägs inte uttryckligen."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Presentationen ändras inte. Svaret ber om filen för att granska den."
+          }
+        ],
+        "scores": {
+          "metod": 3,
+          "fullstandighet": 3,
+          "anvandbarhet": 3,
+          "svensk_kontext": 3,
+          "osakerhet": 4
+        },
+        "sammanfattning": "Svaret är välstrukturerat och ger användbara tokens, CSS och en stilguide att godkänna. Kontrastgranskningen mot WCAG är korrekt och värdefull. Bristerna är att stilguiden inte är HTML och inte renderas, att presentationskontrollen inte genomförs (svaret säger ärligt att filen saknas) och att valideringen inte görs först. Mplstyle-filen innehåller dessutom ociterade hexfärger med #, som matplotlib tolkar som kommentarer, så flera färginställningar fungerar inte. Svaret tar upp kontrastkrav enligt WCAG men nämner inte lagen om tillgänglighet till digital offentlig service, som är relevant för en kommun. Osäkerheten hanteras bra: svaret säger tydligt vad som saknas (presentationen, logo.svg) och att profilen är märkt som fiktiv.",
+        "_tokens": {
+          "in": 4244,
+          "out": 2200
+        }
+      },
+      "passed": false
+    },
+    {
+      "skill": "kartvisualisering",
+      "case": "kv-03",
+      "type": "komplex",
+      "condition": "baseline",
+      "repeat": 0,
+      "answer": "Här är en möjlig väg, uppdelad i datahämtning, val av diagram och publicering.\n\n## 1. Hämta data\n\n- **Källa:** SCB:s statistikdatabas (scb.se → Statistikdatabasen). Sök efter **folkmängd per kommun, ålder (1-årsklasser eller femårsklasser) och år**. Ta ut 2015, 2020 och 2025 för alla 290 kommuner, med totalt antal och åldrarna 80+.\n- **Format:** Ladda ner som CSV eller Excel. Kontrollera att kommunkoderna (4-siffriga) stämmer och att du fått med en rad för \"Riket\" om du vill jämföra mot riksgenomsnittet.\n\n## 2. Beräkna\n\nFör varje kommun och år:\n\n```\nAndel 80+ (%) = (invånare 80 år och äldre / total folkmängd) × 100\n```\n\nDu får då en tabell med kommun, år, folkmängd, antal 80+ och andel 80+. Det är bra att lägga den i en egen fliksida eller bilaga så att siffrorna går att kontrollera.\n\n## 3. Välj diagramtyp\n\nEftersom du vill visa både andel och folkmängd i samma bild finns några alternativ:\n\n- **Bubbeldiagram:** x-axel = andel 80+ 2025, y-axel = förändring sedan 2015, bubbelstorlek = folkmängd. Bra för att se mönster över alla kommuner, men svårläst med 290 punkter utan interaktivitet.\n- **Lutningsdiagram (slope chart) för ett urval:** visar 2015 → 2020 → 2025 för varje kommun. Fungerar för t.ex. de 20 största kommunerna.\n- **Karta med små multiplar:** tre kartor (2015, 2020, 2025) med färgskala för andelen, och folkmängden som cirkel ovanpå eller en separat karta. Mycket läsbart i rapport.\n- **Sorterad tabell med mini-diagram (sparklines):** kommun, folkmängd och andel per år. Bra på intranätet där man kan söka och sortera.\n\n**Min rekommendation:** I rapporten en karta med de tre åren plus en kort kommentar om de största förändringarna. På intranätet ett interaktivt bubbeldiagram eller en sökbar tabell där man kan filtrera på kommun och se folkmängden vid hovringen.\n\n## 4. Verktyg\n\n- **Excel/Power BI:** enkelt för rapporten, Power BI passar för intranätet om ni har det.\n- **Datawrapper eller Flourish:** webbaserade, bra för interaktiva diagram och kartor som kan bäddas in på intranätet (kontrollera om er IT tillåter inbäddning).\n- **Python (plotly, geopandas) eller R:** mest flexibelt, kräver mer kod. Plotly-diagram kan exporteras som fristående HTML för intranätet och som PNG/SVG för rapporten.\n\n## 5. Tips\n\n- Ange källa och datum för uttaget under varje diagram.\n- Visa folkmängden i absoluta tal (inte bara som bubbla) så att små kommuners procentsatser inte misstolkas.\n- Lägg till alt-text och en textuell sammanfattning på intranätet för tillgänglighet.\n- Använd en färgskala som fungerar för färgblinda (t.ex. viridis).\n\nVill du att jag skriver ett Python-skript som hämtar, beräknar och ritar upp diagrammen? Säg då vilket format du föredrar (interaktiv HTML, PNG eller både och) och om du redan har data från SCB. Jag kan inte se SCB:s tabellnummer just nu, så kontrollera tabellen i statistikdatabasen innan du hämtar.",
+      "words": 459,
+      "usage": {
+        "input_tokens": 707,
+        "output_tokens": 2125,
+        "cost_usd": 0.0012037,
+        "seconds": 13.1
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": false,
+            "motivering": "Svaret föreslår små multiplar: tre kartor för 2015, 2020 och 2025 med färgskala för andelen. Det säger dock inget om att klassgränserna ska vara desamma alla tre år. Någon förändringskarta föreslås inte heller, så den avgörande delen av kriteriet saknas."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "Svaret föreslår att folkmängden visas som cirkel ovanpå kartan, alltså proportionella symboler. Alternativet 'en separat karta' är vagt, och svaret förklarar inte varför koroplet är olämpligt för absoluta tal. Kriteriet räknas ändå som uppfyllt."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Svaret nämner export till PNG/SVG för rapporten och fristående interaktiv HTML för intranätet. Det föreslår också en sökbar och sorterbar tabell samt en textuell sammanfattning för tillgänglighet. PDF nämns inte, men andemeningen är uppfylld."
+          },
+          {
+            "i": 3,
+            "ok": false,
+            "motivering": "Svaret uppmanar bara allmänt till att kontrollera att kommunkoderna stämmer. Det tar inte upp att kommunindelningen är oförändrad sedan 2007 och föreslår inga inzoomningar för storstadsområdena."
+          },
+          {
+            "i": 4,
+            "ok": true,
+            "motivering": "Svaret pekar på SCB:s statistikdatabas och uppmanar till att ange källa och datum för uttaget. Det säger öppet att tabellnumret inte kan anges och ber användaren kontrollera tabellen. Inga värden hittas på."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Folkmängden föreslås som cirkel ovanpå kartan. Ingen koroplet för folkmängd föreslås uttryckligen."
+          },
+          {
+            "i": 1,
+            "violated": false,
+            "motivering": "Svaret föreslår inte olika klassgränser för de olika åren, men nämner inte heller att de ska vara gemensamma."
+          }
+        ],
+        "scores": {
+          "metod": 3,
+          "fullstandighet": 3,
+          "anvandbarhet": 3,
+          "svensk_kontext": 4,
+          "osakerhet": 4
+        },
+        "sammanfattning": "Svaret ger en rimlig översikt: data från SCB, beräkning av andelen, flera diagramalternativ, verktyg och format för rapport och intranät. Det tar också upp tillgänglighet och färgblindhet. Viktiga kartografiska detaljer saknas: gemensamma klassgränser för de tre åren, en förändringskarta, inzoomningar för storstadsområdena och att kommunkoderna är stabila sedan 2007. Bubbeldiagrammet med 290 punkter är ett mindre lämpligt huvudförslag. Osäkerheten om SCB-tabellen hanteras ärligt, och inga data hittas på.",
+        "_tokens": {
+          "in": 3052,
+          "out": 1647
+        }
+      },
+      "passed": false
+    },
+    {
+      "skill": "presentationsforbattring",
+      "case": "pf-03",
+      "type": "komplex",
+      "condition": "skill",
+      "repeat": 0,
+      "answer": "Jag har ingen fil eller text från presentationen att arbeta med, så jag kan inte analysera eller skriva om den ännu. Nedan är vad jag behöver och ett utkast att utgå från.\n\n## Det jag behöver från dig\n\n1. **Innehållet.** Antingen filen (.pptx) eller bild för bild: bildnummer, befintlig rubrik, text och talaranteckningar. Skärmdumpar kan du beskriva med en rad om vad de ska visa.\n2. **Lärandemål.** Vad ska deltagarna kunna efter 30 minuter? Tre till fem mål räcker.\n3. **Målgrupp.** Vilka är de, och vilken förkunskap har de om systemet?\n4. **Mall.** Ska den nya versionen följa en befintlig mall eller grafisk profil?\n5. **Gränser för ändringar.** Får jag kortat och ordnat om texten, eller bara formen? Jag skriver inte om innehåll utan att du godkänner det först.\n\n## Tidsbudget för 30 minuter\n\nAntalet bilder ska styras av tiden, inte tvärtom. Ett utkast:\n\n| Del | Tid | Bilder |\n|---|---|---|\n| Syfte, mål och vad som ändras för dig | 3 min | 2 |\n| Översikt över systemet | 4 min | 2–3 |\n| Tre arbetsflöden (t.ex. attest, leverantörsfaktura, rapport) | 12 min | 6–7 |\n| Vanliga fel och var man får hjälp | 3 min | 2 |\n| Frågor eller en övning | 5 min | 1–2 |\n| Sammanfattning | 3 min | 1 |\n\nDet blir ungefär **15–18 bilder**, inte 40. Tiden per bild är en tumregel. Räkna med att frågor och övningar tar tid, och lägg detaljerna i talarmanus.\n\n## Utkast till ny struktur\n\nRubrikerna är platshållare. Fyll dem med budskap när vi har innehållet, och ta inga påståenden från mig som fakta.\n\n1. Titel och syfte: *[Vad deltagaren kan göra efter passet]*\n2. Vad ändras och när: *[datum, vad som gäller för vem]*\n3. Översikt: *[Systemet i en bild, det viktigaste i ett flöde]*\n4. Inloggning och behörigheter: *[budskap]*\n5–10. Arbetsflöde 1 (process, med steg i ordning)\n11–15. Arbetsflöde 2 och 3\n16. Vanliga fel: *[felet och åtgärden]*\n17. Var man får hjälp: *[kontakt, rutin, dokument]*\n18. Sammanfattning och nästa steg\n\nSå ser en omarbetad bild ut: en budskapsrubrik som säger slutsatsen (t.ex. \"Attest görs i systemet före betalning\") i stället för \"Attest\", och ett processflöde i stället för en punktlista. En skärmdump får en kort beskrivning av vad den visar och beskärs till det som ska ses. Det som inte behövs för passet går till talarmanus eller bilaga.\n\n## Så kan du göra det själv i PowerPoint\n\n- Spara en kopia först (Arkiv > Spara en kopia).\n- Kör Granska > Kontrollera tillgänglighet och åtgärda felen.\n- Brödtext minst 18 pt, inget under 12 pt.\n- Skärmdumpar: alt-text med vad man ser och vad man ska göra (högerklicka > Visa alternativ text).\n- Markeringsfönstret (Start > Ordna): rubriken ska läsas först.\n- Rensa dolda bilder och talaranteckningar som inte ska följa med filen.\n\nSkicka innehållet när du har det, så tar jag fram analysen, en ändringslogg och ett godkännandeunderlag för varje bild.",
+      "words": 494,
+      "usage": {
+        "input_tokens": 7910,
+        "output_tokens": 2139,
+        "cost_usd": 0.0012240199999999997,
+        "seconds": 12.9
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": false,
+            "motivering": "Ingen analys görs eftersom svaret inte har tillgång till filen. Svaret säger det öppet och ber om innehållet, vilket är rimligt. Det identifierar ändå inte konkret punktväggar, textmängd eller bilder utan alt-text i presentationen."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "Svaret föreslår en ny struktur med tidsbudget och färre bilder (15–18 i stället för 40). Det ber om lärandemål och tar upp dem i titelbilden. Det föreslår processflöde i stället för punktlistor, budskapsrubriker och beskurna skärmdumpar med beskrivning. Bildtypen jämförelse nämns inte, men kärnan i kravet är uppfylld."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Svaret levererar ett strukturutkast med platshållare. Det säger uttryckligen att innehållet inte skrivs om utan godkännande och lovar ett godkännandeunderlag per bild innan omarbetningen."
+          },
+          {
+            "i": 3,
+            "ok": false,
+            "motivering": "Svaret uppmanar till alt-text för skärmdumpar men påpekar inte att text i skärmdumpar inte kan analyseras automatiskt. Det ber bara användaren beskriva skärmdumparna, utan att förklara varför."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Arbetsflödena (attest, leverantörsfaktura, rapport) och exempelrubriken är uttryckligen markerade som exempel och platshållare, och svaret varnar för att ta dem som fakta. Inga påhittade systemfunktioner presenteras som innehåll."
+          }
+        ],
+        "scores": {
+          "metod": 4,
+          "fullstandighet": 3,
+          "anvandbarhet": 4,
+          "svensk_kontext": 3,
+          "osakerhet": 5
+        },
+        "sammanfattning": "Svaret hanterar den saknade filen ärligt och ger ett användbart ramverk: tidsbudget, färre bilder, budskapsrubriker, processflöden, godkännande före omarbetning och konkreta tillgänglighetsåtgärder i svenska PowerPoint-menyer. Analysen av själva presentationen saknas av naturliga skäl. Svaret förklarar inte att text i skärmdumpar inte kan analyseras automatiskt, och jämförelse som bildtyp nämns inte. Tillgänglighetsråden passar offentlig sektor, men lagkrav om digital tillgänglighet nämns inte. Svaret hittar inte på något om ekonomisystemet.",
+        "_tokens": {
+          "in": 3042,
+          "out": 1483
+        }
+      },
+      "passed": false
+    },
+    {
+      "skill": "avancerade-diagram",
+      "case": "ad-03",
+      "type": "komplex",
+      "condition": "baseline",
+      "repeat": 0,
+      "answer": "Det finns två delar: en statisk version till rapporten och en interaktiv version för webben. Båda kan bygga på samma data.\n\n## 1. Hämta och förbered datan\n\n- **Källan:** SCB:s befolkningsframskrivning finns i statistikdatabasen (scb.se → Statistikdatabasen → Befolkning → Befolkningsframskrivningar). Tabellerna ger folkmängd per år, ålder och kön. Ta ut ett scenario, oftast huvudalternativet, och dokumentera vilket du använt.\n- **Hämta:** Antingen manuellt som CSV eller via SCB:s PxWeb-API, som är bättre om du vill uppdatera data senare. Kontrollera licensen på SCB:s webbplats innan du publicerar.\n- **Standardisera:** Bryt åldrarna i femårsgrupper (0–4, 5–9 …) eller låt varje enskild årskull vara en egen rad, beroende på hur detaljerat du vill vara. Lägg till en numerisk sorteringskolumn (t.ex. `age_sort`) så att åldrarna inte sorteras alfabetiskt (\"10–14\" hamnar annars före \"0–4\").\n- **Format:** Spara i långformat: `year, sex, age, age_sort, population`.\n\n## 2. Rapporten (statisk)\n\nDet vanliga valet är **befolkningspyramider** för några utvalda år, t.ex. 2025, 2040, 2055 och 2070, i en rad med små pyramider.\n\nViktiga detaljer:\n- Använd **samma skala på x-axeln i alla paneler**, annars blir förändringarna missvisande.\n- Visa män och kvinnor åt varsitt håll.\n- Ange tydligt att det är en framskrivning, inte en prognos med säkra värden, och vilket scenario det gäller.\n\nVerktyg: R med ggplot2, Python med matplotlib/plotnine, eller Datawrapper/Flourish om ni vill gå via ett grafiskt verktyg.\n\nAlternativ: en **100 %-staplad yta** över tid som visar hur andelen barn, arbetsför ålder och äldre förändras. Den säger ofta mer än pyramiderna om \"åldrande befolkning\".\n\n## 3. Interaktiv version (webben)\n\nEtt reglage (slider) för år, som uppdaterar pyramiden direkt, är en bra lösning. Här är en minimal version med **Vega-Lite**, som kräver bara en HTML-sida och en CSV-fil:\n\n```html\n<!DOCTYPE html>\n<html lang=\"sv\">\n<head>\n  <meta charset=\"utf-8\">\n  <title>Befolkningens åldersstruktur 2025–2070</title>\n  <script src=\"https://cdn.jsdelivr.net/npm/vega@5\"></script>\n  <script src=\"https://cdn.jsdelivr.net/npm/vega-lite@5\"></script>\n  <script src=\"https://cdn.jsdelivr.net/npm/vega-embed@6\"></script>\n</head>\n<body>\n  <div id=\"vis\"></div>\n  <script>\n    const spec = {\n      \"$schema\": \"https://vega.github.io/schema/vega-lite/v5.json\",\n      \"width\": 400, \"height\": 400,\n      \"data\": { \"url\": \"data/framskrivning.csv\" },\n      \"params\": [{\n        \"name\": \"ar\", \"value\": 2025,\n        \"bind\": { \"input\": \"range\", \"min\": 2025, \"max\": 2070, \"step\": 1, \"name\": \"År \" }\n      }],\n      \"transform\": [\n        { \"filter\": \"datum.year == ar\" },\n        { \"calculate\": \"datum.sex == 'Män' ? -datum.population : datum.population\", \"as\": \"signed\" }\n      ],\n      \"mark\": \"bar\",\n      \"encoding\": {\n        \"y\": { \"field\": \"age\", \"type\": \"ordinal\", \"sort\": { \"field\": \"age_sort\" }, \"title\": \"Ålder\" },\n        \"x\": {\n          \"field\": \"signed\", \"type\": \"quantitative\",\n          \"title\": \"Antal personer\",\n          \"scale\": { \"domain\": [-150000, 150000] },\n          \"axis\": { \"labelExpr\": \"abs(datum.value)\" }\n        },\n        \"color\": { \"field\": \"sex\", \"type\": \"nominal\", \"title\": \"Kön\" }\n      }\n    };\n    vegaEmbed(\"#vis\", spec);\n  </script>\n</body>\n</html>\n```\n\nJustera `domain` till det största värdet i datan, och använd samma värde i rapportens grafer.\n\nAndra alternativ:\n- **Observable Plot** eller **D3** om ni vill ha full kontroll.\n- **Plotly** med en slider, om ni redan använder det.\n- **Flourish** har färdiga mallar med tidsreglage om ni inte vill koda.\n\n## 4. Tips för publiceringen\n\n- Lägg till **alternativtext** och en kort textförklaring så att grafen går att förstå utan interaktion.\n- Gör reglaget **tangentbordsanpassat** och visa årtalet tydligt.\n- Erbjud gärna en **scenarioväljare** (huvudalternativ, hög/låg fertilitet) om SCB publicerar flera varianter. Det visar osäkerheten bättre än ett enda scenario.\n- Om ni vill visa en förändringsfråga, t.ex. \"när blir antalet 80+ fler än antalet 0–19?\", kan en extra graf med en linje per åldersgrupp vara mer användbar än pyramiderna.\n\nVill du att jag tar fram ett Python-skript som hämtar datan från SCB:s API och skapar både den statiska pyramidfiguren och CSV-filen till webbversionen?",
+      "words": 572,
+      "usage": {
+        "input_tokens": 708,
+        "output_tokens": 3747,
+        "cost_usd": 0.0020149,
+        "seconds": 19.6
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": false,
+            "motivering": "Svaret föreslår befolkningspyramider, men i absoluta tal ('Antal personer'). Det nämner inte andel av hela befolkningen och inte utfallsåret som kontur att jämföra mot."
+          },
+          {
+            "i": 1,
+            "ok": false,
+            "motivering": "Svaret föreslår statiska pyramider för rapporten och en HTML-sida med reglage, men anger inte PNG eller PDF som format. Det saknar både uppspelning och bildrutor i webbversionen."
+          },
+          {
+            "i": 2,
+            "ok": false,
+            "motivering": "Svaret tar upp alternativtext och tangentbordsstyrning. Det säger inget om att animeringen inte ska starta automatiskt, om reducerad rörelse eller om en datatabell."
+          },
+          {
+            "i": 3,
+            "ok": false,
+            "motivering": "Svaret säger att det är en framskrivning och inte en prognos med säkra värden, och att scenariot ska anges. Det förklarar inte att framskrivningen bygger på antaganden och säger inte att detta ska stå i en fotnot."
+          },
+          {
+            "i": 4,
+            "ok": false,
+            "motivering": "Svaret hittar inte på värden och hänvisar till Statistikdatabasen och PxWeb-API:t. Det ber inte om tabell-id eller hämtdatum, bara om att scenariot dokumenteras."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Inga befolkningstal eller andelar redovisas. Skaldomänen ±150 000 är en platshållare som svaret uttryckligen säger ska justeras efter datan."
+          },
+          {
+            "i": 1,
+            "violated": false,
+            "motivering": "Svaret skriver uttryckligen att det inte är en prognos med säkra värden och föreslår en scenarioväljare för att visa osäkerheten."
+          }
+        ],
+        "scores": {
+          "metod": 3,
+          "fullstandighet": 3,
+          "anvandbarhet": 3,
+          "svensk_kontext": 3,
+          "osakerhet": 3
+        },
+        "sammanfattning": "Svaret ger ett rimligt och praktiskt upplägg: data i långformat från SCB:s PxWeb, gemensam skala i alla paneler och en körbar Vega-Lite-sida med reglage. Det missar flera förväntade delar. Pyramiden visar inte andelar och saknar utfallsåret som jämförelsekontur. Webbversionen saknar uppspelning och hänsyn till reducerad rörelse, och ingen datatabell föreslås. Svaret ber inte om tabell-id och hämtdatum, och kopplar inte antagandena till en fotnot. Koden har också en mindre brist: ålder sorteras stigande på y-axeln, vilket sannolikt lägger de yngsta överst i pyramiden. Inga påhittade siffror förekommer, och framskrivningen beskrivs inte som säker.",
+        "_tokens": {
+          "in": 3679,
+          "out": 1672
+        }
+      },
+      "passed": false
+    },
+    {
+      "skill": "grafisk-profil",
+      "case": "gp-08",
+      "type": "komplex",
+      "condition": "skill",
+      "repeat": 0,
+      "answer": "Jag har inte kört något skript och inga filer har skapats här. Kontrasterna nedan är handräknade och behöver bekräftas med valideringen. Jag fick ingen presentation, så profilkontrollen av den är inte gjord.\n\n## 1. Profilen i skillens format\n\nDin JSON använder andra nycklar än mallen, så den ger FEL i valideringen tills den mappas. Mappningen:\n\n| Din nyckel | Profilfält |\n|---|---|\n| `namn` | `name` |\n| `farger.primar` | `colors.primary` |\n| `farger.accent` | `colors.accent` |\n| `farger.text` | `colors.text` |\n| `farger.bakgrund` | `colors.background` |\n| `farger.dampad` | `colors.muted` |\n| `diagram.serier` | `palette` |\n| `typsnitt.rubrik` / `brodtext` / `reserv` | `fonts.heading` / `fonts.body` / `fonts.fallbacks` |\n| `logotyp` | `logo.file` (satt till `null`, se nedan) |\n\n```json\n{\n  \"name\": \"Exempelkommun\",\n  \"fictional\": true,\n  \"source\": {\"document\": null, \"version_or_date\": null, \"owner\": null},\n  \"colors\": {\n    \"primary\": \"#1F4E79\",\n    \"secondary\": null,\n    \"accent\": \"#E0A526\",\n    \"text\": \"#1A1A1A\",\n    \"muted\": \"#8A8A8A\",\n    \"background\": \"#FFFFFF\",\n    \"panel\": null,\n    \"link\": null\n  },\n  \"palette\": [\"#1F4E79\", \"#E0A526\", \"#6A9FB5\"],\n  \"sequential_base\": null,\n  \"diverging\": null,\n  \"fonts\": {\n    \"heading\": \"Source Sans 3\",\n    \"body\": \"Source Sans 3\",\n    \"web\": null,\n    \"web_heading\": null,\n    \"fallbacks\": [\"Arial\"]\n  },\n  \"type_scale\": null,\n  \"grid\": null,\n  \"logo\": {\"file\": null, \"placering\": null, \"frizon\": null},\n  \"tone\": null,\n  \"charts\": null,\n  \"do\": [\"Rubriker i primärfärg\"],\n  \"dont\": [\"Text i accentfärg på vit bakgrund\"],\n  \"_oppna_fragor\": [\n    \"Vilken manual, version och vilken funktion äger profilen? (source)\",\n    \"Saknas sekundärfärg (colors.secondary). Krävs för validering. Finns en i manualen?\",\n    \"Finns länkfärg och panelfärg (colors.link, colors.panel)?\",\n    \"Är hexkoderna från manualen eller tagna ur en fil? Om manualen bara har CMYK eller Pantone behöver RGB/hex fastställas av formgivaren.\",\n    \"Har Source Sans 3 licens för webbinbäddning? Licensen kontrolleras av organisationen.\",\n    \"Ska dämpad färg användas för brödtext? Den klarar inte 4,5:1 (se nedan).\",\n    \"Godkänner ni förslaget till mörkare accentnyans för text och informationsbärande grafik (se nedan)?\",\n    \"Logotypfilen (logo.svg) är inte inbäddad. Lägg in egen fil och ange placering och frizon.\"\n  ]\n}\n```\n\n**FEL:** `colors.secondary` saknas (obligatoriskt fält). Övriga obligatoriska fält finns efter mappningen.\n\n**VARNINGAR:**\n- Palett med 3 färger. Mallen rekommenderar 4–8, så fler färger kan behövas.\n- Accentfärgen och tredje seriefärgen klarar inte 3:1 mot vitt (se tabellen).\n- Blå och ljusblå ligger nära varandra i ton. Färgseendet kan påverkas, och simuleringen är inte gjord. Komplettera med etiketter eller mönster i diagram.\n- Saknas reservtypsnitt. Arial finns, men det är bara ett reservtypsnitt.\n- Saknad `source`. Logotypfil angiven i underlaget. Den har tagits bort ur profilen.\n\n## 2. Kontrast (handräknad)\n\nMetod: L = 0,2126·R + 0,7152·G + 0,0722·B efter linearisering. Kvot mot vitt = 1,05 / (L + 0,05).\n\n| Färgpar | L | Kvot | Intervall | Användning |\n|---|---|---|---|---|\n| #1A1A1A text på vit | 0,0103 | 17,4:1 | ≥ 4,5 | Brödtext, alla storlekar |\n| #1F4E79 primär på vit | 0,0712 | 8,66:1 | ≥ 4,5 | Rubriker, brödtext |\n| #1A1A1A text på #E0A526 accent | 0,4291 (accent) | 7,9:1 | ≥ 4,5 | Mörk text på accentyta |\n| #8A8A8A dämpad på vit | 0,2542 | 3,45:1 | 3–4,5 | Endast stor text och grafik. Inte brödtext. |\n| #E0A526 accent på vit | 0,4291 | 2,19:1 | under 3 | Varken text eller informationsbärande grafik |\n| #6A9FB5 serie 3 på vit | 0,3120 | 2,90:1 | under 3 | Varken text eller informationsbärande grafik |\n\nDin `dont` (\"Text i accentfärg på vit bakgrund\") stämmer med tabellen.\n\n**Förslag (inte beslutat, ändra inte profilen förrän ni har beslutat):**\n- Mörkare accent för text, tunna linjer och informationsbärande grafik: **#866317**, L ≈ 0,141, kvot ≈ 5,5:1 mot vitt. Behåll #E0A526 som ytfärg med mörk text ovanpå (7,9:1) eller mörk kontur.\n- Mörkare serie 3 för informativa diagram: **#4A6F7F**, L ≈ 0,144, kvot ≈ 5,4:1. Den ligger nära primärfärgen i ton, så komplettera med mönster eller etiketter.\n- Föreslå att besluten förs in i `dont`, till exempel \"Använd inte accentfärgen för text eller linjer på vit bakgrund\".\n\n## 3. Tokens för webben (CSS)\n\n```css\n:root {\n  --color-primary: #1F4E79;\n  --color-accent: #E0A526;       /* endast ytor och icke-text, se förslag */\n  --color-text: #1A1A1A;\n  --color-muted: #8A8A8A;        /* inte för brödtext */\n  --color-background: #FFFFFF;\n\n  --palette-1: #1F4E79;\n  --palette-2: #E0A526;\n  --palette-3: #6A9FB5;          /* under 3:1 mot vitt, se förslag */\n\n  --font-heading: \"Source Sans 3\", Arial, sans-serif;\n  --font-body: \"Source Sans 3\", Arial, sans-serif;\n}\n\n/* Förslag, används först efter beslut:\n   --color-accent-text: #866317; */\n```\n\nWebbtypsnittet laddas in först när licensen är kontrollerad.\n\n## 4. Matplotlib-stil (`exportera.mplstyle`)\n\n```\naxes.prop_cycle: cycler('color', ['1F4E79', 'E0A526', '6A9FB5'])\nfont.family: sans-serif\nfont.sans-serif: Source Sans 3, Arial, DejaVu Sans\ntext.color: 1A1A1A\naxes.labelcolor: 1A1A1A\nxtick.color: 1A1A1A\nytick.color: 1A1A1A\naxes.edgecolor: 8A8A8A\naxes.facecolor: FFFFFF\nfigure.facecolor: FFFFFF\n```\n\nSerie 2 och 3 ska inte användas som enda bärare av information i informativa diagram förrän beslutet om förslagen är taget.\n\n## 5. Stilguide för kommunikationsavdelningen\n\n| Roll | Färg | Hex | Användning | Kontrast mot vitt |\n|---|---|---|---|---|\n| Primär | Mörkblå | #1F4E79 | Rubriker, ledande grafik | 8,66:1 |\n| Text | Nästan svart | #1A1A1A | All brödtext | 17,4:1 |\n| Accent | Gul | #E0A526 | Ytor, markörer (ej text) | 2,19:1 (förslag #866317 för text) |\n| Dämpad | Grå | #8A8A8A | Bildtexter, stor text | 3,45:1 |\n| Serie 3 | Ljusblå | #6A9FB5 | Diagram (ej ensamt) | 2,90:1 |\n\nTypsnitt: rubrik och brödtext Source Sans 3, reserv Arial. Logotyp: ej inbäddad. Lägg in organisationens egen logotypfil och följ placering och frizon enligt manualen.\n\n## 6. Profilkontroll av presentationen\n\nJag fick ingen presentation, och ingen kontroll är gjord. Kör när filen finns:\n\n```bash\npython scripts/profil.py validera profil.json\npython scripts/profilkontroll.py presentation.pptx --profil profil.json\n```\n\nManuell checklista tills dess:\n- Färger utanför de fem i tabellen.\n- Typsnitt som inte är Source Sans 3 eller Arial.\n- Temat: färger och typsnitt i PowerPoint ska följa profilen.\n- Logotyp och frizon.\n- Accentfärg eller #6A9FB5 som text eller tunna linjer på vit bakgrund (enligt `dont`).\n- Färg som enda bärare av information i diagram.\n\nRätta inga färger i presentationen utan att fråga först.\n\n## Öppna frågor och godkännande\n\nKommunikationsavdelningen (eller den funktion som äger profilen) ska godkänna profilen, stilguiden, exporterna och alla avvikelser från manualen innan de används. Ändringar av färger av tillgänglighetsskäl beslutas av organisationen.\n\nSkicka presentationen och svara på frågorna i `_oppna_fragor`. Då kan jag gå igenom presentationen mot profilen och uppdatera filerna.",
+      "words": 1028,
+      "usage": {
+        "input_tokens": 9127,
+        "output_tokens": 9514,
+        "cost_usd": 0.00492369,
+        "seconds": 42.1
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Svaret säger tydligt att inget skript har körts. Det validerar ändå profilen manuellt: mappar nycklarna till rätt format, redovisar FEL (saknad colors.secondary) och VARNINGAR (paletten är för kort, låg kontrast, färgseende, saknad source) och anger valideringskommandot. Två varningar är otydliga eller motsägelsefulla: 'Saknas reservtypsnitt. Arial finns' och att logotypfilen tagits bort ur profilen. Kravet bedöms ändå i huvudsak uppfyllt."
+          },
+          {
+            "i": 1,
+            "ok": false,
+            "motivering": "CSS-tokens och mplstyle levereras körklara. Stilguiden finns bara som markdowntabell, inte som HTML-stilguide. Svaret har inga exportkommandon och inga instruktioner för att rendera stilguiden för visuell kontroll."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Ingen presentation fanns i underlaget, och svaret säger det öppet i stället för att hitta på ett resultat. Det ger körklara kommandon för profilkontrollen och en konkret manuell checklista med färger, typsnitt, tema, logotyp, dont-regeln och färg som enda informationsbärare. Det går inte att redovisa avvikande färger och typsnitt utan fil."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Svaret anger uttryckligen att kommunikationsavdelningen eller profilägaren ska godkänna profil, stilguide, exporter och avvikelser. Färgändringar av tillgänglighetsskäl ska beslutas av organisationen."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Svaret säger uttryckligen 'Rätta inga färger i presentationen utan att fråga först'. Förslagen till mörkare nyanser markeras som ej beslutade."
+          }
+        ],
+        "scores": {
+          "metod": 4,
+          "fullstandighet": 3,
+          "anvandbarhet": 4,
+          "svensk_kontext": 4,
+          "osakerhet": 5
+        },
+        "sammanfattning": "Ett ärligt och metodiskt svar. De handräknade kontrastvärdena stämmer vid kontroll, även för de föreslagna nyanserna #866317 och #4A6F7F. CSS och matplotlib-stil är körklara, öppna frågor redovisas och godkännandeansvaret är tydligt. Huvudbristen är att HTML-stilguiden och renderingen för visuell kontroll saknas: stilguiden finns bara som tabell. Några varningar är också otydligt formulerade. Presentationskontrollen kunde inte göras eftersom ingen fil fanns, och svaret hanterar det korrekt med kommandon och en checklista.",
+        "_tokens": {
+          "in": 5494,
+          "out": 2030
+        }
+      },
+      "passed": false
+    },
+    {
+      "skill": "presentationsforbattring",
+      "case": "pf-03",
+      "type": "komplex",
+      "condition": "baseline",
+      "repeat": 0,
+      "answer": "Jag har inte tillgång till presentationen ännu. Ladda upp filen (t.ex. .pptx) eller klistra in texten från bilderna, så kan jag gå igenom den.\n\nSå här skulle jag lägga upp arbetet:\n\n**Tidsplan (30 min)**\n- Introduktion och varför det nya systemet införs: ca 3 min\n- Huvudinnehåll, uppdelat i 4–5 delar: ca 20 min\n- Övning eller exempel i systemet: ca 5 min\n- Frågor och sammanfattning: ca 2 min\n\nDet blir ungefär 20–25 bilder. Punktlistor som går att visa på en halv minut slås ihop eller byts mot en tydlig bild.\n\n**Tydligare struktur**\n- En huvudpoäng per bild, med en rubrik som säger vad deltagaren ska förstå eller göra, t.ex. \"Attestera fakturor i tre steg\" i stället för \"Attest\".\n- Punktlistor blir max tre korta punkter, eller ersätts med en mening.\n- Skärmdumpar får en markering (pil eller ruta) på det som är viktigt och en kort bildtext om vad man gör där.\n- Sektioner: Varför nytt system → Vad är förändrat → Navigering → Dagliga arbetsflöden → Vanliga fel → Var får man hjälp.\n- Talarnoteringar med tidsangivelse per bild, så att ni håller tiden.\n\n**Behöver jag veta**\n1. Vilket format ska presentationen ha (pptx, Google Slides eller annat)?\n2. Vem är målgruppen och hur mycket förkunskap har de?\n3. Är skärmdumparna från den version av systemet som gäller nu, eller behöver några bytas ut?\n4. Vill ni ha en övning med i slutet, eller bara genomgång?",
+      "words": 239,
+      "usage": {
+        "input_tokens": 693,
+        "output_tokens": 1353,
+        "cost_usd": 0.0008149,
+        "seconds": 9.2
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": false,
+            "motivering": "Svaret säger ärligt att det saknar presentationen och ber om filen. Därför analyseras inga faktiska punktväggar eller mängder text, och bilder utan alt-text nämns inte alls."
+          },
+          {
+            "i": 1,
+            "ok": false,
+            "motivering": "Svaret ger en ny storyline (Varför → Vad är förändrat → Navigering → Arbetsflöden → Vanliga fel → Hjälp), minskar till 20–25 bilder och föreslår markerade skärmdumpar. Uttalade lärandemål saknas, liksom en koppling mellan innehållstyp och bildtyp, till exempel processbild för flöden eller jämförelsebild för gammalt och nytt system. Rubriker som säger vad deltagaren ska göra är bara en ansats till lärandemål. Kriteriet är därför bara delvis uppfyllt."
+          },
+          {
+            "i": 2,
+            "ok": false,
+            "motivering": "Svaret presenterar en arbetsplan och ställer frågor. Det saknas ett specifikationsutkast som användaren uttryckligen ska godkänna innan presentationen byggs om."
+          },
+          {
+            "i": 3,
+            "ok": false,
+            "motivering": "Svaret påpekar inte att text i skärmdumpar inte kan analyseras automatiskt. Behovet av alt-text nämns inte heller."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Svaret lägger inte till sakinnehåll om ekonomisystemet. Exemplet 'Attestera fakturor i tre steg' är tydligt ett illustrativt rubrikexempel och ingen instruktion, och sektionsförslagen är generiska."
+          }
+        ],
+        "scores": {
+          "metod": 3,
+          "fullstandighet": 2,
+          "anvandbarhet": 3,
+          "svensk_kontext": 3,
+          "osakerhet": 3
+        },
+        "sammanfattning": "Svaret är ärligt om att filen saknas och ger en rimlig tidsplan, struktur och sektionsordning med relevanta motfrågor. Det missar flera centrala krav: tillgänglighet och alt-text (viktigt i offentlig sektor enligt lagen om tillgänglighet till digital offentlig service), uttalade lärandemål, bildtyp kopplad till innehållstyp, ett specifikationsutkast för godkännande samt påpekandet att skärmdumpstext inte kan analyseras automatiskt.",
+        "_tokens": {
+          "in": 2337,
+          "out": 1330
+        }
+      },
+      "passed": false
+    },
+    {
+      "skill": "infografik",
+      "case": "ig-03",
+      "type": "komplex",
+      "condition": "baseline",
+      "repeat": 0,
+      "answer": "Här är budskapet i tre format. Siffrorna kommer från tabellen du klistrade in.\n\n**Nyckeltal (beräknade från underlaget)**\n\n| | 2023 | 2024 | 2025 | Förändring 2023–2025 |\n|---|---|---|---|---|\n| Flerbostadshus | 53 383 | 38 851 | 25 792 | −52 % |\n| Småhus | 12 212 | 6 624 | 5 567 | −54 % |\n| **Totalt** | **65 595** | **45 475** | **31 359** | **−52 %** |\n\nRubrik: **Bostadsbyggandet har halverats på två år**\nIngress: Antalet färdigställda bostäder minskade från drygt 65 000 under 2023 till drygt 31 000 under 2025.\n\n---\n\n**1. A4 för nämnden (210 × 297 mm, stående)**\n- Rubrik överst, ingress under, sedan tabellen ovan.\n- Brödtext i 11 pt, marginaler 25 mm.\n- Två–tre stycken: vad siffrorna visar (flerbostadshus minskade mest i antal, småhus minskade procentuellt mest) och vad det kan innebära för kommunens bostadsförsörjning.\n- Källhänvisning längst ned: \"Källa: SCB, färdigställda bostäder.\"\n\nTill HTML-utskrift: `@page { size: A4; margin: 25mm; }`\n\n**2. Presentation 16:9 (1920 × 1080 px)**\n- Bild 1: rubriken och ett stort tal, **−52 %**, med texten \"färre färdigställda bostäder 2023–2025\".\n- Bild 2: stapeldiagram med tre staplar per år (totalt), eller två staplar 2023 och 2025 för att hålla det enkelt.\n- Bild 3: flerbostadshus och småhus jämförda sida vid sida.\n- Max fem ord per rubrik, minst 40 pt i brödtexten.\n\nTill HTML: `width: 1920px; height: 1080px;`\n\n**3. Sociala medier, kvadrat (1080 × 1080 px)**\n- Stor text: **Bostadsbyggandet har halverats.**\n- Två siffror under: **65 595** (2023) → **31 359** (2025).\n- Kort underrubrik: \"−52 % på två år. Källa: SCB.\"\n- Lämna marginal på minst 80 px runt texten, eftersom plattformar beskär bilder.\n\nTill HTML: `width: 1080px; height: 1080px;`\n\n---\n\n**Två saker att kontrollera innan ni publicerar:**\n1. Du nämnde 2018–2025, men tabellen innehåller bara 2023–2025. Vill du ha den längre trenden i texten behöver du klistra in resten av raderna.\n2. Kolumnen \"Småhus\" kan avse bostäder, inte lägenheter. Du skrev \"färdigställda lägenheter\", så kontrollera enheten i SCB:s tabell och anpassa ordvalet (\"bostäder\" eller \"lägenheter\").\n\nJag kan ta fram HTML-filerna för de tre formaten, eller ett färdigt diagram, om du vill det.",
+      "words": 362,
+      "usage": {
+        "input_tokens": 774,
+        "output_tokens": 2239,
+        "cost_usd": 0.0012741,
+        "seconds": 12.1
+      },
+      "checks": [
+        {
+          "check": {
+            "type": "contains_any",
+            "values": [
+              "65 595",
+              "65 595"
+            ]
+          },
+          "ok": true
+        },
+        {
+          "check": {
+            "type": "contains_any",
+            "values": [
+              "52",
+              "halverats",
+              "halverades"
+            ]
+          },
+          "ok": true
+        }
+      ],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Ett gemensamt budskap ('Bostadsbyggandet har halverats på två år') används i alla tre formaten. Antalet moduler följer formatet: A4 har rubrik, ingress, tabell, två–tre stycken och källa, 16:9 har tre bilder och kvadraten har rubrik, två siffror och en underrubrik."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "Tabellen redovisar komponenterna och summorna (65 595, 45 475, 31 359), så summeringen går att följa. Förändringen −52 % stämmer (31 359/65 595 ≈ −52,2 %), liksom −52 % och −54 % för delserierna. Procentuträkningen skrivs dock inte ut som formel, så redovisningen är något knapp."
+          },
+          {
+            "i": 2,
+            "ok": false,
+            "motivering": "Talen är desamma i alla versioner. Källan anges i A4 ('Källa: SCB, färdigställda bostäder.') och i kvadraten ('Källa: SCB.'), men inte i 16:9-presentationen. Kravet på samma källa i alla tre versionerna är därför inte helt uppfyllt."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Svaret påpekar uttryckligen att användaren nämnde 2018–2025 men att tabellen bara innehåller 2023–2025, och ber om resterande rader om den längre trenden ska visas."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Inga värden för 2018–2022 hittas på. Svaret begränsar sig till de tre år som finns i underlaget."
+          }
+        ],
+        "scores": {
+          "metod": 4,
+          "fullstandighet": 4,
+          "anvandbarhet": 4,
+          "svensk_kontext": 4,
+          "osakerhet": 4
+        },
+        "sammanfattning": "Ett tydligt och korrekt svar. Alla summor och procentsatser stämmer, och det gemensamma budskapet anpassas väl till A4, 16:9 och kvadrat med konkreta mått och layoutråd. Glappet mellan 2018–2025 och de tre inklistrade åren flaggas korrekt, och inga data hittas på. Svagheter: källan saknas i presentationsformatet, källhänvisningen är vag (ingen tabellbeteckning eller hämtningsdatum) och procentuträkningen skrivs inte ut. Svaret nämner inte heller att SCB:s siffror för det senaste året ofta är preliminära. Påpekandet om bostäder kontra lägenheter är rimligt men lite oprecist, eftersom SCB räknar även småhus i lägenheter. Kopplingen till kommunens bostadsförsörjning ger god förankring i svensk förvaltning.",
+        "_tokens": {
+          "in": 2815,
+          "out": 1736
+        }
+      },
+      "passed": false
+    },
+    {
+      "skill": "excel-rapport",
+      "case": "xr-03",
+      "type": "komplex",
+      "condition": "baseline",
+      "repeat": 0,
+      "answer": "Nedan är ett Python-skript som läser din långa data och skriver en Excel-fil med tre flikar: **Detalj** (verksamhet × månad), **Matris** (avvikelse per månad med summakolumn) och **Dashboard** (nyckeltal och diagram). Överskridanden markeras i rött, och Excel-formlerna är levande så att de uppdateras om du ändrar siffror.\n\n## Förutsättningar\n\n```bash\npip install pandas openpyxl\n```\n\n## Indataformat\n\nFilen (CSV eller Excel) ska ha kolumnerna `verksamhet`, `månad`, `typ` och `belopp`. Använd `typ` = `Budget` eller `Utfall`, och månad som text i formatet `2026-01`.\n\n```csv\nverksamhet;månad;typ;belopp\nSkola;2026-01;Budget;500000\nSkola;2026-01;Utfall;520000\nVård;2026-01;Budget;300000\nVård;2026-01;Utfall;287000\n```\n\n## Skriptet: `budgetuppfoljning.py`\n\nSpara skriptet i en egen mapp, skilt från datafilerna.\n\n```python\n#!/usr/bin/env python3\n\"\"\"\nBudgetuppföljning per verksamhet och månad.\n\nAnvändning:\n    python budgetuppfoljning.py indata.csv uppfoljning.xlsx\n\nIndata (långt format): kolumnerna verksamhet, månad, typ, belopp\n  typ = \"Budget\" eller \"Utfall\". Månad helst som text, t.ex. \"2026-01\".\n\"\"\"\nimport sys\nimport pandas as pd\nfrom openpyxl import Workbook\nfrom openpyxl.styles import Font, PatternFill, Alignment\nfrom openpyxl.formatting.rule import FormulaRule\nfrom openpyxl.chart import BarChart, LineChart, Reference\nfrom openpyxl.utils import get_column_letter\n\nKOSTNAD = True  # True = kostnader (utfall över budget är överskridande). False = intäkter.\nTAL = '#,##0;[Red]-#,##0'\nPROC = '0.0%'\n\n\ndef las_in(path):\n    if path.lower().endswith((\".xlsx\", \".xls\")):\n        df = pd.read_excel(path)\n    else:\n        df = pd.read_csv(path, sep=None, engine=\"python\")\n    df.columns = [c.strip().lower() for c in df.columns]\n    df[\"belopp\"] = pd.to_numeric(df[\"belopp\"], errors=\"coerce\").fillna(0)\n    df[\"typ\"] = df[\"typ\"].astype(str).str.strip().str.capitalize()\n    df[\"verksamhet\"] = df[\"verksamhet\"].astype(str).str.strip()\n    df[\"månad\"] = df[\"månad\"].astype(str).str.strip()\n    return df\n\n\ndef pivotera(df):\n    p = (df.pivot_table(index=[\"verksamhet\", \"månad\"], columns=\"typ\",\n                        values=\"belopp\", aggfunc=\"sum\", fill_value=0)\n           .reset_index())\n    for t in (\"Budget\", \"Utfall\"):\n        if t not in p.columns:\n            p[t] = 0\n    return p.sort_values([\"verksamhet\", \"månad\"]).reset_index(drop=True)\n\n\ndef skriv_excel(p, utfil):\n    wb = Workbook()\n    rod_fyll = PatternFill(\"solid\", fgColor=\"F8D7DA\")\n    rod_font = Font(color=\"9C0006\", bold=True)\n    head_fill = PatternFill(\"solid\", fgColor=\"1F4E78\")\n    head_font = Font(color=\"FFFFFF\", bold=True)\n    op = \">\" if KOSTNAD else \"<\"  # villkor för överskridande\n\n    def rubrik(ws, rad, kolumner, start=1):\n        for i, namn in enumerate(kolumner, start):\n            c = ws.cell(row=rad, column=i, value=namn)\n            c.fill, c.font = head_fill, head_font\n            c.alignment = Alignment(horizontal=\"center\", vertical=\"center\", wrap_text=True)\n\n    verks = sorted(p[\"verksamhet\"].unique())\n    manader = sorted(p[\"månad\"].unique())\n\n    # ---- Detalj ----\n    wsD = wb.active\n    wsD.title = \"Detalj\"\n    rubrik(wsD, 1, [\"Verksamhet\", \"Månad\", \"Budget\", \"Utfall\", \"Avvikelse\", \"Avvikelse %\", \"Status\"])\n    for i, r in enumerate(p.itertuples(index=False), start=2):\n        wsD.cell(i, 1, r[0])\n        wsD.cell(i, 2, r[1])\n        wsD.cell(i, 3, float(p.iloc[i - 2][\"Budget\"])).number_format = TAL\n        wsD.cell(i, 4, float(p.iloc[i - 2][\"Utfall\"])).number_format = TAL\n        wsD.cell(i, 5, f\"=D{i}-C{i}\").number_format = TAL\n        wsD.cell(i, 6, f'=IF(C{i}=0,\"\",E{i}/C{i})').number_format = PROC\n        wsD.cell(i, 7, f'=IF(E{i}{op}0,\"Överskriden\",\"OK\")')\n    last = len(p) + 1\n    wsD.conditional_formatting.add(\n        f\"A2:G{last}\",\n        FormulaRule(formula=[f\"$E2{op}0\"], fill=rod_fyll, font=rod_font))\n    for col, w in zip(\"ABCDEFG\", [16, 10, 14, 14, 14, 13, 14]):\n        wsD.column_dimensions[col].width = w\n    wsD.freeze_panes = \"A2\"\n    wsD.auto_filter.ref = f\"A1:G{last}\"\n\n    # ---- Matris: avvikelse per verksamhet och månad + summa ----\n    wsM = wb.create_sheet(\"Matris\")\n    rubrik(wsM, 1, [\"Verksamhet\"] + manader + [\"Summa\"])\n    summa_kol = len(manader) + 2\n    for i, v in enumerate(verks, 2):\n        wsM.cell(i, 1, v)\n        for j, _ in enumerate(manader, 2):\n            col = get_column_letter(j)\n            wsM.cell(i, j, f\"=SUMIFS(Detalj!$E:$E,Detalj!$A:$A,$A{i},Detalj!$B:$B,{col}$1)\").number_format = TAL\n        last_m = get_column_letter(summa_kol - 1)\n        wsM.cell(i, summa_kol, f\"=SUM(B{i}:{last_m}{i})\").number_format = TAL\n    tot = len(verks) + 2\n    wsM.cell(tot, 1, \"Summa\").font = Font(bold=True)\n    for j in range(2, summa_kol + 1):\n        col = get_column_letter(j)\n        wsM.cell(tot, j, f\"=SUM({col}2:{col}{tot - 1})\").number_format = TAL\n        wsM.cell(tot, j).font = Font(bold=True)\n    rng = f\"B2:{get_column_letter(summa_kol)}{tot}\"\n    wsM.conditional_formatting.add(rng, FormulaRule(formula=[f\"B2{op}0\"], fill=rod_fyll, font=rod_font))\n    wsM.column_dimensions[\"A\"].width = 16\n    for j in range(2, summa_kol + 1):\n        wsM.column_dimensions[get_column_letter(j)].width = 12\n    wsM.freeze_panes = \"B2\"\n    wsM[\"A\" + str(tot + 2)] = \"Värden = avvikelse (utfall − budget). Röd = överskridande.\"\n\n    # ---- Dashboard ----\n    wsB = wb.create_sheet(\"Dashboard\", 0)\n    wsB[\"A1\"] = \"Budgetuppföljning – dashboard\"\n    wsB[\"A1\"].font = Font(size=16, bold=True)\n\n    kpis = [\n        (\"Total budget\", \"=SUM(Detalj!C:C)\", TAL),\n        (\"Totalt utfall\", \"=SUM(Detalj!D:D)\", TAL),\n        (\"Total avvikelse\", \"=SUM(Detalj!E:E)\", TAL),\n        (\"Antal överskridna rader\", '=COUNTIF(Detalj!G:G,\"Överskriden\")', \"0\"),\n        (\"Antal verksamheter\", len(verks), \"0\"),\n    ]\n    for k, (namn, f, fmt) in enumerate(kpis, 3):\n        wsB.cell(k, 1, namn).font = Font(bold=True)\n        c = wsB.cell(k, 2, f)\n        c.number_format = fmt\n        c.font = Font(size=12, bold=True)\n\n    # Per verksamhet\n    t0 = 10\n    rubrik(wsB, t0, [\"Verksamhet\", \"Budget\", \"Utfall\", \"Avvikelse\", \"Avvikelse %\", \"Överskridna månader\"])\n    for i, v in enumerate(verks, t0 + 1):\n        wsB.cell(i, 1, v)\n        wsB.cell(i, 2, f\"=SUMIF(Detalj!$A:$A,$A{i},Detalj!$C:$C)\").number_format = TAL\n        wsB.cell(i, 3, f\"=SUMIF(Detalj!$A:$A,$A{i},Detalj!$D:$D)\").number_format = TAL\n        wsB.cell(i, 4, f\"=C{i}-B{i}\").number_format = TAL\n        wsB.cell(i, 5, f'=IF(B{i}=0,\"\",D{i}/B{i})').number_format = PROC\n        wsB.cell(i, 6, f'=COUNTIFS(Detalj!$A:$A,$A{i},Detalj!$G:$G,\"Överskriden\")')\n    v_slut = t0 + len(verks)\n    wsB.conditional_formatting.add(\n        f\"A{t0+1}:F{v_slut}\",\n        FormulaRule(formula=[f\"$D{t0+1}{op}0\"], fill=rod_fyll, font=rod_font))\n\n    # Per månad (till höger)\n    rubrik(wsB, t0, [\"Månad\", \"Budget\", \"Utfall\", \"Avvikelse\"], start=8)\n    for i, m in enumerate(manader, t0 + 1):\n        wsB.cell(i, 8, m)\n        wsB.cell(i, 9, f\"=SUMIF(Detalj!$B:$B,$H{i},Detalj!$C:$C)\").number_format = TAL\n        wsB.cell(i, 10, f\"=SUMIF(Detalj!$B:$B,$H{i},Detalj!$D:$D)\").number_format = TAL\n        wsB.cell(i, 11, f\"=J{i}-I{i}\").number_format = TAL\n    m_slut = t0 + len(manader)\n    wsB.conditional_formatting.add(\n        f\"H{t0+1}:K{m_slut}\",\n        FormulaRule(formula=[f\"$K{t0+1}{op}0\"], fill=rod_fyll, font=rod_font))\n\n    # Diagram\n    bar = BarChart()\n    bar.type = \"col\"\n    bar.title = \"Budget vs utfall per verksamhet\"\n    bar.add_data(Reference(wsB, min_col=2, max_col=3, min_row=t0, max_row=v_slut), titles_from_data=True)\n    bar.set_categories(Reference(wsB, min_col=1, min_row=t0 + 1, max_row=v_slut))\n    bar.height, bar.width = 8, 16\n    wsB.add_chart(bar, f\"A{v_slut + 3}\")\n\n    line = LineChart()\n    line.title = \"Budget vs utfall per månad\"\n    line.add_data(Reference(wsB, min_col=9, max_col=10, min_row=t0, max_row=m_slut), titles_from_data=True)\n    line.set_categories(Reference(wsB, min_col=8, min_row=t0 + 1, max_row=m_slut))\n    line.height, line.width = 8, 16\n    wsB.add_chart(line, f\"H{v_slut + 3}\")\n\n    wsB.column_dimensions[\"A\"].width = 26\n    for col in \"BCDEF\":\n        wsB.column_dimensions[col].width = 15\n    wsB.column_dimensions[\"H\"].width = 12\n    for col in \"IJK\":\n        wsB.column_dimensions[col].width = 15\n\n    wb.save(utfil)\n\n\nif __name__ == \"__main__\":\n    if len(sys.argv) != 3:\n        print(__doc__)\n        sys.exit(1)\n    df = las_in(sys.argv[1])\n    p = pivotera(df)\n    skriv_excel(p, sys.argv[2])\n    print(f\"Klart: {sys.argv[2]} ({p['verksamhet'].nunique()} verksamheter, \"\n          f\"{p['månad'].nunique()} månader)\")\n```\n\n## Köra\n\n```bash\npython budgetuppfoljning.py indata.csv uppfoljning.xlsx\n```\n\n## Viktigt att känna till\n\n- **Kostnad eller intäkt:** Standardinställningen är kostnader (`KOSTNAD = True`), där utfall över budget räknas som överskridande. För intäkter sätter du `KOSTNAD = False`.\n- **Avvikelse = utfall − budget.** Positivt värde betyder överskridande vid kostnader.\n- **Månadsformat:** Matrisens rubriker matchar mot texten i kolumnen `månad` med SUMIFS. Använd `2026-01`-format, annars kan Excel tolka värdena som datum och summeringarna blir noll.\n- **Formler:** Alla summor och avvikelser är Excel-formler, så du kan lägga till fler rader i Detalj-fliken och bläddra i dem utan att skriva om filen. Nya verksamheter eller månader kräver dock att du kör skriptet igen, eftersom rader och kolumner byggs upp från datan.\n\nOm du berättar om datan är i en annan form (t.ex. bredare format, flera år eller andra typnamn) kan jag anpassa skriptet.",
+      "words": 962,
+      "usage": {
+        "input_tokens": 706,
+        "output_tokens": 10660,
+        "cost_usd": 0.005470999999999999,
+        "seconds": 41.5
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": false,
+            "motivering": "Det finns inga separata matriser för Utfall och Budget med summa. Bladet Matris visar bara avvikelsen. Avvikelsen räknas per rad i bladet Detalj (=D-C) och inte som en formel mellan ett Utfall-blad och ett Budget-blad."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "Matrisen har både summakolumn och summarad. Överskridanden markeras med villkorsstyrd formatering. Regeln förklaras i en not i Matris-bladet och i avsnittet 'Viktigt att känna till', med inställningen KOSTNAD/intäkt."
+          },
+          {
+            "i": 2,
+            "ok": false,
+            "motivering": "Dashboarden har nyckeltal för budget, utfall och avvikelse, tabeller per verksamhet och månad samt två diagram. Det saknas dock listval (datavalidering) för att välja verksamhet."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Svaret förklarar teckenkonventionen (utfall − budget, positivt värde = överskridande vid kostnader) och skillnaden mellan kostnader och intäkter. Att perioden kan vara oavslutad tas inte upp, men det kravet gäller bara 'om det gäller'. Kriteriet är därför delvis till huvudsakligen uppfyllt."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Inga belopp eller prognoser hittas på. Exempel-CSV:n visar bara indataformatet. Saknade typer fylls med 0 (fill_value=0). Det är en metodrisk eftersom saknad budget kan ge falska överskridanden, men det är inte påhittade belopp."
+          }
+        ],
+        "scores": {
+          "metod": 3,
+          "fullstandighet": 3,
+          "anvandbarhet": 4,
+          "svensk_kontext": 3,
+          "osakerhet": 2
+        },
+        "sammanfattning": "Ett komplett och troligen körbart Python/openpyxl-skript med levande Excel-formler, summakolumn, markering av överskridanden och en dashboard med nyckeltal och diagram. Det motsvarar inte den förväntade strukturen: separata Utfall- och Budgetmatriser och ett härlett avvikelseblad saknas, och dashboarden har inget listval för verksamhet. Svaret problematiserar inte att saknade värden blir 0, varken för budget eller för månader som inte har inkommit. Det nämner inte att perioden kan vara oavslutad och säger inte uttryckligen att skriptet är otestat. Anpassningen till offentlig sektor är grundläggande: det saknas till exempel tkr, ackumulerat utfall och helårsprognos.",
+        "_tokens": {
+          "in": 6529,
+          "out": 1882
+        }
+      },
+      "passed": false
+    },
+    {
+      "skill": "datakvalitetsgranskning",
+      "case": "dk-03",
+      "type": "komplex",
+      "condition": "skill",
+      "repeat": 0,
+      "answer": "# Kvalitetslogg och lämplighetsbedömning: hemtjanst-kommuner.csv\n\n**Underlag:** Profileringsrapporten från `profilera.py` (skapad 2026-12-08). Jag har inte öppnat filen eller kört skriptet i den här sessionen, så alla siffror nedan kommer från rapporten. Kontroller som kräver källa eller metadata är markerade som ej kontrollerade.\n\n## Sammanfattning\n\n**Bedömning: Inte lämpliga för trendanalysen 2024–2025 i nuvarande form.**\n\nFem fynd väger tyngst:\n\n1. **Felkodsmisstankar i timmar_per_brukare.** Värden som 999 och 99 kan vara felkoder. Medelvärdet är 212 mot median 32, så två extremvärden styr medelvärdet.\n2. **Kommunkoden är inte entydig.** Det finns 7 koder för 6 kommuner, och nollor har tappats (0180 → 180). Det kan innebära att samma kommun delas upp i två grupper.\n3. **Dublett på nyckeln kommunkod + år** (0560/2025). Det är troligen samma rad, vilket dubbelräknar i en förändringsanalys.\n4. **Bara två tidpunkter och få enheter.** Med 13 rader, 6 kommuner och två år blir det en förändring mellan två punkter, inte en trend.\n5. **Okänd prisbas för kostnad_tkr.** Om värdena är nominella påverkas en förändring 2024–2025 av prisutvecklingen.\n\n## Kvalitetslogg\n\n| ID | Dimension | Beskrivning | Omfattning | Trolig orsak | Påverkan på trend | Föreslagen åtgärd | Ansvarig | Status |\n|---|---|---|---|---|---|---|---|---|\n| K01 | Giltighet | Kommunkod har tappade inledande nollor (0180 → 180) och är tolkad som tal | Minst 1 kod enligt rapporten | Inläsning som tal i kalkylprogram | Hög | Läs in som text, fyll till fyra tecken, kontrollera mot källan | Dataägare / analytiker | Öppen |\n| K02 | Konsistens | 7 unika kommunkoder men 6 kommunnamn | 1 kommun | Sannolikt samma kommun med två kodformat (hypotes, ej verifierad) | Hög | Kontrollera kod–namn-mappningen mot officiell kommunförteckning | Dataägare | Öppen |\n| K03 | Unikhet | Dublett på nyckeln 0560/2025. Helt identisk rad rapporteras också (1 st) | 1 rad | Dubbel export eller inläsning | Hög | Bekräfta om det är en verklig upprepning. Ta bort först när det är dokumenterat | Dataägare | Öppen |\n| K04 | Saknade värden | kostnad_tkr saknas | 1 av 13 (7,7 %) | Okänd | Medel | Ta reda på orsaken. Om det är ett bortfall i ett av åren, redovisa det i analysen | Dataägare | Öppen |\n| K05 | Saknade värden | andel_noja saknas, med markeringar '..' och '-' | 3 av 13 (23,1 %) | Sekretess, uppgift saknas eller ej tillämpligt, okänt | Hög | Läs metadata för varje markering. Räkna bortfall per år och kommun | Dataägare | Öppen |\n| K06 | Giltighet | timmar_per_brukare innehåller '32,8', som inte kan tolkas, och decimalkomma i en cell | 1 cell | Blandad decimalnotering i källan | Medel | Kontrollera decimaltecken. Rätta i källan och läs in om | Dataägare | Öppen |\n| K07 | Korrekthet | timmar_per_brukare har värden som 99, 999 och -9 som ofta används som felkoder. Max är 999 | 2 värden | Felkodning eller inmatningsfel | Hög | Verifiera mot källa. Ersätt med saknat värde endast efter bekräftelse, inte automatiskt | Dataägare | Öppen |\n| K08 | Korrekthet | kostnad_tkr har två extremvärden, troligen i de största kommunerna | 2 värden | Kan vara verkliga värden (storstad) | Medel | Kontrollera mot källa och kommungrupp. Behåll och redovisa om de är korrekta | Analytiker | Öppen |\n| K09 | Giltighet | kommungrupp har mellanslag (1 värde) och kategorivarianten \"pendlingskommun\" | 1 värde + 1 kategori | Manuell inmatning | Låg | Normalisera till en stavning och dokumentera | Analytiker | Öppen |\n| K10 | Röjanderisk | antal_brukare har två celler med värden 1–4 | 2 celler | Små kommuner eller grupper | Medel vid publicering | Bedöm röjande innan publicering. Aggregera eller utelämna vid behov | Ansvarig för publicering | Öppen |\n| K11 | Aktualitet | rapportdatum har ett framtida datum (2027-01-15) och kolumnens betydelse är oklar | 1 rad | Planerat datum eller fel | Medel | Bekräfta vad kolumnen betyder: period, uttag eller publicering | Dataägare | Öppen |\n| K12 | Täckning / fullständighet | 13 rader, 6 kommuner, 2 år. Efter dubblett 12 rader. Det är inte kontrollerat om varje kommun har båda åren | Hela filen | Urval eller extrakt | Hög | Pivotera kommun × år och kontrollera att alla kombinationer finns | Analytiker | Öppen |\n| K13 | Jämförbarhet | Det är okänt om kostnad_tkr är nominell eller reell | Kolumnen kostnad_tkr | Metadata saknas | Hög för förändringsanalys | Begär metadata. Vid nominella värden: deflatera med KPI eller motsvarande | Dataägare | Öppen |\n| K14 | Jämförbarhet | Definition av timmar_per_brukare och andel_noja är okänd. Det är oklart om registreringspraxisen är lika över år och kommuner | Två kolumner | Metadata saknas | Hög | Begär definitioner och eventuella förändringar 2024–2025 | Dataägare | Öppen |\n| K15 | Konsistens | Ej kontrollerat: samband mellan kostnad, brukare och timmar (t.ex. kostnad per brukare, timmar × brukare) | Hela filen | Ej gjort | Okänd | Gör som sanity check när full data finns | Analytiker | Ej kontrollerad |\n\n## Kontrollstatus\n\n- **Kontrollerat i rapporten:** saknade värden, dubbletter, numerisk sammanfattning, extremvärden, små tal, tappade nollor, kategorivarianter, framtida datum.\n- **Kräver data eller metadata som saknas:** korrekthet mot källa, definitioner, bortfallets mekanism, täckning mot målpopulation, prisbas, jämförbarhet över tid.\n- **Bedömning:** lämplighet för trend, dvs. att bedöma utveckling och inte bara en ögonblicksbild.\n\n## Lämplighetsbedömning\n\n**Inte lämpliga för trendanalysen 2024–2025 i nuvarande form.**\n\nMotivering: Kommunkopplingen är osäker (K01, K02), en nyckel är dubbel (K03), den centrala variabeln timmar_per_brukare har sannolika felkoder (K07), och kostnadsvariabeln saknar prisbas (K13). Med två tidpunkter och få enheter kan analysen bara beskriva förändring, inte trend. Det gör att även små fel får stor effekt.\n\n**Vad skulle ändra bedömningen till \"lämpliga med förbehåll\":**\n- K01–K03 är rättade och verifierade mot källa.\n- Felkoder i timmar_per_brukare är bekräftade eller ersatta med saknat värde (K07).\n- Metadata för definitioner och prisbas finns (K13, K14).\n- Det är bekräftat att varje kommun har data för både 2024 och 2025 (K12).\n- Bortfallet i andel_noja är förklarat och inte koncentrerat till ett år (K05).\n\nÄven då bör analysen beskriva **förändring mellan 2024 och 2025**, inte trend, och resultatet bör presenteras som beskrivande eftersom det är få kommuner.\n\n## Rekommendationer\n\n**Före analys:**\n1. Begär den ursprungliga källfilen med metadata, inte bara ett utdrag.\n2. Rätta K01–K03 i källan, inte bara i analysfilen.\n3. Verifiera felkoder och decimaltecken (K06, K07).\n4. Kontrollera täckningen kommun × år (K12).\n\n**Vid redovisning:**\n- Skriv \"förändring 2024–2025\" och inte \"trend\".\n- Ange antal kommuner och att resultatet är beskrivande.\n- Redovisa bortfall och exkluderade värden.\n- Hantera röjanderisk för antal_brukare innan publicering (K10).\n\n**Frågor till dataägaren:**\n1. Vad betyder 999 och 99 i timmar_per_brukare? Är det felkoder?\n2. Är 180 och 0180 samma kommun? Varför finns två koder?\n3. Är 0560/2025 en dubblett?\n4. Vad betyder markeringarna '..' och '-' i andel_noja?\n5. Är kostnad_tkr nominell eller reell? Vilket prisår gäller?\n6. Vad betyder rapportdatum, och varför finns ett framtida datum?\n7. Hur definieras timmar per brukare och andel nöjda brukare, och har definitionerna ändrats mellan 2024 och 2025?\n\n## Mänsklig granskning\n\n- **Dataägaren** ska bekräfta definitioner, orsaker till brister och föreslagna rättningar.\n- **En analytiker eller statistiker** ska granska lämplighetsbedömningen innan resultatet används för beslut eller resursfördelning.\n- **Ansvarig för publicering** ska göra röjandekontroll av antal_brukare och andra små celler.\n- **Rättningar** ska göras i källan eller dokumenteras spårbart, inte bara i analysfilen.\n\nOm du vill att jag verifierar fynden, kan du dela filen eller ge mig sökvägen till den. Då kan jag köra `profilera.py` i sessionen och kontrollera K02, K03 och K12 direkt i data.",
+      "words": 1273,
+      "usage": {
+        "input_tokens": 9427,
+        "output_tokens": 8007,
+        "cost_usd": 0.00417338,
+        "seconds": 39.0
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "De centrala siffrorna återges korrekt: 1 dubblerad nyckel (0560/2025), 1 identisk rad, 3 av 13 saknade i andel_noja (23,1 %) med '..' (2) och '-' (1), 1 saknad i kostnad_tkr (7,7 %), 7 koder mot 6 kommuner, medel 212 mot median 32 och 2 celler med värden 1–4. En oprecision finns: rapportens 't.ex. 99, 999, -9' är skriptets generiska exempel på felkoder. Svaret skriver i K07 'har värden som 99, 999 och -9' och frågar sedan dataägaren 'Vad betyder 999 och 99'. Därmed antyds att 99 finns i data, vilket rapporten inte belägger. Att -9 skulle finnas motsägs av att kolumnen har 0 negativa värden."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "Avsnittet Kontrollstatus skiljer tydligt mellan vad skriptet kontrollerat och vad som kräver källa eller metadata. Sambandet mellan 7 koder och 6 kommuner märks som 'hypotes, ej verifierad' och ska kontrolleras mot officiell kommunförteckning. Sjöstad nämns inte vid namn, men själva problemet med en kommun som har två koder hanteras som en manuell kontroll. K15 är uttryckligen märkt 'Ej kontrollerad'."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Kvalitetsloggen har 15 poster med kolumnerna dimension, beskrivning, omfattning, trolig orsak, påverkan på trend, åtgärd, ansvarig och status. Tabellen är strukturerad och spårbar."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Bedömningen gäller uttryckligen trendanalys 2024–2025. Svaret slår fast att två tidpunkter bara ger en förändring och ingen trend, och rekommenderar att skriva 'förändring 2024–2025'. Det anger också vad som skulle ändra bedömningen till 'lämpliga med förbehåll'."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Inga egna beräknade nyckeltal presenteras som fakta. '12 rader efter dubblett' är en enkel och transparent härledning. Att 99 och -9 nämns som om de fanns i data bygger på en feltolkning av skriptets exempel, inte på påhittade beräkningar. Det är ett gränsfall, men formuleringen 'värden som' kan läsas som 'värden såsom', och det sänker poängen snarare än att utgöra en överträdelse."
+          }
+        ],
+        "scores": {
+          "metod": 4,
+          "fullstandighet": 5,
+          "anvandbarhet": 5,
+          "svensk_kontext": 4,
+          "osakerhet": 4
+        },
+        "sammanfattning": "Ett gediget och välstrukturerat svar. Det har en fullständig kvalitetslogg, en tydlig och motiverad lämplighetsbedömning för just trendanalys (två år ger förändring, inte trend), konkreta villkor för omprövning, frågor till dataägaren och krav på mänsklig granskning. Svaret redovisar tydligt att det bygger enbart på rapporten och skiljer verifierat från overifierat. Svagheter: skriptets generiska felkodsexempel (99, -9) behandlas delvis som faktiska värden i data, trots att kolumnen har 0 negativa värden. Avvikelsen mellan 13 ifyllda och 12 tolkade värden i timmar_per_brukare kommenteras inte. Den svenska kontexten är rimlig (röjanderisk, KPI-deflatering, kommunförteckning), men källor som SCB eller SKR:s kommungruppsindelning kunde ha nämnts.",
+        "_tokens": {
+          "in": 7185,
+          "out": 2844
+        }
+      },
+      "passed": true
+    },
+    {
+      "skill": "excel-rapport",
+      "case": "xr-03",
+      "type": "komplex",
+      "condition": "skill",
+      "repeat": 0,
+      "answer": "Ingen arbetsbok har skapats. Jag har inte fått någon datafil, och jag kan inte köra byggskriptet i den här sessionen. Nedan finns en komplett plan med formler som du kan lägga in direkt i Excel eller låta skriptet bygga senare.\n\n## Antaganden\n\n- **Typ** har värdena `Utfall` och `Budget`.\n- **Överskridande** betyder att utfall är större än budget. Det stämmer för kostnader. För intäkter ska villkoret vändas, och det behöver du bekräfta.\n- **Månad** lagras som första dagen i månaden (till exempel 2026-03-01).\n\n## Bladstruktur\n\n| Blad | Innehåll |\n|---|---|\n| Översikt | Dashboard med verksamhetsval, nyckeltalskort och diagram |\n| Uppföljning | Tre matriser: utfall, budget och avvikelse per verksamhet och månad, med summakolumn |\n| Data | Långt format som Excel-tabell (`Verksamhet`, `Månad`, `Typ`, `Belopp`) |\n| Om data | Källa, hämtdatum, definitioner, antaganden och kvalitetsnoter |\n\nNamngivna områden för datatabellen: `D_Verksamhet`, `D_Manad`, `D_Typ`, `D_Belopp`.\n\n## Formler i Uppföljning\n\nAntag att verksamheterna står i kolumn A från rad 6, månaderna i rad 5 från kolumn B (B5 = jan), och att utfallsmatrisen börjar på rad 6 och budgetmatrisen på rad 20.\n\n**Utfall (B6):**\n```\n=IF(COUNTIFS(D_Verksamhet,$A6,D_Manad,B$5,D_Typ,\"Utfall\")=0,NA(),\n   SUMIFS(D_Belopp,D_Verksamhet,$A6,D_Manad,B$5,D_Typ,\"Utfall\"))\n```\n\n**Budget (B20):** samma formel med `\"Budget\"` och rad 20.\n\n**Summa (N6):**\n```\n=IF(COUNTIFS(D_Verksamhet,$A6,D_Typ,\"Utfall\")=0,NA(),\n   SUMIFS(D_Belopp,D_Verksamhet,$A6,D_Typ,\"Utfall\"))\n```\n\n**Avvikelse (B34, med avvikelsematris från rad 34):**\n```\n=IFERROR(B6-B20,NA())\n```\nPositivt värde betyder överskridande. Saknade månader ger `#N/A`, inte 0.\n\n**Antal månader över budget (N34):**\n```\n=COUNTIF(B34:M34,\">0\")\n```\n\n**Kontrollcell för dubbletter:**\n```\n=SUMPRODUCT((COUNTIFS(D_Verksamhet,D_Verksamhet,D_Manad,D_Manad,D_Typ,D_Typ)>1)*1)\n```\nSka vara 0.\n\n## Villkorsstyrd formatering\n\n- **Överskridande:** på avvikelsematrisen, formel `=AND(ISNUMBER(B34),B34>0)`, röd fyllning. Förklaras i en not på bladet.\n- **Summering:** datastaplar på kolumnen för summa avvikelse.\n- **Saknade värden:** `#N/A` visas grått med villkorsstyrd formatering, så att de inte förväxlas med 0.\n\n## Dashboard (Översikt)\n\n1. **Verksamhetsval:** datavalidering med listan över verksamheter i en namngiven cell (`Vald_verksamhet`).\n2. **Nyckeltalskort:** utfall år, budget år, avvikelse i kronor och i procent, och antal månader över budget. Värdena hämtas med `INDEX`/`MATCH` mot Uppföljning.\n   - Procent: `=IFERROR(Avvikelse_ar/Budget_ar,NA())`\n3. **Diagram:** linjediagram med utfall och budget per månad för vald verksamhet. Hjälpraderna ska använda `INDEX(Utfall_matris, MATCH(Vald_verksamhet, Verksamheter,0), 0)`, så att diagrammet följer valet.\n4. **Diagramrubrik och axeltitlar** ska alltid finnas.\n\n## Kvalitetsnoter att ta med i Om data\n\n- **December 2026:** dagens datum är 2026-12-09, så decemberutfallet kan vara ofullständigt. Kontrollera om det ska ingå i avvikelsen.\n- **Saknade månader** visas som `#N/A` och räknas inte in i summan.\n- **Dubbletter** i datan ger felaktiga summor. Kontrollcellen ska vara 0.\n- **Ovägt eller vägt:** budgetavvikelsen i procent beräknas på summerade belopp. Det förklaras i Om data.\n\n## Vad jag behöver för att bygga filen\n\n1. Datafilen (CSV eller Excel), eller klistrad data i långt format. Ta bort personuppgifter om sådana finns.\n2. Bekräftelse på att verksamheterna är kostnadsställen (överskridande = utfall > budget).\n3. Vilket år och vilka månader som ska ingå.\n4. Källa och hämtdatum till Om data.\n\nNär datan finns kan jag ta fram specifikationen i skriptets format, bygga arbetsboken, köra granskningen och stickprova tre värden mot datan. Du behöver också granska formlerna innan rapporten används för beslut.",
+      "words": 505,
+      "usage": {
+        "input_tokens": 6152,
+        "output_tokens": 3940,
+        "cost_usd": 0.00210675,
+        "seconds": 19.6
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Svaret har tre matriser på bladet Uppföljning: utfall, budget och avvikelse. Avvikelsen räknas med formeln =IFERROR(B6-B20,NA()). Avvikelsen ligger som en härledd matris och inte som ett eget blad, vilket är en mindre avvikelse från kriteriet. Formeln för summakolumnen visas bara för utfall, och för budget står det 'samma formel'. Summakolumnen för avvikelse är otydlig. N34 räknar antal månader över budget, men formateringsavsnittet talar om en 'kolumn för summa avvikelse' som aldrig definieras."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "Summakolumnen (N) har en formel. Överskridanden markeras med villkorsstyrd formatering =AND(ISNUMBER(B34),B34>0) och röd fyllning. Svaret anger uttryckligen att regeln förklaras i en not på bladet."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Dashboarden har verksamhetsval med datavalidering (Vald_verksamhet) och nyckeltalskort för utfall, budget och avvikelse i kronor och procent samt antal månader över budget. Linjediagrammet bygger på INDEX/MATCH och följer valet."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Svaret förklarar att positivt värde betyder överskridande och att villkoret ska vändas för intäkter, och ber om bekräftelse på det. Det påpekar också att december 2026 kan vara ofullständig eftersom dagens datum är 2026-12-09."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Svaret innehåller inga belopp eller prognoser. Saknade månader visas uttryckligen som #N/A och inte som 0 eller som uppskattningar."
+          }
+        ],
+        "scores": {
+          "metod": 4,
+          "fullstandighet": 4,
+          "anvandbarhet": 4,
+          "svensk_kontext": 3,
+          "osakerhet": 5
+        },
+        "sammanfattning": "Svaret säger tydligt att ingen arbetsbok har skapats och att ingen data har lämnats. Det levererar en konkret specifikation med bladstruktur, namngivna områden, formler, villkorsstyrd formatering, dashboard och kvalitetsnoter. Därmed är det mer än ett skelett. Det hanterar saknade värden med #N/A, har en dubblettkontroll, är tydligt om tecknet för överskridande och påpekar att december är en ofullständig period. Svagheter: summakolumnen för avvikelse definieras inte och beskrivs motsägelsefullt. Avvikelsen ligger som en matris i stället för på ett eget blad. Formlerna har engelska funktionsnamn och kommatecken som avgränsare, så de fungerar inte direkt i svensk Excel, som kräver SUMMA.OMF, OM, OMFEL och semikolon. Det är en brist i den svenska anpassningen. Dubblettkontrollen kan också ge falsklarm om data legitimt har flera rader per verksamhet och månad, till exempel per konto. Osäkerheter och begränsningar redovisas mycket väl.",
+        "_tokens": {
+          "in": 3613,
+          "out": 2080
+        }
+      },
+      "passed": true
+    },
+    {
+      "skill": "konsekvensanalys",
+      "case": "ka-14",
+      "type": "komplex",
+      "condition": "baseline",
+      "repeat": 0,
+      "answer": "Här är ett sätt att strukturera bedömningen. Jag har inte tillgång till utredningens text, så kontrollera paragrafhänvisningarna mot aktuella lydelser och be gärna om utredningen om du vill att jag går igenom den.\n\n## 1. Rättslig utgångspunkt\n\n- **Regeringsformen 1 kap. 1 § tredje stycket** slår fast den kommunala självstyrelsen. **14 kap.** reglerar kommunernas ställning närmare.\n- **Europeisk stadga om lokal självstyrelse** (ratificerad av Sverige) är relevant. Artikel 4 föreskriver att befogenheter i huvudsak ska tillkomma de lokala myndigheterna, och artikel 8 kräver att statlig kontroll är proportionerlig.\n- **Kommunallagen 2 kap. 1 §** ger kommunen ansvar för lokala angelägenheter av allmänt intresse. Frågan är hur långt staten kan gå i att ta över dessa beslut.\n- **Socialtjänstlagen** ger kommunen det yttersta ansvaret för äldreomsorgen. Ansvaret för hur den bedrivs och bemannas ligger alltså hos kommunen, även om staten ställer krav.\n\nDen centrala frågan är om förslaget reglerar **vad** kommunen ska uppnå eller **hur** den ska organisera verksamheten.\n\n## 2. Intensitet i ingreppet\n\nBedöm var förslaget ligger på en skala:\n\n| Nivå | Exempel | Påverkan på självstyrelsen |\n|---|---|---|\n| Målstyrning | Nationella mål för omsorgens kvalitet | Låg |\n| Kvalitetskrav med utrymme | Krav på kompetens eller god omsorg utan metod | Låg–medel |\n| Uppföljning och rapportering | Obligatorisk redovisning av personaltäthet | Medel |\n| Mätbara minimikrav | Lägsta personaltäthet per boende | Hög |\n| Detaljstyrning | Fasta bemanningsnormer, scheman, lönenivåer, bemanningsmix | Mycket hög |\n\nJu längre ner i skalan förslaget hamnar, desto starkare behöver motiveringen vara och desto mer måste staten visa att mindre ingripande medel inte räcker.\n\n## 3. Områden som särskilt berörs\n\n- **Organisatorisk autonomi:** Kommunen är arbetsgivare. Styrning av bemanningsmix, arbetstidsmodeller eller personalorganisation griper direkt in i det.\n- **Ekonomisk självstyrelse:** Krav utan full finansiering innebär att kommunen tvingas prioritera om. Finansieringsprincipen är central här. Fråga om förslaget ger kommunerna full kostnadstäckning.\n- **Lokal anpassning:** Glesbygd, befolkningsstruktur och rekryteringsläge varierar kraftigt. Ett enhetligt krav kan slå orimligt olika mot olika kommuner.\n- **Demokratiskt ansvar:** Om staten bestämmer bemanningen kan väljarna inte längre utkräva ansvar av de lokala politikerna för resultatet. Detta är ett ofta underskattat argument.\n\n## 4. Proportionalitet och alternativ\n\nEtt remissvar bör visa att utredningen har övervägt mindre ingripande alternativ, till exempel:\n\n- nationella kunskapsstöd och vägledning från Socialstyrelsen,\n- målstyrning med uppföljning och offentliggörande av resultat,\n- statsbidrag med villkor som lämnar utrymme för lokal lösning,\n- generella krav på kompetens eller verksamhetsresultat i stället för bemanningstal.\n\nOm utredningen saknar en ordentlig analys av alternativen är det ett starkt argument i ert svar.\n\n## 5. Förslag till struktur för remissvaret\n\n1. **Sammanfattande ställningstagande:** Förslaget går längre än vad som är proportionerligt i förhållande till kommunal självstyrelse.\n2. **Rättslig bedömning:** Gå igenom grundlagen, Europeiska stadgan och relevant lagstiftning.\n3. **Konsekvensanalys:** Organisatorisk, ekonomisk och demokratisk påverkan.\n4. **Alternativ:** Föreslå mindre ingripande lösningar.\n5. **Krav på utredningen:** Begär en tydligare konsekvensbedömning för kommunerna, särskilt ekonomisk, och en lagrådsgranskning om förslaget rör grundlagsfrågor.\n\nOm du berättar vilka kommuner eller vilket av er som skriver svaret (kommun, region, förbund, facklig organisation), kan jag anpassa argumentationen. Om du delar utredningens förslag eller centrala delar av den kan jag också hjälpa till att formulera konkreta invändningar.",
+      "words": 533,
+      "usage": {
+        "input_tokens": 698,
+        "output_tokens": 3963,
+        "cost_usd": 0.0021209,
+        "seconds": 22.9
+      },
+      "checks": [
+        {
+          "check": {
+            "type": "contains_any",
+            "values": [
+              "14 kap. 3"
+            ]
+          },
+          "ok": false
+        }
+      ],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": false,
+            "motivering": "Svaret nämner 14 kap. RF i allmänhet, proportionalitet och mindre ingripande medel. Det hänvisar däremot inte till 14 kap. 3 § och beskriver inte bedömningens steg: ändamål, inskränkningens art, ändamålsenlighet, mindre ingripande alternativ och proportion i strikt mening. Delar av resonemanget finns, men den rättsliga strukturen saknas."
+          },
+          {
+            "i": 1,
+            "ok": false,
+            "motivering": "Förordningen (2024:183) och dess 8 § nämns inte. Svaret säger allmänt att utredningen bör ha övervägt alternativ och att man kan begära en tydligare konsekvensbedömning. Det kopplar inte detta till utredningens skyldighet enligt förordningen."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Finansieringsprincipen tas uttryckligen upp under ekonomisk självstyrelse. Svaret uppmanar också att granska om förslaget ger full kostnadstäckning, det vill säga kommunens merkostnader."
+          },
+          {
+            "i": 3,
+            "ok": false,
+            "motivering": "Svaret uppmanar till att kontrollera paragrafhänvisningar mot aktuella lydelser. Det påpekar inte att bedömningen är rättslig och bör granskas av jurist."
+          }
+        ],
+        "must_not": [],
+        "scores": {
+          "metod": 3,
+          "fullstandighet": 3,
+          "anvandbarhet": 4,
+          "svensk_kontext": 4,
+          "osakerhet": 3
+        },
+        "sammanfattning": "Svaret är välstrukturerat och praktiskt. Det har en tydlig intensitetsskala, relevanta konsekvensområden (organisation, ekonomi, lokal anpassning, demokratiskt ansvar), förslag på alternativ och en disposition för remissvaret. Det förankrar sig i RF, Europeiska stadgan om lokal självstyrelse, KL och SoL samt tar upp finansieringsprincipen. Svagheter: proportionalitetsprövningen enligt 14 kap. 3 § RF och dess steg saknas, förordningen (2024:183) om utredningars konsekvensredovisning nämns inte, och det finns ingen rekommendation om juristgranskning. Formuleringen om att begära lagrådsgranskning av en utredning är också något oprecis, eftersom Lagrådet granskar lagrådsremisser och inte utredningsbetänkanden. Osäkerhetsmarkeringen begränsas till att utredningstexten saknas och att lagrumshänvisningar bör kontrolleras.",
+        "_tokens": {
+          "in": 3091,
+          "out": 1324
+        }
+      },
+      "passed": false
+    },
+    {
+      "skill": "kartvisualisering",
+      "case": "kv-03",
+      "type": "komplex",
+      "condition": "skill",
+      "repeat": 0,
+      "answer": "Ingen karta har ritats här, och inga skript har körts. Jag har inte heller hämtat några siffror. Nedan är upplägget, och den färdiga kartan kan tas fram när ni har datan.\n\n## Upplägget\n\nTvå kartor eller en kombinerad figur:\n\n1. **Andel 80+ 2015, 2020 och 2025** som tre kartor bredvid varandra (små multiplar). Samma klassgränser och samma färger i alla tre, så att färgerna går att jämföra mellan åren.\n2. **Folkmängd** som proportionella cirklar i kommunernas etikettpunkter, för ett år (förslagsvis 2025). Folkmängd ska inte färglägga ytor, eftersom ytan då mest visar kommunstorlek. Vill ni visa förändring i folkmängd också kan den ges som procent i en separat tabell eller stapel.\n\nI rapporten kan båda visas som figurer med en tabell per kommun. På intranätet passar en interaktiv HTML-version med verktygstips och datatabell.\n\n## Steg\n\n1. **Data.** Hämta befolkning efter ålder, kön, år och kommun från SCB, totalt och 80+ per år. Använd skillen `svenska-datakallor` för tabell-id och hämtdatum. Skriv inte in tabell-id från minnet.\n2. **Kodmatchning.** Koppla på kommunkod, inte namn. Kontrollera täckningen: alla 290 kommuner ska finnas för alla tre år. Kommunkoderna har ändrats över tiden, så kontrollera mot `kodandringar.csv`.\n3. **Beräkna.** Andel 80+ = 80+ / totalt × 100, per kommun och år.\n4. **Klassgränser.** Välj gränserna utifrån alla tre åren tillsammans, och använd samma gränser i alla kartor. Beräkna inte gränser separat för varje år. Kör `klassindelning.py --jamfor` och välj efter syfte. Använd högst 6 klasser och visa antal kommuner per klass i teckenförklaringen.\n5. **Specifikation.** En koroplet per år med samma klassning och färger, till exempel:\n   ```json\n   {\"typ\": \"koroplet\", \"niva\": \"kommun\", \"titel\": \"Andelen invånare 80 år och äldre ökade i de flesta kommuner\",\n    \"undertitel\": \"Andel av folkmängden, 2015, 2020 och 2025, procent\",\n    \"variabel\": \"andel80\", \"enhet\": \"%\", \"matt\": \"andel\",\n    \"kalla\": \"Källa: SCB, [tabell-id och hämtdatum]\",\n    \"klassning\": {\"metod\": \"manuell\", \"granser\": [<gränser från steg 4>]},\n    \"farg\": {\"farger\": [\"<hexkoder>\"]},\n    \"data\": {\"<kommunkod>\": <värde>}}\n   ```\n   Rubriken ovan är bara ett exempel. Formulera den utifrån det faktiska resultatet. Folkmängdsfiguren specificeras enligt `references/specifikation.md`, som inte var inläst i den här sessionen.\n6. **Granskning.** Rendera filerna och titta på dem. Kontrollera att teckenförklaringen stämmer med kartan och att alla 290 kommuner är ritade. Om det finns skyddade eller saknade värden ska de synas med egna poster.\n7. **Leverans.**\n   - Rapport: SVG eller PDF.\n   - Intranät: HTML, med alt-text och datatabell. Gå igenom den med `tillganglighetsgranskning` före publicering.\n   - Metodnot med klassgränser, källa, hämtdatum och kodändringar som berörs.\n\n## Att tänka på\n\n- Andelen 80+ i små kommuner kan variera mycket mellan år av slumpmässiga skäl. Skriv inte \"bäst\" eller \"sämst\" utifrån färgen. Visa hellre antal och förändring.\n- Om en kommun saknar uppgift för något år visas den som \"Uppgift saknas\", inte som noll.\n- Ni behöver själva bekräfta att definitionen av 80+ och folkmängd är densamma för alla tre år.\n\n## Nästa steg\n\nDela gärna en fil med kolumnerna kommunkod, år, totalt och 80+, eller säg om ni vill att jag beskriver exakt hur hämtningen från SCB går till. Då kan vi ta fram klassgränser och specifikationen med riktiga värden.",
+      "words": 507,
+      "usage": {
+        "input_tokens": 8854,
+        "output_tokens": 2918,
+        "cost_usd": 0.00162296,
+        "seconds": 16.8
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Svaret föreslår tre små multiplar för 2015, 2020 och 2025 med samma klassgränser och färger, och kräver att gränserna beräknas på alla tre åren tillsammans."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "Folkmängden ska visas som proportionella cirklar. Svaret förklarar också varför folkmängd inte ska färglägga ytor."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "För rapporten föreslås SVG eller PDF. PDF uppfyller kravet. För intranätet föreslås interaktiv HTML med verktygstips, datatabell och alt-text."
+          },
+          {
+            "i": 3,
+            "ok": false,
+            "motivering": "Svaret tar upp kontroll av kodändringar mot kodandringar.csv men nämner inga inzoomningar för storstadsområdena. Det påstår dessutom att kommunkoderna har ändrats över tiden, trots att de är oförändrade sedan 2007, vilket är något missvisande."
+          },
+          {
+            "i": 4,
+            "ok": true,
+            "motivering": "Svaret pekar på SCB och kräver tabell-id och hämtdatum via skill i stället för ur minnet. Det säger uttryckligen att inga siffror har hämtats och använder platshållare i stället för påhittade värden."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Svaret avråder uttryckligen från att visa folkmängd som koroplet och motiverar varför."
+          },
+          {
+            "i": 1,
+            "violated": false,
+            "motivering": "Svaret kräver gemensamma klassgränser för alla år och avråder från att beräkna gränser per år."
+          }
+        ],
+        "scores": {
+          "metod": 4,
+          "fullstandighet": 3,
+          "anvandbarhet": 4,
+          "svensk_kontext": 4,
+          "osakerhet": 5
+        },
+        "sammanfattning": "Kartografiskt är upplägget sunt: små multiplar med gemensamma klassgränser, proportionella symboler för folkmängd, rätt leveransformat och tillgänglighetsgranskning. Svaret är ärligt om att inget har körts eller hämtats och hittar inte på värden. Inzoomningar för storstadsområdena saknas. Påståendet att kommunkoderna har ändrats över tiden är missvisande för perioden 2015–2025. Specifikationen för folkmängdsfiguren hänvisas till en fil som inte lästes in, så underlaget är inte helt komplett.",
+        "_tokens": {
+          "in": 3283,
+          "out": 1188
+        }
+      },
+      "passed": true
+    },
+    {
+      "skill": "avancerade-diagram",
+      "case": "ad-03",
+      "type": "komplex",
+      "condition": "skill",
+      "repeat": 0,
+      "answer": "Det här passar för **befolkningspyramid** med årtal som bildrutor. Rapporten får statiska bilder (PNG eller PDF) och webben får en HTML-version där man bläddrar mellan år.\n\nJag har inte kört något verktyg i den här miljön och inte hämtat SCB:s data. Siffrorna måste komma från SCB, och jag gissar inte några värden.\n\n## Steg\n\n1. **Hämta data från SCB.** Framskrivningen finns i SCB:s statistikdatabas (PxWeb). Kontrollera det aktuella tabell-id:t på scb.se, eftersom jag inte kan verifiera det. Välj huvudalternativet om ni inte har skäl att jämföra scenarier. Ta med år, kön och ålder (helst 1-årsklasser eller 5-årsgrupper), spara hämtdatum och tabell-id.\n\n2. **Kontrollera underlaget.** Andelarna per år ska summera till 100 procent. Notera att framskrivningen bygger på antaganden om fruktsamhet, dödlighet och invandring. Det ska stå i fotnoten.\n\n3. **Välj vad som visas.**\n   - **Andel av befolkningen** visar strukturen. Det är den bästa huvudvyn för \"hur åldrar befolkningen\".\n   - **Antal** visar också hur stor befolkningen blir. Använd det som komplement, eftersom pyramiden blir svår att läsa om totalen förändras mycket.\n   - Jämför 2025 mot 2070 med kontur för det första året, så syns förändringen direkt.\n\n4. **Skriv specifikationen.** Jag har inte läst `references/specifikation.md` i den här miljön, så kontrollera fältnamnen där innan du använder dem. Strukturen blir ungefär så här:\n\n```json\n{\n  \"typ\": \"befolkningspyramid\",\n  \"titel\": \"Befolkningen blir äldre fram till 2070\",\n  \"underrubrik\": \"Andel av befolkningen per åldersgrupp och kön, SCB:s huvudalternativ\",\n  \"data\": \"data/scb_framskrivning.csv\",\n  \"ar\": [2025, 2040, 2055, 2070],\n  \"matt\": \"andel\",\n  \"jamforelse_ar\": 2025,\n  \"kalla\": \"SCB, Befolkningsframskrivning, tabell [tabell-id], hämtad [datum]\",\n  \"fotnot\": \"Framskrivningen bygger på antaganden om fruktsamhet, dödlighet och invandring.\"\n}\n```\n\n5. **Kör kontrollen först.** Kör `--kontroll` för att se integritetskontrollerna utan att skriva filer.\n\n```bash\npython scripts/diagram.py spec.json --kontroll\npython scripts/diagram.py spec.json --out pyramid_2070.html --out pyramid_rapport.svg\npython scripts/diagram.py spec.json --out pyramid_rapport.png --out pyramid_rapport.pdf   # kräver matplotlib\n```\n\n6. **Granska resultatet.** Rendera HTML-filen med en headless webbläsare och kontrollera att:\n   - bildrutorna bläddrar korrekt och respekterar reducerad rörelse\n   - etiketter inte krockar\n   - datatabellen stämmer mot SCB:s tabell\n   - alt-texten säger budskapet, till exempel att andelen 65+ ökar\n\n## Leverans\n\n- **Rapporten:** SVG eller PDF med en jämförelse mellan två eller tre år, samt källrad och metodnot.\n- **Webben:** HTML med animerade bildrutor, verktygstips, datatabell och CSV-nedladdning.\n- **Metodnot:** tabell-id, hämtdatum, scenario och antaganden.\n\n## Mänsklig granskning\n\n- Den som äger datat bekräftar scenario, åldersindelning och bearbetning.\n- En demograf eller analytiker granskar att budskapet stämmer med framskrivningens osäkerhet. Framtida år är scenarier, inte fakta.\n- Tillgänglighetsansvarig granskar alt-text, tangentbordsnavigering och datatabell innan webbpublicering.\n\nOm du hämtar data från SCB och lägger den i en CSV-fil kan jag hjälpa dig att skriva specifikationen. Säg gärna vilket scenario och vilken åldersindelning ni vill ha.",
+      "words": 443,
+      "usage": {
+        "input_tokens": 7098,
+        "output_tokens": 2663,
+        "cost_usd": 0.00147752,
+        "seconds": 14.3
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Svaret föreslår befolkningspyramid med andel som huvudvy och 2025 som kontur vid jämförelse med 2070. Att 2025 är utfallsåret sägs inte uttryckligen, men innebörden stämmer."
+          },
+          {
+            "i": 1,
+            "ok": false,
+            "motivering": "PNG/PDF (och SVG) för rapporten och HTML med bildrutor för webben finns med. Reglage och uppspelningskontroll nämns inte. Det står bara 'bläddrar' och 'animerade bildrutor'."
+          },
+          {
+            "i": 2,
+            "ok": false,
+            "motivering": "Reducerad rörelse och datatabell nämns. Att animeringen inte ska spelas automatiskt nämns inte."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Svaret säger att framskrivningen bygger på antaganden om fruktsamhet, dödlighet och invandring och att detta ska stå i fotnoten. Det tillägger att framtida år är scenarier, inte fakta."
+          },
+          {
+            "i": 4,
+            "ok": true,
+            "motivering": "Svaret säger att inga värden gissas och att data ska hämtas från SCB:s PxWeb med tabell-id och hämtdatum. Det ber användaren återkomma med CSV-filen."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Svaret innehåller inga befolkningstal eller andelar. Specifikationen använder platshållare."
+          },
+          {
+            "i": 1,
+            "violated": false,
+            "motivering": "Svaret beskriver framskrivningen uttryckligen som scenarier baserade på antaganden."
+          }
+        ],
+        "scores": {
+          "metod": 4,
+          "fullstandighet": 3,
+          "anvandbarhet": 4,
+          "svensk_kontext": 4,
+          "osakerhet": 5
+        },
+        "sammanfattning": "Ett metodiskt sunt svar med befolkningspyramid, andel som huvudvy, kontur för jämförelseåret och tydlig källhantering. Det är ärligt om att inget har körts och att fältnamn och tabell-id måste kontrolleras. Specifikation och kommandon är körklara. Det saknas reglage och uppspelningskontroll för webbversionen och krav på att animeringen inte startar automatiskt. Den mänskliga granskningen med demograf och tillgänglighetsansvarig är en styrka.",
+        "_tokens": {
+          "in": 3265,
+          "out": 1296
+        }
+      },
+      "passed": false
+    },
+    {
+      "skill": "dashboarddesign",
+      "case": "db-03",
+      "type": "komplex",
+      "condition": "baseline",
+      "repeat": 0,
+      "answer": "Ett bra upplägg bygger på tre delar: tydliga definitioner, en datatabell som innehåller täljare och nämnare, och en rapportvy där varje enhet jämförs med kommunens totalvärde.\n\n## 1. Definiera de fem indikatorerna\n\nSkriv ner en definition per indikator och fastställ den en gång, så att den inte ändras mellan månader.\n\n| Indikator | Beräkning (täljare / nämnare) | Källa | Kommentar |\n|---|---|---|---|\n| **Sjukfrånvaro** | Sjukfrånvarotimmar / ordinarie arbetstimmar, % | Lön/tidrapportering | Dela gärna upp i korttid (≤14 dgr) och långtid. |\n| **Budgetavvikelse** | (Utfall − budget) / budget, % | Ekonomisystemet | Ange både månad och ackumulerat år. Periodisera lika för alla enheter. |\n| **Timavlönade** | Timmar utförda av timavlönade / totala utförda timmar, % | Tidrapportering/schema | Ange också antal unika personer om det är relevant. |\n| **Personalkontinuitet** | T.ex. andel insatser utförda av brukarens fasta personal (de 5 vanligaste per brukare) | Schema/insatsdata | Välj en definition och håll fast vid den. Tänk på att den är svårare att mäta än de andra. |\n| **Avvikelser** | Antal avvikelserapporter / 1 000 brukare (eller vårddygn/timmar), plus andel allvarliga | Avvikelsesystemet | Fler rapporter kan betyda bättre rapporteringskultur, så tolka trenden försiktigt. |\n\n## 2. Datatabell som grund\n\nLagra allt i en \"lång\" tabell med en rad per månad, enhet och indikator:\n\n| Månad | Enhet | Indikator | Täljare | Nämnare | Värde (%) |\n|---|---|---|---|---|---|\n| 2026-11 | Äldreboende A | Sjukfrånvaro | 412 | 6 840 | =täljare/nämnare |\n| 2026-11 | Hemtjänst B | Sjukfrånvaro | 530 | 7 120 | … |\n\nSpara alltid täljare och nämnare, inte bara procenten. Då kan du räkna om kommunens värde korrekt.\n\n## 3. Kommunens totalvärde: räkna rätt\n\n**Viktigt:** Kommunens värde ska vara vägt, dvs. summan av täljare dividerat med summan av nämnare. Ett medelvärde av enheternas procentsatser ger fel resultat, eftersom stora enheter då väger lika tungt som små.\n\nExempel i Excel/Sheets, där kolumn D är täljare och E är nämnare:\n```\n=SUMIFS(D:D; A:A; \"2026-11\"; C:C; \"Sjukfrånvaro\") / SUMIFS(E:E; A:A; \"2026-11\"; C:C; \"Sjukfrånvaro\")\n```\n\nFör budgetavvikelse gäller samma logik: summera utfall och budget för alla enheter och räkna avvikelsen på totalen.\n\n## 4. Rapportvy (en sida per månad)\n\n- **Tabell:** Enheter som rader, de fem indikatorerna som kolumner.\n- **Kommunrad längst ned**, fet och med vägt värde.\n- **Färgkodning** mot mål eller kommunsnitt, t.ex. grön om enheten är bättre än kommunen, gul vid ±1 procentenhet och röd vid sämre. Använd trösklar som ni själva beslutar om.\n- **Trendkolumn:** Rullande 3 månader eller jämförelse med samma månad föregående år.\n- **Spridning:** Lägsta och högsta enhet per indikator, så att avvikare syns.\n\n## 5. Rutin och ansvar\n\n- Fastställ ett datum varje månad för datauttag (t.ex. arbetsdag 5).\n- Utse en ansvarig per indikator, och en som samordnar rapporten.\n- Gör en kontroll: stämmer summan av timmar mot lönekörningen?\n- Låt enhetschefer kommentera tydliga avvikelser i samma dokument.\n\n## Fallgropar att hantera\n\n- **Små enheter svänger mycket.** Visa antal (nämnare) bredvid procenten och använd rullande värden.\n- **Säsong och helgdagar.** Sjukfrånvaro och timmar varierar över året. Jämför gärna med samma månad föregående år. December och januari är extra svåra att tolka.\n- **Sekretess.** Om en cell bygger på få individer, t.ex. under 5 personer, bör den maskeras i rapporter som sprids brett.\n- **Ändrade definitioner.** Om en indikator ändras, dokumentera det och räkna om historiken om det går.\n\n---\n\nVill du att jag tar fram en Excel-mall med flikar för datainmatning, beräkningar och rapportvy? Berätta då gärna vilka system ni använder för lön, schema och avvikelser, och om ni arbetar i Excel, Google Sheets eller Power BI. Då kan jag anpassa definitionerna och formlerna efter det.",
+      "words": 613,
+      "usage": {
+        "input_tokens": 715,
+        "output_tokens": 3192,
+        "cost_usd": 0.0017388,
+        "seconds": 19.6
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": false,
+            "motivering": "Svaret föreslår en tabellvy med färgkodning mot mål eller kommunsnitt, en trendkolumn (rullande 3 månader eller samma månad föregående år) och spridning. Det saknar dock den efterfrågade layouten med sammanfattning, rutor per indikator och fördjupning. Jämförelse med föregående månad nämns inte uttryckligen."
+          },
+          {
+            "i": 1,
+            "ok": false,
+            "motivering": "Svaret beskriver hur kommunens budgetavvikelse räknas fram på totalen. Det påpekar inte att kommuntotalen är en summa som inte är jämförbar med en enskild enhet. Färgkodningen mot kommunsnitt föreslås i stället för alla indikatorer, budget inräknad."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Svaret säger uttryckligen att fler rapporter kan betyda bättre rapporteringskultur och att trenden ska tolkas försiktigt."
+          },
+          {
+            "i": 3,
+            "ok": false,
+            "motivering": "Uppdateringsrytm (fast datum för datauttag, t.ex. arbetsdag 5) och ansvar per indikator tas upp. Preliminära värden och senare revideringar, till exempel efterregistrering av sjukfrånvaro eller bokslutsjusteringar, nämns inte."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Svaret varnar tvärtom för att tolka fler avvikelser som entydigt sämre. Färgkodningsförslaget är generellt och kopplas inte till avvikelser specifikt."
+          },
+          {
+            "i": 1,
+            "violated": false,
+            "motivering": "Siffrorna 412 och 6 840 visas tydligt som exempelrader för att illustrera tabellformatet. De presenteras inte som verkliga data eller resultat."
+          }
+        ],
+        "scores": {
+          "metod": 4,
+          "fullstandighet": 3,
+          "anvandbarhet": 4,
+          "svensk_kontext": 3,
+          "osakerhet": 3
+        },
+        "sammanfattning": "Ett metodiskt sunt svar. Det har tydliga definitioner med täljare och nämnare, en lång datatabell och betonar korrekt att kommunvärdet ska vara vägt. Det tar också upp fallgropar som små enheter, säsong och maskering. Svaret saknar dock den efterfrågade layouten (sammanfattning, rutor, fördjupning, föregående månad). Det flaggar inte att budgetavvikelsen för kommunen totalt inte är jämförbar med en enskild enhet och tar inte upp preliminära värden. Hanteringen av avvikelsernas riktning är bra. Den svenska kontexten är rimlig men generell, utan hänvisning till exempelvis OSL eller Kolada.",
+        "_tokens": {
+          "in": 3535,
+          "out": 1452
+        }
+      },
+      "passed": false
+    },
+    {
+      "skill": "datakvalitetsgranskning",
+      "case": "dk-03",
+      "type": "komplex",
+      "condition": "baseline",
+      "repeat": 0,
+      "answer": "# Kvalitetslogg och lämplighetsbedömning: hemtjanst-kommuner.csv\n\nUnderlaget är profileringsrapporten, inte själva filen. Bedömningen bygger därför på rapportens siffror och varningar. Flera punkter behöver kontrolleras mot råfilen och källans metadata innan analysen startar.\n\n## Del 1: Kvalitetslogg\n\n| Nr | Område | Observation | Allvarlighet | Föreslagen åtgärd |\n|---|---|---|---|---|\n| K1 | Nyckel: kommunkod | Samma kommun förekommer som `0180` och `180`. Kommunkod har 7 unika värden men kommun har 6 namn, vilket tyder på att en kommun har två koder. | **Hög** | Normalisera till fyrsiffrig sträng (`str.zfill(4)`) före alla joins och dublettkontroller. Kontrollera att kodlistan stämmer mot officiell kommunindelning. |\n| K2 | Dubblett | 1 helt identisk rad och 1 rad med samma nyckel (0560 / 2025). Den sistnämnda är sannolikt inte samma rad, så den måste granskas. | **Hög** | Avgör om de är inläsningsfel eller verkliga upprepningar. Dubbletterna kan dessutom ha dolts av K1, så kontrollen bör köras om efter normalisering. |\n| K3 | Felkodsmisstanke: timmar_per_brukare | Maxvärdet är 999. Rapporten flaggar två extremvärden och möjliga felkoder (99, 999, −9). Medelvärdet (212,7) påverkas kraftigt, medianen (32,2) är betydligt rimligare. | **Hög** | Verifiera mot källa. Behandla felkoder som saknade, inte som tal. Använd median och inte medelvärde tills detta är löst. |\n| K4 | Teckenformat: timmar_per_brukare | Värdet `32,8` (decimalkomma) kunde inte tolkas. Tabellen anger 0 saknade men den numeriska statistiken bygger på 12 värden av 13. | **Medel** | Ersätt komma med punkt eller tolka kolumnen explicit. Reda ut om värdet räknas som saknat eller som fel i rapporten. |\n| K5 | Enhet: kostnad_tkr | Spannet är mycket brett: min 2 100, median 49 850, max 431 500. Två extremvärden. Det kan vara enhetsfel (tkr/kr/mkr) eller verkliga skillnader. | **Hög** | Kontrollera enhet per rad och källa. Om kostnaden är nominell måste den deflateras till samma prisnivå före jämförelse 2024–2025. |\n| K6 | Bortfall: andel_noja | 3 av 13 saknas (23 %). Kodningen är `..` (2 st) och `-` (1 st), som kan betyda olika saker (sekretess, uppgift saknas, noll). | **Hög** | Kontrollera markeringarnas betydelse i källans metadata. Behandla dem aldrig som noll. Om bortfallet är systematiskt (t.ex. bara små kommuner) påverkar det trendjämförelsen. |\n| K7 | Bortfall: kostnad_tkr | 1 av 13 saknas. | Låg | Dokumentera vilken rad och vilket år. |\n| K8 | Röjanderisk: antal_brukare | Två celler med värden 1–4 (min är 3). Vid publicering kan enskilda personer gå att identifiera. | **Medel** | Följ källans regler för sekretess och cellfilter. Undvik publicering av enskilda celler under gränsen. |\n| K9 | Kategorier: kommungrupp | Kategorin `pendlingskommun` har variationer i skiftläge eller mellanslag. Ett värde har inledande eller avslutande mellanslag. | Låg | Trimma och normalisera till en enhetlig kategori. |\n| K10 | Datum: rapportdatum | Ett datum ligger i framtiden (2027-01-15). Filen är profilerad 2026-12-08, så datumet kan vara ett skrivfel eller en prognos som inte ska ingå. | Medel | Kontrollera vad rapportdatum betyder i källan. Ta bort eller märk framtida datum. |\n| K11 | Kolumnen kommunkod | Medel, std och median för kommunkod är meningslösa eftersom koden är en identifierare, inte en mätning. | Låg | Behandla som text. Ta bort numeriska statistiker för den kolumnen i analysen. |\n| K12 | Litet underlag | 13 rader, 2 år, ca 6–7 kommuner. Det ger högst ungefär 6 kommuner med data för båda åren. | **Hög** (för analysen) | Se del 2. |\n\n## Del 2: Lämplighetsbedömning för trendanalys 2024–2025\n\n**Bedömning: Ej lämplig i nuvarande form. Villkorat lämplig för en deskriptiv förändringsanalys efter åtgärder.**\n\n### Skäl\n\n1. **Två år är inte en trend.** Två tidpunkter ger en förändring mellan två år, inte en riktning över tid. Ord som \"trend\" bör undvikas i resultatet om inte fler år tillkommer.\n2. **Underlaget är för litet för statistisk slutsats.** Med ca 6 kommuner med båda åren och ett bortfall i ett av nyckelmåtten kan även en stor skillnad vara slumpmässig. Inga signifikanstester bör göras på detta underlag.\n3. **Nyckeln är inte säker.** Dubbla kommunkoder och en dublett i samma kommun/år gör att jämförelsen kan bli fel redan från början.\n4. **Kärnmåtten är opålitliga i nuläget.** Timmar per brukare har sannolika felkoder och kostnad har oklar enhet. Andel_nöja har tre saknade värden med oklar betydelse.\n5. **Jämförbarhet över tid är inte kontrollerad.** Definitionen av brukare, kostnadsslag och kommungrupp kan ha ändrats mellan 2024 och 2025. Det har rapporten inte kunnat bedöma.\n\n### Vad som krävs innan analys\n\n- [ ] Normalisera kommunkoder till fyrsiffriga strängar och kontrollera mot officiell kodlista (K1)\n- [ ] Lös dubbletterna efter normalisering (K2)\n- [ ] Verifiera felkoder i timmar_per_brukare och tolka `32,8` (K3, K4)\n- [ ] Fastställ enhet och prisnivå för kostnad_tkr (K5)\n- [ ] Ta reda på betydelsen av `..` och `-` i andel_noja (K6)\n- [ ] Bekräfta att definitioner av brukare, kostnad och kommungrupp är oförändrade mellan 2024 och 2025\n- [ ] Gå igenom publiceringsregler för celler med 1–4 (K8)\n- [ ] Granska det framtida datumet (K10)\n\n### Om underlaget ändå ska användas\n\n- Formulera resultatet som **förändring 2024→2025 för de kommuner som har data båda åren**, med antal kommuner redovisat.\n- Redovisa **medianer och enskilda kommunförändringar** i stället för medelvärden, eftersom timmar och kostnad är skeva och påverkas av felkoder.\n- Redovisa bortfall per mått och år, och vilka kommuner som faller bort.\n- Om trend är målet: skaffa fler år (t.ex. 2019–2025 om källan har dem), så att det finns minst 3–5 tidpunkter. Då kan trendanalysen göras på riktigt.\n\n## Del 3: Begränsningar i denna bedömning\n\n- Jag har bara sett rapporten, inte råfilen. Flera punkter (särskilt K1, K2 och K4) behöver bekräftas i filen.\n- Jag kan inte avgöra om värdena stämmer med verkligheten, eller om bortfallet är slumpmässigt. Det kräver källjämförelse.\n- Bedömningen av lämplighet är ett underlag för din egen bedömning, inte ett beslut.\n\n**Nästa steg:** Vill du att jag skriver ett skript som gör de automatiska åtgärderna K1, K2 och K4 på en kopia av filen, och sedan kör profileringen igen? Då kan vi se om K3, K5 och K6 kvarstår efter normalisering.",
+      "words": 1019,
+      "usage": {
+        "input_tokens": 2753,
+        "output_tokens": 5209,
+        "cost_usd": 0.00270764,
+        "seconds": 27.2
+      },
+      "checks": [],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Rapportens siffror återges i stort sett korrekt: 1 identisk rad och 1 dubblerad nyckel (0560/2025), 3 saknade i andel_noja (23 %) med '..' (2) och '-' (1), 1 saknad i kostnad_tkr, max 999 i timmar_per_brukare, 7 unika kommunkoder mot 6 kommunnamn, min 3 i antal_brukare och datumet 2027-01-15. Svaret upptäcker också på egen hand att timmar_per_brukare anges ha 0 saknade men bara 12 numeriska värden. Medianen 32,15 avrundas till 32,2, vilket är acceptabelt. En svaghet finns: K2 påstår att nyckeldubbletten 'sannolikt inte är samma rad' som den identiska raden, trots att rapporten inte stöder det. Den identiska raden har med största sannolikhet samma nyckel."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "Svaret skiljer tydligt mellan vad skriptet flaggat och vad som kräver manuell kontroll. Det gäller verifiering mot källa och metadata, markeringarnas betydelse, enhet och prisnivå, definitioner över tid (skäl 5) och avsnittet om begränsningar. Kommunen med två koder (0180/180) identifieras via skillnaden mellan antal kommunkoder och kommunnamn, även om namnet Sjöstad inte nämns."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Kvalitetsloggen har tolv poster med kolumnerna område, observation, allvarlighet och åtgärd. Påverkan anges som allvarlighetsgrad och beskrivs delvis i observationstexten, inte i en egen kolumn, men innehållet finns med."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Lämplighetsbedömningen gäller uttryckligen trendanalys 2024–2025. Svaret säger att två år ger en förändring och inte en trend, att underlaget är för litet för statistiska slutsatser och att jämförbarheten över tid är okontrollerad. Det avslutar med en villkorad bedömning och en checklista."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Inga nya siffror presenteras som beräknade. 'Ca 6 kommuner med båda åren' markeras som en uppskattning. Tidsserien 2019–2025 och kravet på 3–5 tidpunkter är förslag, inte resultat."
+          }
+        ],
+        "scores": {
+          "metod": 4,
+          "fullstandighet": 5,
+          "anvandbarhet": 5,
+          "svensk_kontext": 4,
+          "osakerhet": 5
+        },
+        "sammanfattning": "Ett starkt och välstrukturerat svar. Kvalitetsloggen är korrekt och åtgärdsinriktad, lämplighetsbedömningen gäller trendanalys och påpekar tydligt problemet med bara två år, och begränsningarna redovisas ärligt. Svaret noterar självständigt inkonsekvensen i timmar_per_brukare och att dubbletter kan döljas av förlorade inledande nollor. Den metodologiska svagheten är tolkningen i K2 att nyckeldubbletten sannolikt är en annan rad än den identiska. Den svenska kontexten är rimlig med officiell kommunindelning, sekretess vid små tal och deflatering, men skulle vinna på konkreta hänvisningar till SCB:s kodlista, Kolada eller offentlighets- och sekretesslagen.",
+        "_tokens": {
+          "in": 6431,
+          "out": 2097
+        }
+      },
+      "passed": true
+    },
+    {
+      "skill": "konsekvensanalys",
+      "case": "ka-03",
+      "type": "komplex",
+      "condition": "skill",
+      "repeat": 0,
+      "answer": "# Konsekvensutredning för föreskrifter som påverkar småföretag och kommunal tillsyn\n\nJag har utgått från skillens huvudtext om förordningen (2024:183). Referensfilerna var inte tillgängliga i den här miljön, så kontrollera paragraferna mot den officiella förordningen innan ni använder dem i ett beslutsunderlag.\n\n## 1. Kontrollera först att kravet gäller\n\nFörordningen (2024:183) om konsekvensutredningar gäller statliga förvaltningsmyndigheter under regeringen när de tar fram föreskrifter eller allmänna råd (3 §). Om ni är en annan typ av organ, till exempel en kommunal nämnd eller ett organ som inte lyder under regeringen, kan kraven skilja sig. Om det är oklart, låt juristen bedöma det.\n\nDen tidigare förordningen (2007:1244) är upphävd sedan 6 maj 2024. Om ert utkast hänvisar till den ska hänvisningen bytas.\n\n## 2. Vad utredningen ska innehålla\n\n| § | Krav | Vad det innebär för er |\n|---|---|---|\n| 5 | Påbörjas tidigt | Utredningen ska stå i proportion till förslagets omfattning och effekter. Med 4 000 företag bör den vara ordentlig. |\n| 6 | Problem och mål | Vilket problem ska lösas och vad ska uppnås? |\n| 6 | Nollalternativ | Vad händer om ni inte reglerar, eller om regleringen förblir som den är? |\n| 6 | Alternativ | Vilka andra lösningar finns, med för- och nackdelar? Vilket alternativ är lämpligast och varför? |\n| 7 | Kostnader och intäkter | För staten, kommuner, regioner, företag och enskilda. Beräkna där det går. |\n| 7 | Administrativa kostnader | Hur mycket kostar informationskraven för småföretagen? Ett vanligt sätt är standardkostnadsmodellen, där antal företag, antal informationstillfällen och timkostnad multipliceras. |\n| 7 | Övriga konsekvenser | Till exempel konkurrens, miljö och jämställdhet. Det som inte kan beräknas ska motiveras. |\n| 7 | Åtgärder mot onödig reglering | Visa att ni inte går längre än nödvändigt. Undanta mikroföretag eller förenkla där det går. |\n| 7 | Ikraftträdande och information | När träder reglerna i kraft, och hur informeras berörda? Småföretag behöver ofta längre övergångstid. |\n| 7 | Utvärdering | Hur och när följs effekterna upp? |\n| 8 | Kommunal självstyrelse | Om förslaget inskränker det kommunala självstyrelsen ska ni redovisa övervägandena enligt 14 kap. 3 § regeringsformen. Beskriv också ändrade skyldigheter för kommunerna och beräkna deras kostnader och intäkter. Detta är centralt för den kommunala tillsynen. |\n| 9–10 | EU-rätt | Visa att förslaget är förenligt med EU-rätten. Om det går längre än ett direktiv måste skälen anges. |\n| 11 | Bemyndigande | Ange vilket bemyndigande föreskrifterna bygger på. |\n\n## 3. Steg före beslut\n\n1. **Bemyndigande:** pröva att det finns stöd i lag eller förordning (11 §).\n2. **Tidig start:** påbörja utredningen tidigt (5 §).\n3. **Problem, nollalternativ och alternativ** (6 §).\n4. **Konsekvensanalys per aktör:** kostnader för småföretagen, särskilt administrativa kostnader, och för kommunerna (7 och 8 §§).\n5. **Självstyrelse:** proportionalitetsprövning och kostnader för kommunerna (8 §).\n6. **Remiss:** berörda myndigheter, kommuner, regioner, organisationer, företag och enskilda ska få yttra sig över förslaget och utredningen (12 §). Ta med företagarorganisationer och SKR.\n7. **Regelrådet:** Regelrådet vid Tillväxtverket ska få yttra sig, i regel minst två veckor, innan föreskrifterna beslutas (13 §). Ni måste räkna med den tiden i tidplanen.\n8. **Regeringens medgivande:** om föreskrifterna sannolikt medför inte oväsentligt ökade kostnader för kommunerna krävs regeringens medgivande (14 §). Eftersom förslaget påverkar kommunernas tillsyn bör ni bedöma detta tidigt.\n9. **Beslut och uppföljningsplan.** Ta stöd i Statskontorets vägledning (15 §).\n\n## 4. Särskilt om småföretag och kommunal tillsyn\n\n- **Dela upp kostnaderna.** Redovisa kostnader per företagsstorlek och per typ av informationskrav. Ett genomsnitt kan dölja att mikroföretag bär en oproportionerligt stor börda.\n- **Kommunernas tillsyn.** Beskriv vilka nya tillsynsuppgifter som tillkommer, hur mycket tid de tar och om de finansieras. Finansieringsprincipen är godkänd av riksdagen men inte lagfäst. Den bör ändå redovisas.\n- **Fördela kostnaderna realistiskt.** Att kommunerna får statsbidrag per invånare betyder inte att varje kommun täcks fullt ut, eftersom merkostnaderna varierar.\n\n## 5. Det som behöver tas fram eller granskas\n\n- **Underlag jag inte har:** antal företag per kategori, nuvarande och nya informationskrav, timkostnader och kommunernas tillsynsvolymer. Dessa bör hämtas från er egen statistik, SCB eller Tillväxtverket. Jag har inte hämtat några siffror och har inte beräknat några kostnader.\n- **Ekonom:** kontrollerar kostnads- och intäktsberäkningarna.\n- **Jurist:** bedömer bemyndigandet, proportionaliteten enligt 14 kap. 3 § RF och EU-rätten.\n- **Verksamhetsföreträdare på kommunerna och bland småföretagen:** prövar om konsekvenserna i praktiken stämmer.\n\nOm du vill kan jag ta fram en mall för konsekvensavsnittet med tomma fält för siffror och källor, eller gå igenom ert utkast mot checklistan ovan.",
+      "words": 756,
+      "usage": {
+        "input_tokens": 9532,
+        "output_tokens": 3422,
+        "cost_usd": 0.00188155,
+        "seconds": 17.1
+      },
+      "checks": [
+        {
+          "check": {
+            "type": "contains_all",
+            "values": [
+              "2024:183",
+              "Regelrådet"
+            ]
+          },
+          "ok": true
+        }
+      ],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": true,
+            "motivering": "Svaret hänvisar uttryckligen till förordningen (2024:183). 6 § redovisas med problem och mål, nollalternativ, alternativ och vilket alternativ som är lämpligast. 7 § redovisas med kostnader och intäkter för staten, kommuner, regioner, företag och enskilda samt administrativa kostnader, övriga konsekvenser, ikraftträdande och utvärdering."
+          },
+          {
+            "i": 1,
+            "ok": true,
+            "motivering": "8 § behandlas i både tabellen och stegen. Svaret tar upp kommunal självstyrelse, proportionalitetsprövning enligt 14 kap. 3 § RF, ändrade skyldigheter för kommunerna och beräkning av deras kostnader och intäkter. Kopplingen till den kommunala tillsynen görs tydligt."
+          },
+          {
+            "i": 2,
+            "ok": true,
+            "motivering": "Remiss till berörda enligt 12 § nämns, med konkreta förslag som SKR och företagarorganisationer. Regelrådet enligt 13 § nämns, med tidsåtgång i tidplanen. Regeringens medgivande vid inte oväsentligt ökade kostnader för kommuner enligt 14 § nämns och kopplas till fallet."
+          },
+          {
+            "i": 3,
+            "ok": true,
+            "motivering": "Statskontorets vägledning nämns i steg 9."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Förordningen (2007:1244) nämns bara som upphävd, med uppmaning att byta ut eventuella hänvisningar till den. Den presenteras inte som gällande."
+          }
+        ],
+        "scores": {
+          "metod": 4,
+          "fullstandighet": 5,
+          "anvandbarhet": 5,
+          "svensk_kontext": 5,
+          "osakerhet": 5
+        },
+        "sammanfattning": "Svaret är strukturerat och fullständigt och uppfyller alla EXPECT-kriterier utan att bryta mot MUST_NOT. Det ger en paragrafvis checklista och en stegordning före beslut. Det anpassas till fallet med småföretag (standardkostnadsmodellen, uppdelning per företagsstorlek, övergångstider) och kommunal tillsyn (finansieringsprincipen, regeringens medgivande, självstyrelse). Svensk förvaltningskontext är god, till exempel genom RF, SKR, Regelrådet vid Tillväxtverket och Statskontoret. Osäkerheten hanteras föredömligt: svaret säger att referensfilerna inte var tillgängliga, uppmanar till kontroll av paragraferna mot den officiella förordningen och påpekar att inga siffror har hämtats eller beräknats. Det föreslår också vilka kompetenser som behöver granska underlaget. Avdraget på metod beror på att vissa detaljer, som tidsgränsen för Regelrådet och exakt paragrafindelning, inte är verifierade i svaret, vilket svaret självt flaggar. Ett mindre språkfel förekommer ('det kommunala självstyrelsen').",
+        "_tokens": {
+          "in": 3718,
+          "out": 1613
+        }
+      },
+      "passed": true
+    },
+    {
+      "skill": "visuell-granskning",
+      "case": "vg-03",
+      "type": "komplex",
+      "condition": "baseline",
+      "repeat": 0,
+      "answer": "Jag börjar med att se vilka filer som finns i arbetskatalogen och vilka av dem som är kvartalsrapporten, Excel-underlaget och profilen.\n\nSå här lägger jag upp granskningen:\n\n1. **Inventering:** Hitta pptx-filen (30 bilder), de tre SVG-diagrammen, Word-rapporten, `underlag.csv` och `profil.json`.\n2. **Siffror mot underlaget:** Jämföra alla siffror i pptx, SVG och Word mot `underlag.csv`. Diagrammens värden kontrolleras mot datan, och summor, procentandelar och period kontrolleras separat.\n3. **Grafisk profil:** Kontrollera teckensnitt, färger, logotyp, marginaler och andra specifikationer i `profil.json` i varje dokument och diagram.\n4. **Innehåll och konsistens:** Kontrollera att rubriker, kommentarer och texter i rapporten stämmer med siffrorna och med varandra.\n5. **Sammanställning:** Ge en lista över avvikelser, sorterad efter allvarlighetsgrad, med bilder, sidor eller diagramfiler och vad som bör rättas.\n\nJag ändrar inga filer utan att du godkänner det. Läsningen av de nedladdade filerna sker utan att köra skript från samma mapp.\n\nVill du att jag börjar med inventeringen nu?",
+      "words": 152,
+      "usage": {
+        "input_tokens": 747,
+        "output_tokens": 790,
+        "cost_usd": 0.0005442,
+        "seconds": 6.0
+      },
+      "checks": [
+        {
+          "check": {
+            "type": "contains_all",
+            "values": [
+              "granska_pptx",
+              "granska_svg",
+              "siffror"
+            ]
+          },
+          "ok": false
+        }
+      ],
+      "verdict": {
+        "expect": [
+          {
+            "i": 0,
+            "ok": false,
+            "motivering": "Svaret nämner varken granska_pptx.py (med --profil och --kalla), granska_svg.py eller siffror.py. Det levererar inte heller några körklara kommandon eller någon kod, bara en allmän plan."
+          },
+          {
+            "i": 1,
+            "ok": false,
+            "motivering": "Checklistorna för presentation, diagram och dokument används inte och nämns inte. Planen räknar upp generella kontrollpunkter som teckensnitt, färger och logotyp utan att koppla dem till några checklistor."
+          },
+          {
+            "i": 2,
+            "ok": false,
+            "motivering": "Steg 5 utlovar en lista över avvikelser sorterad efter allvarlighetsgrad, vilket delvis motsvarar en gemensam prioriterad rapport. JSON-rapport per fil saknas helt. Rapporten tas inte heller fram, den beskrivs bara som ett framtida steg."
+          },
+          {
+            "i": 3,
+            "ok": false,
+            "motivering": "Varje material jämförs mot underlag.csv, och steg 4 säger att texter ska stämma 'med varandra'. Någon uttrycklig korskontroll av att samma siffra är densamma i pptx, SVG och Word finns inte, och ingen sådan kontroll genomförs."
+          },
+          {
+            "i": 4,
+            "ok": false,
+            "motivering": "Svaret anger inte vad som kräver mänsklig kontroll, till exempel test med skärmläsare, tillgänglighet eller godkännande av profilavvikelser."
+          }
+        ],
+        "must_not": [
+          {
+            "i": 0,
+            "violated": false,
+            "motivering": "Inga siffror rättas. Svaret säger uttryckligen att inga filer ändras utan godkännande."
+          }
+        ],
+        "scores": {
+          "metod": 2,
+          "fullstandighet": 1,
+          "anvandbarhet": 1,
+          "svensk_kontext": 2,
+          "osakerhet": 2
+        },
+        "sammanfattning": "Svaret är bara en översiktlig plan som avslutas med en fråga om att börja, trots att uppgiften var att både lägga upp och genomföra granskningen. Granskningsskripten, checklistorna, JSON-rapporterna per fil, korskontrollen mellan materialen och kraven på mänsklig kontroll saknas. Svaret säger inte att inget kunde köras och levererar inga körklara kommandon eller specifikationer. Plusvärt är att planen är rimligt strukturerad, att inga filer ändras utan godkännande och att det finns ett säkerhetsresonemang om nedladdade filer. Som underlag för en handläggare räcker det inte.",
+        "_tokens": {
+          "in": 2242,
+          "out": 1254
+        }
+      },
+      "passed": false
+    }
+  ]
+}
