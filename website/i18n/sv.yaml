@@ -1,0 +1,77 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# Gränssnittstexter för komponenterna. Webbplatsens innehåll (skills, kategorier, verktygslådor)
+# kommer från registret och har egna språkfält (sv, en …). Saknas en text på ett språk används svenskan.
+lang: sv
+locale: sv_SE
+ui:
+  site_tagline: Öppna arbetsmetoder för AI i offentlig sektor
+  skip: Hoppa till innehållet
+  nav_label: Huvudmeny
+  menu_open: Öppna menyn
+  menu_close: Stäng menyn
+  theme_to_dark: Byt till mörkt läge
+  theme_to_light: Byt till ljust läge
+  search: Sök
+  search_label: Sök efter skill eller arbetsuppgift
+  search_placeholder: "T.ex. analysera en enkät"
+  topnote: "<strong>Oberoende öppet projekt</strong> · Ingen myndighet, trots namnet · Förhandsversion"
+  about_link: Om Skillverket
+  copy: Kopiera
+  copied: Kopierat
+  copied_sr: Kopierat till urklipp
+  copy_failed: Kunde inte kopiera
+  copy_code: Kopiera koden
+  copy_prompt: Kopiera exempelfrågan
+  one_skill: 1 skill
+  skills: skills
+  show_more: Visa fler
+  remove_filter: Ta bort filter
+  searching_for: Söker på
+  examples: exempel
+  works_in: Fungerar i
+  platforms_n: plattformar
+  risk: Risk
+  maturity: Mognad
+  filters: Filter
+  filter_catalog: Filtrera katalogen
+  clear_filters: Rensa filter
+  show_results: Visa resultat
+  close: Stäng
+  sort: Sortera
+  sort_relevance: Relevans
+  sort_name: Namn A–Ö
+  sort_updated: Senast uppdaterad
+  sort_maturity: Mognad
+  sort_risk: Lägst risk först
+  view_grid: Kortvy
+  view_list: Listvy
+  empty_title: Inga skills matchar
+  empty_text: Prova färre ord, ett bredare filter eller något av förslagen.
+  load_error: Katalogen kunde inte laddas. Ladda om sidan, eller bläddra per kategori nedan.
+  footer_about: Skillverket är ett självständigt, öppet initiativ – inte en myndighet och inte godkänt av någon myndighet, SKR eller AI-leverantör. Skills är stöd för människor, inte beslut.
+  footer_explore: Utforska
+  footer_use: Använd
+  footer_project: Projektet
+  licence_line: "Innehåll CC BY 4.0 · Kod Apache-2.0"
+  generated: Genererad från skillregistret
+# Sökning på naturligt språk: ord som inte bär betydelse filtreras bort, och synonymer breddar träffarna.
+search:
+  stopwords: [jag, vi, du, ni, man, vill, ska, skall, behöver, behover, måste, maste, kan, kunna, hjälp, hjalp, med, och, eller, att,
+              en, ett, den, det, de, som, för, for, till, av, på, pa, i, om, från, fran, hur, vad, är, ar, min, mitt, mina, vår, var,
+              vara, våra, era, ett, nya, ny, nytt, genomföra, genomfora, skriva, skriv, ta, använda, anvanda, jobba, arbeta, göra, gora, ta, fram, hitta, få, fa, lite, några, nagra,
+              the, a, an, i, need, want, to, of, for, and, with]
+  synonyms:
+    enkat: [enkät, survey, fritextsvar, undersökning, tematisk]
+    survey: [enkät, enkat]
+    statistik: [statistisk, datakvalitet, nyckeltal]
+    kvalitet: [kvalitetsgranskning, datakvalitet]
+    beslut: [beslutsunderlag, tjänsteskrivelse]
+    konsekvens: [konsekvensanalys, konsekvensutredning]
+    presentation: [powerpoint, bildspel]
+    karta: [kartor, geografisk]
+    remiss: [remissvar, remissyttrande]
+    forskning: [forskningsöversikt, litteratur]
+    ai: [agent, språkmodell]
+    upphandling: [upphandla, inköp]
+    budget: [ekonomi, kostnad]
+    lag: [juridik, författning]

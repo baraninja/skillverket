@@ -1,0 +1,32 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# Redaktionella val för startsidan. Allt annat på webbplatsen genereras från registret.
+# Id som inte finns (t.ex. en borttagen skill) hoppas över automatiskt – sidan går aldrig sönder.
+
+# Utvalda skills. Saknas listan väljs de senast uppdaterade automatiskt.
+featured: [beslutsunderlag, forskningsoversikt, datakvalitetsgranskning, tematisk-analys, konsekvensanalys, ai-agentutvardering]
+
+# Ingångar utifrån arbetsuppgift. Varje ingång blir en sökning i katalogen.
+tasks:
+  - {sv: Skriva ett beslutsunderlag, q: "beslutsunderlag", icon: doc}
+  - {sv: Analysera en enkät, q: "analysera enkät", icon: chart}
+  - {sv: Granska kvaliteten på statistik, q: "granska kvalitet statistik", icon: shield}
+  - {sv: Göra en konsekvensanalys, q: "konsekvensanalys", icon: target}
+  - {sv: Svara på en remiss, q: "remiss", icon: speech}
+  - {sv: Ta fram en presentation, q: "presentation", icon: shapes}
+  - {sv: Sammanställa forskning, q: "forskningsöversikt", icon: research}
+  - {sv: Utvärdera en AI-lösning, q: "utvärdera AI", icon: spark}
+
+# Konkreta användningsfall: ett arbetsflöde där flera skills samverkar.
+use_cases:
+  - sv: Från uppdrag till beslutsunderlag
+    text_sv: En utredare sammanställer forskning, granskar källorna, gör en konsekvensanalys och skriver ett beslutsunderlag på klarspråk.
+    skills: [forskningsoversikt, kallkritik, konsekvensanalys, beslutsunderlag, klarsprak]
+    accent: forest
+  - sv: Från rådata till begriplig statistik
+    text_sv: En analytiker granskar datakvaliteten, gör analysen, kontrollerar röjanderisken och visualiserar resultatet för en nämnd.
+    skills: [datakvalitetsgranskning, statistisk-analys, rojanderiskbedomning, statistikvisualisering]
+    accent: petrol
+  - sv: Från idé till ansvarsfull AI-användning
+    text_sv: En digitaliseringsstrateg beskriver användningsfallet, bedömer riskerna och utvärderar en AI-agent innan pilot.
+    skills: [ai-anvandningsfall, ai-riskbedomning, ai-agentutvardering]
+    accent: ochre

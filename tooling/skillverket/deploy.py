@@ -115,7 +115,7 @@ def broken_links(site: Path) -> list[str]:
         if page.name == "404.html":
             continue
         for ref in HREF_RE.findall(page.read_text(encoding="utf-8", errors="ignore")):
-            if re.match(r"^[a-z]+:", ref) or ref.startswith("//"):
+            if re.match(r"^[a-z]+:", ref) or ref.startswith("//") or "{{" in ref:  # {{…}} = klientmall
                 continue
             target = (site / ref.lstrip("/")) if ref.startswith("/") else (page.parent / ref)
             target = target.resolve()

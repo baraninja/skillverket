@@ -1,0 +1,32 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# English interface texts. Missing keys fall back to Swedish (sv.yaml).
+lang: en
+locale: en_GB
+ui:
+  site_tagline: Open working methods for AI in the public sector
+  skip: Skip to content
+  nav_label: Main menu
+  menu_open: Open menu
+  menu_close: Close menu
+  theme_to_dark: Switch to dark mode
+  theme_to_light: Switch to light mode
+  search: Search
+  search_label: Search for a skill or task
+  search_placeholder: "Describe the task, e.g. “I need to analyse a survey”"
+  topnote: "<strong>Independent open project</strong> · Not a government agency · Preview"
+  about_link: About Skillverket
+  copy: Copy
+  copied: Copied
+  one_skill: 1 skill
+  skills: skills
+  show_more: Show more
+  works_in: Works in
+  platforms_n: platforms
+  risk: Risk
+  maturity: Maturity
+  filters: Filters
+  clear_filters: Clear filters
+  empty_title: No matching skills
+search:
+  stopwords: [i, we, you, need, want, to, a, an, the, of, for, and, with, how, what, do, make, help]
+  synonyms: {}

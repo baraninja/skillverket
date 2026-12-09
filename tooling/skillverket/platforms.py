@@ -370,6 +370,22 @@ codex plugin add {E(cat_plugin)}@{E(proj['name'])}</code></pre>
 <li>Dela med kollegor: skapa en agent i Agent Builder och ladda upp samma zip under <strong>Konfigurera → Skills</strong>.</li></ol>
 <p>Se <a href="../../plattformar/m365-copilot/index.html">guiden för Microsoft 365 Copilot</a> för licenskrav och begränsningar.</p>"""),
     ]
+    # Flikar för plattformar som skillen stöds på. Plattformar utan eget recept (nya i taxonomin)
+    # får en generisk flik med paketet, så att en ny plattform aldrig kräver ändrade sidmallar.
+    from .core import taxonomy
+    known = {"claude": "claude-code", "codex": "codex", "gemini": "gemini-cli", "m365": "m365-copilot"}
+    tax_pl = taxonomy()["platforms"]
+    sup = [p for p in tax_pl if r["platforms"].get(p, "ej-stodd") != "ej-stodd"]
+    order = list(known)
+    tabs = sorted((t for t in tabs if known[t[0]] in sup), key=lambda t: order.index(t[0]))
+    for p in sup:
+        if p not in known.values():
+            zipname = Path(r["package"]["zip"]).name
+            tabs.append(("x-" + "".join(c for c in p if c.isalnum()), tax_pl[p].get("sv", p),
+                         f'<p>Ladda ner <a href="../../{E(r["package"]["zip"])}">{E(zipname)}</a> och installera den enligt plattformens anvisningar för Agent Skills '
+                         f'(SKILL.md ligger i roten). Se <a href="../../plattformar/index.html">installationsguiderna</a>.</p>'))
+    if not tabs:
+        return "<p>Skillen är inte paketerad för någon plattform ännu.</p>"
     btns = "".join(
         f'<button role="tab" id="t-{k}" aria-controls="p-{k}" aria-selected="{"true" if i == 0 else "false"}" tabindex="{0 if i == 0 else -1}">{E(label)}</button>'
         for i, (k, label, _) in enumerate(tabs))
