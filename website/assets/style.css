@@ -145,6 +145,9 @@ main { display: block; }
 .stat b { font-family: var(--font-display); font-weight: 500; font-size: clamp(2rem, 1.5rem + 1.5vw, 2.7rem); line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
 .stat span { color: var(--ink-2); font-size: var(--fs-sm); }
 .stat small { color: var(--ink-3); font-size: var(--fs-xs); line-height: 1.4; }
+.stat span, .stat small { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: normal; }
+/* Udda antal rutor: den sista fyller raden i stället för att lämna en tom cell. */
+.stats > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
 
 /* ---------- rutnät och kort */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: var(--s-4); list-style: none; padding: 0; margin: 0 0 var(--s-5); }
@@ -309,6 +312,8 @@ html:not(.js) .tabs [role=tablist] { display: none; }
 html:not(.js) .tabs [role=tabpanel][hidden] { display: block; border-top: 1px solid var(--line); }
 .code { position: relative; }
 .code pre { padding-right: 6rem; }
+/* Smal skärm: långa kommandon rullar i sidled, så knappen får en egen rad ovanför texten i stället för att täcka den. */
+@media (max-width: 639px) { .code pre { padding-right: var(--s-5); padding-top: 2.9rem; } }
 .copy { position: absolute; top: .45rem; right: .45rem; z-index: 2; display: inline-flex; align-items: center; gap: .3rem; font: inherit; font-size: .78rem; font-weight: 600; padding: .4rem .6rem; border-radius: var(--r-sm); border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.08); color: var(--code-ink); cursor: pointer; min-height: 32px; }
 .copy:hover { background: rgba(255,255,255,.18); }
 .copy svg { width: 15px; height: 15px; }

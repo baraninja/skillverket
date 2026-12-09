@@ -64,8 +64,7 @@ Workflowet `.github/workflows/deploy.yml` startas aldrig av pull requests och an
 ## Publik lansering (kräver godkännande)
 
 1. Lägg till `"routes": [{ "pattern": "skillverket.se", "custom_domain": true }]` på toppnivån i `wrangler.jsonc`.
-2. Kör workflowet med `environment: production`. Kör `deploy-prepare --env production --index` först när sökmotorer ska få indexera webbplatsen.
+2. Kör workflowet med `environment: production`. Kryssa i `index` först när sökmotorer ska få indexera webbplatsen; då körs `deploy-prepare --env production --index`. Utan krysset blir `robots.txt` `Disallow: /`.
 3. Driftsätt omdirigeringen: `wrangler deploy -c deploy/cloudflare/www-redirect/wrangler.jsonc`.
-4. Ta bort texten "Förhandsversion" i sidhuvudet (`tooling/skillverket/website.py`).
-5. När repot är publikt: lägg till godkännare för GitHub-miljön `production`. I privata repon kräver det GitHub Enterprise.
-6. Verifiera DNS, certifikat, headers, omdirigering, sitemap och nedladdningar mot produktionsadressen.
+4. När repot är publikt: lägg till godkännare för GitHub-miljön `production`. I privata repon kräver det GitHub Enterprise.
+5. Verifiera DNS, certifikat, headers, omdirigering, sitemap och nedladdningar mot produktionsadressen.
