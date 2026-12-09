@@ -2,7 +2,7 @@
 
 Tack för att du vill bidra! Skillverket ska kunna utvecklas gemensamt av kommuner, regioner, myndigheter, forskare och andra. Du behöver inte kunna programmera: verksamhetskunskap, testfall och metodgranskning är minst lika värdefulla som kod.
 
-> Repositoryt är ännu privat. Processen nedan beskriver hur bidrag hanteras och förbereder för öppen publicering.
+Steg-för-steg-guider finns i [docs/bidra/](docs/bidra/): första bidraget, bidra utan att programmera, ny skill, anpassa en skill, testa en skill och dela skills från din organisation. Ärenden och pull requests får skrivas på engelska (*issues and pull requests in English are welcome*).
 
 ## Sätt att bidra
 
@@ -14,6 +14,7 @@ Tack för att du vill bidra! Skillverket ska kunna utvecklas gemensamt av kommun
 | Bidra med testfall | Lägg till fall i `tests/cases.yaml`. Använd syntetiska eller offentliga data. |
 | Granska metodik | Mallen **Metodgranskning** (`docs/mallar/metodgranskning.md`). Mänsklig granskning är det som saknas mest. |
 | Föreslå en källa | Lägg till `sources/<id>.yaml` eller öppna ett ärende med mallen **Ny källa**. |
+| Rapportera ett plattformstest | Mallen **Plattformstest**. Ange plattform, version och vad som fungerade. |
 | Rapportera en säkerhetsbrist | Se [SECURITY.md](SECURITY.md). Inte i öppna ärenden. |
 
 ## Arbetsgång för pull requests

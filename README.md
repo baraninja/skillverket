@@ -1,19 +1,29 @@
 # Skillverket
 
-**Skillverket – en öppen, kvalitetssäkrad och leverantörsoberoende marketplace för AI-färdigheter i offentlig sektor.**
+**Skillverket är en öppen och leverantörsoberoende samling AI-färdigheter för offentlig sektor.** Här hittar du exempel, metodstöd och återanvändbara skills som kan inspirera, användas och vidareutvecklas i olika AI-miljöer.
 
-Skillverket samlar arbetsmetoder, så kallade *skills*, för utredning, analys, statistik, styrning, kommunikation och verksamhetsutveckling i svenska kommuner, regioner och myndigheter. En skill är en mapp med instruktioner, metodstöd, mallar och exempel. En AI-assistent läser in skillen när den behövs. Samma metod fungerar i:
+Webbplats: [skillverket.se](https://skillverket.se) (öppnas vid publik lansering) · [English README](README.en.md)
 
-| Plattform | Distribution | Status |
+En *skill* är en mapp med instruktioner, metodstöd, mallar och exempel som en AI-assistent läser in när uppgiften kräver det. Skillverkets skills täcker utredning, analys och statistik, styrning och uppföljning, juridiskt och förvaltningsrättsligt stöd, kommunikation och klarspråk, HR, upphandling, digitalisering och AI – och visuellt arbete som presentationer, kartor, infografik och rapportdesign. De följer den öppna standarden [Agent Skills](https://agentskills.io) och skrivs en gång för att sedan paketeras för flera plattformar:
+
+| Plattform | Distribution | Skillverkets paket |
 |---|---|---|
-| Claude Code | Plugin-marketplace i det här repositoryt | Officiellt stöd för Agent Skills och plugins |
-| OpenAI Codex | Plugin-marketplace och fristående skills | Officiellt stöd |
-| Gemini CLI | `gemini skills install` och extensions | Officiellt stöd |
-| Microsoft 365 Copilot | Zip per skill för Copilot Chat och Agent Builder | Officiellt stöd (kräver Copilot-licens) |
+| Claude Code | Plugin-marketplace i det här repositoryt | Strukturellt verifierade (`claude plugin validate`) |
+| OpenAI Codex | Plugin-marketplace och fristående skills | Strukturellt verifierade mot dokumenterat format |
+| Gemini CLI | `gemini skills install` och extensions | Delvis verifierade (format enligt dokumentation) |
+| Microsoft 365 Copilot | Zip per skill för Copilot Chat och Agent Builder, app-paket för organisationer | Strukturellt verifierade mot Microsofts scheman och gränser |
 
-Se [docs/plattformar.md](docs/plattformar.md) för detaljer om vad som är verifierat per plattform.
+Funktionella tester i plattformarna redovisas i [docs/plattformar.md](docs/plattformar.md) och [docs/testresultat/](docs/testresultat/).
 
-> **Förhandsversion.** Skillverket är ett självständigt projekt. Trots namnet är det ingen myndighet, och det är inte godkänt av någon myndighet, SKR eller AI-leverantör. Skills är stöd för människor, inte beslut. Ingen skill är ännu mänskligt metodgranskad. Se [kvalitetsstatus](#kvalitet-och-status).
+Skillverket är byggt för svenska kommuner, regioner och myndigheter, och innehållet är på svenska. Strukturen, kvalitetssystemet och många metoder kan ändå inspirera och återanvändas i andra länder.
+
+## Bra att veta innan du använder en skill
+
+- **Skills är exempel och stöd för arbete, inte garantier för korrekta resultat.** Testa, granska och anpassa dem till din verksamhet.
+- **Skills har olika mognad.** De flesta är i dag på nivån *Exempel*: de klarar alla automatiska kontroller och har testfall, men är inte granskade av människa. Mognaden står på varje skill, se [kvalitet och status](#kvalitet-och-status).
+- **Plattformsstödet varierar.** Det framgår per skill och plattform vad som är paketerat och vad som faktiskt är testat.
+- **Bedöm AI-genererade resultat utifrån uppgiftens karaktär och risk.** Skills ersätter inte professionell bedömning, juridisk prövning eller verksamhetens ansvar. Skills inom juridik, sekretess, dataskydd, personalärenden och beslutsstöd har särskilda begränsningar och kräver mänsklig granskning före skarp användning.
+- **Skillverket är ett självständigt initiativ.** Trots namnet är det ingen myndighet, och det är inte en produkt från eller godkänt av SKR, någon myndighet eller någon AI-leverantör.
 
 ## Snabbstart
 
@@ -83,7 +93,21 @@ Läs [CONTRIBUTING.md](CONTRIBUTING.md), [docs/skillstandard.md](docs/skillstand
 
 ## Kvalitet och status
 
-Varje skill har en statusnivå: kandidat, under utveckling, strukturellt verifierad, funktionellt testad, AI-metodgranskad, mänskligt metodgranskad, plattformstestad, pilot, produktionsklar, behöver uppdateras eller avvecklad. Valideringen stoppar status som saknar belägg. Ingen skill kan till exempel märkas som mänskligt granskad utan ett dokumenterat granskningsprotokoll. Se [docs/kvalitetssystem.md](docs/kvalitetssystem.md).
+Varje skill har en mognadsnivå som bygger på dokumenterade tester och granskningar:
+
+| Nivå | Betyder |
+|---|---|
+| Experimentell | Under utveckling, bara i den experimentella kanalen |
+| Exempel | Klarar alla automatiska kontroller och har minst tio testfall. Inte granskad av människa. |
+| Testad | Testfallen har körts mot en AI-modell med minst 80 % godkända |
+| Granskad | Metodiken är granskad av en namngiven person med relevant kompetens |
+| Rekommenderad | Godkänd för pilot eller produktion efter dokumenterad prövning |
+
+Nivåerna grupperar de formella statusarna (från *strukturellt verifierad* till *produktionsklar*). Valideringen stoppar status som saknar belägg, och ingen skill kan märkas som granskad av människa utan ett sparat granskningsprotokoll. Riskklassen avgör vilka försiktighetsåtgärder som gäller. Se [docs/kvalitetssystem.md](docs/kvalitetssystem.md) och testresultaten i [docs/testresultat/](docs/testresultat/).
+
+## Bidra
+
+Alla kan bidra, även utan att programmera: föreslå en skill, rapportera fel, dela metodkunskap, föreslå källor, rapportera plattformstester eller granska innehåll inom ditt sakområde. Läs [CONTRIBUTING.md](CONTRIBUTING.md) och [docs/bidra/](docs/bidra/). Säkerhetsproblem rapporteras enligt [SECURITY.md](SECURITY.md).
 
 ## Licens
 

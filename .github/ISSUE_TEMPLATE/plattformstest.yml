@@ -1,0 +1,29 @@
+# SPDX-License-Identifier: Apache-2.0
+name: Plattformstest
+description: Rapportera hur en skill fungerade när du installerade den i en AI-plattform
+labels: [plattformstest]
+body:
+  - type: markdown
+    attributes: {value: "Tack! Ett sparat plattformstest är det som krävs för att en skill ska kunna märkas plattformstestad. Klistra inte in personuppgifter, sekretessbelagd information eller interna dokument."}
+  - type: input
+    id: skill
+    attributes: {label: Skill (id) och version, placeholder: "klarsprak 0.2.0"}
+    validations: {required: true}
+  - type: dropdown
+    id: plattform
+    attributes: {label: Plattform, options: [Claude Code, Codex, Gemini CLI, Microsoft 365 Copilot Chat, Copilot Agent Builder, Annan]}
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes: {label: Plattformens version och datum för testet}
+  - type: dropdown
+    id: installation
+    attributes: {label: Gick det att installera och hittade plattformen skillen?, options: [Ja, Delvis, Nej]}
+    validations: {required: true}
+  - type: textarea
+    id: testfall
+    attributes: {label: Vilka testfall eller uppgifter provade du och hur blev resultatet?, description: "Testfallen finns i skillens tests/cases.yaml."}
+    validations: {required: true}
+  - type: textarea
+    id: problem
+    attributes: {label: Problem eller avvikelser}

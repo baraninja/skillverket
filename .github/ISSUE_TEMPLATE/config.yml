@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: Apache-2.0
+blank_issues_enabled: true
+contact_links:
+  - name: Säkerhetsbrist
+    url: https://github.com/baraninja/skillverket/security/advisories/new
+    about: Rapportera säkerhetsbrister privat, inte i öppna ärenden (se SECURITY.md).
+  - name: Guider för bidrag
+    url: https://github.com/baraninja/skillverket/tree/main/docs/bidra
+    about: Så bidrar du – även utan att programmera.
