@@ -4,7 +4,7 @@ description: Förbättrar befintliga PowerPoint-presentationer i offentlig sekto
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.2.0
+  version: 0.2.1
   language: sv
 ---
 
@@ -41,7 +41,7 @@ Skala efter uppgiften. **Snabb:** analys och de fem viktigaste åtgärderna. **S
 1. **Klargör syftet.** Vem är mottagaren, vad ska presentationen åstadkomma, finns en mall eller grafisk profil som ska gälla, och hur mycket får ändras (bara form, eller även struktur och text)? För beslutsunderlag: vilket beslut. För utbildning: lärandemålen (vad deltagarna ska kunna efteråt) och tidsramen – den styr antalet bilder; räkna med tid för övningar och frågor.
 2. **Analysera.** Kör analysen (se plattformsavsnitten) eller gå igenom bilderna manuellt mot `references/kontrollpunkter.md`. Redovisa sammanfattningen och de viktigaste åtgärderna – inte hela listan om den är lång.
 3. **Rätta det säkra.** Teckenstorlek, typsnitt, former utanför bilden, kontrast och tomma platshållare. Visa loggen.
-4. **Omarbeta.** Läs `references/omarbetning.md`: skriv rubrikkedjan med budskapsrubriker, dela täta bilder, gör om punktväggar till rätt bildtyp (process, jämförelse, nyckeltal, diagram), flytta detaljer till talarmanus. Varje bild ska föra mot syftet eller ett lärandemål; det som inte gör det flyttas till bilaga eller talarmanus. Skärmdumpar beskärs till det som ska ses och får en markering och en rubrik som säger vad man gör. Arbeta i specifikationsutkastet och låt användaren godkänna innan ombyggnad.
+4. **Omarbeta.** Läs `references/omarbetning.md`: skriv rubrikkedjan med budskapsrubriker, dela täta bilder, gör om punktväggar till rätt bildtyp (process, jämförelse, nyckeltal, diagram), flytta detaljer till talarmanus. Varje bild ska föra mot syftet eller ett lärandemål; det som inte gör det flyttas till bilaga eller talarmanus. Skärmdumpar beskärs till det som ska ses och får en markering och en rubrik som säger vad man gör. Innehåller materialet skärmdumpar eller andra bilder med text: säg det uttryckligen till användaren i svaret – texten i dem kan inte analyseras automatiskt, så varje sådan bild behöver alt-text som återger det som ska ses och en manuell kontroll. Arbeta i specifikationsutkastet och låt användaren godkänna innan ombyggnad.
 5. **Bygg om (vid behov)** med `presentationsdesign` från den godkända specifikationen.
 6. **Kontrollera igen.** Kör analysen på resultatet, jämför före och efter och granska visuellt.
 

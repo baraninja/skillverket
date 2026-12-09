@@ -4,7 +4,7 @@ description: Utformar och bygger dashboards för verksamhetsuppföljning i kommu
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -29,7 +29,7 @@ Passar inte, eller bara som komplement:
 2. **Hitta aldrig på värden, mål eller status.** Mål kommer från beslutade dokument eller användaren och märks som exempel när de är fiktiva. Saknade värden visas som ".." – aldrig som noll, och de räknas inte in i status.
 3. **Få mått, tydliga jämförelser.** Högst 6–8 nyckeltal på översikten. Varje tal jämförs med något: mål, föregående period, samma period förra året eller riket. Ett tal utan jämförelse säger lite.
 4. **Status bärs aldrig av färg ensam.** Symbol och text ("✓ Når målet", "! Nära målet", "✕ Når inte målet") kompletterar färgen. Mått utan riktning eller mål får neutral status.
-5. **Ärlig datakvalitet.** Definitioner, eftersläpning, tidsseriebrott, små tal och osäkerhet står i dashboarden, inte i ett separat dokument.
+5. **Ärlig datakvalitet.** Definitioner, eftersläpning, tidsseriebrott, små tal och osäkerhet står i dashboarden, inte i ett separat dokument. Månadsdata ur verksamhetssystem är ofta preliminära (sena registreringar, periodiseringar, rättelser): märk de senaste periodernas värden som preliminära, ange när de blir slutliga och vem som äger respektive datakälla.
 6. **Säg vad som är gjort.** En dashboard som inte har öppnats och kontrollerats i en webbläsare är inte granskad.
 
 ## Arbetsgång

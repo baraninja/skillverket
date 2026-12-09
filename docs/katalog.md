@@ -139,9 +139,9 @@
 | Affisch- och trycksaksdesign | `affisch-och-trycksaksdesign` | 0.1.0 | Strukturellt verifierad | 2–3 | lag | 14 |
 | Avancerad datavisualisering | `avancerade-diagram` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 14 |
 | Avancerade Excel-rapporter och Excel-dashboards | `excel-rapport` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 13 |
-| Dashboards för verksamhetsuppföljning | `dashboarddesign` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 14 |
+| Dashboards för verksamhetsuppföljning | `dashboarddesign` | 0.1.1 | Strukturellt verifierad | 2–3 | medel | 14 |
 | Dokumentdesign och rapportlayout i Word | `dokumentdesign` | 0.2.0 | Strukturellt verifierad | 2–3 | lag | 13 |
-| Förbättring av befintliga presentationer | `presentationsforbattring` | 0.2.0 | Strukturellt verifierad | 2–3 | medel | 13 |
+| Förbättring av befintliga presentationer | `presentationsforbattring` | 0.2.1 | Strukturellt verifierad | 2–3 | medel | 13 |
 | Grafisk profil och designsystem | `grafisk-profil` | 0.2.0 | Strukturellt verifierad | 2–3 | lag | 13 |
 | Infografik, visuella sammanfattningar och illustration | `infografik` | 0.2.0 | Strukturellt verifierad | 2–3 | medel | 13 |
 | Interaktivt utbildningsmaterial | `interaktivt-utbildningsmaterial` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 14 |
