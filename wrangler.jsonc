@@ -1,0 +1,28 @@
+// Cloudflare Workers Static Assets för skillverket.se. Se docs/drift-cloudflare.md.
+// Webbplatsen är helt statisk: ingen Worker-kod körs, så varje förfrågan är gratis och obegränsad.
+// Bygg och förbered först: python -m tooling.skillverket build && python -m tooling.skillverket deploy-prepare --env <env>
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "skillverket",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./dist/stable/site",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  // Inga workers.dev- eller förhandsadresser: webbplatsen nås bara via sina egna domäner.
+  "workers_dev": false,
+  "preview_urls": false,
+  // Produktion: domänen kopplas först när den publika lanseringen är godkänd.
+  // Vid lansering läggs till: "routes": [{ "pattern": "skillverket.se", "custom_domain": true }]
+  "routes": [],
+  "env": {
+    "dev": {
+      "name": "skillverket-dev",
+      "workers_dev": false,
+      "preview_urls": false,
+      // Skyddad av Cloudflare Access (applikationen "dev" för dev.skillverket.se).
+      "routes": [{ "pattern": "dev.skillverket.se", "custom_domain": true }]
+    }
+  }
+}

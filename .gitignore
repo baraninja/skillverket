@@ -7,3 +7,8 @@ dist/
 .DS_Store
 *.swp
 .env
+.wrangler/
+.dev.vars*
+*.pem
+*.key
+.claude/settings.local.json

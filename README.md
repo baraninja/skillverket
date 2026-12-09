@@ -77,7 +77,7 @@ uv venv .venv && uv pip install --python .venv/bin/python -r requirements.txt
 .venv/bin/python -m tooling.skillverket eval --provider dry-run   # budgetuppskattning för modelltester
 ```
 
-Webbplatsen byggs till `dist/stable/site/` och kan öppnas direkt i en webbläsare eller hostas statiskt (GitHub Pages, Cloudflare Pages).
+Webbplatsen byggs till `dist/stable/site/` och kan öppnas direkt i en webbläsare. Den driftsätts på Cloudflare Workers Static Assets, se [docs/drift-cloudflare.md](docs/drift-cloudflare.md).
 
 Läs [CONTRIBUTING.md](CONTRIBUTING.md), [docs/skillstandard.md](docs/skillstandard.md) och [docs/forfattarguide.md](docs/forfattarguide.md) innan du skapar en skill.
 

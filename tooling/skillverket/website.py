@@ -16,6 +16,7 @@ from . import core
 
 SITE_ASSETS = core.ROOT / "website" / "assets"
 SITE_PAGES = core.ROOT / "website" / "pages"
+BASE_URL = "https://skillverket.se"  # produktionsdomän; används för kanoniska länkar, Open Graph och sitemap
 E = html.escape
 
 LOGO = (
@@ -116,8 +117,9 @@ def md(text: str) -> str:
 
 # ---------------------------------------------------------------- layout
 
-def page(title: str, body: str, depth: int, current: str = "", description: str = "") -> str:
+def page(title: str, body: str, depth: int, current: str = "", description: str = "", rel: str = "") -> str:
     up = "../" * depth
+    url = f"{BASE_URL}/{rel[:-len('index.html')] if rel.endswith('index.html') else rel}"
     nav = "".join(
         f'<li><a href="{up}{href}"{" aria-current=\"page\"" if href == current else ""}>{E(label)}</a></li>' for href, label in NAV
     )
@@ -129,6 +131,14 @@ def page(title: str, body: str, depth: int, current: str = "", description: str 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(title)} – Skillverket</title>
 <meta name="description" content="{desc}">
+<link rel="canonical" href="{E(url)}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Skillverket">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:title" content="{E(title)} – Skillverket">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{E(url)}">
+<meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="{up}assets/style.css">
 <link rel="icon" href="{up}assets/logo.svg" type="image/svg+xml">
 </head>
@@ -145,7 +155,7 @@ def page(title: str, body: str, depth: int, current: str = "", description: str 
 <footer class="site"><div class="wrap">
 <div><strong>Skillverket</strong><br>Kvalitetssäkrade arbetsmetoder för AI i offentlig sektor – oberoende av AI-leverantör.</div>
 <div><a href="{up}api/index.html">Maskinläsbart register (JSON)</a><br><a href="{up}kvalitet/index.html">Kvalitets- och granskningsprinciper</a></div>
-<div>Innehåll: CC BY 4.0 (föreslagen). Verktyg: Apache-2.0 (föreslagen).<br>Genererad från skillregistret.</div>
+<div>Innehåll: CC BY 4.0. Kod och verktyg: Apache-2.0.<br><a href="https://github.com/baraninja/skillverket">Källkod på GitHub</a> · Genererad från skillregistret.</div>
 </div></footer>
 <script src="{up}assets/catalog.js" defer></script>
 </body>
@@ -334,7 +344,7 @@ def gallery_cards(demos: list[dict], up: str) -> str:
         files = " ".join(f'<a href="{base}{E(f)}" download>{E(f.rsplit(".", 1)[-1].upper())}</a>' for f in d["files"])
         kinds = " ".join(sorted({f.rsplit(".", 1)[-1].lower() for f in d["files"]}))
         desc = " ".join(d.get("descriptions", {}).values())
-        out.append(f'<li class="demo" data-kinds="{E(kinds)}"><a class="thumb" href="{base}{E(d["previews"][0]) if d.get("previews") else ""}">{img}</a>'
+        out.append(f'<li class="demo" data-kinds="{E(kinds)}"><a class="thumb" href="{base}{E(d["previews"][0] if d.get("previews") else d["files"][0])}">{img}</a>'
                    f'<h3>{E(d["title"])}</h3><p>{E(d["description"])}</p>'
                    f'<p><small>Skill: <a href="{up}skills/{E(d["skill"])}/index.html">{E(d["skill_name"])}</a>'
                    f'{" · uttryck: " + E(d["expression"]) if d.get("expression") else ""}</small></p>'
@@ -525,12 +535,14 @@ def build_site(records: list[dict], out: Path):
     roadmap = json.loads((out / "registry" / "roadmap.json").read_text(encoding="utf-8"))
     by_id = {r["id"]: r for r in records}
     srcs = core.sources()
+    pages: list[str] = []
 
     def write(rel, title, body, current="", desc=""):
         depth = rel.count("/")
         p = site / rel
         p.parent.mkdir(parents=True, exist_ok=True)
-        p.write_text(page(title, body, depth, current, desc), encoding="utf-8")
+        p.write_text(page(title, body, depth, current, desc, rel), encoding="utf-8")
+        pages.append(rel)
 
     write("index.html", "Start", home(records, tax, cols, roadmap), "index.html")
     write("katalog/index.html", "Katalog", catalog_page(records, tax), "katalog/index.html")
@@ -563,8 +575,17 @@ def build_site(records: list[dict], out: Path):
     shutil.copytree(out / "skills", site / "skills", dirs_exist_ok=True)
     if (out / "packages").exists():
         shutil.copytree(out / "packages", site / "packages")
+    if (out / "SHA256SUMS").exists():  # kontrollsummor för alla nedladdningsbara paket
+        shutil.copyfile(out / "SHA256SUMS", site / "SHA256SUMS")
     reg_files = sorted(p.relative_to(out / "registry").as_posix() for p in (out / "registry").rglob("*.json"))
     write("api/index.html", "Register (JSON)", api_page(reg_files))
-    (site / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")  # förhandsversion: indexeras inte
-    (site / ".nojekyll").write_text("", encoding="utf-8")
+    # 404-sida för Cloudflare (not_found_handling = 404-page). Serveras på alla djup, så länkarna görs rotrelativa.
+    nf = page("Sidan finns inte", '<h1>Sidan finns inte</h1><p class="lead">Sidan du sökte finns inte, eller har flyttats.</p>'
+              '<p><a href="katalog/index.html">Gå till katalogen</a> eller <a href="index.html">startsidan</a>.</p>', 0, "", "", "404.html")
+    nf = re.sub(r'(href|src)="(?!https?:|/|#|mailto:)', r'\1="/', nf).replace('<link rel="canonical" href="https://skillverket.se/404.html">\n', "")
+    (site / "404.html").write_text(nf.replace("<head>", '<head>\n<meta name="robots" content="noindex">', 1), encoding="utf-8")
+    # Förhandsversion: indexeras inte. `deploy-prepare --env production` skriver robots.txt för publik lansering.
+    (site / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
+    locs = "".join(f"<url><loc>{E(BASE_URL + '/' + (r[:-len('index.html')] if r.endswith('index.html') else r))}</loc></url>\n" for r in sorted(set(pages)))
+    (site / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + locs + "</urlset>\n", encoding="utf-8")
     print(f"Webbplats: {len(records)} skillsidor i {site.relative_to(core.ROOT)}")

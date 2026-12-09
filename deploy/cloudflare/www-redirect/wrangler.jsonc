@@ -1,0 +1,10 @@
+// Permanent omdirigering www.skillverket.se -> skillverket.se (sökväg och query behålls).
+// Driftsätts först vid publik lansering: wrangler deploy -c deploy/cloudflare/www-redirect/wrangler.jsonc
+{
+  "name": "skillverket-www",
+  "main": "index.js",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "www.skillverket.se", "custom_domain": true }]
+}
