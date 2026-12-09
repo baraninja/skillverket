@@ -293,9 +293,9 @@ def export_all(skills: list[core.Skill], records: list[dict], roots: dict, out: 
         claude_mkt = {
             "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
             "name": proj["name"],
-            "description": "Skillverket – en öppen, kvalitetssäkrad och leverantörsoberoende marketplace för AI-färdigheter i offentlig sektor.",
+            "description": proj["description"]["sv"],
             "owner": {"name": proj["owner_name"]},
-            "metadata": {"version": version, "description": "Skillverket – en öppen, kvalitetssäkrad och leverantörsoberoende marketplace för AI-färdigheter i offentlig sektor."},
+            "metadata": {"version": version, "description": proj["description"]["sv"]},
             "plugins": [{
                 "name": d["name"], "source": f"./{rel_root}/{d['name']}", "description": d["description"],
                 "category": "internal" if d["internal"] else ("collection" if d["kind"] == "collection" else "public-sector"),

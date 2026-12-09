@@ -100,38 +100,60 @@ risk_classes:
 
 # Statusnivåer (avsnitt 22 i projektuppdraget). Ordningen är en mognadstrappa;
 # behover-uppdateras och avvecklad är sidospår. Kriterierna kontrolleras av tooling/validate.py.
+# Mognadsnivåer: pedagogisk gruppering av statusarna för webbplats och README. Statusarna och deras
+# kriterier gäller oförändrat; nivån är bara hur mognaden kommuniceras (se docs/kvalitetssystem.md).
+maturity_tiers:
+  - {id: planerad, sv: Planerad, en: Planned, description_sv: "Finns i roadmapen, inte publicerad."}
+  - {id: experimentell, sv: Experimentell, en: Experimental, description_sv: "Under utveckling. Bara i den experimentella kanalen. Kan ändras eller tas bort."}
+  - {id: exempel, sv: Exempel, en: Example, description_sv: "Användbar referensimplementation. Klarar alla automatiska kontroller och har testfall, men är inte funktionellt testad eller metodgranskad av människa. Testa och granska före användning."}
+  - {id: testad, sv: Testad, en: Tested, description_sv: "Testfallen har körts mot en AI-modell med minst 80 % godkända, eventuellt även AI-metodgranskad. Inte granskad av människa."}
+  - {id: granskad, sv: Granskad, en: Reviewed, description_sv: "Metodiken är granskad av en namngiven person med relevant kompetens, eventuellt även testad i en plattform."}
+  - {id: rekommenderad, sv: Rekommenderad, en: Recommended, description_sv: "Godkänd för pilot eller produktion av förvaltningsgruppen efter dokumenterad prövning."}
+  - {id: behover-uppdateras, sv: Behöver uppdateras, en: Needs update, description_sv: "Källa, plattform eller metod har ändrats. Kan vara inaktuell."}
+  - {id: avvecklad, sv: Avvecklad, en: Deprecated, description_sv: "Ska inte användas."}
 statuses:
   - id: kandidat
+    tier: planerad
     sv: Kandidat
     criteria_sv: Idé eller backlogpost. Finns i roadmapen men inte som publicerad skill.
   - id: under-utveckling
+    tier: experimentell
     sv: Under utveckling
     criteria_sv: Skillmapp finns. Behöver inte passera alla kontroller. Exporteras endast till experimentkanalen.
   - id: strukturellt-verifierad
+    tier: exempel
     sv: Strukturellt verifierad
     criteria_sv: Passerar alla strukturella kontroller (Agent Skills-format, metadata, referenser, källor, licens, säkerhetsskanning) och har minst tio testfall.
   - id: funktionellt-testad
+    tier: testad
     sv: Funktionellt testad
     criteria_sv: Strukturellt verifierad och har ett sparat resultat från en funktionell testkörning i tests/results/ där minst 80 % av fallen godkänts.
   - id: ai-metodgranskad
+    tier: testad
     sv: Metodgranskad av AI
     criteria_sv: Funktionellt testad och har en dokumenterad AI-metodgranskning (reviews/) med åtgärdade fynd.
   - id: manskligt-metodgranskad
+    tier: granskad
     sv: Mänskligt metodgranskad
     criteria_sv: Har en dokumenterad metodgranskning av namngiven människa med relevant kompetens (reviews/, granskare och datum). Kan inte sättas av AI.
   - id: plattformstestad
+    tier: granskad
     sv: Plattformstestad
     criteria_sv: Mänskligt metodgranskad och verifierad i minst en målplattform med sparat testprotokoll.
   - id: pilot
+    tier: rekommenderad
     sv: Rekommenderad för pilot
     criteria_sv: Plattformstestad och godkänd av förvaltningsgruppen för pilotanvändning.
   - id: produktionsklar
+    tier: rekommenderad
     sv: Produktionsklar
     criteria_sv: Pilot genomförd med dokumenterad utvärdering, inga öppna allvarliga fynd, godkänd av förvaltningsgruppen.
   - id: behover-uppdateras
+    tier: behover-uppdateras
     sv: Behöver uppdateras
     criteria_sv: Källa, plattform eller metod har ändrats så att innehållet kan vara inaktuellt.
   - id: avvecklad
+    tier: avvecklad
     sv: Avvecklad
     criteria_sv: Ska inte längre användas. Behålls för spårbarhet.
 

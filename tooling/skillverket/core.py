@@ -59,6 +59,11 @@ def dump_json(data, path: Path):
 
 
 @lru_cache(maxsize=1)
+def project() -> dict:
+    return load_yaml(REGISTRY_DIR / "project.yaml")
+
+
+@lru_cache(maxsize=1)
 def taxonomy() -> dict:
     return load_yaml(REGISTRY_DIR / "taxonomy.yaml")
 

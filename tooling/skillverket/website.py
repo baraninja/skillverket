@@ -123,7 +123,7 @@ def page(title: str, body: str, depth: int, current: str = "", description: str 
     nav = "".join(
         f'<li><a href="{up}{href}"{" aria-current=\"page\"" if href == current else ""}>{E(label)}</a></li>' for href, label in NAV
     )
-    desc = E(description or "Skillverket – en öppen, kvalitetssäkrad och leverantörsoberoende marketplace för AI-färdigheter i offentlig sektor.")
+    desc = E(description or core.project()["description"]["sv"])
     return f"""<!DOCTYPE html>
 <html lang="sv">
 <head>
@@ -153,7 +153,7 @@ def page(title: str, body: str, depth: int, current: str = "", description: str 
 {body}
 </div></main>
 <footer class="site"><div class="wrap">
-<div><strong>Skillverket</strong><br>Kvalitetssäkrade arbetsmetoder för AI i offentlig sektor – oberoende av AI-leverantör.</div>
+<div><strong>Skillverket</strong><br>Öppna AI-färdigheter för offentlig sektor – oberoende av AI-leverantör. Ett självständigt initiativ, inte en myndighet.</div>
 <div><a href="{up}api/index.html">Maskinläsbart register (JSON)</a><br><a href="{up}kvalitet/index.html">Kvalitets- och granskningsprinciper</a></div>
 <div>Innehåll: CC BY 4.0. Kod och verktyg: Apache-2.0.<br><a href="https://github.com/baraninja/skillverket">Källkod på GitHub</a> · Genererad från skillregistret.</div>
 </div></footer>
@@ -163,9 +163,17 @@ def page(title: str, body: str, depth: int, current: str = "", description: str 
 """
 
 
+def tier(status: str, tax: dict) -> dict:
+    """Mognadsnivå (registry/taxonomy.yaml: maturity_tiers) för en status."""
+    tid = next((x.get("tier") for x in tax["statuses"] if x["id"] == status), None)
+    return next((m for m in tax.get("maturity_tiers", []) if m["id"] == tid), {})
+
+
 def badges(r: dict, tax: dict) -> str:
+    t = tier(r["status"], tax)
     st = {s["id"]: s["sv"] for s in tax["statuses"]}
-    out = [f'<span class="badge {STATUS_BADGE.get(r["status"], "")}">{E(st.get(r["status"], r["status"]))}</span>']
+    out = [f'<span class="badge {STATUS_BADGE.get(r["status"], "")}" title="Status: {E(st.get(r["status"], r["status"]))}. {E(t.get("description_sv", ""))}">'
+           f'{E(t.get("sv", r["status"]))}</span>']
     out.append(f'<span class="badge grey" title="Kapacitetsnivå">Nivå {r["capability"].get("base", 1)}</span>')
     rc = r["risk"].get("class", "lag")
     out.append(f'<span class="badge {RISK_BADGE[rc]}">Risk: {E(tax["risk_classes"][rc]["sv"].lower())}</span>')
@@ -195,8 +203,8 @@ def home(records, tax, cols, roadmap) -> str:
     planned = len([i for i in roadmap["items"] if i["category"] != "maintainers"])
     return f"""
 <section class="hero" style="margin:-2rem calc(50% - 50vw) 0; padding:0 calc(50vw - 50%);"><div class="wrap" style="padding-left:0;padding-right:0">
-<h1>Kvalitetssäkrade AI-färdigheter för offentlig sektor</h1>
-<p class="lead">Skillverket samlar arbetsmetoder – <em>skills</em> – som gör AI-assistenter bättre på utredning, analys, statistik, styrning och kommunikation i svensk offentlig förvaltning. Samma metod fungerar i Claude Code, Codex, Gemini CLI och Microsoft 365 Copilot.</p>
+<h1>Öppna AI-färdigheter för offentlig sektor</h1>
+<p class="lead">Skillverket är en öppen och leverantörsoberoende samling <em>skills</em> – exempel, metodstöd och återanvändbara arbetsmetoder för utredning, analys, statistik, styrning, kommunikation och visuellt arbete i svensk offentlig förvaltning. Använd dem, testa dem, anpassa dem och bidra med egna. Samma skill kan användas i Claude Code, Codex, Gemini CLI och Microsoft 365 Copilot.</p>
 <div class="cta"><a class="btn" href="katalog/index.html">Utforska katalogen</a><a class="btn secondary" href="plattformar/index.html">Så installerar du</a></div>
 </div></section>
 <div class="stats" aria-label="Skillverket i siffror">
@@ -209,14 +217,15 @@ def home(records, tax, cols, roadmap) -> str:
 </div>
 <h2>Vad är en AI-skill?</h2>
 <p>En skill är en mapp med instruktioner, metodstöd, mallar och exempel som en AI-assistent läser in när den behövs. Den gör assistenten bättre på en viss typ av uppgift – till exempel att skriva ett beslutsunderlag enligt god förvaltningssed eller att granska datakvalitet innan statistik används. Du behöver inte skriva avancerade promptar: du ställer din fråga som vanligt, och assistenten använder skillen.</p>
-<p>Skills i Skillverket följer den öppna standarden <a href="https://agentskills.io">Agent Skills</a>. Varje skill har källor, testfall, en riskklassning och en tydlig status som visar hur långt kvalitetssäkringen har kommit.</p>
+<p>Skills i Skillverket följer den öppna standarden <a href="https://agentskills.io">Agent Skills</a>. Varje skill har källor, testfall, en riskklassning och en tydlig mognadsnivå som visar vad som faktiskt är testat och granskat.</p>
+<div class="card" role="note"><h3>Bra att veta</h3><ul><li>Skills är exempel och stöd för arbete – inte garantier för korrekta resultat.</li><li>Skills har olika mognad. De flesta är ännu <strong>exempel</strong>: strukturellt verifierade men inte metodgranskade av människa. Se <a href="kvalitet/index.html">mognadsnivåerna</a>.</li><li>Stödet varierar mellan AI-plattformar. Det framgår per skill vad som är verifierat.</li><li>Bedöm alltid AI-genererade resultat utifrån uppgiftens karaktär och risk. Skills ersätter inte professionell bedömning, juridisk prövning eller verksamhetens ansvar.</li><li>Skillverket är ett självständigt initiativ, inte en produkt från SKR, någon myndighet eller AI-leverantör.</li></ul></div>
 <h2>Utvalda skills</h2>
 <ul class="grid" style="list-style:none;padding:0">{"".join(card(r, tax, "") for r in featured)}</ul>
 <h2>Kategorier</h2>
 <ul class="grid" style="list-style:none;padding:0">{cat_cards}</ul>
 <h2>Senast uppdaterade</h2>
 <ul class="grid" style="list-style:none;padding:0">{"".join(card(r, tax, "") for r in recent)}</ul>
-<h2>Så kvalitetssäkras innehållet</h2>
+<h2>Så arbetar vi med kvalitet</h2>
 <div class="grid">
 <div class="card"><h3>Förankrat i källor</h3><p>Metoderna bygger på lagstiftning, officiella vägledningar och forskning. Varje källa finns i ett öppet register med typ, status och senaste kontroll.</p></div>
 <div class="card"><h3>Testat</h3><p>Varje skill har minst tio testfall: vanliga uppgifter, ofullständigt underlag, felaktiga antaganden, promptinjektion och frågor utanför syftet.</p></div>
@@ -468,7 +477,7 @@ def skill_page(r, tax, records_by_id, install_html, srcs, skill_dir: Path, m365_
 <aside class="side" aria-label="Fakta om skillen"><dl>
 <dt>Id</dt><dd><code>{E(r["id"])}</code></dd>
 <dt>Version</dt><dd>{E(r["version"])}</dd>
-<dt>Status</dt><dd>{E(st.get(r["status"], {}).get("sv", r["status"]))}<br><small>{E(st.get(r["status"], {}).get("criteria_sv", ""))}</small></dd>
+<dt>Mognad</dt><dd><strong>{E(tier(r["status"], tax).get("sv", ""))}</strong> – {E(tier(r["status"], tax).get("description_sv", ""))}<br><small>Status: {E(st.get(r["status"], {}).get("sv", r["status"]))}. {E(st.get(r["status"], {}).get("criteria_sv", ""))} <a href="../../kvalitet/index.html">Om mognadsnivåer</a></small></dd>
 <dt>Målgrupp</dt><dd>{E(aud)}</dd>
 <dt>Kapacitet</dt><dd>Grundnivå {r["capability"].get("base")} – {E(tax["capability_levels"][r["capability"].get("base", 1)]["sv"])}{f'; förstärkt nivå {r["capability"]["enhanced"]}' if r["capability"].get("enhanced") else ""}</dd>
 <dt>Valfria verktyg</dt><dd>{E(", ".join(r["capability"].get("optional_tools", [])) or "–")}</dd>
@@ -507,7 +516,7 @@ def roadmap_page(roadmap, tax) -> str:
         for i in sorted(roadmap["items"], key=lambda x: (x["wave"], x["category"], x["priority"], x["sv"])))
     done = sum(1 for i in roadmap["items"] if i["implemented"])
     return f"""<h1>Roadmap</h1>
-<p class="lead">{done} av {len(roadmap["items"])} planerade skills är implementerade. Målet är minst 100 substantiella, kvalitetssäkrade verksamhetsskills – inte ett visst antal promptmallar.</p>
+<p class="lead">{done} av {len(roadmap["items"])} planerade skills är implementerade. Målet är minst 100 substantiella och genomarbetade verksamhetsskills – inte ett visst antal promptmallar.</p>
 <div class="table-wrap"><table><thead><tr><th>Skill</th><th>Id</th><th>Kategori</th><th>Våg</th><th>Prioritet</th><th>Status</th></tr></thead><tbody>{rows}</tbody></table></div>"""
 
 
