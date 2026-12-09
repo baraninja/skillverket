@@ -49,7 +49,7 @@
 | Lagstiftningskedjor och SOU-analys | `lagstiftningsprocess` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 11 |
 | Remissammanställning och remissanalys | `remissammanstallning` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 12 |
 | Remissvar | `remissvar` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 12 |
-| Tjänsteskrivelse och nämndunderlag | `tjansteskrivelse` | 0.2.0 | Strukturellt verifierad | 1–2 | medel | 12 |
+| Tjänsteskrivelse och nämndunderlag | `tjansteskrivelse` | 0.2.1 | Strukturellt verifierad | 1–2 | medel | 12 |
 | Verksamhetsplanering | `verksamhetsplanering` | 0.2.0 | Strukturellt verifierad | 1–2 | lag | 10 |
 | Verksamhetsuppföljning | `verksamhetsuppfoljning` | 0.1.1 | Strukturellt verifierad | 1–3 | medel | 12 |
 
@@ -105,7 +105,7 @@
 | Informationsklassning | `informationsklassning` | 0.1.0 | Strukturellt verifierad | 1–2 | medel | 12 |
 | Intern styrning och kontroll | `intern-kontroll` | 0.2.0 | Strukturellt verifierad | 1–2 | medel | 12 |
 | Konsekvensbedömning avseende dataskydd (DPIA) | `konsekvensbedomning-dataskydd` | 0.1.0 | Strukturellt verifierad | 1–2 | hog | 13 |
-| Offentlighet och sekretess – stöd för prövning | `offentlighet-sekretess` | 0.2.0 | Strukturellt verifierad | 1–2 | hog | 13 |
+| Offentlighet och sekretess – stöd för prövning | `offentlighet-sekretess` | 0.2.1 | Strukturellt verifierad | 1–2 | hog | 13 |
 
 ## Digitalisering och AI
 

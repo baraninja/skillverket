@@ -1,5 +1,5 @@
 id: tjansteskrivelse
-version: 0.2.0
+version: 0.2.1
 name:
   sv: Tjänsteskrivelse och nämndunderlag
   en: Committee reports (municipal and regional)
@@ -45,5 +45,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.2.1, date: 2026-12-09, change: "Juridisk kontroll mot SFS-texten 2026-12-09: jävsgrunderna i KL 6 kap. 28 § återgivna enligt gällande lydelse (den tidigare formuleringen om synnerlig nytta eller skada kom från äldre kommunallag), 29, 30 och 32 §§ tillagda, 6 kap. 25 § och 39 § preciserade."}
   - {version: 0.2.0, date: 2026-12-09, change: "Kärninnehåll flyttat in i SKILL.md: befogenhetsprövning med rättad taxeformulering, mönster för beslutssatser med konkret hänvisning vid besvarad motion, jäv med svarsordning utan slutlig bedömning, förvaltningslagens 2 § och 5–8 §§, hantering av känsliga individärenden, konsekvenstabell med MBL, riskbedömning vid ändringar (AFS 2023:1) och dataskydd. Nya avsnitt om vad som passar och inte (myndighetsutövning mot enskild skrivs inte, inte ens som mall), samverkan med namngivna skills, leverans utan verktyg, granskningslista och regler om underskrift och inbäddade instruktioner i underlag."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

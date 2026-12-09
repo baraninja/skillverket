@@ -1,5 +1,5 @@
 id: offentlighet-sekretess
-version: 0.2.0
+version: 0.2.1
 name:
   sv: Offentlighet och sekretess – stöd för prövning
   en: Public access and secrecy – support for review of requests
@@ -43,4 +43,5 @@ review:
   human_review: null
 changelog:
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}
+  - {version: 0.2.1, date: 2026-12-09, change: "Juridisk kontroll mot SFS-texten 2026-12-09: uppgiftslämnare i socialtjänsten (OSL 26 kap. 5 §), misstanke om brott (10 kap. 19–24 §§) och sekretess mot vårdnadshavare (12 kap. 3 §) med paragraf och innehåll."}
   - {version: 0.2.0, date: 2026-12-09, change: "Nyckelinnehåll flyttat in i SKILL.md: bestämmelsetabell med stycken och rekvisit, typfall (anbud, socialtjänst och part, personal, AI-loggar, polis och elevhälsa, lagändring 2027), krav på avslagsbeslut, leverans utan verktyg, regler för känsliga uppgifter och svarslängd. Avsnitt om vad som inte passar och samverkan med namngivna skills; relaterade skills rättade till befintliga id:n."}

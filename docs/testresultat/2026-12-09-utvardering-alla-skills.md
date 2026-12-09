@@ -76,11 +76,15 @@ De skrevs om till 0.2.0: nyckelinnehåll ur references/ flyttades in i SKILL.md,
 - **Changelog:** 25 skills hade changelog-texter med kommatecken utan citattecken, som YAML delade upp. Texterna är nu citerade, och `validate` kontrollerar det (`changelog_problems`, med test).
 - **Felaktiga hänvisningar:** `related` i tjansteskrivelse och offentlighet-sekretess pekade på skills som inte finns (`informationshantering`, `rattsutredning`). Hänvisningarna är rättade.
 
-## 5. Att kontrollera
+## 5. Juridisk kontroll (2026-12-09)
 
-- `tjansteskrivelse/references/metodik.md` anger 6 kap. 34 § kommunallagen för ettårsfristen för medborgarförslag. Hänvisningen kan vara fel och bör kontrolleras mot lagtexten. Den är inte upprepad i SKILL.md.
-- Agenterna angav några lagrum utan paragraf när de inte gick att belägga i skillens källor (till exempel brottsmisstanke i OSL 10 kap. och uppgiftslämnare i socialtjänsten). En jurist bör granska innehållet i offentlighet-sekretess och tjansteskrivelse innan det märks som granskat.
-- Siffrorna gäller en till två körningar per fall och är osäkra per skill. Ingen skill är mänskligt granskad genom detta.
+Lagrummen i tjansteskrivelse och offentlighet-sekretess har kontrollerats mot den konsoliderade SFS-texten (Regeringskansliet via Riksdagens öppna data, ändrad t.o.m. SFS 2026:1991 för KL och 2026:2141 för OSL).
+
+- **Fel, rättat:** jävsgrunderna i tjansteskrivelse återgav äldre kommunallag ("synnerlig nytta eller skada" och en uppräkning av närstående). KL 6 kap. 28 § har i stället fyra grunder: part eller påverkad i inte oväsentlig utsträckning, ställföreträdare eller ombud, tillsyn och delikatessjäv. 29, 30 och 32 §§ har lagts till.
+- **Preciserat:** 6 kap. 25 § KL (huvudregeln är stängda dörrar), 6 kap. 39 § KL (ordföranden eller annan utsedd ledamot), OSL 26 kap. 5 § (uppgiftslämnare), 10 kap. 19–24 §§ (misstanke om brott) och 12 kap. 3 § (vårdnadshavare).
+- **Stämmer med lagtexten:** 6 kap. 34 § KL (ettårsfristen för medborgarförslag; misstanken om fel var obefogad), KL 5 kap. 1, 26 och 28 §§, 6 kap. 6, 37, 38 och 40 §§, 7 kap. 4–8 §§, 8 kap. 11 §, FL 2, 32 och 33 §§, RF 1 kap. 9 §, språklagen 11 §, MBL 11 §, AML 6 kap. 4 §, TF 2 kap. 3, 4, 6 och 9–18 §§ (14 § ny lydelse 2027-01-01), OSL 6 kap. 3–5, 7 och 8 §§, 8 kap. 1 §, 10 kap. 2, 3, 14, 27 och 28 §§, 12 kap. 1–3 §§, 18 kap. 8 §, 19 kap. 3 §, 21 kap. 1, 3 a och 7 §§, 23 kap. 2 § (ändras 2028-07-01), 25 kap. 1 §, 26 kap. 1 § (nya lydelser 2027-01-01 och 2027-01-02, fortsatt omvänt skaderekvisit), 31 kap. 16 § och 39 kap. 3 §.
+- **Inte kontrollerat här:** AFS 2023:1 (källan i `sources/` är delvis verifierad), praxisuttalanden som "anbudssumman är i regel offentlig" och tidsangivelsen för kopia ("normalt samma dag eller inom några dagar").
+- Kontrollen ersätter inte en mänsklig juristgranskning, och skillsen är inte märkta som granskade.
 
 ## 6. Kvar att göra
 

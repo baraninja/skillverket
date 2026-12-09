@@ -4,7 +4,7 @@ description: Ger en strukturerad, preliminär analys inför prövning av en beg�
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.2.0
+  version: 0.2.1
   language: sv
 ---
 
@@ -109,7 +109,7 @@ Vanliga bestämmelser (urval, förenklat – läs alltid hela bestämmelsen med 
 | 18 kap. 8 § | Säkerhets- och bevakningsåtgärder, bl.a. IT-säkerhet och behörigheter | Rakt |
 | 39 kap. 3 § | Personaladministrativ verksamhet: enskilds personliga förhållanden | Kvalificerat ("våld eller annat allvarligt men"). 39 kap. 1–2 §§ gäller särskilda fall – kontrollera |
 
-Menprövning: men är t.ex. att någon utsätts för andras missaktning, kränks eller känner obehag. Vem sökanden är får vägas in när det är relevant för skadeprövningen, t.ex. närstående eller motpart. Sekretess till skydd för en enskild gäller inte mot den enskilde själv, och den enskilde kan helt eller delvis häva den (OSL 12 kap. 1–2 §§). När den enskilde är ett barn reglerar OSL 12 kap. 3 § när sekretessen gäller mot vårdnadshavaren – kontrollera lydelsen.
+Menprövning: men är t.ex. att någon utsätts för andras missaktning, kränks eller känner obehag. Vem sökanden är får vägas in när det är relevant för skadeprövningen, t.ex. närstående eller motpart. Sekretess till skydd för en enskild gäller inte mot den enskilde själv, och den enskilde kan helt eller delvis häva den (OSL 12 kap. 1–2 §§). När den enskilde är underårig gäller sekretessen även mot vårdnadshavaren, utom i den utsträckning vårdnadshavaren enligt 6 kap. 11 § föräldrabalken har rätt och skyldighet att bestämma i barnets personliga angelägenheter – och då gäller den ändå om det kan antas att barnet lider betydande men om uppgiften röjs för vårdnadshavaren (OSL 12 kap. 3 §).
 
 ## Steg 5: Sekretessbrytande regler och alternativ
 
@@ -120,7 +120,7 @@ Menprövning: men är t.ex. att någon utsätts för andras missaktning, kränks
 | OSL 10 kap. 28 § | Uppgiftsskyldighet i lag eller förordning bryter sekretess mot annan myndighet |
 | OSL 10 kap. 27 § | Generalklausul mellan myndigheter när intresset av utlämnande uppenbart har företräde. Gäller **inte** bl.a. 25 kap. 1–8 §§ och 26 kap. 1–6 §§ |
 | OSL 10 kap. 2 § | Uppgift får lämnas om det är nödvändigt för att myndigheten ska kunna fullgöra sin verksamhet |
-| Misstanke om brott | OSL 10 kap. innehåller särskilda bestämmelser om uppgifter till polis och åklagare vid misstanke om brott, med krav som beror på brottets svårhet och vilken sekretess det gäller. Pröva vilken som är tillämplig och kontrollera lydelsen |
+| OSL 10 kap. 19–24 §§ | Uppgifter till åklagare och polis vid misstanke om brott, bl.a. vissa brott mot unga (21 §) och utredning av begångna brott (23–24 §§). Kraven beror på brottets svårhet och vilken sekretess det gäller – pröva vilken paragraf som är tillämplig |
 | OSL 6 kap. 5 § | Myndighet ska på begäran lämna uppgift till annan myndighet om inte sekretess eller hinder i arbetet ligger i vägen |
 
 **Sekretess gäller även mot andra myndigheter** (OSL 8 kap. 1 §). Att den som frågar är polisen bryter inte sekretessen i sig.
@@ -129,7 +129,7 @@ Menprövning: men är t.ex. att någon utsätts för andras missaktning, kränks
 
 **Anbud efter tilldelningsbeslut.** Den absoluta anbudssekretessen i 19 kap. 3 § andra stycket har upphört när tilldelningsbeslutet fattats. Kvar är prövning per uppgift enligt 31 kap. 16 § (anbudsgivarens affärs- och driftförhållanden, rakt rekvisit med "av särskild anledning" – t.ex. prissättningsmodeller eller tekniska lösningar som är affärshemligheter, inte hela anbud) och 19 kap. 3 § första stycket (det allmännas ekonomiska intresse, rakt, t.ex. om upphandlingen ska göras om). Anbudssumman och vem som vunnit är i regel offentliga. Begär anbudsgivarnas synpunkter som underlag, men deras önskemål avgör inte. Maska bara det som omfattas. Journalisten behöver inte uppge syfte.
 
-**Förälder begär socialtjänstens utredning om sitt barn.** Pröva 26 kap. 1 § (omvänt). Skyddade personuppgifter: 21 kap. 3 § och, i ärendet, 21 kap. 3 a § (omvänt). Uppgifter från en uppgiftslämnare kan också skyddas – pröva tillämplig bestämmelse i 26 kap. och kontrollera lydelsen. Är föräldern part i ärendet ger partsinsyn (10 kap. 3 §) en starkare rätt men med undantaget för synnerlig vikt. Om föräldern är vårdnadshavare: pröva 12 kap. 3 §. Uppgifter om var barnet bor och om den som lämnat uppgifter kan sannolikt inte lämnas ut när det finns hot- eller våldsrisk. Jurist och behörig ska pröva. Återge inga detaljer ur utredningen.
+**Förälder begär socialtjänstens utredning om sitt barn.** Pröva 26 kap. 1 § (omvänt). Skyddade personuppgifter: 21 kap. 3 § och, i ärendet, 21 kap. 3 a § (omvänt). Uppgifter i en anmälan eller utsaga från en enskild är sekretessbelagda i förhållande till den som anmälan avser bara om det kan antas att uppgiftslämnaren eller en närstående utsätts för våld eller lider annat allvarligt men (26 kap. 5 §). Är föräldern part i ärendet ger partsinsyn (10 kap. 3 §) en starkare rätt men med undantaget för synnerlig vikt. Om föräldern är vårdnadshavare: pröva 12 kap. 3 §. Uppgifter om var barnet bor och om den som lämnat uppgifter kan sannolikt inte lämnas ut när det finns hot- eller våldsrisk. Jurist och behörig ska pröva. Återge inga detaljer ur utredningen.
 
 **"Allt som rör personal är sekretess."** Stämmer inte. Personaladministrativ sekretess (39 kap. 3 § OSL) gäller vissa uppgifter om enskildas personliga förhållanden och har ett kvalificerat skaderekvisit (våld eller annat allvarligt men). Löner, anställningsbeslut och tjänstetitlar är i regel offentliga. Pröva per uppgift; hälsouppgifter kan omfattas av andra bestämmelser.
 
