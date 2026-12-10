@@ -39,11 +39,11 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: SKR rekommenderar årligen en internränta som kommuner och regioner kan använda för kalkylmässiga kapitalkostnader; för 2026 angavs 2,75 procent
   - Begränsning: Själva cirkuläret kunde inte hämtas; uppgiften är kontrollerad via flera kommuners budgetdokument (bl.a. Danderyd, Orust) som hänvisar till cirkulär 25:14. Räntan ändras årligen – kontrollera aktuellt cirkulär på skr.se. Kommuner beslutar själva vilken ränta de använder.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
-- **Kostnad per brukare (KPB) – metodbeskrivning för äldreomsorg och insatser till personer med funktionsnedsättning**, Metodbeskrivning (äldre utgåva); kontrollera om nyare finns. SKR – Sveriges Kommuner och Regioner (2011) – https://skr.se/download/18.7c1c4ddb17e3d28cf9b9c677/1643111230955/7164-845-4.pdf
-  - Stöder: KPB är en standardiserad metod för individrelaterad kostnadsredovisning där insatserna har kostnadsdrivare, vilket gör det möjligt att beräkna kostnaden per brukare och jämföra enheter
-  - Stöder: Genomsnittlig kostnad per brukare ska inte förväxlas med KPB-beräkningar
-  - Begränsning: Metoddokumentet öppnades inte i fulltext vid kontrollen; uppgifterna bygger på sökresultat från skr.se. Aktuell version ska kontrolleras.
-  - Verifieringsstatus: partially-verified – kontrollera uppgiften.
+- **Kostnad per brukare – Vård och omsorg om äldre och personer med funktionsnedsättning – 2014**, Jämförelserapport med utfallsår 2013, ISBN 978-91-7585-144-0. Sveriges Kommuner och Landsting (SKL, numera SKR) (2014) – https://extra.skr.se/download/18.7c1c4ddb17e3d28cf9b6085c/1642593307994/7585-144-0.pdf
+  - Stöder: KPB är en gemensam metod för att beräkna kommunens kostnader för olika insatser inom omsorgen om äldre och personer med funktionsnedsättning och knyta dem till den enskilda brukaren via avidentifierade individuppgifter (s. 5 och baksidan)
+  - Stöder: KPB är en efterkalkyl som bygger på helårsuppgifter där samtliga kostnader för verksamheten ingår (s. 5)
+  - Stöder: KPB-uppgifterna finns på enhetsnivå, vilket möjliggör jämförelser mellan enheter i en kommun och, eftersom metoden är gemensam, med andra kommuner via Kolada (s. 5–6)
+  - Begränsning: Jämförelserapport från 2014, inte själva metodbeskrivningen (som rapporten hänvisar till på skl.se/kpb och som inte längre finns publicerad). Deltagande kommuner (cirka 90) och nyckeltal avser 2013. Kontrollera aktuell metod och deltagande hos SKR och i Kolada.
 - **Räkenskapssammandrag för kommuner och regioner (OE0107)**, Senaste publicering 2026-03-03 (preliminära uppgifter 2025); nästa 2027-03-02. SCB – Statistiska centralbyrån (2026-03-03) – https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/rakenskapssammandrag-for-kommuner-och-regioner/
   - Stöder: Räkenskapssammandraget (RS) är officiell statistik som bygger på kommunernas och regionernas bokslut och innehåller resultat- och balansräkning samt kostnader per verksamhetsområde
   - Stöder: RS-uppgifter ligger till grund för många kostnadsnyckeltal i Kolada
@@ -53,4 +53,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Saknade värden i Kolada betyder inte noll – de kan bero på sekretess eller bortfall
   - Begränsning: Nyckeltalsdefinitioner ändras mellan år; kontrollera metadata per nyckeltal.
 
-Gäller version 0.1.0 (2026-12-08).
+Gäller version 0.1.1 (2026-12-10).

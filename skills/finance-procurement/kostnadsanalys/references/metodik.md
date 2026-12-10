@@ -48,7 +48,7 @@ Tidsdriven ABC förenklar genom att uppskatta tid per aktivitet och kapacitetsko
 ## 4. Enhetskostnad och processkostnad
 
 - **Kostnad per brukare/elev/ärende:** definiera täljare (vilka kostnader) och nämnare (vilken volym, vilken tidpunkt eller genomsnitt över året).
-- **KPB (kostnad per brukare):** SKR:s standardiserade metod för individrelaterad kostnadsredovisning i äldreomsorg och funktionshinderområdet, där insatser har kostnadsdrivare. Skiljer sig från enkel genomsnittskostnad.
+- **KPB (kostnad per brukare):** SKR:s gemensamma metod för äldreomsorg och funktionshinderområdet. Kostnaden för varje insats beräknas och knyts till den enskilda brukaren via avidentifierade individuppgifter, som en efterkalkyl på helårsuppgifter. Det skiljer KPB från en enkel genomsnittskostnad (total kostnad delad med antal brukare). Uppgifterna finns på enhetsnivå och kan jämföras mellan kommuner i Kolada.
 - **Processkostnad:** aktiviteter från processkartläggning × tid × timkostnad per roll + system och övriga resurser. Redovisa per ärende och totalt per år. Skilj tid som frigörs från kostnad som faktiskt minskar.
 - **Timkostnad per roll:** lön + PO-pålägg + andel overhead, delat med tillgänglig arbetstid (efter semester, frånvaro, utbildning, gemensam tid). Ange antagandet om tillgänglig tid.
 

@@ -75,7 +75,7 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
 - **Leading Change: Why Transformation Efforts Fail**. Kotter JP; Harvard Business Review 1995;73(2):59–67 (1995) – https://hbr.org/1995/03/leading-change-why-transformation-efforts-fail-2
   - Stöder: Kotters åttastegsmodell är en vanligt använd praktikermodell för förändringsledning
   - Begränsning: Inte peer review-granskad forskning; empiriskt stöd för modellen som helhet är begränsat (jfr Appelbaum m.fl. 2012, J Manag Dev 31(8):764–782, doi 10.1108/02621711211253231). Använd som praktikerheuristik.
-- **Avtal om samverkan och arbetsmiljö (kommuner och regioner)**, Gäller från 2017-11-01 tills vidare; ersatte FAS 05. Sveriges Kommuner och Regioner (SKR), Sobona och arbetstagarorganisationerna (2017-11-01) – https://skr.se/download/18.169bf41c18bcc35dff618052/1700125717141/Avtal%20om%20samverkan%20och%20arbetsmilj%C3%B6.pdf
+- **Avtal om samverkan och arbetsmiljö (kommuner och regioner)**, Gäller från 2017-11-01 tills vidare; ersatte FAS 05. Sveriges Kommuner och Regioner (SKR), Sobona och arbetstagarorganisationerna (2017-11-01) – https://skr.se/kollektivavtal/samverkansavtal/avtalomsamverkanocharbetsmiljo.8244.html
   - Stöder: Det centrala samverkansavtalet för kommun- och regionsektorn ersatte FAS 05 från 1 november 2017 och ger lokala parter möjlighet att sluta lokala samverkansavtal
   - Begränsning: Centralt kollektivavtal (normativ status som avtal, inte författning). Lokala avtal avgör den faktiska ordningen. Uppgifterna bygger på SKR:s avtalstext och sekundärkällor; kontrollera om nyare version finns.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
