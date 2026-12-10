@@ -19,7 +19,7 @@ claude plugin marketplace add baraninja/skillverket
 claude plugin install utredarens-verktygslada@skillverket
 ```
 
-Under förhandsversionen är repositoryt privat. Du behöver läsbehörighet och git-inloggning (till exempel `gh auth login`).
+Repositoryt är publikt, så ingen inloggning på GitHub behövs. Saknar du SSH-nyckel kan `CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1` behövas.
 
 ## Använda
 

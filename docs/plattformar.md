@@ -36,6 +36,17 @@ Sammanfattning av vad Skillverket stöder per plattform, och hur säkert stödet
 - Endast filtyper som Copilot tillåter (till exempel inte `.svg`).
 - Inga symlänkar och inga sökvägar utanför plugin-roten.
 
+## Installationstester
+
+| Plattform | Vad som är testat | Datum |
+|---|---|---|
+| Claude Code | `claude plugin validate` på marknadsplatsen och alla 24 plugins; alla 24 installerade (Claude Code 2.1.340) | 2026-12-09 |
+| Codex | Alla 24 plugins installerade (codex-cli 0.167.0) | 2026-12-09 |
+| Gemini CLI | Paketens manifest kontrollerade; CLI:t finns inte i testmiljön, så installation är inte testad | 2026-12-09 |
+| Microsoft 365 Copilot | Ägaren har laddat upp, installerat och använt en skill i Copilot. Inget ifyllt protokoll finns ännu | 2026-12-10 |
+
+Skillarnas plattformsstatus är fortfarande `paketerad`. Den höjs till `installationstestad` först när ett ifyllt protokoll enligt [plattformstester](plattformstester/README.md) finns för skillen.
+
 ## Kostnader och licenser (ej verifierade belopp)
 
 - **Claude Code:** kräver Claude-prenumeration (Pro, Max, Team eller Enterprise) eller API-krediter.

@@ -2,7 +2,7 @@
 
 ## Rapportera en sårbarhet
 
-Rapportera säkerhetsbrister **privat**, inte i öppna ärenden. Använd GitHubs funktion för privata sårbarhetsrapporter (*Security → Report a vulnerability*) när repositoryt är publikt. Tills dess kontaktar du förvaltaren direkt.
+Rapportera säkerhetsbrister **privat**, inte i öppna ärenden. Använd GitHubs funktion för privata sårbarhetsrapporter: *Security → Report a vulnerability* i [baraninja/skillverket](https://github.com/baraninja/skillverket/security/advisories/new).
 
 Exempel på säkerhetsbrister:
 - Instruktioner i en skill som kan få en AI-assistent att läcka information, kringgå behörigheter eller agera mot användarens intresse.
