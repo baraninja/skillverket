@@ -31,4 +31,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Områden omfattar bl.a. IT och telekom, bygg och fastighet, livsmedel och måltidstjänster, sjukvård och omsorg samt arbetsrättsliga och sysselsättningsfrämjande villkor
   - Begränsning: Kriterierna uppdateras löpande; kontrollera att aktuell version används och att kriteriet är proportionerligt i den enskilda upphandlingen.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.1.0 (2026-12-08).

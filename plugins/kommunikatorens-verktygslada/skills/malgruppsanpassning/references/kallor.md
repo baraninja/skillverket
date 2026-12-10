@@ -47,4 +47,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Begränsning: Webbsidan kontrollerad 2026-12-08; själva publikationen har inte lästs i sin helhet.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.2.0 (2026-12-08).

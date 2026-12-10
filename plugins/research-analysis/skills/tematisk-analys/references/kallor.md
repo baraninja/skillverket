@@ -70,4 +70,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: SRQR är en bredare rapporteringsstandard för kvalitativ forskning oavsett datainsamlingsmetod
   - Begränsning: Rapporteringsstöd – inte kvalitetskriterier för själva analysen.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.1.0 (2026-12-08).

@@ -33,4 +33,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Generativa AI-system bör testas med red teaming och förhandsutvärdering före driftsättning
   - Begränsning: Frivillig profil; amerikansk politisk kontext kan påverka framtida revisioner.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.1.1 (2026-12-09).

@@ -1,0 +1,120 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# Skillverkets design tokens – enda källan för färger, typografi och mått.
+# Byggsteget skriver assets/tokens.css härifrån och visar alla värden på /designsystem/.
+# Varje färg har ett värde för ljust och ett för mörkt läge: [ljust, mörkt].
+# Kontraster kontrolleras i tests/tooling/test_design.py (WCAG 2.2 AA).
+
+color:
+  # Ytor
+  bg:            ["#f6f3ec", "#0e1512"]   # varm benvit / djup skog
+  surface:       ["#fffdf8", "#141d19"]
+  surface-2:     ["#efeadf", "#1a2520"]
+  surface-3:     ["#e4ded0", "#22302a"]
+  # Text
+  ink:           ["#17201c", "#ebe7dc"]   # grafit med grön ton
+  ink-2:         ["#435049", "#bcc4bd"]
+  ink-3:         ["#5a655f", "#9ba59e"]
+  # Linjer
+  line:          ["#ddd6c6", "#28352f"]
+  line-strong:   ["#bfb7a3", "#3c4a43"]
+  # Varumärke
+  brand:         ["#173f31", "#9fd0b4"]   # djup skogsgrön
+  brand-2:       ["#0f2c22", "#c3e4d0"]
+  on-brand:      ["#f6f3ec", "#0e1512"]
+  band:          ["#173f31", "#132a22"]   # mörka sektioner (sidfot, bidra)
+  on-band:       ["#ece8de", "#ebe7dc"]
+  on-band-2:     ["#b9c8be", "#a9b9ae"]
+  link:          ["#1b5a44", "#9fd0b4"]
+  link-hover:    ["#0f2c22", "#c3e4d0"]
+  petrol:        ["#1f5f63", "#7cc4c0"]
+  sage:          ["#9db99c", "#6f8f72"]
+  sage-soft:     ["#e3ebdf", "#1c2a22"]
+  ochre:         ["#c08a2e", "#e2b25a"]
+  ochre-ink:     ["#7a5512", "#e8c27a"]
+  ochre-soft:    ["#f6ead2", "#2e2512"]
+  focus:         ["#b4530f", "#f0b45a"]
+  # Status (reserverade – används bara för tillstånd, alltid med text eller ikon)
+  ok:            ["#2d6a3e", "#8fd19e"]
+  ok-soft:       ["#e2efe3", "#16291b"]
+  warn:          ["#855508", "#efc06a"]
+  warn-soft:     ["#f8ecd3", "#2f2410"]
+  danger:        ["#a3322a", "#f0a39b"]
+  danger-soft:   ["#f8e4e1", "#351a17"]
+  info:          ["#24557a", "#9cc4e6"]
+  info-soft:     ["#e2ecf4", "#162433"]
+  # Kod
+  code-bg:       ["#18221e", "#0a100d"]
+  code-ink:      ["#e8efe9", "#e2e9e3"]
+  # Illustrationer (isometriska block och noder)
+  iso-paper:     ["#e6dfcf", "#1c2722"]
+  iso-bone:      ["#fbf8f1", "#e9e3d4"]
+  iso-forest:    ["#2f6b52", "#3f8466"]
+  iso-petrol:    ["#2c6e6a", "#3a8580"]
+  iso-sage:      ["#a9c2a6", "#9db99c"]
+  iso-ochre:     ["#d4a24a", "#d4a24a"]
+  iso-graphite:  ["#4a5650", "#3a4540"]
+  iso-edge:      ["#17201c", "#0b1410"]
+  iso-ink:       ["#17201c", "#e9e3d4"]
+  iso-line:      ["#17201c", "#17201c"]
+  iso-node:      ["#fffdf8", "#141d19"]
+  iso-shade-1:   ["rgba(23,32,28,.13)", "rgba(0,0,0,.18)"]
+  iso-shade-2:   ["rgba(23,32,28,.27)", "rgba(0,0,0,.34)"]
+  # Logotyp
+  logo-1:        ["#173f31", "#9fd0b4"]
+  logo-2:        ["#2c6e6a", "#5fb3ad"]
+  logo-3:        ["#c08a2e", "#e2b25a"]
+
+# Accentfärger för identitet (kategorier och verktygslådor). acc = ikon och text (≥ 4,5:1 mot soft),
+# soft = platta, mid = mellanton i omslag. Nya kategorier får en accent automatiskt (design.accent).
+accents:
+  forest: {acc: ["#1f5a46", "#9fd0b4"], soft: ["#e1ece5", "#17302a"], mid: ["#8fb8a2", "#3f7a63"]}
+  petrol: {acc: ["#1f5f63", "#86cdc8"], soft: ["#dcecec", "#132f2f"], mid: ["#86b9b8", "#3a7b78"]}
+  ochre:  {acc: ["#7f570f", "#e8c27a"], soft: ["#f6ead2", "#30260f"], mid: ["#d9b26a", "#8a6a2a"]}
+  moss:   {acc: ["#4a6620", "#bcd487"], soft: ["#e8eed9", "#232c13"], mid: ["#a9bd7c", "#5f7a32"]}
+  clay:   {acc: ["#97462a", "#eba585"], soft: ["#f5e3da", "#371e16"], mid: ["#d59a7e", "#8a4e36"]}
+  slate:  {acc: ["#3c5776", "#a8c1e2"], soft: ["#e1e8f0", "#1b2634"], mid: ["#94aac4", "#4a6488"]}
+  sage:   {acc: ["#48664f", "#adcbb2"], soft: ["#e5ede4", "#1d2a21"], mid: ["#a3bea6", "#557a5c"]}
+  plum:   {acc: ["#6a4160", "#dbaecd"], soft: ["#f0e3ec", "#2e1c29"], mid: ["#c39ab6", "#7a4f6e"]}
+
+font:
+  display: "\"Fraunces\", ui-serif, Georgia, \"Times New Roman\", serif"
+  sans: "\"Inter\", system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif"
+  mono: "ui-monospace, \"SF Mono\", Menlo, Consolas, \"Liberation Mono\", monospace"
+
+size:
+  xs: ".8125rem"
+  sm: ".9rem"
+  base: "1.0625rem"
+  lg: "1.1875rem"
+  xl: "1.4rem"
+  2xl: "clamp(1.6rem, 1.25rem + 1.2vw, 2.1rem)"
+  3xl: "clamp(2rem, 1.3rem + 2.6vw, 3.1rem)"
+  display: "clamp(2.5rem, 1.2rem + 5vw, 5.2rem)"
+
+space:
+  1: ".25rem"
+  2: ".5rem"
+  3: ".75rem"
+  4: "1rem"
+  5: "1.5rem"
+  6: "2rem"
+  7: "3rem"
+  8: "4.5rem"
+  9: "7rem"
+
+radius:
+  sm: "6px"
+  md: "10px"
+  lg: "16px"
+  pill: "999px"
+
+layout:
+  max: "1240px"
+  prose: "44rem"
+
+# Brytpunkter (dokumentation; CSS använder samma värden i media queries)
+breakpoints:
+  mobil: "< 640px"
+  surfplatta: "640–959px"
+  laptop: "960–1439px"
+  desktop: "≥ 1440px"

@@ -25,7 +25,7 @@ import shutil
 from pathlib import Path
 
 from . import core
-from .build import build_date, deterministic_zip
+from .build import build_date, deterministic_zip, skill_date
 
 E = html.escape
 AGENT_PLUGINS_SCHEMA = "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json"
@@ -219,7 +219,7 @@ def build_m365_packages(bundles: list[dict], m365_root: Path, records: dict, pk:
             ab = work / "agent-builder" / pid
             ab.mkdir(parents=True)
             for sid in part:
-                deterministic_zip(m365_root / sid, ab / f"{sid}.zip", prefix=None)
+                deterministic_zip(m365_root / sid, ab / f"{sid}.zip", prefix=None, date=records.get(sid, {}).get("updated"))
             instr = agent_instructions(disp_short, part, records)
             (ab / "agent-instruktioner.txt").write_text(instr + "\n", encoding="utf-8")
             (ab / "LASMIG.md").write_text("\n".join([
@@ -321,7 +321,7 @@ def export_all(skills: list[core.Skill], records: list[dict], roots: dict, out: 
     m365_report = {}
     for s in m365_skills:
         pkg = roots["m365"] / s.id
-        deterministic_zip(pkg, pk / "m365" / f"{s.id}-{s.meta['version']}.zip", prefix=None)
+        deterministic_zip(pkg, pk / "m365" / f"{s.id}-{s.meta['version']}.zip", prefix=None, date=skill_date(s.meta))
         files = {p.relative_to(pkg).as_posix(): p.stat().st_size for p in pkg.rglob("*") if p.is_file()}
         problems = profiles.check_package("m365", files, (pkg / "SKILL.md").read_text(encoding="utf-8"))
         if any((pkg / r).read_bytes()[:3] == b"\xef\xbb\xbf" for r in files):
@@ -370,6 +370,22 @@ codex plugin add {E(cat_plugin)}@{E(proj['name'])}</code></pre>
 <li>Dela med kollegor: skapa en agent i Agent Builder och ladda upp samma zip under <strong>Konfigurera → Skills</strong>.</li></ol>
 <p>Se <a href="../../plattformar/m365-copilot/index.html">guiden för Microsoft 365 Copilot</a> för licenskrav och begränsningar.</p>"""),
     ]
+    # Flikar för plattformar som skillen stöds på. Plattformar utan eget recept (nya i taxonomin)
+    # får en generisk flik med paketet, så att en ny plattform aldrig kräver ändrade sidmallar.
+    from .core import taxonomy
+    known = {"claude": "claude-code", "codex": "codex", "gemini": "gemini-cli", "m365": "m365-copilot"}
+    tax_pl = taxonomy()["platforms"]
+    sup = [p for p in tax_pl if r["platforms"].get(p, "ej-stodd") != "ej-stodd"]
+    order = list(known)
+    tabs = sorted((t for t in tabs if known[t[0]] in sup), key=lambda t: order.index(t[0]))
+    for p in sup:
+        if p not in known.values():
+            zipname = Path(r["package"]["zip"]).name
+            tabs.append(("x-" + "".join(c for c in p if c.isalnum()), tax_pl[p].get("sv", p),
+                         f'<p>Ladda ner <a href="../../{E(r["package"]["zip"])}">{E(zipname)}</a> och installera den enligt plattformens anvisningar för Agent Skills '
+                         f'(SKILL.md ligger i roten). Se <a href="../../plattformar/index.html">installationsguiderna</a>.</p>'))
+    if not tabs:
+        return "<p>Skillen är inte paketerad för någon plattform ännu.</p>"
     btns = "".join(
         f'<button role="tab" id="t-{k}" aria-controls="p-{k}" aria-selected="{"true" if i == 0 else "false"}" tabindex="{0 if i == 0 else -1}">{E(label)}</button>'
         for i, (k, label, _) in enumerate(tabs))

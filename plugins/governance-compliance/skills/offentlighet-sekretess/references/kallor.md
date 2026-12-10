@@ -28,4 +28,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Enskilda har rätt att inte bli föremål för enbart automatiserade beslut med rättsliga följder (artikel 22)
   - Begränsning: Kommissionens digitala omnibus (förslag 2025) kan ändra GDPR – lagstiftningsprocessen pågick 2026-12-08.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.2.1 (2026-12-08).

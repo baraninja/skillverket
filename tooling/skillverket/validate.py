@@ -86,6 +86,14 @@ def validate_skill(s: core.Skill, rep: Report, all_ids: set[str], planned: set[s
         rep.err(where, f"SKILL.md har {lines} rader (max {MAX_SKILL_MD_LINES}); flytta fördjupning till references/")
     if words > MAX_SKILL_MD_WORDS:
         rep.warn(where, f"SKILL.md har {words} ord; överväg progressive disclosure")
+    if "m365" in s.supported_groups():
+        from . import profiles
+        lim = profiles.group_profile("m365").get("constraints", {}).get("max_skill_md_chars")
+        from .build import render_skill_md
+        n = len(render_skill_md(s, "m365"))   # samma text som i M365-paketet
+        if lim and n > lim:
+            rep.warn(where, f"SKILL.md är {n} tecken; Microsofts rekommendation för M365 är under {lim}. "
+                            "Skillen utesluts ur M365-organisationspaketen tills den kortats.")
 
     # --- metadata.yaml
     try:

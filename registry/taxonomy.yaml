@@ -95,8 +95,8 @@ capability_levels:
 
 risk_classes:
   lag: {sv: Låg, description_sv: Allmänt metodstöd utan personuppgifter eller myndighetsutövning.}
-  medel: {sv: Medel, description_sv: Underlag som kan påverka beslut, resurser eller enskildas förhållanden indirekt; kan beröra personuppgifter på aggregerad nivå.}
-  hog: {sv: Hög, description_sv: Berör myndighetsutövning, personuppgifter, juridik, hälsa och vård eller andra känsliga områden. Kräver särskilda avgränsningar och dokumenterad mänsklig granskning före användning i skarpt läge.}
+  medel: {sv: Medel, description_sv: "Underlag som kan påverka beslut, resurser eller enskildas förhållanden indirekt; kan beröra personuppgifter på aggregerad nivå."}
+  hog: {sv: Hög, description_sv: "Berör myndighetsutövning, personuppgifter, juridik, hälsa och vård eller andra känsliga områden. Kräver särskilda avgränsningar och dokumenterad mänsklig granskning före användning i skarpt läge."}
 
 # Statusnivåer (avsnitt 22 i projektuppdraget). Ordningen är en mognadstrappa;
 # behover-uppdateras och avvecklad är sidospår. Kriterierna kontrolleras av tooling/validate.py.
@@ -160,7 +160,7 @@ statuses:
 # Status per plattform. En plattform får inte märkas verifierad utan testprotokoll.
 platform_statuses:
   ej-stodd: {sv: Stöds inte}
-  paketerad: {sv: Paketerad – strukturellt verifierad export, description_sv: Exportpaketet uppfyller plattformens dokumenterade format. Inte provat i plattformen.}
+  paketerad: {sv: Paketerad – strukturellt verifierad export, description_sv: "Exportpaketet uppfyller plattformens dokumenterade format. Inte provat i plattformen."}
   installationstestad: {sv: Installationstestad, description_sv: Paketet har installerats och skillen har upptäckts i plattformen.}
   funktionellt-verifierad: {sv: Funktionellt verifierad, description_sv: Testfall har körts i plattformen med sparat protokoll.}
 

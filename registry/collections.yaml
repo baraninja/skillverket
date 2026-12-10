@@ -50,6 +50,7 @@ collections:
     audiences: [jurister, informationssakerhetsspecialister, registratorer]
     skills: [konsekvensbedomning-dataskydd, informationsklassning, offentlighet-sekretess, intern-kontroll, riskanalys]
   - id: verksamhetsutvecklarens-verktygslada
+    motif: flow         # processer; huvudkategorin delas med Chefens verktygslåda
     sv: Verksamhetsutvecklarens verktygslåda
     en: The service developer's toolbox
     description_sv: Processer, rotorsaker, workshops, intressenter, projekt och nyttorealisering.
@@ -62,6 +63,7 @@ collections:
     audiences: [kommunikatorer, formgivare, utredare, chefer]
     skills: [presentationsdesign, presentationsforbattring, webbpresentation, infografik, visuella-diagram, dokumentdesign, grafisk-profil, visuell-granskning, visuellt-workshopmaterial, interaktivt-utbildningsmaterial, affisch-och-trycksaksdesign, visuell-kommunikationsstrategi]
   - id: kart-och-visualiseringslada
+    motif: map          # egen illustration: huvudkategorin delas med Visuella verkstaden
     sv: Kart- och visualiseringslådan
     en: Maps and data visualisation toolbox
     description_sv: Kommunkartor, avancerade diagram, dashboards och Excel-rapporter byggda på verifierade data – med kodmatchning, röjandekontroll och granskning.

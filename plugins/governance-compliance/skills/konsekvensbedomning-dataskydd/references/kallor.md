@@ -47,4 +47,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Myndigheter bör bl.a. bedöma om automatiserat beslutsfattande och överföring till tredjeland förekommer
   - Begränsning: Ingen uppdaterad version hittad. Digg uppgår i Digitaliseringsmyndigheten 2027-01-01 – URL kan ändras.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.1.0 (2026-12-08).

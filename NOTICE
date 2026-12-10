@@ -35,3 +35,11 @@ Tredjepartsbibliotek och upstream-material
 ------------------------------------------
 
 Se THIRD_PARTY_NOTICES.md och UPSTREAM_SOURCES.md.
+
+Typsnitt
+--------
+
+website/assets/fonts/ innehåller Inter (Copyright 2016 The Inter Project Authors)
+och Fraunces (Copyright 2020 The Fraunces Project Authors), båda under SIL Open
+Font License 1.1 (LICENSES/OFL-1.1.txt). Filerna är latinska delmängder från
+Fontsource och är oförändrade.

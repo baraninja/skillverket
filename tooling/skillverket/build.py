@@ -21,7 +21,6 @@ from .validate import Report, validate_skill, planned_ids
 BUILD_DIR = core.ROOT / "build"
 DIST_DIR = core.ROOT / "dist"
 EXCLUDE_TOP = {"tests", "metadata.yaml", "README.md"}
-ZIP_EPOCH = (1980, 1, 1, 0, 0, 0)
 STATUS_STABLE_MIN = "strukturellt-verifierad"
 LICENSE_FILES = {"CC-BY-4.0": "CC-BY-4.0.txt", "Apache-2.0": "Apache-2.0.txt", "MIT": "MIT.txt"}
 
@@ -104,7 +103,10 @@ def render_sources_md(skill: core.Skill) -> str:
             if src.get("verification_status") != "verified":
                 lines.append(f"  - Verifieringsstatus: {src.get('verification_status')} – kontrollera uppgiften.")
         lines.append("")
-    lines.append(f"Senast genererad: {build_date()}.")
+    # Versionsdatum i stället för byggdatum: filen checkas in under plugins/ och måste bli identisk
+    # oavsett när eller från vilken commit (t.ex. en PR:s merge-commit) bygget körs.
+    d = skill_date(skill.meta)
+    lines.append(f"Gäller version {skill.meta.get('version', '')}" + (f" ({d})." if d else "."))
     return "\n".join(lines) + "\n"
 
 
@@ -167,19 +169,42 @@ def normalized_package(skill: core.Skill, dest_root: Path, group: str = "cli") -
     return dest
 
 
-def deterministic_zip(src_dir: Path, zip_path: Path, prefix: str | None = None):
-    """ZIP med sorterade poster, fast tidsstämpel och fasta rättigheter."""
+def skill_date(meta: dict) -> str | None:
+    """Datum för skillens senaste version (första posten i changelog), eller None."""
+    d = (meta.get("changelog") or [{}])[0].get("date")
+    return str(d) if d else None
+
+
+def zip_time(date: str | None = None) -> tuple:
+    """Fast tidsstämpel för zip-poster: givet datum (ÅÅÅÅ-MM-DD) eller byggdatum, kl. 12:00.
+
+    Tiden är deterministisk så att samma källa ger byte-identiska paket, men visar ett meningsfullt
+    datum i stället för zip-formatets nollpunkt 1980-01-01.
+    """
+    d = date or build_date()
+    y, m, dd = (int(x) for x in d[:10].split("-"))
+    return (max(y, 1980), m, dd, 12, 0, 0)
+
+
+def deterministic_zip(src_dir: Path, zip_path: Path, prefix: str | None = None, date: str | None = None):
+    """ZIP med sorterade poster, mappposter, fast tidsstämpel och fasta rättigheter."""
     zip_path.parent.mkdir(parents=True, exist_ok=True)
+    when = zip_time(date)
+    files = sorted(p for p in src_dir.rglob("*") if p.is_file())
+    dirs = sorted({q.relative_to(src_dir).as_posix() for p in files for q in p.parents if q != src_dir and src_dir in q.parents})
     with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as z:
-        for p in sorted(src_dir.rglob("*")):
-            if not p.is_file():
-                continue
-            rel = p.relative_to(src_dir).as_posix()
-            arc = f"{prefix}/{rel}" if prefix else rel
-            info = zipfile.ZipInfo(arc, date_time=ZIP_EPOCH)
-            info.external_attr = 0o644 << 16
-            info.compress_type = zipfile.ZIP_DEFLATED
-            z.writestr(info, p.read_bytes())
+        entries = [(d + "/", None) for d in dirs] + [(p.relative_to(src_dir).as_posix(), p) for p in files]
+        if prefix:
+            entries = [(prefix + "/", None)] + [(f"{prefix}/{a}", p) for a, p in entries]
+        for arc, p in sorted(entries):
+            info = zipfile.ZipInfo(arc, date_time=when)
+            if p is None:   # mapp
+                info.external_attr = (0o40755 << 16) | 0x10
+                z.writestr(info, b"")
+            else:
+                info.external_attr = 0o644 << 16
+                info.compress_type = zipfile.ZIP_DEFLATED
+                z.writestr(info, p.read_bytes())
 
 
 def tree_hash(d: Path) -> str:
@@ -327,7 +352,7 @@ def build(channel: str = "stable", only: str | None = None) -> int:
         pkgs = {g: normalized_package(s, roots[g], g) for g in groups}
         main = pkgs.get("cli") or pkgs[groups[0]]
         z = out / "skills" / f"{s.id}-{s.meta['version']}.zip"
-        deterministic_zip(main, z, prefix=s.id)
+        deterministic_zip(main, z, prefix=s.id, date=skill_date(s.meta))
         records.append(skill_record(s, main, z, pkgs))
     write_registries(records, out / "registry", channel)
     if only in (None, "packages"):

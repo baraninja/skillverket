@@ -49,3 +49,20 @@ def test_eval_checks_and_pass_rule():
     assert case_passed(checks, verdict)
     verdict["must_not"][0]["violated"] = True
     assert not case_passed(checks, verdict)
+
+
+def test_zip_har_meningsfullt_datum_och_mappar(tmp_path):
+    """Tidsstämpeln är skillens versionsdatum (inte 1980) och mappar har egna poster."""
+    s = load(PILOT)
+    pkg = build.normalized_package(s, tmp_path / "a")
+    z = tmp_path / "s.zip"
+    build.deterministic_zip(pkg, z, date=build.skill_date(s.meta))
+    y, m, d = (int(x) for x in build.skill_date(s.meta).split("-"))
+    with zipfile.ZipFile(z) as zf:
+        infos = zf.infolist()
+        assert all(i.date_time == (y, m, d, 12, 0, 0) for i in infos)
+        assert "references/" in zf.namelist() and "SKILL.md" in zf.namelist()
+        assert zf.getinfo("references/").is_dir()
+    z2 = tmp_path / "s2.zip"
+    build.deterministic_zip(pkg, z2, date=build.skill_date(s.meta))
+    assert z.read_bytes() == z2.read_bytes()

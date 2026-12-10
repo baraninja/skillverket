@@ -30,4 +30,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Förhandsversioner anges med bindestreck (t.ex. 1.0.0-rc.1) och rangordnas lägre än motsvarande normalversion
   - Begränsning: Skrevs för programvarans publika API; Skillverket tillämpar det på skills enligt docs/skillstandard.md avsnitt 9.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.2.1 (2026-12-09).

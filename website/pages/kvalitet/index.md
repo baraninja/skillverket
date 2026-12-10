@@ -2,6 +2,8 @@
 
 Skillverket är ett öppet exempelbibliotek. En skill kan publiceras som exempel innan den är funktionellt testad eller granskad av människa – men det ska alltid framgå vad som är verifierat, vilka begränsningar som finns och hur mogen skillen är. Vi märker aldrig något som granskat utan belägg.
 
+<!-- generated:quality -->
+
 ## Fyra skilda frågor
 
 | Fråga | Hur den besvaras |

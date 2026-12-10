@@ -2,6 +2,8 @@
 
 Skillverkets skills fungerar på fyra plattformar. Metoden är densamma överallt, men sättet att installera skiljer sig åt.
 
+<!-- generated:platforms -->
+
 | Plattform | Så installerar du | Kräver |
 |---|---|---|
 | [Claude Code](claude-code/index.html) | Lägg till marketplace och installera en plugin | Claude-prenumeration eller API-konto |

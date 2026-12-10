@@ -88,4 +88,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: promptfoo kan köra deklarativa testfall och automatiserad red teaming mot LLM-applikationer
   - Begränsning: Verktyg; kommersiella tillägg finns. Ägarförhållanden och licens bör kontrolleras inför upphandling.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.1.0 (2026-12-08).

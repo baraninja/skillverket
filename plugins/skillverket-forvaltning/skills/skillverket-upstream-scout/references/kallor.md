@@ -25,4 +25,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: De främsta riskerna för AI-agenter inkluderar kapning av agentens mål (ASI01), missbruk av verktyg (ASI02) och identitets- och behörighetsmissbruk (ASI03)
   - Begränsning: Fullständig lista ska läsas på källan; ny version kan komma 2027.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.2.1 (2026-12-09).

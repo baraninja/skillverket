@@ -15,6 +15,10 @@ on:
         type: choice
         options: [dev, production]
         default: dev
+      index:
+        description: "Tillåt sökmotorindexering (endast produktion, vid publik lansering)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -53,7 +57,9 @@ jobs:
       - name: Bygg webbplatsen
         run: python -m tooling.skillverket build
       - name: Förbered för miljön (headers, robots, exponerings- och länkkontroll)
-        run: python -m tooling.skillverket deploy-prepare --env "$TARGET"
+        env:
+          INDEX: ${{ github.event.inputs.index == 'true' && github.event.inputs.environment == 'production' && '--index' || '' }}
+        run: python -m tooling.skillverket deploy-prepare --env "$TARGET" $INDEX
       - name: Driftsätt
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

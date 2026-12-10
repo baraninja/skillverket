@@ -85,4 +85,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: IFAU utvärderar effekter av arbetsmarknads-, utbildnings- och socialförsäkringspolitik med kvasiexperimentella och experimentella metoder
   - Begränsning: Enskilda rapporter är källan; rotadressen är ingång.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.1.0 (2026-12-08).

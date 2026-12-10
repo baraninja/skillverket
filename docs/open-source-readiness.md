@@ -73,9 +73,9 @@ Licensgranskningen rekommenderade att behålla modell A, och ägaren beslutade d
 | Paket | Verifiering |
 |---|---|
 | Skills (zip) | 103 st. Byggs reproducerbart (363 filer med identiska kontrollsummor) och har LICENSE.txt med attribution och upstream-licenser. |
-| Claude Code-marketplace | Strukturellt verifierad (`claude plugin validate`, tidigare fas) |
-| Codex-marketplace | Format enligt dokumentation och källkod |
-| Gemini CLI-extensions | Format enligt dokumentation; CLI:t är inte installerat i testmiljön |
+| Claude Code-marketplace | `claude plugin validate` godkänner marknadsplatsen och alla 24 plugins. Alla 24 installerade med Claude Code 2.1.340 från en lokal klon i en isolerad konfiguration (2026-12-09); Claude Code listar 192 skills (skills i flera verktygslådor räknas flera gånger). Aktivering i en session är inte testad. |
+| Codex-marketplace | Alla 24 plugins installerade med codex-cli 0.167.0 från en lokal klon i en isolerad `CODEX_HOME` (2026-12-09); 192 SKILL.md på plats. Aktivering i en session är inte testad. |
+| Gemini CLI-extensions | Alla 24 paket har ett giltigt `gemini-extension.json` med namn och version (kontrollerat 2026-12-09). Installation är inte testad eftersom Gemini CLI inte finns i testmiljön. |
 | Microsoft 365 (skills, Agent Builder, app-paket) | Validerade mot Microsofts scheman i CI (`m365-check`) |
 | Webbplatsens nedladdningar | Paket och `SHA256SUMS` serveras från dev.skillverket.se |
 
@@ -83,11 +83,13 @@ Installation från ett konto utan tidigare åtkomst kan bara testas när repot �
 
 ## Testresultat
 
-- **Validering:** 103 skills och 359 källor, 0 fel, 0 varningar.
+Uppdaterat vid slutgranskningen av designlyftet 2026-12-09 (gren `feature/design-system-and-ux-redesign`, körd från en ren klon utan byggfiler):
+
+- **Validering:** 103 skills och 359 källor, 0 fel, 2 varningar. Varningarna gäller `tjansteskrivelse` och `offentlighet-sekretess`, vars SKILL.md är cirka 470 tecken över Microsofts rekommendation på 20 000 tecken för M365. De utesluts därför ur M365-organisationspaketen men kan fortfarande laddas upp en och en.
 - **Säkerhetsskanning:** 0 fel.
-- **pytest:** 255 godkända, 2 överhoppade. Nytt: tester av `deploy-prepare`.
-- **Reproducerbart bygge:** identiska kontrollsummor.
-- **`deploy-prepare --env dev`:** 758 filer, inga exponerings- eller länkproblem.
+- **pytest:** 270 godkända, 2 överhoppade (kräver lokala kopior av Microsofts Power BI-scheman). Testerna går igenom före första bygget, alltså utan `dist/`.
+- **Reproducerbart bygge:** 363 filer med identiska kontrollsummor.
+- **`deploy-prepare --env dev`:** 802 filer, inga exponerings- eller länkproblem.
 - **`publish-check`:** 0 blockerare, 0 väsentliga, 4 fortsatt utveckling (actions som inte är låsta till SHA).
 
 ## Kvarstående punkter
@@ -121,7 +123,7 @@ Inga i repots innehåll. Det som återstår före publicering är ägarbeslut oc
 2. ~~Licensmodell~~ **Beslutat 2026-12-09:** modell A behålls (Apache-2.0 för kod, CC BY 4.0 för innehåll, DCO).
 3. ~~Arbetsgivarfrågan~~ **Klarlagt 2026-12-09:** ägaren har tagit fram allt material på fritiden och med egna AI-verktyg. Det finns inget arbetsgivarmaterial och ingen rättighet som tillfaller en arbetsgivare.
 4. **Göra repot publikt.** Det är ett separat beslut. Se stegen nedan.
-5. **Produktionslansering av skillverket.se,** inklusive att sökmotorer får indexera (`--index`) och att texten "Förhandsversion" tas bort.
+5. **Produktionslansering av skillverket.se,** inklusive att sökmotorer får indexera (`--index`). (Texten "Förhandsversion" togs bort ur sidhuvudet i designlyftet.)
 6. **Versionsnummer** för den första publika releasen, till exempel v0.1.0 (nuvarande `registry/project.yaml`) eller v1.0.0.
 7. **Externa anmälningar** till kataloger och lanseringsinlägg (se [lansering/](lansering/)).
 8. **Arkivrepot** `skillverket-arkiv`: behåll det privat (rekommenderas) eller radera det. Det får aldrig göras publikt.

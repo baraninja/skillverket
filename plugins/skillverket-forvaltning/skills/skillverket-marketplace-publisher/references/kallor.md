@@ -24,4 +24,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Licensen innehåller ett patentvillkor som upphör vid patentprocess (avsnitt 3)
   - Begränsning: Tolkning i enskilda fall kräver juridisk bedömning.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.2.1 (2026-12-09).
