@@ -4,7 +4,7 @@
 
 ## Samlad bedömning
 
-**Redo för publik lansering efter ett begränsat antal åtgärder.**
+**Lanserat 2026-12-10.** Repot är publikt, skillverket.se är i drift och v0.1.0 är publicerad. Rapporten nedan beskriver läget inför lanseringen; avsnittet *Lansering 2026-12-10* sist redovisar genomförandet.
 
 Säkerhet och licens, som var de högsta prioriteringarna, är åtgärdade:
 
@@ -119,12 +119,12 @@ Inga i repots innehåll. Det som återstår före publicering är ägarbeslut oc
 
 ## Beslut som kräver ditt godkännande
 
-1. **Merga arbetsgrenen** `cloudflare-och-oppen-kallkod` till `main`. Det startar också den automatiska driftsättningen till dev.skillverket.se.
+1. ~~Merga arbetsgrenen~~ **Genomfört** (PR 1–3).
 2. ~~Licensmodell~~ **Beslutat 2026-12-09:** modell A behålls (Apache-2.0 för kod, CC BY 4.0 för innehåll, DCO).
 3. ~~Arbetsgivarfrågan~~ **Klarlagt 2026-12-09:** ägaren har tagit fram allt material på fritiden och med egna AI-verktyg. Det finns inget arbetsgivarmaterial och ingen rättighet som tillfaller en arbetsgivare.
-4. **Göra repot publikt.** Det är ett separat beslut. Se stegen nedan.
-5. **Produktionslansering av skillverket.se,** inklusive att sökmotorer får indexera (`--index`). (Texten "Förhandsversion" togs bort ur sidhuvudet i designlyftet.)
-6. **Versionsnummer** för den första publika releasen, till exempel v0.1.0 (nuvarande `registry/project.yaml`) eller v1.0.0.
+4. ~~Göra repot publikt~~ **Genomfört 2026-12-10** efter ägarens godkännande.
+5. ~~Produktionslansering av skillverket.se~~ **Genomfört 2026-12-10**, med sökmotorindexering.
+6. ~~Versionsnummer~~ **v0.1.0**, publicerad 2026-12-10.
 7. **Externa anmälningar** till kataloger och lanseringsinlägg (se [lansering/](lansering/)).
 8. **Arkivrepot** `skillverket-arkiv`: behåll det privat (rekommenderas) eller radera det. Det får aldrig göras publikt.
 
@@ -165,3 +165,24 @@ Inga i repots innehåll. Det som återstår före publicering är ägarbeslut oc
 - Säkerhets- och licensgranskning (2026-12-09), utförda med projektets checklistor (`docs/mallar/`). Sammanfattningen finns i denna rapport.
 - Jämförelse med andra skillbibliotek: [research/skillbibliotek-2026-12.md](research/skillbibliotek-2026-12.md).
 - Drift: [drift-cloudflare.md](drift-cloudflare.md). Checklista: [publiceringskontroll.md](publiceringskontroll.md).
+
+## Lansering 2026-12-10
+
+Genomfört efter ägarens uttryckliga godkännande:
+
+| Moment | Resultat |
+|---|---|
+| Slutkontroll | validate 0 fel (2 kända M365-varningar), scan 0, pytest 270 godkända och 2 överhoppade, 363 filer reproducerbara, publish-check 0 blockerare, gitleaks inga fynd i hela historiken |
+| Publikt repo | `baraninja/skillverket` publikt; `skillverket-arkiv` privat |
+| GitHub-skydd | Grenskydd på main med obligatorisk CI och DCO, privata sårbarhetsrapporter, secret scanning, push protection, Dependabot, ägaren som godkännare för `production` |
+| Release | [v0.1.0](https://github.com/baraninja/skillverket/releases/tag/v0.1.0) med 340 filer, `SHA256SUMS` och `SHA256SUMS-release.txt`; hela releasen nedladdad och kontrollerad |
+| Produktion | skillverket.se driftsatt med indexering, www.skillverket.se 301-omdirigerad, dev skyddad av Access |
+| Extern verifiering | DNS (IPv4 och IPv6), TLS-certifikat för båda värdnamnen, HTTP→HTTPS och www→apex med sökväg och query, säkerhetsheaders och CSP, robots.txt och sitemap (142 adresser), 363 nedladdningar mot `SHA256SUMS`, 812 interna adresser utan trasiga länkar, 143 sidor på mobil och dator utan fynd, axe 0 fel |
+| Installation från publikt repo utan inloggning | Claude Code och Codex: marknadsplats och plugin installerade. Gemini CLI inte testat (finns inte i testmiljön). M365 Copilot: ägaren har laddat upp, installerat och använt en skill |
+
+Kvarstående efter lanseringen:
+
+- **Externa länkar:** fyra källänkar ger 404 (två PDF-filer på skr.se, en på mpf.se och en bibliotekspost på upd.edu.ph). De behöver nya adresser i källregistret efter kontroll. 48 länkar svarar 403 eller 429 på automatiska anrop, främst doi.org och förlag. De är inte trasiga.
+- **`CLOUDFLARE_API_TOKEN`** ligger fortfarande som repo-hemlighet. Att flytta den till miljöerna kräver att ägaren lägger in den på nytt.
+- **Release-arkiven** `skillverket-site.zip` och `skillverket-registry.zip` skapas med vanlig `zip` och är inte byte-reproducerbara.
+

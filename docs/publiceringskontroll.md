@@ -46,8 +46,8 @@ Bristande metodisk mognad i en enskild skill är aldrig en blockerare för hela 
 ## 3. Release
 
 1. Höj `version` i `registry/project.yaml`.
-2. Tagga `vX.Y.Z` på `main`. Workflowet `release.yml` bygger, validerar, kontrollerar reproducerbarheten och skapar ett **utkast** till GitHub-release med paket och SHA256SUMS.
+2. Tagga `vX.Y.Z` på `main`. Workflowet `release.yml` bygger, validerar, kontrollerar reproducerbarheten och skapar ett **utkast** till GitHub-release med paket, `SHA256SUMS` (sökvägar på webbplatsen) och `SHA256SUMS-release.txt` (filerna som de heter i releasen; M365-paketen per skill har suffixet `-m365`). Releasen har drygt 300 filer. Avbryts uppladdningen av GitHubs sekundära hastighetsgräns, ladda upp resterande filer med `gh release upload` från ett lokalt bygge, och bara efter att varje fil har kontrollerats mot `SHA256SUMS-release.txt`.
 3. Granska utkastet och publicera det manuellt.
-4. Driftsätt webbplatsen via workflowet *Driftsättning (Cloudflare)* med `environment: production`, efter godkännande i GitHub-miljön.
+4. Driftsätt webbplatsen via workflowet *Driftsättning (Cloudflare)* med `environment: production` och `index`, efter godkännande i GitHub-miljön.
 
 Se även [drift-cloudflare.md](drift-cloudflare.md) och [open-source-readiness.md](open-source-readiness.md).
