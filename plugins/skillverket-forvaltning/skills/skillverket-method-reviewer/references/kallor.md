@@ -30,4 +30,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Pålitlig AI kännetecknas bl.a. av validitet, säkerhet, transparens, förklarbarhet, integritetsskydd och rättvisa
   - Begränsning: Frivilligt amerikanskt ramverk; ingen rättslig verkan i Sverige.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.1.1 (2026-12-09).

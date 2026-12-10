@@ -35,4 +35,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Myndigheten för digital förvaltning (Digg) och Post- och telestyrelsen (PTS) slås ihop den 1 januari 2027 till Digitaliseringsmyndigheten
   - Begränsning: Aviserat beslut; kontrollera instruktion och nya URL:er efter 2027-01-01.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.1.1 (2026-12-09).

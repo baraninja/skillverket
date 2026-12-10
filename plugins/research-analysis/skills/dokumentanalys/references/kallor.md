@@ -35,4 +35,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Begränsning: Kriterierna är bekräftade via flera universitets- och forskningskällor som hänvisar till Thurén, men bokens upplaga och förlagsuppgifter kunde inte kontrolleras direkt.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.1.0 (2026-12-08).

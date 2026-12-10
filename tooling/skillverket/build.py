@@ -103,7 +103,10 @@ def render_sources_md(skill: core.Skill) -> str:
             if src.get("verification_status") != "verified":
                 lines.append(f"  - Verifieringsstatus: {src.get('verification_status')} – kontrollera uppgiften.")
         lines.append("")
-    lines.append(f"Senast genererad: {build_date()}.")
+    # Versionsdatum i stället för byggdatum: filen checkas in under plugins/ och måste bli identisk
+    # oavsett när eller från vilken commit (t.ex. en PR:s merge-commit) bygget körs.
+    d = skill_date(skill.meta)
+    lines.append(f"Gäller version {skill.meta.get('version', '')}" + (f" ({d})." if d else "."))
     return "\n".join(lines) + "\n"
 
 

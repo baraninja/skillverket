@@ -91,4 +91,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Begränsning: Hänvisa endast till namn och nummer. ISO:s sida blockerar automatisk kontroll.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.1.0 (2026-12-08).

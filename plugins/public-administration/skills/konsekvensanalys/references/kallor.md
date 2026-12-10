@@ -91,4 +91,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Diskonteringsmetoden uppdaterades i oktober 2026 efter Green Book Discount Rate Review 2026
   - Begränsning: Brittiska parametrar (diskonteringsränta, värderingar) gäller inte svenska förhållanden – använd metodlogiken, inte talen. 2022-utgåvan är ersatt.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.2.0 (2026-12-09).

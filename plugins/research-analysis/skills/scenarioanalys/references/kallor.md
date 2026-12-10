@@ -33,4 +33,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Begränsning: Bekräftat via tidskriftens sida och citeringar; fulltexten lästes inte. Ursprungligen skrivet för företag.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.1.0 (2026-12-08).

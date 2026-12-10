@@ -49,4 +49,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: ESV:s tidigare webbplats esv.se är nedlagd (404 vid kontroll 2026-12-08); stödmaterialet finns på statskontoret.se och forum.statskontoret.se
   - Begränsning: Gamla ESV-länkar och -publikationer kan vara inaktuella; kontrollera att vägledningar flyttats och fortfarande gäller.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.1.0 (2026-12-08).

@@ -29,4 +29,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Rimliga vägar är att be upphovspersonen lägga till en licens, avstå eller förhandla fram tillstånd
   - Begränsning: Amerikansk utgångspunkt men samma huvudregel gäller enligt svensk upphovsrättslag (1960:729). Inte juridisk rådgivning.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.1.1 (2026-12-09).

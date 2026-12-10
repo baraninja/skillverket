@@ -70,4 +70,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Begränsning: Startsidan gick inte att läsa automatiskt; uppgifterna bygger på Digg-dokument och EU:s Interoperable Europe. Förvaltningen flyttar till Digitaliseringsmyndigheten 2027-01-01 – kontrollera länkar efter sammanslagningen.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.1.1 (2026-12-08).

@@ -53,4 +53,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Skyddsmetoder för tabeller omfattar bland annat primär och sekundär cellundertryckning samt Cell Key Method och riktad record swapping
   - Begränsning: Metodhandbok, inte rättsligt bindande i Sverige. Exakta tröskelvärden för känslighetsregler är parametrar som varje statistikproducent själv fastställer.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.1.0 (2026-12-08).

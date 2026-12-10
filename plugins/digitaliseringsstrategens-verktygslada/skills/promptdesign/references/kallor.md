@@ -55,4 +55,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: 2025-listan lade till bl.a. system prompt leakage och vector/embedding weaknesses
   - Begränsning: Uppdateras årligen; kontrollera ny version.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.1.0 (2026-12-08).

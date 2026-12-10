@@ -48,4 +48,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Kvaliteten i systematiska översikter granskas med 16 punkter varav vissa är kritiska.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.2.0 (2026-12-08).

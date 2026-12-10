@@ -46,4 +46,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Båda projekten anges av utvecklaren som inkubationsprojekt som inte rekommenderas för kritiska användningsfall
   - Begränsning: Tekniskt referensverktyg för engelskspråkiga konsultationer; inte utvärderat för svenska remissvar. Kräver extern språkmodell – bedöm informationssäkerhet före användning.
 
-Senast genererad: 2026-12-09.
+Gäller version 0.1.0 (2026-12-08).
