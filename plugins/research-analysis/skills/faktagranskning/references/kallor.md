@@ -17,7 +17,7 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
 
 ## Officiella rekommendationer och vägledningar
 
-- **Bli inte lurad – handbok för privatpersoner**, Utgåva publicerad på mpf.se (2024). Myndigheten för psykologiskt försvar (MPF) (2024) – https://www.mpf.se/download/18.5ed1a83718d2a5fd63922263/1707079487261/bli-inte-lurad-handbok-for-privatpersoner.pdf
+- **Bli inte lurad – handbok för privatpersoner**, Utgåva publicerad på mpf.se (2024); publikationssidan länkar 2026-12-10 till en ny PDF-fil, och innehållet har inte jämförts med 2024 års utgåva. Myndigheten för psykologiskt försvar (MPF) (2024) – https://mpf.se/publikationer/publikationer/2023-12-04-bli-inte-lurad---handbok-for-privatpersoner
   - Stöder: MPF ger råd om att granska avsändaren, dubbelkolla uppgifter och vara uppmärksam på varningssignaler som starka känsloreaktioner och saknade källor
   - Begränsning: Riktar sig till allmänheten, inte till professionella utredare. Hittad via sökning; PDF:en kunde inte läsas automatiskt.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.

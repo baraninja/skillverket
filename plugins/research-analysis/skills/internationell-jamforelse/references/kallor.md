@@ -25,7 +25,7 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
 - **Learning from Abroad: The Role of Policy Transfer in Contemporary Policy-Making**. Dolowitz DP, Marsh D (Governance 13(1)) (2000) – https://doi.org/10.1111/0952-1895.00121
   - Stöder: Policyöverföring kan misslyckas genom oinformerad överföring (otillräcklig kunskap om policyn och dess sammanhang), ofullständig överföring (avgörande delar följer inte med) och olämplig överföring (skillnader i ekonomiska, sociala, politiska och ideologiska förutsättningar).
   - Begränsning: Sidintervall anges olika i sekundärkällor (5–23/5–24).
-- **The Logic of Comparative Social Inquiry**. Przeworski A, Teune H; Wiley-Interscience (1970) – https://ds.mainlib.upd.edu.ph/Record/UP-99796217601607150
+- **The Logic of Comparative Social Inquiry**. Przeworski A, Teune H; Wiley-Interscience (1970) – https://lccn.loc.gov/75096039
   - Stöder: Klassisk referens för jämförande design med mest lika respektive mest olika system.
   - Begränsning: Kontrollerad i bibliotekskatalog. Sekundärkällor är oense om vilken design boken förordar; använd den som referens för begreppen, inte för en rekommendation.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
