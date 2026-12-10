@@ -467,6 +467,7 @@ footer.site .legal { border-top: 1px solid color-mix(in srgb, var(--on-band) 18%
 .doc h2 { font-size: var(--fs-xl); margin-top: var(--s-7); }
 .doc h3 { font-size: var(--fs-lg); }
 .doc ul, .doc ol { padding-left: 1.3rem; }
+.doc .platform-row { padding-left: 0; margin-bottom: var(--s-5); }
 
 /* ---------- designsystemsidan */
 .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 170px), 1fr)); gap: var(--s-3); list-style: none; padding: 0; }
