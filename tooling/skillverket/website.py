@@ -971,7 +971,7 @@ def platforms_block(tax: dict, platform_pages: set[str]) -> str:
     items = []
     for pid, p in tax["platforms"].items():
         eds = [e for e in profiles if e["platform"] == pid]
-        sub = E(" · ".join(e["sv"].split(" – ")[-1] for e in eds[:2]))
+        sub = E(" · ".join(dict.fromkeys(e["sv"].split(" – ")[-1] for e in eds[:2])))
         inner = f'<b>{E(loc(p))} {design.icon("arrow", 16)}</b><span>{E(p.get("vendor", ""))}{(" · " + sub) if sub else ""}</span>'
         items.append(f'<li><a class="platform" href="{E(pid)}/index.html">{inner}</a></li>' if pid in platform_pages else f'<li><div class="platform">{inner}</div></li>')
     return f'<ul class="platform-row">{"".join(items)}</ul>'
