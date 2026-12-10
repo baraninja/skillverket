@@ -1,18 +1,19 @@
 id: skr-kostnad-per-brukare
-title: Kostnad per brukare (KPB) – metodbeskrivning för äldreomsorg och insatser till personer med funktionsnedsättning
-author_org: SKR – Sveriges Kommuner och Regioner
-url: https://skr.se/download/18.7c1c4ddb17e3d28cf9b9c677/1643111230955/7164-845-4.pdf
-type: metodhandbok
+title: Kostnad per brukare – Vård och omsorg om äldre och personer med funktionsnedsättning – 2014
+author_org: Sveriges Kommuner och Landsting (SKL, numera SKR)
+url: https://extra.skr.se/download/18.7c1c4ddb17e3d28cf9b6085c/1642593307994/7585-144-0.pdf
+type: statistik
 normative_status: etablerad-praxis
-published: '2011'
-version: Metodbeskrivning (äldre utgåva); kontrollera om nyare finns
+published: '2014'
+version: Jämförelserapport med utfallsår 2013, ISBN 978-91-7585-144-0
 license_or_reuse: Citera kortare avsnitt med källhänvisning
-last_checked: '2026-12-08'
+last_checked: '2026-12-10'
 next_check: '2027-12-08'
 supports_skills:
 - kostnadsanalys
 supports_claims:
-- KPB är en standardiserad metod för individrelaterad kostnadsredovisning där insatserna har kostnadsdrivare, vilket gör det möjligt att beräkna kostnaden per brukare och jämföra enheter
-- Genomsnittlig kostnad per brukare ska inte förväxlas med KPB-beräkningar
-limitations: Metoddokumentet öppnades inte i fulltext vid kontrollen; uppgifterna bygger på sökresultat från skr.se. Aktuell version ska kontrolleras.
-verification_status: partially-verified
+- KPB är en gemensam metod för att beräkna kommunens kostnader för olika insatser inom omsorgen om äldre och personer med funktionsnedsättning och knyta dem till den enskilda brukaren via avidentifierade individuppgifter (s. 5 och baksidan)
+- KPB är en efterkalkyl som bygger på helårsuppgifter där samtliga kostnader för verksamheten ingår (s. 5)
+- KPB-uppgifterna finns på enhetsnivå, vilket möjliggör jämförelser mellan enheter i en kommun och, eftersom metoden är gemensam, med andra kommuner via Kolada (s. 5–6)
+limitations: Jämförelserapport från 2014, inte själva metodbeskrivningen (som rapporten hänvisar till på skl.se/kpb och som inte längre finns publicerad). Deltagande kommuner (cirka 90) och nyckeltal avser 2013. Kontrollera aktuell metod och deltagande hos SKR och i Kolada.
+verification_status: verified

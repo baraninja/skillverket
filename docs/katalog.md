@@ -93,7 +93,7 @@
 |---|---|---|---|---|---|---|
 | Budgetanalys och ekonomisk uppföljning | `budgetanalys` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 11 |
 | Investeringsbedömning | `investeringsbedomning` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 13 |
-| Kostnadsanalys | `kostnadsanalys` | 0.1.0 | Strukturellt verifierad | 2–3 | medel | 11 |
+| Kostnadsanalys | `kostnadsanalys` | 0.1.1 | Strukturellt verifierad | 2–3 | medel | 11 |
 | Kostnadsnyttoanalys | `kostnadsnyttoanalys` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 12 |
 | Kravspecifikation | `kravspecifikation` | 0.1.0 | Strukturellt verifierad | 1–2 | medel | 12 |
 | Upphandlingsförberedelse | `upphandlingsforberedelse` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 12 |
