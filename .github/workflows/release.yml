@@ -26,15 +26,23 @@ jobs:
       - name: Ändringslogg sedan förra taggen
         run: python -m tooling.skillverket.release_notes > release-notes.md
       - name: Paketera artefakter
+        # Release-filer måste ha unika namn. M365-paketet per skill heter som skillens zip,
+        # så det får suffixet -m365. SHA256SUMS-release.txt gäller filerna som de heter i releasen;
+        # SHA256SUMS gäller sökvägarna på webbplatsen.
         run: |
           cd dist/stable
           zip -qr ../skillverket-site.zip site
           zip -qr ../skillverket-registry.zip registry
+          mkdir -p ../release
+          cp skills/*.zip packages/gemini/*.zip packages/collections/*.zip \
+            packages/m365-agent-builder/*.zip packages/m365-app/*.zip packages/m365-plugin/*.zip \
+            registry/m365-packages.json SHA256SUMS ../skillverket-site.zip ../skillverket-registry.zip ../release/
+          for f in packages/m365/*.zip; do b=$(basename "$f" .zip); cp "$f" "../release/$b-m365.zip"; done
+          cd ../release
+          test "$(ls | wc -l)" -eq "$(ls | sort -u | wc -l)"
+          sha256sum $(ls | grep -v '^SHA256SUMS') > SHA256SUMS-release.txt
       - name: Skapa GitHub-release (utkast)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" --draft --notes-file release-notes.md \
-            dist/stable/skills/*.zip dist/stable/packages/m365/*.zip dist/stable/packages/gemini/*.zip \
-            dist/stable/packages/collections/*.zip dist/stable/packages/m365-agent-builder/*.zip dist/stable/packages/m365-app/*.zip dist/stable/packages/m365-plugin/*.zip dist/stable/registry/m365-packages.json dist/stable/SHA256SUMS \
-            dist/skillverket-site.zip dist/skillverket-registry.zip
+          gh release create "$GITHUB_REF_NAME" --draft --notes-file release-notes.md dist/release/*
