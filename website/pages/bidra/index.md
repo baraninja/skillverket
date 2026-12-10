@@ -21,4 +21,4 @@ Alla ändringar kontrolleras automatiskt. Ny eller ändrad metodik kräver metod
 
 Skillverket är i dag ett självständigt projekt. Ingen extern organisation har ännu formellt anslutit sig. Styrningsmodellen är förberedd för att kunna växa till en samverkansorganisation med representanter för deltagande organisationer.
 
-Repositoryt är privat under förhandsversionen. Kontakta förvaltaren om du vill delta.
+Repositoryt är publikt på [GitHub](https://github.com/baraninja/skillverket). Bidrag tas emot som ärenden och pull requests enligt `CONTRIBUTING.md`.

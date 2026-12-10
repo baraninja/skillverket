@@ -13,9 +13,8 @@
   // Inga workers.dev- eller förhandsadresser: webbplatsen nås bara via sina egna domäner.
   "workers_dev": false,
   "preview_urls": false,
-  // Produktion: domänen kopplas först när den publika lanseringen är godkänd.
-  // Vid lansering läggs till: "routes": [{ "pattern": "skillverket.se", "custom_domain": true }]
-  "routes": [],
+  // Produktion: skillverket.se (publik sedan lanseringen av v0.1.0). www omdirigeras av deploy/cloudflare/www-redirect.
+  "routes": [{ "pattern": "skillverket.se", "custom_domain": true }],
   "env": {
     "dev": {
       "name": "skillverket-dev",

@@ -1,6 +1,6 @@
 # Installera Skillverket
 
-> Repositoryt är privat under förhandsversionen. Installation från GitHub kräver då att du har läsbehörighet och är inloggad i git (`gh auth login`). För Claude Code kan `CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1` behövas om du saknar SSH-nyckel.
+> Repositoryt är publikt och kräver ingen inloggning. För Claude Code kan `CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1` behövas om du saknar SSH-nyckel.
 
 Ersätt `baraninja/skillverket` med aktuell sökväg om repositoryt har flyttats.
 

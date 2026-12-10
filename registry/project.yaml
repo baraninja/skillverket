@@ -7,7 +7,7 @@ description:
 version: 0.1.0            # marketplace-version (semver). Höjs vid varje release.
 github_repo: baraninja/skillverket   # ändras om repositoryt flyttas till en organisation
 default_branch: main
-website_url: null          # sätts när webbplatsen driftsätts (kräver godkännande)
+website_url: https://skillverket.se
 owner_name: Skillverket (förvaltningsgrupp under bildande)
 # Microsoft 365 app-paket (deklarativ agent och plugin med skills). Manifestet kräver https-adresser till webbplats,
 # integritetspolicy och användarvillkor. En organisation som distribuerar paketen ska byta till egna adresser
@@ -16,7 +16,7 @@ m365_app:
   manifest_version: "1.28"
   declarative_agent_version: "v1.9"
   developer_name: Skillverket
-  website_url: https://github.com/baraninja/skillverket
+  website_url: https://skillverket.se
   privacy_url: https://github.com/baraninja/skillverket/blob/main/docs/integritet.md
   terms_url: https://github.com/baraninja/skillverket/blob/main/docs/villkor.md
   accent_color: "#1F4E79"

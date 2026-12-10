@@ -1,6 +1,6 @@
 # Lanseringsstrategi
 
-Underlag för den första publika lanseringen av Skillverket. Inget i den här mappen är publicerat. Repot görs publikt, webbplatsen öppnas och externa inlägg eller anmälningar skickas först efter ägarens godkännande.
+Underlag för den första publika lanseringen av Skillverket. Repot och webbplatsen är publika sedan v0.1.0. Externa inlägg och anmälningar till kataloger i den här mappen skickas först efter ägarens godkännande.
 
 | Dokument | Innehåll |
 |---|---|

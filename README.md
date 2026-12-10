@@ -2,7 +2,7 @@
 
 **Skillverket är en öppen och leverantörsoberoende samling AI-färdigheter för offentlig sektor.** Här hittar du exempel, metodstöd och återanvändbara skills som kan inspirera, användas och vidareutvecklas i olika AI-miljöer.
 
-Webbplats: [skillverket.se](https://skillverket.se) (öppnas vid publik lansering) · [English README](README.en.md)
+Webbplats: [skillverket.se](https://skillverket.se) · [English README](README.en.md)
 
 En *skill* är en mapp med instruktioner, metodstöd, mallar och exempel som en AI-assistent läser in när uppgiften kräver det. Skillverkets skills täcker utredning, analys och statistik, styrning och uppföljning, juridiskt och förvaltningsrättsligt stöd, kommunikation och klarspråk, HR, upphandling, digitalisering och AI – och visuellt arbete som presentationer, kartor, infografik och rapportdesign. De följer den öppna standarden [Agent Skills](https://agentskills.io) och skrivs en gång för att sedan paketeras för flera plattformar:
 
