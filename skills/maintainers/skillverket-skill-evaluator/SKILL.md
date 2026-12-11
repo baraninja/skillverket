@@ -4,7 +4,7 @@ description: Utvärderar skills i Skillverket funktionellt och jämförande – 
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.2.1
+  version: 0.2.2
   language: sv
 ---
 
@@ -27,7 +27,7 @@ Passar inte:
 1. **Torrkörning först, alltid.** `--provider dry-run` uppskattar anrop, token och kostnad. Ingen riktig körning utan att uppskattningen har redovisats.
 2. **Budget kräver godkännande.** Före varje körning som kostar pengar (API) eller förbrukar en delad prenumerationskvot: redovisa omfattning (skills × fall × villkor × upprepningar), uppskattad kostnad och tid, och få uttryckligt ja från människan. Prislistan i `evaluate.py` är ungefärlig – säg det.
 3. **Bara syntetiska data.** Testfall och fixtures skickas till externa modeller. Inga personuppgifter, sekretess eller interna handlingar.
-4. **Rör aldrig resultatfiler för hand.** `tests/results/*.json` och `tests/comparative/runs/*.json` skrivs bara av verktyget. Ett resultat som inte har körts får inte skapas, justeras eller "rundas upp".
+4. **Rör aldrig resultatfiler för hand.** `tests/results/*.json`, råfilerna i `tests/comparative/runs/` och förteckningen `tests/comparative/arkiv.json` skrivs bara av verktyget. Ett resultat som inte har körts får inte skapas, justeras eller "rundas upp".
 5. **Separat bedömare.** Använd en annan modell som bedömare än den som testas. Rapportera att bedömningen är AI-baserad.
 6. **Ärlig analys.** Rapportera n, andel och osäkerhet. Små skillnader på få fall är inte belägg. Förklara inte bort misslyckade fall.
 7. **Testfall är inte facit att anpassa efter.** Ändra inte `expect` eller `checks` för att en skill ska klara sig, om inte kriteriet bevisligen är fel – och skriv då varför i ändringen.
@@ -48,8 +48,9 @@ Passar inte:
      --save --report docs/testresultat/<ÅÅÅÅ-MM-DD>-<omfattning>.md
    ```
    Leverantörer: `claude-cli`, `anthropic` (`ANTHROPIC_API_KEY`), `openai` (`OPENAI_API_KEY`). Villkoret `upstream` kräver `--upstream-file` och att licensen tillåter att filen används (`skillverket-license-reviewer`). `--cases` begränsar till enskilda fall för felsökning.
-6. **Analys.** Läs rapporten och råfilen i `tests/comparative/runs/`. Jämför per villkor, skill och testfallstyp. Läs ett urval svar i fall som misslyckades – var det skillen, testfallet eller bedömaren? Se `references/analys.md`.
+6. **Analys.** Läs rapporten och råfilen i `tests/comparative/runs/` (lokalt; äldre råfiler hämtas från releasen som `tests/comparative/arkiv.json` anger). Jämför per villkor, skill och testfallstyp. Läs ett urval svar i fall som misslyckades – var det skillen, testfallet eller bedömaren? Se `references/analys.md`.
 7. **Status.** `--save` skriver `tests/results/<datum>-<villkor>.json` (villkoret `skill-refs`, annars `skill`). Om andelen godkända är ≥ 0,8 får du föreslå status `funktionellt-testad` i `metadata.yaml` med changelog-rad; förvaltaren godkänner. Validera.
+8. **Arkivering.** Råfilerna versionshanteras inte. Packa dem med `.venv/bin/python -m tooling.skillverket eval-archive --tag testdata-<ÅÅÅÅ-MM-DD>`, som uppdaterar `tests/comparative/arkiv.json`. Publicera releasen med det `gh`-kommando som skrivs ut, efter förvaltarens godkännande, och lägg in förteckningen och rapporten i samma ändring.
 
 ## Visuella skills
 

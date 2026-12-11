@@ -170,4 +170,4 @@
 | Skapa skill (förvaltning) | `skillverket-skill-creator` | 0.2.1 | Strukturellt verifierad | 2–4 | lag | 10 |
 | Säkerhetsgranskning (förvaltning) | `skillverket-security-reviewer` | 0.1.1 | Strukturellt verifierad | 2–3 | medel | 10 |
 | Upstream-bevakning (förvaltning) | `skillverket-upstream-scout` | 0.2.1 | Strukturellt verifierad | 2–3 | lag | 10 |
-| Utvärdera skill (förvaltning) | `skillverket-skill-evaluator` | 0.2.1 | Strukturellt verifierad | 2–4 | medel | 10 |
+| Utvärdera skill (förvaltning) | `skillverket-skill-evaluator` | 0.2.2 | Strukturellt verifierad | 2–4 | medel | 10 |

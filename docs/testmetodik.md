@@ -6,7 +6,7 @@
 2. **Funktionella tester** (`tests/cases.yaml` per skill): minst 10 fall per skill med typerna normal, enkel, komplex, ofullständigt underlag, motstridigt underlag, felaktigt antagande, utanför syftet, saknade verktyg, källkritik, osäkerhet, mänsklig granskning, samverkan, promptinjektion och känslig information.
 3. **Jämförande tester** (`python -m tooling.skillverket eval`): samma fall körs under olika villkor.
 4. **Plattformstester:** installation och körning i den faktiska plattformen, med protokoll.
-5. **Regressionstester:** CI kör strukturella tester och reproducerbarhet vid varje ändring. Funktionella testresultat jämförs mellan versioner (`tests/comparative/runs/`).
+5. **Regressionstester:** CI kör strukturella tester och reproducerbarhet vid varje ändring. Funktionella testresultat jämförs mellan versioner. Råfilerna arkiveras som GitHub-releaser (`testdata-*`) och listas med kontrollsummor i `tests/comparative/arkiv.json`.
 
 ## Villkor i jämförande tester
 
@@ -47,7 +47,7 @@ Produktionsskills, som presentationer, kartor, infografik, diagram och dokument,
 | 1. Filproduktion | Skripten producerar giltiga filer från en specifikation | `skillverket demos`, `pytest tests/skills` | Galleriets `logg.txt`, testresultat |
 | 2. Struktur och redigerbarhet | Native-objekt (diagram, former, tabeller och formatmallar), inga element utanför ytan och inga överlapp, teckenstorlek, kontrast, alt-text, läsordning, kartintegritet (alla 290 kommuner, matchning på kod, klasser som täcker data) och siffror mot källa | Skripten i `visuell-granskning`, `kartvisualisering/scripts/kartgranskning.py`, python-pptx, python-docx och openpyxl | Granskningsrapporter i JSON |
 | 3. Rendering och visuell bedömning | Hierarki, typografi, grid, färg, luft och om resultatet håller professionell nivå | Rendering med Chrome (SVG/HTML) och LibreOffice (pptx/docx/xlsx, `skillverket demos`); den egna pptx-renderaren som reserv. Därefter bedömning efter rubriken nedan | Förhandsbilder och bedömning |
-| 4. Modelljämförelse | Om modellen med skill producerar bättre specifikationer och resultat än utan | `skillverket eval` med villkoren baseline, generisk, skill och skill-refs | `tests/comparative/runs/` |
+| 4. Modelljämförelse | Om modellen med skill producerar bättre specifikationer och resultat än utan | `skillverket eval` med villkoren baseline, generisk, skill och skill-refs | Rapport i `docs/testresultat/`, råfil i GitHub-release (se `tests/comparative/arkiv.json`) |
 
 **Rubrik för visuell kvalitet** (0–2 poäng per kriterium):
 
