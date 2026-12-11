@@ -682,7 +682,7 @@ def skill_page(r, tax, records_by_id, install_html, srcs, skill_dir: Path | None
     lr = test.get("latest_result")
     if lr:
         pct = round(100 * (lr.get("passed") or 0) / max(lr.get("total") or 1, 1))
-        runs = (f'<li><b>{lr.get("total")}</b><span class="what">Genomförda testkörningar</span><small>{E(str(lr.get("date")))}, modell {E(str(lr.get("model")))}, villkor {E(str(lr.get("condition")))}</small></li>'
+        runs = (f'<li><b>{lr.get("total")}</b><span class="what">Genomförda testkörningar</span><small>{E(str(lr.get("date")))}, modell {E(str(lr.get("model")))}, villkor {E(str(lr.get("condition")))}{", bedömare " + E(str(lr["judge"])) if lr.get("judge") else ""}.{" " + E(lr["note"]) if lr.get("note") else ""}</small></li>'
                 f'<li><b>{lr.get("passed")}</b><span class="what">Godkända ({pct} %)</span><small>Nivån Testad kräver minst 80 % godkända. AI-bedömda, inte mänskligt verifierade.</small></li>')
     else:
         runs = '<li><b>0</b><span class="what">Genomförda testkörningar</span><small>Inga funktionella körningar är sparade ännu.</small></li>'
@@ -938,8 +938,9 @@ def quality_dashboard(records: list[dict], tax: dict, roadmap: dict) -> str:
     run_rows = "".join(
         f'<tr><th scope="row"><a href="../skills/{E(r["id"])}/index.html">{E(loc(r["name"]))}</a></th><td class="num">{x["passed"]} / {x["total"]}</td>'
         f'<td style="min-width:8rem"><div class="progress" role="img" aria-label="{round(100 * (x.get("pass_rate") or 0))} procent"><span style="width:{100 * (x.get("pass_rate") or 0):.0f}%"></span></div></td>'
-        f'<td class="num">{round(100 * (x.get("pass_rate") or 0))} %</td><td class="nowrap">{E(str(x.get("date")))}</td><td><small>{E(str(x.get("model")))}, {E(str(x.get("condition")))}</small></td></tr>'
+        f'<td class="num">{round(100 * (x.get("pass_rate") or 0))} %</td><td class="nowrap">{E(str(x.get("date")))}</td><td><small>{E(str(x.get("model")))}, {E(str(x.get("condition")))}{", bedömare " + E(str(x["judge"])) if x.get("judge") else ""}</small></td></tr>'
         for r, x in sorted(runs, key=lambda z: -(z[1].get("pass_rate") or 0)))
+    same_judge = sum(1 for _, x in runs if x.get("judge") and str(x["judge"]).split(":")[-1] == str(x.get("model")).split(":")[-1])
     done = sum(1 for i in roadmap["items"] if i["implemented"])
     return f"""
 <h2>Kvalitetsöversikt</h2>
@@ -959,7 +960,8 @@ def quality_dashboard(records: list[dict], tax: dict, roadmap: dict) -> str:
 <p>Antal skills per plattform och verifieringsnivå. ”Paketerad” betyder att exporten följer plattformens format – inte att skillen är provad där.</p>
 <div class="table-wrap"><table><thead><tr><th>Plattform</th>{head}</tr></thead><tbody>{prow}</tbody></table></div>
 <h3>Funktionella testkörningar</h3>
-{f'<div class="table-wrap"><table><thead><tr><th>Skill</th><th class="num">Godkända</th><th>Andel</th><th class="num">%</th><th>Datum</th><th>Modell och villkor</th></tr></thead><tbody>{run_rows}</tbody></table></div>' if run_rows else "<p>Inga körningar sparade ännu.</p>"}
+<p>Senaste sparade körning per skill. Svaren bedöms av en AI-modell utifrån testfallets kriterier, inte av människa.{f" I {same_judge} av körningarna bedömde samma modell som svarade, vilket kan gynna svar i modellens egen stil." if same_judge else ""}</p>
+{f'<div class="table-wrap"><table><thead><tr><th>Skill</th><th class="num">Godkända</th><th>Andel</th><th class="num">%</th><th>Datum</th><th>Modell, villkor och bedömare</th></tr></thead><tbody>{run_rows}</tbody></table></div>' if run_rows else "<p>Inga körningar sparade ännu.</p>"}
 <h3>Utvecklingsstatus</h3>
 <p>{done} av {len(roadmap["items"])} planerade skills är implementerade. <a href="../roadmap/index.html">Se roadmapen</a>.</p>
 <div class="progress" role="img" aria-label="{round(100 * done / max(len(roadmap['items']), 1))} procent"><span style="width:{100 * done / max(len(roadmap['items']), 1):.0f}%"></span></div>

@@ -252,6 +252,15 @@
       "byte_gz": 479769,
       "sha256": "e8958416a298df65613d89b45019fdb5ae2beb603678a005728d3f04584a0f30",
       "sha256_gz": "d2e3a90f0f31901d84d51cd8e0791e95e2c2e56ecca066cf276fd37d9161507f"
+    },
+    {
+      "namn": "2026-12-11-103423-omdomning-claude-cli-opus.json",
+      "release": "testdata-2026-12-11",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-11/2026-12-11-103423-omdomning-claude-cli-opus.json.gz",
+      "byte": 2749399,
+      "byte_gz": 664159,
+      "sha256": "8314eb3ff4cdcef7ef1716832a2afb63bd5e6be9e397eb4372cae6ebe697356f",
+      "sha256_gz": "d134274298833a820bf314347575abce715b0a7541b67685678f983188b98768"
     }
   ]
 }

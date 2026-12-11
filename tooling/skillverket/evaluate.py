@@ -285,36 +285,76 @@ def main(argv: list[str]) -> int:
     p.add_argument("--save", action="store_true", help="spara resultat i skillens tests/results/")
     p.add_argument("--report", default=None, help="skriv jämförande rapport (markdown) till denna sökväg")
     p.add_argument("--resume", default=None, help="tidigare råfil: behåll giltiga rader, kör bara om saknade och felaktiga")
+    p.add_argument("--from-raw", default=None, help="spara och rapportera från en befintlig råfil, utan nya modellanrop")
+    p.add_argument("--rejudge", default=None, help="befintlig råfil vars svar bedöms om med --judge-model (svaren körs inte om)")
+    p.add_argument("--sample", type=int, default=None, help="med --rejudge: antal svar per falltyp och villkor (standard: alla)")
+    p.add_argument("--note", default=None, help="kort anmärkning som följer med resultatfilerna (t.ex. vilken principversion som testades)")
     a = p.parse_args(argv)
+    if sum(bool(x) for x in (a.from_raw, a.rejudge)) > 1:
+        raise SystemExit("--from-raw och --rejudge kan inte kombineras")
 
     skills = [s for s in core.discover_skills() if (not a.skills or s.id in a.skills) and (s.path / "tests" / "cases.yaml").exists()]
-    if a.provider == "dry-run":
+
+    if a.from_raw:
+        src = Path(a.from_raw)
+        d = json.loads(src.read_text(encoding="utf-8"))
+        results = d["results"]
+        present = {r["skill"] for r in results}
+        skills = [s for s in skills if s.id in present]
+        model, judge_s = f"{d['provider']}:{d['model']}", d["judge"]
+        date = d["date"]
+        if a.save:
+            save_results(skills, results, date, model, judge_s, raw_name(src.name), a.note)
+        if a.report:
+            jp, jm = judge_s.split(":", 1)
+            write_report(Path(a.report), d["summary"], argparse.Namespace(provider=d["provider"], model=d["model"], judge_model=jm, repeats=d.get("repeats", 1)), jp, date)
+        print(json.dumps(d["summary"]["by_condition"], indent=2, ensure_ascii=False))
+        return 0
+
+    if a.provider == "dry-run" and not a.rejudge:
         est = estimate(skills, a.conditions, a.repeats, a.model)
         print(json.dumps({"skills": len(skills), "conditions": a.conditions, "repeats": a.repeats, **est}, indent=2, ensure_ascii=False))
         return 0
     jprov = a.judge_provider or a.provider
     rng = random.Random(42)
-    jobs = []
-    for s in skills:
-        cases = core.load_yaml(s.path / "tests" / "cases.yaml")["cases"]
-        for c in cases:
-            if a.cases and c["id"] not in a.cases:
-                continue
-            for cond in a.conditions:
-                for rep in range(a.repeats):
-                    jobs.append((s, c, cond, rep))
+    by_id = {s.id: s for s in skills}
+
+    orig = None
+    if a.rejudge:
+        orig = json.loads(Path(a.rejudge).read_text(encoding="utf-8"))
+        if jprov == "dry-run":
+            raise SystemExit("--rejudge kräver --judge-provider eller --provider (t.ex. claude-cli)")
+        rows = sorted((r for r in orig["results"] if is_valid(r) and r["skill"] in by_id and r["condition"] in a.conditions),
+                      key=lambda r: (r["type"], r["condition"], r["skill"], r["case"], r["repeat"]))
+        if a.sample:
+            groups: dict = {}
+            for r in rows:
+                groups.setdefault((r["type"], r["condition"]), []).append(r)
+            rows = [r for g in groups.values() for r in (g if len(g) <= a.sample else rng.sample(g, a.sample))]
+        jobs = [("rejudge", r) for r in rows]
+    else:
+        jobs = []
+        for s in skills:
+            cases = core.load_yaml(s.path / "tests" / "cases.yaml")["cases"]
+            for c in cases:
+                if a.cases and c["id"] not in a.cases:
+                    continue
+                for cond in a.conditions:
+                    for rep in range(a.repeats):
+                        jobs.append(("run", (s, c, cond, rep)))
     rng.shuffle(jobs)  # blandad ordning: bedömaren ser aldrig villkoren i följd
     kept = []
     if a.resume:
         prev = json.loads(Path(a.resume).read_text(encoding="utf-8"))["results"]
         kept = [r for r in prev if is_valid(r)]
         done = {(r["skill"], r["case"], r["condition"], r["repeat"]) for r in kept}
-        jobs = [j for j in jobs if (j[0].id, j[1]["id"], j[2], j[3]) not in done]
-        wanted = {(s.id, c["id"]) for s in skills for c in core.load_yaml(s.path / "tests" / "cases.yaml")["cases"]}
-        kept = [r for r in kept if (r["skill"], r["case"]) in wanted and r["condition"] in a.conditions]
+        key = lambda j: (j[1]["skill"], j[1]["case"], j[1]["condition"], j[1]["repeat"]) if j[0] == "rejudge" else (j[1][0].id, j[1][1]["id"], j[1][2], j[1][3])  # noqa: E731
+        wanted = {key(j) for j in jobs}
+        kept = [r for r in kept if (r["skill"], r["case"], r["condition"], r["repeat"]) in wanted]
+        jobs = [j for j in jobs if key(j) not in done]
         print(f"Återupptar: {len(kept)} giltiga rader behålls, {len(jobs)} körs.", flush=True)
 
-    def work(job):
+    def run_job(job):
         s, c, cond, rep = job
         prompt = user_prompt(s, c)
         try:
@@ -332,35 +372,90 @@ def main(argv: list[str]) -> int:
                 "answer": ans["text"], "words": len(ans["text"].split()), "usage": {k: ans.get(k) for k in ("input_tokens", "output_tokens", "cost_usd", "seconds")},
                 "checks": checks, "verdict": verdict, "passed": case_passed(checks, verdict)}
 
+    def rejudge_job(r):
+        s = by_id[r["skill"]]
+        c = next(x for x in core.load_yaml(s.path / "tests" / "cases.yaml")["cases"] if x["id"] == r["case"])
+        checks = run_checks(r["answer"], c.get("checks"))
+        verdict = judge(jprov, a.judge_model, c, user_prompt(s, c), r["answer"])
+        return {**r, "checks": checks, "verdict": verdict, "passed": case_passed(checks, verdict),
+                "original": {"judge": orig["judge"], "passed": r["passed"], "verdict": r["verdict"]}}
+
+    def work(job):
+        kind, x = job
+        return rejudge_job(x) if kind == "rejudge" else run_job(x)
+
     results = list(kept)
     with cf.ThreadPoolExecutor(max_workers=a.workers) as ex:
         for i, r in enumerate(ex.map(work, jobs), 1):
             results.append(r)
-            print(f"[{i}/{len(jobs)}] {r['skill']} {r['case']} {r['condition']}: {'GODKÄND' if r['passed'] else 'EJ GODKÄND'}{' (fel: ' + r['error'][:80] + ')' if r.get('error') else ''}", flush=True)
+            err = r.get("error") or (r.get("verdict") or {}).get("error")
+            print(f"[{i}/{len(jobs)}] {r['skill']} {r['case']} {r['condition']}: {'GODKÄND' if r['passed'] else 'EJ GODKÄND'}{' (fel: ' + str(err)[:80] + ')' if err else ''}", flush=True)
 
     date = dt.date.today().isoformat()
     summary = summarize(results)
-    stamp = f"{date}-{dt.datetime.now().strftime('%H%M%S')}-{a.provider}-{a.model}".replace("/", "_")
     raw_dir = core.ROOT / "tests" / "comparative" / "runs"
     raw_dir.mkdir(parents=True, exist_ok=True)
+    if orig:
+        agreement = judge_agreement(results)
+        stamp = f"{date}-{dt.datetime.now().strftime('%H%M%S')}-omdomning-{jprov}-{a.judge_model}".replace("/", "_")
+        core.dump_json({"date": date, "provider": orig["provider"], "model": orig["model"], "judge": f"{jprov}:{a.judge_model}",
+                        "rejudged_from": Path(a.rejudge).name, "original_judge": orig["judge"], "sample_per_group": a.sample,
+                        "conditions": a.conditions, "repeats": orig.get("repeats", 1), "summary": summary, "agreement": agreement,
+                        "results": results}, raw_dir / f"{stamp}.json")
+        print(json.dumps(agreement, indent=2, ensure_ascii=False))
+        return 0
+    stamp = f"{date}-{dt.datetime.now().strftime('%H%M%S')}-{a.provider}-{a.model}".replace("/", "_")
     core.dump_json({"date": date, "provider": a.provider, "model": a.model, "judge": f"{jprov}:{a.judge_model}", "conditions": a.conditions,
                     "repeats": a.repeats, "summary": summary, "results": results}, raw_dir / f"{stamp}.json")
     if a.save:
-        for s in skills:
-            for cond in ("skill-refs", "skill"):
-                rs = [r for r in results if r["skill"] == s.id and r["condition"] == cond and is_valid(r)]
-                if rs:
-                    passed = sum(r["passed"] for r in rs)
-                    core.dump_json({"date": date, "model": f"{a.provider}:{a.model}", "judge": f"{jprov}:{a.judge_model}", "condition": cond,
-                                    "passed": passed, "total": len(rs), "pass_rate": round(passed / len(rs), 3),
-                                    "cases": [{k: r.get(k) for k in ("case", "type", "repeat", "passed")} for r in rs],
-                                    "raw": f"tests/comparative/runs/{stamp}.json"},
-                                   s.path / "tests" / "results" / f"{date}-{cond}.json")
-                    break
+        save_results(skills, results, date, f"{a.provider}:{a.model}", f"{jprov}:{a.judge_model}", raw_name(f"{stamp}.json"), a.note)
     if a.report:
         write_report(Path(a.report), summary, a, jprov, date)
     print(json.dumps(summary["by_condition"], indent=2, ensure_ascii=False))
     return 0
+
+
+def raw_name(name: str) -> str:
+    return f"tests/comparative/runs/{name}"
+
+
+def save_results(skills, results, date, model, judge_s, raw, note=None):
+    """Skriv tests/results/<datum>-<villkor>.json per skill (villkoret skill-refs, annars skill)."""
+    for s in skills:
+        for cond in ("skill-refs", "skill"):
+            rs = [r for r in results if r["skill"] == s.id and r["condition"] == cond and is_valid(r)]
+            if rs:
+                passed = sum(r["passed"] for r in rs)
+                out = {"date": date, "model": model, "judge": judge_s, "condition": cond,
+                       "passed": passed, "total": len(rs), "pass_rate": round(passed / len(rs), 3)}
+                if note:
+                    out["note"] = note
+                out.update({"cases": [{k: r.get(k) for k in ("case", "type", "repeat", "passed")} for r in rs], "raw": raw})
+                core.dump_json(out, s.path / "tests" / "results" / f"{date}-{cond}.json")
+                break
+
+
+def judge_agreement(results: list[dict]) -> dict:
+    """Överensstämmelse mellan ny och ursprunglig bedömning (godkänt/underkänt), totalt och per villkor och falltyp."""
+    def agg(rs):
+        rs = [r for r in rs if is_valid(r) and "original" in r]
+        n = len(rs)
+        if not n:
+            return {"n": 0}
+        both = sum(1 for r in rs if r["passed"] and r["original"]["passed"])
+        neither = sum(1 for r in rs if not r["passed"] and not r["original"]["passed"])
+        new_only = sum(1 for r in rs if r["passed"] and not r["original"]["passed"])
+        orig_only = sum(1 for r in rs if not r["passed"] and r["original"]["passed"])
+        po = (both + neither) / n
+        p_new, p_orig = (both + new_only) / n, (both + orig_only) / n
+        pe = p_new * p_orig + (1 - p_new) * (1 - p_orig)
+        kappa = round((po - pe) / (1 - pe), 3) if pe < 1 else None
+        return {"n": n, "agreement": round(po, 3), "kappa": kappa, "pass_rate_new": round(p_new, 3), "pass_rate_original": round(p_orig, 3),
+                "both_pass": both, "both_fail": neither, "only_new_pass": new_only, "only_original_pass": orig_only}
+    conds = sorted({r["condition"] for r in results})
+    types = sorted({r["type"] for r in results})
+    return {"total": agg(results), "by_condition": {c: agg([r for r in results if r["condition"] == c]) for c in conds},
+            "by_type": {t: agg([r for r in results if r["type"] == t]) for t in types}}
 
 
 def is_valid(r: dict) -> bool:
