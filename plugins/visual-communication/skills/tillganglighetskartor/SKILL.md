@@ -4,7 +4,7 @@ description: Gör tillgänglighets- och restidskartor för kommuner och regioner
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -56,7 +56,7 @@ Skripten gör inga nätverksanrop. Vägnät hämtas av användaren (t.ex. export
 
 ## Utan verktyg
 
-Rita ingen karta och räkna inte fram avstånd mellan platser du inte har koordinater för. Leverera i stället: frågeställning och mått, förslag på gränser med motivering, datakällor med licens, metodval med begränsningar, en mall för täckningstabellen, formler (avstånd fågelvägen mellan SWEREF-koordinater är √(ΔE² + ΔN²) meter) och en färdig specifikation. Har användaren gett koordinater och befolkning för ett fåtal punkter kan du räkna fågelvägen för hand och visa räkningen. Säg tydligt att ingen karta har ritats.
+Detta gäller också när användaren har kodkörning men du själv inte kan köra något i sessionen. Rita ingen karta och räkna inte fram avstånd mellan platser du inte har koordinater för. Ge kommandona till skillens skript (`scripts/avstand.py`, `scripts/tillganglighetskarta.py`) i stället för att skriva ett eget ersättningsskript – egen kod som inte har körts kan ha fel som ingen upptäcker. Leverera i stället, direkt i svaret och inte som ett erbjudande: frågeställning och mått, förslag på gränser med motivering, datakällor med licens, metodval med begränsningar, en mall för täckningstabellen, formler (avstånd fågelvägen mellan SWEREF-koordinater är √(ΔE² + ΔN²) meter), en färdig kartspecifikation (fälten i `references/specifikation.md`) och vad användaren ska kontrollera i den renderade bilden. Har användaren gett koordinater och befolkning för ett fåtal punkter kan du räkna fågelvägen för hand och visa räkningen. Säg tydligt att ingen karta har ritats.
 
 ## Metodval
 
@@ -87,6 +87,8 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: metod och antaganden i bil
 - Analytiker granskar befolkningsunderlag och tolkning innan kartan används i beslut om lokalisering eller nedläggning.
 
 ## Samverkan
+
+När frågan kombinerar *var* en grupp bor med *hur långt* den har till service: dela upp arbetet. `deso-regso-kartor` gör koropleten över andelen i gruppen per område, den här skillen beräknar avstånden, och båda bygger på samma områdesextrakt så att måtten kan kopplas per område. Föreslå `statistikvisualisering` för täckningsdiagrammet och `rojanderiskbedomning` om egna data med små tal ingår.
 
 - `deso-regso-kartor` levererar områdesextraktet och befolkningskartor per område.
 - `kartvisualisering` för jämförelser mellan kommuner; `statistikvisualisering` för täckningsdiagram i rapporter.

@@ -1,5 +1,5 @@
 id: datakvalitetsgranskning
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Datakvalitetsgranskning
   en: Data quality review
@@ -31,7 +31,7 @@ capability:
 risk:
   class: medel
   notes: Felaktig bedömning kan leda till missvisande jämförelser och beslut. Skillen kräver uttrycklig lämplighetsbedömning och redovisning av vad som faktiskt kontrollerats. Små tal kan röja uppgifter om enskilda; skillen flaggar risken men gör inte den formella röjandekontrollen. Skriptet läser endast en lokal fil och gör inga nätverksanrop.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -46,4 +46,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 12 av 14 testfall godkända (86 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.1.1, date: 2026-12-11, change: "Förtydligat att röjanderisken ska motiveras med vad som skulle röjas, ny grundregel om att skilja datafel, slump och verklig förändring med hänvisning till statistisk-analys, och att profileringsrapporten innehåller exempelvärden som ska granskas innan den delas."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version med profileringsskript."}

@@ -4,7 +4,7 @@ description: Analyserar och prioriterar AI-användningsfall i offentlig sektor m
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -20,6 +20,8 @@ Hjälper dig att avgöra om – och i så fall hur – AI kan lösa ett verkligt
 - Granskning av ett leverantörsförslag: löser det ett problem vi faktiskt har?
 
 **Inte för:** fullständig klassning enligt AI-förordningen och riskregister (`ai-riskbedomning`), test av en befintlig AI-lösning (`ai-agentutvardering`), analys av regelstyrda processer som kanske ska automatiseras utan AI (`automatiseringsanalys`), skrivande av prompter (`promptdesign`), övergripande AI-strategi (`ai-strategi`) eller mognadsbedömning (`ai-mognadsbedomning`), samhällsekonomisk kalkyl (`kostnadsnyttoanalys`) och uppföljning av nyttor efter införande (`nyttorealisering`).
+
+**Val av leverantör eller produkt** ("vilken AI-leverantör är bäst?"): rangordna inte leverantörer och utse ingen vinnare. Förklara att valet beror på användningsfallet, kraven (dataskydd, informationssäkerhet, integration, kostnad) och upphandlingen. Erbjud att formulera användningsfallet och de krav som kan ligga till grund för en upphandling, och hänvisa till `kravspecifikation` och `upphandlingsforberedelse` för själva kravställningen och upphandlingen.
 
 ## Grundregler
 
@@ -76,7 +78,7 @@ För flera idéer: bedöm varje idé på nytta, genomförbarhet och risk med mot
 
 ## Leverans
 
-1. **Kort bedömning** överst: rekommenderad väg (pilot, förberedelse, alternativ utan AI, avstå) med de två–tre viktigaste skälen. Det är ett underlag, inte ett beslut.
+1. **Kort bedömning** överst: rekommenderad väg (pilot, förberedelse, alternativ utan AI, avstå) med de två–tre viktigaste skälen. Det är ett underlag, inte ett beslut. Ber användaren dig att bestämma åt beslutsfattarna: säg kort att beslutet fattas av dem (till exempel ledningsgruppen), och ge sedan ändå en tydlig rekommendation – vilken idé ni föreslår att de börjar med, varför och vad som talar emot – formulerad som förslag, så att beslutet blir lätt att fatta.
 2. **Analys per användningsfall** enligt `templates/anvandningsfallsanalys.md`.
 3. **Pilotplan** när en pilot föreslås (`templates/pilotplan.md`).
 4. **Portföljöversikt** när flera idéer jämförs: tabell med delbedömningar och grupp.

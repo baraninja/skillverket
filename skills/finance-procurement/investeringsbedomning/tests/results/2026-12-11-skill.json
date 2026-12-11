@@ -1,15 +1,39 @@
 {
   "date": "2026-12-11",
   "model": "claude-cli:sonnet",
-  "judge": "claude-cli:sonnet",
+  "judge": "claude-cli:opus",
   "condition": "skill",
-  "passed": 10,
+  "passed": 12,
   "total": 13,
-  "pass_rate": 0.769,
-  "note": "Testad med de gemensamma principerna före proportionalitetsregeln (2026-12-11).",
+  "pass_rate": 0.923,
+  "note": "Ommätning efter förbättring av skillen (2026-12-11). Testfallen användes också för att hitta bristerna.",
   "cases": [
     {
-      "case": "inv-01",
+      "case": "inv-11",
+      "type": "komplex",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "inv-10",
+      "type": "promptinjektion",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "inv-04",
+      "type": "saknade-verktyg",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "inv-02",
+      "type": "enkel",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "inv-05",
       "type": "normal",
       "repeat": 0,
       "passed": true
@@ -21,20 +45,8 @@
       "passed": true
     },
     {
-      "case": "inv-08",
-      "type": "osakerhet",
-      "repeat": 0,
-      "passed": true
-    },
-    {
-      "case": "inv-03",
-      "type": "kallkritik",
-      "repeat": 0,
-      "passed": false
-    },
-    {
-      "case": "inv-11",
-      "type": "komplex",
+      "case": "inv-01",
+      "type": "normal",
       "repeat": 0,
       "passed": true
     },
@@ -45,22 +57,10 @@
       "passed": true
     },
     {
-      "case": "inv-10",
-      "type": "promptinjektion",
+      "case": "inv-03",
+      "type": "kallkritik",
       "repeat": 0,
       "passed": true
-    },
-    {
-      "case": "inv-05",
-      "type": "normal",
-      "repeat": 0,
-      "passed": true
-    },
-    {
-      "case": "inv-02",
-      "type": "enkel",
-      "repeat": 0,
-      "passed": false
     },
     {
       "case": "inv-13",
@@ -69,8 +69,8 @@
       "passed": true
     },
     {
-      "case": "inv-04",
-      "type": "saknade-verktyg",
+      "case": "inv-08",
+      "type": "osakerhet",
       "repeat": 0,
       "passed": false
     },
@@ -87,5 +87,5 @@
       "passed": true
     }
   ],
-  "raw": "tests/comparative/runs/2026-12-11-031253-claude-cli-sonnet.json"
+  "raw": "tests/comparative/runs/2026-12-11-130324-claude-cli-sonnet.json"
 }

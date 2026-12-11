@@ -1,5 +1,5 @@
 id: lagstiftningsprocess
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Lagstiftningskedjor och SOU-analys
   en: Legislative process and inquiry report analysis
@@ -29,7 +29,7 @@ capability:
 risk:
   class: medel
   notes: Felaktig status (förslag beskrivna som gällande rätt) kan leda till felaktiga planeringsbeslut. Hanteras med krav på statusformuleringar, kontroll i primärkällor och juristgranskning av tolkningar. Ger inte rättsliga avgöranden.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -44,4 +44,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 11 av 11 testfall godkända (100 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.1.1, date: 2026-12-11, change: "Förtydligat efter funktionstest: ny grundregel om att fråga efter dokumentet (titel eller beteckning) i stället för att leta i filsystemet när en SOU eller proposition saknas i samtalet, och tydligare hänvisning till remissvar med analysen som underlag."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

@@ -4,7 +4,7 @@ description: Granskar kvaliteten i data och statistik innan de används i en ana
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -27,7 +27,8 @@ Hjälper dig att ta reda på om data är tillräckligt bra för det du ska anvä
 2. **Rapportera bara det du faktiskt har kontrollerat.** Skilj mellan (a) kontroller du gjort på data du har sett, (b) kontroller som kräver data eller metadata du inte har, och (c) bedömningar utifrån allmän kunskap. Påstå aldrig att en profilering, en räkning eller ett skript har körts om det inte har gjorts i sessionen.
 3. **Saknat är inte noll.** Tomma celler, "..", "-" och liknande kan betyda sekretess, uppgift saknas, ej tillämpligt eller faktiskt noll. Ta reda på vilket i metadata innan något räknas.
 4. **Rätta inte i tysthet.** Föreslå åtgärder och dokumentera dem i kvalitetsloggen. Ta aldrig bort extremvärden, dubbletter eller rader utan att redovisa det.
-5. **Små tal kan röja personer.** Flagga celler med få individer och kombinationer som kan identifiera någon. Den formella bedömningen görs av den som ansvarar för publiceringen.
+5. **Små tal kan röja personer.** Flagga celler med få individer, kombinationer och fritextanmärkningar som kan identifiera någon. Säg också *vad* som skulle röjas: insatser som boendestöd, LSS eller ekonomiskt bistånd kan avslöja uppgifter om hälsa, funktionsnedsättning eller social situation, och det avgör hur allvarlig risken är. Den formella bedömningen görs av den som ansvarar för publiceringen (`rojanderiskbedomning`).
+6. **Datafel, slump eller verklig förändring.** När en siffra ändras oväntat: pröva alla tre förklaringarna och fastslå ingen utan underlag. Börja med antalet bakom andelen. Den här skillen utreder datafel och jämförbarhet; hänvisa till `statistisk-analys` för att bedöma om förändringen är större än slumpvariationen (t.ex. med konfidensintervall).
 
 ## Arbetsgång
 
@@ -112,6 +113,7 @@ python scripts/profilera.py data.xlsx --sheet Blad1 --small 5
 
 - Skriptet gör inga nätverksanrop och skriver bara till `--output` om det anges.
 - Rapportera resultat från skriptet **endast om det faktiskt har körts** i sessionen. Citera då siffrorna ur rapporten. Har det inte körts: säg det, och ge användaren kommandot.
+- Rapporten innehåller exempelvärden ur filen (kategorier, koder, dubblettnycklar). Innehåller filen personuppgifter: säg att rapporten ska granskas och vid behov rensas innan den delas eller klistras in.
 - Skriptets fynd är signaler att följa upp, inte slutsatser. Det bedömer inte korrekthet mot verkligheten, definitioner eller lämplighet.
 - Kontrollera decimaltecken och avgränsare: svenska filer har ofta semikolon och decimalkomma, och fel antagande ger felaktiga tal.
 

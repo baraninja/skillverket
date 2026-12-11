@@ -27,7 +27,7 @@ I testkörningen 11 december 2026 svarade Claude Sonnet och bedömde också sina
 | Granskad | Metodiken är granskad av en namngiven person med relevant kompetens. | Mänskligt metodgranskad, Plattformstestad |
 | Rekommenderad | Godkänd för pilot eller produktion efter dokumenterad prövning. | Rekommenderad för pilot, Produktionsklar |
 
-I december 2026 är ungefär två tredjedelar av skillsen på nivån **Testad** och resten på nivån **Exempel**. Ingen skill är ännu granskad av människa.
+I december 2026 är nästan alla skills på nivån **Testad**. De övriga är på nivån **Exempel**. Ingen skill är ännu granskad av människa.
 
 ## Statusnivåer i detalj
 

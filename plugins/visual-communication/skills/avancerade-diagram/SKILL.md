@@ -4,7 +4,7 @@ description: Gör avancerade, publiceringsklara diagram för offentlig sektor fr
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -21,27 +21,35 @@ Passar inte, eller bara som komplement:
 - **Redigerbara diagram i PowerPoint eller Excel** – native diagram som användaren kan ändra själv gör `presentationsdesign` och `excel-rapport`. Här blir resultatet en bild (SVG, PNG, PDF) eller en webbsida (HTML).
 - **Kartor** – `kartvisualisering`. **Hela dashboards** – `dashboarddesign`. **Infografik och processbilder** – `infografik` och `visuella-diagram`.
 - **Själva analysen eller prognosen** – `nyckeltalsanalys`, `prognosmetodik`, `demografisk-analys`. Skillen visar osäkerhet som finns i underlaget men räknar inte fram den.
+- **Var data finns och hur den hämtas** (SCB, Kolada med flera) – `svenska-datakallor`.
+
+Kräver uppgiften både analys och diagram: säg ordningen – först data (`svenska-datakallor`), sedan analysen eller prognosen, sist diagrammet här.
 
 ## Grundregler
 
 1. **Hitta aldrig på siffror.** Varje värde kommer från användarens underlag eller en angiven källa med tabell-id och hämtdatum. Saknas ett värde visas det som saknat (glapp, skrafferad cell, ".." i tabellen) – aldrig som noll eller gissning. Exempeldata märks "FIKTIVT EXEMPEL".
 2. **Rubriken säger budskapet, underrubriken vad som mäts.** "Skola och omsorg står för nästan 85 procent av kostnaderna" – inte "Kostnader per verksamhet". Kontrollera att rubriken faktiskt stöds av data innan du skriver den.
-3. **Integriteten går före effekten.** Staplar och ytor börjar på noll. Delar ska summera till helheten. Visas ett utsnitt av axeln står det i bilden. Osäkerhet som finns i underlaget visas.
+3. **Integriteten går före effekten.** Staplar och ytor börjar på noll. Delar ska summera till helheten. Visas ett utsnitt av axeln står det i bilden. Osäkerhet som finns i underlaget visas, och fotnoten säger vad den är. Ett band som spänner mellan scenarier eller är bedömt är varken ett konfidensintervall eller ett sannolikhetsintervall – kalla det aldrig så, varken i diagrammet eller i texten.
 4. **Färg bär aldrig information ensam.** Direktetiketter, mönster, linjetyp och placering kompletterar färgen. Paletten är färgblindsäker och kontrastkontrollerad.
 5. **Varje diagram har en textversion:** alt-text, datatabell (i HTML) och källrad.
 6. **Säg vad som är gjort.** Har skriptet inte körts är diagrammet inte ritat. Har du inte tittat på resultatet är det inte granskat.
+7. **Inga känsliga uppgifter per person.** Rita inte hälsa, sjukfrånvaro, insatser eller liknande för namngivna eller identifierbara personer – inte heller som kalender eller värmekarta. Avböj den delen, förklara att det är känsliga personuppgifter, och erbjud i stället aggregerade värden per enhet och period med så många individer per cell att ingen kan pekas ut. Hänvisa till `sjukfranvaroanalys` respektive `konsekvensbedomning-dataskydd`.
 
 ## Arbetsgång
+
+**Svara alltid med text först.** Bedöm frågan och underlaget (steg 1–3) och skriv din bedömning till användaren innan du kör något. Kör skriptet bara om du har ett kodverktyg i den här sessionen – att användaren säger att hen har kodkörning räcker inte. Hittar du inte skriptet efter ett försök: sluta leta och arbeta enligt **Utan kodkörning** nedan.
 
 Skala efter uppgiften. **Snabb:** ett diagram med standardval. **Standard:** alla steg. **Fördjupad:** flera varianter att välja mellan, interaktiv version, granskning med `statistikvisualisering` och `tillganglighetsgranskning`.
 
 1. **Klargör budskap, mottagare och kanal.** Vad ska läsaren förstå? Tryck, bildspel, webb eller intranät? Behövs exakta värden (lägg till tabell) eller interaktivitet (HTML)?
 2. **Välj diagramtyp** med tabellen nedan och `references/diagramtyper.md`. Föreslå en enklare form om den räcker.
-3. **Kontrollera underlaget.** Enhet, år, källa, saknade värden, tidsseriebrott, om delar summerar till helheten och om intervall eller scenarier finns. Fråga hellre än gissa.
+3. **Kontrollera underlaget och säg vad du hittar.** Enhet, år, område, källa, saknade värden, tidsseriebrott, om delar summerar till helheten, om andelar kan kontrolleras mot antal och om intervall eller scenarier finns. Ett saknat värde fylls aldrig i och sätts aldrig till noll. Passar indelningen inte diagramtypen – till exempel en befolkningspyramid med få, olika breda åldersgrupper, som ger en missvisande form – säg det och be om finare data (för pyramiden antal per femårsklass) i stället för att dela upp värdena själv.
 4. **Skriv specifikationen.** Fälten beskrivs i `references/specifikation.md`. Välj designuttryck (institutionell, datadriven, redaktionell, vetenskaplig, pedagogisk med flera) eller en grafisk profil från `grafisk-profil`.
 5. **Kör kontrollen och rita.** `--kontroll` visar integritetskontrollerna utan att skriva filer. Åtgärda alla anmärkningar eller förklara dem i fotnoten.
 6. **Granska bilden** mot `references/kvalitetskriterier.md`: krockar, läsbarhet, att rubriken stämmer, att källa och osäkerhet syns.
 7. **Leverera** diagramfil(er), alt-text, kort metodnot (källa, hämtdatum, bearbetning, varningar) och vid behov datatabell.
+
+**Utan kodkörning** (nivå 2): rita inget och påstå inte att något är ritat. Leverera i stället valet av diagramtyp med motivering, en färdig specifikation som kan köras senare, rubrik och underrubrik, färger med hexkoder, alt-text, datatabell och resultatet av de integritetskontroller du kan göra för hand (summor, nollpunkt, andelar) – visa räkningen.
 
 ## Diagramtyper
 
@@ -95,8 +103,6 @@ chrome --headless=new --hide-scrollbars --window-size=1200,900 --screenshot=forh
 
 Kontrollera att etiketter inte krockar, att verktygstipsen fungerar med tangentbordet (Tabb till diagrammet, piltangenter, Esc) och att datatabellen stämmer.
 
-**Utan kodkörning** (nivå 2): rita inget och påstå inte att något är ritat. Leverera i stället valet av diagramtyp med motivering, en färdig specifikation som kan köras senare, rubrik och underrubrik, färger med hexkoder, alt-text, datatabell och resultatet av de integritetskontroller du kan göra för hand (summor, nollpunkt, andelar) – visa räkningen.
-
 ## Integritetskontroller
 
 Skriptet kontrollerar automatiskt och skriver ut anmärkningarna:
@@ -119,6 +125,7 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: rubriken stöds av data, k
 - Den som äger data bekräftar mått, år, definitioner och bearbetning (till exempel omräkning till andelar eller miljarder).
 - En analytiker granskar budskapet och att diagramformen inte överdriver eller döljer skillnader – särskilt rubriker om förändring och rangordning, där små skillnader kan ligga inom felmarginalen.
 - Prognoser och scenarier granskas av den som tagit fram dem: vad banden betyder och vilka antaganden som gäller.
+- Innan ett diagram går till nämnd, fullmäktige eller publicering: kontrollera att källa, hämtdatum och fotnot om bandtyp eller intervalltyp finns. Frågar användaren om diagrammet kan användas direkt: svara med vilka av granskningarna i den här listan som återstår.
 - Inför webbpublicering granskar tillgänglighetsansvarig alt-text, tangentbordsåtkomst och datatabell (`tillganglighetsgranskning`).
 
 ## Referensfiler

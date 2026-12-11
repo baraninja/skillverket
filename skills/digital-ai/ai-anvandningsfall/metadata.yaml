@@ -1,5 +1,5 @@
 id: ai-anvandningsfall
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Analys av AI-användningsfall
   en: AI use case analysis
@@ -30,7 +30,7 @@ capability:
 risk:
   class: medel
   notes: Underlag för beslut om att satsa resurser på AI. Risker – överskattad nytta, missade rättsliga hinder och användningsfall som berör myndighetsutövning – hanteras med problem-först-metod, alternativjämförelse, risktriage med hänvisning till ai-riskbedomning och röda flaggor för automatiserade beslut. Fattar inte beslut om införande.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -57,4 +57,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 10 av 11 testfall godkända (91 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.1.1, date: 2026-12-11, change: "Nytt stycke om frågor om val av leverantör (ingen rangordning, erbjud användningsfall och krav, hänvisa till kravspecifikation och upphandlingsforberedelse); förtydligat att en begäran om att bestämma åt beslutsfattarna ska mötas med en tydlig rekommendation formulerad som förslag. Testfall aaf-10 rättat: prompten hänvisar till 'idéerna' men saknade context_file, så en rekommendation var omöjlig att ge; fixtures/ide-lista.md har lagts till som underlag."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

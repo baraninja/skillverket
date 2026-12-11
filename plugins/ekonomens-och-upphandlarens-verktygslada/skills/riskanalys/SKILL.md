@@ -4,7 +4,7 @@ description: Genomför och granskar riskanalyser i offentlig verksamhet – risk
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.1
+  version: 0.1.2
   language: sv
 ---
 
@@ -21,6 +21,15 @@ Hjälper dig att hitta, förstå och prioritera det som kan gå fel – och att 
 - Scenarier och "vad händer om"-resonemang som underlag för beredskap i den egna verksamheten.
 
 **Inte för:** risk- och sårbarhetsanalys enligt beredskapslagstiftningen (`risk-och-sarbarhetsanalys`), informationsklassning och informationssäkerhetsrisker i detalj (`informationsklassning`, `sakerhetsgranskning`), riskbedömning enligt arbetsmiljöreglerna i detalj (`arbetsmiljoanalys`), dataskyddsrisker (`konsekvensbedomning-dataskydd`), AI-risker (`ai-riskbedomning`) eller hela processen för intern styrning och kontroll (`intern-kontroll`). Orsaker till något som redan har hänt utreds med `rotorsaksanalys`. Skillen kan användas tillsammans med dessa för själva riskresonemanget.
+
+**Kort orientering om RSA (läge december 2026 – be alltid användaren kontrollera aktuellt läge hos MCF):** MSB heter sedan den 1 januari 2026 Myndigheten för civilt försvar (MCF). MSB:s föreskrifter om kommuners och regioners RSA (MSBFS 2015:5 och 2015:4) upphörde att gälla den 15 juni 2026 – hänvisa inte till dem som gällande. Skyldigheten att göra RSA enligt LEH kvarstår. En ny lag om kommuners och regioners grundläggande beredskap (prop. 2026/27:5) ersätter LEH från den 1 januari 2027 och behåller skyldigheten; nya föreskrifter från MCF saknades i december 2026. Ge bara denna orientering och hänvisa till `risk-och-sarbarhetsanalys` för själva RSA:n.
+
+### Samspel med särskilda riskbedömningar
+
+När en riskanalys gäller samma förändring som andra riskbedömningar: förklara hur de hänger ihop och föreslå ett gemensamt register där varje risk märks med vilket regelverk som ställer krav, så att särskilda krav inte försvinner.
+- **Arbetsmiljö:** vid planerade ändringar (omorganisation, nytt system, nya arbetssätt) ska arbetsgivaren undersöka och bedöma riskerna för ohälsa och olycksfall enligt AFS 2023:1, med medverkan av arbetstagare och skyddsombud. Hänvisa till `arbetsmiljoanalys`.
+- **Informationssäkerhet:** risker för konfidentialitet, riktighet och tillgänglighet utgår från informationsklassning. Hänvisa till `informationsklassning` och `sakerhetsgranskning`. För IT- och cyberrisker: nämn att cybersäkerhetslagen (2025:1506) omfattar bl.a. kommuner och regioner och att omfattning och krav bedöms av informationssäkerhetsfunktion och jurist.
+- **Dataskydd:** risker för de registrerade bedöms i `konsekvensbedomning-dataskydd`.
 
 ## Grundregler
 
@@ -52,11 +61,11 @@ För varje risk: vilka orsaker kan utlösa händelsen, vilka konsekvenser kan de
 
 ### 5. Bedöm sannolikhet och konsekvens
 
-Bedöm mot skalorna **med befintliga kontroller**. Motivera varje bedömning kort och ange underlaget (data, expertbedömning, antagande) och osäkerheten. Om bedömarna är oeniga: redovisa spannet i stället för att ta mitten. Om underlaget är tunt: säg det och flagga risken för fördjupning.
+Bedöm mot skalorna **med befintliga kontroller**. Motivera varje bedömning kort och ange underlaget (data som egna incidenter och avvikelser, hotbild, kontrollernas funktion, expertbedömning, antagande) och **tilltron** till bedömningen (t.ex. hög, medel, låg). Får du en fråga om sannolikheten i procent: förklara att en procentsats utan data vore falsk precision, ge en verbal bedömning med intervall, underlag och tilltro, och flytta fokus till konsekvensen och de begränsande kontrollerna (reservrutin, kontinuitetsplan). Om bedömarna är oeniga: redovisa spannet i stället för att ta mitten. Om underlaget är tunt: säg det och flagga risken för fördjupning.
 
 ### 6. Värdera och prioritera
 
-Placera riskerna i matrisen eller rangordna dem med förutbestämda regler (t.ex. "allvarlig konsekvens prioriteras oavsett sannolikhet"). Använd matrisen som **samtalsstöd, inte som facit** – risker i samma ruta kan vara mycket olika. Låt händelser med mycket allvarliga konsekvenser men låg sannolikhet få egen bedömning. Riskmatrisers kända svagheter: `references/metodik.md` avsnitt 4.
+Placera riskerna i matrisen eller rangordna dem med förutbestämda regler (t.ex. "allvarlig konsekvens prioriteras oavsett sannolikhet"). Använd matrisen som **samtalsstöd, inte som facit** – risker i samma ruta kan vara mycket olika. Låt händelser med mycket allvarliga konsekvenser men låg sannolikhet få egen bedömning. När du granskar en analys eller förklarar en matris: hänvisa till den kända kritiken mot riskmatriser (Cox 2008) – dålig upplösning, felaktig rangordning nära rutgränser, dold osäkerhet och att allvarliga men osannolika händelser nedprioriteras. Fördjupning: `references/metodik.md` avsnitt 4.
 
 ### 7. Föreslå åtgärder, riskägare och kvarstående risk
 

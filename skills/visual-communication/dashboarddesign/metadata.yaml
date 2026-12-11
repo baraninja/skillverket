@@ -1,5 +1,5 @@
 id: dashboarddesign
-version: 0.1.1
+version: 0.1.2
 name:
   sv: Dashboards för verksamhetsuppföljning
   en: Dashboards for performance monitoring
@@ -88,5 +88,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.2, date: 2026-12-11, change: "Tydligare SKILL.md: svara i text före skriptkörning, mål kan inte letas fram och mått utan beslutade mål visas utan status, ny grundregel om motstridiga värden mellan källor, hänvisning till svenska-datakallor och ordning när måtten saknas, samt att alla granskningsroller räknas upp inför publicering."}
   - {version: 0.1.1, date: 2026-12-09, change: "Preliminära värden i månadsdata: märkning, när de blir slutliga och dataägare."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version med metod, skript för interaktiv HTML-dashboard, Excel-anvisningar för Copilot och demos med Kolada-data och ett fiktivt exempel."}

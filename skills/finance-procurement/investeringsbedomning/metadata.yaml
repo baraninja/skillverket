@@ -1,5 +1,5 @@
 id: investeringsbedomning
-version: 0.1.0
+version: 0.2.0
 name:
   sv: Investeringsbedömning
   en: Investment appraisal
@@ -30,7 +30,7 @@ capability:
 risk:
   class: medel
   notes: Underlag för beslut om stora resurser. Beräkningar görs bara med kodverktyg; parametrar ska ha källa och år; redovisningsfrågor avgörs av redovisningsansvarig.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -45,4 +45,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.2.0, date: 2026-12-11, change: "Status funktionellt testad: 12 av 13 testfall godkända (92 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.2.0, date: 2026-12-11, change: "Grundregel 1 omskriven: utan kalkylverktyg ska modellen inte försöka anropa verktyg eller leta efter filer utan säga att exakta värden inte räknats och leverera formler, kalkylbladsstruktur och märkt överslag (den tidigare formuleringen 'beräkna bara med verktyg' ledde till verktygsloopar utan svar). Nya avsnitt i SKILL.md: formler och kalkylbladsstruktur, och granskning av befintlig kalkyl (saknade löpande kostnader, osäkrade besparingar och arbetsrätt, IRR och pay-back otillräckliga, känslighetsanalys, reviderad struktur)."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

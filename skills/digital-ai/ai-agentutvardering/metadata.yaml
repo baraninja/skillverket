@@ -1,5 +1,5 @@
 id: ai-agentutvardering
-version: 0.1.0
+version: 0.1.1
 name:
   sv: AI-agentutvärdering
   en: AI agent evaluation
@@ -58,11 +58,12 @@ sources:
   - promptfoo
   - regeringen-pm-digitaliseringsmyndigheten-2026
 upstream: []
-related: [ai-riskbedomning, ai-konsekvensbedomning, ai-anvandningsfall, agentdesign, promptdesign, rag-utvardering, konsekvensbedomning-dataskydd, sakerhetsgranskning, statistisk-analys, kravspecifikation, beslutsunderlag]
+related: [ai-riskbedomning, ai-konsekvensbedomning, ai-anvandningsfall, agentdesign, promptdesign, rag-utvardering, konsekvensbedomning-dataskydd, sakerhetsgranskning, statistisk-analys, kravspecifikation, beslutsunderlag, tjansteskrivelse]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-11, change: "Nytt stycke om samverkan när utvärderingen ska vidare till tjänsteskrivelse, beslutsunderlag, DPIA och riskbedömning; utan verktyg levereras körinstruktion, resultatmall och osäkerhetsberäkning, och ramverk som promptfoo och inspect_ai nämns som valfria; vägledning om att tolka biastester, inklusive att gruppsignaler kan samverka (även i references/metodik.md)."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version. AI-förordningens tillämpningsdatum enligt förordning (EU) 2026/1744."}

@@ -1,5 +1,5 @@
 id: avancerade-diagram
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Avancerad datavisualisering
   en: Advanced data visualisation
@@ -77,7 +77,7 @@ capability:
 risk:
   class: medel
   notes: Diagram påverkar hur skillnader, prognoser och osäkerhet uppfattas i beslutsunderlag. Skillen kontrollerar summor, nollpunkt och andelar, kräver att osäkerhet och antaganden visas och att rubriken stöds av data, men budskap och tolkning ska granskas av en människa. Skripten läser bara lokala filer, gör inga nätverksanrop och raderar inget.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -92,4 +92,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 14 av 14 testfall godkända (100 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.1.1, date: 2026-12-11, change: "Tydligare SKILL.md: svara i text före skriptkörning och sluta leta efter skriptet utan kodverktyg, flyttat avsnittet Utan kodkörning in i arbetsgången, ny grundregel om känsliga uppgifter per person, kontroll av åldersindelning och saknade värden i underlaget, scenarioband är inte konfidensintervall, hänvisning till svenska-datakallor och checkpunkter före nämnd eller publicering."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version med 14 diagramtyper, SVG/HTML/PNG/PDF, integritetskontroller, alt-text och demos med SCB- och Kolada-data."}

@@ -1,5 +1,5 @@
 id: deso-regso-kartor
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Kartor på DeSO och RegSO
   en: Maps on Swedish small statistical areas (DeSO and RegSO)
@@ -80,7 +80,7 @@ capability:
 risk:
   class: medel
   notes: Kartor på små områden kan stigmatisera bostadsområden och röja uppgifter om enskilda när egna verksamhetsdata används. Skillen kräver versionskontroll, normalisering, synliga skyddade och undertryckta värden, prövning mot organisationens röjanderegel och mänsklig granskning av formuleringar. Skripten läser bara lokala filer, gör inga nätverksanrop och raderar inget.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -95,4 +95,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 13 av 14 testfall godkända (93 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.1.1, date: 2026-12-11, change: "Förtydligat att år ska efterfrågas, att extraktets antal områden och förenkling ska redovisas, att metodnoten levereras som färdig text och att rojanderiskbedomning nämns vid kombinerade uppdrag med egna data."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version med extrakt ur SCB:s GeoPackage, kodtolkning, koroplet och översiktskarta med röjandeprövning samt demos med SCB-data för Uppsala kommun."}

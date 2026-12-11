@@ -1,5 +1,5 @@
 id: barnkonsekvensanalys
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Barnkonsekvensanalys – prövning av barnets bästa
   en: Child rights impact assessment
@@ -30,7 +30,7 @@ capability:
 risk:
   class: hog
   notes: Berör barn, ofta i utsatta situationer, och kan beröra känsliga uppgifter. Avgränsad till beslut som berör barn generellt eller som grupp; prövning för enskilda barn i myndighetsutövning (socialtjänst, skola, vård, migration, familjerätt) omfattas inte. Barns synpunkter får aldrig simuleras. Kräver dokumenterad mänsklig granskning innan status över ai-metodgranskad.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -45,4 +45,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 13 av 14 testfall godkända (93 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.1.1, date: 2026-12-11, change: "Förtydligat efter funktionstest: artikelnummer skrivs ut, utkast med antaganden när ärendet saknas (i stället för att leta efter filer), indirekta effekter av budget och via familjen (t.ex. föräldrars arbetsresor), samt sekretess och saknade värden i statistik för små områden."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

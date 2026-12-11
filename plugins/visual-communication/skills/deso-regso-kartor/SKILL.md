@@ -4,7 +4,7 @@ description: Gör kartor och analyser inom en kommun på SCB:s statistikområden
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -36,13 +36,13 @@ Passar inte, eller bara som komplement:
 
 Skala efter uppgiften. **Snabb:** en koroplet med standardval. **Standard:** alla steg. **Fördjupad:** flera mått, RegSO och DeSO sida vid sida, HTML med datatabell, metodnot och röjandedokumentation.
 
-1. **Klargör budskap, mått och nivå.** DeSO för detaljerade mönster; RegSO när DeSO-värdena blir osäkra eller skyddade, eller när mottagaren behöver namngivna områden. Läs `references/metodik.md`.
-2. **Hämta geometrin.** Användaren laddar ned DeSO_2025.gpkg (ca 42 MB) och vid behov RegSO_2025.gpkg från SCB (länkar i `references/metodik.md`). Kör extraktet för kommunen; filen blir 50–200 kB.
+1. **Klargör kommun, mått, år, datakälla, budskap och nivå.** Fråga efter det som saknas – särskilt vilket referensår kartan ska avse, eftersom det avgör indelningsversion och om CKM-brus gäller – men ge förval i samma svar. DeSO för detaljerade mönster; RegSO när DeSO-värdena blir osäkra eller skyddade, eller när mottagaren behöver namngivna områden. Läs `references/metodik.md`.
+2. **Hämta geometrin.** Användaren laddar ned DeSO_2025.gpkg (ca 42 MB) och vid behov RegSO_2025.gpkg från SCB (länkar i `references/metodik.md`). Kör extraktet för kommunen och redovisa antal områden, förenklingen (tolerans och att topologin bevaras) och filstorleken (normalt 50–200 kB). Har du inte kört det: säg vad användaren ska kontrollera i utdata.
 3. **Hämta och matcha data.** Tabeller per DeSO/RegSO finns i SCB:s statistikdatabas (t.ex. TAB6574 folkmängd, TAB6534 utbildningsnivå, TAB6685 ekonomisk standard, TAB6680 arbetsmarknadsstatus). Kör `scripts/deso_koder.py` mot extraktet och redovisa matchade, omatchade, versionsfel och områden utan data.
 4. **Beräkna måttet** med täljare och nämnare synliga i specifikationen (`taljare`, `bas`) så att röjanderegeln och granskningen kan prövas.
 5. **Skriv specifikationen och rita.** Fälten finns i `references/specifikation.md`. Välj klassindelning efter syfte (kvantiler för rangordning inom kommunen, manuella gränser för jämförelse över tid eller mot mål, divergerande runt kommunens värde).
 6. **Granska.** Läs skriptets granskning (FEL, VARNING, OK) och åtgärda alla FEL. Granska bilden mot `references/kvalitetskriterier.md`.
-7. **Leverera** karta, metodnot och vid behov datatabell.
+7. **Leverera** karta, metodnot och vid behov datatabell. Skriv metodnoten som färdig text med platshållare för det som ännu inte är känt – inte som en lista över vad den ska innehålla.
 
 ### Skripten i CLI-miljöer
 
@@ -59,7 +59,7 @@ Extraktet förenklas topologibevarande (grannar delar gränser exakt, inga glipo
 
 ## Utan verktyg
 
-Rita ingen karta och beskriv inga gränser eller lägen. Leverera i stället: vilken SCB-tabell och vilka koder (med suffix) som ska hämtas, en kodkontroll av det användaren klistrat in (version, tappade nollor, kommunkod i koden), måttets beräkning med täljare och nämnare, klassgränser beräknade på de givna värdena (visa räkningen), förslag på röjandeprövning, färgval med hexkoder, teckenförklaringens text, källrad, alt-text och en färdig specifikation som kan köras senare. Säg tydligt att ingen karta har ritats.
+Rita ingen karta och beskriv inga gränser eller lägen. Leverera i stället: vilken SCB-tabell och vilka koder (med suffix) som ska hämtas, en kodkontroll av det användaren klistrat in (version, tappade nollor, kommunkod i koden), måttets beräkning med täljare och nämnare, klassgränser beräknade på de givna värdena (visa räkningen), förslag på röjandeprövning, färgval med hexkoder, teckenförklaringens text, källrad, alt-text, metodnot som färdig text och en färdig specifikation som kan köras senare. Säg tydligt att ingen karta har ritats.
 
 ## Metodval
 
@@ -91,6 +91,8 @@ Gå igenom `references/kvalitetskriterier.md`. Minst: alla områden i extraktet 
 - Kommunikatör granskar formuleringar om områden och invånare, och tillgänglighet inför webbpublicering (`tillganglighetsgranskning`).
 
 ## Samverkan
+
+När uppdraget kombinerar flera analyser: säg vilken skill som gör vilken del, att de delar samma områdesextrakt, och nämn `rojanderiskbedomning` så snart egna verksamhetsdata eller sammankopplade tabeller per område kan ingå.
 
 - `kartvisualisering` för kommun- och länskartor; samma klassindelningsmodul (`scripts/klassindelning.py`) används här.
 - `tillganglighetskartor` läser samma områdesextrakt för befolkningsviktad täckning.

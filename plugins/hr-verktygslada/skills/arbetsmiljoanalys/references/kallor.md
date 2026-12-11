@@ -48,4 +48,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Prevent är partsgemensamt (Svenskt Näringsliv, LO, PTK) och tillhandahåller kostnadsfria verktyg för systematiskt arbetsmiljöarbete, riskbedömning och OSA
   - Begränsning: Riktar sig främst till privat sektor; verktygen är stöd, inte föreskrifter.
 
-Gäller version 0.1.0 (2026-12-08).
+Gäller version 0.1.1 (2026-12-11).

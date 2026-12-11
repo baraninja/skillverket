@@ -55,4 +55,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Begränsning: Själva cirkuläret kunde inte hämtas; uppgiften är kontrollerad via flera kommuners budgetdokument (bl.a. Danderyd, Orust) som hänvisar till cirkulär 25:14. Räntan ändras årligen – kontrollera aktuellt cirkulär på skr.se. Kommuner beslutar själva vilken ränta de använder.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Gäller version 0.1.0 (2026-12-08).
+Gäller version 0.2.0 (2026-12-11).

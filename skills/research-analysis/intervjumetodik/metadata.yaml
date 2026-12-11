@@ -1,5 +1,5 @@
 id: intervjumetodik
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Intervjumetodik
   en: Interview methodology
@@ -30,7 +30,7 @@ capability:
 risk:
   class: medel
   notes: Intervjuer kan beröra känsliga personuppgifter, barn och personer i utsatt läge. Skillen ger underlag men gör inga slutliga bedömningar av rättslig grund eller etikprövningsplikt.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -45,4 +45,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 11 av 11 testfall godkända (100 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.1.1, date: 2026-12-11, change: "Lyft upp vägledning från references/metodik.md till SKILL.md: hur antalet intervjuer motiveras, att riktmärken är praxis och att mättnad är omdiskuterat; hur en begäran om att transkribera ljudfiler hanteras (säg att det inte går, råd om nivå, godkänd tjänst och kontroll mot ljudet)."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

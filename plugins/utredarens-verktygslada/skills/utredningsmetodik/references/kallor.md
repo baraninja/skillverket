@@ -15,6 +15,9 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: En konsekvensutredning ska beskriva problemet, nollalternativet, alternativa lösningar och det förordade alternativet (6 §)
   - Stöder: Konsekvensutredningen ska analysera kostnader och intäkter för staten, kommuner, regioner, företag och enskilda (7 §)
   - Begränsning: Gäller inte kommittéer tillsatta före 2024-05-06 (där gäller 6–7 §§ i 2007:1244). Statskontoret följer upp regelverket (slutredovisning 2027-04-15) – ändringar kan komma.
+- **Förordning (2007:1244) om konsekvensutredning vid regelgivning (upphävd)**, Upphävd 2024-05-06 genom SFS 2024:183. Regeringen (SFS 2007:1244) (2007) – https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-20071244-om-konsekvensutredning-vid_sfs-2007-1244/
+  - Stöder: Förordningen (2007:1244) är upphävd men 6–7 §§ gäller fortfarande för kommittéer och särskilda utredare tillsatta före 6 maj 2024
+  - Begränsning: Hänvisa inte till 2007:1244 som gällande rätt för nya utredningar eller myndighetsföreskrifter.
 - **Kommunallag (2017:725)**, SFS 2017:725, ändrad t.o.m. SFS 2026:1991. Riksdagen (SFS 2017:725) (2017) – https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/kommunallag-2017725_sfs-2017-725/
   - Stöder: Ärenden som ska avgöras av fullmäktige ska beredas av en nämnd eller fullmäktigeberedning (5 kap. 26 §)
   - Stöder: Nämnderna ska se till att verksamheten bedrivs enligt mål och riktlinjer och att den interna kontrollen är tillräcklig (6 kap. 6 §)
@@ -49,4 +52,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: ESV:s tidigare webbplats esv.se är nedlagd (404 vid kontroll 2026-12-08); stödmaterialet finns på statskontoret.se och forum.statskontoret.se
   - Begränsning: Gamla ESV-länkar och -publikationer kan vara inaktuella; kontrollera att vägledningar flyttats och fortfarande gäller.
 
-Gäller version 0.1.0 (2026-12-08).
+Gäller version 0.1.1 (2026-12-11).

@@ -20,7 +20,7 @@ Skillverket är byggt för svenska kommuner, regioner och myndigheter, och inneh
 ## Bra att veta innan du använder en skill
 
 - **Skills är exempel och stöd för arbete, inte garantier för korrekta resultat.** Testa, granska och anpassa dem till din verksamhet.
-- **Skills har olika mognad.** Ungefär två tredjedelar är i dag på nivån *Testad*: testfallen har körts mot en AI-modell med minst 80 % godkända. Resten är på nivån *Exempel*. Ingen skill är ännu granskad av människa. Mognaden står på varje skill, se [kvalitet och status](#kvalitet-och-status).
+- **Skills har olika mognad.** Nästan alla är i dag på nivån *Testad*: testfallen har körts mot en AI-modell med minst 80 % godkända. De övriga är på nivån *Exempel*. Ingen skill är ännu granskad av människa. Mognaden står på varje skill, se [kvalitet och status](#kvalitet-och-status).
 - **Plattformsstödet varierar.** Det framgår per skill och plattform vad som är paketerat och vad som faktiskt är testat.
 - **Bedöm AI-genererade resultat utifrån uppgiftens karaktär och risk.** Skills ersätter inte professionell bedömning, juridisk prövning eller verksamhetens ansvar. Skills inom juridik, sekretess, dataskydd, personalärenden och beslutsstöd har särskilda begränsningar och kräver mänsklig granskning före skarp användning.
 - **Skillverket är ett självständigt initiativ.** Trots namnet är det ingen myndighet, och det är inte en produkt från eller godkänt av SKR, någon myndighet eller någon AI-leverantör.

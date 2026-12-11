@@ -4,7 +4,7 @@ description: Utformar Power BI-rapporter för kommuner, regioner och myndigheter
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -32,9 +32,10 @@ Passar inte, eller bara som komplement:
 
 1. **Hitta aldrig på siffror, mål eller gränser.** Mål, toleranser och skyddsgränser för små tal kommer från beslutade dokument eller användaren, med källa. Saknas de: lämna dem tomma och fråga. Exempelvärden märks som fiktiva.
 2. **Varje sida besvarar en fråga för en målgrupp.** Översikt före detalj. Ett tal utan jämförelse (mål, föregående period, riket) säger lite.
-3. **Tillgänglighet är ett krav, inte en finputs.** Rapporter som publiceras av offentliga aktörer omfattas av DOS-lagen. Alt-text på allt som bär information, tabbordning, kontrast 4,5:1 för text och 3:1 för grafik, status med symbol och text – inte bara färg.
-4. **Säg vad som är verifierat.** Temat kontrolleras mot Microsofts schema. PBIR-skelettet är experimentellt och ska öppnas och kontrolleras i Power BI Desktop. Påstå aldrig att något har provats i Power BI om det inte har gjorts.
+3. **Tillgänglighet är ett krav, inte en finputs.** Rapporter som publiceras av offentliga aktörer omfattas av DOS-lagen. Ta alltid upp alla fem: alt-text på allt som bär information, tabbordning, rubriker på sidor och visuella element, kontrast (4,5:1 för text, 3:1 för grafik) och att rapporten fungerar i högkontrastläge. Status visas med symbol och text – inte bara färg.
+4. **Säg vad som är verifierat och var det står.** Temat kontrolleras mot Microsofts schema. PBIR-skelettet är experimentellt och ska öppnas och kontrolleras i Power BI Desktop. Påstå aldrig att något har provats i Power BI om det inte har gjorts. Hänvisa påståenden om vad Power BI kan eller tillåter till Microsoft Learn och, för teman, till Microsofts JSON-schema för rapportteman.
 5. **Små tal och personuppgifter.** Radnivåsäkerhet skyddar inte mot röjande av små tal. Redovisa hur små tal skyddas och hänvisa till `rojanderiskbedomning`.
+6. **Prestanda och läsbarhet hänger ihop.** En långsam eller svårläst sida har oftast för många visuella element. Föreslå färre element per sida (flytta detaljer till fördjupningssidor och detaljgenomgång), Prestandaanalys i Power BI Desktop för att hitta det som tar tid, snävare filter (till exempel aktuell period som standard eller Top N i stora tabeller) och stjärnschema. Skillverket rekommenderar importläge för uppföljningsdata som uppdateras månadsvis.
 
 ## Arbetsgång
 
@@ -42,10 +43,10 @@ Skala efter uppgiften. **Snabb:** ett tema eller några mått. **Standard:** ste
 
 1. **Syfte och målgrupp.** Fråga vem som läser, hur ofta, vilka beslut rapporten stöder och vilka frågor varje sida ska besvara. Fråga efter grafisk profil eller välj designuttryck (`visuell-kommunikationsstrategi` hjälper vid val).
 2. **Sidstruktur och visuella element.** Planera sidorna (översikt, fördjupning, detalj, Om data) och välj visuella element efter frågan – se `references/rapportdesign.md`.
-3. **Mått.** Skriv en måttspecifikation (`templates/mattspecifikation.json`) med definition, riktning, format och källa för mål. Mönster och fallgropar: `references/dax-monster.md`.
+3. **Mått.** Skriv en måttspecifikation (`templates/mattspecifikation.json`) med definition, riktning, format och källa för mål. För varje uppföljningsmått: andelar som kvot av summor (aldrig medelvärde av andelar), förändring mot föregående period – i procentenheter för andelar – jämförelse (riket, mål) och status med symbol och text för varje mått som har mål eller riktning. Mönster och fallgropar: `references/dax-monster.md`.
 4. **Datamodell och säkerhet.** Kontrollera att modellen är ett stjärnschema med markerad datumtabell, och om radnivåsäkerhet behövs: `references/datamodell-och-publicering.md`.
-5. **Tema.** Gör temat från profilen eller uttrycket och gå igenom kontrastvarningarna – `references/tema-och-pbir.md`.
-6. **Skiss före bygge.** Gör rapportspecifikationen (`templates/rapportspecifikation.json`) och en skiss. Låt målgruppen och en tillgänglighetskunnig granska skissen.
+5. **Tema.** Gör temat från profilen eller uttrycket och gå igenom kontrastvarningarna – `references/tema-och-pbir.md`. Är profilen inte bifogad: be om den, och gör under tiden ett preliminärt tema från närmaste designuttryck med kontrasttabell, märkt som preliminärt. Bara `name` är obligatoriskt i ett tema, och schemat tillåter inga okända fält på toppnivå.
+6. **Skiss före bygge.** Gör rapportspecifikationen (`templates/rapportspecifikation.json`) och en skiss med alt-text och tabbordning per sida. Leverera skissen i samma svar som planen när syfte och mått är kända – skjut den inte till senare. Föreslå att målgruppen och en tillgänglighetskunnig granskar skissen innan bygget.
 7. **Bygg och granska.** Rapportförfattaren bygger i Power BI Desktop. Gå igenom `references/tillganglighet.md` och `references/kvalitetskriterier.md` före publicering.
 
 ::: plattform cli
@@ -74,6 +75,8 @@ python scripts/pbir_skelett.py rapport.json --tema tema.json --modell ../Modell.
 :::
 
 ## Utan verktyg
+
+Kör skripten bara om du har ett kodverktyg i den här sessionen – att användaren säger att hen har kodkörning räcker inte. Hittar du inte skripten efter ett försök: sluta leta och arbeta enligt det här avsnittet. Skriv alltid din bedömning i text först.
 
 När skript inte kan köras: leverera allt som text och säg tydligt att inga filer har skapats eller kontrollerats av skript.
 - **Rapportplan:** syfte, målgrupp, sidor med fråga, visuella element per sida med mått, dimension, alt-text och tabbordning – i tabellform.

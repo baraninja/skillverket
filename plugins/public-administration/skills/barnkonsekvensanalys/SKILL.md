@@ -4,7 +4,7 @@ description: Stödjer barnkonsekvensanalys och prövning av barnets bästa i bes
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -30,6 +30,8 @@ Skillen gäller **inte** prövning av barnets bästa för ett **enskilt, identif
 2. **Barns röster får inte hittas på.** Skriv aldrig vad barn "tycker" om det inte kommer från en faktisk dialog, enkät eller dokumenterad källa som användaren har lämnat. Föreslå hur barnen kan tillfrågas.
 3. **Inga personuppgifter om barn.** Analysen gäller grupper. Be användaren avidentifiera och aggregera; citat från barn återges utan namn och utan detaljer som gör dem identifierbara.
 4. **Skilj lag, rekommendation och bedömning.** Barnkonventionen är lag; Barnombudsmannens stöd och FN:s allmänna kommentarer är vägledning; analysens slutsatser är bedömningar.
+5. **Skriv ut artikelnumren.** Hänvisa till rättigheterna som "artikel 3", "artikel 12" osv. i löptext och tabeller, inte bara med rubriker som "Barnets bästa". Läsaren ska kunna se vilken artikel som har prövats.
+6. **Saknas ärendet: skriv ändå.** Om användaren ber om ett avsnitt men ärendet eller förslaget inte finns i samtalet eller i bifogade filer, sök inte igenom filsystemet efter det. Fråga kort vilka förändringar som berör barn, och leverera i samma svar ett utkast med märkta antaganden och tomma fält för det som saknas.
 
 ## Arbetsgång
 
@@ -37,7 +39,7 @@ Strukturen följer i stora drag Barnombudsmannens webbstöd för prövning när 
 
 ### 1. Bedöm om och hur omfattande prövningen ska vara
 
-Rör beslutet barn direkt (skola, förskola, fritid, barn som brukare) eller indirekt (trafik, bostäder, budget, vuxnas försörjning, nedläggning av service)? Välj nivå och säg vilken:
+Rör beslutet barn direkt (skola, förskola, fritid, barn som brukare) eller indirekt (trafik, bostäder, budget, vuxnas försörjning, nedläggning av service)? Indirekt påverkan är lätt att missa – förklara den för användaren när den är skälet till att prövning behövs. **Budgetärenden** berör nästan alltid barn indirekt (taxor, bemanning, öppettider, stöd till familjer, lokaler): gör en enklare prövning av helheten och föreslå fördjupad prövning för de enskilda förändringar som berör många barn eller utsatta grupper. Välj nivå och säg vilken:
 
 | Nivå | När | Leverans |
 |---|---|---|
@@ -52,7 +54,7 @@ Rör beslutet barn direkt (skola, förskola, fritid, barn som brukare) eller ind
 
 ### 3. Samla fakta och stäm av mot regelverken
 
-Statistik (antal barn, fördelning – Kolada, SCB, egna system), forskning och erfarenhet, synpunkter från verksamheter som möter barn, gällande lagar som skollagen, socialtjänstlagen, plan- och bygglagen och lokala styrdokument. Redovisa vad som saknas.
+Statistik (antal barn, fördelning – Kolada, SCB, egna system), forskning och erfarenhet, synpunkter från verksamheter som möter barn, gällande lagar som skollagen, socialtjänstlagen, plan- och bygglagen och lokala styrdokument. Redovisa vad som saknas. När du föreslår statistik: ange vilka nyckeltal och källor som är relevanta, att definitionerna skiljer sig mellan källor, och att värden för små områden eller små grupper ofta är sekretessmarkerade eller saknas – ett saknat värde är inte noll. Kan du inte hämta data i sessionen: lämna en tabellmall med källa per rad.
 
 ### 4. Gör barn delaktiga
 
@@ -60,7 +62,7 @@ Planera hur barn får uttrycka sina åsikter, anpassat efter ålder och mognad: 
 
 ### 5. Ta fram alternativ och analysera konsekvenser
 
-För varje alternativ: positiva och negativa konsekvenser för olika grupper av barn, på kort och lång sikt, och om de är reversibla. Föreslå kompenserande åtgärder om ett beslut innebär nackdelar för barn.
+För varje alternativ: positiva och negativa konsekvenser för olika grupper av barn, på kort och lång sikt, och om de är reversibla. Ta med **indirekta effekter via familjen och vardagen**: föräldrars arbetsresor och möjlighet att skjutsa, hushållets ekonomi, fritid och kamratrelationer, trygghet (t.ex. väntan, mörker, otrygga miljöer) och tid för vila och skolarbete. Föreslå kompenserande åtgärder om ett beslut innebär nackdelar för barn.
 
 ### 6. Bedöm barnets bästa och redovisa avvägningen
 

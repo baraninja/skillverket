@@ -75,3 +75,9 @@ def test_spara_resultat_fran_rafil(tmp_path, monkeypatch):
     out = json.loads((tmp_path / "tests" / "results" / "2026-12-11-skill.json").read_text(encoding="utf-8"))
     assert (out["passed"], out["total"], out["pass_rate"]) == (4, 5, 0.8)
     assert out["judge"] == "p:j" and out["note"] == "anm" and out["raw"].endswith("r.json")
+
+
+def test_langt_svar_som_mest_ar_verktygsanrop_underkanns():
+    anrop = '<invoke name="Bash">\n<parameter name="command">ls -la</parameter>\n</invoke>\n'
+    assert looks_like_tool_calls("Jag letar efter filen.\n" + anrop * 300)
+    assert not looks_like_tool_calls(("ord " * 2000) + anrop)

@@ -4,7 +4,7 @@ description: Stödjer nyttorealisering i offentlig verksamhet – identifierar n
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -26,7 +26,8 @@ Hjälper dig att göra förväntade nyttor konkreta, mätbara och ägda av linje
 1. **Nyttor uppstår i verksamheten, inte i projektet.** Ett projekt levererar förmågor (system, rutiner, kompetens). Nyttan uppstår först när arbetssätten ändras. Därför ägs nyttor av linjen – en namngiven funktion med mandat – inte av projektledaren.
 2. **Utan nollmätning ingen uppföljning.** Varje nytta som ska mätas behöver ett nuläge. Saknas det: planera nollmätning innan förändringen införs, eller redovisa att jämförelsen blir osäker.
 3. **Ärliga siffror.** Räkna inte fram kronor eller procent som underlaget inte bär. Skilj mellan **beräknad** (med redovisad metod och källa), **uppskattad** (bedömning, med intervall) och **kvalitativ** nytta. Frigjord tid är inte en besparing förrän den används till något annat eller kostnaden faktiskt minskar.
-4. **Negativa effekter räknas också.** Identifiera dis-benefits – ökad arbetsbelastning under övergång, sämre tillgänglighet för vissa grupper, nya kostnader för förvaltning – och följ upp dem lika noga.
+4. **Inga påhittade nollvärden eller målvärden.** Har användaren inte gett nuläge eller mål: skriv "tas fram vid nollmätning" och "beslutas av nyttoägaren efter nollmätning" i tabellen, och ange i stället önskad riktning (ökar, minskar) och hur värdet tas fram. Föreslå inte procentsatser eller intervall som mål, inte heller märkta som antaganden – de följer lätt med in i beslutsunderlag som om de vore belagda.
+5. **Negativa effekter räknas också.** Identifiera dis-benefits – ökad arbetsbelastning under övergång, sämre tillgänglighet för vissa grupper, nya kostnader för förvaltning – och följ upp dem lika noga.
 
 ## Arbetsgång
 
@@ -36,7 +37,7 @@ Hjälper dig att göra förväntade nyttor konkreta, mätbara och ägda av linje
 |---|---|
 | Litet förändringsarbete | 3–5 nyttor i en tabell med indikator, nuläge, mål, ägare och uppföljningstidpunkt. |
 | Projekt med investering | Nyttokarta, nyttoprofiler för de viktigaste nyttorna, nyttorealiseringsplan och nyttoregister. |
-| Stort program eller samverkan mellan organisationer | Som ovan plus fördelning av nyttor och kostnader mellan aktörer, gemensam uppföljning och styrning. |
+| Stort program eller samverkan mellan organisationer | Som ovan plus nyttor och kostnader per organisation, nyttoägare hos var och en, gemensam uppföljning och styrning (se steg 4). |
 
 ### 2. Utgå från behov och mål
 
@@ -54,11 +55,17 @@ För varje viktig nytta, gör en nyttoprofil (`templates/nyttoprofil.md`):
 - Kategori: t.ex. kvalitet för invånare, effektivitet (tid, kostnad), rättssäkerhet, arbetsmiljö, hållbarhet, minskad risk.
 - Indikator, mätmetod och datakälla.
 - Nollmätning (nuläge med datum och källa) eller plan för den.
-- Målvärde och tidpunkt – realistiskt, gärna som intervall.
+- Målvärde och tidpunkt – sätts av nyttoägaren när nolläget är känt, gärna som intervall. Saknas nolläge: ange riktning och lämna värdet tomt (grundregel 4).
 - Nyttoägare (funktion i linjen) och beroenden (andra projekt, beslut).
 - Om nyttan är kvantifierbar, monetärt värderbar eller kvalitativ.
 
 Undvik dubbelräkning: samma tidsvinst får inte räknas både som "frigjord tid" och "minskad kostnad".
+
+**Nyttor och kostnader hos flera organisationer** (samverkan, gemensam nämnd, värdkommun):
+- Redovisa nyttor och kostnader per organisation, så att det syns vem som bär kostnaden och vem som får nyttan.
+- Utse en nyttoägare i varje organisation som får nytta – inte bara hos värdorganisationen eller i projektet.
+- Undvik dubbelräkning mellan organisationerna: samma nytta får inte räknas både hos värdorganisationen och hos den anslutna, eller både i organisationernas egna kalkyler och i den gemensamma. Använd samma indikatordefinitioner så att resultaten kan läggas ihop.
+- Föreslå att fördelning av kostnader, gemensam uppföljning och rapportering regleras i avtal mellan parterna.
 
 ### 5. Identifiera negativa effekter och risker
 
@@ -78,7 +85,7 @@ Anpassa omfattningen. Standardleverans: kort nyttokedja, tabell över nyttor och
 
 ## Kvalitetskontroll
 
-Se `references/kvalitetskriterier.md`. Minst: varje nytta har ägare i linjen och indikator; nollmätning finns eller är planerad; beräkningar har metod och källa; frigjord tid är inte omräknad till besparing utan plan; negativa effekter är med.
+Se `references/kvalitetskriterier.md`. Minst: varje nytta har ägare i linjen och indikator; nollmätning finns eller är planerad; inga nollvärden eller målvärden är påhittade; ingen nytta är dubbelräknad; beräkningar har metod och källa; frigjord tid är inte omräknad till besparing utan plan; negativa effekter är med.
 
 ## Mänsklig granskning
 

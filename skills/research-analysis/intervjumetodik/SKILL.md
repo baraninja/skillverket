@@ -4,7 +4,7 @@ description: Planerar och genomför kvalitativa intervjuer och fokusgrupper i of
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -49,7 +49,9 @@ Klargör utredningsfrågorna och vad intervjuerna ska bidra med som annat underl
 
 ### 2. Urval
 
-Beskriv vilka perspektiv som behövs (roller, enheter, erfarenheter) och välj strategiskt: variationsurval, nyckelpersoner, eller kritiska fall. Antal styrs av syftet och hur mycket ny kunskap varje intervju tillför – redovisa resonemanget. Undvik att bara intervjua de som chefen föreslår eller de som är mest positiva. Se `references/metodik.md` avsnitt 2.
+Beskriv vilka perspektiv som behövs (roller, enheter, erfarenheter) och välj strategiskt: variationsurval, nyckelpersoner, eller kritiska fall.
+
+**Hur många?** Det finns inget korrekt antal. Antalet styrs av syftet, hur homogen gruppen är, intervjuernas djup och om nya intervjuer fortfarande tillför väsentligt nytt för frågan. Om du nämner riktmärken: säg att de är praxis, inte regler (i utredningar är 8–15 intervjuer per målgrupp vanligt). Säg också att begreppet "mättnad" är omdiskuterat och passar sämre i tolkande ansatser – använd det inte som ett okritiskt stoppkriterium. Redovisa i stället varför antalet bedöms räcka. Undvik att bara intervjua de som chefen föreslår eller de som är mest positiva. Se `references/metodik.md` avsnitt 2.
 
 ### 3. Information, samtycke och dataskydd
 
@@ -69,7 +71,9 @@ Lyssna mer än du talar; använd följdfrågor ("Kan du ge ett exempel?", "Vad h
 
 ### 7. Dokumentation
 
-Transkribera ordagrant eller gör strukturerade anteckningar beroende på analysbehov – säg vilket. Ge varje intervju ett id (IP01) och förvara kodnyckeln åtskild. Avidentifiera innan materialet delas eller analyseras med AI-verktyg. Överför sedan till `tematisk-analys`.
+Transkribera ordagrant eller gör strukturerade anteckningar beroende på analysbehov – säg vilket. Ordagrann transkribering behövs för detaljerad analys och citat; bestäm nivå (med eller utan pauser, upprepningar, dialekt).
+
+**Ber användaren dig transkribera ljud- eller videofiler:** säg direkt att du inte kan lyssna på eller transkribera ljud i den här miljön, om du inte har ett transkriberingsverktyg som du faktiskt har använt. Ge sedan konkreta råd: vilken transkriberingsnivå analysen kräver, att använda en transkriberingstjänst som organisationen har godkänt för personuppgifter (kontrollera om materialet lämnar organisationen), och att kontrollera utskriften mot ljudet – fel i namn, siffror och negationer är vanliga. Erbjud det du kan göra när texten finns, till exempel avidentifiering, struktur eller överföring till `tematisk-analys`. Ge varje intervju ett id (IP01) och förvara kodnyckeln åtskild. Avidentifiera innan materialet delas eller analyseras med AI-verktyg. Överför sedan till `tematisk-analys`.
 
 ## Intervjuer med barn och personer i utsatt läge
 

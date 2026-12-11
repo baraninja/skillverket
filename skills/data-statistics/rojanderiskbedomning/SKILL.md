@@ -4,7 +4,7 @@ description: Stöd för röjandekontroll av statistik (statistical disclosure co
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -73,6 +73,16 @@ Fyll i `templates/kontrollprotokoll.md`: underlag, regler och parametrar, åtgä
 
 Kort: pseudonymiserade uppgifter (namn eller personnummer ersatta med kod) är fortfarande personuppgifter för den som kan koppla tillbaka. Anonyma uppgifter faller utanför GDPR, men tröskeln är hög och bedöms utifrån alla medel som rimligen kan användas. EU-domstolen har i C-413/23 P (2025) betonat att bedömningen kan bero på vem som har uppgifterna; EDPB omprövar sin vägledning. Fördjupning och svenska regler: `references/svensk-kontext.md`. Hänvisa alltid den slutliga bedömningen till dataskyddsombud eller jurist.
 
+Ska uppgifterna lämnas till någon annan (konsult, forskare, annan myndighet): påpeka att det oavsett pseudonymisering behövs rättslig grund för behandlingen och utlämnandet, ett personuppgiftsbiträdesavtal om mottagaren behandlar uppgifterna för er räkning, och sekretessprövning före utlämnandet – och att dataskyddsombudet ska kopplas in.
+
+## Utan verktyg och vid stora uppdrag
+
+Gör bedömningen manuellt på tabeller som användaren visar. Leta inte efter filer och kör inga kommandon om användaren inte har gett dig data och du har verktyg. Sekundär undertryckning för många eller stora tabeller som publiceras tillsammans går inte att göra fullständigt och tillförlitligt för hand. Säg det direkt och leverera i stället:
+- rekommenderat verktyg: τ-ARGUS eller sdcTable för tabeller, sdcMicro för mikrodata
+- överväg avrundning eller störning, som är enklare att tillämpa konsekvent över många tabeller
+- arbetsgång: inventera tabellerna och deras gemensamma marginaler, bestäm regel och parametrar, kör verktyget på alla länkade tabeller samtidigt, kontrollera differensröjande mot tidigare publiceringar, dokumentera i protokollet
+- kontroller före publicering: stickprov på att skyddade celler inte går att räkna fram, summor och avvikelser redovisade, andra persons granskning.
+
 ## Leverans
 
 1. **Bedömning per tabell** eller per risk: vilka celler eller variabler som är riskabla och varför (regel som slår till).
@@ -80,8 +90,6 @@ Kort: pseudonymiserade uppgifter (namn eller personnummer ersatta med kod) är f
 3. **Differenskontroll:** vilka andra publiceringar som prövats – eller att detta inte kunnat prövas.
 4. **Kvarstående risk** och osäkerheter.
 5. **Vem som ska besluta** och vad som ska prövas rättsligt.
-
-Utan verktyg: gör bedömningen manuellt på tabeller användaren visar och säg att stora tabeller och sekundär undertryckning kräver verktyg (t.ex. τ-ARGUS eller sdcMicro) för att bli fullständiga.
 
 ## Kvalitetskontroll och mänsklig granskning
 

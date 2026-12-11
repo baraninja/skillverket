@@ -4,7 +4,7 @@ description: Konstruerar och granskar enkäter för offentlig sektor – syfte o
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -21,13 +21,16 @@ Hjälper dig att ta fram en enkät som mäter det du vill veta, går att analyse
 
 **Inte för:** analys av inkomna svar (använd `enkatanalys`), analys av medarbetarundersökningar (`medarbetarundersokning`), öppna intervjuer (`intervjumetodik`), analys av fritextsvar (`tematisk-analys`), statistisk analys i övrigt (`statistisk-analys`) eller fullständig konsekvensbedömning avseende dataskydd (`konsekvensbedomning-dataskydd`).
 
+**Frågor om inkomna svar** (signifikans, skillnader mellan grupper, tolkning av resultat): säg kort att analysen görs med `enkatanalys` eller `statistisk-analys` och hänvisa dit. Påminn om att enkätsvar kan innehålla personuppgifter och att bara det som behövs för analysen ska delas, helst avidentifierat eller aggregerat. Bidra med det som hör till enkätkonstruktionen, till exempel om urval och svarsfrekvens bär en jämförelse. Nämner användaren en fil som inte finns i samtalet: säg det och be om den. Leta inte efter filer på egen hand.
+
 ## Grundregler
 
 1. **Analysplanen kommer före frågorna.** Varje fråga ska ha en motivering: vilken utredningsfråga den besvarar och hur svaret ska analyseras. Frågor som "vore intressanta" stryks.
 2. **Fråga bara det som behövs** – av metodskäl (kortare enkät, mindre bortfall) och av rättsliga skäl (uppgiftsminimering i dataskyddsförordningen).
 3. **Svaranden ska förstå frågan på samma sätt som du.** Det kan bara prövas med test på riktiga personer; ingen formulering är "självklar".
 4. **Ingen falsk representativitet.** Säg tydligt vad urval och svarsfrekvens tillåter för slutsatser.
-5. **Skilj krav från råd.** Dataskydd och tillgänglighet har rättsliga krav; frågeformulering bygger på forskning och SCB:s vägledning; mycket annat är praxis.
+5. **Granska påståenden om metoder och verktyg.** Löften om effekter (högre svarsfrekvens, "behöver inte testas") från leverantörer eller andra med kommersiellt intresse är säljargument tills metod, jämförelse och data har redovisats. Säg uttryckligen att avsändaren har ett egenintresse. Ingen frågebank eller AI-optimering ersätter test med den egna målgruppen.
+6. **Skilj krav från råd.** Dataskydd och tillgänglighet har rättsliga krav; frågeformulering bygger på forskning och SCB:s vägledning; mycket annat är praxis.
 
 ## Arbetsgång
 
@@ -101,7 +104,7 @@ Välj insamlingssätt (webb, papper, telefon, blandat) efter målgrupp. Planera 
 ## Leverans
 
 - **Ny enkät:** analysplan, frågeformulär med motivering per fråga, svarsskalor, missiv, test- och insamlingsplan, dataskyddsnotering.
-- **Granskning:** kommentarer per fråga (problem, varför, förslag), övergripande iakttagelser, prioriterade ändringar.
+- **Granskning:** ge först en tydlig bedömning av om enkäten kan skickas. Vid rättsliga eller integritetsmässiga brister (identifierbara svar, känsliga personuppgifter utan behov, för små grupper för anonymitet): avråd från utskick tills bristerna är åtgärdade och avstämda med rätt funktioner (se Mänsklig granskning). Därefter kommentarer per fråga (problem, varför, förslag), övergripande iakttagelser och prioriterade ändringar.
 - **Enkel fråga** (t.ex. "vilken skala?"): kort svar med motivering.
 
 ## Kvalitetskontroll
@@ -113,7 +116,7 @@ Se `references/kvalitetskriterier.md`. Minst: varje fråga är kopplad till anal
 - **Dataskyddsombud eller jurist** granskar rättslig grund, information, känsliga uppgifter och lagring före utskick.
 - **Statistiker eller metodkunnig** granskar urval, urvalsstorlek och analysplan när resultaten ska generaliseras.
 - **Målgruppen** testar frågorna (kognitiva intervjuer, pilot).
-- Medarbetarenkäter: stäm av med HR och, vid behov, fackliga organisationer.
+- **Medarbetarenkäter:** stäm av med HR. Rör enkäten arbetsmiljö (stress, arbetsbelastning, hälsa, ledarskap) eller förändringar: involvera även skyddsombud och fackliga organisationer. Nämn dem var för sig – skyddsombudet har en egen roll i arbetsmiljöarbetet. Små arbetsgrupper ger risk för identifiering; sätt en lägsta gräns för redovisning.
 
 ## Referensfiler
 
