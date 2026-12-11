@@ -47,3 +47,31 @@ def test_rafiler_finns_i_arkivforteckningen():
             refs.add(raw.rsplit("/", 1)[-1])
     assert refs, "inga resultat hänvisar till råfiler"
     assert refs <= set(names), f"saknas i arkiv.json: {sorted(refs - set(names))}"
+
+
+def test_overensstammelse_mellan_bedomare():
+    from tooling.skillverket.evaluate import judge_agreement
+    def row(new, old, cond="skill", typ="enkel"):
+        return {"condition": cond, "type": typ, "passed": new, "verdict": {}, "original": {"passed": old}}
+    rs = [row(True, True), row(True, True), row(False, False), row(True, False), row(False, True, "baseline")]
+    a = judge_agreement(rs)["total"]
+    assert a["n"] == 5 and a["agreement"] == 0.6
+    assert (a["both_pass"], a["both_fail"], a["only_new_pass"], a["only_original_pass"]) == (2, 1, 1, 1)
+    # ogiltiga rader (bedömarfel) räknas inte
+    bad = row(True, True)
+    bad["verdict"] = {"error": "gräns"}
+    assert judge_agreement(rs + [bad])["total"]["n"] == 5
+
+
+def test_spara_resultat_fran_rafil(tmp_path, monkeypatch):
+    import json
+    from tooling.skillverket import evaluate
+    class S:
+        id = "x"
+        path = tmp_path
+    res = [{"skill": "x", "case": f"c{i}", "type": "enkel", "condition": "skill", "repeat": 0, "passed": i < 4, "verdict": {}} for i in range(5)]
+    res.append({"skill": "x", "case": "c9", "type": "enkel", "condition": "skill", "repeat": 0, "passed": False, "error": "gräns"})
+    evaluate.save_results([S], res, "2026-12-11", "p:m", "p:j", "tests/comparative/runs/r.json", "anm")
+    out = json.loads((tmp_path / "tests" / "results" / "2026-12-11-skill.json").read_text(encoding="utf-8"))
+    assert (out["passed"], out["total"], out["pass_rate"]) == (4, 5, 0.8)
+    assert out["judge"] == "p:j" and out["note"] == "anm" and out["raw"].endswith("r.json")

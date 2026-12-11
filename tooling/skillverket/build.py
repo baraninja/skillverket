@@ -259,7 +259,7 @@ def skill_record(s: core.Skill, pkg_dir: Path, zip_path: Path, pkgs: dict | None
         "review": m.get("review") or {},
         "tests": {
             "functional_cases": len(cases.get("cases", [])),
-            "latest_result": {k: res.get(k) for k in ("date", "model", "pass_rate", "passed", "total", "condition")} if res else None,
+            "latest_result": {k: res.get(k) for k in ("date", "model", "judge", "pass_rate", "passed", "total", "condition", "note")} if res else None,
         },
         "output_formats": m.get("output_formats", []),
         "environments": m.get("environments", {}),
