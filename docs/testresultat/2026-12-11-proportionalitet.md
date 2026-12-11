@@ -31,4 +31,4 @@ Mellan v1 och v2, med nästan samma regel, bytte 15 komplexa fall utfall (7 ned,
 - I testet ligger principerna alltid i modellens kontext. På plattformarna är de en referensfil som modellen inte alltid läser.
 - Samma modell svarar och bedömer.
 
-Rådata: `tests/comparative/runs/2026-12-11-080659-claude-cli-sonnet.json` (v1) och `tests/comparative/runs/2026-12-11-082629-claude-cli-sonnet.json` (v2).
+Rådata: `2026-12-11-080659-claude-cli-sonnet.json` (v1) och `2026-12-11-082629-claude-cli-sonnet.json` (v2) i releasen `testdata-2026-12`. Kontrollsummor finns i `tests/comparative/arkiv.json`.

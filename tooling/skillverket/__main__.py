@@ -6,7 +6,7 @@ import sys
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
-    passthrough = {"eval": "evaluate", "geodata": "geodata", "m365-check": "m365check", "demos": "demos", "deploy-prepare": "deploy", "publish-check": "publish_check"}
+    passthrough = {"eval": "evaluate", "eval-archive": "testdata", "geodata": "geodata", "m365-check": "m365check", "demos": "demos", "deploy-prepare": "deploy", "publish-check": "publish_check"}
     if argv and argv[0] in passthrough:  # kommandon med egna flaggor
         import importlib
         mod = importlib.import_module(f".{passthrough[argv[0]]}", __package__)
@@ -20,6 +20,7 @@ def main(argv=None):
     sub.add_parser("scan", help="Säkerhetsskanning")
     e = sub.add_parser("eval", help="Funktionella och jämförande tester")
     e.add_argument("args", nargs=argparse.REMAINDER)
+    sub.add_parser("eval-archive", help="Packa råfiler från jämförande tester för GitHub-release (--tag testdata-ÅÅÅÅ-MM-DD)")
     sub.add_parser("check-reproducible", help="Bygg två gånger och jämför kontrollsummor")
     sub.add_parser("geodata", help="Generera svenska geodata i shared/assets/geodata från SCB:s filer")
     sub.add_parser("m365-check", help="Validera M365-app-paket (mot Microsofts scheman om de anges)")

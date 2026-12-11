@@ -29,3 +29,21 @@ def test_miljoregeln_skickas_bara_for_verktygsfall(monkeypatch):
     judge("x", "y", {"expect": ["a"]}, "p", "s")
     assert sent[0].startswith(NO_TOOLS_RULE)
     assert not sent[1].startswith("MILJÖ")
+
+
+def test_rafiler_finns_i_arkivforteckningen():
+    """Varje råfil som ett sparat resultat hänvisar till ska finnas i arkiv.json, med URL och kontrollsummor."""
+    import json
+    from tooling.skillverket import core
+    man = json.loads((core.ROOT / "tests" / "comparative" / "arkiv.json").read_text(encoding="utf-8"))
+    names = {f["namn"]: f for f in man["filer"]}
+    for f in names.values():
+        assert f["url"].endswith(f"/releases/download/{f['release']}/{f['namn']}.gz")
+        assert len(f["sha256"]) == 64 and len(f["sha256_gz"]) == 64
+    refs = set()
+    for p in core.ROOT.glob("skills/*/*/tests/results/*.json"):
+        raw = json.loads(p.read_text(encoding="utf-8")).get("raw")
+        if raw:
+            refs.add(raw.rsplit("/", 1)[-1])
+    assert refs, "inga resultat hänvisar till råfiler"
+    assert refs <= set(names), f"saknas i arkiv.json: {sorted(refs - set(names))}"

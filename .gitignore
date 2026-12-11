@@ -17,3 +17,5 @@ node_modules/
 *.log
 .idea/
 .vscode/
+# Råfiler från jämförande tester arkiveras som GitHub-release (skillverket eval-archive)
+tests/comparative/runs/

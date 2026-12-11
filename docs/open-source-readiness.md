@@ -113,7 +113,6 @@ Inga i repots innehåll. Det som återstår före publicering är ägarbeslut oc
 - Svenska mönster i säkerhetsskanningen för prompt injection, eftersom civic-skill-exchange visar att engelska mönster missar svensk text.
 - Metadata för räckvidd (generell, offentlig sektor eller Sverigespecifik). Förslag: ett valfritt fält `applicability` i `metadata.yaml` som visas i katalogen. Klassningen av 92 skills kräver bedömning och bör göras skill för skill.
 - `publiccode.yml` för EU OSS Catalogue. `llms.txt` och `index.json` för agenter.
-- Flytta råfilerna i `tests/comparative/runs/` (cirka 20 MB) till release-artefakter.
 - Länkar från skillsidor till förifyllda GitHub-ärenden.
 - Metodgranskning av sakkunniga, med högriskskills först. Omkörning av funktionella tester för att uppdatera statusar där belägg finns.
 

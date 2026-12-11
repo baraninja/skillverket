@@ -5,7 +5,7 @@ Första utvärderingen med en starkare modell. Tidigare breda körningar använd
 - **Modell:** Claude Sonnet via `claude -p` utan verktyg. Bara SKILL.md och de gemensamma principerna laddas, inte referensfilerna.
 - **Bedömare:** Claude Sonnet, blindad. Den ser inte om svaret kom med eller utan skill, och ordningen är slumpad.
 - **Underlag:** 2 350 svar, alla giltiga (0 fel). Körningen avbröts två gånger av användningsgränsen och återupptogs med `--resume`.
-- **Rådata:** [`tests/comparative/runs/2026-12-11-031253-claude-cli-sonnet.json`](../../tests/comparative/runs/2026-12-11-031253-claude-cli-sonnet.json). Fullständiga tabeller per skill och falltyp: [datarapporten](2026-12-11-sonnet-alla-skills-data.md).
+- **Rådata:** [`2026-12-11-031253-claude-cli-sonnet.json`](https://github.com/baraninja/skillverket/releases/download/testdata-2026-12/2026-12-11-031253-claude-cli-sonnet.json.gz) i releasen `testdata-2026-12` (kontrollsummor i `tests/comparative/arkiv.json`). Fullständiga tabeller per skill och falltyp: [datarapporten](2026-12-11-sonnet-alla-skills-data.md).
 
 ## Resultat
 
