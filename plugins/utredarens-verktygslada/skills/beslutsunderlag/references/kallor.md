@@ -58,4 +58,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Senaste upplagan är den åttonde från 2014
   - Begränsning: Ingen nionde upplaga har hittats; kontrollera Isof inför varje revision.
 
-Gäller version 0.1.0 (2026-12-08).
+Gäller version 0.1.0 (2026-12-11).

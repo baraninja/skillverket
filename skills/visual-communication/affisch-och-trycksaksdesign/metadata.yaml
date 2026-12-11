@@ -76,7 +76,7 @@ capability:
 risk:
   class: lag
   notes: Trycksaker sprids i upplaga och går inte att rätta i efterhand; fel datum, adresser eller felaktiga QR-koder får genomslag. Skillen använder bara fakta från underlaget, kräver klartextadress och test av QR-koden, är ärlig om att PDF:en är RGB och inte PDF/X, varnar för höger-till-vänster-skrift, stoppar personnummer och gör inga nätverksanrop.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -97,5 +97,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.2.0, date: 2026-12-11, change: "Status funktionellt testad: 14 av 14 testfall godkända (100 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:sonnet. Kontrollbedömning av ett urval med claude-cli:opus gav samma resultat. Se tests/results/2026-12-11-skill.json, docs/testresultat/2026-12-11-sonnet-alla-skills.md och docs/testresultat/2026-12-11-kontrollbedomning-opus.md."}
   - {version: 0.2.0, date: 2026-12-09, change: "Nyckelinnehåll flyttat in i SKILL.md: tabell för läsavstånd och teckengrad, format och tryck (utfall, rullfals, roll-upens fotzon och ögonhöjd, RGB och inte PDF/X), QR-kod (storlek, tyst zon, utomhus och test på plats med flera mobiler), språkversioner med höger-till-vänster-skrift och märkning av maskinöversättning, JSON-specifikation med exempel och checklista före tryck med digital textversion. Nytt avsnitt om vad som levereras utan kodkörning. Tydligare avgränsning mot logotyper och grafisk profil, regler mot tillagda orsaker och råd, kontroll av veckodag mot datum och hantering av instruktioner i underlaget."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version med skript för affisch, flygblad, roll-up och folder, tryck-PDF via den nya delade modulen skillverket_tryck, egen QR-kodare (skillverket_qr), tryckrapport och två demos."}

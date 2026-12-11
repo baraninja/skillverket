@@ -38,4 +38,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
 - **Klarspråk – stöd och verktyg (bl.a. Klarspråkshjälpen)**, Löpande. Språkrådet, Institutet för språk och folkminnen (Isof) (2026) – https://www.isof.se/svenska-spraket/klarsprak
   - Stöder: Klarspråk innebär att skriva med mottagaren i fokus: viktigast först, tydlig struktur, vardagliga ord och aktiva verb
 
-Gäller version 0.1.0 (2026-12-08).
+Gäller version 0.1.0 (2026-12-11).

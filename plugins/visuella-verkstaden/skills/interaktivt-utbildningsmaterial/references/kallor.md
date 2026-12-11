@@ -50,4 +50,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Begränsning: Skillen bygger inte xAPI- eller SCORM-paket. Ett paket kräver nätverksanrop och spårning och kan bara verifieras mot organisationens egen lärplattform. SCORM-dokumentationen hos ADL gick inte att hämta vid kontrollen.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Gäller version 0.2.0 (2026-12-08).
+Gäller version 0.2.0 (2026-12-11).

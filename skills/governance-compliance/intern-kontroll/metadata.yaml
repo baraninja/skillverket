@@ -30,7 +30,7 @@ capability:
 risk:
   class: medel
   notes: Underlag för nämnders och myndighetsledningars bedömningar. Beslut fattas av nämnd, styrelse eller ledning. Utredning av misstänkta oegentligheter mot enskilda ingår inte.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -45,5 +45,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.2.0, date: 2026-12-11, change: "Status funktionellt testad: 12 av 12 testfall godkända (100 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:sonnet. Kontrollbedömning av ett urval med claude-cli:opus gav samma resultat. Se tests/results/2026-12-11-skill.json, docs/testresultat/2026-12-11-sonnet-alla-skills.md och docs/testresultat/2026-12-11-kontrollbedomning-opus.md."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}
   - {version: 0.2.0, date: 2026-12-09, change: "Regelverk med paragrafer, överlämnad verksamhet, Statskontoret och ESV, värderingsskalor, kontrolltyper, mallar och beslutsformulering flyttade in i SKILL.md. Nya avsnitt om små urval, leverans utan systemåtkomst, avgränsning och samverkan med namngivna skills. Hänvisningar till skills som inte finns borttagna."}

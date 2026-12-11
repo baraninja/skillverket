@@ -67,7 +67,7 @@ capability:
 risk:
   class: lag
   notes: Skillen ändrar form, inte sakinnehåll, men layout kan framhäva eller dölja uppgifter i beslutsunderlag. Den hittar inte på siffror, behåller att-satser ordagrant, kräver källrader och markerar fiktiva exempel. Granskningsskriptet kontrollerar struktur, inte innehåll eller full tillgänglighet. Skripten läser bara lokala filer, gör inga nätverksanrop och raderar inget. Ingen logotyp läggs in och ingen annan organisations profil återskapas.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -82,5 +82,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.2.0, date: 2026-12-11, change: "Status funktionellt testad: 11 av 13 testfall godkända (85 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:sonnet. Kontrollbedömning av ett urval med claude-cli:opus gav samma resultat. Se tests/results/2026-12-11-skill.json, docs/testresultat/2026-12-11-sonnet-alla-skills.md och docs/testresultat/2026-12-11-kontrollbedomning-opus.md."}
   - {version: 0.2.0, date: 2026-12-09, change: "Förbättrad efter jämförande utvärdering: komplett leverans utan kodkörning (disposition med formatmallar, rutor, tabeller, alt-texter, körklar JSON, kommandon, manuell förkontroll), steg och uppmaningar för Copilot i Word i huvudtexten, typografiska riktvärden (10,5–11,5 pt, radavstånd 1,15–1,35, 60–75 tecken, vänsterställt), visuellt beslutsunderlag, PDF/UA och WCAG vid mänsklig granskning, preliminära värden i alt-text, tydlig avgränsning mot rapportskrivning och beslutsunderlag, känsliga uppgifter och presentation till dokument."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version med skript för att bygga Word-dokument från JSON eller Markdown (formatmallar, rutor, nyckeltal, tabeller, diagram, noter, mall och profil) och för strukturgranskning, samt demos med fiktivt beslutsunderlag och Kolada-data."}

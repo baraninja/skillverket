@@ -58,4 +58,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Begränsning: DOI-sidan blockerade automatisk hämtning; bibliografiska uppgifter och huvudslutsatser kontrollerade via lärosätets publikationsdatabas (ink.library.smu.edu.sg) och sekundärkällor 2026-12-08. Exakta validitetskoefficienter ska läsas i originalet. Skattningarna är omdebatterade.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Gäller version 0.1.0 (2026-12-08).
+Gäller version 0.1.0 (2026-12-11).

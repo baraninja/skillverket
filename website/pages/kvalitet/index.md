@@ -4,6 +4,10 @@ Skillverket är ett öppet exempelbibliotek. En skill kan publiceras som exempel
 
 <!-- generated:quality -->
 
+## Kontroll av bedömningen
+
+I testkörningen 11 december 2026 svarade Claude Sonnet och bedömde också sina egna svar. För att kontrollera att bedömningen inte gynnade de egna svaren bedömde Claude Opus ett slumpat urval på 280 av svaren igen, blindat och med samma kriterier. Bedömarna kom fram till samma beslut i 276 av 280 fall, och andelen godkända blev densamma både med och utan skill. Båda bedömarna är AI-modeller från samma leverantör, så kontrollen ersätter inte mänsklig granskning. [Läs rapporten](https://github.com/baraninja/skillverket/blob/main/docs/testresultat/2026-12-11-kontrollbedomning-opus.md).
+
 ## Fyra skilda frågor
 
 | Fråga | Hur den besvaras |
@@ -23,7 +27,7 @@ Skillverket är ett öppet exempelbibliotek. En skill kan publiceras som exempel
 | Granskad | Metodiken är granskad av en namngiven person med relevant kompetens. | Mänskligt metodgranskad, Plattformstestad |
 | Rekommenderad | Godkänd för pilot eller produktion efter dokumenterad prövning. | Rekommenderad för pilot, Produktionsklar |
 
-I december 2026 är nästan alla skills på nivån **Exempel**. Ingen skill är ännu granskad av människa.
+I december 2026 är ungefär två tredjedelar av skillsen på nivån **Testad** och resten på nivån **Exempel**. Ingen skill är ännu granskad av människa.
 
 ## Statusnivåer i detalj
 

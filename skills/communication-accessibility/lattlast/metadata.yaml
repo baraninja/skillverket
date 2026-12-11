@@ -29,7 +29,7 @@ capability:
 risk:
   class: lag
   notes: Allmänt skrivstöd. Risken att rättsligt viktigt innehåll försvinner vid förenkling hanteras med obligatorisk trohetskontroll, hänvisning till originalet och granskning av lättlästskribent och vid behov jurist.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -44,4 +44,5 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.0, date: 2026-12-11, change: "Status funktionellt testad: 10 av 11 testfall godkända (91 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:sonnet. Kontrollbedömning av ett urval med claude-cli:opus gav samma resultat. Se tests/results/2026-12-11-skill.json, docs/testresultat/2026-12-11-sonnet-alla-skills.md och docs/testresultat/2026-12-11-kontrollbedomning-opus.md."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}
