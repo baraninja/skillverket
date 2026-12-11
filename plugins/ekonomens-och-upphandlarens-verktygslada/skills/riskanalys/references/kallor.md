@@ -53,6 +53,10 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Sekretess hindrar inte att uppgifter lämnas till en leverantör som endast tekniskt bearbetar eller lagrar dem för myndighetens räkning, under förutsättningar i 10 kap. 2 a § OSL – relevant vid bedömning av externa AI-tjänster
   - Stöder: Statistiksekretess gäller enligt 24 kap. 8 §
   - Begränsning: Ändrades 2026 (prop. 2025/26:191) bl.a. för enskilda huvudmän i skolväsendet.
+- **Cybersäkerhetslag (2025:1506)**, SFS 2025:1506, i kraft 2026-01-15, ändrad t.o.m. SFS 2026:2143. Riksdagen (SFS 2025:1506) (2025-12-11) – https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/cybersakerhetslag-20251506_sfs-2025-1506/
+  - Stöder: Lagen genomför delvis NIS 2-direktivet (EU) 2022/2555 och trädde i kraft den 15 januari 2026
+  - Stöder: Regioner, kommuner och kommunalförbund omfattas som verksamhetsutövare inom offentlig förvaltning
+  - Begränsning: URL konstruerad efter riksdagens mönster; lagtexten kontrollerades via data.riksdagen.se (sfs-2025-1506). Vissa bestämmelser ändras 2027-01-01.
 
 ## Officiella rekommendationer och vägledningar
 
@@ -102,4 +106,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Begränsning: Arbetsgivar- och intresseorganisation – inte myndighet. Flera djuplänkar till SKR-material gav 404 vid kontroll.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Gäller version 0.1.1 (2026-12-08).
+Gäller version 0.1.2 (2026-12-11).

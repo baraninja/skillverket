@@ -1,5 +1,5 @@
 id: konsekvensbedomning-dataskydd
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Konsekvensbedömning avseende dataskydd (DPIA)
   en: Data protection impact assessment (DPIA)
@@ -29,7 +29,7 @@ capability:
 risk:
   class: hog
   notes: Berör personuppgifter, ofta känsliga, och rättsliga bedömningar. Skillen stödjer processen men den personuppgiftsansvariga gör bedömningen och fattar beslut efter råd från dataskyddsombudet. Verkliga personuppgifter ska inte användas i underlaget. Dokumenterad mänsklig granskning krävs före skarp användning.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -44,4 +44,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 12 av 13 testfall godkända (92 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.1.1, date: 2026-12-11, change: "Förtydligat efter funktionstest: EDPB:s nio kriterier listas i SKILL.md (tidigare bara i referensfil) med instruktion för när förteckningen inte kan hämtas, och samordningen med AI-förordningen (artikel 26.9 och 27) med tidpunkter efter AI-omnibusen."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

@@ -1,5 +1,5 @@
 id: rojanderiskbedomning
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Röjandekontroll av statistik
   en: Statistical disclosure control
@@ -31,7 +31,7 @@ capability:
 risk:
   class: hog
   notes: Berör sekretess och personuppgifter, ofta känsliga (hälsa, socialtjänst). Skillen ger metodstöd och gör ingen sekretessprövning eller dataskyddsbedömning; användaren uppmanas att inte dela mikrodata. Kräver dokumenterad mänsklig granskning före skarp användning.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -46,4 +46,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 13 av 14 testfall godkända (93 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.1.1, date: 2026-12-11, change: "Nytt avsnitt om arbete utan verktyg och stora uppdrag (verktyg, avrundning, arbetsgång och kontroller i stället för att leta efter filer) och förtydligat att utlämnande av pseudonymiserade uppgifter kräver rättslig grund, biträdesavtal och sekretessprövning."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

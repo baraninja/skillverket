@@ -4,7 +4,7 @@ description: Stöd för konsekvensbedömning avseende dataskydd (DPIA) enligt ar
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -37,7 +37,18 @@ Skillen **stödjer processen**. Den **personuppgiftsansvariga** (nämnden, myndi
 Skala: **snabb** – tröskelbedömning med motivering. **Standard** – DPIA enligt mallen för en avgränsad behandling. **Fördjupad** – flera behandlingar, AI, känsliga uppgifter i stor skala, med åtgärdsplan och underlag för förhandssamråd.
 
 ### 1. Tröskelbedömning – krävs en DPIA?
-Pröva mot (a) artikel 35.3 (systematisk och omfattande bedömning med automatiserat beslutsfattande, behandling i stor omfattning av känsliga uppgifter eller uppgifter om lagöverträdelser, systematisk övervakning av allmän plats i stor omfattning), (b) IMY:s förteckning och (c) EDPB:s nio kriterier – huvudregeln är att två eller fler uppfyllda kriterier innebär att en DPIA krävs, men ibland räcker ett. Dokumentera även beslutet att *inte* göra en DPIA. Detaljer i `references/metodik.md` avsnitt 1.
+Pröva mot (a) artikel 35.3 (systematisk och omfattande bedömning med automatiserat beslutsfattande, behandling i stor omfattning av känsliga uppgifter eller uppgifter om lagöverträdelser, systematisk övervakning av allmän plats i stor omfattning), (b) IMY:s förteckning och (c) EDPB:s nio kriterier, som IMY:s förteckning bygger på:
+1. utvärdering eller poängsättning, inklusive profilering
+2. automatiserat beslutsfattande med rättslig eller liknande betydande effekt
+3. systematisk övervakning
+4. känsliga uppgifter eller uppgifter av mycket personlig karaktär
+5. behandling i stor omfattning
+6. matchning eller sammanförande av datamängder
+7. sårbara registrerade (t.ex. barn, patienter, anställda)
+8. innovativ användning eller ny teknik
+9. behandling som hindrar registrerade att utöva en rättighet eller använda en tjänst.
+
+Huvudregeln är att två eller fler uppfyllda kriterier innebär att en DPIA krävs, men ibland räcker ett. Förteckningen är inte uttömmande. Gå igenom kriterierna ett och ett med motivering, och dokumentera även beslutet att *inte* göra en DPIA. Kan du inte hämta IMY:s aktuella förteckning i sessionen: säg det, beskriv innehållet ovan som din kunskap och visa hur användaren kontrollerar aktuell version på imy.se. Detaljer i `references/metodik.md` avsnitt 1.
 
 ### 2. Systematisk beskrivning
 Ändamål, rättslig grund, kategorier av registrerade och uppgifter, källor, mottagare (inklusive personuppgiftsbiträden och underbiträden), överföring till tredjeland, lagringstid och gallring, system och informationsflöden, teknik (inklusive AI). Använd `templates/dpia-mall.md`.
@@ -56,7 +67,7 @@ Dokumentera dataskyddsombudets råd och hur de hanterats; överväg att inhämta
 
 ## Särskilt om AI
 
-AI-tillämpningar uppfyller ofta kriteriet ny teknik och kan innebära profilering, automatiserade beslut (artikel 22) och svårförklarade resultat. Pröva: vilka personuppgifter som skickas till modellen, om leverantören använder dem för träning, var behandlingen sker, risk för felaktiga eller diskriminerande utfall, mänsklig kontroll, loggning och hur den enskilde informeras. Hänvisa till `ai-konsekvensbedomning` när artikel 27 i AI-förordningen kan vara tillämplig. Se `references/svensk-kontext.md`.
+AI-tillämpningar uppfyller ofta kriteriet ny teknik och kan innebära profilering, automatiserade beslut (artikel 22) och svårförklarade resultat. Pröva: vilka personuppgifter som skickas till modellen, om leverantören använder dem för träning, var behandlingen sker, risk för felaktiga eller diskriminerande utfall, mänsklig kontroll, loggning och hur den enskilde informeras. **Samordning med AI-förordningen:** för högrisksystem ska tillhandahållaren (deployer) använda leverantörens information för att fullgöra sin DPIA (artikel 26.9). Offentliga organ som använder vissa högrisksystem ska också göra en konsekvensbedömning avseende grundläggande rättigheter (artikel 27), som kan samordnas med DPIA:n – gemensam faktabas, separata beslut. Ange tidpunkterna efter AI-omnibusen (EU) 2026/1744: högriskkraven för fristående system i bilaga III gäller från den 2 december 2027 och för högrisksystem i produkter (bilaga I) från den 2 augusti 2028 – kontrollera att inget ändrats. Hänvisa till `ai-konsekvensbedomning` för artikel 27-bedömningen. Se `references/svensk-kontext.md`.
 
 ## Leverans
 

@@ -1,5 +1,5 @@
 id: arbetsmiljoanalys
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Arbetsmiljöanalys och riskbedömning vid förändring
   en: Work environment analysis and risk assessment for change
@@ -30,7 +30,7 @@ capability:
 risk:
   class: medel
   notes: Underlag för arbetsgivarens beslut som påverkar anställdas arbetsförhållanden. Arbetar på gruppnivå; utreder inte enskilda ärenden och bedömer inte enskilda medarbetare.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -45,4 +45,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 11 av 13 testfall godkända (85 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.1.1, date: 2026-12-11, change: "Förtydligat efter funktionstest: kravet på riskbedömning vid planerade ändringar knyts till AFS 2023:1 11 § andra stycket, och nytt avsnitt om enskilda ärenden (vad rutinen enligt AFS 2023:2 kap. 2 11 § bör tydliggöra) och verktyg som övervakar enskilda medarbetare (artikel 9 GDPR och AI-förordningens högriskklassning)."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

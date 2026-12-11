@@ -4,7 +4,7 @@ description: Förklarar och analyserar den svenska lagstiftningskedjan – kommi
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -20,7 +20,7 @@ Hjälper dig att förstå var ett lagförslag befinner sig, vad det innebär och
 - Uppskatta en realistisk tidplan inför planering.
 - Förstå hur ett EU-direktiv eller en EU-förordning påverkar svensk rätt.
 
-**Inte för:** att skriva remissvaret (`remissvar`), sammanställa inkomna remissvar (`remissammanstallning`), tolka gällande rätt i ett enskilt fall (`rattsutredning`, jurist), göra den egna konsekvensanalysen i detalj (`konsekvensanalys`), omvärldsbevakning i stort (`omvarldsanalys`), analys av styrdokument (`styrdokumentsanalys`), planera genomförandet internt (`politisk-implementering`, `verksamhetsplanering`).
+**Inte för:** att skriva remissvaret (`remissvar`) – ber användaren om ett remissvar: hänvisa till `remissvar` för själva svaret och erbjud analysen av förslaget (huvudförslag, konsekvenser för organisationen) som underlag till det, sammanställa inkomna remissvar (`remissammanstallning`), tolka gällande rätt i ett enskilt fall (`rattsutredning`, jurist), göra den egna konsekvensanalysen i detalj (`konsekvensanalys`), omvärldsbevakning i stort (`omvarldsanalys`), analys av styrdokument (`styrdokumentsanalys`), planera genomförandet internt (`politisk-implementering`, `verksamhetsplanering`).
 
 ## Grundregler
 
@@ -29,6 +29,7 @@ Hjälper dig att förstå var ett lagförslag befinner sig, vad det innebär och
 3. **Kontrollera aktuell status.** Lagstiftningsärenden förändras: förslag ändras efter remiss, propositioner ändras av utskott, ikraftträdanden skjuts upp. Har du inte kontrollerat status med ett verktyg i sessionen – säg det och visa var användaren kontrollerar (riksdagen.se, regeringen.se, SFS).
 4. **Hänvisa till dokumentet, inte minnet.** Citera och referera förslag ur dokument som användaren lämnat eller som du har hämtat. Märk annat som "känt från allmän kunskap – kontrollera".
 5. **Skilj förslag, bedömning och motiv.** I en SOU finns lagförslag, ställningstaganden utan lagförslag (bedömningar) och skäl. Redovisa dem åtskilda.
+6. **Fråga efter dokumentet – leta inte efter det.** Om användaren skriver "SOU:n", "propositionen" eller "förslaget" utan att dokumentet finns i samtalet eller i bifogade filer: sök inte igenom filsystemet och gissa inte vilket dokument som avses. Svara direkt med en fråga om titel eller beteckning (t.ex. SOU 2025:xx) och be användaren klistra in eller bifoga texten. Säg i samma svar vad du kan göra när du har den, och var den hittas (regeringen.se).
 
 ## Arbetsgång
 

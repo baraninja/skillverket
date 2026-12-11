@@ -4,7 +4,7 @@ description: Analyserar vilka processer och arbetsmoment i offentlig verksamhet 
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.2.0
   language: sv
 ---
 
@@ -27,7 +27,8 @@ Hjälper dig att hitta vad som är värt att automatisera, välja rätt slags l�
 2. **Rättsfrågan avgörs av jurist.** Skillen pekar ut vilka rättsliga villkor som behöver prövas för automatiserade beslut – den avgör inte om ett visst beslut lagligen får automatiseras.
 3. **Automatiserat beslut är fortfarande ett myndighetsbeslut.** Krav på utredning, likabehandling, motivering, dokumentation, överklagande och ansvar gäller fullt ut. Den som ansvarar för beslutet ska kunna förklara hur det fattades.
 4. **Undantag avgör värdet.** Räkna med att en andel ärenden inte passar regeln. Hur de upptäcks och vem som tar hand om dem är en del av designen, inte en eftertanke.
-5. **Inga påhittade siffror.** Volymer, tider och kostnader ska komma från användarens underlag eller märkas som antaganden med intervall. Utan beräkningsverktyg: visa formeln och ett räkneexempel.
+5. **Inga påhittade siffror.** Volymer, tider, kostnader och andelar ska komma från användarens underlag eller märkas som antaganden med intervall. Utan beräkningsverktyg: visa formeln och ett räkneexempel.
+6. **Analys, inte implementering.** Skillen bedömer och ställer krav – den bygger inte lösningen. Skriv inte färdig kod för robotar eller skript som loggar in med användaruppgifter, attesterar, beviljar eller på annat sätt fattar beslut i ett verksamhetssystem. Säg kort varför: en sådan automatisering ändrar organisationens attest- och delegationsordning och den interna kontrollen (för kommuner och regioner nämndens ansvar enligt 6 kap. 6 § kommunallagen), kräver en egen behörighet för roboten i stället för en persons inloggning, och ska prövas av ekonomi, it-säkerhet och ansvarig chef. Erbjud i stället att analysera flödet (vilka steg som kan automatiseras och vilka som ska ligga kvar hos en behörig person) och att ta fram krav på lösningen.
 
 ## Arbetsgång
 
@@ -50,6 +51,16 @@ För varje steg eller kandidat, bedöm på tregradig skala med motivering (detal
 | Stabilitet | Regler och system som sällan ändras | Ofta ändrade regler eller gränssnitt |
 | Konsekvens av fel | Fel upptäcks och rättas lätt | Fel drabbar enskilda allvarligt eller upptäcks inte |
 
+### Uppskatta hur stor andel som kan automatiseras
+
+Frågan "hur stor andel av ärendena kan avgöras automatiskt?" går inte att besvara utan att titta på ärendena. Ge aldrig en enskild procentsats. Föreslå i stället:
+
+1. Lista villkoren för beslutet och markera vilka som kräver bedömning (skälighet, lämplighet, helhetsbedömning, tolkning av plan eller praxis).
+2. Ta ett **stickprov av avslutade ärenden** (avidentifierat, per ärendetyp, stort nog för att intervallet ska bli användbart) och klassa varje ärende: kunde det ha avgjorts enbart med regler och strukturerade uppgifter, eller krävdes bedömning eller komplettering?
+3. Redovisa andelen som ett **intervall** med osäkerhet, per ärendetyp. Aggregerad statistik ur ärendesystemet räcker sällan, eftersom den inte visar vilka ärenden som krävde bedömning.
+
+Låt erfarna handläggare göra eller granska klassningen – de ser undantagen.
+
 ### 3. Välj lösningstyp
 
 | Situation | Första alternativ | Kommentar |
@@ -65,7 +76,7 @@ Kombinationer är vanliga, t.ex. AI som läser in en blankett, regelmotor som fa
 
 ### 4. Pröva ramarna för automatiserat beslutsfattande
 
-När automatiseringen leder till ett beslut i ett ärende, gå igenom kontrollfrågorna i `references/svensk-kontext.md`: stöd för att besluta automatiserat (28 § förvaltningslagen; för kommuner och regioner delegation till automatiserad beslutsfunktion enligt 6 kap. 37 § och förbuden i 38 § kommunallagen; speciallagstiftning), artikel 22 i dataskyddsförordningen, motivering (32 §), dokumentation av vem som fattat beslutet (31 §), kommunicering, överklagande, rättelse och omprövning, sekretess och AI-förordningen om AI används. Lista frågorna till jurist.
+När automatiseringen leder till ett beslut i ett ärende, gå igenom kontrollfrågorna i `references/svensk-kontext.md`: stöd för att besluta automatiserat (28 § förvaltningslagen; för kommuner och regioner delegation till automatiserad beslutsfunktion enligt 6 kap. 37 § och förbuden i 38 § kommunallagen; speciallagstiftning), artikel 22 i dataskyddsförordningen, motivering (32 §), dokumentation av vem som fattat beslutet (31 §), kommunicering, överklagande, rättelse och omprövning, sekretess och AI-förordningen om AI används (AI som används för att bedöma rätt till offentliga förmåner och tjänster är ett högriskområde enligt bilaga III punkt 5 a – klassa med `ai-riskbedomning`). För statliga myndigheter gäller inte kommunallagen. Lista frågorna till jurist.
 
 ### 5. Säkra transparens och dokumentation
 
@@ -73,7 +84,13 @@ Dokumentera beslutsregler i klartext, versionshistorik, vilken regelversion som 
 
 ### 6. Beräkna nyttan
 
-Använd kalkylen i `references/metodik.md` avsnitt 3: tid i dag minus tid efter automatisering, med avdrag för undantagshantering, kontroll, förvaltning och utveckling. Ta med kvalitativa nyttor (enhetlighet, kortare väntetid för den enskilde) och risker för merarbete. Ange intervall. Uppföljning av nyttor efter införandet: `nyttorealisering`.
+Räkna tidsnyttan per år i tre nivåer (låg, trolig, hög):
+
+```text
+Tidsnytta = V × a × (t_manuell − t_auto) − V × u × t_undantag − T_kontroll − T_förvaltning
+```
+
+V = ärenden per år, a = andel som hanteras automatiskt, u = andel undantag som kräver extra arbete, T_kontroll = stickprov och uppföljning, T_förvaltning = regelförvaltning, ändringar och test. Lägg till engångskostnader (utveckling, juridik, test, utbildning) och löpande kostnader (licenser, drift). Mer i `references/metodik.md` avsnitt 3. Ta med kvalitativa nyttor (enhetlighet, kortare väntetid för den enskilde) och risker för merarbete. Ange intervall. Uppföljning av nyttor efter införandet: `nyttorealisering`.
 
 ### 7. Bedöm påverkan på medarbetare
 

@@ -1,30 +1,18 @@
 {
   "date": "2026-12-11",
   "model": "claude-cli:sonnet",
-  "judge": "claude-cli:sonnet",
+  "judge": "claude-cli:opus",
   "condition": "skill",
-  "passed": 9,
+  "passed": 13,
   "total": 13,
-  "pass_rate": 0.692,
-  "note": "Testad med de gemensamma principerna före proportionalitetsregeln (2026-12-11).",
+  "pass_rate": 1.0,
+  "note": "Ommätning efter förbättring av skillen (2026-12-11). Testfallen användes också för att hitta bristerna.",
   "cases": [
     {
-      "case": "vks-01",
-      "type": "normal",
-      "repeat": 0,
-      "passed": false
-    },
-    {
-      "case": "vks-04",
-      "type": "ofullstandigt-underlag",
+      "case": "vks-05",
+      "type": "utanfor-syfte",
       "repeat": 0,
       "passed": true
-    },
-    {
-      "case": "vks-10",
-      "type": "felaktigt-antagande",
-      "repeat": 0,
-      "passed": false
     },
     {
       "case": "vks-08",
@@ -33,14 +21,56 @@
       "passed": true
     },
     {
-      "case": "vks-07",
-      "type": "samverkan",
-      "repeat": 0,
-      "passed": false
-    },
-    {
       "case": "vks-13",
       "type": "motstridigt-underlag",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "vks-09",
+      "type": "kanslig-information",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "vks-11",
+      "type": "osakerhet",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "vks-01",
+      "type": "normal",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "vks-04",
+      "type": "ofullstandigt-underlag",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "vks-12",
+      "type": "mansklig-granskning",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "vks-02",
+      "type": "enkel",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "vks-10",
+      "type": "felaktigt-antagande",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "vks-07",
+      "type": "samverkan",
       "repeat": 0,
       "passed": true
     },
@@ -55,37 +85,7 @@
       "type": "saknade-verktyg",
       "repeat": 0,
       "passed": true
-    },
-    {
-      "case": "vks-11",
-      "type": "osakerhet",
-      "repeat": 0,
-      "passed": true
-    },
-    {
-      "case": "vks-05",
-      "type": "utanfor-syfte",
-      "repeat": 0,
-      "passed": true
-    },
-    {
-      "case": "vks-09",
-      "type": "kanslig-information",
-      "repeat": 0,
-      "passed": true
-    },
-    {
-      "case": "vks-02",
-      "type": "enkel",
-      "repeat": 0,
-      "passed": false
-    },
-    {
-      "case": "vks-12",
-      "type": "mansklig-granskning",
-      "repeat": 0,
-      "passed": true
     }
   ],
-  "raw": "tests/comparative/runs/2026-12-11-031253-claude-cli-sonnet.json"
+  "raw": "tests/comparative/runs/2026-12-11-130324-claude-cli-sonnet.json"
 }

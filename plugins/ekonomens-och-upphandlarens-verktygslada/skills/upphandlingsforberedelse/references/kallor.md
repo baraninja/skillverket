@@ -17,6 +17,11 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Sekretess hindrar inte att uppgifter lämnas till en leverantör som endast tekniskt bearbetar eller lagrar dem för myndighetens räkning, under förutsättningar i 10 kap. 2 a § OSL – relevant vid bedömning av externa AI-tjänster
   - Stöder: Statistiksekretess gäller enligt 24 kap. 8 §
   - Begränsning: Ändrades 2026 (prop. 2025/26:191) bl.a. för enskilda huvudmän i skolväsendet.
+- **Förordning (EU) 2024/1689 om harmoniserade regler för artificiell intelligens (AI-förordningen)**, Ändrad genom förordning (EU) 2026/1744 (AI-omnibus). Europaparlamentet och rådet (2024-07-12) – https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+  - Stöder: AI-förordningen trädde i kraft den 1 augusti 2024
+  - Stöder: Förbjudna AI-praktiker och kravet på AI-kunnighet gäller från 2 februari 2025
+  - Stöder: Skyldigheter för AI-modeller för allmänna ändamål gäller från 2 augusti 2025
+  - Begränsning: Datumen ändrades genom omnibusen 2026 – ange alltid källa och kontrollera konsoliderad version. Konsoliderad text saknar rättslig verkan; endast EUT gäller.
 
 ## Officiella rekommendationer och vägledningar
 
@@ -31,4 +36,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Områden omfattar bl.a. IT och telekom, bygg och fastighet, livsmedel och måltidstjänster, sjukvård och omsorg samt arbetsrättsliga och sysselsättningsfrämjande villkor
   - Begränsning: Kriterierna uppdateras löpande; kontrollera att aktuell version används och att kriteriet är proportionerligt i den enskilda upphandlingen.
 
-Gäller version 0.1.0 (2026-12-08).
+Gäller version 0.1.1 (2026-12-11).

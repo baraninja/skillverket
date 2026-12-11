@@ -85,3 +85,7 @@ Störst effekt är på frågor utanför skillens syfte, krav på mänsklig grans
 - Testfallen är skrivna av projektet självt och kan gynna skill-villkoret. Externa testfall behövs.
 - Utan verktyg och utan referensfiler. Resultatet visar inte hur skillsen fungerar i Claude Code, Codex, Gemini CLI eller Microsoft 365 med verktyg.
 - AI-bedömning, inte mänsklig granskning. Ingen skill får status *mänskligt granskad* av detta.
+
+## Tillägg: mätfel
+
+45 av de 2 350 svaren (35 med skill, 10 utan) bestod nästan helt av utskrivna, påhittade verktygsanrop och räknades som underkända. Utvärderingsverktyget borde ha gjort om dem. Felet påverkar främst andelen godkända med skill, med enstaka fall per drabbad skill. Det är rättat i verktyget och beskrivs i [förbättringsrapporten](2026-12-11-forbattring-svaga-skills.md).

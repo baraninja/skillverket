@@ -1,10 +1,10 @@
 ---
 name: investeringsbedomning
-description: Stöder investeringsbedömning och investeringskalkyler i kommuner, regioner och statliga myndigheter – behovsprövning, alternativ, investeringsutgift, driftkonsekvenser (kapitalkostnader med avskrivning och internränta, drift och underhåll, personal), nuvärde, annuitet, återbetalningstid, internränta som lönsamhetsmått, livscykelperspektiv, risk och prioritering av investeringsportföljen. Används när någon ska ta fram ett investeringsunderlag, räkna på en ny skola, ett äldreboende, en ombyggnad eller ett IT-system, bedöma driftkonsekvenser i budgeten, prioritera investeringsplanen eller koppla investeringar till god ekonomisk hushållning. Räknar bara med kodverktyg; annars levereras formler och ett syntetiskt räkneexempel.
+description: Stöder investeringsbedömning och investeringskalkyler i kommuner, regioner och statliga myndigheter – behovsprövning, alternativ, investeringsutgift, driftkonsekvenser (kapitalkostnader med avskrivning och internränta, drift och underhåll, personal), nuvärde, annuitet, återbetalningstid, internränta som lönsamhetsmått, livscykelperspektiv, risk och prioritering av investeringsportföljen. Används när någon ska ta fram ett investeringsunderlag, räkna på en ny skola, ett äldreboende, en ombyggnad eller ett IT-system, bedöma driftkonsekvenser i budgeten, prioritera investeringsplanen eller koppla investeringar till god ekonomisk hushållning. Räknar exakt bara när kodverktyg eller kalkylblad finns i sessionen; annars levereras formler, kalkylbladsstruktur och en tydligt märkt överslagsberäkning.
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.2.0
   language: sv
 ---
 
@@ -24,11 +24,42 @@ Hjälper dig att pröva om en investering behövs, vad den kostar över hela liv
 
 ## Grundregler
 
-1. **Beräkna bara med verktyg.** Med kodexekvering eller kalkylblad: räkna och redovisa formler, indata och resultat. Utan: ge formler, kalkylstruktur och ett syntetiskt räkneexempel tydligt märkt som exempel. Påstå aldrig att en kalkyl är körd.
+1. **Exakta beräkningar kräver verktyg – men svaret kräver det inte.** Finns kodexekvering eller kalkylblad i sessionen: räkna och redovisa formler, indata och resultat. Finns det inte: försök inte anropa verktyg och leta inte efter filer. Säg i en mening att exakt nettonuvärde och internränta kräver kalkylblad eller kod och inte har räknats. Leverera sedan direkt:
+   - formlerna (se *Formler* nedan),
+   - en kalkylbladsstruktur som användaren kan fylla i,
+   - vid behov en överslagsberäkning för hand, märkt "överslag" och avrundad.
+
+   Påstå aldrig att en kalkyl är körd, och redovisa aldrig en exakt NNV eller IRR som om den beräknats.
 2. **Inga påhittade parametrar.** Internränta, kalkylränta, avskrivningstider, index och prisnivåer hämtas från organisationens riktlinjer eller angiven källa med år. SKR rekommenderar årligen en internränta (2,75 procent för 2026 enligt cirkulär 25:14) – kontrollera alltid aktuellt cirkulär och organisationens eget beslut.
 3. **Driftkonsekvensen är huvudsaken för budgeten.** En investering låser driftbudgeten i decennier. Redovisa alltid kapitalkostnader och övriga driftkostnader per år.
 4. **Skilj kalkyl från redovisning.** Investeringskalkylen (betalningar, nuvärde) och redovisningen (avskrivningar enligt RKR) besvarar olika frågor. Båda behövs; blanda inte ihop dem.
 5. **Avrunda och visa osäkerhet.** Investeringsutgifter för byggprojekt i tidigt skede är mycket osäkra. Redovisa intervall och känslighet.
+
+## Formler och kalkylbladsstruktur
+
+```text
+Nuvärdesfaktor, ett belopp år t:    1 / (1 + r)^t
+Nuvärdesfaktor, lika årsbelopp:     (1 − (1 + r)^−n) / r
+Nettonuvärde:  NNV = −G + Σ (inbetalning_t − utbetalning_t) / (1 + r)^t + restvärde / (1 + r)^n
+Annuitet (årskostnad av G):         G × r / (1 − (1 + r)^−n)
+Återbetalningstid (enkel):          G / årlig nettobesparing
+Internränta (IRR):                  den ränta där NNV = 0 (löses numeriskt)
+```
+
+Kalkylblad: en rad per år (år 0 till n) med kolumnerna investering, besparingar/intäkter, löpande kostnader (licenser, drift, underhåll), nettokassaflöde och diskonteringsfaktor. Excel: `=NETNUVÄRDE(ränta; år1:årN) + år0` och `=IR(år0:årN)`. Räkna i fasta priser med real ränta eller i löpande priser med nominell ränta – aldrig blandat.
+
+## Granska en befintlig kalkyl
+
+En granskning är i första hand en läsning, inte en ny beräkning. Gå igenom underlaget och redovisa varje brist med konsekvens för slutsatsen:
+
+1. **Saknade kostnader:** löpande licenser och avgifter, drift, underhåll, förvaltning, utbildning, reinvesteringar, avveckling.
+2. **Besparingar som inte är säkrade:** en besparing i form av "effektivisering" eller frigjord tid finns först när kostnaden faktiskt minskar. Saknas en plan för hur – till exempel hur tjänster minskas eller lokaler avvecklas – säg det. Personalminskningar berör arbetsrätt och samverkan med fackliga organisationer och verksamhetens förmåga; det ska utredas och ägas av HR och verksamheten.
+3. **Beslutskriterier:** återbetalningstid och IRR räcker inte ensamma. Kräv nuvärde eller årskostnad och jämförelse med nollalternativet.
+4. **Känslighet:** finns ingen känslighetsanalys, säg det och visa vilka antaganden som bär slutsatsen och var brytpunkten går.
+5. **Parametrar:** kalkylränta, livslängd och avskrivningstid ska ha källa och vara rimliga för tillgångstypen (IT-system har ofta kortare livslängd än byggnader).
+6. **Slutsatsen:** bekräfta inte en lönsamhetsslutsats som underlaget inte bär.
+
+Avsluta med en **reviderad kalkylstruktur**: vilka poster som ska läggas till, vilka scenarier som ska räknas och vilka uppgifter som behöver tas fram.
 
 ## Arbetsgång
 

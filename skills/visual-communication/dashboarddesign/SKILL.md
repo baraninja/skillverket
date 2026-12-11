@@ -4,7 +4,7 @@ description: Utformar och bygger dashboards för verksamhetsuppföljning i kommu
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.1
+  version: 0.1.2
   language: sv
 ---
 
@@ -18,6 +18,9 @@ Passar när samma mått ska följas regelbundet för en eller flera enheter: må
 
 Passar inte, eller bara som komplement:
 - **Vilka nyckeltal som mäter verksamhetens mål** – `nyckeltalsanalys` och `verksamhetsuppfoljning` äger urvalet och tolkningen. Den här skillen omsätter valda mått till en dashboard.
+- **Var data och jämförelsevärden finns och hur de hämtas** (Kolada, SCB, nationella undersökningar) – `svenska-datakallor`.
+
+Saknas urvalet av mått: säg ordningen – mått och tolkning med `nyckeltalsanalys` och `verksamhetsuppfoljning`, datakällor med `svenska-datakallor`, sedan dashboarden här – och erbjud under tiden en layout med platshållare för måtten.
 - **En enstaka analys eller ett enskilt diagram** – `statistikvisualisering` eller `avancerade-diagram`.
 - **Excelarbetsböcker som ska byggas med formler och diagram** – `excel-rapport`. Här finns anvisningar för Copilot i Excel, men arbetsboken byggs där.
 - **Driftsatta BI-lösningar** (Power BI, Qlik, Tableau) med databaskopplingar och behörigheter – skillen ger designprinciper och en specifikation som kan användas där, men bygger inga sådana filer.
@@ -26,13 +29,16 @@ Passar inte, eller bara som komplement:
 ## Grundregler
 
 1. **Syftet styr innehållet.** En dashboard ska svara på bestämda frågor för en bestämd målgrupp. Fråga vem som använder den, hur ofta och vilka beslut den ska stödja.
-2. **Hitta aldrig på värden, mål eller status.** Mål kommer från beslutade dokument eller användaren och märks som exempel när de är fiktiva. Saknade värden visas som ".." – aldrig som noll, och de räknas inte in i status.
+2. **Hitta aldrig på värden, mål eller status.** Mål är politiska eller verksamhetsmässiga beslut och kan inte letas fram eller härledas – de kommer från beslutade dokument (budget, verksamhetsplan, nämndens mål) eller från användaren. Saknas beslutade mål: visa måtten med värde och jämförelser men utan status, eller använd exempelmål som märks tydligt som exempel. Saknade värden visas som ".." – aldrig som noll, och de räknas inte in i status.
 3. **Få mått, tydliga jämförelser.** Högst 6–8 nyckeltal på översikten. Varje tal jämförs med något: mål, föregående period, samma period förra året eller riket. Ett tal utan jämförelse säger lite.
 4. **Status bärs aldrig av färg ensam.** Symbol och text ("✓ Når målet", "! Nära målet", "✕ Når inte målet") kompletterar färgen. Mått utan riktning eller mål får neutral status.
 5. **Ärlig datakvalitet.** Definitioner, eftersläpning, tidsseriebrott, små tal och osäkerhet står i dashboarden, inte i ett separat dokument. Månadsdata ur verksamhetssystem är ofta preliminära (sena registreringar, periodiseringar, rättelser): märk de senaste periodernas värden som preliminära, ange när de blir slutliga och vem som äger respektive datakälla.
 6. **Säg vad som är gjort.** En dashboard som inte har öppnats och kontrollerats i en webbläsare är inte granskad.
+7. **Motstridiga värden utreds innan något av dem används.** Skiljer sig samma mått mellan två källor (till exempel egen fil och Kolada): välj inte ett av dem. Jämför nyckeltalets id och definition, år (mätår eller publiceringsår), kön (totalt, kvinnor, män), uppdatering eller revidering och hämtdatum, avrundning och om det är samma mätning. Visa måttet som ".." med en not om att värdet utreds tills skillnaden är förklarad, och ange källa och hämtdatum för det värde som till slut används.
 
 ## Arbetsgång
+
+**Svara alltid med text först.** Skriv din bedömning till användaren innan du kör något. Kör skriptet bara om du har ett kodverktyg i den här sessionen – att användaren säger att hen har kodkörning räcker inte. Hittar du inte skriptet efter ett försök: sluta leta och arbeta enligt **Utan kodkörning** nedan.
 
 Skala efter uppgiften. **Snabb:** råd om layout och mått. **Standard:** alla steg med skriptet. **Fördjupad:** dashboardplan med användartest och plan för förvaltning.
 
@@ -101,6 +107,8 @@ Standardmarginalen är 5 % av målvärdet (`status_marginal`). Förändringar f�
 Gå igenom `references/kvalitetskriterier.md`. Minst: varje mått har definition, enhet, riktning och kvalitetsnot; mål har källa eller är märkta som exempel; saknade värden visas som saknade; status har symbol och text; jämförelseenheten är jämförbar; källa, hämtdatum och uppdateringsrytm syns; dashboarden fungerar med tangentbord och i utskrift.
 
 ## Mänsklig granskning
+
+Frågar användaren om dashboarden kan publiceras: svara att den kan publiceras när alla granskningar nedan är gjorda, och räkna upp dem med roll.
 
 - Verksamhetsansvarig bekräftar mått, mål och vad som räknas som "nära målet".
 - Den som äger data bekräftar definitioner, eftersläpning och kända brister.

@@ -4,7 +4,7 @@ description: Planerar den visuella delen av kommunikation i kommuner, regioner o
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -33,21 +33,43 @@ Passar inte, eller bara som komplement:
 
 1. **Budskapet först.** Formge inget innan kärnbudskapet finns i en mening och målgruppen är beskriven. Saknas de: fråga.
 2. **Avsändaren ska kännas igen.** Organisationens grafiska profil gäller. Uttrycket anpassar tonen inom profilen – det ersätter den inte. Använd aldrig en annan organisations logotyp eller profil.
-3. **Tillgänglighet i bild är ett krav.** Kontrast, alt-text, ingen viktig text bara i bild, information inte bara med färg, textad video.
-4. **Bildetik:** märk AI-genererade bilder, visa inte AI-bilder som om de vore verkliga personer eller platser, kräv samtycke för bilder av identifierbara personer, kontrollera licens för allt material, och var medveten om vem som syns och inte syns.
+3. **Tillgänglighet i bild är ett krav.** Kontrast, alt-text, ingen viktig text bara i bild, information inte bara med färg, textad video. Trycksaker ska fungera även i svartvitt (kopiering, utskrift hemma), och material till äldre eller lässvaga behöver stor text och låg täthet.
+4. **Bildetik:** märk AI-genererade bilder, visa inte AI-bilder som om de vore verkliga personer eller platser, kräv samtycke för bilder av identifierbara personer (även egna medarbetare), kontrollera licens för allt material, och var medveten om vem som syns och inte syns. AI-förordningens artikel 50 kräver att leverantörer märker syntetiska bilder maskinläsbart och att den som använder AI för att skapa en deepfake upplyser om det (kontrollera aktuell lydelse och tillämpningsdatum). Vi rekommenderar dessutom synlig märkning av alla AI-bilder i offentlig kommunikation och att Digg och IMY:s riktlinjer för generativ AI i offentlig förvaltning följs, liksom organisationens egna regler.
 5. **Hitta inte på.** Fakta, siffror, citat och personer i materialet kommer från verksamheten. Exempel märks som fiktiva.
 
+## De nio designuttrycken
+
+Välj alltid ett av dessa med namn, motivera valet och nämn minst ett alternativ som passar sämre och varför. Med grafisk profil styr uttrycket komposition, täthet, bildspråk och ton; profilens färger och typsnitt gäller.
+
+| Uttryck | Passar för | Passar sämre för |
+|---|---|---|
+| **institutionell** | Nämndunderlag, rapporter, myndighetsinformation, kris | Kampanjer som ska sticka ut, unga |
+| **minimalistisk** | Affischer, skyltar, ett budskap per yta | Detaljerad information, tabeller |
+| **vetenskaplig** | Utredningar, statistik, metod | Bred allmänhet, snabb läsning |
+| **redaktionell** | Berättelser, nyhetsbrev, medarbetarporträtt | Instruktioner, formulär |
+| **pedagogisk** | Instruktioner, utbildning, lättläst, information till invånare | Formella beslutsunderlag |
+| **illustrativ** | Kampanjer, rekrytering, barn och unga, abstrakta ämnen | Känsliga ämnen som kräver verklighetsförankring |
+| **kreativ** | Evenemang, kultur, ungdomssatsningar | Kris, myndighetsbeslut, äldre |
+| **datadriven** | Dashboards, uppföljning, nyckeltal | Känslomässiga budskap |
+| **cinematisk** | Film, lansering, berättande webb | Kris, tryck i svartvitt, skärmläsare |
+
+Ju allvarligare ämne och bredare målgrupp, desto lugnare uttryck (institutionell, pedagogisk). Ett uttryck per insats, så att avsändaren känns igen i alla kanaler.
+
 ## Arbetsgång
+
+**Svara alltid med text först.** Skriv budskap, målgrupper, uttrycksval och kanalplan i svaret innan du kör något. Kör skriptet bara om du har ett kodverktyg i den här sessionen – att användaren säger att hen har kodkörning räcker inte. Hittar du inte skriptet efter ett försök: sluta leta och leverera briefen enligt **Utan verktyg** nedan.
 
 Skala efter uppgiften. **Snabb:** välj uttryck och ge tre råd. **Standard:** steg 1–6 med visuell brief. **Fördjupad:** flera målgrupper och kanaler, kris eller känsligt ämne, bildetisk bedömning.
 
 1. **Budskap och syfte.** Kärnbudskap i en mening, högst tre stödbudskap, en uppmaning. Läs `references/kommunikationsplanering.md`.
 2. **Målgrupper.** Vad de behöver, vad de redan vet, språk och läströsklar, var de nås.
-3. **Kanaler.** Välj kanaler efter målgruppen och bestäm varje kanals roll och anpassning. Läs `references/konsekvens-och-kanaler.md`.
-4. **Uttryck.** Välj uttryck med `references/designuttryck.md`, jämför gärna två eller tre, och motivera valet. Utgå från den grafiska profilen.
+3. **Kanaler.** Välj kanaler efter målgruppen. Ange vad som är lika i alla kanaler (kärnbudskap, uppmaning, uttryck, profilens färger, typsnitt och logotyp, bildspråk) och hur varje kanal anpassas (format, textmängd, läsavstånd, rörelse). Läs `references/konsekvens-och-kanaler.md`.
+4. **Uttryck.** Välj uttryck i tabellen ovan, jämför med minst ett alternativ och motivera valet. Utgå från den grafiska profilen. Fördjupning: `references/designuttryck.md`.
 5. **Bilder och etik.** Bestäm bildspråk, källor och rättigheter, samtycke och märkning. Läs `references/bildetik.md`.
 6. **Tillgänglighet och klarspråk.** Gå igenom `references/tillganglighet-och-klarsprak-i-bild.md`.
 7. **Brief och granskning.** Fyll i `templates/visuell-brief.md` eller `templates/visuell-brief.json`, och kontrollera mot `references/kvalitetskriterier.md`. Ange vem som granskar vad.
+
+**När flera producerar material** (kollegor, byrå): briefen och den grafiska profilen är det gemensamma underlaget. Säg att `grafisk-profil` äger färger, typsnitt och logotyp, att varje producent får briefen och profilen, att en person håller ihop insatsen, och att `visuell-granskning` granskar det färdiga materialet mot briefen innan publicering.
 
 ::: plattform cli
 ### Skriptet i CLI-miljöer

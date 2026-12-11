@@ -124,7 +124,13 @@ def user_prompt(skill: core.Skill, case: dict) -> str:
 def looks_like_tool_calls(text: str) -> bool:
     """Sant om svaret mest är utskrivna verktygsanrop (händer när en modell försöker använda verktyg som saknas)."""
     calls = text.count("<invoke") + text.count("<function_calls")
-    return calls > 0 and len(text.split()) < 400
+    if not calls:
+        return False
+    if len(text.split()) < 400:
+        return True
+    # Långa svar: ogiltigt om utskrivna anrop utgör mer än halva texten (t.ex. hundratals ls-anrop i en slinga).
+    blocks = re.findall(r"<invoke\b.*?</invoke>|<function_calls>.*?</function_calls>", text, re.S)
+    return sum(len(b) for b in blocks) > len(text) / 2
 
 
 def call_model(provider: str, model: str, system: str, prompt: str, max_tokens: int = 4000) -> dict:

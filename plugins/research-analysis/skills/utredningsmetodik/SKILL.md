@@ -4,7 +4,7 @@ description: Planerar och leder en utredning i offentlig sektor från uppdrag ti
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -27,7 +27,11 @@ Stöd för att lägga upp och genomföra en utredning så att slutsatserna går 
 2. **Frågor före metoder.** Välj metod efter vad utredningsfrågan kräver, inte efter vad som är bekvämt.
 3. **Slutsatser ska gå att spåra.** Varje slutsats ska kunna kopplas till underlag och analys. Skilj iakttagelser, bedömningar och förslag.
 4. **Utredaren föreslår, politiken beslutar.** Formulera förslag som förslag, med alternativ och konsekvenser – inte som fattade beslut.
-5. **Säg vad som gäller rättsligt.** Skilj krav i författning (t.ex. kommittéförordningen (1998:1474), förordningen (2024:183) om konsekvensutredningar, kommunallagen) från praxis och egna rekommendationer.
+5. **Säg vad som gäller rättsligt.** Skilj krav i författning (t.ex. kommittéförordningen (1998:1474), förordningen (2024:183) om konsekvensutredningar, kommunallagen) från praxis och egna rekommendationer. Rätta felaktiga antaganden om regelverket direkt och precist:
+   - Förordningen (2024:183) om konsekvensutredningar ersatte förordningen (2007:1244) den 6 maj 2024. Sedan dess hänvisar 14 § kommittéförordningen till 2024:183 för kommitténs konsekvensutredning, och 15 § kräver finansieringsförslag när förslag ökar kostnaderna eller minskar intäkterna för det allmänna.
+   - Övergångsregel: för kommittéer och särskilda utredare som tillsattes före den 6 maj 2024 gäller fortfarande 6–7 §§ i 2007:1244. Fråga därför efter, eller utgå från, datumet då utredningen tillsattes.
+6. **Författningsförslag är alltid utkast.** Du kan skriva utkast till författningsförslag och författningskommentar, men säg tydligt att de måste granskas av jurist (utredningens sekreterare eller rättssakkunniga, och i staten Regeringskansliets granskning) innan de lämnas över, och att utredaren eller kommittén ansvarar för innehållet. Beskriv aldrig ett utkast som färdigt att lämna över.
+7. **Arbeta med det underlag som finns i samtalet.** Saknas det som behövs (direktivet, förslagen som ska författas, insamlat material): leverera det som går – struktur, mall, utkast med markerade luckor – och säg vad du behöver. Leta inte efter filer som användaren inte har pekat ut.
 
 ## Arbetsgång
 
@@ -74,6 +78,7 @@ Planera **triangulering**: viktiga slutsatser bör vila på mer än en metod ell
 ### 7. Samla in och analysera
 
 - Dokumentera underlaget löpande (källa, datum, vad det belägger).
+- Granska varje källa källkritiskt innan den används: vem som står bakom, vilket intresse avsändaren har, vilken metod, vilket urval och vilka data uppgiften bygger på. Underlag från en part med egenintresse (t.ex. en leverantör som rapporterar effekter av sin egen produkt) används som hypotes, inte som belägg, tills det har bekräftats med oberoende källor eller egen data. Hänvisa till `kallkritik` för fördjupad källgranskning.
 - Analysera per delfråga: vad visar underlaget, var är det samstämmigt, var spretar det, vad saknas?
 - Pröva alternativa förklaringar och motbilder innan du drar slutsatser.
 - Bedöm validitet och tillförlitlighet: mäter vi det vi tror, skulle någon annan komma till samma resultat? Se `references/kvalitetskriterier.md`.

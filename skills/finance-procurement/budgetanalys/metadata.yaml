@@ -1,5 +1,5 @@
 id: budgetanalys
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Budgetanalys och ekonomisk uppföljning
   en: Budget analysis and financial monitoring
@@ -31,7 +31,7 @@ capability:
 risk:
   class: medel
   notes: Prognoser och åtgärdsförslag påverkar beslut om resurser och kan indirekt påverka brukare och personal. Risk för felräkning och inaktuella regler hanteras med krav på verktyg eller visade beräkningar, verifierade lagrum och avstämning av controller.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -46,4 +46,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 10 av 11 testfall godkända (91 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.1.1, date: 2026-12-11, change: "Centrala regler (balanskrav och reglering inom tre år, resultatreserv och RUR till 2033, anslagsförordningen 7–9 §§, avgiftsförordningen 25 a §, regleringsbrevet) flyttade från referensfil till SKILL.md så att de används även när referenser inte läses. Hänvisning till självkostnadsprincipen vid taxor. Förtydligat att begreppsfrågor besvaras kort och att saknat underlag inte ska letas efter i filer."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

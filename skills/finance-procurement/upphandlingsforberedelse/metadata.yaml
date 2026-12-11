@@ -1,5 +1,5 @@
 id: upphandlingsforberedelse
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Upphandlingsförberedelse
   en: Procurement preparation
@@ -32,19 +32,21 @@ capability:
 risk:
   class: medel
   notes: Felaktigt förfarandeval eller värdeberäkning kan leda till otillåten direktupphandling, överprövning och upphandlingsskadeavgift. Skillen ger inte bindande juridisk rådgivning; upphandlingsjurist granskar lagval, undantag och förfarande.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
   gemini-cli: paketerad
   m365-copilot: paketerad
-sources: [lou-2016-1145, troskelvarden-2026-245, upphandlingsmyndigheten, upphandlingsmyndigheten-hallbarhetskriterier, osl-2009-400]
+sources: [lou-2016-1145, troskelvarden-2026-245, upphandlingsmyndigheten, upphandlingsmyndigheten-hallbarhetskriterier, osl-2009-400, eu-ai-act-2024-1689]
 upstream: []
-related: [kravspecifikation, anbudsutvardering, marknadsanalys, livscykelkostnad, avtalsuppfoljning, konsekvensbedomning-dataskydd, informationsklassning, riskanalys, beslutsunderlag]
+related: [kravspecifikation, anbudsutvardering, marknadsanalys, livscykelkostnad, avtalsuppfoljning, konsekvensbedomning-dataskydd, informationsklassning, ai-riskbedomning, riskanalys, beslutsunderlag]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 10 av 12 testfall godkända (83 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.1.1, date: 2026-12-11, change: "Direktupphandlingsgränsen (19 a kap. 2 § LOU) och tröskelvärdena enligt SFS 2026:245 flyttade från referensfil till SKILL.md med instruktion att rätta felaktiga belopp, ange läget nära en gräns och hantera framtida år. Steg 6 utvidgat med sekretess i det som köps (OSL, 10 kap. 2 a §), roller enligt AI-förordningen och uttrycklig hänvisning till kravspecifikation. Källan eu-ai-act-2024-1689 tillagd."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

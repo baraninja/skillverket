@@ -131,6 +131,7 @@ Syftet är att upptäcka om lösningen fungerar sämre eller behandlar personer 
 
 ### Tolkning
 - Skillnader mellan grupper på små testmängder är mycket osäkra. Redovisa n per grupp och intervall, och använd parvisa jämförelser.
+- Analysera gruppsignaler både var för sig och i kombination. Effekter kan samverka, till exempel när namn och språknivå tillsammans ger sämre resultat än var för sig.
 - En upptäckt skillnad är en signal som ska utredas av människor, inte en juridisk bedömning av diskriminering.
 - Använd syntetiska personer. Samla inte in uppgifter om verkliga personers etnicitet, hälsa eller sexuella läggning för att testa – det är känsliga personuppgifter.
 

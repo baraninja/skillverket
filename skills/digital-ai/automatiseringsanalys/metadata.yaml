@@ -1,5 +1,5 @@
 id: automatiseringsanalys
-version: 0.1.0
+version: 0.2.0
 name:
   sv: Automatiseringsanalys
   en: Automation analysis
@@ -31,7 +31,7 @@ capability:
 risk:
   class: medel
   notes: Underlag för beslut som kan leda till automatiserade myndighetsbeslut. Risker – automatisering utan rättsligt stöd, dåliga motiveringar, felaktigt hanterade undantag och överskattad nytta – hanteras genom kontrollfrågor som lämnas till jurist, krav på regeldokumentation och undantagshantering samt kalkyl med intervall. Skillen avgör inte om ett beslut lagligen får automatiseras.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -59,4 +59,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.2.0, date: 2026-12-11, change: "Status funktionellt testad: 12 av 12 testfall godkända (100 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.2.0, date: 2026-12-11, change: "Utvärderingen visade att skillen inte gav något utöver modellens egen kunskap. Tillagt det som är specifikt för skillen: grundregel om analys i stället för implementering (ingen robotkod som loggar in och attesterar eller beslutar, med motivering om attest- och delegationsordning, intern kontroll och robotens behörighet), metod för att uppskatta andelen automatiserbara ärenden med stickprov av avslutade ärenden och intervall, nyttokalkylens formel direkt i SKILL.md samt AI-förordningens bilaga III punkt 5 a och att kommunallagen inte gäller statliga myndigheter."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version. Förvaltningslagen 28, 31, 32 §§ och kommunallagen 6 kap. 37–38, 40 §§ kontrollerade mot riksdagen.se."}

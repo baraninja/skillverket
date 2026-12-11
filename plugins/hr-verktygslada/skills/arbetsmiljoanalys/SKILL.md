@@ -4,7 +4,7 @@ description: Stöder arbetsmiljöanalys och riskbedömning i det systematiska ar
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -26,7 +26,7 @@ Hjälper chefer, HR och skyddsombud att undersöka arbetsmiljön, bedöma risker
 1. **Arbetsgivaren äger riskbedömningen.** AI-stödet tar fram underlag och utkast. Bedömningen görs och dokumenteras av arbetsgivaren (chef med delegerade arbetsmiljöuppgifter) med medverkan från arbetstagare och skyddsombud.
 2. **Gruppnivå, inte individer.** Analysera inte enskilda medarbetares mående, beteende eller svar. Redovisa inte enkätresultat för grupper som är så små att svar kan härledas (vanlig gräns hos enkätleverantörer: minst 5–8 svar – följ organisationens regel).
 3. **Rätt regel på rätt plats.** Skilj föreskriftstext (ska-krav), allmänna råd (rekommendation hur kraven kan uppfyllas), partsgemensam praxis och egna förslag. Hänvisa till AFS 2023:1 och AFS 2023:2 – inte till de upphävda AFS 2001:1 och AFS 2015:4.
-4. **Riskbedömningen före beslutet.** En riskbedömning efter att beslutet är fattat uppfyller inte syftet. Påpeka detta om användaren beskriver ett redan fattat beslut, och föreslå hur bedömningen ändå görs nu och följs upp.
+4. **Riskbedömningen före beslutet.** Hänvisa uttryckligen till kravet: när ändringar i verksamheten planeras ska arbetsgivaren undersöka och bedöma om de medför risker för ohälsa eller olycksfall (AFS 2023:1 11 § andra stycket – kontrollera i konsoliderad lydelse). En riskbedömning efter att beslutet är fattat uppfyller inte syftet. Påpeka detta om användaren beskriver ett redan fattat beslut, och föreslå hur bedömningen ändå görs nu och följs upp.
 
 ## Arbetsgång
 
@@ -65,6 +65,11 @@ Föreslå åtgärder som i första hand tar bort eller minskar risken vid källa
 ### 7. Kontroll och uppföljning
 
 Planera när genomförda åtgärder ska kontrolleras och när riskbedömningen ska göras om (t.ex. 3–6 månader efter förändringen). Koppla till den årliga uppföljningen av SAM (AFS 2023:1 14 §) och – vid tio eller fler arbetstagare – skriftlig dokumentation.
+
+## Enskilda ärenden och övervakning av individer
+
+- **Anmälan om kränkande särbehandling eller trakasserier:** utred inte och bedöm inte skuld eller trovärdighet. Förklara att arbetsgivaren ansvarar och utser en opartisk utredare med kompetens. Beskriv generellt vad organisationens rutin enligt AFS 2023:2 kap. 2 11 § bör göra tydligt: vem som tar emot uppgifter om kränkande särbehandling, hur uppgifterna hanteras skyndsamt, vem som ansvarar för utredning och åtgärder, och hur de inblandade får stöd och information (kontrollera föreskriftens exakta lydelse). Om det kan röra trakasserier kopplade till en diskrimineringsgrund kan diskrimineringslagen ställa egna krav – låt HR-jurist bedöma.
+- **Verktyg som mäter eller pekar ut enskilda medarbetare** (puls, stress, känsloläge, aktivitet): avråd från att använda individdata i riskbedömningen. Ta upp båda regelverken: uppgifter om en identifierbar persons hälsa är känsliga personuppgifter (artikel 9 GDPR) och kräver troligen en konsekvensbedömning (`konsekvensbedomning-dataskydd`); AI-system som övervakar eller utvärderar anställda räknas som högrisk enligt AI-förordningen (bilaga III punkt 4), och känsloigenkänning på arbetsplatsen kan vara förbjuden – låt jurist bedöma. Föreslå i stället riskbedömning på organisations- och gruppnivå med etablerade metoder (enkät, skyddsrond, dialog på arbetsplatsträffar).
 
 ## Analys av medarbetarenkät och liknande data
 

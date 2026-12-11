@@ -1,5 +1,5 @@
 id: powerbi-rapportdesign
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Rapportdesign i Power BI
   en: Power BI report design
@@ -73,7 +73,7 @@ capability:
 risk:
   class: medel
   notes: Power BI-rapporter används i styrning och kan leda till felslut om mått, mål eller status är fel, och radnivåsäkerhet och publicering kan exponera data. Skillen hittar inte på mål eller toleranser, kräver källor och riktning, visar saknade värden som tomma, avböjer uppföljning av enskilda, påpekar att radnivåsäkerhet inte skyddar små tal och kräver granskning av verksamhet, BI-förvaltning och informationssäkerhet. PBIR-skelettet är experimentellt och oprovat i Power BI Desktop. Skripten läser bara lokala filer, gör inga nätverksanrop och raderar inget.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -88,4 +88,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 11 av 13 testfall godkända (85 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.1.1, date: 2026-12-11, change: "Tydligare SKILL.md: alla fem tillgänglighetskrav inklusive högkontrastläge, ny grundregel om prestanda (Prestandaanalys, färre element, snävare standardfilter), måttspecifikation med förändring i procentenheter och status för varje mått, preliminärt tema när profilen saknas, skissen levereras direkt, hänvisning till Microsoft Learn och temaschemat samt att skripten bara körs med kodverktyg."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version med metod för rapportdesign, tillgänglighet, DAX-mönster, datamodell och radnivåsäkerhet, skript för tema, måttbibliotek, rapportskiss och experimentellt PBIR-skelett samt demos med fiktiv hemtjänstuppföljning."}

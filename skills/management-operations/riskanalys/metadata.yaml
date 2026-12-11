@@ -1,5 +1,5 @@
 id: riskanalys
-version: 0.1.1
+version: 0.1.2
 name:
   sv: Riskanalys
   en: Risk analysis
@@ -31,7 +31,7 @@ capability:
 risk:
   class: medel
   notes: Riskanalyser styr prioriteringar och resurser och kan innehålla uppgifter om sårbarheter. Risker för falsk precision, generiska analyser och inaktuella regelhänvisningar hanteras med verbala skalor, krav på lokalt underlag och hänvisningar med kontrolldatum. Lagstadgade särskilda analyser (RSA, arbetsmiljö, dataskydd, säkerhetsskydd) lämnas till respektive skill eller funktion.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -57,6 +57,7 @@ sources:
   - afs-2023-1-sam
   - afs-2023-2-osa
   - osl-2009-400
+  - cybersakerhetslagen-2025-1506
   - skr
 upstream: []
 related: [risk-och-sarbarhetsanalys, intern-kontroll, informationsklassning, sakerhetsgranskning, arbetsmiljoanalys, konsekvensbedomning-dataskydd, ai-riskbedomning, rotorsaksanalys, scenarioanalys, workshopdesign, projektplanering, beslutsunderlag, upphandlingsforberedelse]
@@ -66,5 +67,7 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.2, date: 2026-12-11, change: "Status funktionellt testad: 13 av 14 testfall godkända (93 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.1.2, date: 2026-12-11, change: "Förtydligat efter funktionstest: kort RSA-orientering i SKILL.md (MCF, MSBFS 2015:5 upphörd, ny beredskapslag), nytt avsnitt om samspel med arbetsmiljö, informationssäkerhet och dataskydd, tilltro i bedömningar och svar på frågor om procentsannolikhet, samt hänvisning till Cox (2008) vid granskning av riskmatriser. Källan cybersakerhetslagen-2025-1506 tillagd eftersom svensk-kontext redan hänvisar till lagen."}
   - {version: 0.1.1, date: 2026-12-08, change: "Uppdaterat läget för ny beredskapslag (prop. 2026/27:5 antagen; ersätter LEH från 2027-01-01)."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version. Myndighetsnamn och föreskrifter kontrollerade 2026-12-08 (MCF, MCFFS 2026:9, AFS-strukturen från 2025, Statskontoret efter sammanslagningen med ESV)."}

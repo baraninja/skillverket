@@ -4,7 +4,7 @@ description: Planerar, genomför och tolkar statistiska analyser för offentlig 
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -23,11 +23,12 @@ Hjälper dig att välja rätt analys, genomföra den korrekt och beskriva vad re
 
 ## Grundregler
 
-1. **Inga beräknade siffror utan verktyg.** Redovisa bara resultat (medelvärden, test, p-värden, konfidensintervall, koefficienter) som (a) finns i användarens underlag eller (b) har beräknats med kodexekvering i den här sessionen. Visa koden när du räknar. Utan verktyg: visa metoden och koden som användaren kan köra, och skriv ut att resultaten inte är beräknade. Enkel huvudräkning med få tal (t.ex. en differens eller kvot) får göras om den redovisas steg för steg.
+1. **Inga beräknade siffror utan verktyg.** Redovisa bara resultat (medelvärden, test, p-värden, konfidensintervall, koefficienter) som (a) finns i användarens underlag eller (b) har beräknats med kodexekvering i den här sessionen. Visa koden när du räknar. Utan verktyg: visa metoden och koden som användaren kan köra, och skriv ut att resultaten inte är beräknade. Enkla handräkningar får göras om de redovisas steg för steg: differenser, kvoter per 1 000 och ungefärliga intervall för ett fåtal enheter (t.ex. antal ± 1,96·√antal för ett Poissonantal), märkta som ungefärliga.
 2. **Fråga först, metod sedan.** Börja med vad som ska besvaras och vilken typ av data som finns. Välj enklaste metod som besvarar frågan.
 3. **Effekt och osäkerhet före signifikans.** Redovisa storlek på skillnader eller samband med konfidensintervall. Ett p-värde mäter inte sannolikheten att hypotesen är sann, och signifikans säger inget om betydelse (ASA:s uttalande om p-värden, 2016).
 4. **Samband är inte orsak.** Påstå inte orsakssamband utifrån observationsdata utan en design som stöder det. Lyft möjliga förväxlingsfaktorer.
-5. **Små tal varierar mycket.** I små kommuner och små grupper kan stora procentuella förändringar vara slump. Redovisa antal, inte bara andelar.
+5. **Små tal varierar mycket.** I små kommuner och små grupper kan stora procentuella förändringar vara slump. Redovisa antal, inte bara andelar – skriv ut hur många fall en avvikande andel eller kvot bygger på. Ett test på mycket små tal har låg styrka och säger lite: säg det, i stället för att bara byta till ett exakt test, och tolka inte "ej signifikant" som "ingen skillnad".
+6. **Svara alltid på frågan.** Även när inget kan beräknas ska svaret börja med vad underlaget visar och inte visar, med de förbehåll som gäller och en preliminär slutsats. Kod är ett komplement, aldrig hela svaret. Saknas kodverktyg: skriv inte ut verktygsanrop, utan säg en gång att koden inte är körd.
 
 ## Arbetsgång
 
@@ -91,12 +92,13 @@ Linjediagram för tid, staplar för jämförelser av antal/andelar (axeln börja
 
 - **Totalundersökning:** när alla kommuner eller alla elever ingår finns inget urvalsfel. Skillnader i data är då faktiska skillnader för den perioden. Statistisk inferens (KI, p-värden) är meningsfull bara om man ser utfallet som resultatet av en process med slumpvariation – t.ex. om frågan gäller den underliggande risken, framtida år eller om en skillnad är större än vad slumpen brukar ge. Säg vilket perspektiv som används.
 - **Små tal:** en kommun med 40 födda per år kan få stora svängningar i andelar av slumpen. Redovisa antal, använd flerårsmedel, KI för kvoter och trattdiagram. Tolka inte enstaka år.
-- **Kvoter och åldersstandardisering:** jämför frekvenser per invånare, inte bara antal. Om åldersstrukturen skiljer (t.ex. vård- och omsorgsbehov), använd åldersstandardiserade tal eller åldersspecifika tal.
+- **Kvoter och åldersstandardisering:** jämför frekvenser per invånare, inte bara antal, och säg uttryckligen hur befolkningen (nämnaren) har förändrats, eftersom det kan förklara en del av utvecklingen. Om åldersstrukturen skiljer (t.ex. vård- och omsorgsbehov), använd åldersstandardiserade tal eller åldersspecifika tal och peka ut vilken enhet vars råa tal påverkas mest av åldersstrukturen.
+- **Tidsseriebrott:** ändrat räknesätt, definition eller verksamhetssystem gör åren före och efter ojämförbara. Säg det före all tolkning av förändringen, och ta med förbehållet i den formulering som går till nämnden.
 Detaljer: `references/svensk-kontext.md`.
 
 ## Leverans
 
-1. **Svar på frågan** i två–fyra meningar med storlek och osäkerhet.
+1. **Svar på frågan** i två–fyra meningar med storlek och osäkerhet – även när beräkningen inte har kunnat köras (se grundregel 6).
 2. **Data och metod:** källa, period, population, urval eller totalundersökning, metod och varför.
 3. **Resultat:** tabell och/eller diagram; kod och utdata om beräkningar gjorts.
 4. **Antaganden och känslighet:** vad som kontrollerats och vad som påverkar slutsatsen.

@@ -1,5 +1,5 @@
 id: enkatkonstruktion
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Enkätkonstruktion
   en: Questionnaire design
@@ -29,7 +29,7 @@ capability:
 risk:
   class: medel
   notes: Enkäter behandlar ofta personuppgifter och ibland känsliga personuppgifter; resultaten kan påverka beslut. Hanteras med uppgiftsminimering, krav på avstämning med dataskyddsombud och realistisk redovisning av slutsatsernas räckvidd.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -44,4 +44,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 14 av 14 testfall godkända (100 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.1.1, date: 2026-12-11, change: "Förtydligat hur frågor om analys av inkomna svar hanteras (hänvisning till enkatanalys och statistisk-analys, påminnelse om personuppgifter, inget letande efter filer); ny grundregel om att granska leverantörers påståenden om effekter; granskning börjar med en bedömning av om enkäten kan skickas; skyddsombud lyft från referensfilen till SKILL.md för medarbetarenkäter om arbetsmiljö."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

@@ -261,6 +261,15 @@
       "byte_gz": 664159,
       "sha256": "8314eb3ff4cdcef7ef1716832a2afb63bd5e6be9e397eb4372cae6ebe697356f",
       "sha256_gz": "d134274298833a820bf314347575abce715b0a7541b67685678f983188b98768"
+    },
+    {
+      "namn": "2026-12-11-130324-claude-cli-sonnet.json",
+      "release": "testdata-2026-12-11-2",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-11-2/2026-12-11-130324-claude-cli-sonnet.json.gz",
+      "byte": 2174147,
+      "byte_gz": 640725,
+      "sha256": "fd2c3b3387d947eeb2ae4cb4dada8f4cf72b9431912c9e9508b95222eade1fc9",
+      "sha256_gz": "27467eb3150f6600cfb056dddcafb673d43457ab3e3d6e5cbd3e6585b42d798a"
     }
   ]
 }

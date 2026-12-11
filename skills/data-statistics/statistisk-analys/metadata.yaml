@@ -1,5 +1,5 @@
 id: statistisk-analys
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Statistisk analys
   en: Statistical analysis
@@ -31,7 +31,7 @@ capability:
 risk:
   class: medel
   notes: Felaktiga eller övertolkade resultat kan påverka beslut och resursfördelning. Skillen kräver att alla beräknade siffror kommer från underlaget eller från kod som körts, redovisning av osäkerhet och försiktighet med orsakssamband och små tal.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -46,4 +46,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 13 av 14 testfall godkända (93 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.1.1, date: 2026-12-11, change: "Ny grundregel om att alltid svara på frågan i text även utan kodverktyg; förtydligat handräkning av kvoter och ungefärliga intervall, låg styrka vid små tal, nämnarens förändring och tidsseriebrott."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

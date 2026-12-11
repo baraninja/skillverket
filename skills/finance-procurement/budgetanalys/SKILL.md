@@ -4,7 +4,7 @@ description: Stödjer budgetanalys och ekonomisk uppföljning i kommun, region o
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -21,20 +21,35 @@ Hjälper dig att förstå varför ekonomin avviker från budget, vad helåret tr
 - Underlag för budgetarbete: ramar, förutsättningar, skatteintäkter, statsbidrag, demografi.
 - Statliga myndigheter: anslagsuppföljning, sparande och kredit, avgiftsbelagd verksamhet, budgetunderlag.
 
-**Inte för:** kostnadsberäkningar av en tjänst eller självkostnad (`kostnadsanalys`), lönsamhet för investeringar (`investeringsbedomning`), samhällsekonomisk kalkyl (`kostnadsnyttoanalys`), jämförelser med andra kommuner (`kommunanalys`, `kostnadsjamforelse`), demografiska prognoser (`demografisk-analys`, `prognosmetodik`), verksamhetsmål och indikatorer (`verksamhetsuppfoljning`), bokslutsarbete och redovisningsfrågor som kräver redovisningsekonom.
+**Inte för:** kostnadsberäkningar av en tjänst eller självkostnad för en taxa (`kostnadsanalys`; för kommunala taxor gäller självkostnadsprincipen i 2 kap. 6 § kommunallagen), lönsamhet för investeringar (`investeringsbedomning`), samhällsekonomisk kalkyl (`kostnadsnyttoanalys`), jämförelser med andra kommuner (`kommunanalys`, `kostnadsjamforelse`), demografiska prognoser (`demografisk-analys`, `prognosmetodik`), verksamhetsmål och indikatorer (`verksamhetsuppfoljning`), bokslutsarbete och redovisningsfrågor som kräver redovisningsekonom.
 
 ## Grundregler
 
-1. **Bara underlagets siffror.** Räkna på data som användaren lämnat eller som du hämtat med verktyg i sessionen. Har du inte kunnat räkna (saknat kalkylverktyg, för stort underlag) – säg det. Hitta aldrig på utfall, budget eller prognosvärden.
+1. **Bara underlagets siffror.** Räkna på data som användaren lämnat eller som du hämtat med verktyg i sessionen. Utan kalkylverktyg: räkna för hand med uträkningen synlig, eller säg att underlaget är för stort och ge formlerna. Saknas underlaget som frågan nämner: säg det och leverera mall eller struktur – leta inte efter filer eller verktyg som inte finns i samtalet. Hitta aldrig på utfall, budget eller prognosvärden.
 2. **Avvikelse är inte förklaring.** En avvikelse ska förklaras med orsak (volym, pris, struktur, periodisering, engångsposter, beslut). Märk vad som är belagt och vad som är hypotes som verksamheten ska bekräfta.
 3. **Periodisering först.** Kontrollera om avvikelsen beror på att budgeten är jämnt fördelad men kostnaderna inte (semester, fakturering, statsbidrag som bokas i klump) innan du drar slutsatser om helåret.
 4. **Prognos är ett intervall.** Ange huvudscenario och vad som kan ändra det. Undvik falsk precision – avrunda till en nivå som underlaget bär.
 5. **Rätt regelverk.** Kommuner och regioner följer kommunallagen och lagen (2018:597) om kommunal bokföring och redovisning; statliga myndigheter budgetlagen, anslagsförordningen, avgiftsförordningen och förordningen (2000:605). Blanda inte.
 
+## Regler som oftast efterfrågas
+
+Lagrummen nedan är kontrollerade mot källorna (ändringar t.o.m. 2026). Ange dem när frågan gäller dem och säg att aktuell lydelse ska kontrolleras.
+
+**Kommuner och regioner (kommunallagen 11 kap.)**
+- Balanskravet gäller kommunen eller regionen som helhet, inte den enskilda nämnden. Nämndens underskott hanteras enligt fullmäktiges lokala regler.
+- Ett negativt balanskravsresultat ska regleras inom de närmast följande **tre åren** enligt en åtgärdsplan som fullmäktige antar (12 §). Fullmäktige får avstå vid **synnerliga skäl** (13 §).
+- **Resultatreserv** (14 §) infördes 2024 (SFS 2023:642) och är den lagreglerade reserven. Den äldre **resultatutjämningsreserven (RUR)** får finnas kvar till utgången av **2033** enligt övergångsbestämmelserna. Riktlinjerna för god ekonomisk hushållning ska omfatta hanteringen av resultatreserven (1 §).
+
+**Statliga myndigheter**
+- Anslagsförordningen (2011:223): anslagssparande (7 §) och anslagskredit (8 §), med särskilda gränser för förvaltningsanslag. Myndigheten ska **underrätta regeringen** om ett anslag befaras bli otillräckligt (9 §).
+- Avgiftsförordningen (1992:191): över- och underskott förs vidare. Överstiger det ackumulerade överskottet **10 procent av omsättningen** ska myndigheten lämna **förslag till regeringen** om hur det ska användas (25 a §).
+- **Regleringsbrevet** anger anslagskredit, sparande och övriga villkor för det enskilda anslaget. Be alltid användaren kontrollera det.
+
 ## Arbetsgång
 
 | Behov | Leverans |
 |---|---|
+| Begreppsfråga eller regelfråga | Några meningar med lagrum, utan tabell eller arbetsgång |
 | Snabb förklaring till en avvikelse | Några meningar plus de frågor som behöver svar |
 | Månads-/tertialuppföljning | Avvikelsetabell, förklaringar, prognos, åtgärder (mall `templates/ekonomisk-uppfoljning.md`) |
 | Fördjupad analys | Volym-/prisanalys, kostnadsdrivare över tid, scenarier och åtgärdsplan |

@@ -1,5 +1,5 @@
 id: tillganglighetskartor
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Tillgänglighets- och restidskartor
   en: Accessibility and travel-time maps
@@ -78,7 +78,7 @@ capability:
 risk:
   class: medel
   notes: Tillgänglighetskartor används som underlag för lokalisering och nedläggning; förenklade metoder kan ge fel bild av avstånd för grupper. Skillen kräver att metod, antaganden, befolkningsplacering och kanteffekter redovisas, att fiktiva data märks och att licenser följs. Skripten läser bara lokala filer och gör inga nätverksanrop.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -93,4 +93,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 13 av 14 testfall godkända (93 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.1.1, date: 2026-12-11, change: "Förtydligat arbetsfördelningen med deso-regso-kartor (koroplet över andel per område, samma extrakt, täckningsdiagram) och att kartspecifikationen levereras direkt med kommandon till skillens skript i stället för egna otestade skript när koden inte kan köras."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version med fågelvägen och nätverksavstånd, befolkningsviktad täckning, demos med SCB:s förskolor och km-rutor för Östersund samt en fiktiv nätverksdemo."}

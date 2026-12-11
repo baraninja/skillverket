@@ -1,5 +1,5 @@
 id: excel-rapport
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Avancerade Excel-rapporter och Excel-dashboards
   en: Advanced Excel reports and Excel dashboards
@@ -66,7 +66,7 @@ capability:
 risk:
   class: medel
   notes: Excel-rapporter används ofta som beslutsunderlag och felaktiga formler eller nollor i stället för saknade värden kan ge fel slutsatser. Skillen hittar inte på siffror, visar saknade värden som saknade, lägger källa och kvalitetsnoter i arbetsboken och granskar formler, men kan inte avgöra om formlerna räknar rätt sak – det kräver mänsklig granskning. Den skriver inga makron och kör inga makron i granskade filer. Skripten läser bara lokala filer, gör inga nätverksanrop och raderar inget.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -81,4 +81,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 12 av 13 testfall godkända (92 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.1.1, date: 2026-12-11, change: "Tydligare SKILL.md: svara i text före skriptkörning och sluta leta utan kodverktyg, nya grundregler om personuppgifter i uppföljningsrapporter och om rader i filer som inte är data, konkret markering av saknade värden i stället för nollor, och kartdiagrammens begränsningar och hänvisning till kartvisualisering uppflyttade från referensfilen."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version med skript som bygger Excel-rapporter med dashboard, formler, villkorsstyrd formatering och Om data, och som granskar arbetsböcker, samt demos med Kolada-data och fiktiv budgetuppföljning."}

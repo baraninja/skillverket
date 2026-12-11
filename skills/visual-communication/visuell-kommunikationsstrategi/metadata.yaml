@@ -1,5 +1,5 @@
 id: visuell-kommunikationsstrategi
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Visuell identitet i kommunikationsplanering
   en: Visual identity in communication planning
@@ -72,7 +72,7 @@ capability:
 risk:
   class: medel
   notes: Visuell kommunikation når invånare och kan påverka förtroende. Felaktiga bildval kan kränka personer (samtycke, utpekande), göra intrång i upphovsrätt eller vilseleda (AI-bilder som ser verkliga ut). Skillen kräver källa och licens, dokumenterat samtycke, märkning av AI-genererade bilder och tillgänglighet, skapar inga bilder, hittar inte på fakta, använder aldrig andra organisationers profil och kräver granskning av kommunikationsansvarig och verksamhet. Skriptet läser bara lokala filer, gör inga nätverksanrop och raderar inget.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -87,4 +87,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 13 av 13 testfall godkända (100 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.1.1, date: 2026-12-11, change: "De nio designuttrycken med namn, användning och begränsningar nu i SKILL.md (fanns bara i referensfilen), svara i text före skriptkörning, vad som är lika och vad som anpassas per kanal, samordning när flera producerar material, svartvitt tryck i tillgänglighetsregeln samt artikel 50, synlig märkning och Digg och IMY:s riktlinjer i bildetikregeln."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version med metod för budskap, målgrupp, kanal och uttryck, bildetik med AI-förordningens artikel 50, mallar och skript för visuell brief samt demos för rekrytering och kris (fiktiva)."}

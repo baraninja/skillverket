@@ -1,5 +1,5 @@
 id: nyttorealisering
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Nyttorealisering
   en: Benefits realisation
@@ -29,7 +29,7 @@ capability:
 risk:
   class: lag
   notes: Allmänt metodstöd. Risk för överdrivna nyttor hanteras genom krav på källor, intervall och åtskillnad mellan frigjord tid och besparing.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -44,4 +44,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 11 av 11 testfall godkända (100 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
+  - {version: 0.1.1, date: 2026-12-11, change: "Ny grundregel: inga påhittade nollvärden eller målvärden, inte heller som märkta antaganden – lämna värdet tomt och ange riktning och vem som beslutar. Nytt stycke i steg 4 om nyttor och kostnader hos flera organisationer: redovisning per organisation, nyttoägare i varje organisation, ingen dubbelräkning mellan organisationerna och avtal om fördelning och uppföljning."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

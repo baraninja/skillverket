@@ -4,7 +4,7 @@ description: Planerar och genomför utvärderingar av AI-assistenter, AI-agenter
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -21,6 +21,8 @@ Hjälper dig att ta reda på om en AI-lösning gör det den ska – tillräcklig
 - Vid uppföljning av en AI-tjänst i drift.
 
 **Inte för:** att klassa ett AI-system enligt AI-förordningen eller göra en samlad riskbedömning (`ai-riskbedomning`), konsekvensbedömning för grundläggande rättigheter (`ai-konsekvensbedomning`) eller enligt dataskyddsförordningen (`konsekvensbedomning-dataskydd`), att bedöma om ett användningsfall är lämpligt alls (`ai-anvandningsfall`), att designa agenten (`agentdesign`), att skriva prompter (`promptdesign`) eller djupgående utvärdering av sök- och hämtningssteget i RAG (`rag-utvardering`). Informationssäkerhetsgranskning av hela systemet görs med `sakerhetsgranskning`.
+
+**Samverkan när utvärderingen är klar:** resultaten ska ofta vidare in i andra dokument. Hänvisa då uttryckligen till rätt skill och säg vad utvärderingen bidrar med: `tjansteskrivelse` eller `beslutsunderlag` för underlaget till beslutsfattaren (sammanfattning, osäkerhet, begränsningar), `konsekvensbedomning-dataskydd` för DPIA:n (risker för de registrerade, testade skyddsåtgärder) och `ai-riskbedomning` för den samlade riskbedömningen.
 
 ## Grundregler
 
@@ -91,11 +93,13 @@ Fallgropar med LLM som domare (positionsbias, längdbias, självpreferens) och h
 ### 7. Genomför eller lämna över
 
 - **Med verktyg** (kodexekvering, åtkomst till lösningen): kör testerna, spara rådata och redovisa exakt vad som kördes. Tekniska ramverk som kan användas: inspect_ai, promptfoo, deepeval, ragas, openai/evals (se `references/metodik.md` avsnitt 9). Inget av dem krävs.
-- **Utan verktyg**: leverera utvärderingsplan, testfall, rubrik och instruktion så att teamet kan köra testerna. Fyll aldrig i resultat.
+- **Utan verktyg**: leverera det som behövs för att teamet ska kunna köra testerna själva: körinstruktion (eller skript), resultatmall och hur osäkerheten ska beräknas (n, andel, osäkerhetsintervall per kategori). Nämn att ramverk som promptfoo eller inspect_ai kan användas men inte krävs. Fyll aldrig i resultat.
 
 ### 8. Analysera och rapportera
 
-Använd `templates/resultatrapport.md`. Redovisa per dimension: n, andel godkända med osäkerhetsintervall, jämförelse med baslinje, typiska felmönster med exempel, resultat för stoppkriterier och gruppskillnader. Skilj tydligt mellan vad testerna visar och vad som inte har testats. Avsluta med en samlad bedömning mot de förutbestämda kriterierna – inte med en rekommendation att införa.
+Använd `templates/resultatrapport.md`. Redovisa per dimension: n, andel godkända med osäkerhetsintervall, jämförelse med baslinje, typiska felmönster med exempel, resultat för stoppkriterier och gruppskillnader. Skilj tydligt mellan vad testerna visar och vad som inte har testats.
+
+**Tolka biastester försiktigt.** Jämför varje gruppsignal för sig (t.ex. namn, språknivå) och i kombination: effekterna kan samverka, så att en kombination av signaler ger sämre resultat än var och en ensam. Säg vilken signal som verkar spela störst roll, redovisa n per grupp och intervall, och skriv att en skillnad är en signal som ska utredas av människor – inte en juridisk bedömning av diskriminering. Små testmängder räcker sällan för att vare sig belägga eller avfärda en skillnad. Avsluta med en samlad bedömning mot de förutbestämda kriterierna – inte med en rekommendation att införa.
 
 ### 9. Planera fortsatt utvärdering
 
