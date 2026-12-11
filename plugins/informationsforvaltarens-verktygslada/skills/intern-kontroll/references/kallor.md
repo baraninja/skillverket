@@ -44,4 +44,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Begränsning: Hänvisa endast till namn och nummer. ISO:s sida blockerar automatisk kontroll. ISO/TC 262 arbetar med revision – kontrollera status.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Gäller version 0.2.0 (2026-12-08).
+Gäller version 0.2.0 (2026-12-11).

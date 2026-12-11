@@ -39,4 +39,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
 - **Lättläst – stöd och tjänster**, Löpande. Myndigheten för tillgängliga medier (MTM) (2026) – https://www.mtm.se/produkter-och-tjanster/lattlast/
   - Stöder: Lättläst svenska är en anpassning för personer med lässvårigheter och skiljer sig från klarspråk som riktar sig till alla
 
-Gäller version 0.2.0 (2026-12-09).
+Gäller version 0.2.0 (2026-12-11).

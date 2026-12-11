@@ -41,4 +41,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: SIFT består av fyra steg - stanna upp, undersök källan, hitta bättre bevakning och spåra påståenden, citat och media till ursprungligt sammanhang
   - Begränsning: Praktikermetod från informationskompetensundervisning, inte en vetenskapligt validerad standard; bygger delvis på forskning om lateral läsning.
 
-Gäller version 0.1.0 (2026-12-08).
+Gäller version 0.1.0 (2026-12-11).

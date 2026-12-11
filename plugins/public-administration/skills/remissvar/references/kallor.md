@@ -49,4 +49,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Regeringskansliet publicerar remissunderlag, remisslistor och inkomna remissvar på regeringen.se
   - Begränsning: Äldre material omdirigeras till arkiv.regeringen.se. Att ett remissvar saknas på webbplatsen betyder inte att instansen inte svarade.
 
-Gäller version 0.1.0 (2026-12-08).
+Gäller version 0.1.0 (2026-12-11).

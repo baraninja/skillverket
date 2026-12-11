@@ -31,7 +31,7 @@ capability:
 risk:
   class: medel
   notes: Underlag kan påverka resurser och prioriteringar i äldreomsorgen. Analysen görs bara på aggregerad nivå; uppgifter om enskilda brukare avvisas. Felrisker (påhittade värden, övertolkning av små enkäter, felaktig jämförelsegrupp) hanteras med krav på källa, osäkerhetsredovisning och mänsklig granskning.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -58,4 +58,5 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.0, date: 2026-12-11, change: "Status funktionellt testad: 10 av 12 testfall godkända (83 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:sonnet. Kontrollbedömning av ett urval med claude-cli:opus gav samma resultat. Se tests/results/2026-12-11-skill.json, docs/testresultat/2026-12-11-sonnet-alla-skills.md och docs/testresultat/2026-12-11-kontrollbedomning-opus.md."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version. Socialtjänstlagen (2025:400), HSL, skyddad yrkestitel och Socialstyrelsens brukarundersökning 2026 kontrollerade 2026-12-08."}

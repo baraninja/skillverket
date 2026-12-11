@@ -56,4 +56,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Begränsning: Djuplänk har ändrats; årtal för senaste revision ej bekräftat.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Gäller version 0.1.1 (2026-12-08).
+Gäller version 0.1.1 (2026-12-11).

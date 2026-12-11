@@ -97,4 +97,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Begränsning: IAP2:s webbplats blockerar automatisk kontroll (403); innehållet kontrollerat via flera myndighetskopior av spektrumet. Praktikerverktyg, inte forskningsbaserat.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Gäller version 0.1.1 (2026-12-08).
+Gäller version 0.1.1 (2026-12-11).

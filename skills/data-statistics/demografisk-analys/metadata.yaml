@@ -77,7 +77,7 @@ capability:
 risk:
   class: medel
   notes: Befolkningsframskrivningar påverkar lokalplanering, investeringar och budget. Risk för att en enkel modell uppfattas som officiell prognos, att prognos och utfall blandas och att små tal övertolkas hanteras med märkning, kontroller, scenarier och krav på granskning av statistiker och berörda förvaltningar. Bygger på aggregerad statistik; inga personuppgifter. Skripten läser bara lokala filer, gör inga nätverksanrop och raderar inget.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -92,5 +92,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.2.0, date: 2026-12-11, change: "Status funktionellt testad: 14 av 15 testfall godkända (93 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:sonnet. Kontrollbedömning av ett urval med claude-cli:opus gav samma resultat. Se tests/results/2026-12-11-skill.json, docs/testresultat/2026-12-11-sonnet-alla-skills.md och docs/testresultat/2026-12-11-kontrollbedomning-opus.md."}
   - {version: 0.2.0, date: 2026-12-09, change: "Kärninnehåll flyttat till SKILL.md: balansekvationen med restredovisning, försörjningskvotens definition, SCB:s röjandeskydd från 2025 med kalibrering till publicerad total, SCB:s riks- och regionala framskrivning och kommunens prognos, täckningsgrader med Kolada-nyckeltal. Nya avsnitt om personuppgifter (aggregerad nivå, informationssäkerhet och dataskyddsombud), arbete utan kodkörning (kräver beräkning, inga framskrivna tal, Excelstruktur märkt inte körd, exakta kommandon) och samverkan i ordning. Passar inte-listan namnger skills, bland annat prognosmetodik för tidsserieprognoser och kartvisualisering för kartor. Regler för korta svar på definitionsfrågor och för instruktioner i datafiler."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version med komponentanalys, åldersstruktur och försörjningskvot, kohortkomponentframskrivning med scenarier, behovsberäkning, enhetstester och demos med SCB- och Kolada-data."}

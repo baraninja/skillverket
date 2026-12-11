@@ -72,4 +72,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Leverantören anger att axe-core i genomsnitt hittar 57 procent av WCAG-problemen automatiskt
   - Begränsning: 57-procentssiffran är leverantörens egen; mäter förekomster, inte typer av brister.
 
-Gäller version 0.1.1 (2026-12-08).
+Gäller version 0.1.1 (2026-12-11).

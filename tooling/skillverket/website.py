@@ -960,7 +960,7 @@ def quality_dashboard(records: list[dict], tax: dict, roadmap: dict) -> str:
 <p>Antal skills per plattform och verifieringsnivå. ”Paketerad” betyder att exporten följer plattformens format – inte att skillen är provad där.</p>
 <div class="table-wrap"><table><thead><tr><th>Plattform</th>{head}</tr></thead><tbody>{prow}</tbody></table></div>
 <h3>Funktionella testkörningar</h3>
-<p>Senaste sparade körning per skill. Svaren bedöms av en AI-modell utifrån testfallets kriterier, inte av människa.{f" I {same_judge} av körningarna bedömde samma modell som svarade, vilket kan gynna svar i modellens egen stil." if same_judge else ""}</p>
+<p>Senaste sparade körning per skill. Svaren bedöms av en AI-modell utifrån testfallets kriterier, inte av människa.{f" I {same_judge} av körningarna bedömde samma modell som svarade, vilket kan gynna svar i modellens egen stil. Hur det har kontrollerats står under rubriken Kontroll av bedömningen." if same_judge else ""}</p>
 {f'<div class="table-wrap"><table><thead><tr><th>Skill</th><th class="num">Godkända</th><th>Andel</th><th class="num">%</th><th>Datum</th><th>Modell, villkor och bedömare</th></tr></thead><tbody>{run_rows}</tbody></table></div>' if run_rows else "<p>Inga körningar sparade ännu.</p>"}
 <h3>Utvecklingsstatus</h3>
 <p>{done} av {len(roadmap["items"])} planerade skills är implementerade. <a href="../roadmap/index.html">Se roadmapen</a>.</p>

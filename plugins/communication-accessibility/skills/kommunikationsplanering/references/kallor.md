@@ -56,4 +56,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Uppgifter i risk- och sårbarhetsanalyser kan omfattas av sekretess
   - Begränsning: Äldre MSB-vägledningar (msb.se) omdirigeras; publikationsnummer och årtal på enskilda vägledningar har inte kontrollerats.
 
-Gäller version 0.1.0 (2026-12-08).
+Gäller version 0.1.0 (2026-12-11).

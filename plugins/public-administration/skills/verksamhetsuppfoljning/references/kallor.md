@@ -55,4 +55,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Jämförelser mellan liknande kommuner bör göras inom samma kommungrupp eller med andra strukturjusterade jämförelser
   - Begränsning: SKR:s egen djuplänk gav 404 vid kontroll; SCB:s sida och PDF (skl-kommungrupper-2023.pdf) fungerar.
 
-Gäller version 0.1.1 (2026-12-08).
+Gäller version 0.1.1 (2026-12-11).

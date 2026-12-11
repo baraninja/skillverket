@@ -31,7 +31,7 @@ capability:
 risk:
   class: medel
   notes: Konsekvensanalyser påverkar beslut om resurser och kan indirekt påverka enskildas förhållanden. Risk för inaktuella regelhänvisningar hanteras med verifierade källor och tydlig åtskillnad mellan allmän analys och formella krav. Ersätter inte miljöbedömning, DPIA eller rättslig prövning.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -46,5 +46,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.2.0, date: 2026-12-11, change: "Status funktionellt testad: 13 av 14 testfall godkända (93 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:sonnet. Kontrollbedömning av ett urval med claude-cli:opus gav samma resultat. Se tests/results/2026-12-11-skill.json, docs/testresultat/2026-12-11-sonnet-alla-skills.md och docs/testresultat/2026-12-11-kontrollbedomning-opus.md."}
   - {version: 0.2.0, date: 2026-12-09, change: 'SKILL.md innehåller nu kärnan i förordningen (2024:183) paragraf för paragraf (1–15 §§, upphävda 2007:1244 och övergångsregeln) och stegen före beslut om föreskrifter, ett avsnitt om statliga förslag med proportionalitetsbedömningens fem steg enligt 14 kap. 3 § RF och finansieringsprincipen (inte lagfäst, nationell kontra kommunal kompensation), samt vad som levereras utan data eller verktyg, vid begäran om språkputs och vid miljökonsekvensbeskrivning.'}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

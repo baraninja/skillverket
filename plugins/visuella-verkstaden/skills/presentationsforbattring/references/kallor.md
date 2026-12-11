@@ -60,4 +60,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Office Open XML är filformatet för .docx, .xlsx och .pptx, standardiserat som ECMA-376 och ISO/IEC 29500
   - Begränsning: Detaljregler om elementordning, teman, fält och formatmallar har kontrollerats i skripten men inte återgetts från standarden.
 
-Gäller version 0.2.1 (2026-12-09).
+Gäller version 0.2.1 (2026-12-11).

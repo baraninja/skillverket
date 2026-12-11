@@ -19,7 +19,7 @@ International users are welcome to reuse and adapt skills. Localised versions fo
 ## Before you use a skill
 
 - **Skills are examples and working aids, not guarantees of correct results.** Test, review and adapt them to your context.
-- **Maturity varies.** Most skills are currently at the *Example* level: they pass all automated checks and have test cases, but have not been reviewed by a human expert. The level is shown on every skill.
+- **Maturity varies.** About two thirds of the skills are currently at the *Tested* level: their test cases have been run against an AI model with at least 80 % passing. The rest are at the *Example* level. No skill has yet been reviewed by a human expert. The level is shown on every skill.
 - **Platform support varies.** What is packaged and what has actually been tested is stated per skill and platform.
 - **Judge AI output against the nature and risk of the task.** Skills do not replace professional judgement, legal review or organisational responsibility. Skills in law, secrecy, data protection, HR and decision support carry specific limitations and require human review before real use.
 - **Independent initiative.** Despite the name ("-verket" is a common suffix for Swedish agencies), Skillverket is not a government agency, and it is not a product of, or endorsed by, SKR (the Swedish Association of Local Authorities and Regions), any government agency or any AI vendor.

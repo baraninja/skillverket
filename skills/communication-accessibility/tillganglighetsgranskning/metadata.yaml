@@ -30,7 +30,7 @@ capability:
 risk:
   class: lag
   notes: Granskningsstöd utan personuppgifter. Huvudrisken är falsk trygghet – hanteras genom att allt som kräver mätning eller test med hjälpmedel markeras som ej kontrollerat och att efterlevnad enligt DOS-lagen bedöms av aktören.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -45,5 +45,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 12 av 14 testfall godkända (86 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:sonnet. Kontrollbedömning av ett urval med claude-cli:opus gav samma resultat. Se tests/results/2026-12-11-skill.json, docs/testresultat/2026-12-11-sonnet-alla-skills.md och docs/testresultat/2026-12-11-kontrollbedomning-opus.md."}
   - {version: 0.1.1, date: 2026-12-08, change: "Hänvisningar till de visuella produktionsskillsen."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

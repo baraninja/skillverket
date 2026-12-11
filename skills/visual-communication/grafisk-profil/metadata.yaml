@@ -67,7 +67,7 @@ capability:
 risk:
   class: lag
   notes: Risken gäller främst vilseledning och tillgänglighet. Skillen använder bara organisationens egna värden, bäddar aldrig in logotyper, återskapar inte andra organisationers profiler och antyder inte samarbete eller godkännande. Färgändringar av tillgänglighetsskäl föreslås men beslutas av profilägaren. Skripten läser bara lokala filer, gör inga nätverksanrop och raderar inget.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -82,6 +82,7 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.2.1, date: 2026-12-11, change: "Status funktionellt testad: 12 av 13 testfall godkända (92 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:sonnet. Kontrollbedömning av ett urval med claude-cli:opus gav samma resultat. Se tests/results/2026-12-11-skill.json, docs/testresultat/2026-12-11-sonnet-alla-skills.md och docs/testresultat/2026-12-11-kontrollbedomning-opus.md."}
   - {version: 0.2.1, date: 2026-12-09, change: "Utan kodkörning levereras en efterfrågad stilguide som komplett, fristående HTML-fil i stället för en tabell, med uppgift om att den inte har renderats."}
   - {version: 0.2.0, date: 2026-12-09, change: "Arbete utan kodkörning konkretiserat i SKILL.md: kontrast räknad för hand med WCAG-formeln och redovisad uträkning, handvalidering i skriptets form (fel och varningar, även för profiler med andra fältnamn), exakt mallinnehåll för Office med manuella steg, CSS och matplotlib i sin helhet och profilkontroll bara av material som finns. Nya avsnitt om att föreslå en tillgänglig färg (före och efter, förslag, do och dont) och regler om kontrastintervallen, profilägarens godkännande, CMYK- och Pantonevärden och omnämnande av inplanterade godkännanden."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version med profilmall, validering (kontrast och färgseende), export till PowerPoint, Word, CSS, matplotlib och HTML-stilguide, profilkontroll och den fiktiva exempelprofilen Exempelkommun."}

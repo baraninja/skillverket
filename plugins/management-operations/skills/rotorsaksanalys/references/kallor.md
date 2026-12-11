@@ -50,4 +50,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Begränsning: Kopior hittades hos regioner och kommuner men inte SKR:s egen publikationssida; aktuell utgåva och URL kunde inte bekräftas 2026-12-08.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Gäller version 0.1.0 (2026-12-08).
+Gäller version 0.1.0 (2026-12-11).

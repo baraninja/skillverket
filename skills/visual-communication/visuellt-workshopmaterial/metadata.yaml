@@ -75,7 +75,7 @@ capability:
 risk:
   class: lag
   notes: Producerar tomma arbetsblad och instruktioner. Riskerna är att formuleringar styr svaren, att matriser och prickröstning tolkas som beslut och att ifyllda blad eller digitala tavlor innehåller känsliga uppgifter som blir allmänna handlingar. Skriptet stoppar personnummer, skriver ut att matriser är stöd och gör inga nätverksanrop.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -90,5 +90,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.2.0, date: 2026-12-11, change: "Status funktionellt testad: 12 av 14 testfall godkända (86 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:sonnet. Kontrollbedömning av ett urval med claude-cli:opus gav samma resultat. Se tests/results/2026-12-11-skill.json, docs/testresultat/2026-12-11-sonnet-alla-skills.md och docs/testresultat/2026-12-11-kontrollbedomning-opus.md."}
   - {version: 0.2.0, date: 2026-12-09, change: "SKILL.md bär nu gränserna och fälten själv (högst 16 alternativ och 7 faser, slumpad ordning med frö, en tredjedel prickar, specifikationens fält), ett avsnitt om vad som levereras utan kodkörning (komplett JSON, kommando med PDF och PowerPoint, förhandskontroll av varningar), tydligare arbetsdelning med workshopdesign, visuella-diagram och motessammanfattning, samt avsnitt om digitala whiteboards, känsliga situationer, tillgänglighet och granskning före tryck."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version med skript för åtta materialtyper och facilitatorsbilder, utskrifts-PDF via den nya delade modulen skillverket_tryck, PPTX, SVG, PNG och draw.io samt två fiktiva demos."}

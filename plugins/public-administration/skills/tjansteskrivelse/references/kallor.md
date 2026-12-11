@@ -76,4 +76,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Könsuppdelad statistik är en förutsättning för jämställdhetsanalys; individbaserad officiell statistik ska vara uppdelad efter kön (14 § förordningen (2001:100))
   - Begränsning: Jämställdhetsmyndighetens metodstöd är rekommendationer; kravet på könsuppdelning gäller officiell statistik.
 
-Gäller version 0.2.1 (2026-12-09).
+Gäller version 0.2.1 (2026-12-11).

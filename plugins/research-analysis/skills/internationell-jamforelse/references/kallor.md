@@ -30,4 +30,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Begränsning: Kontrollerad i bibliotekskatalog. Sekundärkällor är oense om vilken design boken förordar; använd den som referens för begreppen, inte för en rekommendation.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Gäller version 0.1.0 (2026-12-08).
+Gäller version 0.1.0 (2026-12-11).

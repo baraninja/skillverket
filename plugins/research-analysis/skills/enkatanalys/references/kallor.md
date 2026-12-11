@@ -68,4 +68,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: AAPOR:s Standard Definitions anger hur utfall per urvalsenhet ska kodas och hur svarsfrekvens beräknas, bland annat för webbenkäter och postenkäter
   - Begränsning: Amerikansk branschstandard, inte svensk officiell rekommendation. AAPOR publicerade kompletterande rapporter 2025.
 
-Gäller version 0.1.0 (2026-12-08).
+Gäller version 0.1.0 (2026-12-11).

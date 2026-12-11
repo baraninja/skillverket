@@ -31,7 +31,7 @@ capability:
 risk:
   class: hog
   notes: RSA innehåller uppgifter som kan omfattas av sekretess (18 kap. 13 § OSL) och säkerhetsskydd. Skillen arbetar på generisk nivå, avråder från att mata in sårbarhetsdetaljer i externa AI-tjänster och lämnar förmågebedömning, sekretessbedömning och fastställande till ansvariga. Regelverket ändras 2027 (ny lag ersätter LEH) och föreskrifter saknas – hänvisningar har kontrolldatum.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -56,4 +56,5 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.0, date: 2026-12-11, change: "Status funktionellt testad: 12 av 14 testfall godkända (86 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:sonnet. Kontrollbedömning av ett urval med claude-cli:opus gav samma resultat. Se tests/results/2026-12-11-skill.json, docs/testresultat/2026-12-11-sonnet-alla-skills.md och docs/testresultat/2026-12-11-kontrollbedomning-opus.md."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version. Regelläget kontrollerat 2026-12-08 (prop. 2026/27:5 antagen, ny lag från 2027-01-01; MCFFS 2026:9; MCF)."}

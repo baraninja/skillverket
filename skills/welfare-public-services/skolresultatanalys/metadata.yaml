@@ -31,7 +31,7 @@ capability:
 risk:
   class: medel
   notes: Analyser kan påverka resursfördelning och bilden av enskilda skolor. Endast aggregerade data; uppgifter om enskilda elever avvisas. Felrisker (övertolkning av små kohorter, betygsinflation, Salsa som rangordning, tidsseriebrott) hanteras med krav på antal elever, reservationer och mänsklig granskning.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -54,4 +54,5 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.0, date: 2026-12-11, change: "Status funktionellt testad: 11 av 13 testfall godkända (85 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:sonnet. Kontrollbedömning av ett urval med claude-cli:opus gav samma resultat. Se tests/results/2026-12-11-skill.json, docs/testresultat/2026-12-11-sonnet-alla-skills.md och docs/testresultat/2026-12-11-kontrollbedomning-opus.md."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version. Skollagen 4 kap., nytt betygssystem (riksdagsbeslut 2026-06-09), status för nationella prov och Salsa kontrollerade 2026-12-08."}
