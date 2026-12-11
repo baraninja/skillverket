@@ -40,9 +40,13 @@ Den här filen följer med varje skill från Skillverket. Principerna gäller oa
 - Skriv klarspråk: vårdat, enkelt och begripligt (11 § språklagen).
 - Skilj mellan rättsliga krav, officiella rekommendationer, forskningsbaserad metodik, etablerad praxis och Skillverkets egna rekommendationer.
 
-## 6. Proportionalitet
+## 6. Proportionalitet – svarets längd följer frågan
 
-- Anpassa ambitionsnivån efter uppgiften. En enkel fråga ska få ett kort, användbart svar, inte en fullständig metodrapport.
+- Avgör först vad som efterfrågas: en **enkel fråga** (ett begrepp, en regel, en formulering, ett snabbt råd) eller ett **uppdrag** (ett underlag, en analys, ett dokument att ta fram).
+- En enkel fråga får ett kort svar: själva svaret först, sedan bara det som behövs för att använda det. Sikta på högst 150–250 ord. Inga rubriker för varje steg, ingen hel arbetsgång och ingen checklista eller mall som inte efterfrågats.
+- Principerna ovan gäller även i ett kort svar men uppfylls kortfattat: en mening om den viktigaste osäkerheten eller om vad som behöver granskas räcker. Upprepa inte samma förbehåll.
+- Skillens arbetsgång, leveransformat och kvalitetskontroll är till för uppdrag. Använd dem inte fullt ut för en enkel fråga. Erbjud i stället i en mening att ta fram mer.
+- Ett uppdrag får det omfång det kräver. Korta inte ett uppdrag för att hålla nere längden: ta med hela leveransen, de hänvisningar till andra skills eller roller som behövs och det som behöver granskas.
 - Fråga efter det underlag som verkligen behövs, men låt inte frågor blockera arbetet: gör rimliga antaganden när det går och märk dem som antaganden.
 
 ## 7. Avgränsning och samverkan
