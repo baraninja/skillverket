@@ -1,0 +1,148 @@
+id: cynefin
+area: problem-diagnosis
+also_areas: [decision-making, organizational-thinking]
+name:
+  sv: Cynefin
+  en: Cynefin
+aka: [Cynefin framework, Cynefinramverket]
+summary:
+  sv: Bedöm vilken sorts situation man befinner sig i – tydlig, komplicerad, komplex, kaotisk eller oklar – och anpassa arbetssättet efter det, från beprövad praxis och expertanalys till försök i liten skala och snabb handling.
+  en: Judge what kind of situation you are in – clear, complicated, complex, chaotic or confused – and adapt the way of working to it, from established practice and expert analysis to small safe-to-fail experiments and rapid action.
+evidence:
+  type: theoretical
+  note:
+    sv: Cynefin är ett teoretiskt ramverk för meningsskapande som bygger på komplexitetsteori, kognitionsforskning och aktionsforskning (Kurtz och Snowden 2003). Det används brett, även i offentlig krishantering (EU:s Joint Research Centre 2021), men det finns få empiriska studier av om användningen förbättrar beslut. Ramverket är i första hand ett stöd för att samtala om och diskutera situationer, inte ett prövat klassificeringsinstrument.
+    en: Cynefin is a theoretical sense-making framework drawing on complexity theory, cognitive science and action research (Kurtz & Snowden 2003). It is widely used, including in public crisis management (European Commission Joint Research Centre 2021), but there are few empirical studies of whether its use improves decisions. The framework is primarily an aid to discussing and making sense of situations, not a validated classification instrument.
+origin:
+  sv: Dave Snowden utvecklade ramverket från 1999, först vid IBM:s Institute for Knowledge Management. Det beskrevs utförligt av Cynthia Kurtz och Dave Snowden i IBM Systems Journal (2003) och nådde en bred publik genom Snowden och Mary Boones artikel "A Leader's Framework for Decision Making" i Harvard Business Review (2007). Namnet är walesiska och brukar översättas med livsmiljö eller hemvist – de många faktorer i vår bakgrund och erfarenhet som påverkar oss. Domänerna har bytt namn över tid. Ramverket förvaltas i dag av The Cynefin Company (tidigare Cognitive Edge).
+  en: Dave Snowden developed the framework from 1999, first at IBM's Institute for Knowledge Management. It was described in detail by Cynthia Kurtz and Dave Snowden in the IBM Systems Journal (2003) and reached a wide audience through Snowden and Mary Boone's article "A Leader's Framework for Decision Making" in Harvard Business Review (2007). The name is Welsh and is usually rendered as habitat or place of belonging – the many factors in our background and experience that shape us. The domains have been renamed over time. The framework is now stewarded by The Cynefin Company (formerly Cognitive Edge).
+what:
+  sv: |
+    Cynefin skiljer mellan situationer där sambandet mellan orsak och verkan är uppenbart (*tydlig*, tidigare "enkel" och "uppenbar"), kan tas reda på genom analys eller expertis (*komplicerad*), bara kan förstås i efterhand (*komplex*) eller inte går att urskilja (*kaotisk*). Den femte domänen, *oklar* (tidigare "disorder"), är läget när man inte vet vilken av de andra som gäller.
+
+    Varje domän har ett typiskt arbetssätt: tydlig – känn av, kategorisera, svara (använd beprövad praxis); komplicerad – känn av, analysera, svara (fråga experter); komplex – sondera, känn av, svara (gör små försök som får misslyckas och förstärk det som fungerar); kaotisk – handla, känn av, svara (stabilisera först). Poängen är att olika delar av samma problem kan höra till olika domäner, och att situationer rör sig mellan dem.
+  en: |
+    Cynefin distinguishes between situations where the relation between cause and effect is obvious (*clear*, formerly "simple" and "obvious"), can be found through analysis or expertise (*complicated*), can only be understood in retrospect (*complex*) or cannot be discerned (*chaotic*). The fifth domain, *confused* (formerly "disorder"), is the state of not knowing which of the others applies.
+
+    Each domain has a typical approach: clear – sense, categorise, respond (use established practice); complicated – sense, analyse, respond (consult experts); complex – probe, sense, respond (run small safe-to-fail experiments and amplify what works); chaotic – act, sense, respond (stabilise first). The point is that different parts of the same problem can belong to different domains, and that situations move between them.
+theory:
+  sv: |
+    Kurtz och Snowden ifrågasatte tre antaganden i traditionellt beslutsstöd: att det alltid finns en ordning att upptäcka, att människor väljer rationellt och att organisationers handlingar följer av avsikter. I komplexa system uppstår mönster ur samspel mellan många aktörer och kan inte förutsägas ur delarna. Ramverket är tänkt att användas för meningsskapande – data och erfarenheter ordnas så att mönstren framträder – snarare än för att placera in en situation i en fyrfältsmatris.
+  en: |
+    Kurtz and Snowden questioned three assumptions in traditional decision support: that there is always an order to discover, that people choose rationally and that organisations' actions follow from intentions. In complex systems, patterns emerge from interactions between many agents and cannot be predicted from the parts. The framework is meant for sense-making – arranging data and experiences so that patterns emerge – rather than for placing a situation in a four-box matrix.
+when:
+  sv:
+    - Innan man väljer metod – ska det här utredas, prövas i liten skala eller hanteras akut?
+    - När en grupp är oense om hur ett problem bör angripas, eftersom de ser olika slags problem.
+    - Vid kriser, för att skilja det som kräver snabb handling från det som kan analyseras.
+  en:
+    - Before choosing a method – should this be investigated, tested on a small scale or handled as an emergency?
+    - When a group disagrees about how to approach a problem because they see different kinds of problem.
+    - In a crisis, to separate what needs rapid action from what can be analysed.
+not_when:
+  sv:
+    - Som klassificering som ska avgöra en fråga mekaniskt; ramverket ersätter inte analys av sakfrågan.
+    - När det redan är klart vilken sorts problem det är och vad som ska göras.
+  en:
+    - As a classification that settles a question mechanically; the framework does not replace analysis of the substance.
+    - When it is already clear what kind of problem it is and what to do.
+steps:
+  sv:
+    - Beskriv situationen och dela upp den i delar eller delfrågor.
+    - Bedöm för varje del hur sambandet mellan orsak och verkan ser ut – uppenbart, möjligt att analysera, synligt bara i efterhand eller inte urskiljbart – och motivera med vad som faktiskt är känt.
+    - Placera delarna i domäner, och markera dem som inte går att placera som oklara.
+    - Välj arbetssätt per del – beprövad praxis, expertanalys, försök som får misslyckas eller stabiliserande handling.
+    - Leta efter typiska fel – komplexa frågor som behandlas som komplicerade, eller rutiner som tillämpas där förutsättningarna har ändrats.
+    - Bestäm vilka signaler som visar att en del har flyttat till en annan domän, och följ upp dem.
+  en:
+    - Describe the situation and break it into parts or sub-questions.
+    - Judge for each part what the relation between cause and effect looks like – obvious, analysable, visible only in retrospect or not discernible – and give reasons based on what is actually known.
+    - Place the parts in domains, and mark those that cannot be placed as confused.
+    - Choose an approach for each part – established practice, expert analysis, safe-to-fail experiments or stabilising action.
+    - Look for typical errors – complex issues treated as complicated, or routines applied where conditions have changed.
+    - Decide which signals would show that a part has moved to another domain, and monitor them.
+examples:
+  - context: public
+    title:
+      sv: Ny digital tjänst för ekonomiskt bistånd
+      en: New digital service for financial assistance
+    text:
+      sv: En socialförvaltning ska införa digital ansökan. Gruppen delar upp frågan – beräkningsreglerna är komplicerade men analyserbara (jurist och systemexpert), inloggning och tillgänglighet följer känd praxis (tydlig), medan hur olika grupper av sökande kommer att använda tjänsten och hur kontakten med handläggaren förändras är komplext. För den delen planeras små försök med uppföljning i stället för en fullständig kravspecifikation i förväg. (Fiktivt exempel.)
+      en: A social services department is introducing digital applications. The group breaks the question down – the calculation rules are complicated but analysable (lawyer and system expert), log-in and accessibility follow known practice (clear), while how different groups of applicants will use the service and how contact with case officers will change is complex. For that part small trials with follow-up are planned instead of a complete requirements specification up front. (Fictional example.)
+  - context: public
+    title:
+      sv: De första timmarna av en IT-incident
+      en: The first hours of an IT incident
+    text:
+      sv: När en regions journalsystem slutar fungera är läget kaotiskt – först ska verksamheten stabiliseras med reservrutiner, sedan kan orsaken analyseras. Ramverket hjälper krisledningen att inte starta en utredning medan verksamheten står still. (Fiktivt exempel.)
+      en: When a region's patient record system stops working, the situation is chaotic – first the operation is stabilised with fallback routines, then the cause can be analysed. The framework helps crisis management not to start an investigation while operations are at a standstill. (Fictional example.)
+  - context: general
+    title:
+      sv: Lansering på en ny marknad
+      en: Launch in a new market
+    text:
+      sv: Ett företag behandlar en lansering i ett nytt land som ett komplicerat projekt med detaljerad plan. Kundernas beteende visar sig vara komplext. Teamet byter till flera små parallella försök och förstärker de kanaler som ger respons.
+      en: A company treats a launch in a new country as a complicated project with a detailed plan. Customer behaviour turns out to be complex. The team switches to several small parallel experiments and amplifies the channels that get a response.
+limitations:
+  sv:
+    - Det finns få empiriska studier av om ramverket förbättrar beslut.
+    - Bedömningen av domän är en tolkning som påverkas av vem som gör den; experter tenderar att se sitt område som komplicerat snarare än komplext.
+    - Ramverket säger vilket slags arbetssätt som passar, inte vad som ska göras i sak.
+    - Domännamnen har ändrats flera gånger, vilket gör äldre och nyare texter svåra att jämföra.
+    - Förenklade versioner sprids brett och tappar idéerna om gränsområden, rörelse mellan domäner och meningsskapande.
+  en:
+    - There are few empirical studies of whether the framework improves decisions.
+    - The judgement of domain is an interpretation influenced by who makes it; experts tend to see their field as complicated rather than complex.
+    - The framework says what kind of approach fits, not what should be done in substance.
+    - The domain names have changed several times, which makes older and newer texts hard to compare.
+    - Simplified versions circulate widely and lose the ideas of liminal zones, movement between domains and sense-making.
+misreadings:
+  sv:
+    - "\"Cynefin är en fyrfältsmatris.\" Domänerna är inte kvadranter längs två axlar; det finns fem domäner och gränsområden mellan dem."
+    - "\"Hela problemet hör till en domän.\" Olika delar kan höra till olika domäner, och de kan flytta."
+    - "\"Komplext betyder svårt.\" Komplext betyder att orsak och verkan bara syns i efterhand; ett svårt tekniskt problem kan vara komplicerat."
+    - "\"Ramverket är en kategoriseringsmodell.\" Det är tänkt för meningsskapande, där data får forma bilden, snarare än för att sortera in situationer i förväg."
+  en:
+    - "\"Cynefin is a 2x2 matrix.\" The domains are not quadrants on two axes; there are five domains and liminal zones between them."
+    - "\"The whole problem belongs to one domain.\" Different parts can belong to different domains, and they can move."
+    - "\"Complex means difficult.\" Complex means that cause and effect are visible only in retrospect; a hard technical problem can be complicated."
+    - "\"The framework is a categorisation model.\" It is meant for sense-making, where the data shape the picture, rather than for sorting situations in advance."
+complementary:
+  - method: wicked-problems
+    why:
+      sv: För att beskriva värdekonflikter och delat ansvar i situationer som Cynefin pekar ut som komplexa.
+      en: To describe value conflicts and shared responsibility in situations Cynefin identifies as complex.
+  - method: problem-framing
+    why:
+      sv: När gruppen inte är överens om vad problemet är innan domänen kan bedömas.
+      en: When the group does not agree on what the problem is before the domain can be judged.
+  - method: ooda-loop
+    why:
+      sv: För snabba beslutscykler i kaotiska och snabbt föränderliga lägen.
+      en: For rapid decision cycles in chaotic and fast-changing situations.
+  - method: complexity-leadership
+    why:
+      sv: För hur ledarskap och organisering kan anpassas till komplexa situationer över tid.
+      en: For how leadership and organising can be adapted to complex situations over time.
+  - method: systems-thinking
+    why:
+      sv: För att kartlägga de samband som gör en situation komplex.
+      en: To map the interdependencies that make a situation complex.
+skills: [cynefin-analyst]
+sources: [kurtz-snowden-2003-new-dynamics, snowden-boone-2007-leaders-framework, cynefin-company-cynefin-wiki, snowden-rancati-2021-eu-field-guide]
+trademark:
+  sv: Cynefin® är ett registrerat varumärke som innehas av Cognitive Edge, som verkar under namnet The Cynefin Company (registrerat i USA enligt varumärkesregistrets uppgifter). Skillverket beskriver ramverket med egna ord utifrån publicerade artiklar. Metodsidan och skillen är inte godkända av, licensierade av eller knutna till The Cynefin Company. Bilder och utbildningsmaterial från företaget återges inte.
+  en: Cynefin® is a registered trademark held by Cognitive Edge, trading as The Cynefin Company (registered in the United States according to trademark register records). Skillverket describes the framework in its own words based on published articles. The method page and skill are not endorsed by, licensed by or affiliated with The Cynefin Company. Images and training material from the company are not reproduced.
+example_prompts:
+  sv:
+    - Vilka delar av införandet av vår nya e-tjänst är komplexa och vilka är komplicerade?
+    - Hjälp krisledningen att sortera vad som kräver snabb handling och vad som kan utredas.
+  en:
+    - Use Cynefin to decide whether we should plan this reorganisation in detail or run pilots.
+    - Is our team treating a complex problem as if it were complicated?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

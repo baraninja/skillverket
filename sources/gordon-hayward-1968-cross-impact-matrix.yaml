@@ -1,0 +1,16 @@
+id: gordon-hayward-1968-cross-impact-matrix
+title: Initial experiments with the cross impact matrix method of forecasting
+author_org: Theodore J. Gordon & H. Hayward, Futures 1(2):100–116
+url: https://doi.org/10.1016/S0016-3287(68)80003-5
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '1968'
+version: null
+license_or_reuse: Journal article – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2030-12-13'
+supports_skills: [cross-impact-analysis]
+supports_claims:
+- First journal account of the cross-impact matrix method, in which judged probabilities of future events are adjusted for the influence of each event on the others and run as computer simulations (programmed at UCLA in 1968)
+limitations: Bibliographic record (Crossref) checked; article not read in this session. The method's origin in a 1966 game developed by Gordon and Olaf Helmer is reported in Gordon's Futures Research Methodology chapter and secondary accounts.
+verification_status: partially-verified

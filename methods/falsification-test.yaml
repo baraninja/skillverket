@@ -1,0 +1,155 @@
+id: falsification-test
+area: perspectives-critical-thinking
+name:
+  sv: Falsifieringstest
+  en: Falsification test
+aka: [falsifiability test, Popperian test, risky prediction test]
+summary:
+  sv: Pröva ett påstående, en hypotes eller en programteori genom att fråga vad som skulle visa att den är fel, om den gör riskabla förutsägelser och om den räddas med efterhandsförklaringar när förutsägelserna slår fel.
+  en: Test a claim, hypothesis or programme theory by asking what would show it to be wrong, whether it makes risky predictions, and whether it is rescued with after-the-fact explanations when predictions fail.
+evidence:
+  type: theoretical
+  note:
+    sv: Falsifierbarhet är ett vetenskapsteoretiskt ramverk som Karl Popper formulerade. Det är inflytelserikt och används brett som tankeverktyg i forskning, utvärdering och analys, men det är också omdebatterat. Duhem–Quine-tesen visar att en enskild hypotes sällan kan falsifieras isolerat, eftersom varje test bygger på hjälpantaganden, och Kuhn och Lakatos visade att forskare i praktiken inte överger teorier vid första motsägande resultat. Det finns inga empiriska studier av om ett "falsifieringstest" som granskningsmetod förbättrar analyser. Metoden används här som ett sätt att ställa skarpare frågor, inte som en exakt regel för vad som är vetenskap.
+    en: Falsifiability is a framework from philosophy of science set out by Karl Popper. It is influential and widely used as a thinking tool in research, evaluation and analysis, but it is also contested. The Duhem–Quine thesis shows that a single hypothesis can rarely be falsified in isolation because every test relies on auxiliary assumptions, and Kuhn and Lakatos showed that scientists in practice do not abandon theories at the first contrary result. There are no empirical studies of whether a "falsification test" as a review method improves analysis. It is used here as a way of asking sharper questions, not as an exact rule for what counts as science.
+origin:
+  sv: Karl Popper (1902–1994) lade fram falsifierbarhet som skiljelinje mellan empirisk vetenskap och annat i Logik der Forschung (1934; på engelska The Logic of Scientific Discovery, 1959). I Conjectures and Refutations (1963) beskrev han hur Einsteins allmänna relativitetsteori gjorde en riskabel förutsägelse om ljusets avböjning som kunde ha slagit fel vid solförmörkelsen 1919, medan vissa psykologiska teorier kunde förklara vilket beteende som helst – vilket han såg som en svaghet. Kritiken kom bland andra från Pierre Duhem (1906) och W. V. O. Quine (1951) om att hypoteser prövas tillsammans, från Thomas Kuhn (1962) och från Imre Lakatos (1970), som skilde mellan framåtskridande och degenererande forskningsprogram.
+  en: Karl Popper (1902–1994) proposed falsifiability as the line between empirical science and other kinds of statement in Logik der Forschung (1934; in English The Logic of Scientific Discovery, 1959). In Conjectures and Refutations (1963) he described how Einstein's general relativity made a risky prediction about the bending of light that could have failed at the 1919 eclipse, whereas some psychological theories could explain any behaviour – which he saw as a weakness. Criticism came from, among others, Pierre Duhem (1906) and W. V. O. Quine (1951), on hypotheses being tested together, from Thomas Kuhn (1962) and from Imre Lakatos (1970), who distinguished progressive from degenerating research programmes.
+what:
+  sv: |
+    Ett falsifieringstest prövar om ett påstående säger något som verkligheten kan motsäga. Ett påstående som stämmer med alla tänkbara utfall – "insatsen stärker på sikt deltagarnas egenmakt" – går inte att pröva och ger därför lite vägledning. Ett påstående som förbjuder vissa utfall – "andelen återfall halveras inom två år jämfört med kontrollgruppen" – kan visa sig fel, och därför också visa sig hålla.
+
+    Testet frågar också om beläggen kommer från riskabla förutsägelser, alltså sådant man inte hade väntat sig om påståendet var fel, och om påståendet räddas i efterhand med nya förklaringar när utfallen inte blir som förutsagt.
+  en: |
+    A falsification test checks whether a claim says something reality could contradict. A claim that fits every conceivable outcome – "the intervention strengthens participants' empowerment in the long run" – cannot be tested and so gives little guidance. A claim that rules out some outcomes – "reoffending halves within two years compared with the control group" – can turn out wrong, and therefore can also turn out to hold.
+
+    The test also asks whether the evidence comes from risky predictions – things one would not have expected if the claim were false – and whether the claim is rescued after the fact with new explanations when outcomes differ from what was predicted.
+theory:
+  sv: |
+    Popper menade att inga mängder bekräftande observationer kan bevisa en allmän teori, men att en enda motsägande observation logiskt kan vederlägga den. Ju mer en teori förbjuder, desto mer säger den och desto lättare är den att pröva. Bekräftelser räknas bara om de kommer från förutsägelser som kunde ha misslyckats. Att rädda en teori med efterhandsantaganden som inte själva kan prövas kallade han konventionalistiska manövrer. Kritikerna visade att verkliga test alltid bygger på hjälpantaganden (mätmetoder, genomförande, urval), så ett misslyckat test visar att något är fel men inte exakt vad. Lakatos förslag är att en ändring av en teori är legitim om den leder till nya, prövbara förutsägelser, och ad hoc om den bara förklarar bort det som redan hänt.
+  en: |
+    Popper held that no number of confirming observations can prove a general theory, but a single contrary observation can logically refute it. The more a theory forbids, the more it says and the more testable it is. Confirmations count only when they come from predictions that could have failed. Rescuing a theory with after-the-fact assumptions that cannot themselves be tested he called conventionalist stratagems. Critics showed that real tests always rely on auxiliary assumptions (measures, implementation, sampling), so a failed test shows that something is wrong but not exactly what. Lakatos proposed that a modification is legitimate if it leads to new, testable predictions, and ad hoc if it merely explains away what has already happened.
+when:
+  sv:
+    - En programteori, ett förändringsarbete eller en satsning har mål som är så allmänt formulerade att ingen kan säga när de inte nåtts.
+    - En utvärdering ska planeras och ni behöver bestämma i förväg vad som räknas som att insatsen inte fungerar.
+    - En analys eller ett beslutsunderlag stöder sin slutsats med belägg som hade funnits även om slutsatsen var fel.
+    - När resultaten blev sämre än väntat och förklaringarna i efterhand blir allt fler.
+  en:
+    - A programme theory, change initiative or investment has goals so broadly worded that no one can say when they have not been met.
+    - An evaluation is being planned and you need to decide in advance what will count as the intervention not working.
+    - An analysis or decision paper supports its conclusion with evidence that would have been there even if the conclusion were wrong.
+    - Results were worse than expected and the after-the-fact explanations keep multiplying.
+not_when:
+  sv:
+    - Påståendet är en värdering, en norm eller en definition – det ska inte falsifieras, det ska motiveras.
+    - Frågan gäller sannolikheter och gradvisa belägg snarare än ja eller nej; då passar bayesiansk uppdatering bättre.
+    - Det enda motsägande resultatet kommer från en svag mätning – då är frågan först om mätningen håller.
+  en:
+    - The claim is a value judgement, norm or definition – it should be justified, not falsified.
+    - The question concerns probabilities and graded evidence rather than yes or no; Bayesian updating fits better.
+    - The only contrary result comes from a weak measurement – the first question is then whether the measurement holds.
+steps:
+  sv:
+    - Formulera påståendet så precist som möjligt – vad, för vem, hur mycket och inom vilken tid.
+    - Skilj ut vad som är empiriska påståenden och vad som är värderingar, normer eller definitioner.
+    - "Fråga vad påståendet förbjuder: vilket observerbart utfall skulle visa att det är fel?"
+    - Pröva om beläggen är riskabla – hade vi sett samma sak om påståendet var fel?
+    - Leta efter immunisering – vaga begrepp, flyttade målstolpar, efterhandsförklaringar och "det hade blivit värre utan".
+    - Föreslå ett test med kriterier som bestäms i förväg – indikator, tröskel, jämförelse och tidpunkt.
+    - Bedöm utfallet ärligt – ett påstående som klarat testet är stärkt, inte bevisat; ett misslyckat test kräver att hjälpantagandena granskas, utan att påståendet räddas ad hoc.
+  en:
+    - State the claim as precisely as possible – what, for whom, how much and by when.
+    - Separate empirical claims from value judgements, norms and definitions.
+    - "Ask what the claim forbids: which observable outcome would show it to be wrong?"
+    - Check whether the evidence is risky – would we have seen the same thing if the claim were false?
+    - Look for immunisation – vague terms, moved goalposts, after-the-fact explanations and "it would have been worse without it".
+    - Propose a test with criteria set in advance – indicator, threshold, comparison and time point.
+    - Judge the outcome honestly – a claim that survives is corroborated, not proven; a failed test calls for scrutiny of the auxiliary assumptions, without rescuing the claim ad hoc.
+examples:
+  - context: public
+    title:
+      sv: Ett förebyggande program för unga
+      en: A prevention programme for young people
+    text:
+      sv: En kommun skriver att ett program "stärker ungas motståndskraft". Testet visar att inget utfall skulle räknas som att programmet inte fungerar. Efter ett år har skolfrånvaron ökat bland deltagarna, och förklaringen blir att "det hade blivit ännu värre utan programmet". Granskningen påpekar att det är en efterhandsförklaring som inte kan prövas utan jämförelse, och föreslår två mätbara indikatorer, en jämförelsegrupp och kriterier som beslutas innan nästa mätning. (Fiktivt exempel.)
+      en: A municipality writes that a programme "strengthens young people's resilience". The test shows that no outcome would count as the programme not working. After a year, school absence has risen among participants, and the explanation becomes "it would have been even worse without the programme". The review points out that this is an after-the-fact explanation that cannot be tested without a comparison, and proposes two measurable indicators, a comparison group and criteria decided before the next measurement. (Fictional example.)
+  - context: public
+    title:
+      sv: En hypotes som redan är prövbar
+      en: A hypothesis that is already testable
+    text:
+      sv: En region planerar att pröva om sms-påminnelser minskar uteblivna besök. Planen anger andel uteblivna besök, en slumpad jämförelse, en tröskel och ett datum. Testet bekräftar att hypotesen är prövbar och att kriterierna är satta i förväg – det finns inget att anmärka på. (Fiktivt exempel.)
+      en: A region plans to test whether text-message reminders reduce missed appointments. The plan states the missed-appointment rate, a randomised comparison, a threshold and a date. The test confirms that the hypothesis is testable and that criteria are set in advance – there is nothing to object to. (Fictional example.)
+  - context: general
+    title:
+      sv: En marknadsstrategi som alltid "fungerar"
+      en: A marketing strategy that always "works"
+    text:
+      sv: Ett företag säger att en kampanj stärker varumärket. När försäljningen ökar sägs kampanjen ha fungerat; när den minskar sägs kampanjen ha "byggt långsiktigt varumärkeskapital". Testet visar att inget utfall kan motsäga påståendet och föreslår en mätbar förutsägelse.
+      en: A company says a campaign strengthens the brand. When sales rise, the campaign is said to have worked; when they fall, it is said to have "built long-term brand equity". The test shows that no outcome could contradict the claim and proposes a measurable prediction.
+limitations:
+  sv:
+    - Ett enskilt misslyckat test vederlägger sällan en hypotes, eftersom testet bygger på hjälpantaganden om mätning, genomförande och urval (Duhem–Quine).
+    - Många viktiga påståenden är sannolikhetspåståenden; ett enstaka avvikande utfall motsäger dem inte.
+    - Att något är falsifierbart säger inget om att det är sant, och att något är svårt att falsifiera gör det inte meningslöst.
+    - Kriteriet säger inget om värderingar, normer eller definitioner, som måste prövas på andra sätt.
+    - Det filosofiska stödet är omdebatterat; använd metoden för att ställa skarpare frågor, inte som slutgiltig dom.
+  en:
+    - A single failed test rarely refutes a hypothesis, because the test relies on auxiliary assumptions about measurement, implementation and sampling (Duhem–Quine).
+    - Many important claims are probabilistic; a single deviating outcome does not contradict them.
+    - Being falsifiable says nothing about being true, and being hard to falsify does not make a claim meaningless.
+    - The criterion says nothing about values, norms or definitions, which need other kinds of scrutiny.
+    - The philosophical basis is contested; use the method to ask sharper questions, not as a final verdict.
+misreadings:
+  sv:
+    - "Att ett påstående \"falsifierats\" av ett enda dåligt resultat. Först måste mätning, genomförande och urval prövas."
+    - Att all revidering av en teori efter ett misslyckat test är fusk. En ändring som ger nya prövbara förutsägelser är legitim; en som bara förklarar bort resultatet är ad hoc.
+    - "Att \"ovetenskaplig\" betyder \"falsk\" eller \"oviktig\". Popper menade att icke-falsifierbara idéer kan vara meningsfulla, men att de inte är empiriska."
+    - "\"En teori som förklarar allt förklarar ingenting\" är inget belagt Popper-citat, även om tanken liknar hans."
+  en:
+    - "That a claim has been \"falsified\" by a single poor result. Measurement, implementation and sampling must be checked first."
+    - That any revision of a theory after a failed test is cheating. A change that yields new testable predictions is legitimate; one that only explains the result away is ad hoc.
+    - "That \"unscientific\" means \"false\" or \"unimportant\". Popper held that unfalsifiable ideas can be meaningful but are not empirical."
+    - "\"A theory that explains everything explains nothing\" is not a sourced Popper quotation, although the idea resembles his."
+trademark:
+  sv: Metoden är uppkallad efter Karl Popper som en hyllning. Skillen tillämpar falsifieringskriteriet; den är inte godkänd av eller knuten till Poppers dödsbo eller till Karl Popper-stiftelser.
+  en: The method is named after Karl Popper as a tribute. The skill applies the falsification criterion; it is not endorsed by or connected to Popper's estate or any Karl Popper foundation.
+complementary:
+  - method: hypothesis-design
+    why:
+      sv: När påståendet först måste formuleras om till en prövbar hypotes med mått och jämförelse.
+      en: When the claim first needs to be reformulated as a testable hypothesis with measures and a comparison.
+  - method: bayesian-updating
+    why:
+      sv: När beläggen är gradvisa och frågan är hur mycket de ska ändra bedömningen, inte om påståendet är vederlagt.
+      en: When the evidence is graded and the question is how much it should change the assessment, not whether the claim is refuted.
+  - method: analysis-of-competing-hypotheses
+    why:
+      sv: När flera förklaringar konkurrerar och man vill eliminera dem som motsägs av beläggen.
+      en: When several explanations compete and you want to eliminate those contradicted by the evidence.
+  - method: strategic-assumption-testing
+    why:
+      sv: När det som ska prövas är en strategis grundantaganden snarare än en enskild hypotes.
+      en: When what needs testing is a strategy's underlying assumptions rather than a single hypothesis.
+  - method: pre-mortem
+    why:
+      sv: När man i förväg vill föreställa sig hur planen misslyckas och vilka tecken som skulle visa det.
+      en: When you want to imagine in advance how the plan fails and which signs would show it.
+skills: [popper-reviewer]
+sources: [popper-1959-logic-scientific-discovery, popper-1963-conjectures-and-refutations, thornton-sep-karl-popper, duhem-1906-aim-structure-physical-theory, quine-1951-two-dogmas, kuhn-1962-structure-scientific-revolutions, lakatos-1970-research-programmes]
+reading: [thornton-sep-karl-popper]
+example_prompts:
+  sv:
+    - Vad skulle visa att den här programteorin är fel? Gör ett falsifieringstest.
+    - Är målen i vår handlingsplan prövbara, eller går de att uppfylla hur det än går?
+    - Resultaten blev sämre än väntat – är förklaringarna i rapporten rimliga eller efterhandskonstruktioner?
+  en:
+    - Run a falsification test on this hypothesis – what would prove it wrong?
+    - Is this strategy's success claim testable at all?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

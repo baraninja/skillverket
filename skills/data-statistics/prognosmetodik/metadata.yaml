@@ -1,5 +1,5 @@
 id: prognosmetodik
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Prognosmetodik
   en: Forecasting methods
@@ -38,12 +38,13 @@ platforms:
   m365-copilot: paketerad
 sources: [hyndman-fpp3, scb-befolkningsframskrivning-2026, statsmodels, uk-aqua-book-2025, uk-analysis-function-guidance, skr, kommunallagen-2017-725]
 upstream: []
-related: [statistisk-analys, demografisk-analys, scenarioanalys, omvarldsanalys, budgetanalys, kanslighetsanalys, datakvalitetsgranskning, statistikvisualisering, svenska-datakallor, resursplanering, trendanalys]
+related: [statistisk-analys, demografisk-analys, scenarioanalys, omvarldsanalys, budgetanalys, sensitivity-analysis, datakvalitetsgranskning, statistikvisualisering, svenska-datakallor, resursplanering, trendanalys]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-13, change: "Hänvisningen till den planerade kanslighetsanalys ersatt med metodskillen sensitivity-analysis."}
   - {version: 0.1.0, date: 2026-12-11, change: "Status funktionellt testad: 10 av 12 testfall godkända (83 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:sonnet. Kontrollbedömning av ett urval med claude-cli:opus gav samma resultat. Se tests/results/2026-12-11-skill.json, docs/testresultat/2026-12-11-sonnet-alla-skills.md och docs/testresultat/2026-12-11-kontrollbedomning-opus.md."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

@@ -1,0 +1,139 @@
+id: pareto-analysis
+area: problem-diagnosis
+name:
+  sv: Paretoanalys
+  en: Pareto analysis
+aka: [Pareto chart, Paretodiagram, 80/20-regeln, Vital few, ABC analysis]
+summary:
+  sv: Sortera ett problem efter kategori och storlek för att se om några få orsaker eller feltyper står för en stor del av utfallet – ett sätt att välja var analysen ska börja, inte en naturlag om 80 och 20.
+  en: Sort a problem by category and size to see whether a few causes or failure types account for a large share of the outcome – a way of choosing where to start the analysis, not a natural law of 80 and 20.
+evidence:
+  type: practice
+  note:
+    sv: Paretoanalys är en beskrivande dataanalys och ett av de klassiska kvalitetsverktygen, med lång användning i industri, vård och förvaltning. Att utfall ofta är ojämnt fördelade är en empirisk tendens som syns i många slags data, men proportionerna varierar och 80/20 är ingen lag. Det finns få studier av om paretoanalys i sig leder till bättre beslut; dess värde är att ge prioriteringen ett datastöd.
+    en: Pareto analysis is a descriptive data analysis and one of the classic quality tools, long used in industry, health care and administration. That outcomes are often unevenly distributed is an empirical tendency seen in many kinds of data, but the proportions vary and 80/20 is not a law. There are few studies of whether Pareto analysis itself leads to better decisions; its value is to give prioritisation a basis in data.
+origin:
+  sv: Den italienske ekonomen Vilfredo Pareto visade på 1890-talet att inkomster och förmögenheter var mycket ojämnt fördelade. Det var kvalitetsexperten Joseph M. Juran som på 1940-talet generaliserade iakttagelsen till kvalitetsproblem – "de få viktiga och de många triviala" – och kallade den Paretoprincipen, bland annat i Quality Control Handbook (1951). I uppsatsen "The Non-Pareto Principle; Mea Culpa" (1975) medgav Juran att Pareto aldrig formulerat någon sådan allmän princip och att namnet var hans eget val. Diagrammet med staplar och kumulativ kurva spreds genom Juran och Ishikawa.
+  en: The Italian economist Vilfredo Pareto showed in the 1890s that incomes and wealth were very unevenly distributed. It was the quality expert Joseph M. Juran who in the 1940s generalised the observation to quality problems – "the vital few and the trivial many" – and called it the Pareto principle, for example in the Quality Control Handbook (1951). In the essay "The Non-Pareto Principle; Mea Culpa" (1975) Juran admitted that Pareto never formulated such a general principle and that the name was his own choice. The chart with bars and a cumulative curve spread through Juran and Ishikawa.
+what:
+  sv: |
+    En paretoanalys räknar hur ofta olika typer av problem eller orsaker förekommer – eller hur mycket de kostar – och sorterar dem från störst till minst. I ett paretodiagram visas kategorierna som staplar i fallande ordning, med en linje för den kumulativa andelen. Då syns om några få kategorier står för en stor del av helheten.
+
+    Analysen används för att välja var en rotorsaksanalys eller ett förbättringsarbete ska börja. Den svarar på frågan "var är problemet koncentrerat?", inte på frågan "varför uppstår det?". Juran föredrog senare uttrycket "de få viktiga och de många nyttiga" för att understryka att resten inte är oviktigt.
+  en: |
+    A Pareto analysis counts how often different types of problems or causes occur – or how much they cost – and sorts them from largest to smallest. In a Pareto chart the categories are shown as bars in descending order, with a line for the cumulative share. This shows whether a few categories account for a large part of the whole.
+
+    The analysis is used to choose where a root cause analysis or improvement effort should start. It answers "where is the problem concentrated?", not "why does it occur?". Juran later preferred the phrase "the vital few and the useful many" to stress that the rest is not unimportant.
+theory:
+  sv: |
+    Många processer ger skeva fördelningar, där några kategorier är mycket större än de andra – så kallade potens- eller paretofördelningar. Den statistiska grunden är beskrivande: analysen sorterar och summerar. Hur skev fördelningen är beror på data och på hur kategorierna har definierats, så samma problem kan se koncentrerat eller utspritt ut beroende på indelningen.
+  en: |
+    Many processes produce skewed distributions in which a few categories are much larger than the rest – so-called power-law or Pareto distributions. The statistical basis is descriptive: the analysis sorts and sums. How skewed the distribution is depends on the data and on how the categories are defined, so the same problem can look concentrated or spread out depending on the classification.
+when:
+  sv:
+    - Ett återkommande problem har många registrerade fall, till exempel avvikelser, klagomål, felkoder eller överklaganden.
+    - Du behöver välja vilka feltyper en förbättring ska börja med.
+    - Du vill visa för ledning eller nämnd var problemet är koncentrerat.
+    - Före och efter en åtgärd, för att se om fördelningen har ändrats.
+  en:
+    - A recurring problem has many recorded cases, for example incident reports, complaints, error codes or appeals.
+    - You need to choose which failure types an improvement should start with.
+    - You want to show management or a committee where the problem is concentrated.
+    - Before and after an intervention, to see whether the distribution has changed.
+not_when:
+  sv:
+    - Det finns för få fall för att fördelningen ska säga något.
+    - De ovanliga händelserna är de allvarligaste – en sällsynt men allvarlig vårdskada ska inte prioriteras ned för att den är sällsynt.
+    - Kategorierna är oklara eller registreras olika av olika personer.
+  en:
+    - There are too few cases for the distribution to mean anything.
+    - The rare events are the most serious – a rare but serious patient harm must not be deprioritised because it is rare.
+    - The categories are unclear or recorded differently by different people.
+steps:
+  sv:
+    - Bestäm vad som ska mätas – antal fall, kostnad, tidsåtgång eller allvarlighet – och för vilken period.
+    - Definiera kategorierna så att de är ömsesidigt uteslutande och används lika av alla som registrerar.
+    - Räkna eller summera per kategori och sortera i fallande ordning.
+    - Beräkna varje kategoris andel och den kumulativa andelen, och rita gärna diagrammet.
+    - Kontrollera om resultatet ändras med en annan indelning, ett annat mått eller en annan period.
+    - Väg in allvarlighet – vikta vid behov med konsekvens så att sällsynta men allvarliga händelser inte försvinner.
+    - Välj de kategorier som ska analyseras vidare och fråga varför de är så stora.
+  en:
+    - Decide what to measure – number of cases, cost, time spent or severity – and for which period.
+    - Define the categories so that they are mutually exclusive and used the same way by everyone who records them.
+    - Count or sum per category and sort in descending order.
+    - Calculate each category's share and the cumulative share, and preferably draw the chart.
+    - Check whether the result changes with another classification, measure or period.
+    - Take severity into account – weight by consequence if needed so that rare but serious events do not disappear.
+    - Choose the categories to analyse further and ask why they are so large.
+examples:
+  - context: public
+    title:
+      sv: Överklaganden av bygglovsbeslut
+      en: Appeals against building permit decisions
+    text:
+      sv: En stadsbyggnadsförvaltning går igenom ett års överklaganden och sorterar dem efter grund. Tre grunder – brister i grannehörande, otydlig motivering och avvikelse från detaljplan – står för ungefär två tredjedelar av fallen. Förvaltningen börjar förbättringsarbetet där, men noterar att en liten grupp överklaganden om tillgänglighet ledde till att besluten upphävdes och därför också ska analyseras. (Fiktivt exempel.)
+      en: A city planning department reviews a year's appeals and sorts them by ground. Three grounds – deficiencies in neighbour consultation, unclear reasoning and deviation from the local plan – account for about two thirds of the cases. The department starts its improvement work there, but notes that a small group of appeals on accessibility led to decisions being overturned and must therefore also be analysed. (Fictional example.)
+  - context: general
+    title:
+      sv: Supportärenden i ett programvaruföretag
+      en: Support tickets at a software company
+    text:
+      sv: Ett företag sorterar supportärenden efter typ och ser att inloggningsproblem dominerar. När samma ärenden sorteras efter handläggningstid i stället för antal blir bilden en annan – integrationsfel är färre men tar mest tid. Valet av mått avgör vad som ser viktigast ut.
+      en: A company sorts support tickets by type and sees that login problems dominate. When the same tickets are sorted by handling time instead of count, the picture changes – integration errors are fewer but take the most time. The choice of measure decides what looks most important.
+limitations:
+  sv:
+    - Visar var problemet är koncentrerat, inte varför; orsaksanalysen återstår.
+    - Resultatet beror på hur kategorierna har definierats och registrerats.
+    - Antal fall och allvarlighet kan peka åt olika håll.
+    - En stor restkategori ("övrigt") döljer ofta viktig information.
+    - Fördelningen är en ögonblicksbild och kan ändras när de största problemen åtgärdats.
+  en:
+    - It shows where the problem is concentrated, not why; the causal analysis remains to be done.
+    - The result depends on how categories have been defined and recorded.
+    - Number of cases and severity can point in different directions.
+    - A large residual category ("other") often hides important information.
+    - The distribution is a snapshot and can change once the largest problems have been fixed.
+misreadings:
+  sv:
+    - "\"80 procent av effekterna kommer alltid från 20 procent av orsakerna.\" Proportionerna varierar; 80/20 är en tumregel, och de två talen behöver inte ens summera till 100."
+    - "\"Pareto formulerade principen.\" Pareto studerade inkomstfördelning. Det var Juran som generaliserade och namngav principen – och som senare kallade namnet ett misstag."
+    - "\"De många små kan ignoreras.\" Juran själv bytte till \"de många nyttiga\". Sällsynta händelser kan vara de allvarligaste."
+  en:
+    - "\"80 per cent of effects always come from 20 per cent of causes.\" The proportions vary; 80/20 is a rule of thumb, and the two numbers need not even add up to 100."
+    - "\"Pareto formulated the principle.\" Pareto studied income distribution. It was Juran who generalised and named the principle – and who later called the naming a mistake."
+    - "\"The many small ones can be ignored.\" Juran himself switched to \"the useful many\". Rare events can be the most serious."
+complementary:
+  - method: ishikawa-diagram
+    why:
+      sv: För att samla möjliga orsaker till de största kategorierna.
+      en: To gather possible causes of the largest categories.
+  - method: five-whys
+    why:
+      sv: För att fråga varför den största feltypen uppstår.
+      en: To ask why the largest failure type occurs.
+  - method: theory-of-constraints
+    why:
+      sv: När frågan är vilket enskilt steg som begränsar hela flödet, snarare än vilken feltyp som är vanligast.
+      en: When the question is which single step limits the whole flow, rather than which failure type is most common.
+  - method: measurement-validity
+    why:
+      sv: När det är osäkert om kategorierna och registreringen mäter det de ska.
+      en: When it is uncertain whether the categories and recording measure what they should.
+skills: [rotorsaksanalys]
+sources: [juran-1975-non-pareto-principle, ishikawa-1976-guide-to-quality-control]
+reading: [uk-af-data-visualisation-charts]
+example_prompts:
+  sv:
+    - Gör en paretoanalys av våra avvikelserapporter från förra året.
+    - Stämmer det att 80 procent av klagomålen kommer från 20 procent av orsakerna hos oss?
+    - Vilka feltyper bör vi börja med i förbättringsarbetet?
+  en:
+    - Make a Pareto chart of these complaint categories and tell me where to focus.
+    - Is the 80/20 rule a reliable basis for cutting our product range?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

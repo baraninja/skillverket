@@ -1,0 +1,18 @@
+id: howard-1966-information-value-theory
+title: Information Value Theory
+author_org: Ronald A. Howard – IEEE Transactions on Systems Science and Cybernetics SSC-2(1)
+url: null
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '1966'
+version: null
+license_or_reuse: Copyrighted journal article – cite and paraphrase
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- decision-tree-analyst
+supports_claims:
+- Sets out how to value information before it is obtained – the expected improvement in the decision that information would bring – so that information gathering can be treated as a decision with costs
+  and benefits
+limitations: Bibliographic details (journal, volume, year) confirmed via several reference lists; page range varies between references and the paper itself was not read in this session.
+verification_status: partially-verified

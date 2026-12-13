@@ -1,0 +1,46 @@
+id: retrieval-practice
+version: 0.1.0
+name:
+  sv: Återhämtningsövning och utspridd repetition
+  en: Retrieval Practice
+summary:
+  sv: Gör om läromaterial till lågt insatta frågor med återkoppling och ett schema för utspridd repetition – i stället för att läsa om.
+  en: Turns learning material into low-stakes questions with feedback and a spaced review schedule – instead of rereading.
+category: method-library
+tags: [retrieval practice, återhämtningsövning, testing effect, testeffekten, spaced repetition, utspridd repetition, quiz, självtest, frågekort, flashcards, Leitner, exit ticket, studieteknik]
+audiences: [larare, studenter, pedagoger, hr-specialister, medarbetare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör tio frågor om offentlighetsprincipen som personalen kan öva på, med facit och förklaringar.
+  - Gör ett repetitionsschema för de här 40 begreppen inför tentan om sex veckor.
+  - Turn these lecture notes into retrieval practice questions with feedback.
+  - Explain the Leitner system and set one up for my Spanish vocabulary.
+inputs:
+  - Learning material (notes, chapter, routine, slides)
+  - Learner level and time horizon (optional)
+outputs:
+  - Questions of several types with answers and feedback
+  - Spaced review schedule or Leitner box set-up
+  - Advice on how to use the questions
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: Low-stakes practice questions. Content must come from the user's material; not for high-stakes tests or ranking staff.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [roediger-karpicke-2006, dunlosky-2013-learning-techniques, rowland-2014-testing-effect, adesope-2017-practice-testing, yang-2021-classroom-testing, cepeda-2006-distributed-practice, latimier-2021-spaced-retrieval, ebbinghaus-1885-memory, leitner-1972-so-lernt-man-lernen, karpicke-blunt-2011-concept-mapping, subramony-2014-mythical-retention-chart, pashler-2008-learning-styles]
+upstream: []
+related: [feynman-tutor, bloom-learning-designer, cognitive-load-reviewer, transfer-of-learning, deliberate-practice, interaktivt-utbildningsmaterial]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version."}

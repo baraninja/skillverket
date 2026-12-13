@@ -1,0 +1,141 @@
+id: decision-journal
+area: decision-making
+name:
+  sv: Beslutsdagbok
+  en: Decision journal
+aka: [Decision log, Beslutslogg, Pre-decision record]
+summary:
+  sv: Skriv ner beslutet, alternativen, vad du förväntar dig, hur säker du är och varför – innan utfallet är känt – så att du senare kan bedöma beslutet efter vad du visste, inte efter hur det gick.
+  en: Write down the decision, the options, what you expect, how confident you are and why – before the outcome is known – so that you can later judge the decision by what you knew, not by how it turned out.
+evidence:
+  type: heuristic
+  note:
+    sv: Själva beslutsdagboken har, så vitt vi kunnat finna, inte prövats i kontrollerade studier. Den bygger på väl belagd forskning om efterhandskunskap – när utfallet är känt överskattar människor hur förutsägbart det var (Fischhoff 1975; metaanalys av Guilbault m.fl. 2004) – och om utfallsbias, att beslut bedöms som bättre när det gick bra (Baron och Hershey 1988, replikerat 2023). Forskningen visar också att efterhandsbias är svår att motverka med varningar, vilket talar för att skriva ner bedömningen i förväg i stället för att försöka minnas den. Att detta faktiskt ger bättre beslut över tid är en rimlig slutsats men inte belagd.
+    en: As far as we have found, the decision journal itself has not been tested in controlled studies. It builds on well-established research on hindsight bias – once the outcome is known, people overestimate how predictable it was (Fischhoff 1975; meta-analysis by Guilbault et al. 2004) – and on outcome bias, the tendency to rate decisions as better when they turned out well (Baron & Hershey 1988, replicated 2023). Research also shows that hindsight bias is hard to counter with warnings, which favours writing the judgment down beforehand rather than trying to remember it. That this actually improves decisions over time is a plausible inference but not established.
+origin:
+  sv: Idén att dokumentera förväntningar före utfallet har rötter i forskningen om efterhandskunskap (Baruch Fischhoff 1975) och utfallsbias (Jonathan Baron och John Hershey 1988). Investeringsstrategen Michael Mauboussin har berättat att Daniel Kahneman rådde honom att köpa en billig anteckningsbok och föra bok över sina beslut (återgivet av Farnam Street 2012) – ett andrahandsuttalande, inte något Kahneman publicerat. Den tidigare pokerspelaren Annie Duke populariserade begreppet "resulting" för att bedöma beslut efter utfall (Thinking in Bets, 2018).
+  en: The idea of recording expectations before the outcome is rooted in research on hindsight bias (Baruch Fischhoff 1975) and outcome bias (Jonathan Baron and John Hershey 1988). The investment strategist Michael Mauboussin has said that Daniel Kahneman advised him to buy a cheap notebook and keep track of his decisions (reported by Farnam Street in 2012) – a second-hand account, not something Kahneman published. The former poker player Annie Duke popularised the term "resulting" for judging decisions by their outcomes (Thinking in Bets, 2018).
+what:
+  sv: |
+    En beslutsdagbok är en kort anteckning som görs när beslutet fattas: vad som beslutas, vilka alternativ som fanns, vad man vet och inte vet, vad man förväntar sig ska hända, hur säker man är och varför. Efter en bestämd tid jämför man anteckningen med vad som faktiskt hände.
+
+    Syftet är att kunna skilja beslutets kvalitet från utfallets. Ett bra beslut kan få ett dåligt utfall genom otur, och ett dåligt beslut kan gå bra. Utan en anteckning från beslutstillfället blandar minnet ihop de två, och man lär sig fel saker – eller ingenting.
+  en: |
+    A decision journal is a short record made when the decision is taken: what is decided, which options there were, what is known and unknown, what you expect to happen, how confident you are and why. After a set time you compare the record with what actually happened.
+
+    The purpose is to separate the quality of the decision from the quality of the outcome. A good decision can have a bad outcome through bad luck, and a bad decision can turn out well. Without a record from the time of the decision, memory mixes the two up, and you learn the wrong lessons – or none.
+theory:
+  sv: |
+    Efterhandsbias innebär att kunskap om utfallet ändrar hur man minns och bedömer det som var känt innan; utfallet framstår som mer självklart än det var. Utfallsbias innebär att beslutet och den som fattade det bedöms efter resultatet, även när informationen vid beslutstillfället var densamma. Båda gör det svårt att lära av erfarenhet, eftersom återkopplingen blir skev. En anteckning gjord före utfallet ger en referenspunkt som inte påverkas av efterhandskunskapen, och att formulera förväntningar med säkerhetsgrad gör det möjligt att se om man över tid är för säker eller för osäker (kalibrering).
+  en: |
+    Hindsight bias means that knowing the outcome changes how one remembers and judges what was known before; the outcome seems more obvious than it was. Outcome bias means that a decision and the person who made it are judged by the result, even when the information available at the time was the same. Both make it hard to learn from experience, because the feedback is distorted. A record made before the outcome gives a reference point unaffected by hindsight, and stating expectations with a confidence level makes it possible to see over time whether one is over- or underconfident (calibration).
+when:
+  sv:
+    - Beslut som upprepas eller liknar varandra, så att lärande över tid är möjligt (rekryteringar, prioriteringar, investeringar, upphandlingar).
+    - Beslut med lång tid mellan beslut och utfall, där minnet hinner förändras.
+    - När en ledningsgrupp vill utvärdera sina beslut rättvist och inte bara efter resultat.
+    - Som komplement till den formella dokumentationen, för eget eller gruppens lärande.
+  en:
+    - Decisions that recur or resemble each other, so that learning over time is possible (hiring, prioritisation, investment, procurement).
+    - Decisions with a long gap between decision and outcome, during which memory changes.
+    - When a leadership team wants to evaluate its decisions fairly and not only by results.
+    - As a complement to formal records, for individual or team learning.
+not_when:
+  sv:
+    - Som ersättning för den beslutsdokumentation, diarieföring eller protokollföring som regler kräver.
+    - För beslut i enskilda ärenden där anteckningar om personer kräver särskild hantering enligt dataskydd och sekretess.
+    - När syftet är att hitta en skyldig; dagboken fungerar bara om den används för lärande.
+  en:
+    - As a substitute for the decision records, registration or minutes that rules require.
+    - For decisions in individual cases where notes about people require special handling under data protection and confidentiality rules.
+    - When the purpose is to find someone to blame; the journal only works if it is used for learning.
+steps:
+  sv:
+    - Skriv anteckningen när beslutet fattas, inte efteråt – datum och vilka som deltog.
+    - Beskriv beslutet, alternativen som övervägdes och varför de andra valdes bort.
+    - Skriv vad ni vet, vad ni inte vet och vilka antaganden beslutet vilar på.
+    - Formulera förväntade utfall så att de kan kontrolleras senare, med en säkerhetsgrad (till exempel 70 procent).
+    - Ange vad som skulle få er att ompröva beslutet och när ni ska följa upp.
+    - Vid uppföljningen – jämför med anteckningen, inte med minnet, och skilj på beslutskvalitet, utfall och tur.
+    - Leta efter mönster över flera beslut – är ni systematiskt för säkra, för långsamma eller blinda för vissa risker?
+  en:
+    - Write the entry when the decision is made, not afterwards – date and who took part.
+    - Describe the decision, the options considered and why the others were rejected.
+    - Write what you know, what you do not know and which assumptions the decision rests on.
+    - State expected outcomes so that they can be checked later, with a confidence level (for example 70 per cent).
+    - State what would make you reconsider the decision and when you will follow up.
+    - At follow-up – compare with the entry, not with memory, and separate decision quality, outcome and luck.
+    - Look for patterns across several decisions – are you systematically overconfident, too slow or blind to certain risks?
+examples:
+  - context: public
+    title:
+      sv: Ledningsgruppens beslutslogg
+      en: A leadership team's decision log
+    text:
+      sv: En förvaltningsledning i en kommun inför en enkel beslutslogg för sina större interna beslut, som omorganisationer och nya arbetssätt. Varje post tar tio minuter och innehåller förväntade effekter med säkerhetsgrad och ett datum för uppföljning. Efter ett år ser gruppen att den nästan alltid underskattat hur lång tid införanden tar, men bedömt effekterna ganska rätt. Loggen förs vid sidan av de formella besluten, som fortsatt dokumenteras och diarieförs enligt gällande regler; förvaltningen har stämt av med registrator hur loggen själv ska hanteras som handling. (Fiktivt exempel.)
+      en: A municipal department's leadership introduces a simple decision log for its larger internal decisions, such as reorganisations and new working methods. Each entry takes ten minutes and contains expected effects with a confidence level and a follow-up date. After a year, the team sees that it has almost always underestimated how long implementation takes, but judged the effects fairly well. The log is kept alongside the formal decisions, which continue to be documented and registered under the applicable rules; the department has checked with its registrar how the log itself is to be handled as a document. (Fictional example.)
+  - context: general
+    title:
+      sv: Ett lyckat beslut som var dåligt
+      en: A successful decision that was poor
+    text:
+      sv: En produktchef läser sin anteckning från ett år tidigare. Lanseringen gick bra, men anteckningen visar att den byggde på ett antagande om en konkurrents prissättning som visade sig fel – framgången berodde på en annan orsak. Utan anteckningen hade hon dragit slutsatsen att resonemanget höll.
+      en: A product manager reads her entry from a year earlier. The launch went well, but the entry shows it rested on an assumption about a competitor's pricing that turned out to be wrong – the success had another cause. Without the entry she would have concluded that the reasoning was sound.
+limitations:
+  sv:
+    - Effekten av beslutsdagböcker på beslutskvalitet är inte prövad i kontrollerade studier.
+    - En anteckning skyddar mot efterhandsbias i minnet, men inte mot dåliga resonemang när den skrivs.
+    - Enstaka beslut säger lite om beslutsförmåga; mönster kräver många beslut.
+    - Anteckningar som skrivs för att se bra ut i efterhand (eller för en granskare) förlorar sitt värde.
+    - I en myndighet kan anteckningarna bli allmänna handlingar; det påverkar vad och hur man skriver och kräver att hanteringen stäms av lokalt.
+  en:
+    - The effect of decision journals on decision quality has not been tested in controlled studies.
+    - A record protects against hindsight bias in memory, but not against poor reasoning when it is written.
+    - Single decisions say little about decision-making skill; patterns require many decisions.
+    - Entries written to look good later (or for an auditor) lose their value.
+    - In a public authority the entries may become official documents; this affects what and how one writes and requires local clarification of how they are handled.
+misreadings:
+  sv:
+    - "\"Ett bra utfall bevisar ett bra beslut.\" Det är just den slutsats som dagboken ska hjälpa till att undvika."
+    - "\"Dagboken ersätter beslutsprotokollet.\" Den kompletterar formell dokumentation och lärande, men ersätter den aldrig."
+    - "\"Kahneman skrev att man ska föra beslutsdagbok.\" Rådet är återgivet av Michael Mauboussin, inte publicerat av Kahneman."
+    - "\"Allt dåligt utfall var otur.\" Dagboken ska också visa när beslutet faktiskt var dåligt."
+  en:
+    - "\"A good outcome proves a good decision.\" That is exactly the conclusion the journal is meant to help avoid."
+    - "\"The journal replaces the formal record.\" It complements formal documentation and learning but never replaces it."
+    - "\"Kahneman wrote that you should keep a decision journal.\" The advice is reported by Michael Mauboussin, not published by Kahneman."
+    - "\"Every bad outcome was bad luck.\" The journal should also show when the decision really was poor."
+complementary:
+  - method: pre-mortem
+    why:
+      sv: Ger dagboken innehåll – vad kan gå fel och vad skulle tala för att ompröva beslutet.
+      en: Gives the journal content – what could go wrong and what would justify reconsidering the decision.
+  - method: cognitive-bias-review
+    why:
+      sv: När mönster i dagboken tyder på systematiska snedvridningar i gruppens bedömningar.
+      en: When patterns in the journal suggest systematic biases in the team's judgments.
+  - method: reflective-practice
+    why:
+      sv: För att göra uppföljningen till ett strukturerat lärande i stället för en efterhandskontroll.
+      en: To turn the follow-up into structured learning rather than an after-the-fact check.
+  - method: decision-tree-analysis
+    why:
+      sv: När beslutets sannolikheter och värden ska göras explicita innan de skrivs in.
+      en: When the decision's probabilities and values should be made explicit before they are recorded.
+skills: [decision-journal]
+sources: [fischhoff-1975-hindsight, guilbault-2004-hindsight-meta-analysis, arkes-1988-eliminating-hindsight, baron-hershey-1988-outcome-bias, mauboussin-2012-decision-journal, duke-2018-thinking-in-bets, kahneman-2011-thinking-fast-slow]
+reading: [tf-1949-105, forvaltningslagen-2017-900]
+example_prompts:
+  sv:
+    - Hjälp mig sätta upp en enkel beslutslogg för ledningsgruppen.
+    - Vi fattade ett beslut för ett år sedan som gick dåligt. Var beslutet dåligt?
+    - Skriv en beslutsanteckning för att vi väljer att lägga ner filialen.
+  en:
+    - Create a decision journal template I can fill in in ten minutes.
+    - Help me review last year's decisions without hindsight bias.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

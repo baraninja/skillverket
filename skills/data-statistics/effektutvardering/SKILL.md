@@ -4,7 +4,7 @@ description: Planerar, granskar och tolkar utvärderingar av insatser, projekt, 
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.2.0
   language: sv
 ---
 
@@ -40,7 +40,7 @@ Ta reda på: vilken insats, för vem, sedan när, hur den valdes ut och fördela
 
 ### 2. Beskriv förändringsteorin
 
-Gör en programlogik: resurser → aktiviteter → prestationer → kortsiktiga resultat → långsiktiga effekter, med **antaganden** och **yttre faktorer** för varje steg. Den visar vad som ska mätas, var kedjan kan brista och vilka alternativa förklaringar som finns. Mall: `templates/utvarderingsplan.md` avsnitt 2. Mer i `references/metodik.md` avsnitt 1.
+Skilj på två saker. **Programlogiken** (logic model) är kedjan resurser → aktiviteter → prestationer → kortsiktiga resultat → långsiktiga effekter. **Förändringsteorin** förklarar *varför* varje steg ska leda till nästa: de orsaksantaganden och mekanismer som ska verka (varför skulle coachning öka motivationen?), de förutsättningar som måste finnas och det sammanhang – målgrupp, plats, yttre faktorer – där det förväntas fungera. Pilarna utan antaganden är bara en plan. Beskriv kedjan och, för varje länk, antaganden, mekanism och yttre faktorer. Den visar vad som ska mätas, var kedjan kan brista och vilka alternativa förklaringar som finns. Mall: `templates/utvarderingsplan.md` avsnitt 2. Mer i `references/metodik.md` avsnitt 1.
 
 ### 3. Formulera utvärderingsfrågor och välj typ
 

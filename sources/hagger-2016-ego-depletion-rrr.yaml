@@ -1,0 +1,17 @@
+id: hagger-2016-ego-depletion-rrr
+title: A Multilab Preregistered Replication of the Ego-Depletion Effect
+author_org: Martin S. Hagger, Nikos L. D. Chatzisarantis et al., Perspectives on Psychological Science 11(4):546–573
+url: https://doi.org/10.1177/1745691616652873
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2016'
+version: null
+license_or_reuse: Journal article – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- cognitive-bias-reviewer
+supports_claims:
+- A preregistered replication across 23 laboratories found an ego-depletion effect close to zero (confidence interval including zero), far smaller than earlier meta-analytic estimates
+limitations: Tested one protocol; ego depletion is a theory of self-control, not a cognitive bias.
+verification_status: verified

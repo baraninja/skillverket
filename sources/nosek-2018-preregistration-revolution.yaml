@@ -1,0 +1,18 @@
+id: nosek-2018-preregistration-revolution
+title: The preregistration revolution
+author_org: Nosek, B. A., Ebersole, C. R., DeHaven, A. C. & Mellor, D. T. – Proceedings of the National Academy of Sciences 115(11), 2600–2606
+url: https://doi.org/10.1073/pnas.1708274114
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2018'
+version: null
+license_or_reuse: Open access (PMC5856500) – summarise in own words, quote short passages with attribution
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [hypothesis-design]
+supports_claims:
+- Preregistration means specifying research questions and the analysis plan before observing the outcomes
+- Preregistration separates prediction (confirmatory) from postdiction (exploratory) so that both can be interpreted correctly
+- Practical strategies exist for imperfect cases, such as pre-existing data and changes to a plan, provided they are reported transparently
+limitations: A position paper from advocates of preregistration (Center for Open Science). Ledgerwood (2018, PNAS 115(45)) argued that it conflates theory testing and error control. Bibliographic record and abstract checked in this session.
+verification_status: verified

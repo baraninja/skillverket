@@ -1,0 +1,17 @@
+id: taylor-2014-pdsa-review
+title: Systematic review of the application of the plan–do–study–act method to improve quality in healthcare
+author_org: Michael J. Taylor, Chris McNicholas, Chris Nicolay, Ara Darzi, Derek Bell and Julie E. Reed; BMJ Quality & Safety 23(4), 290–298
+url: https://doi.org/10.1136/bmjqs-2013-001862
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2014'
+version: Published online 2013
+license_or_reuse: Open access, CC BY-NC 3.0
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [a3-problem-solving]
+supports_claims:
+- Of 73 peer-reviewed healthcare studies using PDSA, fewer than 20 % (14/73) fully documented a sequence of iterative cycles; most did not report key features such as prediction-based tests of change, small-scale testing and use of data over time
+- The way improvement cycles are applied is often inconsistent with the method, which makes it hard to judge whether the method itself works
+limitations: Concerns PDSA in healthcare, not A3 reports specifically; used here as evidence about how PDCA-type methods are applied in practice.
+verification_status: verified

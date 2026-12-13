@@ -4,7 +4,7 @@ description: Metodstöd för prognoser och framskrivningar i offentlig sektor �
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -19,7 +19,7 @@ Hjälper dig att göra, granska och kommunicera prognoser som är så enkla som 
 - Val mellan metoder och utvärdering av hur träffsäkra tidigare prognoser har varit.
 - Formulering av antaganden, scenarier och osäkerhet i ett beslutsunderlag.
 
-**Inte för:** analys av orsakssamband eller effekter (`effektutvardering`, `statistisk-analys`), kvalitativa framtidsscenarier och omvärldsanalys (`scenarioanalys`, `omvarldsanalys`), demografisk analys i bredare mening (`demografisk-analys`), budgetarbete i övrigt (`budgetanalys`) eller känslighetsanalys av investeringskalkyler (`kanslighetsanalys`).
+**Inte för:** analys av orsakssamband eller effekter (`effektutvardering`, `statistisk-analys`), kvalitativa framtidsscenarier och omvärldsanalys (`scenarioanalys`, `omvarldsanalys`), demografisk analys i bredare mening (`demografisk-analys`), budgetarbete i övrigt (`budgetanalys`) eller känslighetsanalys av investeringskalkyler (`sensitivity-analysis`).
 
 ## Grundregler
 

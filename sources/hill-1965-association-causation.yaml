@@ -1,0 +1,18 @@
+id: hill-1965-association-causation
+title: 'The Environment and Disease: Association or Causation?'
+author_org: Austin Bradford Hill, Proceedings of the Royal Society of Medicine 58(5):295–300
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1898525/
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '1965'
+version: null
+license_or_reuse: Journal article – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- causal-reasoning-reviewer
+supports_claims:
+- Hill proposed nine "viewpoints" (strength, consistency, specificity, temporality, biological gradient, plausibility, coherence, experiment, analogy) for judging whether an association is causal
+- Hill stated that none of the nine viewpoints can bring indisputable evidence for or against causation and none is a sine qua non – they are aids to judgement, not a checklist
+limitations: A lecture on occupational and environmental medicine; the viewpoints were not designed as a scoring system. Wording of the "sine qua non" sentence checked via Wakeford (2015), which quotes it; the original PDF could not be retrieved in this session.
+verification_status: partially-verified

@@ -1,0 +1,147 @@
+id: decision-tree-analysis
+area: decision-making
+name:
+  sv: Beslutsträdsanalys
+  en: Decision tree analysis
+aka: [Decision analysis, Beslutsanalys, Expected value analysis]
+summary:
+  sv: Rita upp ett beslut som ett träd av val och osäkra händelser, sätt grova sannolikheter och värden på grenarna och jämför alternativen – för att se vad som avgör valet, inte för att räkna fram ett facit.
+  en: Lay out a decision as a tree of choices and uncertain events, put rough probabilities and values on the branches and compare the options – to see what drives the choice, not to compute a final answer.
+evidence:
+  type: formal
+  note:
+    sv: Beslutsträd bygger på beslutsteori (förväntad nytta och sannolikhetslära) och är matematiskt korrekta givet sina antaganden. Frågan i varje fall är om strukturen, sannolikheterna och värdena håller. Det finns gott om dokumenterad tillämpning, särskilt inom vård, energi och läkemedel, men få studier som visar att organisationer som använder beslutsträd fattar bättre beslut. Forskning om bedömningar under osäkerhet visar dessutom att subjektiva sannolikheter ofta är överdrivet säkra, vilket analysen måste hantera med intervall och känslighetsanalys.
+    en: Decision trees rest on decision theory (expected utility and probability) and are mathematically correct given their assumptions. The question in each case is whether the structure, probabilities and values hold. There is extensive documented use, notably in health care, energy and pharmaceuticals, but few studies showing that organisations using decision trees make better decisions. Research on judgment under uncertainty also shows that subjective probabilities are often overconfident, which the analysis must handle with ranges and sensitivity analysis.
+origin:
+  sv: Beslutsanalys som praktisk disciplin växte fram på 1960-talet. Ronald A. Howard vid Stanford anses ha myntat begreppet "decision analysis" (1966), och Howard Raiffa vid Harvard gav den första samlade läroboken, Decision Analysis (1968). Grunden är beslutsteorin hos bland andra von Neumann och Morgenstern (1944) och Savage (1954). Robert Clemens Making Hard Decisions (1991, senare med Terence Reilly) är en vanlig modern lärobok.
+  en: Decision analysis as a practical discipline emerged in the 1960s. Ronald A. Howard at Stanford is credited with coining the term "decision analysis" (1966), and Howard Raiffa at Harvard wrote the first comprehensive textbook, Decision Analysis (1968). The foundation is the decision theory of von Neumann and Morgenstern (1944), Savage (1954) and others. Robert Clemen's Making Hard Decisions (1991, later with Terence Reilly) is a common modern textbook.
+what:
+  sv: |
+    Ett beslutsträd visar ett beslut som en följd av **beslutsnoder** (där du väljer), **händelsenoder** (där något osäkert inträffar eller inte) och **utfall** i slutet av varje gren. Varje gren från en händelsenod får en sannolikhet och varje utfall ett värde – i kronor, tid, hälsa eller en poäng.
+
+    Man "fäller tillbaka" trädet från höger till vänster: vid händelsenoderna räknas ett väntevärde (sannolikhet gånger värde, summerat), vid beslutsnoderna väljs den bästa grenen. Det viktigaste resultatet är sällan siffran utan insikten om vilka osäkerheter och antaganden som faktiskt avgör valet.
+  en: |
+    A decision tree shows a decision as a sequence of **decision nodes** (where you choose), **chance nodes** (where something uncertain happens or not) and **outcomes** at the end of each branch. Each branch from a chance node gets a probability and each outcome a value – in money, time, health or a score.
+
+    You "fold back" the tree from right to left: at chance nodes you compute an expected value (probability times value, summed), at decision nodes you pick the best branch. The most important result is rarely the number but the insight into which uncertainties and assumptions actually drive the choice.
+theory:
+  sv: |
+    Under antagandena i förväntad nytta-teorin bör en beslutsfattare välja det alternativ som har högst förväntad nytta. Väntevärde i kronor är ett specialfall som bara gäller när man är riskneutral – när det är lika illa att förlora en miljon som det är bra att vinna en. Offentliga organisationer och människor är ofta riskaverta när utfallen är stora i förhållande till budget eller gäller liv och hälsa, och då behöver riskattityden synas, till exempel genom att redovisa spridning och sämsta utfall bredvid väntevärdet.
+  en: |
+    Under the assumptions of expected utility theory, a decision-maker should choose the option with the highest expected utility. Expected value in money is a special case that holds only for a risk-neutral decision-maker – one for whom losing a million is exactly as bad as winning one is good. Public bodies and people are often risk-averse when outcomes are large relative to the budget or concern life and health, so risk attitude has to be made visible, for example by reporting the spread and worst case next to the expected value.
+when:
+  sv:
+    - Ett beslut har ett fåtal tydliga alternativ och några få avgörande osäkerheter.
+    - Beslutet sker i steg, där senare val beror på vad som händer först (till exempel pilot och sedan breddinförande).
+    - Man vill veta vilka antaganden som avgör valet innan man lägger mer tid på utredning.
+    - Olika personer i en grupp drar olika slutsatser och man vill se var de egentligen är oense.
+  en:
+    - A decision has a few clear options and a few decisive uncertainties.
+    - The decision happens in stages, where later choices depend on what happens first (for example a pilot followed by full roll-out).
+    - You want to know which assumptions drive the choice before spending more time investigating.
+    - People in a group reach different conclusions and you want to see where they actually disagree.
+not_when:
+  sv:
+    - Osäkerheten är så djup att ingen kan sätta ens grova sannolikheter – använd robust beslutsfattande eller scenarier.
+    - Beslutet gäller många mål som inte kan uttryckas i en gemensam enhet – använd en viktad beslutsmatris eller multikriterieanalys.
+    - Det handlar om rättigheter eller myndighetsutövning mot enskilda, där väntevärden inte får avgöra.
+  en:
+    - Uncertainty is so deep that nobody can assign even rough probabilities – use robust decision making or scenarios.
+    - The decision involves many goals that cannot be expressed in one common unit – use a weighted decision matrix or multi-criteria analysis.
+    - It concerns rights or the exercise of public authority over individuals, where expected values must not decide.
+steps:
+  sv:
+    - Formulera beslutet, vem som fattar det och vad som är ett bra utfall (kronor, tid, hälsa, måluppfyllelse).
+    - Lista de verkliga alternativen, inklusive att vänta, pröva i liten skala och att låta bli.
+    - Rita trädet med de två–fyra osäkerheter som spelar störst roll; håll det litet.
+    - Sätt sannolikheter och värden som intervall eller grova punktskattningar, och märk vad som är data och vad som är bedömning.
+    - Fäll tillbaka trädet och jämför alternativen – både väntevärde, spridning och sämsta utfall.
+    - Gör känslighetsanalys – vid vilken sannolikhet eller vilket värde byter det bästa alternativet plats?
+    - Pröva om mer information skulle ändra valet (informationsvärde) innan ni utreder vidare.
+    - Redovisa insikten i ord – vad som avgör, vad som är osäkert och vad beslutsfattaren behöver ta ställning till.
+  en:
+    - State the decision, who makes it and what a good outcome is (money, time, health, goal achievement).
+    - List the real options, including waiting, a small-scale trial and doing nothing.
+    - Draw the tree with the two to four uncertainties that matter most; keep it small.
+    - Assign probabilities and values as ranges or rough point estimates, and mark what is data and what is judgment.
+    - Fold back the tree and compare the options – expected value, spread and worst case.
+    - Run a sensitivity analysis – at what probability or value does the best option change?
+    - Test whether more information would change the choice (value of information) before investigating further.
+    - Report the insight in words – what drives the choice, what is uncertain and what the decision-maker must weigh.
+examples:
+  - context: public
+    title:
+      sv: Pilot eller direkt införande av digitalt tillsynsstöd
+      en: Pilot or direct roll-out of a digital inspection tool
+    text:
+      sv: En miljöförvaltning ska välja mellan att införa ett digitalt stöd för tillsyn i hela förvaltningen direkt, att först pröva det i en enhet i sex månader, eller att avstå. Trädet har två osäkerheter – om inspektörerna faktiskt använder verktyget och om leverantörens integration fungerar. Med grova bedömningar (märkta som antaganden) ger piloten något lägre väntevärde men undviker det sämsta utfallet, ett dyrt införande som inte används. Känslighetsanalysen visar att valet vänder bara om sannolikheten för hög användning är över ungefär 80 procent, vilket ingen i gruppen tror. Slutsatsen redovisas i ord för nämnden. (Fiktivt exempel.)
+      en: An environmental department must choose between rolling out a digital inspection tool across the whole department at once, first trialling it in one unit for six months, or not adopting it. The tree has two uncertainties – whether inspectors actually use the tool and whether the supplier's integration works. With rough judgments (labelled as assumptions), the pilot has a slightly lower expected value but avoids the worst outcome, an expensive roll-out that nobody uses. The sensitivity analysis shows that the choice changes only if the probability of high uptake exceeds roughly 80 per cent, which nobody in the group believes. The conclusion is reported in words to the committee. (Fictional example.)
+  - context: general
+    title:
+      sv: Laga eller byta en maskin
+      en: Repair or replace a machine
+    text:
+      sv: Ett litet tryckeri väljer mellan att reparera en gammal maskin och att köpa en ny. Den osäkra händelsen är om reparationen håller i två år. Trädet visar att valet nästan helt beror på den sannolikheten, så ägaren ber reparatören om en bedömning grundad på liknande fall i stället för att finslipa övriga siffror.
+      en: A small printing firm chooses between repairing an old machine and buying a new one. The uncertain event is whether the repair lasts two years. The tree shows that the choice depends almost entirely on that probability, so the owner asks the repairer for an estimate based on similar cases instead of refining the other figures.
+limitations:
+  sv:
+    - Resultatet är aldrig säkrare än sannolikheterna och värdena, som ofta är bedömningar.
+    - Väntevärde förutsätter riskneutralitet; stora förluster eller oåterkalleliga skador kräver att spridning och sämsta utfall redovisas.
+    - Trädet blir snabbt oöverskådligt; ett litet träd med de viktigaste osäkerheterna är oftast mer användbart än ett fullständigt.
+    - Det som inte ritas in finns inte i analysen – utelämnade alternativ och händelser är en vanlig felkälla.
+    - Värden som rör människor, rättvisa och rättigheter går inte alltid att lägga på samma skala som kronor.
+  en:
+    - The result is never more certain than the probabilities and values, which are often judgments.
+    - Expected value assumes risk neutrality; large losses or irreversible harm require reporting the spread and worst case.
+    - Trees quickly become unmanageable; a small tree with the key uncertainties is usually more useful than a complete one.
+    - What is not drawn is not in the analysis – omitted options and events are a common source of error.
+    - Values concerning people, fairness and rights cannot always be put on the same scale as money.
+misreadings:
+  sv:
+    - "\"Trädet räknar fram rätt beslut.\" Det visar vad som följer av antagandena; beslutet kräver fortfarande omdöme och ansvar."
+    - "\"Högst väntevärde vinner alltid.\" Bara för den som är riskneutral och kan upprepa beslutet många gånger."
+    - "\"Exakta sannolikheter krävs.\" Grova intervall räcker ofta för att se vilket alternativ som är bäst och var gränsen går."
+    - "\"Ett bra utfall bevisar ett bra beslut.\" Ett beslut bedöms efter vad man visste när det fattades, inte efter hur det gick."
+  en:
+    - "\"The tree computes the right decision.\" It shows what follows from the assumptions; the decision still requires judgment and accountability."
+    - "\"Highest expected value always wins.\" Only for someone who is risk-neutral and can repeat the decision many times."
+    - "\"Exact probabilities are needed.\" Rough ranges are often enough to see which option is best and where the threshold lies."
+    - "\"A good outcome proves a good decision.\" A decision is judged by what was known when it was made, not by how it turned out."
+complementary:
+  - method: value-of-information
+    why:
+      sv: För att avgöra om det lönar sig att utreda en osäkerhet vidare innan beslutet.
+      en: To decide whether it is worth investigating an uncertainty further before deciding.
+  - method: sensitivity-analysis
+    why:
+      sv: För att systematiskt pröva hur känsligt valet är för varje antagande.
+      en: To test systematically how sensitive the choice is to each assumption.
+  - method: reference-class-forecasting
+    why:
+      sv: För att sätta sannolikheter utifrån hur det gått i liknande fall i stället för magkänsla.
+      en: To set probabilities from how similar cases turned out instead of gut feeling.
+  - method: robust-decision-making
+    why:
+      sv: När ingen kan enas om sannolikheter och man i stället behöver alternativ som håller i många framtider.
+      en: When nobody can agree on probabilities and you instead need options that hold up across many futures.
+  - method: decision-journal
+    why:
+      sv: För att dokumentera vad som var känt och förväntat, så att beslutet kan utvärderas rättvist i efterhand.
+      en: To record what was known and expected, so that the decision can be evaluated fairly afterwards.
+skills: [decision-tree-analyst]
+sources: [raiffa-1968-decision-analysis, howard-1966-decision-analysis-applied, clemen-reilly-2014-making-hard-decisions, tversky-kahneman-1974-heuristics-biases]
+reading: [hm-treasury-green-book-2026]
+example_prompts:
+  sv:
+    - Hjälp mig rita ett beslutsträd för om vi ska köra en pilot först eller införa direkt.
+    - Vi har tre alternativ för lokalfrågan och vet inte hur många elever det blir. Hur jämför vi dem?
+    - Är det rimligt att välja alternativet med högst väntevärde här?
+  en:
+    - Build a simple decision tree for whether to launch now or wait a quarter.
+    - Which assumption in this decision actually matters most?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

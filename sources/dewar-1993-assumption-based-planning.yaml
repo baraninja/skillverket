@@ -1,0 +1,19 @@
+id: dewar-1993-assumption-based-planning
+title: 'Assumption-Based Planning: A Planning Tool for Very Uncertain Times'
+author_org: James A. Dewar, Carl H. Builder, William M. Hix & Morlie H. Levin, RAND Corporation (MR-114-A)
+url: https://www.rand.org/pubs/monograph_reports/MR114.html
+type: metodhandbok
+normative_status: forskningsbaserad-metodik
+published: '1993'
+version: doi 10.7249/MR114
+license_or_reuse: RAND copyright; free to read for non-commercial use, linking encouraged, no unauthorised reposting – summarise in own words, quote briefly with attribution
+last_checked: '2026-12-13'
+next_check: '2030-12-13'
+supports_skills: [strategic-assumption-testing]
+supports_claims:
+- Assumption-Based Planning (ABP) has five steps – identify important assumptions, identify assumption vulnerabilities, define signposts, define shaping actions, define hedging actions
+- 'An assumption is important "if its negation would lead to significant changes" in an organisation''s operations or plans; elements of change that could violate assumptions within the planning horizon "are not predictions"'
+- A signpost is an event or threshold that clearly indicates the changing vulnerability of an assumption; a shaping action tries to avert (or cause) the failure of a vulnerable assumption; a hedging action prepares the organisation for an assumption's failure and requires replanning
+- Developed for long-range Army planning as an alternative to planning around a single most-likely future; the report is not a complete user's manual
+limitations: Developed and tested in a military planning context. Summary chapter read in this session (scanned report, read via OCR).
+verification_status: verified

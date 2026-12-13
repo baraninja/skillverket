@@ -1,0 +1,47 @@
+id: red-team-reviewer
+version: 0.1.0
+name:
+  sv: Red team-granskning
+  en: Red Team Reviewer
+summary:
+  sv: Utsätt en plan, strategi eller ett förslag för strukturerad motprövning – antagandekontroll, djävulens advokat, motplan och aktörsperspektiv – och få rangordnade svagheter, det som håller och konkreta åtgärder.
+  en: Subject a plan, strategy or proposal to structured adversarial challenge – assumptions check, devil's advocacy, counter-plan and actor perspectives – and get ranked weaknesses, what holds up and concrete fixes.
+category: method-library
+tags: [red teaming, red team, motprövning, devil's advocacy, djävulens advokat, dialectical inquiry, key assumptions check, antagandekontroll, red cell, plan review, stress test, utmana planen, strategi, beslutsunderlag]
+audiences: [chefer, utredare, analytiker, projektledare, verksamhetsutvecklare, politiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Red teama vår plan för att samordna hemtjänsten i tre kommuner innan styrgruppen beslutar.
+  - Var djävulens advokat – varför kommer den här digitaliseringsstrategin att misslyckas?
+  - Snabb koll – vilka är de tre svagaste antagandena i det här projektförslaget?
+  - Stress-test our market-entry plan from a competitor's point of view.
+inputs:
+  - Plan, strategy, proposal or decision memo
+  - The decision to be taken and time frame (optional)
+outputs:
+  - Key-assumptions table with early tests
+  - Case against, actor perspectives and failure paths
+  - Ranked findings with fixes, and what holds up
+  - Counter-plan and sponsor summary in deep mode
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: medel
+  notes: Findings may influence decisions about resources, organisation and services. The review is a challenge function, not a decision; it is not independent of the user's framing and should be complemented by challenge from people with real stakes when stakes are high. It does not test AI systems or IT security and does not produce instructions for wrongdoing.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [uk-mod-2021-red-teaming-handbook, schweiger-1986-dialectical-inquiry, schwenk-1990-devils-advocacy-meta-analysis, nemeth-2001-authentic-dissent, mason-1969-dialectical-strategic-planning, zenko-2015-red-team, janis-1982-groupthink, wikiquote-einstein-disputed]
+upstream: []
+related: [pre-mortem-analyst, steelman-reviewer, competing-hypotheses-analyst, cognitive-bias-reviewer, ai-riskbedomning, riskanalys, risk-och-sarbarhetsanalys, scenarioanalys, beslutsunderlag]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Implements red-teaming."}

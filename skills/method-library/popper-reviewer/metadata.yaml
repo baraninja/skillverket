@@ -1,0 +1,46 @@
+id: popper-reviewer
+version: 0.1.0
+name:
+  sv: Falsifieringstest (Popper)
+  en: Popper Reviewer
+summary:
+  sv: Pröva om påståenden, mål och programteorier går att motbevisa, om beläggen kommer från riskabla förutsägelser och om misslyckanden förklaras bort i efterhand.
+  en: Test whether claims, goals and programme theories could be shown wrong, whether the evidence comes from risky predictions, and whether failures are explained away after the fact.
+category: method-library
+tags: [Popper, falsification, falsifiering, falsifiability, prövbarhet, hypothesis, hypotes, risky prediction, ad hoc, efterhandsförklaring, programteori, utvärdering, Duhem-Quine, Lakatos]
+audiences: [utredare, analytiker, forskare, verksamhetsutvecklare, projektledare, chefer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vad skulle visa att den här programteorin är fel? Gör ett falsifieringstest.
+  - Är målen i vår handlingsplan prövbara, eller går de att uppfylla hur det än går?
+  - Resultaten blev sämre än väntat – är förklaringarna rimliga eller efterhandskonstruktioner?
+  - Is this hypothesis falsifiable? What would prove it wrong?
+inputs:
+  - Claim, hypothesis, goal, programme theory, evaluation plan or report
+  - Results, if a test has been run (optional)
+outputs:
+  - Testability verdict per claim with what would count against it
+  - Immunisation findings (vague terms, moved goalposts, ad hoc rescue)
+  - Refutation criteria set in advance, and an assessment of revisions after failed tests
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: General thinking support for analysis and evaluation planning. Does not identify causal effects or verify data.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [popper-1959-logic-scientific-discovery, popper-1963-conjectures-and-refutations, thornton-sep-karl-popper, duhem-1906-aim-structure-physical-theory, quine-1951-two-dogmas, kuhn-1962-structure-scientific-revolutions, lakatos-1970-research-programmes]
+upstream: []
+related: [hypothesis-design, research-design-review, bayesian-reviewer, competing-hypotheses-analyst, strategic-assumption-testing, pre-mortem-analyst, causal-reasoning-reviewer, effektutvardering]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library."}

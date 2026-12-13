@@ -1,0 +1,140 @@
+id: futures-wheel
+area: strategic-foresight
+also_areas: [perspectives-critical-thinking]
+name:
+  sv: Framtidshjulet
+  en: Futures wheel
+aka: [Futures Wheel, Impact wheel, Implementation wheel, Konsekvenshjul]
+summary:
+  sv: Placera en trend, händelse eller ett beslut i mitten och rita dess första, andra och tredje ordningens följder i ringar runt det – ett enkelt sätt för en grupp att se hur effekter sprider sig.
+  en: Put a trend, event or decision in the centre and draw its first-, second- and third-order consequences in rings around it – a simple way for a group to see how effects spread.
+evidence:
+  type: practice
+  note:
+    sv: Framtidshjulet är en av de mest använda metoderna i framtidsstudier sedan 1970-talet och beskrivs i etablerade metodhandböcker, bland annat Millennium Projects "Futures Research Methodology". Det finns däremot nästan inga jämförande studier av om det ger bättre beslut eller prognoser. Upphovsmannen påpekar själv att resultatet aldrig blir bättre än deltagarnas samlade bedömning.
+    en: The futures wheel has been one of the most widely used methods in futures studies since the 1970s and is described in established method handbooks, including the Millennium Project's "Futures Research Methodology". There are, however, almost no comparative studies of whether it leads to better decisions or forecasts. Its originator himself points out that the result is never better than the participants' collective judgement.
+origin:
+  sv: Jerome C. Glenn utvecklade framtidshjulet 1971 som student vid Antioch Graduate School of Education. Metoden publicerades första gången våren 1972 i artikeln "Futurizing Teaching vs Futures Course" (Social Science Record, Syracuse University) och spreds via workshoppar i framtidsinriktad läroplansutveckling vid University of Massachusetts. Glenn beskriver metoden utförligt i kapitlet "The Futures Wheel" i Futures Research Methodology, version 3.0 (Millennium Project, 2009).
+  en: Jerome C. Glenn developed the futures wheel in 1971 as a student at the Antioch Graduate School of Education. The method was first published in spring 1972 in the article "Futurizing Teaching vs Futures Course" (Social Science Record, Syracuse University) and spread through workshops on futures-oriented curriculum development at the University of Massachusetts. Glenn describes the method in detail in the chapter "The Futures Wheel" in Futures Research Methodology, version 3.0 (Millennium Project, 2009).
+what:
+  sv: |
+    Framtidshjulet är ett strukturerat sätt att brainstorma följder. Trenden, händelsen eller beslutet skrivs i mitten. Från det dras ekrar till de direkta följderna (första ordningen). Varje sådan följd får i sin tur egna ekrar till sina följder (andra ordningen), och så vidare. Ringarna gör det synligt hur långt bort från ursprunget en effekt ligger.
+
+    Hjulet visar ofta saker som ingen hade tänkt på, följder som pekar åt olika håll och följder som återkopplar till mitten. Det används för att väcka framtidstänkande i en grupp, som underlag för scenarier, konsekvensanalyser och planering, och för att hitta frågor som behöver utredas vidare.
+  en: |
+    The futures wheel is a structured way of brainstorming consequences. The trend, event or decision is written in the centre. Spokes are drawn from it to the direct consequences (first order). Each of those consequences in turn gets its own spokes to its consequences (second order), and so on. The rings make visible how far from the origin an effect lies.
+
+    The wheel often shows things nobody had thought of, consequences pointing in different directions and consequences that feed back to the centre. It is used to start futures thinking in a group, as input to scenarios, impact assessments and planning, and to find questions that need further investigation.
+theory:
+  sv: |
+    Metoden vilar inte på en egen teori utan är ett sätt att organisera gruppens kunskap och föreställningar. Den bygger på att konsekvenser inte inträffar samtidigt utan sprider sig i led över tid, och att det är lättare att se nästa led om man tar ett led i taget. Tanken på första, andra och tredje ordningens följder är densamma som i andra ordningens tänkande; hjulet är dess grafiska och gemensamma form.
+  en: |
+    The method does not rest on a theory of its own; it is a way of organising a group's knowledge and expectations. It builds on the idea that consequences do not happen all at once but spread in steps over time, and that the next step is easier to see if you take one step at a time. The idea of first-, second- and third-order consequences is the same as in second-order thinking; the wheel is its graphical and collaborative form.
+when:
+  sv:
+    - En grupp ska tänka igenom vad en trend, en ny lag, en teknik eller ett beslut kan leda till.
+    - Ni ska ta fram underlag till scenarier, en omvärldsanalys eller en konsekvensanalys.
+    - Ni vill introducera framtidstänkande i en workshop utan förkunskaper.
+  en:
+    - A group needs to think through what a trend, a new law, a technology or a decision could lead to.
+    - You are preparing input for scenarios, an environmental scan or an impact assessment.
+    - You want to introduce futures thinking in a workshop with no prior knowledge.
+not_when:
+  sv:
+    - Ni behöver sannolikheter eller kvantitativa prognoser – hjulet ger möjliga följder, inte sannolika.
+    - Frågan gäller hur flera trender påverkar varandra – använd korsverkansanalys.
+    - Ni behöver förstå ett återkommande mönster med återkoppling – använd systemtänkande.
+  en:
+    - You need probabilities or quantitative forecasts – the wheel gives possible consequences, not likely ones.
+    - The question is how several trends affect each other – use cross-impact analysis.
+    - You need to understand a recurring pattern with feedback – use systems thinking.
+steps:
+  sv:
+    - Formulera den centrala trenden, händelsen eller beslutet så konkret som möjligt och skriv det i mitten.
+    - Fråga vad som direkt följer av det – rita ekrar och skriv varje första ordningens följd vid änden.
+    - Ta en första ordningens följd i taget och fråga vad den i sin tur leder till; rita den andra ringen. Fortsätt till tredje ringen om det tillför något.
+    - Låt idéerna komma fritt först, eller tillämpa en regel om att bara följder som alla bedömer som rimliga skrivs in.
+    - Granska hjulet – markera följder som motsäger varandra, som återkopplar till mitten och som är särskilt betydelsefulla eller osäkra.
+    - Gör om resultatet till frågor, indikatorer att bevaka eller åtgärder; använd det som underlag för vidare analys, inte som en prognos.
+  en:
+    - State the central trend, event or decision as concretely as possible and write it in the centre.
+    - Ask what follows directly from it – draw spokes and write each first-order consequence at the end.
+    - Take one first-order consequence at a time and ask what it leads to in turn; draw the second ring. Continue to a third ring if it adds something.
+    - Let ideas flow freely first, or apply a rule that only consequences everyone judges plausible are entered.
+    - Review the wheel – mark consequences that contradict each other, that feed back to the centre, and that are especially significant or uncertain.
+    - Turn the result into questions, indicators to watch or actions; use it as input to further analysis, not as a forecast.
+examples:
+  - context: public
+    title:
+      sv: Fyradagarsvecka i en förvaltning
+      en: Four-day week in a public administration
+    text:
+      sv: En förvaltning diskuterar att pröva fyradagarsvecka. Första ringen – kortare tillgänglighet för medborgarna, ändrad schemaläggning, möjligen lägre sjukfrånvaro. Andra ringen – fler ärenden via e-tjänster, behov av jourlösningar, annan rekrytering. Tredje ringen – grupper med låg digital vana får svårare att nå förvaltningen, vilket väcker frågor om likabehandling. Hjulet blir underlag för vilka frågor ett försök ska besvara och vilka mått som ska följas. (Fiktivt exempel.)
+      en: An administration is discussing a trial of a four-day week. First ring – shorter availability for residents, changed scheduling, possibly lower sick leave. Second ring – more cases via e-services, need for on-call arrangements, different recruitment. Third ring – groups with little digital experience find it harder to reach the administration, which raises questions of equal treatment. The wheel becomes input to which questions a trial should answer and which measures should be tracked. (Fictional example.)
+  - context: general
+    title:
+      sv: Självkörande leveransfordon
+      en: Self-driving delivery vehicles
+    text:
+      sv: Ett logistikföretag ritar ett framtidshjul för självkörande leveransfordon. Första ringen – lägre kostnad per leverans, färre förare. Andra ringen – fler och mindre leveranser, ändrade krav på lastzoner, omskolning. Tredje ringen – trängsel i bostadsområden och nya kommunala regler. Motsägelsen mellan lägre kostnad och nya regler blir en nyckelfråga.
+      en: A logistics company draws a futures wheel for self-driving delivery vehicles. First ring – lower cost per delivery, fewer drivers. Second ring – more and smaller deliveries, new requirements for loading zones, retraining. Third ring – congestion in residential areas and new municipal rules. The contradiction between lower cost and new rules becomes a key question.
+limitations:
+  sv:
+    - Resultatet blir aldrig bättre än gruppens samlade kunskap och fantasi.
+    - Hjulet visar möjliga följder, inte hur sannolika de är eller när de inträffar.
+    - Det kan ge intryck av orsakssamband där det bara finns associationer.
+    - Stora hjul blir snabbt oöverskådliga – "intellektuell spaghetti" enligt Glenn.
+    - Effektiviteten har knappt utvärderats i jämförande studier.
+  en:
+    - The result is never better than the group's collective knowledge and imagination.
+    - The wheel shows possible consequences, not how likely they are or when they occur.
+    - It can give the impression of causal links where there are only associations.
+    - Large wheels quickly become unmanageable – "intellectual spaghetti", in Glenn's words.
+    - Its effectiveness has hardly been evaluated in comparative studies.
+misreadings:
+  sv:
+    - "\"Hjulet är en prognos.\" Det är ett underlag för vidare tänkande, inte en förutsägelse av vad som kommer att hända."
+    - "\"Ju fler ringar desto bättre.\" Två eller tre ringar räcker oftast; längre ut blir det spekulation."
+    - "\"Bara negativa följder räknas.\" Hjulet ska fånga både möjligheter och risker."
+    - Framtidshjulet är inte samma sak som en tankekarta. Tankekartan följer fria associationer; hjulet skiljer på första, andra och tredje ordningens följder.
+  en:
+    - "\"The wheel is a forecast.\" It is input for further thinking, not a prediction of what will happen."
+    - "\"The more rings the better.\" Two or three rings are usually enough; further out becomes speculation."
+    - "\"Only negative consequences count.\" The wheel should capture both opportunities and risks."
+    - A futures wheel is not the same as a mind map. A mind map follows free associations; the wheel distinguishes first-, second- and third-order consequences.
+complementary:
+  - method: second-order-thinking
+    why:
+      sv: När en enskild person eller ett litet team ska pröva följderna av ett beslut mer analytiskt.
+      en: When an individual or a small team needs to test a decision's consequences more analytically.
+  - method: horizon-scanning
+    why:
+      sv: Först, för att hitta de trender och händelser som är värda att sätta i mitten av hjulet.
+      en: First, to find the trends and events worth putting at the centre of the wheel.
+  - method: scenario-planning
+    why:
+      sv: Efteråt, när följderna ska vävas ihop till sammanhängande framtidsbilder.
+      en: Afterwards, when consequences are to be woven into coherent pictures of the future.
+  - method: cross-impact-analysis
+    why:
+      sv: När flera händelser och deras inbördes påverkan ska bedömas.
+      en: When several events and their mutual influence need to be assessed.
+  - method: systems-thinking
+    why:
+      sv: När hjulet visar följder som återkopplar till mitten och bildar slingor.
+      en: When the wheel shows consequences that feed back to the centre and form loops.
+skills: [second-order-thinker]
+sources: [glenn-2009-futures-wheel, glenn-1972-futurizing-teaching]
+example_prompts:
+  sv:
+    - Gör ett framtidshjul för att kommunen inför AI-stöd i bygglovshandläggningen.
+    - Vilka andra och tredje ordningens följder kan en åldrande befolkning få för kollektivtrafiken?
+  en:
+    - Build a futures wheel for remote work becoming the norm in our sector.
+    - Help me run a futures wheel workshop on a new data-sharing law.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

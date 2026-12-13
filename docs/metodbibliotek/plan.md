@@ -72,7 +72,7 @@ Teckenförklaring: **Ny skill** = ny skill i `skills/method-library/`. **Värd**
 
 | Metod | Skill | Beslut |
 |---|---|---|
-| Six Thinking Hats | `parallel-thinking` | Ny skill med generiskt id. Namnet är ett varumärke kopplat till licensierad utbildning; metoden beskrivs med egna ord. |
+| Six Thinking Hats | `perspective-rounds` | Ny skill med generiskt id. Namnet är ett varumärke kopplat till licensierad utbildning; metoden beskrivs med egna ord. |
 | SCAMPER | `scamper` | Ny skill. |
 | TRIZ | `triz` | Ny skill. |
 | Lateralt tänkande | `lateral-thinking` | Ny skill. |
@@ -174,7 +174,7 @@ Teckenförklaring: **Ny skill** = ny skill i `skills/method-library/`. **Värd**
 - **Cirka 100 metodposter** i nio områden.
 - **69 nya skills** i `skills/method-library/`, varav två tillägg (`competing-hypotheses-analyst` och metodposterna för elaka problem och scenarioplanering i befintliga skills).
 - **Åtta befintliga skills** blir värdar för metodposter: `rotorsaksanalys`, `prioriteringsmatris`, `scenarioanalys`, `omvarldsanalys`, `utredningsmetodik`, `effektutvardering` (och indirekt `intressentanalys`, `workshopdesign`).
-- **Bortvalda eller omdöpta:** *Bias Detector* → `cognitive-bias-reviewer`; *Six Thinking Hats* → `parallel-thinking`; *Kepner-Tregoe Analysis* → `problem-specification`; *Inversion Analyst*, *Regret Minimization*, *Value of Information*, *Spaced Repetition*, *BATNA*, *ZOPA*, *Interest Mapping*, *Mutual Gains*, *Principal-Agent Theory*, *Confounding Analysis*, *Triangulation*, *Futures Wheel*, *Futures Triangle*, *Reverse Brainstorming* och *Concept Blending* blir metodposter i en värdskill i stället för egna skills.
+- **Bortvalda eller omdöpta:** *Bias Detector* → `cognitive-bias-reviewer`; *Six Thinking Hats* → `perspective-rounds`; *Kepner-Tregoe Analysis* → `problem-specification`; *Inversion Analyst*, *Regret Minimization*, *Value of Information*, *Spaced Repetition*, *BATNA*, *ZOPA*, *Interest Mapping*, *Mutual Gains*, *Principal-Agent Theory*, *Confounding Analysis*, *Triangulation*, *Futures Wheel*, *Futures Triangle*, *Reverse Brainstorming* och *Concept Blending* blir metodposter i en värdskill i stället för egna skills.
 
 ## 4. Etapper
 

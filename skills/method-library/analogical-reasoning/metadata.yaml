@@ -1,0 +1,47 @@
+id: analogical-reasoning
+version: 0.1.0
+name:
+  sv: Analogiskt resonerande och begreppsblandning
+  en: Analogical Reasoning and Concept Blending
+summary:
+  sv: Hitta och pröva analogier från områden som löst ett problem med samma struktur, överför lösningsprincipen och skapa nya koncept genom begreppsblandning.
+  en: Find and test analogies from fields that solved a problem with the same structure, transfer the solution principle, and create new concepts through concept blending.
+category: method-library
+tags: [analogical reasoning, analogier, structure-mapping, Gentner, Gick, Holyoak, near analogy, far analogy, transfer, överföring, conceptual blending, begreppsblandning, Fauconnier, Turner, innovation, lära av andra]
+audiences: [utredare, analytiker, verksamhetsutvecklare, projektledare, chefer, forskare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vilka andra branscher har löst ett problem som liknar vår planering av hemtjänst? Pröva analogierna.
+  - Det fungerade i Danmark – kommer det att fungera här? Gör en överföringskontroll.
+  - Find near and far analogies for matching volunteers to tasks.
+  - Blend "library" and "health centre" and develop what emerges.
+inputs:
+  - Description of the problem, or a proposed analogy or transfer claim
+  - Two concepts to blend (for blend mode)
+outputs:
+  - Abstract problem structure and candidate source domains
+  - Mapping tables with breaking points and transferred ideas
+  - Transfer check verdict with conditions and tests
+  - Blends with emergent features and inherited problems
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: Idea generation and structural checks. Analogies are not evidence of effect; transferred ideas are labelled as proposals to test. Does not invent source cases or figures.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [gentner-1983-structure-mapping, gick-holyoak-1980-analogical-problem-solving, gick-holyoak-1983-schema-induction, fauconnier-turner-2002-way-we-think]
+upstream: []
+related: [first-principles-analyst, triz, causal-reasoning-reviewer, design-thinking, scamper, internationell-jamforelse, forskningsoversikt]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version. Implements the method entries analogical-reasoning and concept-blending."}

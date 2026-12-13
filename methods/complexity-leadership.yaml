@@ -1,0 +1,154 @@
+id: complexity-leadership
+area: organizational-thinking
+also_areas: [problem-diagnosis]
+name:
+  sv: Komplexitetsledarskap
+  en: Complexity leadership
+aka: [Complexity leadership theory, CLT, Adaptive space, Adaptivt utrymme]
+summary:
+  sv: Se ledarskap som något som uppstår i samspelet i hela organisationen och utforma förutsättningar för att nya lösningar ska kunna växa fram och nå de formella besluten – utan att ansvar och styrning försvinner.
+  en: See leadership as something that emerges from interactions across the organisation, and design conditions that let new solutions grow and reach formal decisions – without losing accountability and control.
+evidence:
+  type: theoretical
+  note:
+    sv: Komplexitetsledarskap är ett teoretiskt ramverk som bygger på teorin om komplexa adaptiva system (Uhl-Bien, Marion och McKelvey 2007; Uhl-Bien och Arena 2018). Stödet är främst begreppsligt och bygger på fallstudier. Det finns inga kontrollerade studier som visar att ett arbetssätt enligt teorin förbättrar resultat, och en kritisk översikt (Rosenhead med flera 2019) ifrågasätter hur stringent komplexitetsbegreppen används i ledarskapslitteraturen. Heifetz skillnad mellan tekniska och adaptiva utmaningar kommer från praktik och undervisning, inte från kontrollerad forskning.
+    en: Complexity leadership is a theoretical framework based on the theory of complex adaptive systems (Uhl-Bien, Marion & McKelvey 2007; Uhl-Bien & Arena 2018). Its support is mainly conceptual and case-based. No controlled studies show that working according to the theory improves outcomes, and a critical review (Rosenhead et al. 2019) questions how rigorously complexity concepts are used in the leadership literature. Heifetz's distinction between technical and adaptive challenges comes from practice and teaching, not from controlled research.
+origin:
+  sv: Mary Uhl-Bien, Russ Marion och Bill McKelvey presenterade komplexitetsledarskapsteorin i The Leadership Quarterly 2007, med tre sammanflätade ledarskapsfunktioner – administrativt, adaptivt och möjliggörande ledarskap. Uhl-Bien och Michael Arena utvecklade 2018 begreppet adaptivt utrymme. Ronald Heifetz skilde i boken Leadership Without Easy Answers (1994) mellan tekniska problem och adaptiva utmaningar. Dave Snowdens Cynefinramverk är ett närliggande sätt att bedöma vilken sorts situation man befinner sig i.
+  en: Mary Uhl-Bien, Russ Marion and Bill McKelvey presented complexity leadership theory in The Leadership Quarterly in 2007, with three entangled leadership functions – administrative, adaptive and enabling leadership. Uhl-Bien and Michael Arena developed the concept of adaptive space in 2018. Ronald Heifetz distinguished technical problems from adaptive challenges in Leadership Without Easy Answers (1994). Dave Snowden's Cynefin framework is a related way of judging what kind of situation one is in.
+what:
+  sv: |
+    Komplexitetsledarskap flyttar fokus från vad enskilda chefer gör till hur ledarskap uppstår i samspelet mellan människor och enheter. Teorin skiljer mellan tre funktioner: *administrativt* ledarskap (planering, regler, resurser och ansvar), *adaptivt* ledarskap (där nya idéer och arbetssätt faktiskt växer fram, ofta informellt) och *möjliggörande* ledarskap (som skapar förutsättningar för det adaptiva och kopplar det till de formella besluten).
+
+    Som metod används perspektivet för att skilja tekniska delar av en utmaning från adaptiva, se var nya idéer uppstår och var de stannar, och utforma *adaptivt utrymme* – forum, nätverk, tid och en väg från försök till beslut – samtidigt som det formella ansvaret ligger kvar.
+  en: |
+    Complexity leadership shifts the focus from what individual managers do to how leadership emerges from interactions between people and units. The theory distinguishes three functions: *administrative* leadership (planning, rules, resources and accountability), *adaptive* leadership (where new ideas and ways of working actually emerge, often informally) and *enabling* leadership (which creates conditions for the adaptive and connects it to formal decisions).
+
+    As a method, the lens is used to separate technical from adaptive parts of a challenge, see where new ideas arise and where they stop, and design *adaptive space* – forums, networks, time and a path from experiment to decision – while formal accountability stays in place.
+theory:
+  sv: |
+    Teorin bygger på att organisationer kan ses som komplexa adaptiva system där mönster uppstår ur samspel och inte helt kan planeras uppifrån. Anpassningsförmåga kräver både ett driftsystem som levererar stabilt och ett nyskapande system som prövar nytt, och en spänning mellan dem som hanteras i stället för att undertryckas. Heifetz tillför att adaptiva utmaningar inte kan lösas av auktoritet: de som har problemet måste själva lära nytt, och ledarens uppgift är att hålla tempot på en nivå där det går.
+  en: |
+    The theory treats organisations as complex adaptive systems in which patterns emerge from interactions and cannot be fully planned from the top. Adaptability requires both an operational system that delivers reliably and an entrepreneurial system that tries new things, and a tension between them that is worked with rather than suppressed. Heifetz adds that adaptive challenges cannot be solved by authority: those who have the problem must learn themselves, and the leader's task is to keep the pace at a level where that is possible.
+when:
+  sv:
+    - Bra lokala idéer och piloter sprids aldrig, eller dör när de möter budget, regler eller linjen.
+    - Ett problem kommer tillbaka eftersom det kräver att människor ändrar arbetssätt, inte bara en ny rutin.
+    - Flera enheter eller yrkesgrupper måste hitta en lösning som ingen äger.
+    - En chef undrar hur mycket som ska styras och hur mycket som ska lämnas åt medarbetarna, till exempel i tillitsbaserad styrning.
+  en:
+    - Good local ideas and pilots never spread, or die when they meet budget, rules or line management.
+    - A problem keeps returning because it requires people to change how they work, not just a new routine.
+    - Several units or professions must find a solution nobody owns.
+    - A manager wonders how much to steer and how much to leave to staff, for example in trust-based governance.
+not_when:
+  sv:
+    - Utmaningen är teknisk och kan lösas med befintlig kunskap och ett beslut.
+    - Det som behövs är en plan för att genomföra en redan beslutad förändring.
+    - Som ursäkt för att undvika tydliga mål, beslut eller ansvar.
+  en:
+    - The challenge is technical and can be solved with existing knowledge and a decision.
+    - What is needed is a plan for implementing a change that has already been decided.
+    - As an excuse for avoiding clear goals, decisions or accountability.
+steps:
+  sv:
+    - Beskriv utmaningen, vilka enheter och nivåer som samspelar och den formella strukturen.
+    - Skilj tekniska delar från adaptiva och motivera varför.
+    - Kartlägg var administrativt, adaptivt och möjliggörande ledarskap finns – och var det saknas.
+    - Ta reda på var nya idéer stannar, eller om det i stället saknas stabilitet.
+    - Välj några möjliggörande åtgärder, till exempel forum över gränser, tid, kopplingar till beslutsfattare och en väg från försök till beslut.
+    - Bestäm vad som ska förbli formellt och vem som ansvarar.
+    - Bestäm vilka tecken som visar att idéer börjar röra sig, och följ upp.
+    - Redovisa vad perspektivet visar och vad det döljer.
+  en:
+    - Describe the challenge, which units and levels interact, and the formal structure.
+    - Separate technical from adaptive parts and give reasons.
+    - Map where administrative, adaptive and enabling leadership are present – and where they are missing.
+    - Find where new ideas stop, or whether stability is lacking instead.
+    - Choose a few enabling moves, such as cross-boundary forums, time, links to decision-makers and a path from experiment to decision.
+    - Decide what stays formal and who is accountable.
+    - Decide which signs would show that ideas are starting to move, and follow up.
+    - State what the lens reveals and what it hides.
+examples:
+  - context: public
+    title:
+      sv: Piloter i äldreomsorgen som aldrig sprids
+      en: Elderly-care pilots that never spread
+    text:
+      sv: En kommuns äldreomsorg har många lokala förbättringsförsök, men inget sprids och de flesta läggs ner när projektpengarna tar slut. Analysen visar att schemaläggningssystemet är en teknisk fråga, medan hemtjänstens och hemsjukvårdens delade ansvar är en adaptiv utmaning som yrkesgrupperna själva måste arbeta fram. Det möjliggörande ledarskapet saknas – inget forum kopplar försöken till ledningsgruppen. Kommunen inför ett kvartalsvis möte mellan försöksgrupper och ledning och en enkel väg från försök till beslut. Nämndens beslut om servicenivåer och budget ligger fast. (Fiktivt exempel.)
+      en: A municipality's elderly care has many local improvement pilots, but none spread and most end when project money runs out. The analysis shows that the scheduling system is a technical issue, while the shared responsibility of home care and home nursing is an adaptive challenge the professions must work out themselves. Enabling leadership is missing – no forum connects the pilots to the management group. The municipality introduces a quarterly meeting between pilot teams and management and a simple path from pilot to decision. The committee's decisions on service levels and budget remain in place. (Fictional example.)
+  - context: public
+    title:
+      sv: Ett systembyte som är tekniskt
+      en: A system change that is technical
+    text:
+      sv: En region byter leverantör av ett labbsystem. Kraven är fastställda, leverantören har gjort samma byte i andra regioner och personalen har testat systemet. Analysen konstaterar att utmaningen i huvudsak är teknisk och hanteras väl med vanlig planering. Perspektivet ska inte användas för att hitta på komplexitet. (Fiktivt exempel.)
+      en: A region changes supplier of a laboratory system. The requirements are set, the supplier has done the same change in other regions and staff have tested the system. The analysis concludes that the challenge is mainly technical and is handled well by ordinary planning. The lens should not be used to invent complexity. (Fictional example.)
+  - context: general
+    title:
+      sv: Innovationslabbet och driften
+      en: The innovation lab and operations
+    text:
+      sv: Ett företags innovationslabb tar fram uppskattade prototyper som driften vägrar införa med hänvisning till risk och mål. Analysen beskriver spänningen mellan driftsystemet och det nyskapande systemet och föreslår gemensamma försök med driftens folk, tydliga gränser för risk och beslutspunkter för när en prototyp ska tas vidare eller läggas ner.
+      en: A company's innovation lab produces praised prototypes that operations refuse to adopt, citing risk and targets. The analysis describes the tension between the operational and entrepreneurial systems and proposes joint experiments with operations staff, clear risk limits and decision points for when a prototype is taken forward or stopped.
+limitations:
+  sv:
+    - Stödet är främst teoretiskt och bygger på fall. Det finns inga belägg för hur stor effekt ett visst arbetssätt har.
+    - Perspektivet tonar ner makt, intressekonflikter, resursbrist och politiskt ansvar.
+    - Det informella systemet syns inte i en beskrivning; det måste utforskas med de berörda.
+    - Begreppen kan bli jargong och användas för att göra otydlighet till en dygd.
+    - Termen adaptivt ledarskap betyder olika saker hos Uhl-Bien och Heifetz.
+  en:
+    - The support is mainly theoretical and case-based. There is no evidence on the size of effects of a particular approach.
+    - The lens underplays power, conflicting interests, resource constraints and political accountability.
+    - The informal system is not visible in a description; it must be explored with those involved.
+    - The concepts can become jargon and be used to make vagueness a virtue.
+    - The term adaptive leadership means different things in Uhl-Bien's and Heifetz's work.
+misreadings:
+  sv:
+    - "\"I komplexitet behövs inga planer eller mål.\" Teorin behåller det administrativa ledarskapet och handlar om att koppla ihop det med det som växer fram."
+    - "\"Allt är komplext.\" Många delar av en utmaning är tekniska och ska lösas med kunskap och beslut."
+    - "\"Komplexitetsledarskap är en ledarstil.\" Det är ett sätt att se på hur ledarskap uppstår i en organisation, inte en personlig stil."
+    - "\"Det informella är alltid bättre.\" Informella nätverk kan utestänga; formella regler kan skydda likabehandling."
+  en:
+    - "\"In complexity, no plans or targets are needed.\" The theory keeps administrative leadership and is about connecting it with what emerges."
+    - "\"Everything is complex.\" Many parts of a challenge are technical and should be solved with knowledge and decisions."
+    - "\"Complexity leadership is a leadership style.\" It is a way of seeing how leadership arises in an organisation, not a personal style."
+    - "\"The informal is always better.\" Informal networks can exclude; formal rules can protect equal treatment."
+complementary:
+  - method: cynefin
+    why:
+      sv: Använd först för att bedöma vilka delar av situationen som är komplexa och vilka som är komplicerade.
+      en: Use first to judge which parts of the situation are complex and which are complicated.
+  - method: systems-thinking
+    why:
+      sv: När återkopplingar i systemet förklarar varför nya idéer dör.
+      en: When feedback loops in the system explain why new ideas die.
+  - method: network-governance
+    why:
+      sv: När utmaningen spänner över flera organisationer, till exempel kommun, region och myndighet.
+      en: When the challenge spans several organisations, such as municipality, region and agency.
+  - method: psychological-safety
+    why:
+      sv: När människor inte vågar pröva nytt eller säga vad de ser.
+      en: When people do not dare to try new things or say what they see.
+  - method: double-loop-learning
+    why:
+      sv: När organisationen behöver ifrågasätta de antaganden den lär sig utifrån.
+      en: When the organisation needs to question the assumptions it learns from.
+skills: [complexity-leadership]
+sources: [uhl-bien-marion-mckelvey-2007-complexity-leadership, uhl-bien-arena-2018-adaptive-space, heifetz-1994-leadership-without-easy-answers, rosenhead-2019-complexity-leadership-critique]
+reading: [kurtz-snowden-2003-new-dynamics]
+example_prompts:
+  sv:
+    - Våra förbättringspiloter sprids aldrig. Hur kan vi se på det med komplexitetsledarskap?
+    - Är det här en teknisk eller en adaptiv utmaning?
+  en:
+    - Our innovation teams keep clashing with operations. How do we create adaptive space?
+    - Use complexity leadership to analyse why our cross-department initiative stalls.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

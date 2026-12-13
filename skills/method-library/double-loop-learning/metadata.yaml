@@ -1,0 +1,47 @@
+id: double-loop-learning
+version: 0.1.0
+name:
+  sv: Dubbelloopslärande
+  en: Double-Loop Learning
+summary:
+  sv: Analysera varför samma problem kommer tillbaka – skilj uttalad teori från teori-i-bruk, enkelloop från dubbelloop och pröva de styrande variablerna.
+  en: Analyse why the same problems return – separate espoused theory from theory-in-use, single loop from double loop, and test the governing variables.
+category: method-library
+tags: [double-loop learning, dubbelloopslärande, single-loop learning, enkelloopslärande, Argyris, Schön, theory-in-use, teori-i-bruk, espoused theory, uttalad teori, defensive routines, försvarsrutiner, deutero-learning, organisatoriskt lärande, organizational learning]
+audiences: [chefer, verksamhetsutvecklare, kvalitetsutvecklare, utredare, hr-specialister, analytiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vi gör nya handlingsplaner efter varje tillsyn men samma brister kommer tillbaka. Gör en analys med dubbelloopslärande.
+  - Är våra åtgärder efter avvikelserna enkelloop eller dubbelloop?
+  - Our lessons-learned reports never change anything. Analyse this with double-loop learning.
+  - Which governing variables keep this pattern in place?
+inputs:
+  - Description of a recurring problem and the actions taken so far (anonymised)
+  - Relevant policy texts, action plans or evaluation findings (optional)
+outputs:
+  - Espoused theory compared with inferred theory-in-use
+  - Classification of past actions as single or double loop
+  - Governing variables, signals of defensive routines and double-loop questions
+  - What the lens reveals and hides, and how to test the inferences
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: General analytical support about organisational patterns. Theory-in-use is presented as inference; the skill does not assess individuals and asks for anonymised material.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [argyris-schon-1974-theory-in-practice, argyris-schon-1978-organizational-learning, argyris-1977-double-loop-learning-hbr, argyris-1976-single-double-loop-asq, argyris-1991-teaching-smart-people, argyris-1990-overcoming-organizational-defenses, bateson-1972-steps-ecology-of-mind, beer-eisenstat-1996-strategy-and-learning, edmondson-1996-three-faces-of-eden, senge-1990-fifth-discipline]
+upstream: []
+related: [systems-thinker, organizational-culture-analyst, psychological-safety, incentive-analysis, problem-framing, rotorsaksanalys, forandringsledning, workshopdesign, arbetsmiljoanalys]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library."}

@@ -1,0 +1,17 @@
+id: tversky-kahneman-1974-heuristics-biases
+title: 'Judgment under Uncertainty: Heuristics and Biases'
+author_org: Amos Tversky & Daniel Kahneman, Science 185(4157):1124–1131
+url: https://doi.org/10.1126/science.185.4157.1124
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '1974'
+version: null
+license_or_reuse: Journal article – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- cognitive-bias-reviewer
+supports_claims:
+- People rely on a few heuristics – representativeness, availability, and adjustment from an anchor – which are usually useful but lead to systematic and predictable errors
+limitations: Laboratory problems, often with students; how often and how much such errors affect real decisions is debated (see Gigerenzer).
+verification_status: verified

@@ -1,0 +1,17 @@
+id: zenko-2015-red-team
+title: 'Red Team: How to Succeed by Thinking Like the Enemy'
+author_org: Micah Zenko, Basic Books
+url: https://www.cfr.org/book/red-team
+type: bok
+normative_status: etablerad-praxis
+published: '2015'
+version: null
+license_or_reuse: Copyrighted book – summarise in own words, quote only short passages with attribution
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- red-team-reviewer
+supports_claims:
+- Case-based account of red teaming in military, intelligence, homeland security and business; red teams depend on leadership buy-in and a position that is independent yet informed about the organisation
+limitations: Journalistic and case-based, not a controlled evaluation.
+verification_status: partially-verified

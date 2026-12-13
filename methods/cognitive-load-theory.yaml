@@ -1,0 +1,147 @@
+id: cognitive-load-theory
+area: learning-knowledge
+name:
+  sv: Kognitiv belastningsteori
+  en: Cognitive load theory
+aka: [CLT, kognitiv belastning, cognitive load, Mayer's multimedia principles, multimediaprinciper]
+summary:
+  sv: En teori om hur arbetsminnets begränsade kapacitet påverkar lärande, med konkreta designprinciper – lösta exempel, integrerad text och bild, inga onödiga upprepningar – för att material inte ska överbelasta nybörjare.
+  en: A theory of how working memory's limited capacity affects learning, with concrete design principles – worked examples, integrated text and graphics, no needless redundancy – so that materials do not overload novices.
+evidence:
+  type: empirical
+  note:
+    sv: Kognitiv belastningsteori är ett teoretiskt ramverk med ett omfattande experimentellt stöd för flera av de designeffekter som härletts ur det. Effekten av lösta exempel, splittrad uppmärksamhet, redundans och expertisomvändning har visats i många kontrollerade studier, främst med korta lektioner i matematik, naturvetenskap och teknik. Mayers multimediaprinciper har liknande stöd. Kritiken gäller främst själva teorin – typerna av belastning är svåra att skilja åt och mäta, och självskattningsskalor för belastning har osäker validitet (de Jong 2010) – och att många studier är kortvariga laboratorieförsök. Principerna är alltså väl underbyggda som designråd för nybörjare; förklaringen bakom dem och överföringen till alla sammanhang är mer osäker.
+    en: Cognitive load theory is a theoretical framework with substantial experimental support for several of the design effects derived from it. The worked-example, split-attention, redundancy and expertise-reversal effects have been shown in many controlled studies, mostly with short lessons in mathematics, science and technical subjects. Mayer's multimedia principles have similar support. Criticism mainly concerns the theory itself – the types of load are hard to distinguish and measure, and self-report load scales have uncertain validity (de Jong 2010) – and the fact that many studies are short laboratory experiments. The principles are therefore well supported as design advice for novices; the explanation behind them and their transfer to all contexts are less certain.
+origin:
+  sv: John Sweller formulerade teorin i Cognitive Science 1988 utifrån studier av problemlösning. Sweller, Jeroen van Merriënboer och Fred Paas sammanfattade den 1998 och gjorde en uppdatering 2019. Richard E. Mayer har parallellt utvecklat en teori för multimedialärande med principer för hur ord och bilder bör kombineras.
+  en: John Sweller formulated the theory in Cognitive Science in 1988 based on studies of problem solving. Sweller, Jeroen van Merriënboer and Fred Paas summarised it in 1998 and updated it in 2019. In parallel, Richard E. Mayer developed a theory of multimedia learning with principles for how words and pictures should be combined.
+what:
+  sv: |
+    Arbetsminnet kan bara hantera ett fåtal nya informationsdelar åt gången, medan långtidsminnet kan lagra mycket organiserad kunskap. Lärande handlar om att bygga upp sådan kunskap. Om ett läromaterial kräver att eleven håller för mycket nytt i huvudet samtidigt – eller lägger kraft på sådant som inte hjälper lärandet, som att leta efter vilken text som hör till vilken del av en bild – blir lärandet sämre.
+
+    Teorin skiljer mellan belastning som kommer av själva innehållets komplexitet (inneboende) och belastning som kommer av hur det presenteras (onödig, eller extern). Designråden handlar om att minska den onödiga och anpassa den inneboende till elevens förkunskaper.
+  en: |
+    Working memory can only handle a few new pieces of information at a time, while long-term memory can store a great deal of organised knowledge. Learning means building such knowledge. If learning material requires the learner to hold too much that is new in mind at once – or to spend effort on things that do not help learning, such as searching for which text belongs to which part of a diagram – learning suffers.
+
+    The theory distinguishes between load that comes from the complexity of the content itself (intrinsic) and load that comes from how it is presented (extraneous). The design advice is about reducing extraneous load and matching intrinsic load to the learner's prior knowledge.
+theory:
+  sv: |
+    Teorin bygger på en modell av människans kognitiva arkitektur: ett begränsat arbetsminne för ny information och ett i praktiken obegränsat långtidsminne med scheman, alltså organiserad kunskap. För den som redan har scheman fungerar de som stora informationsdelar, så belastningen blir lägre. Därför hjälper lösta exempel nybörjare men kan bli överflödiga eller till och med hindrande för den som redan kan (expertisomvändning).
+  en: |
+    The theory rests on a model of human cognitive architecture: a limited working memory for new information and a practically unlimited long-term memory holding schemas, that is, organised knowledge. For those who already have schemas, they act as large chunks, so load is lower. That is why worked examples help novices but can become redundant or even hindering for those who already know (expertise reversal).
+when:
+  sv:
+    - Du granskar eller tar fram läromaterial, instruktioner, presentationer eller e-utbildningar för nybörjare.
+    - Deltagare säger att materialet är rörigt, att det är för mycket på en gång eller att de inte hänger med.
+    - Du ska förklara en komplex procedur, till exempel ett nytt verksamhetssystem eller en beräkning.
+    - Du ska anpassa ett material för grupper med olika förkunskaper.
+  en:
+    - You are reviewing or producing learning materials, instructions, presentations or e-learning for novices.
+    - Participants say the material is cluttered, that there is too much at once or that they cannot keep up.
+    - You need to explain a complex procedure, such as a new IT system or a calculation.
+    - You need to adapt material for groups with different prior knowledge.
+not_when:
+  sv:
+    - Problemet är motivation, tid eller arbetsmiljö snarare än hur materialet är utformat.
+    - Målgruppen är experter som behöver utmaning snarare än stöd – stödet kan då hindra.
+    - Du behöver bedöma tillgänglighet enligt regelverk, språklig begriplighet eller faktainnehåll – använd då de metoderna.
+  en:
+    - The problem is motivation, time or working conditions rather than how the material is designed.
+    - The audience is experts who need challenge rather than support – the support can then hinder.
+    - You need to assess accessibility under regulations, language readability or factual content – use those methods.
+steps:
+  sv:
+    - Beskriv målgruppens förkunskaper och vad de ska kunna efteråt.
+    - Identifiera de svåraste delarna, där många nya delar måste hållas i huvudet samtidigt.
+    - Ta bort det som inte hjälper lärandet – dekorationer, sidospår, upprepning av samma sak i text och tal.
+    - Integrera text och bild så att förklaringen står där den behövs, och visa delar stegvis.
+    - Ge nybörjare lösta exempel och stegvisa instruktioner innan de löser egna problem, och minska stödet gradvis.
+    - Anpassa för dem som redan kan – ge dem uppgifter snarare än detaljerade exempel.
+    - Pröva materialet med några ur målgruppen och se var de fastnar.
+  en:
+    - Describe the audience's prior knowledge and what they should be able to do afterwards.
+    - Identify the hardest parts, where many new elements must be held in mind at once.
+    - Remove what does not help learning – decoration, digressions, the same words repeated in text and speech.
+    - Integrate text and graphics so the explanation is where it is needed, and reveal parts step by step.
+    - Give novices worked examples and step-by-step instructions before they solve problems themselves, and fade the support gradually.
+    - Adapt for those who already know – give them tasks rather than detailed examples.
+    - Try the material with a few people from the audience and see where they get stuck.
+examples:
+  - context: public
+    title:
+      sv: Instruktion för ett nytt ärendehanteringssystem
+      en: Instructions for a new case management system
+    text:
+      sv: En förvaltning har en manual där skärmbilder står på en sida och förklaringarna på nästa, och där en presentatör läser upp punktlistorna på bilderna ordagrant. Granskningen föreslår att förklaringarna placeras direkt vid respektive fält, att processen visas steg för steg med ett löst exempelärende, och att presentatören pratar kring bilden i stället för att läsa upp texten. Erfarna användare får en kort lista över vad som ändrats. (Fiktivt exempel.)
+      en: A local authority has a manual with screenshots on one page and explanations on the next, and a presenter who reads the bullet points on the slides word for word. The review suggests placing explanations next to each field, showing the process step by step with a worked example case, and having the presenter talk around the image rather than read the text. Experienced users get a short list of what has changed. (Fictional example.)
+  - context: public
+    title:
+      sv: Matematik i vuxenutbildningen
+      en: Mathematics in adult education
+    text:
+      sv: En lärare i komvux ger nybörjare i procenträkning först två lösta exempel med varje steg förklarat, sedan ett exempel där sista steget saknas, och först därefter egna uppgifter. Deltagare som redan kan går direkt till uppgifterna. (Fiktivt exempel.)
+      en: A teacher in municipal adult education gives beginners in percentages two worked examples with every step explained, then an example with the last step missing, and only then their own problems. Participants who already know go straight to the problems. (Fictional example.)
+  - context: general
+    title:
+      sv: Säkerhetsinstruktion i industrin
+      en: Safety instructions in industry
+    text:
+      sv: En instruktionsvideo har bakgrundsmusik, rörlig grafik och textremsor som upprepar speakerrösten. En omgjord version tar bort musiken och textremsorna för den som hör, behåller dem som tillval och visar maskinens delar en i taget.
+      en: An instructional video has background music, animated graphics and captions repeating the narration. A revised version removes the music and the captions for hearing viewers, keeps captions as an option and shows the machine's parts one at a time.
+limitations:
+  sv:
+    - Det är svårt att mäta kognitiv belastning direkt; självskattningar och indirekta mått har osäker validitet.
+    - Många studier gäller korta lektioner inom matematik, naturvetenskap och teknik; stödet är svagare för långa kurser och andra ämnen.
+    - Råden gäller främst nybörjare; för vana elever kan samma stöd hindra.
+    - Teorin säger lite om motivation, känslor och sociala faktorer.
+    - Redundansråd får inte användas mot tillgänglighet – textning och alternativtext behövs för många användare.
+  en:
+    - Cognitive load is hard to measure directly; self-reports and indirect measures have uncertain validity.
+    - Many studies concern short lessons in mathematics, science and technical subjects; support is weaker for long courses and other subjects.
+    - The advice applies mainly to novices; for experienced learners the same support can hinder.
+    - The theory says little about motivation, emotions and social factors.
+    - Redundancy advice must not override accessibility – captions and alt text are needed by many users.
+misreadings:
+  sv:
+    - "\"Mindre belastning är alltid bättre.\" Lärande kräver ansträngning; målet är att ta bort onödig belastning, inte all svårighet."
+    - "\"Människor kan hålla sju saker i arbetsminnet.\" Siffran är en förenkling; för ny information är kapaciteten ofta lägre och beror på materialet."
+    - "\"Använd bilder för visuella elever.\" Teorin handlar inte om lärstilar, och matchning efter lärstil saknar belägg."
+    - "\"Ta bort textning eftersom det är redundant.\" Redundanseffekten gäller hörande elever i vissa förhållanden och väger inte tyngre än tillgänglighetskrav."
+  en:
+    - "\"Less load is always better.\" Learning requires effort; the aim is to remove unnecessary load, not all difficulty."
+    - "\"People can hold seven items in working memory.\" The figure is a simplification; for new information capacity is often lower and depends on the material."
+    - "\"Use pictures for visual learners.\" The theory is not about learning styles, and matching to learning styles lacks evidence."
+    - "\"Remove captions because they are redundant.\" The redundancy effect applies to hearing learners in certain conditions and does not outweigh accessibility requirements."
+complementary:
+  - method: blooms-taxonomy
+    why:
+      sv: För att först bestämma vad eleverna ska kunna, innan materialet utformas.
+      en: To decide first what learners should be able to do, before designing the material.
+  - method: retrieval-practice
+    why:
+      sv: När materialet är begripligt men innehållet också ska sitta kvar.
+      en: When the material is understandable but the content must also stick.
+  - method: concept-mapping
+    why:
+      sv: För att visa hur begreppen hänger ihop när ett ämne har många delar.
+      en: To show how concepts relate when a subject has many parts.
+  - method: feynman-review
+    why:
+      sv: När texten behöver granskas för klarhet och ärlighet snarare än för belastning.
+      en: When the text needs reviewing for clarity and honesty rather than load.
+skills: [cognitive-load-reviewer]
+sources: [sweller-1988-cognitive-load, sweller-1998-cognitive-architecture, sweller-2019-cognitive-architecture-20-years, kalyuga-2003-expertise-reversal, mayer-moreno-2003-multimedia-load, dejong-2010-clt-food-for-thought]
+reading: [kirschner-2006-minimal-guidance, pashler-2008-learning-styles]
+example_prompts:
+  sv:
+    - Granska den här introduktionspresentationen för nyanställda – är det för mycket på en gång?
+    - Hur gör jag den här instruktionen för vårt nya system lättare att lära sig?
+  en:
+    - Review this e-learning module for cognitive overload.
+    - My slides have a lot of text and I read them aloud – is that a problem?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

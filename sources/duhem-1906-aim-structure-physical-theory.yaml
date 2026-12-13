@@ -1,0 +1,16 @@
+id: duhem-1906-aim-structure-physical-theory
+title: The Aim and Structure of Physical Theory (La Théorie physique, son objet et sa structure)
+author_org: Pierre Duhem, Chevalier & Rivière (Paris); English translation Princeton University Press
+url: null
+type: bok
+normative_status: forskningsbaserad-metodik
+published: '1906'
+version: English translation by Philip P. Wiener, 1954
+license_or_reuse: French original in the public domain; translation copyrighted
+last_checked: '2026-12-13'
+next_check: '2030-12-13'
+supports_skills: [popper-reviewer]
+supports_claims:
+- An experiment in physics never tests a single hypothesis in isolation but a whole group of hypotheses together; a failed prediction shows that at least one of them is wrong, not which
+limitations: Bibliographic details from standard references; the book was not read in this session.
+verification_status: partially-verified

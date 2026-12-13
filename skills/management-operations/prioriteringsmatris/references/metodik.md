@@ -29,6 +29,8 @@ Viktigt/brådskande ger fyra fält: gör nu, planera, delegera, avstå. För per
 
 Variant utan vikter: rangordna per kriterium och visa en "profil" för varje alternativ. Ofta tillräckligt och mindre sårbart för falsk precision.
 
+**Valfri variant – Pughmatris (jämförelse mot referensalternativ):** välj ett referensalternativ (datum), till exempel nuvarande lösning eller det starkaste förslaget. Jämför varje övrigt alternativ med referensen kriterium för kriterium: bättre (+), lika (S) eller sämre (−), utan vikter. Summera antalet plus och minus per alternativ, se vad som gör de starka alternativen starka och om svagheter kan byggas bort eller alternativ kombineras. Upprepa gärna med ett starkare alternativ som ny referens. Syftet är att förbättra och sålla alternativ i ett tidigt skede, inte att räkna fram en vinnare – plus och minus är inte poäng som kan vägas mot varandra (Pugh 1991). Passar när underlaget är för tunt för meningsfulla skalor och vikter.
+
 **Dominans:** om alternativ A är minst lika bra som B på alla kriterier och bättre på något, dominerar A. Kontrollera dominans innan vikter diskuteras – det kan avgöra mycket utan värderingsstrid.
 
 ## 5. MCDA-processen

@@ -1,0 +1,47 @@
+id: pre-mortem-analyst
+version: 0.1.0
+name:
+  sv: Pre-mortem och inversion
+  en: Pre-Mortem Analyst
+summary:
+  sv: Pröva en plan innan den genomförs – föreställ dig att den redan har misslyckats, eller fråga vad som skulle garantera ett misslyckande – och gör om svaren till ändringar, ansvar och varningstecken.
+  en: Stress-test a plan before it starts – imagine it has already failed, or ask what would guarantee failure – and turn the answers into changes, owners and warning signs.
+category: method-library
+tags: [pre-mortem, premortem, förhandsobduktion, inversion, via negativa, prospective hindsight, risk, risker, projektplanering, stress test, Klein, Munger, workshop]
+audiences: [projektledare, chefer, utredare, verksamhetsutvecklare, digitaliseringsstrateger, upphandlare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör en pre-mortem på vår plan för att införa digitala signaturer i nämndarbetet.
+  - Vad skulle garantera att vår nya e-tjänst inte används? Vänd sedan på det.
+  - Run a pre-mortem on this product launch plan.
+  - Help me facilitate a 45-minute pre-mortem with my project team.
+inputs:
+  - The plan, project or decision – or the goal, for inversion
+  - Context – timeline, stakeholders, constraints (optional)
+outputs:
+  - Failure frame and story, reasons grouped with plausibility, severity and basis
+  - Top reasons turned into plan changes, owners and early warning signs
+  - Inversion list with already-happening checks and reversed actions
+  - Facilitation script for a team session
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: General planning support. Rankings are qualitative; the skill does not produce formal risk scores and refers to riskanalys for risk registers.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [klein-2007-premortem, mitchell-russo-pennington-1989-back-to-the-future, veinott-klein-wiggins-2010-premortem, kahneman-2011-thinking-fast-slow, munger-1986-guarantee-misery, van-vleck-1916-current-tendencies, molinsky-2024-quotations-jacobi, taleb-2012-antifragile]
+upstream: []
+related: [riskanalys, risk-och-sarbarhetsanalys, outside-view-analyst, red-team-reviewer, second-order-thinker, strategic-assumption-testing, psychological-safety, workshopdesign, rotorsaksanalys]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Implements the pre-mortem and inversion."}

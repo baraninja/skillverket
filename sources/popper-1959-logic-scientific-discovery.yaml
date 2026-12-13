@@ -1,0 +1,18 @@
+id: popper-1959-logic-scientific-discovery
+title: The Logic of Scientific Discovery
+author_org: Karl R. Popper, Hutchinson (London); English edition of Logik der Forschung (Julius Springer, Vienna, 1934, imprint 1935)
+url: null
+type: bok
+normative_status: etablerad-praxis
+published: '1959'
+version: First English edition 1959; many later editions (Routledge Classics 2002)
+license_or_reuse: Copyrighted book – paraphrase with reference, quote only short passages with attribution
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [hypothesis-design]
+supports_claims:
+- Falsifiability as a criterion of demarcation – a scientific statement must be capable of being contradicted by possible observations
+- The logical asymmetry between verification and falsification of universal statements
+- Bolder hypotheses (with more empirical content) prohibit more and are therefore more testable
+limitations: A work in philosophy of science, not a method manual; naive falsificationism is contested (Duhem–Quine problem, auxiliary hypotheses, probabilistic hypotheses). Bibliographic record checked via secondary references (IEP, publisher records) in this session; the book itself was not re-read.
+verification_status: partially-verified

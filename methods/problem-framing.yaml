@@ -1,0 +1,152 @@
+id: problem-framing
+area: problem-diagnosis
+name:
+  sv: Problemformulering
+  en: Problem framing
+aka: [Problem definition, Problem structuring, Reframing, Frame creation, WPR]
+summary:
+  sv: Formulera och pröva vad problemet egentligen är – för vem, enligt vilka belägg och med vilka inbyggda antaganden – innan man väljer lösning, och pröva om ett annat sätt att se på det öppnar bättre handlingsvägar.
+  en: Define and test what the problem actually is – for whom, on what evidence and with which built-in assumptions – before choosing a solution, and test whether another way of seeing it opens better courses of action.
+evidence:
+  type: theoretical
+  note:
+    sv: Problemformulering vilar på en etablerad forskningstradition inom policyanalys (Dery 1984, Bacchi 2009) och designforskning (Dorst 2011, 2015) som visar att problem definieras snarare än upptäcks och att definitionen styr vilka lösningar som syns. Det är ett teoretiskt ramverk och en uppsättning analysfrågor, inte en metod vars effekt prövats i kontrollerade studier. Att bättre problemformulering ger bättre beslut är rimligt och stöds av fallstudier, men är inte belagt som genomsnittlig effekt.
+    en: Problem framing rests on an established research tradition in policy analysis (Dery 1984, Bacchi 2009) and design research (Dorst 2011, 2015) showing that problems are defined rather than discovered and that the definition steers which solutions become visible. It is a theoretical framework and a set of analytical questions, not a method whose effect has been tested in controlled studies. That better framing leads to better decisions is plausible and supported by case studies, but is not established as an average effect.
+origin:
+  sv: David Dery visade i Problem Definition in Policy Analysis (1984) att problem inte är objektivt givna utan formuleras genom att man lägger en referensram på en situation. Carol Bacchi utvecklade från 1999 och i Analysing Policy (2009) ansatsen "What's the problem represented to be?" (WPR), som granskar vilka problembilder politiska förslag bär med sig. Kees Dorst beskrev inom designforskningen ramskapande (frame creation) som kärnan i designtänkande (Design Studies 2011; Frame Innovation, 2015). Traditionen hänger ihop med Rittel och Webbers analys av "wicked problems" (1973).
+  en: David Dery showed in Problem Definition in Policy Analysis (1984) that problems are not objectively given but are defined by imposing a frame of reference on a situation. Carol Bacchi developed, from 1999 and in Analysing Policy (2009), the "What's the problem represented to be?" (WPR) approach, which examines the problem representations that policy proposals carry. In design research Kees Dorst described frame creation as the core of design thinking (Design Studies 2011; Frame Innovation, 2015). The tradition is closely linked to Rittel and Webber's analysis of wicked problems (1973).
+what:
+  sv: |
+    Problemformulering är arbetet med att bestämma vad som ska räknas som problemet innan man letar lösningar. Det handlar om att skilja det observerade läget från tolkningar och önskade lösningar, att säga för vem något är ett problem och enligt vilka belägg, och att göra de antaganden synliga som en viss formulering bygger på.
+
+    En vanlig felkälla är "lösningen förklädd till problem": "vi har för få platser" eller "vi saknar ett IT-system" är förslag, inte beskrivningar av vad som går fel. Metoden prövar också alternativa ramar – andra sätt att se på samma situation – eftersom ramen avgör vilka lösningar som går att tänka.
+  en: |
+    Problem framing is the work of deciding what is to count as the problem before looking for solutions. It means separating the observed situation from interpretations and preferred solutions, saying for whom something is a problem and on what evidence, and making visible the assumptions a particular formulation rests on.
+
+    A common error is the "solution disguised as a problem": "we have too few places" or "we lack an IT system" are proposals, not descriptions of what is going wrong. The method also tests alternative frames – other ways of seeing the same situation – because the frame determines which solutions can be thought of.
+theory:
+  sv: |
+    Grunden är en konstruktivistisk syn på problem: ett problem är en skillnad mellan ett läge och ett önskat läge sedd genom en viss referensram, och olika aktörer kan se olika problem i samma situation. Dery betonar att en användbar problemdefinition pekar på möjligheter till förbättring som går att påverka. Bacchi visar att problemformuleringar har effekter – de fördelar ansvar, skuld och uppmärksamhet – och ska prövas även när det är ens egna. Dorst visar att nya ramar ofta kommer från att förstå de bakomliggande behoven och teman hos de inblandade snarare än från att lösa det givna problemet bättre.
+  en: |
+    The basis is a constructivist view of problems: a problem is a gap between a situation and a desired situation, seen through a particular frame of reference, and different actors can see different problems in the same situation. Dery stresses that a useful problem definition points to opportunities for improvement that can be acted on. Bacchi shows that problem representations have effects – they allocate responsibility, blame and attention – and should be examined even when they are one's own. Dorst shows that new frames often come from understanding the underlying needs and themes of the people involved rather than from solving the given problem better.
+when:
+  sv:
+    - Ett uppdrag, en motion eller en beställning formulerar problemet som en lösning ("inför", "bygg", "köp").
+    - Olika aktörer är oense om vad problemet är, eller man har försökt lösa det flera gånger utan resultat.
+    - Innan en utredning, ett förändringsprojekt eller en upphandling startar.
+    - När en policytext ska granskas för vilka problembilder den bygger på.
+  en:
+    - An assignment, motion or request frames the problem as a solution ("introduce", "build", "buy").
+    - Stakeholders disagree about what the problem is, or it has been "solved" several times without result.
+    - Before an inquiry, change project or procurement starts.
+    - When a policy text is to be examined for the problem representations it rests on.
+not_when:
+  sv:
+    - Problemet är väldefinierat och okontroversiellt och det som behövs är att hitta orsaken – använd rotorsaksanalys eller problemspecifikation.
+    - Det akuta läget kräver handling nu; ramprövning kommer efteråt.
+  en:
+    - The problem is well defined and uncontested and what is needed is to find the cause – use root cause analysis or problem specification.
+    - The acute situation requires action now; reframing comes afterwards.
+steps:
+  sv:
+    - Skriv ned problemet som det formulerats i uppdraget, ordagrant.
+    - Skilj ut vad som är observation (vad händer, var, hur ofta, för vem), vad som är tolkning och vad som är en lösning i förklädnad.
+    - Skriv en beskrivande problemformulering – läget, önskat läge, skillnaden och konsekvensen – utan inbyggd orsak eller lösning.
+    - Fråga för vem det är ett problem, vem som formulerat det och vem som inte hörts.
+    - Gör antagandena synliga – vad måste vara sant för att den här formuleringen ska vara rätt, och vad lämnas osagt?
+    - Pröva två–tre alternativa ramar för samma situation och se vilka andra lösningar var och en öppnar.
+    - Bedöm om problemet är avgränsat (tame) eller har drag av ett wicked problem, och välj fortsatt metod därefter.
+    - Formulera den problemformulering som ska gälla, med motivering och kvarstående osäkerheter.
+  en:
+    - Write down the problem as formulated in the assignment, word for word.
+    - Separate what is observation (what happens, where, how often, to whom), what is interpretation and what is a solution in disguise.
+    - Write a descriptive problem statement – current situation, desired situation, the gap and its consequence – with no built-in cause or solution.
+    - Ask for whom it is a problem, who formulated it and who has not been heard.
+    - Make the assumptions visible – what must be true for this formulation to be right, and what is left unsaid?
+    - Test two or three alternative frames for the same situation and see which other solutions each opens.
+    - Judge whether the problem is bounded (tame) or has features of a wicked problem, and choose the next method accordingly.
+    - State the problem formulation to be used, with reasons and remaining uncertainties.
+examples:
+  - context: public
+    title:
+      sv: "\"Vi behöver fler platser på särskilt boende\""
+      en: "\"We need more places in residential care\""
+    text:
+      sv: En kommunstyrelse ger förvaltningen i uppdrag att utreda ett nytt särskilt boende. Problemformuleringen skiljer ut observationen (fler personer väntar längre på plats än tidigare), tolkningen (behovet av boendeplatser ökar) och lösningen (bygga). Alternativa ramar – "äldre kan inte bo kvar hemma med det stöd som finns" eller "övergången från sjukhus till hemmet fungerar dåligt" – öppnar också för hemtjänst, korttidsplatser och samverkan med regionen. Utredningen får en bredare fråga och bygget blir ett av flera alternativ. (Fiktivt exempel.)
+      en: A municipal executive board asks the administration to investigate a new residential care home. The framing separates the observation (more people wait longer for a place than before), the interpretation (the need for places is growing) and the solution (build). Alternative frames – "older people cannot stay at home with the support available" or "the transition from hospital to home works poorly" – also open up home care, short-term places and cooperation with the region. The inquiry gets a broader question, and building becomes one option among several. (Fictional example.)
+  - context: public
+    title:
+      sv: Granskning av en problembild i ett förslag
+      en: Examining the problem representation in a proposal
+    text:
+      sv: En analytiker på en myndighet granskar ett förslag om obligatoriska föräldrakurser för att minska skolfrånvaro. WPR-frågorna visar att förslaget framställer frånvaron som ett problem med föräldrars ansvar, och att skolmiljö, psykisk ohälsa och stöd i skolan lämnas utanför. Analytikern redovisar vilka effekter den problembilden kan få, utan att påstå att föräldraansvaret saknar betydelse. (Fiktivt exempel.)
+      en: An analyst at a government agency examines a proposal for compulsory parenting courses to reduce school absence. The WPR questions show that the proposal represents absence as a problem of parental responsibility, leaving school environment, mental health and support in school outside the frame. The analyst reports what effects that representation may have, without claiming that parental responsibility is irrelevant. (Fictional example.)
+  - context: general
+    title:
+      sv: Den långsamma hissen
+      en: The slow lift
+    text:
+      sv: Hyresgäster klagar på att hissen är långsam. Ramen "hissen är för långsam" leder till dyra tekniska lösningar; ramen "väntan känns lång" öppnar för billigare åtgärder som gör väntan mer uthärdlig. Exemplet är en välkänd lärobokshistoria om omformulering, inte en dokumenterad fallstudie.
+      en: Tenants complain that the lift is slow. The frame "the lift is too slow" leads to expensive technical fixes; the frame "the wait feels long" opens cheaper measures that make waiting more bearable. The example is a well-known textbook story about reframing, not a documented case study.
+limitations:
+  sv:
+    - Det finns ingen "rätt" problemformulering att upptäcka. Metoden gör valet medvetet och prövbart, den avgör det inte.
+    - Ramprövning kan bli ett sätt att skjuta upp beslut. Den behöver tidsgränser.
+    - Alternativa ramar som skissas av en analytiker ersätter inte att höra de berörda.
+    - En kritisk problemanalys (WPR) visar vilka problembilder ett förslag bygger på, inte om förslaget är bra eller dåligt.
+    - Metoden ger ingen orsaksanalys; den förbereder den.
+  en:
+    - There is no "correct" problem formulation to discover. The method makes the choice conscious and open to scrutiny; it does not settle it.
+    - Reframing can become a way to postpone decisions. It needs time limits.
+    - Alternative frames sketched by an analyst do not replace hearing the people affected.
+    - A critical analysis of problem representations (WPR) shows which representations a proposal rests on, not whether the proposal is good or bad.
+    - The method provides no causal analysis; it prepares for one.
+misreadings:
+  sv:
+    - "\"Omformulering betyder att problemet inte finns.\" En annan ram ändrar vilka lösningar som syns, inte att människor har det svårt."
+    - "\"En bra problemformulering innehåller orsaken.\" Orsaken är en hypotes som ska prövas senare; i problemformuleringen gör den att man låser sig."
+    - "\"WPR är en metod för att kritisera politiska motståndare.\" Bacchi lägger in att samma frågor ska ställas till ens egna förslag."
+    - "\"Rätt formulering finns, man ska bara hitta den.\" Problem formuleras; valet av ram är ett ställningstagande som ska redovisas."
+  en:
+    - "\"Reframing means the problem does not exist.\" Another frame changes which solutions are visible, not the fact that people are struggling."
+    - "\"A good problem statement includes the cause.\" The cause is a hypothesis to be tested later; in the problem statement it locks the analysis in."
+    - "\"WPR is a method for criticising political opponents.\" Bacchi builds in that the same questions are to be asked of one's own proposals."
+    - "\"The right formulation exists and just needs to be found.\" Problems are defined; the choice of frame is a position that should be stated."
+complementary:
+  - method: problem-tree-analysis
+    why:
+      sv: När problemformuleringen är på plats och orsaker och konsekvenser ska ordnas.
+      en: When the problem statement is in place and causes and effects need to be organised.
+  - method: wicked-problems
+    why:
+      sv: När problemet saknar en avgränsad formulering och berör många aktörer med olika värderingar.
+      en: When the problem has no bounded formulation and involves many actors with differing values.
+  - method: cynefin
+    why:
+      sv: För att avgöra om situationen kräver analys, experiment eller snabb handling.
+      en: To judge whether the situation calls for analysis, experiments or rapid action.
+  - method: kepner-tregoe-problem-analysis
+    why:
+      sv: När problemet är en tydlig avvikelse med okänd orsak och behöver specificeras noggrant.
+      en: When the problem is a clear deviation with an unknown cause and needs precise specification.
+  - method: design-thinking
+    why:
+      sv: När ramprövningen ska bygga på användarnas behov och prövas med prototyper.
+      en: When reframing should build on users' needs and be tested with prototypes.
+skills: [problem-framing]
+sources: [dery-1984-problem-definition, bacchi-2009-analysing-policy, dorst-2011-core-of-design-thinking, dorst-2015-frame-innovation, rittel-webber-1973-dilemmas]
+reading: [apsc-2007-tackling-wicked-problems]
+example_prompts:
+  sv:
+    - Vårt uppdrag är att "utreda behovet av ett nytt IT-system för ärendehantering". Hjälp mig formulera problemet innan vi börjar.
+    - Vilken problembild bygger det här förslaget på, och vad lämnas utanför?
+    - Ge mig tre alternativa sätt att se på problemet med långa väntetider i hemtjänsten.
+  en:
+    - Our brief says "we need a new app to reduce missed appointments". Help me frame the actual problem.
+    - Reframe this problem statement – what other frames would open different solutions?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

@@ -1,0 +1,46 @@
+id: jobs-to-be-done
+version: 0.1.0
+name:
+  sv: Jobs to be done
+  en: Jobs to Be Done
+summary:
+  sv: Förstå varför människor väljer, byter eller avstår från en tjänst genom att formulera vilket framsteg de försöker göra i sin situation och vad som driver eller hindrar ett byte.
+  en: Understand why people choose, switch or abandon a service by stating the progress they are trying to make in their situation and what drives or blocks a switch.
+category: method-library
+tags: [jobs to be done, JTBD, Christensen, Moesta, Ulwick, switch interview, job story, forces of progress, användarbehov, tjänsteutveckling, invånarperspektiv, service design, innovation]
+audiences: [verksamhetsutvecklare, digitaliseringsstrateger, projektledare, chefer, kommunikatorer, utredare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vilket jobb försöker föräldrar få gjort när de ansöker om förskoleplats?
+  - Planera intervjuer med invånare som slutade använda vår e-tjänst.
+  - Turn these interview notes into job statements with functional, social and emotional sides.
+  - Why do members cancel – what job were they hiring us for?
+inputs:
+  - Description of the service and the behaviour to understand
+  - Interview notes or other user material (optional)
+outputs:
+  - Job statements (hypotheses or traced to interviews)
+  - Competing solutions and forces of progress
+  - Switch-interview plan and design implications
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: Popular model with mainly case-based support. Job statements are labelled as hypotheses unless traced to material; no invented users or quotes. In public services, eligibility and rights do not follow user preference. "Outcome-Driven Innovation" is a registered trademark of Strategyn and is not reproduced.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [christensen-2016-know-your-customers-jobs, christensen-2016-competing-against-luck, ulwick-2005-what-customers-want, moesta-engle-2020-demand-side-sales, quote-investigator-2019-drill-hole]
+upstream: []
+related: [design-thinking, problem-framing, intervjumetodik, tematisk-analys, malgruppsanpassning, perspective-taking, enkatkonstruktion]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version. Implements the method entry jobs-to-be-done."}

@@ -1,0 +1,146 @@
+id: pre-mortem
+area: perspectives-critical-thinking
+also_areas: [decision-making]
+name:
+  sv: Pre-mortem
+  en: Pre-mortem
+aka: [Premortem, Project premortem, Prospective hindsight, Förhandsobduktion]
+summary:
+  sv: Föreställ er att projektet eller beslutet redan har misslyckats och fråga varför – ett sätt att få fram risker och tvivel som annars inte sägs högt, innan det är för sent att ändra planen.
+  en: Imagine that the project or decision has already failed and ask why – a way of surfacing risks and doubts that would otherwise go unspoken, before it is too late to change the plan.
+evidence:
+  type: practice
+  note:
+    sv: Pre-mortem är en spridd praxis i projektledning och beslutsstöd. Det empiriska stödet är begränsat. Studien som brukar åberopas (Mitchell, Russo och Pennington 1989) gällde hur människor förklarar händelser – att föreställa sig ett utfall som säkert gav längre förklaringar med fler konkreta skäl – men mätte inte om skälen var riktiga och prövade inte projektgrupper. En experimentell studie (Veinott, Klein och Wiggins 2010) fann att pre-mortem minskade överdriven tilltro till en plan mer än andra granskningssätt. Det saknas studier som visar att projekt som gör pre-mortem lyckas bättre.
+    en: The pre-mortem is a widespread practice in project management and decision support. The empirical support is limited. The study usually cited (Mitchell, Russo & Pennington 1989) concerned how people explain events – imagining an outcome as certain produced longer explanations with more concrete reasons – but it did not measure whether the reasons were correct and did not test project teams. An experimental study (Veinott, Klein & Wiggins 2010) found that the pre-mortem reduced overconfidence in a plan more than other critiquing methods. There are no studies showing that projects that run a pre-mortem succeed more often.
+origin:
+  sv: Psykologen Gary Klein beskrev metoden i artikeln "Performing a Project Premortem" i Harvard Business Review (september 2007). Klein bygger på forskningen om "prospective hindsight" – att föreställa sig att en framtida händelse redan har inträffat – hos Deborah Mitchell, J. Edward Russo och Nancy Pennington (1989). Daniel Kahneman spred metoden vidare i "Thinking, Fast and Slow" (2011).
+  en: The psychologist Gary Klein described the method in the article "Performing a Project Premortem" in Harvard Business Review (September 2007). Klein builds on research on "prospective hindsight" – imagining that a future event has already happened – by Deborah Mitchell, J. Edward Russo and Nancy Pennington (1989). Daniel Kahneman spread the method further in "Thinking, Fast and Slow" (2011).
+what:
+  sv: |
+    En obduktion görs när patienten redan är död. En pre-mortem görs innan projektet har börjat – eller innan beslutet fattas – medan det fortfarande går att ändra. Ledaren säger: "Tänk er att det har gått ett år och att projektet blev ett fiasko. Skriv ned varför." Var och en skriver först för sig själv, sedan samlas skälen in, ett i taget, och planen förbättras utifrån de viktigaste.
+
+    Det som skiljer metoden från en vanlig riskgenomgång är ramen. Att misslyckandet redan "har hänt" gör det legitimt att säga det man tvivlar på, och att förklara ett faktiskt utfall är lättare än att gissa vad som kan gå fel. Metoden motverkar övertro och grupptryck i slutet av en planering, då det ofta känns illojalt att ifrågasätta.
+  en: |
+    A post-mortem is done when the patient is already dead. A pre-mortem is done before the project starts – or before the decision is taken – while it can still be changed. The leader says: "Imagine it is a year from now and the project was a fiasco. Write down why." Everyone first writes on their own, then the reasons are collected, one at a time, and the plan is improved on the basis of the most important ones.
+
+    What sets the method apart from an ordinary risk review is the frame. Because the failure "has already happened", it becomes legitimate to voice doubts, and explaining an actual outcome is easier than guessing what might go wrong. The method counters overconfidence and group pressure at the end of planning, when questioning the plan often feels disloyal.
+theory:
+  sv: |
+    Metoden vilar på två idéer. Den första är att människor resonerar annorlunda om ett utfall som behandlas som säkert än om ett osäkert – förklaringarna blir mer konkreta och berättande (Mitchell m.fl. 1989). Den andra är att grupper som är nära ett beslut tenderar mot övertro och konformitet; en uttrycklig inbjudan att hitta fel sänker tröskeln för avvikande röster. Det handlar om att ändra ramen för samtalet, inte om att förutsäga framtiden.
+  en: |
+    The method rests on two ideas. The first is that people reason differently about an outcome treated as certain than about an uncertain one – explanations become more concrete and narrative (Mitchell et al. 1989). The second is that groups close to a decision tend towards overconfidence and conformity; an explicit invitation to find faults lowers the threshold for dissenting voices. It is about changing the frame of the conversation, not about predicting the future.
+when:
+  sv:
+    - En plan, ett projekt eller ett beslut är nästan färdigt men ännu inte genomfört.
+    - Gruppen är entusiastisk och ingen har sagt något kritiskt.
+    - Insatserna är stora och det är dyrt att ändra kurs senare.
+    - Ni vill komplettera en formell riskanalys med det som inte syns i riskregistret.
+  en:
+    - A plan, project or decision is nearly finished but not yet carried out.
+    - The group is enthusiastic and nobody has said anything critical.
+    - The stakes are high and changing course later is expensive.
+    - You want to complement a formal risk analysis with what does not show up in the risk register.
+not_when:
+  sv:
+    - Planen är fortfarande en skiss – det finns inget konkret att föreställa sig misslyckas.
+    - Gruppen är redan pessimistisk eller utsatt; en pre-mortem kan då förstärka oro utan att tillföra något.
+    - Ni behöver en systematisk riskanalys med sannolikheter och konsekvenser – använd en formell riskanalys.
+  en:
+    - The plan is still a sketch – there is nothing concrete to imagine failing.
+    - The group is already pessimistic or under strain; a pre-mortem may then amplify anxiety without adding anything.
+    - You need a systematic risk analysis with likelihoods and consequences – use a formal risk analysis.
+steps:
+  sv:
+    - Se till att alla känner till planen – mål, tidplan, ansvar och viktiga antaganden.
+    - Ange ramen – "Det har gått [tid]. Projektet har misslyckats tydligt. Vad hände?" Beskriv gärna vad misslyckandet innebär.
+    - Låt var och en skriva ned alla skäl de kan komma på, enskilt och utan diskussion, under några minuter.
+    - Samla in ett skäl i taget från var och en i tur och ordning, tills listan är uttömd; skriv upp dem synligt utan att värdera.
+    - Gruppera skälen och välj ut de som är mest rimliga och allvarligast.
+    - Bestäm för varje utvalt skäl vad som ändras i planen, vem som ansvarar och vilka tidiga varningstecken som ska bevakas.
+    - Gå tillbaka till listan när projektet är igång och se om varningstecknen syns.
+  en:
+    - Make sure everyone knows the plan – goals, timeline, responsibilities and key assumptions.
+    - Set the frame – "It is [time] from now. The project has clearly failed. What happened?" Describe what failure means if helpful.
+    - Let each person write down every reason they can think of, individually and without discussion, for a few minutes.
+    - Collect one reason at a time from each person in turn until the list is exhausted; write them up visibly without judging.
+    - Group the reasons and pick those that are most plausible and most serious.
+    - For each selected reason decide what changes in the plan, who is responsible and which early warning signs to watch.
+    - Return to the list once the project is under way and check whether the warning signs appear.
+examples:
+  - context: public
+    title:
+      sv: Införande av ett nytt verksamhetssystem i socialtjänsten
+      en: Introducing a new case management system in social services
+    text:
+      sv: Projektgruppen för ett nytt verksamhetssystem gör en pre-mortem två månader före driftstart. Skälen som kommer fram är bland annat att handläggarna inte hann utbildas före semestrarna, att migreringen av pågående ärenden underskattades, att en integration med e-arkivet inte testades med verklig data och att ingen ägde frågan om behörigheter. Två skäl hade inte funnits i riskregistret. Planen ändras – utbildningen flyttas, en provmigrering läggs in och en behörighetsansvarig utses. (Fiktivt exempel.)
+      en: The project team for a new case management system runs a pre-mortem two months before go-live. The reasons that come up include that caseworkers were not trained before the summer holidays, that migration of open cases was underestimated, that an integration with the e-archive was not tested with real data, and that nobody owned the question of access rights. Two reasons had not been in the risk register. The plan changes – training is moved, a trial migration is added and an access-rights owner is appointed. (Fictional example.)
+  - context: general
+    title:
+      sv: Produktlansering
+      en: Product launch
+    text:
+      sv: Ett litet företag ska lansera en app. I pre-mortem säger en utvecklare det hon inte vågat säga på mötena – betalfunktionen har inte testats i alla länder. En säljare tar upp att ingen har frågat kunderna om priset. Båda punkterna leder till ändringar före lanseringen.
+      en: A small company is about to launch an app. In the pre-mortem a developer says what she had not dared to say in meetings – the payment feature has not been tested in all countries. A salesperson raises that nobody has asked customers about the price. Both points lead to changes before launch.
+limitations:
+  sv:
+    - Metoden ger en lista över tänkbara orsaker, inte sannolikheter eller en prioriterad riskbedömning.
+    - Gruppen hittar bara det den har kunskap om. Risker som ingen i rummet känner till förblir okända.
+    - Om ledningen inte vill höra kritik blir övningen en ritual. Psykologisk trygghet avgör hur ärliga svaren blir.
+    - Den kan förstärka oro eller skapa skuldbeläggning om den genomförs slarvigt.
+    - Det empiriska stödet för att projekt lyckas bättre är svagt.
+  en:
+    - The method yields a list of possible causes, not probabilities or a prioritised risk assessment.
+    - The group finds only what it knows about. Risks nobody in the room is aware of stay unknown.
+    - If management does not want to hear criticism, the exercise becomes a ritual. Psychological safety determines how honest the answers are.
+    - It can amplify anxiety or create blame if run carelessly.
+    - The empirical support for projects succeeding more often is weak.
+misreadings:
+  sv:
+    - "\"Prospective hindsight ökar förmågan att hitta rätt orsaker med 30 procent.\" Så beskrev Klein studien från 1989, men studien mätte antal och typ av skäl, inte om de var riktiga, och effekten kom främst av att utfallet behandlades som säkert, inte av att det låg i framtiden."
+    - "\"Pre-mortem är pessimism.\" Syftet är att stärka planen, inte att avbryta den."
+    - "\"Pre-mortem ersätter riskanalysen.\" Den kompletterar en formell riskanalys med det som inte sägs högt."
+    - "\"Det räcker att diskutera fritt.\" Det enskilda skrivandet före diskussionen är en viktig del; annars styr de första och mest högljudda rösterna."
+  en:
+    - "\"Prospective hindsight increases the ability to identify the right causes by 30 per cent.\" That is how Klein described the 1989 study, but the study measured the number and type of reasons, not whether they were correct, and the effect came mainly from treating the outcome as certain, not from placing it in the future."
+    - "\"A pre-mortem is pessimism.\" Its purpose is to strengthen the plan, not to cancel it."
+    - "\"A pre-mortem replaces the risk analysis.\" It complements a formal risk analysis with what goes unspoken."
+    - "\"Free discussion is enough.\" Writing individually before discussing is an important part; otherwise the first and loudest voices dominate."
+complementary:
+  - method: inversion
+    why:
+      sv: När ni vill fråga vad som skulle garantera ett misslyckande och undvika det, även utan en färdig plan.
+      en: When you want to ask what would guarantee failure and avoid it, even without a finished plan.
+  - method: reference-class-forecasting
+    why:
+      sv: För att jämföra planens tid och kostnad med hur liknande projekt faktiskt har gått.
+      en: To compare the plan's time and cost with how similar projects actually turned out.
+  - method: red-teaming
+    why:
+      sv: När planen ska prövas av en separat grupp som aktivt söker svagheter.
+      en: When the plan is to be tested by a separate group actively seeking weaknesses.
+  - method: psychological-safety
+    why:
+      sv: När gruppen inte vågar säga vad den tror – då fungerar ingen pre-mortem.
+      en: When the group does not dare to say what it thinks – then no pre-mortem works.
+  - method: strategic-assumption-testing
+    why:
+      sv: När skälen pekar på antaganden som behöver prövas systematiskt.
+      en: When the reasons point to assumptions that need testing systematically.
+skills: [pre-mortem-analyst]
+sources: [klein-2007-premortem, mitchell-russo-pennington-1989-back-to-the-future, veinott-klein-wiggins-2010-premortem]
+reading: [kahneman-2011-thinking-fast-slow]
+example_prompts:
+  sv:
+    - Gör en pre-mortem på vår plan för att införa digitala signaturer i nämndarbetet.
+    - Det har gått ett år och omorganisationen har misslyckats. Varför?
+    - Hjälp mig leda en pre-mortem-övning med projektgruppen på 45 minuter.
+  en:
+    - Run a pre-mortem on this product launch plan.
+    - Imagine our office move failed badly. What went wrong?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

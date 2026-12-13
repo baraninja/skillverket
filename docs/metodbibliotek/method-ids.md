@@ -30,7 +30,7 @@ Use exactly these ids in `methods/<id>.yaml` (`id`, `complementary[].method`, `s
 | decision-making | robust-decision-making | robust-decision-making |
 | decision-making | regret-minimization | robust-decision-making |
 | decision-making | ooda-loop | ooda-loop |
-| creativity-innovation | six-thinking-hats | parallel-thinking |
+| creativity-innovation | six-thinking-hats | perspective-rounds |
 | creativity-innovation | scamper | scamper |
 | creativity-innovation | triz | triz |
 | creativity-innovation | lateral-thinking | lateral-thinking |

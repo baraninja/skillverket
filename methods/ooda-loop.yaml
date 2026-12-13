@@ -1,0 +1,141 @@
+id: ooda-loop
+area: decision-making
+name:
+  sv: OODA-loopen
+  en: OODA loop
+aka: [Observe–Orient–Decide–Act, Observera–orientera–besluta–agera, Boyd cycle, Boyds cykel, DOODA]
+summary:
+  sv: Se beslutsfattande i snabbt föränderliga lägen som en återkommande process där man observerar, orienterar sig, beslutar och agerar – med tonvikt på orienteringen, det vill säga hur man tolkar läget och när tolkningen behöver bytas.
+  en: See decision-making in fast-changing situations as a recurring process of observing, orienting, deciding and acting – with the emphasis on orientation, that is, how the situation is interpreted and when that interpretation needs to change.
+evidence:
+  type: theoretical
+  note:
+    sv: OODA-loopen är en teoretisk modell från militärstrategen John Boyd, framförd i föredrag och opublicerade texter. Den har stort inflytande i militär doktrin, säkerhetsarbete och krisledning men har inte prövats empiriskt som metod, och dess innebörd är omtvistad. Forskare som Frans Osinga visar att den vanliga tolkningen – att den som går snabbast runt loopen vinner – är en förenkling, och att Boyd betonade orientering och anpassning. Berndt Brehmer vid Försvarshögskolan har utvecklat en mer preciserad modell för ledning (DOODA). Använd modellen som stöd för att ställa frågor, inte som belägg.
+    en: The OODA loop is a theoretical model from the military strategist John Boyd, presented in briefings and unpublished papers. It is highly influential in military doctrine, security and crisis management but has not been tested empirically as a method, and its meaning is disputed. Scholars such as Frans Osinga show that the common reading – whoever goes round the loop fastest wins – is a simplification, and that Boyd emphasised orientation and adaptation. Berndt Brehmer at the Swedish National Defence College developed a more precise model of command and control (DOODA). Use the model to ask questions, not as evidence.
+origin:
+  sv: John R. Boyd (1927–1997), stridspilot och strateg i det amerikanska flygvapnet, utvecklade idéerna från 1970-talet i essän "Destruction and Creation" (1976) och i föredragsserien "A Discourse on Winning and Losing" med bland annat "Patterns of Conflict" och "Organic Design for Command and Control" (sammanställd 1987, utgiven av Air University Press 2018). Den kända skissen av hela loopen finns i hans sista föredrag, "The Essence of Winning and Losing" (1995). Frans Osinga gav den mest grundliga tolkningen i Science, Strategy and War (2007).
+  en: John R. Boyd (1927–1997), a fighter pilot and strategist in the US Air Force, developed the ideas from the 1970s in the essay "Destruction and Creation" (1976) and in the briefing series "A Discourse on Winning and Losing", including "Patterns of Conflict" and "Organic Design for Command and Control" (compiled 1987, published by Air University Press in 2018). The well-known sketch of the full loop is in his last briefing, "The Essence of Winning and Losing" (1995). Frans Osinga gave the most thorough interpretation in Science, Strategy and War (2007).
+what:
+  sv: |
+    OODA står för observe, orient, decide, act – observera, orientera, besluta, agera. Man tar in information om läget, tolkar den, väljer vad man ska göra och gör det, och ser sedan vad som hände – och så vidare. I Boyds version är det inte en enkel cirkel utan ett nät av återkopplingar, där orienteringen styr både vad man observerar och hur man beslutar och agerar.
+
+    Orienteringen är modellens kärna. Den formas av erfarenhet, kultur, utbildning, tidigare analyser och ny information. En organisation som håller fast vid en tolkning som inte längre stämmer agerar fel även om den agerar snabbt. Metoden hjälper därför till att fråga: vilken bild av läget styr oss, vad talar emot den, och hur märker vi att den behöver bytas?
+  en: |
+    OODA stands for observe, orient, decide, act. You take in information about the situation, interpret it, choose what to do and do it, then see what happened – and so on. In Boyd's version it is not a simple circle but a web of feedback, in which orientation shapes both what is observed and how one decides and acts.
+
+    Orientation is the core of the model. It is shaped by experience, culture, training, previous analysis and new information. An organisation that clings to an interpretation that no longer fits acts wrongly even if it acts fast. The method therefore helps ask: what picture of the situation is guiding us, what contradicts it, and how will we notice that it needs to change?
+theory:
+  sv: |
+    Boyd byggde på idéer från bland annat systemteori, kognitionspsykologi och militärhistoria. I "Destruction and Creation" beskriver han hur människor bygger mentala begrepp för att förstå sin omgivning och måste bryta ner och kombinera om dem när de inte längre stämmer med verkligheten. I konkurrens handlar det om att anpassa sig snabbare och bättre än motparten och att göra motpartens bild av läget inaktuell. I krisledning utan motståndare blir den användbara kärnan anpassning: att uppdatera lägesbilden, fatta beslut som går att justera och lära av effekterna.
+  en: |
+    Boyd drew on ideas from systems theory, cognitive psychology and military history, among others. In "Destruction and Creation" he describes how people build mental concepts to understand their surroundings and must break them down and recombine them when they no longer match reality. In competition, it is about adapting faster and better than the opponent and making the opponent's picture of the situation obsolete. In crisis management without an adversary, the useful core becomes adaptation: updating the situational picture, making decisions that can be adjusted and learning from their effects.
+when:
+  sv:
+    - Krisledning och störningar där läget ändras snabbt och beslut måste fattas innan allt är känt.
+    - Utvärdering av hur en organisation hanterade en händelse – var tog tolkningen eller besluten för lång tid, eller höll man fast vid fel bild?
+    - Konkurrens- eller säkerhetsfrågor där en motpart agerar och reagerar.
+    - Övningar och utbildning i ledning under osäkerhet.
+  en:
+    - Crisis management and disruptions where the situation changes quickly and decisions must be made before everything is known.
+    - Evaluating how an organisation handled an incident – where did interpretation or decisions take too long, or did it hold on to the wrong picture?
+    - Competitive or security issues where an opponent acts and reacts.
+    - Exercises and training in leadership under uncertainty.
+not_when:
+  sv:
+    - Långsiktiga strategiska beslut där det finns tid för grundlig analys; använd beslutsträd, scenarier eller robust beslutsfattande.
+    - Som ersättning för etablerade ramverk för krisledning och samverkan, eller för lagstadgad beredskapsplanering.
+    - Som argument för att fatta snabba beslut i ärenden där rättssäkerhet och utredning kräver tid.
+  en:
+    - Long-term strategic decisions where there is time for thorough analysis; use decision trees, scenarios or robust decision making.
+    - As a replacement for established frameworks for crisis management and coordination, or for statutory preparedness planning.
+    - As an argument for fast decisions in matters where legal certainty and investigation require time.
+steps:
+  sv:
+    - Beskriv läget och vad som har förändrats – vad vet vi, vad vet vi inte och hur färsk är informationen?
+    - Gör orienteringen explicit – vilken tolkning av läget styr oss just nu, och på vilka antaganden vilar den?
+    - Pröva tolkningen – vilka observationer stämmer inte, och vilka andra tolkningar finns?
+    - Besluta om nästa steg som går att justera, och ange vad som skulle få er att ändra beslutet.
+    - Agera och följ upp effekten – vad hände, och vad säger det om tolkningen?
+    - Leta efter flaskhalsar – var i kedjan förloras tid (information, tolkning, beslut, genomförande)?
+    - Upprepa, och byt tolkning när observationerna kräver det.
+  en:
+    - Describe the situation and what has changed – what do we know, what don't we know and how fresh is the information?
+    - Make the orientation explicit – which interpretation of the situation is guiding us now, and on which assumptions does it rest?
+    - Test the interpretation – which observations do not fit, and what other interpretations are there?
+    - Decide on a next step that can be adjusted, and state what would make you change the decision.
+    - Act and follow up the effect – what happened, and what does it say about the interpretation?
+    - Look for bottlenecks – where in the chain is time lost (information, interpretation, decision, implementation)?
+    - Repeat, and change the interpretation when the observations require it.
+examples:
+  - context: public
+    title:
+      sv: Översvämning i en kommun
+      en: Flooding in a municipality
+    text:
+      sv: Under ett skyfall utgår krisledningen från bilden att problemet är översvämmade källare i ett bostadsområde. Rapporter om att en väg till ett äldreboende är avskuren stämmer inte med den bilden men hanteras först som ett enskilt ärende. Vid en uppföljning med OODA som stöd ser kommunen att informationen fanns tidigt men att orienteringen inte uppdaterades förrän efter flera timmar. Lärdomen blir att vid varje lägesgenomgång fråga vad som inte stämmer med den rådande bilden. Kommunen arbetar i övrigt enligt sina planer och MCF:s Gemensamma grunder för ledning och samverkan. (Fiktivt exempel.)
+      en: During a cloudburst, the crisis management team works from the picture that the problem is flooded basements in a residential area. Reports that a road to a care home has been cut off do not fit that picture but are first handled as a separate matter. In a follow-up using OODA as support, the municipality sees that the information was available early but the orientation was not updated for several hours. The lesson is to ask, at every situation briefing, what does not fit the prevailing picture. The municipality otherwise works according to its plans and the common framework for leadership and coordination (Gemensamma grunder) from MCF, the Swedish agency for civil defence. (Fictional example.)
+  - context: general
+    title:
+      sv: Ett it-säkerhetsincidentteam
+      en: An IT security incident team
+    text:
+      sv: Ett incidentteam utgår från att ett intrång är ett vanligt nätfiskeförsök. När angriparen byter metod efter teamets första åtgärd inser teamet att det möter en aktiv motpart och byter tolkning. Teamet inför en rutin för att efter varje åtgärd fråga vad angriparens reaktion säger om läget.
+      en: An incident team assumes that an intrusion is an ordinary phishing attempt. When the attacker changes method after the team's first action, the team realises that it faces an active adversary and changes its interpretation. The team introduces a routine of asking, after each action, what the attacker's reaction says about the situation.
+limitations:
+  sv:
+    - Modellen är teoretisk och har inte prövats empiriskt som beslutsmetod.
+    - Boyds texter är föredragsbilder och essäer som går att tolka på flera sätt.
+    - Den förenklade versionen – snabbast vinner – kan leda till förhastade beslut.
+    - Modellen kommer från konflikter med en motpart; i kriser utan motståndare är snabbhet i sig inte målet.
+    - Den säger lite om hur organisationer samverkar, fördelar ansvar och dokumenterar beslut.
+  en:
+    - The model is theoretical and has not been tested empirically as a decision method.
+    - Boyd's texts are briefing slides and essays that can be read in several ways.
+    - The simplified version – fastest wins – can lead to rash decisions.
+    - The model comes from conflicts with an opponent; in crises without an adversary, speed itself is not the goal.
+    - It says little about how organisations coordinate, allocate responsibility and document decisions.
+misreadings:
+  sv:
+    - "\"OODA handlar om att vara snabbast.\" Boyd betonade orientering och anpassning; snabbhet utan rätt tolkning är värdelös."
+    - "\"Det är en enkel cirkel i fyra steg.\" Boyds skiss visar flera återkopplingar, med orienteringen i centrum."
+    - "\"OODA är en metod för krisledning.\" Det är en modell att tänka med; krisledning bygger på etablerade ramverk och planer."
+    - "\"Det finns forskning som visar att OODA fungerar.\" Stödet är teoretiskt och erfarenhetsbaserat."
+  en:
+    - "\"OODA is about being fastest.\" Boyd emphasised orientation and adaptation; speed without the right interpretation is worthless."
+    - "\"It is a simple four-step circle.\" Boyd's sketch shows several feedback loops, with orientation at the centre."
+    - "\"OODA is a crisis management method.\" It is a model to think with; crisis management rests on established frameworks and plans."
+    - "\"Research shows that OODA works.\" Its support is theoretical and experience-based."
+complementary:
+  - method: organizational-sensemaking
+    why:
+      sv: För att förstå hur en grupp bygger och omprövar sin gemensamma bild av ett oklart läge.
+      en: To understand how a group builds and revises its shared picture of an unclear situation.
+  - method: cynefin
+    why:
+      sv: För att avgöra om läget är kaotiskt, komplext eller bara komplicerat, och vilket beslutssätt som passar.
+      en: To judge whether the situation is chaotic, complex or merely complicated, and which way of deciding fits.
+  - method: cognitive-bias-review
+    why:
+      sv: När orienteringen kan vara låst av förankring, bekräftelsebias eller grupptänkande.
+      en: When orientation may be locked by anchoring, confirmation bias or groupthink.
+  - method: decision-journal
+    why:
+      sv: För att dokumentera lägesbild och beslut under händelsen så att utvärderingen inte färgas av efterhandskunskap.
+      en: To record the situational picture and decisions during the event so that the evaluation is not coloured by hindsight.
+skills: [ooda-loop]
+sources: [boyd-1976-destruction-and-creation, boyd-2018-discourse-winning-losing, osinga-2007-science-strategy-war, brehmer-2005-dynamic-ooda]
+reading: [mcf-gemensamma-grunder]
+example_prompts:
+  sv:
+    - Använd OODA för att utvärdera hur vi hanterade vattenläckan i mars.
+    - Var i vår krisledning tappar vi tid – i lägesbilden eller i besluten?
+    - Hur kan vi bli bättre på att byta lägesbild när något inte stämmer?
+  en:
+    - Explain the OODA loop properly – is it really just about speed?
+    - Use OODA to review our incident response timeline.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

@@ -1,0 +1,46 @@
+id: difficult-conversation-planning
+version: 0.1.0
+name:
+  sv: Förbereda svåra samtal
+  en: Difficult Conversation Planning
+summary:
+  sv: Förbered ett svårt samtal – vad som hände, känslor och identitet – med en öppning båda kan känna igen och frågor som låter den andra berätta, ärligt och utan manus för manipulation.
+  en: Prepare a difficult conversation – what happened, feelings and identity – with an opening both can recognise and questions that let the other tell their story, honestly and without scripts for manipulation.
+category: method-library
+tags: [difficult conversations, svåra samtal, three conversations, de tre samtalen, feedback, kritik, besked, medarbetarsamtal, chef, handläggare, learning conversation, nonviolent communication, NVC, intent and impact, avsikt och effekt]
+audiences: [chefer, handlaggare, hr-specialister, medarbetare, projektledare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Jag ska ta upp med en medarbetare att hen ofta kommer för sent till möten. Hjälp mig förbereda samtalet.
+  - Hur förbereder jag samtalet med en brukare som inte fått det bistånd hen ansökt om?
+  - Help me plan a difficult conversation with a colleague who took credit for my work.
+  - Review my opening line for telling my team the project is cancelled.
+inputs:
+  - Description of the situation and the other person by role, without names or identifying details
+  - The user's purpose and any decisions already made
+  - A draft plan or opening to review (optional)
+outputs:
+  - Conversation plan – purpose, what happened, feelings, identity, opening, key messages, questions, reactions, follow-up
+  - Who else should be involved
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: medel
+  notes: Concerns personnel matters and conversations with citizens, and may involve sensitive personal data. The skill reminds users not to paste identifiable personal data, never scripts deception or manipulation, and refers formal personnel processes, harassment and threats to HR and the employer's procedures. Decisions in the exercise of public authority must follow the law.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [stone-patton-heen-1999-difficult-conversations, rosenberg-1999-nonviolent-communication, eyal-steffel-epley-2018-perspective-mistaking, afs-2023-2-osa, gdpr-2016-679]
+upstream: []
+related: [perspective-taking, conflict-dynamics, principled-negotiation, psychological-safety, arbetsmiljoanalys, klarsprak]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Implements difficult conversations (Stone, Patton and Heen)."}

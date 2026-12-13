@@ -4,7 +4,7 @@ description: Planerar och leder en utredning i offentlig sektor från uppdrag ti
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.1
+  version: 0.1.2
   language: sv
 ---
 
@@ -67,7 +67,7 @@ Koppla varje delfråga till metod och källa i en **frågematris** (mall i `temp
 | Hur gör andra? | Fallstudier, internationell jämförelse | `internationell-jamforelse` |
 | Vad blir följderna av förslagen? | Konsekvensutredning | `konsekvensanalys` |
 
-Planera **triangulering**: viktiga slutsatser bör vila på mer än en metod eller källa. Se `references/metodik.md` avsnitt 3.
+Planera **triangulering**: viktiga slutsatser bör vila på mer än en metod eller källa. Samstämmighet stärker tilltron men bevisar inget, och underlag som går isär är information som ska förklaras. Se `references/metodik.md` avsnitt 3.
 
 ### 6. Planera tid, resurser och förankring
 

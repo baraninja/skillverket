@@ -1,0 +1,47 @@
+id: opportunity-cost-analyst
+version: 0.1.0
+name:
+  sv: Alternativkostnadsanalys
+  en: Opportunity Cost Analyst
+summary:
+  sv: Synliggör vad ett beslut väljer bort – vad pengar, arbetstid, lokaler och uppmärksamhet annars hade använts till – och skilj framåtblickande kostnader från sänkta kostnader.
+  en: Make visible what a decision gives up – what money, staff time, premises and attention would otherwise be used for – and separate forward-looking costs from sunk costs.
+category: method-library
+tags: [opportunity cost, alternativkostnad, sunk cost, sänkta kostnader, staff time, arbetstid, befintlig personal, prioritering, prioritisation, budget, trade-off, avvägning, resource allocation, resursfördelning]
+audiences: [chefer, ekonomer, utredare, analytiker, projektledare, politiker, verksamhetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Projektet bemannas med befintlig personal – har det verkligen ingen kostnad?
+  - Vi har redan investerat tre miljoner. Måste vi fortsätta?
+  - What is the opportunity cost of me spending a month on this report?
+  - Help me show the board what we give up if we fund this initiative.
+inputs:
+  - The proposal or decision and the resources it uses
+  - What else the resources could be used for, if known (optional)
+outputs:
+  - Inventory of resources tied up
+  - The best realistic alternative per resource and constraints on reallocation
+  - Comparison with the best alternative and a sunk-cost check
+  - Suggested wording for a decision paper
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: Thinking support that makes trade-offs visible. Does not replace cost-benefit or investment calculations and leaves value judgments between kinds of public value to decision-makers.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [wieser-1889-natural-value, green-1894-pain-cost-opportunity-cost, barbieri-2024-nature-of-costs, buchanan-1969-cost-and-choice, frederick-2009-opportunity-cost-neglect, bastiat-1850-seen-unseen]
+upstream: []
+related: [kostnadsnyttoanalys, investeringsbedomning, prioriteringsmatris, budgetanalys, second-order-thinker, decision-tree-analyst, reversibility-analyst, beslutsunderlag]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version."}

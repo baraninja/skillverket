@@ -1,0 +1,150 @@
+id: reflective-practice
+area: learning-knowledge
+also_areas: [organizational-thinking]
+name:
+  sv: Reflekterande praktik
+  en: Reflective practice
+aka: [reflektion i och över handling, reflection-in-action, reflection-on-action, Gibbs reflective cycle, Kolb's learning cycle, kollegial handledning]
+summary:
+  sv: Lär av erfarenheter genom att systematiskt gå igenom vad som hände, vad du tänkte och kände, varför det blev som det blev och vad du gör annorlunda nästa gång – ensam, med kollegor eller i handledning.
+  en: Learn from experience by systematically working through what happened, what you thought and felt, why it turned out as it did and what you will do differently next time – alone, with colleagues or in supervision.
+evidence:
+  type: practice
+  note:
+    sv: Reflekterande praktik är beprövad praxis med lång användning i utbildning av lärare, sjuksköterskor, socionomer och andra professioner, och teoretisk grund hos Dewey, Schön och Kolb. Det finns få jämförande studier av effekten, och de som finns mäter ofta självskattad nytta. Reflektionsmodellerna, som Gibbs reflektionscykel, är strukturer för samtal och skrivande, inte prövade metoder. Kolbs lärcykel är ett inflytelserikt ramverk, men hans lärstilsinventarium (Learning Style Inventory) har kritiserats för svag validitet och tillförlitlighet, och att matcha undervisning efter lärstilar saknar belägg (Coffield med flera 2004; Pashler med flera 2008).
+    en: Reflective practice is established practice with long use in the education of teachers, nurses, social workers and other professions, and a theoretical basis in Dewey, Schön and Kolb. There are few comparative studies of its effect, and those that exist often measure self-reported benefit. The reflection models, such as Gibbs' reflective cycle, are structures for conversation and writing, not tested methods. Kolb's learning cycle is an influential framework, but his Learning Style Inventory has been criticised for weak validity and reliability, and matching teaching to learning styles lacks evidence (Coffield et al. 2004; Pashler et al. 2008).
+origin:
+  sv: John Dewey beskrev i How We Think (1910, reviderad 1933) reflekterande tänkande som en aktiv och noggrann prövning av en uppfattning, som börjar i en upplevd svårighet. Donald Schön skilde i The Reflective Practitioner (1983) mellan reflektion under handling och reflektion i efterhand, och kritiserade synen på professionell kunskap som enbart tillämpning av teori. David Kolb beskrev 1984 en lärcykel i fyra steg. Graham Gibbs föreslog 1988 i Learning by Doing en strukturerad genomgång i sex steg som blivit känd som Gibbs reflektionscykel.
+  en: John Dewey described reflective thinking in How We Think (1910, revised 1933) as an active and careful examination of a belief, starting from a felt difficulty. Donald Schön distinguished in The Reflective Practitioner (1983) between reflection-in-action and reflection-on-action, and criticised the view of professional knowledge as merely applying theory. David Kolb described a four-stage learning cycle in 1984. Graham Gibbs proposed in Learning by Doing (1988) a structured six-stage debriefing that has become known as Gibbs' reflective cycle.
+what:
+  sv: |
+    Reflekterande praktik innebär att man regelbundet och med en struktur tänker igenom situationer i arbetet för att lära av dem. Reflektion i efterhand kan följa några enkla steg: vad hände, vad tänkte och kände jag, vad gick bra och mindre bra, varför blev det så, vad har jag lärt mig och vad gör jag nästa gång. Reflektion under handling är att i stunden märka att något inte går som väntat och pröva ett annat sätt.
+
+    I offentlig verksamhet sker reflektion ofta i handledning – till exempel i socialtjänsten, skolan och vården – eller i kollegiala samtal. Poängen är inte att skriva en dagbok om känslor, utan att koppla erfarenheten till kunskap och till konkreta förändringar.
+  en: |
+    Reflective practice means regularly and with a structure thinking through situations at work in order to learn from them. Reflection-on-action can follow a few simple steps: what happened, what did I think and feel, what went well and less well, why did it turn out that way, what have I learned and what will I do next time. Reflection-in-action is noticing in the moment that something is not going as expected and trying another way.
+
+    In public services reflection often takes place in supervision – for example in social services, schools and health care – or in peer conversations. The point is not to keep a diary about feelings, but to connect experience to knowledge and to concrete changes.
+theory:
+  sv: |
+    Grunden är att professionell kunskap till stor del är tyst och situationsbunden: erfarna yrkespersoner gör mer än de kan säga. Reflektion gör en del av den kunskapen synlig och möjlig att pröva. Kolbs cykel beskriver lärande som en växling mellan konkret erfarenhet, reflekterande observation, begreppsliggörande och aktivt experimenterande. Deweys krav på att pröva en uppfattning mot dess grunder skiljer reflektion från att bara tänka tillbaka.
+  en: |
+    The basis is that professional knowledge is largely tacit and situated: experienced practitioners do more than they can say. Reflection makes some of that knowledge visible and open to testing. Kolb's cycle describes learning as alternating between concrete experience, reflective observation, abstract conceptualisation and active experimentation. Dewey's demand to examine a belief against its grounds distinguishes reflection from simply looking back.
+when:
+  sv:
+    - Efter en svår situation i arbetet, ett samtal som gick snett eller en händelse som överraskade.
+    - I handledning, kollegial handledning eller arbetsplatsträffar.
+    - Under praktik eller verksamhetsförlagd utbildning, när studenter ska koppla teori till praktik.
+    - När en yrkesgrupp vill utveckla sitt arbetssätt utifrån erfarenheter snarare än nya regler.
+  en:
+    - After a difficult situation at work, a conversation that went wrong or an event that surprised you.
+    - In supervision, peer supervision or team meetings.
+    - During placements or work-based training, when students must connect theory and practice.
+    - When a profession wants to develop its way of working from experience rather than new rules.
+not_when:
+  sv:
+    - En händelse behöver utredas som avvikelse, missförhållande eller arbetsskada – då gäller verksamhetens rutiner och regelverk.
+    - Någon är i kris eller behöver stöd – då är reflektion inte ersättning för stöd från chef, företagshälsovård eller vård.
+    - Problemet ligger i organisationen och reflektionen riskerar att lägga ansvaret på individen.
+  en:
+    - An event needs to be investigated as an incident, a serious deficiency or an occupational injury – the organisation's routines and regulations apply.
+    - Someone is in crisis or needs support – reflection does not replace support from a manager, occupational health or care.
+    - The problem lies in the organisation and reflection risks placing responsibility on the individual.
+steps:
+  sv:
+    - Välj en avgränsad situation och beskriv vad som hände, sakligt och utan att döma.
+    - Skriv vad du tänkte och kände i stunden, och vad andra kan ha tänkt.
+    - Värdera – vad fungerade och vad fungerade inte?
+    - Analysera varför – koppla till kunskap, regler, teori eller tidigare erfarenheter, och pröva alternativa förklaringar.
+    - Dra en slutsats om vad du lärt dig och vad du hade kunnat göra annorlunda.
+    - Gör en konkret plan för nästa gång och följ upp den.
+  en:
+    - Choose a well-defined situation and describe what happened, factually and without judging.
+    - Write what you thought and felt at the time, and what others may have thought.
+    - Evaluate – what worked and what did not?
+    - Analyse why – connect to knowledge, rules, theory or earlier experience, and test alternative explanations.
+    - Draw a conclusion about what you learned and what you could have done differently.
+    - Make a concrete plan for next time and follow it up.
+examples:
+  - context: public
+    title:
+      sv: Kollegial handledning i socialtjänsten
+      en: Peer supervision in social services
+    text:
+      sv: En socialsekreterare tar upp ett hembesök där en förälder blev arg och samtalet avbröts. Gruppen går igenom vad som hände och vad hon tänkte, och prövar olika förklaringar – tidpunkten, hur beskedet formulerades, förälderns tidigare erfarenheter av myndigheter. Slutsatsen blir att börja nästa besök med att förklara syftet och fråga vad föräldern vill ta upp. Uppgifter om familjen hålls anonyma i handledningen. (Fiktivt exempel.)
+      en: A social worker brings up a home visit where a parent became angry and the conversation was cut short. The group goes through what happened and what she thought, and tests different explanations – the timing, how the message was phrased, the parent's earlier experiences of authorities. The conclusion is to start the next visit by explaining the purpose and asking what the parent wants to raise. Information about the family is kept anonymous in supervision. (Fictional example.)
+  - context: public
+    title:
+      sv: Lärarstudent under verksamhetsförlagd utbildning
+      en: A student teacher on placement
+    text:
+      sv: En lärarstudent märker under en lektion att eleverna inte förstår instruktionen och ändrar den i stunden genom att visa ett exempel (reflektion under handling). Efteråt skriver hon en kort reflektion där hon kopplar händelsen till det kursen tagit upp om lösta exempel och planerar nästa lektion annorlunda. (Fiktivt exempel.)
+      en: A student teacher notices during a lesson that the students do not understand the instructions and changes them on the spot by showing an example (reflection-in-action). Afterwards she writes a short reflection connecting the event to what the course covered about worked examples and plans the next lesson differently. (Fictional example.)
+  - context: general
+    title:
+      sv: Projektledare efter en missad deadline
+      en: A project manager after a missed deadline
+    text:
+      sv: En projektledare går igenom varför en leverans blev försenad och upptäcker att hon tolkat kundens tystnad som godkännande. Hon inför en avstämning med uttryckligt besked vid varje delleverans.
+      en: A project manager goes through why a delivery was late and discovers she had interpreted the client's silence as approval. She introduces a check-in with explicit confirmation at each milestone.
+limitations:
+  sv:
+    - Effekten är svår att mäta, och mycket av forskningen bygger på självskattning.
+    - Reflektion kan bli en ritual – en text som skrivs för att uppfylla ett krav utan att något förändras.
+    - Bortser man från strukturella orsaker kan reflektion lägga ansvaret på individen.
+    - Reflektion kring känsliga situationer kräver trygghet i gruppen och skydd för uppgifter om enskilda.
+    - Modellerna är stöd för samtalet; att följa stegen mekaniskt garanterar inte insikt.
+  en:
+    - The effect is hard to measure, and much of the research relies on self-report.
+    - Reflection can become a ritual – a text written to meet a requirement without anything changing.
+    - Ignoring structural causes, reflection can place responsibility on the individual.
+    - Reflection on sensitive situations requires safety in the group and protection of information about individuals.
+    - The models support the conversation; following the steps mechanically does not guarantee insight.
+misreadings:
+  sv:
+    - "\"Reflektion är att berätta vad man känner.\" Känslor är ett steg, men analys och slutsatser om handling är kärnan."
+    - "\"Kolbs cykel visar att vi har olika lärstilar som undervisningen ska anpassas efter.\" Lärstilsinventariet har svag validitet, och matchning efter lärstil saknar belägg."
+    - "\"Gibbs cykel är en vetenskapligt prövad metod.\" Den är en struktur för genomgång, inte en effektprövad intervention."
+    - "\"Reflektion är detsamma som en avvikelseutredning.\" Avvikelser och missförhållanden hanteras enligt särskilda rutiner och regler."
+  en:
+    - "\"Reflection is describing your feelings.\" Feelings are one step, but analysis and conclusions for action are the core."
+    - "\"Kolb's cycle shows we have learning styles that teaching should match.\" The Learning Style Inventory has weak validity, and style matching lacks evidence."
+    - "\"Gibbs' cycle is a scientifically tested method.\" It is a structure for debriefing, not a tested intervention."
+    - "\"Reflection is the same as an incident investigation.\" Incidents and serious deficiencies are handled under specific routines and rules."
+complementary:
+  - method: double-loop-learning
+    why:
+      sv: När reflektionen visar att det är de underliggande antagandena och reglerna som behöver ändras, inte bara handlingen.
+      en: When reflection shows that the underlying assumptions and rules need to change, not just the action.
+  - method: deliberate-practice
+    why:
+      sv: När reflektionen pekar ut en färdighet som behöver övas med återkoppling.
+      en: When reflection identifies a skill that needs practice with feedback.
+  - method: psychological-safety
+    why:
+      sv: För att skapa förutsättningar för ärlig reflektion i grupp.
+      en: To create the conditions for honest reflection in a group.
+  - method: transfer-of-learning
+    why:
+      sv: När en utbildning ska kopplas till arbetet och reflektion används för att överföra den.
+      en: When training must be connected to work and reflection is used to transfer it.
+skills: [reflective-practice]
+sources: [dewey-1933-how-we-think, schon-1983-reflective-practitioner, kolb-1984-experiential-learning, gibbs-1988-learning-by-doing, coffield-2004-learning-styles]
+reading: [pashler-2008-learning-styles]
+trademark:
+  sv: Gibbs bok Learning by Doing finns som fri e-bok från Oxford Brookes University men utan öppen licens. Modellen beskrivs här med egna ord; diagram och frågelistor återges inte ordagrant.
+  en: Gibbs' book Learning by Doing is available as a free e-book from Oxford Brookes University but without an open licence. The model is described here in our own words; diagrams and question lists are not reproduced verbatim.
+example_prompts:
+  sv:
+    - Hjälp mig reflektera över ett samtal med en anhörig som gick dåligt.
+    - Lägg upp en kollegial handledning för vårt arbetslag i förskolan.
+    - Jag ska skriva en reflektion under min VFU – kan du ställa frågor som hjälper mig?
+  en:
+    - Guide me through a structured reflection on a meeting that went badly.
+    - Design a reflective supervision session for new nurses.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

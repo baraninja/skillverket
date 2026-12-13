@@ -1,0 +1,131 @@
+id: reverse-brainstorming
+area: creativity-innovation
+name:
+  sv: Omvänd brainstorming
+  en: Reverse brainstorming
+aka: [reverse brainstorming, negative brainstorming, worst possible idea, omvänd idégenerering]
+summary:
+  sv: Fråga hur problemet kunde göras värre eller hur målet säkert skulle misslyckas, och vänd sedan svaren till förslag att pröva.
+  en: Ask how the problem could be made worse or how the goal would surely fail, then turn the answers around into proposals to test.
+evidence:
+  type: heuristic
+  note:
+    sv: Omvänd brainstorming är en vanlig praktisk teknik utan känd upphovsperson och utan egna kontrollerade studier. Forskningen om brainstorming i allmänhet är däremot omfattande. Grupper som brainstormar muntligt ger färre och inte bättre idéer än lika många personer som arbetar var för sig (Diehl och Stroebe 1987; metaanalys av Mullen, Johnson och Salas 1991). Skriftliga varianter (brainwriting), där idéer först skrivs enskilt och sedan delas, minskar förlusten (Paulus och Yang 2000). Därför bör även omvänd brainstorming börja med enskilt skrivande.
+    en: Reverse brainstorming is a common practical technique with no known originator and no controlled studies of its own. Research on brainstorming in general, however, is extensive. Groups that brainstorm aloud produce fewer, and not better, ideas than the same number of people working alone (Diehl & Stroebe 1987; meta-analysis by Mullen, Johnson & Salas 1991). Written variants (brainwriting), where ideas are first written individually and then shared, reduce the loss (Paulus & Yang 2000). Reverse brainstorming should therefore also start with individual writing.
+origin:
+  sv: Brainstorming populariserades av Alex Osborn i Applied Imagination (1953). Den omvända varianten har ingen belagd upphovsperson; den förekommer i kreativitetslitteratur och handböcker från andra halvan av 1900-talet och framåt. Den påminner om inversion, att lösa ett problem baklänges, som har längre rötter.
+  en: Brainstorming was popularised by Alex Osborn in Applied Imagination (1953). The reverse variant has no documented originator; it appears in creativity literature and handbooks from the second half of the twentieth century onwards. It resembles inversion – solving a problem backwards – which has older roots.
+what:
+  sv: |
+    I stället för att fråga "hur löser vi det här?" frågar gruppen "hur skulle vi göra det värre?" eller "vad skulle vi göra om vi ville att det misslyckades?". Det är ofta lättare och roligare att komma på hur något kan förstöras, och svaren pekar på vad som faktiskt betyder något för resultatet.
+
+    Varje svar vänds sedan: om "skicka svar på krångligt språk" gör problemet värre, blir förslaget att skriva klart. Vissa vända svar ger självklara förslag, andra avslöjar sådant som organisationen faktiskt redan gör.
+  en: |
+    Instead of asking "how do we solve this?", the group asks "how would we make it worse?" or "what would we do if we wanted it to fail?". It is often easier and more enjoyable to think of how something could be ruined, and the answers point to what really matters for the result.
+
+    Each answer is then reversed: if "send replies in convoluted language" makes the problem worse, the proposal is to write plainly. Some reversed answers give obvious proposals; others reveal things the organisation is in fact already doing.
+theory:
+  sv: |
+    Tekniken bygger på samma tanke som inversion: att tänka på misslyckande gör orsakerna tydligare. Den sänker också tröskeln för deltagare som är tveksamma att föreslå nya idéer, eftersom "dåliga" idéer är målet. Forskningen om brainstorming visar att det viktigaste för produktiviteten är att minska produktionsblockering (att vänta på sin tur) och oro för att bli bedömd, vilket görs genom att skriva enskilt först. Omvänd brainstorming har ingen egen teori utöver detta.
+  en: |
+    The technique rests on the same idea as inversion: thinking about failure makes the causes clearer. It also lowers the threshold for participants who hesitate to propose new ideas, since "bad" ideas are the goal. Research on brainstorming shows that the main levers for productivity are reducing production blocking (waiting for one's turn) and fear of being judged, which is done by writing individually first. Reverse brainstorming has no theory of its own beyond this.
+when:
+  sv:
+    - Gruppen har svårt att komma igång med idéer eller är trött på vanlig brainstorming.
+    - Ni vill hitta vad som skapar ett problem i en tjänst ur användarens synvinkel.
+    - Ni vill göra ett idémöte lättare och mindre laddat.
+  en:
+    - The group finds it hard to get started on ideas or is tired of ordinary brainstorming.
+    - You want to find what creates a problem in a service from the user's point of view.
+    - You want to make an ideation session lighter and less charged.
+not_when:
+  sv:
+    - Ni behöver en systematisk riskanalys med sannolikhet och konsekvens – använd en riskmetod.
+    - Ämnet är så känsligt att "hur gör vi det värre" kan uppfattas som hån mot dem som drabbas.
+    - Ni behöver förklara varför ett problem uppstått; använd rotorsaksanalys.
+  en:
+    - You need a systematic risk analysis with likelihood and consequence – use a risk method.
+    - The topic is so sensitive that "how do we make it worse" could feel like mockery of those affected.
+    - You need to explain why a problem has arisen; use root cause analysis.
+steps:
+  sv:
+    - Formulera målet eller problemet konkret ("fler unga söker sommarjobb via kommunen").
+    - Vänd frågan – "hur skulle vi se till att ingen ung söker?".
+    - Låt alla skriva svar var för sig i några minuter, dela sedan och bygg vidare.
+    - Gruppera svaren och vänd vart och ett till ett förslag eller en kontrollfråga.
+    - Markera vilka av de "dåliga" sakerna som redan händer i dag – de är ofta de viktigaste fynden.
+    - Bedöm förslagen i ett eget steg och välj några att pröva.
+  en:
+    - State the goal or problem concretely ("more young people apply for summer jobs through the municipality").
+    - Reverse the question – "how would we make sure no young person applies?".
+    - Have everyone write answers individually for a few minutes, then share and build on each other's answers.
+    - Group the answers and turn each into a proposal or a check question.
+    - Mark which of the "bad" things are already happening today – they are often the most important findings.
+    - Evaluate the proposals in a separate step and choose a few to test.
+examples:
+  - context: public
+    title:
+      sv: Sommarjobb för unga
+      en: Summer jobs for young people
+    text:
+      sv: En kommuns arbetsmarknadsenhet frågar hur de skulle se till att ingen ung söker sommarjobb. Svaren blir bland annat "annonsera bara på kommunens webbplats", "kräv personligt brev", "svara först i juni". Två av dem visar sig redan stämma. Vända blir de förslag om att annonsera där unga finns, förenkla ansökan och ge besked tidigare. (Fiktivt exempel.)
+      en: A municipal employment unit asks how they would make sure no young person applies for a summer job. Answers include "advertise only on the municipal website", "require a cover letter", "reply only in June". Two of them turn out to be true already. Reversed, they become proposals to advertise where young people are, simplify the application and give decisions earlier. (Fictional example.)
+  - context: general
+    title:
+      sv: Ett möte som garanterat blir dåligt
+      en: A meeting that is guaranteed to fail
+    text:
+      sv: Ett team frågar hur veckomötet skulle bli så dåligt som möjligt. "Ingen agenda", "alla ärenden tas upp av alla" och "inga beslut skrivs ned" vänds till en kort agenda, rapportering i skrift före mötet och en beslutslista.
+      en: A team asks how its weekly meeting could be as bad as possible. "No agenda", "every item discussed by everyone" and "no decisions written down" are reversed into a short agenda, written reporting before the meeting and a decision log.
+limitations:
+  sv:
+    - Tekniken är inte utvärderad i egna studier; stödet gäller brainstorming i allmänhet.
+    - Vända svar blir ofta självklara och ger förbättringar snarare än nya lösningar.
+    - Muntlig brainstorming i grupp ger färre idéer än enskilt arbete; utan enskilt skrivande förloras mycket.
+    - Den ersätter inte en riskanalys eller en orsaksanalys.
+  en:
+    - The technique has not been evaluated in studies of its own; the support concerns brainstorming in general.
+    - Reversed answers are often obvious and yield improvements rather than new solutions.
+    - Spoken group brainstorming yields fewer ideas than individual work; without individual writing much is lost.
+    - It does not replace a risk analysis or a cause analysis.
+misreadings:
+  sv:
+    - "Det är inte belagt att brainstorming i grupp ger fler idéer än enskilt arbete – forskningen visar det motsatta för muntlig brainstorming."
+    - Omvänd brainstorming är inte en metod för att kritisera befintliga förslag; den genererar idéer.
+    - Ett vänt svar är ett förslag att pröva, inte en färdig åtgärd.
+  en:
+    - "It is not established that group brainstorming yields more ideas than individual work – research shows the opposite for spoken brainstorming."
+    - Reverse brainstorming is not a method for criticising existing proposals; it generates ideas.
+    - A reversed answer is a proposal to test, not a finished measure.
+complementary:
+  - method: inversion
+    why:
+      sv: Den analytiska släktingen – vänd ett mål till vad som skulle garantera misslyckande och använd det för att granska en plan.
+      en: The analytical relative – turn a goal into what would guarantee failure and use that to examine a plan.
+  - method: pre-mortem
+    why:
+      sv: När frågan gäller en specifik plan som ska genomföras och dess troliga orsaker till misslyckande.
+      en: When the question concerns a specific plan to be implemented and its likely causes of failure.
+  - method: lateral-thinking
+    why:
+      sv: När gruppen behöver mer än omvändning – provokation och slumpmässig ingång.
+      en: When the group needs more than reversal – provocation and random entry.
+  - method: five-whys
+    why:
+      sv: När ett "dåligt" svar visar sig redan vara verklighet och orsaken behöver utredas.
+      en: When a "bad" answer turns out already to be reality and its cause needs investigating.
+skills: [lateral-thinking]
+sources: [osborn-1953-applied-imagination, diehl-stroebe-1987, mullen-johnson-salas-1991-brainstorming-meta, paulus-yang-2000-idea-generation]
+example_prompts:
+  sv:
+    - Gör en omvänd brainstorming om hur vi skulle få medborgardialogen att misslyckas.
+    - Hur skulle vi se till att ingen använder vår nya e-tjänst? Vänd sedan svaren till förslag.
+  en:
+    - Run a reverse brainstorm on how to make our onboarding as confusing as possible, then flip the answers.
+    - How would we guarantee that nobody reads our newsletter? Turn that into ideas.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

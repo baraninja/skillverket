@@ -1,0 +1,47 @@
+id: steelman-reviewer
+version: 0.1.0
+name:
+  sv: Starkaste motargumentet (steelmanning)
+  en: Steelman Reviewer
+summary:
+  sv: Återge en motståndares eller kritikers ståndpunkt i dess starkaste rättvisa form innan den bemöts – med tydlig gräns mellan vad de säger och vad som är rekonstruktion – och hitta de frågor oenigheten egentligen hänger på.
+  en: Restate an opponent's or critic's position in its strongest fair form before answering it – clearly separating what they say from reconstruction – and find the questions the disagreement really turns on.
+category: method-library
+tags: [steelman, steelmanning, principle of charity, välvillig tolkning, Rapoport's rules, ideological Turing test, straw man, halmgubbe, motargument, counter-argument, remissvar, bemöta kritik, debatt, oenighet]
+audiences: [utredare, analytiker, chefer, politiker, kommunikatorer, forskare, studenter]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vad är det starkaste argumentet mot att slå ihop våra två gymnasieskolor?
+  - Hjälp oss förstå remissinstansernas invändningar i sin starkaste form innan vi skriver propositionstexten.
+  - Är vi rättvisa mot kritikerna i det här debattinlägget?
+  - Steelman the case against a four-day working week for our agency.
+inputs:
+  - The position, critique or objections to reconstruct (text or summary)
+  - The user's own position (optional)
+outputs:
+  - Position as stated, charitable reading and labelled strongest version
+  - Points of agreement and cruxes (fact, value, framing)
+  - Remaining vulnerabilities and implications for the response
+  - Fairness review of portrayals of opposing views
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: General thinking method. The skill must not attribute positions to organisations or persons that are not evident from the material, and must keep its own reconstruction separate from what others said.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [wilson-1959-substances-without-substrata, quine-1960-word-and-object, iep-davidson-language, dennett-2013-intuition-pumps, rapoport-1960-fights-games-debates, caplan-2011-ideological-turing-test, aikin-casey-2011-straw-weak-hollow, wiktionary-steelman, nemeth-2001-authentic-dissent]
+upstream: []
+related: [red-team-reviewer, competing-hypotheses-analyst, perspective-taking, cognitive-bias-reviewer, feynman-reviewer, faktagranskning, intressentanalys]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Implements steelmanning."}

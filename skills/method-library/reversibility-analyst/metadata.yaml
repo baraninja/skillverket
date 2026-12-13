@@ -1,0 +1,46 @@
+id: reversibility-analyst
+version: 0.1.0
+name:
+  sv: Reversibilitetsanalys
+  en: Reversibility Analyst
+summary:
+  sv: Bedöm hur svårt det är att backa från ett beslut – för organisationen och för dem som berörs – och anpassa utredning, förankring och utformning efter svaret.
+  en: Judge how hard it is to back out of a decision – for the organisation and for those affected – and fit analysis, consultation and design to the answer.
+category: method-library
+tags: [reversibility, reversibilitet, irreversibility, oåterkallelig, one-way door, two-way door, envägsdörr, option value, optionsvärde, real options, precautionary principle, försiktighetsprincipen, pilot, etappvis, lock-in, inlåsning]
+audiences: [chefer, utredare, analytiker, projektledare, verksamhetsutvecklare, politiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hur reversibelt är beslutet att lägga ner fritidsgården?
+  - Behöver det här beslutet gå till ledningsgruppen, eller kan vi pröva oss fram?
+  - Is this a one-way or a two-way door decision?
+  - We're too slow with small decisions. How do we sort which ones need the full process?
+inputs:
+  - The decision and its options
+  - What is known about costs, contracts, assets and those affected (optional)
+outputs:
+  - Reversibility profile per option, including permanent losses and who bears them
+  - Cost of waiting
+  - Recommended process level and ways to make the decision more reversible
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: Thinking support for fitting the decision process. Does not change mandates, delegation or required consultation and assessments; highlights irreversibility for affected individuals.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [bezos-2016-amazon-shareholder-letter, arrow-fisher-1974-irreversibility, henry-1974-irreversibility-effect, dixit-pindyck-1994-investment-under-uncertainty, un-1992-rio-declaration, ec-2000-precautionary-principle]
+upstream: []
+related: [decision-tree-analyst, pre-mortem-analyst, second-order-thinker, robust-decision-making, opportunity-cost-analyst, riskanalys, konsekvensanalys, beslutsunderlag, investeringsbedomning]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version."}

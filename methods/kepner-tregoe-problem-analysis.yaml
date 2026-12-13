@@ -1,0 +1,140 @@
+id: kepner-tregoe-problem-analysis
+area: problem-diagnosis
+name:
+  sv: Problemspecifikation (är/är inte)
+  en: Problem specification (is / is not)
+aka: [Kepner-Tregoe problem analysis, KT problem analysis, IS / IS NOT analysis, Är/är inte-analys]
+summary:
+  sv: Specificera en avvikelse noggrant genom att jämföra var, när, hur och i vilken omfattning problemet finns med var det rimligen kunde finnas men inte gör det, och pröva sedan tänkbara orsaker mot hela specifikationen.
+  en: Specify a deviation precisely by comparing where, when, how and to what extent the problem occurs with where it could plausibly occur but does not, then test possible causes against the whole specification.
+evidence:
+  type: practice
+  note:
+    sv: Metoden är beprövad praxis med lång användning inom industri, IT-drift och teknisk felsökning sedan 1960-talet, och är beskriven i Kepner och Tregoes böcker. Det finns få oberoende jämförande studier av effekten. Logiken – att en orsak måste förklara både var problemet finns och var det inte finns – är ett sunt sätt att eliminera hypoteser och överensstämmer med allmän vetenskaplig metod, men det gör inte metoden empiriskt belagd i sig.
+    en: The method is established practice with long use in industry, IT operations and technical troubleshooting since the 1960s, and is described in Kepner and Tregoe's books. There are few independent comparative studies of its effect. Its logic – that a cause must explain both where the problem is and where it is not – is a sound way of eliminating hypotheses and consistent with general scientific method, but that does not make the method empirically proven in itself.
+origin:
+  sv: Charles H. Kepner och Benjamin B. Tregoe utvecklade metoden i slutet av 1950-talet, efter studier av hur chefer och beslutsfattare faktiskt löste problem, och beskrev den i The Rational Manager (McGraw-Hill, 1965) och The New Rational Manager (1981). De grundade konsultföretaget Kepner-Tregoe, Inc., som utbildar i metoden. Skillverket beskriver specifikationslogiken med egna ord och använder ett generiskt namn.
+  en: Charles H. Kepner and Benjamin B. Tregoe developed the method in the late 1950s, after studying how managers and decision-makers actually solved problems, and described it in The Rational Manager (McGraw-Hill, 1965) and The New Rational Manager (1981). They founded the consulting firm Kepner-Tregoe, Inc., which trains people in the method. Skillverket describes the specification logic in its own words and uses a generic name.
+what:
+  sv: |
+    Metoden är till för avvikelser: något fungerar inte som förväntat och orsaken är okänd. I stället för att genast gissa orsaker beskriver man problemet så exakt att orsaken nästan pekas ut av beskrivningen. Avvikelsen specificeras i fyra dimensioner – vad (vilket objekt och vilket fel), var (var i processen, organisationen eller geografin), när (när det började, hur ofta, i vilket skede) och omfattning (hur mycket, hur många, trend).
+
+    För varje dimension ställs det som *är* mot det som *inte är* – det närmaste jämförbara som kunde ha haft problemet men inte har det. Vad som skiljer det som är från det som inte är (särdrag), och vad som har ändrats i eller kring dessa särdrag, ger de mest sannolika orsakerna. Varje tänkbar orsak prövas sedan mot hela specifikationen: förklarar den både det som är och det som inte är?
+  en: |
+    The method is for deviations: something is not working as expected and the cause is unknown. Instead of guessing causes at once, the problem is described so precisely that the description almost points to the cause. The deviation is specified in four dimensions – what (which object and which defect), where (where in the process, organisation or geography), when (when it started, how often, at what stage) and extent (how much, how many, trend).
+
+    For each dimension what *is* affected is set against what *is not* – the closest comparable thing that could have the problem but does not. What distinguishes the is from the is not (distinctions), and what has changed in or around those distinctions, yields the most likely causes. Each possible cause is then tested against the whole specification: does it explain both the is and the is not?
+theory:
+  sv: |
+    Logiken är eliminativ: en hypotes som inte kan förklara ett fastställt faktum, särskilt ett "är inte", kan läggas åt sidan. Jämförelsen med ett närliggande fall som inte har problemet fungerar som en naturlig kontrollgrupp och skyddar mot att man fastnar för den första plausibla förklaringen. Fokus på förändringar bygger på antagandet att något som fungerat tidigare har slutat fungera för att något ändrats.
+  en: |
+    The logic is eliminative: a hypothesis that cannot explain an established fact, especially an "is not", can be set aside. The comparison with a nearby case that does not have the problem works as a natural control and guards against seizing on the first plausible explanation. The focus on changes rests on the assumption that something that used to work has stopped working because something changed.
+when:
+  sv:
+    - Något som fungerat har börjat fungera sämre och orsaken är okänd – fel i utbetalningar, återkommande IT-störningar, ökade avvikelser på en enhet.
+    - Det finns många gissningar om orsaken och man behöver ett sätt att pröva dem.
+    - Problemet finns på vissa ställen eller tider men inte på andra.
+  en:
+    - Something that used to work has started to work less well and the cause is unknown – payment errors, recurring IT outages, more incidents in one unit.
+    - There are many guesses about the cause and you need a way to test them.
+    - The problem occurs in some places or at some times but not others.
+not_when:
+  sv:
+    - Det finns ingen tydlig avvikelse från ett förväntat läge, eller målet är att skapa något nytt.
+    - Problemet har aldrig fungerat (ingen förändring att hitta) – då behövs design- eller processanalys.
+    - Många samverkande orsaker utan en tydlig gräns mellan är och är inte – använd systemanalys.
+  en:
+    - There is no clear deviation from an expected state, or the goal is to create something new.
+    - It has never worked (no change to find) – design or process analysis is needed instead.
+    - Many interacting causes with no clear boundary between is and is not – use systems analysis.
+steps:
+  sv:
+    - Formulera avvikelsen i en mening – vilket objekt har vilket fel, jämfört med vilket förväntat läge.
+    - Specificera vad, var, när och omfattning – för varje dimension både vad som är och vad som rimligen kunde vara men inte är.
+    - Skilj fastställda fakta från antaganden och markera vad som behöver kontrolleras.
+    - Ta fram särdrag – vad är speciellt för det som är, jämfört med det som inte är?
+    - Ta fram förändringar – vad har ändrats i eller kring varje särdrag, och när?
+    - Formulera tänkbara orsaker utifrån särdrag och förändringar, och pröva var och en mot hela specifikationen.
+    - Välj den orsak som förklarar flest fakta med minst antaganden, och verifiera den i verkligheten innan åtgärd.
+  en:
+    - State the deviation in one sentence – which object has which defect, compared with which expected state.
+    - Specify what, where, when and extent – for each dimension both what is and what plausibly could be but is not.
+    - Separate established facts from assumptions and mark what needs checking.
+    - Draw out distinctions – what is special about the is, compared with the is not?
+    - Draw out changes – what has changed in or around each distinction, and when?
+    - Formulate possible causes from the distinctions and changes, and test each against the whole specification.
+    - Choose the cause that explains the most facts with the fewest assumptions, and verify it in reality before acting.
+examples:
+  - context: public
+    title:
+      sv: Felaktiga utbetalningar av bostadsbidrag
+      en: Incorrect housing allowance payments
+    text:
+      sv: En handläggningsenhet ser fler felaktiga utbetalningar. Specifikationen visar att felen ÄR i ärenden med retroaktiv ändring, på ett av två kontor, sedan mars, men INTE i nya ärenden, INTE på det andra kontoret och INTE före mars. Särdraget är att det första kontoret använder en ny genväg i systemet; förändringen är en systemuppdatering i mars. Hypotesen "för lite personal" förklarar inte varför det andra kontoret, med samma bemanning, inte har felen och kan läggas åt sidan. Orsaken verifieras med stickprov innan rutinen ändras. (Fiktivt exempel.)
+      en: A case-processing unit sees more incorrect payments. The specification shows that the errors ARE in cases with retroactive changes, at one of two offices, since March, but NOT in new cases, NOT at the other office and NOT before March. The distinction is that the first office uses a new shortcut in the system; the change is a system update in March. The hypothesis "too few staff" does not explain why the other office, with the same staffing, has no errors and can be set aside. The cause is verified with a sample before the routine is changed. (Fictional example.)
+  - context: general
+    title:
+      sv: Återkommande nätverksavbrott
+      en: Recurring network outages
+    text:
+      sv: Avbrotten sker på en våning, vardagar mellan 9 och 10, sedan två veckor. De sker inte på andra våningar eller på helger. Förändringen som stämmer med alla fakta är ett nytt schemalagt säkerhetskopieringsjobb – inte den gamla routern som alla misstänkte.
+      en: The outages occur on one floor, on weekdays between 9 and 10, for the past two weeks. They do not occur on other floors or at weekends. The change that fits all the facts is a new scheduled backup job – not the old router everyone suspected.
+limitations:
+  sv:
+    - Metoden förutsätter en tydlig avvikelse och fungerar bäst när det finns en orsak eller en dominerande orsak.
+    - Specifikationen blir aldrig bättre än faktaunderlaget; luckor fylls lätt med antaganden.
+    - Problem som byggs upp gradvis, utan en tydlig förändring, är svåra att fånga.
+    - Den säger lite om organisatoriska och kulturella orsaker bakom den tekniska orsaken – kombinera med rotorsaksanalys.
+    - Metoden kan bli en ifyllnadsövning om "är inte" väljs slentrianmässigt i stället för som det närmaste jämförbara fallet.
+  en:
+    - The method assumes a clear deviation and works best when there is one cause or one dominant cause.
+    - The specification is never better than the facts; gaps are easily filled with assumptions.
+    - Problems that build up gradually, without a clear change, are hard to capture.
+    - It says little about organisational and cultural causes behind the technical cause – combine with root cause analysis.
+    - The method can become a form-filling exercise if the "is not" is chosen carelessly rather than as the closest comparable case.
+misreadings:
+  sv:
+    - "\"Är inte\" betyder allt som inte har problemet. Det ska vara det närmaste jämförbara – samma typ av ärende, ett närliggande kontor, perioden strax före."
+    - "\"Den mest sannolika orsaken är bevisad.\" Den är den hypotes som bäst passar fakta och ska verifieras innan man agerar."
+    - "\"Metoden passar alla problem.\" Den är till för avvikelser med okänd orsak, inte för val mellan alternativ eller planering."
+    - "\"Man måste använda företagets formulär.\" Logiken går att använda med egna anteckningar; formulären är företagets material."
+  en:
+    - "\"Is not\" means everything that does not have the problem. It should be the closest comparable – the same type of case, a nearby office, the period just before."
+    - "\"The most probable cause is proven.\" It is the hypothesis that best fits the facts and must be verified before acting."
+    - "\"The method fits every problem.\" It is for deviations with an unknown cause, not for choosing between options or planning."
+    - "\"You have to use the company's forms.\" The logic can be used with your own notes; the forms are the company's material."
+complementary:
+  - method: problem-framing
+    why:
+      sv: Först, när det är oklart om det över huvud taget är en avvikelse eller vilket problemet är.
+      en: First, when it is unclear whether there is a deviation at all or what the problem is.
+  - method: five-whys
+    why:
+      sv: Efteråt, för att fråga varför den verifierade orsaken kunde uppstå i systemet.
+      en: Afterwards, to ask why the verified cause could arise in the system.
+  - method: ishikawa-diagram
+    why:
+      sv: När det behövs en bred inventering av tänkbara orsaker att pröva mot specifikationen.
+      en: When a broad inventory of possible causes is needed to test against the specification.
+  - method: analysis-of-competing-hypotheses
+    why:
+      sv: När flera hypoteser ska vägas systematiskt mot ett större och osäkrare underlag.
+      en: When several hypotheses must be weighed systematically against a larger and less certain body of evidence.
+skills: [problem-specification]
+sources: [kepner-tregoe-1965-rational-manager, kepner-tregoe-1981-new-rational-manager]
+trademark:
+  sv: Kepner-Tregoe och KT är varumärken som tillhör Kepner-Tregoe, Inc. Skillverket använder ett generiskt namn (problemspecifikation) och beskriver logiken med egna ord. Metodsidan och skillen är inte godkända av eller knutna till Kepner-Tregoe, Inc., och företagets arbetsblad och utbildningsmaterial återges inte.
+  en: Kepner-Tregoe and KT are trademarks of Kepner-Tregoe, Inc. Skillverket uses a generic name (problem specification) and describes the logic in its own words. The method page and skill are not endorsed by or affiliated with Kepner-Tregoe, Inc., and the company's worksheets and training material are not reproduced.
+example_prompts:
+  sv:
+    - Hjälp mig specificera problemet med de felaktiga fakturorna med är/är inte innan vi gissar orsaker.
+    - Vi tror att problemet beror på det nya systemet. Pröva det mot fakta.
+  en:
+    - Do an is / is not specification for our recurring login failures.
+    - Which of these three suspected causes fits all the facts?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

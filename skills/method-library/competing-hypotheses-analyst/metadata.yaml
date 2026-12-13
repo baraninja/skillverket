@@ -1,0 +1,46 @@
+id: competing-hypotheses-analyst
+version: 0.1.0
+name:
+  sv: Analys av konkurrerande hypoteser
+  en: Competing Hypotheses Analyst
+summary:
+  sv: Jämför flera förklaringar i en matris, bedöm vilka belägg som verkligen skiljer dem åt och pröva att förkasta hypoteser – med basnivåer, viktning och ärlig redovisning av metodens begränsningar.
+  en: Compare several explanations in a matrix, judge which evidence really distinguishes them and try to reject hypotheses – with base rates, weighting and an honest account of the method's limits.
+category: method-library
+tags: [ACH, analysis of competing hypotheses, konkurrerande hypoteser, Heuer, diagnosticity, diagnosticitet, hypotheses, hypoteser, alternative explanations, alternativa förklaringar, structured analytic techniques, strukturerad analys, matris]
+audiences: [utredare, analytiker, forskare, chefer, kvalitetsutvecklare, informationssakerhetsspecialister]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vi har fyra möjliga förklaringar till att kostnaderna ökat. Gör en ACH-matris.
+  - Vilka belägg skiljer egentligen våra hypoteser åt?
+  - Pröva vår förklaring mot alternativen innan vi går till nämnden.
+  - Run an analysis of competing hypotheses on why the pilot failed.
+inputs:
+  - The question and any hypotheses already considered
+  - Evidence, data, reports and assumptions, with sources where known
+outputs:
+  - Hypotheses-by-evidence matrix with diagnosticity and credibility
+  - Tentative ranking of all hypotheses in calibrated terms, with sensitivity to linchpin items
+  - Indicators to watch and evidence to collect
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: medel
+  notes: Analyses can influence decisions about resources and, when hypotheses concern people, investigations. The result supports human judgement and investigation under applicable rules; it is not a finding about individuals. Experimental evidence does not show a debiasing effect.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [heuer-1999-psychology-intelligence-analysis, heuer-pherson-2011-structured-analytic-techniques, lehner-2008-confirmation-bias-ach, dhami-2019-ach, karvetski-mandel-2020-ach-coherence, whitesmith-2020-cognitive-bias-ach, wilcox-mandel-2024-ach-review, phia-2025-probability-yardstick]
+upstream: []
+related: [bayesian-reviewer, popper-reviewer, red-team-reviewer, causal-reasoning-reviewer, cognitive-bias-reviewer, epistemic-reviewer, rotorsaksanalys, kallkritik]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library."}

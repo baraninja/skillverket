@@ -1,0 +1,46 @@
+id: reflective-practice
+version: 0.1.0
+name:
+  sv: Reflekterande praktik
+  en: Reflective Practice
+summary:
+  sv: Leder en strukturerad reflektion över en arbetssituation – från beskrivning och känslor till analys och en konkret plan – och utformar kollegial handledning.
+  en: Guides structured reflection on a work situation – from description and feelings to analysis and a concrete plan – and designs peer supervision sessions.
+category: method-library
+tags: [reflective practice, reflekterande praktik, reflektion, reflection, Schön, Kolb, Gibbs, kollegial handledning, peer supervision, handledning, VFU, debrief, erfarenhetslärande, experiential learning]
+audiences: [medarbetare, larare, studenter, chefer, pedagoger, handlaggare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig reflektera över ett samtal med en anhörig som gick dåligt.
+  - Lägg upp en kollegial handledning för vårt arbetslag i förskolan.
+  - Guide me through a structured reflection on a meeting that went badly.
+  - Design a reflective supervision session for new nurses.
+inputs:
+  - A situation described without identifying details
+  - Purpose and group (for session design)
+outputs:
+  - Stage-by-stage reflection questions
+  - Summary with insight, alternative explanations and action plan
+  - Peer supervision session design
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: Learning support. Not incident investigation, crisis support or therapy. Asks users to anonymise information about clients and colleagues.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [dewey-1933-how-we-think, schon-1983-reflective-practitioner, kolb-1984-experiential-learning, gibbs-1988-learning-by-doing, coffield-2004-learning-styles, pashler-2008-learning-styles]
+upstream: []
+related: [deliberate-practice, double-loop-learning, psychological-safety, transfer-of-learning, rotorsaksanalys]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version."}

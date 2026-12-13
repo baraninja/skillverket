@@ -1,0 +1,17 @@
+id: wagenmakers-2012-confirmatory-research
+title: An agenda for purely confirmatory research
+author_org: Wagenmakers, E.-J., Wetzels, R., Borsboom, D., van der Maas, H. L. J. & Kievit, R. A. – Perspectives on Psychological Science 7(6), 632–638
+url: https://doi.org/10.1177/1745691612463078
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2012'
+version: null
+license_or_reuse: Publisher article – copyrighted; summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [hypothesis-design]
+supports_claims:
+- Analyses are confirmatory only if they were specified before the data were seen; all others should be labelled exploratory
+- Exploratory analysis is legitimate and valuable but cannot be evaluated with the same statistical standards as confirmatory tests
+limitations: Written from psychology's replication debate; the strict dichotomy is debated. Bibliographic record and abstract checked in this session.
+verification_status: partially-verified

@@ -1,0 +1,146 @@
+id: psychological-safety
+area: organizational-thinking
+also_areas: [negotiation-collaboration]
+name:
+  sv: Psykologisk trygghet
+  en: Psychological safety
+aka: [Team psychological safety, Psykologisk säkerhet]
+summary:
+  sv: Förstå vilka förhållanden i en arbetsgrupp som gör det tryggt eller riskabelt att fråga, säga emot, be om hjälp och rapportera fel – och vad ledare och organisation kan ändra.
+  en: Understand which conditions in a team make it safe or risky to ask, disagree, ask for help and report errors – and what leaders and the organisation can change.
+evidence:
+  type: empirical
+  note:
+    sv: Begreppet är väl beforskat. En systematisk översikt (Newman med flera 2017), en metaanalys av 136 urval (Frazier med flera 2017) och flera forskningsöversikter visar samstämmiga samband mellan psykologisk trygghet och lärande beteenden, att medarbetare säger ifrån, rapporterar fel och presterar. De flesta studier är tvärsnittsstudier med enkäter, så beläggen för att särskilda ledaråtgärder orsakar högre trygghet är svagare. Googles Project Aristotle är en intern företagsstudie och inte granskad forskning. Själva analysstödet i Skillverket är en tillämpning av forskningen och har inte utvärderats.
+    en: The construct is well researched. A systematic review (Newman et al. 2017), a meta-analysis of 136 samples (Frazier et al. 2017) and several research reviews show consistent associations between psychological safety and learning behaviour, speaking up, error reporting and performance. Most studies are cross-sectional surveys, so the evidence that specific leader actions cause higher safety is weaker. Google's Project Aristotle is an internal company study, not peer-reviewed research. Skillverket's analysis procedure is an application of the research and has not itself been evaluated.
+origin:
+  sv: William Kahn beskrev 1990 psykologisk trygghet som en av förutsättningarna för engagemang i arbetet. Amy Edmondson vid Harvard Business School definierade 1999 begreppet på gruppnivå i artikeln "Psychological safety and learning behavior in work teams" (Administrative Science Quarterly) – en studie av 51 arbetslag i ett tillverkningsföretag. Edmondson och Zhike Lei sammanfattade forskningen 2014. Begreppet blev brett känt efter att Google 2015 publicerade resultat från sin interna studie Project Aristotle.
+  en: William Kahn described psychological safety in 1990 as one of the conditions for engagement at work. Amy Edmondson at Harvard Business School defined the construct at team level in 1999 in "Psychological safety and learning behavior in work teams" (Administrative Science Quarterly) – a study of 51 work teams in a manufacturing company. Edmondson and Zhike Lei reviewed the research in 2014. The construct became widely known after Google published results from its internal Project Aristotle study in 2015.
+what:
+  sv: |
+    Psykologisk trygghet är en gemensam uppfattning i en grupp om att det är tryggt att ta mellanmänskliga risker: att ställa frågor, erkänna misstag, be om hjälp, säga emot och komma med nya idéer utan att bli förödmjukad eller straffad. Det handlar om gruppens klimat, inte om enskilda personers egenskaper.
+
+    Som metod används begreppet för att gå igenom de förhållanden som påverkar klimatet – ledarens beteende, hur arbetet beskrivs, status och hierarkier, tydlighet, hur misstag och dåliga nyheter tas emot, organisationens sammanhang och om det finns tid och forum för att lyfta problem – och för att planera konkreta ledarbeteenden och rutiner som går att följa upp.
+  en: |
+    Psychological safety is a shared belief in a group that it is safe to take interpersonal risks: to ask questions, admit mistakes, ask for help, disagree and offer new ideas without being humiliated or punished. It is about the group's climate, not about individual traits.
+
+    As a method, the construct is used to go through the conditions that shape the climate – leader behaviour, how the work is framed, status and hierarchy, clarity, how mistakes and bad news are received, the organisational context and whether there is time and a forum for raising problems – and to plan concrete leader behaviours and routines that can be followed up.
+theory:
+  sv: |
+    Edmondsons grundtanke är att lärande i grupper kräver beteenden som är mellanmänskligt riskabla. När gruppen uppfattar att riskerna är låga ökar lärande beteenden – att söka återkoppling, diskutera fel, pröva nytt – och de i sin tur hänger samman med prestation. Trygghet är inte detsamma som låga krav: forskningen beskriver trygghet och tydliga förväntningar som komplement. Utan krav kan trygghet bli bekvämlighet, och krav utan trygghet ger oro och tystnad.
+  en: |
+    Edmondson's core idea is that learning in groups requires behaviours that are interpersonally risky. When a group perceives the risks as low, learning behaviours increase – seeking feedback, discussing errors, trying new things – and these in turn are associated with performance. Safety is not the same as low standards: the research describes safety and clear expectations as complements. Without demands, safety can turn into comfort; demands without safety produce anxiety and silence.
+when:
+  sv:
+    - Det är tyst på möten, fel upptäcks sent eller invändningar kommer bara fram i korridoren.
+    - En ny eller omorganiserad grupp ska komma igång, eller en grupp ska gå vidare efter en allvarlig händelse.
+    - En chef vill pröva sitt eget sätt att bjuda in till synpunkter och ta emot dåliga nyheter.
+  en:
+    - Meetings are quiet, errors surface late or objections only come out in the corridor.
+    - A new or reorganised team is starting, or a team must move on after a serious incident.
+    - A manager wants to check their own way of inviting input and receiving bad news.
+not_when:
+  sv:
+    - Du behöver mäta tryggheten eller arbetsmiljön – det kräver en enkät eller en strukturerad undersökning.
+    - Det handlar om kränkande särbehandling, hot eller misstänkta oegentligheter – det ska hanteras formellt av arbetsgivaren.
+    - Problemet är tydligt något annat, till exempel brist på resurser eller kunskap, och gruppklimatet fungerar.
+  en:
+    - You need to measure safety or the work environment – that requires a survey or structured inquiry.
+    - The issue is harassment, threats or suspected misconduct – these must be handled formally by the employer.
+    - The problem is clearly something else, such as lack of resources or knowledge, and the team climate works.
+steps:
+  sv:
+    - Beskriv vilket beteende som saknas eller finns – frågor, felrapportering, invändningar, att be om hjälp – och skilj iakttagelser från tolkningar.
+    - Kontrollera att det inte gäller kränkningar eller oegentligheter som kräver formell hantering.
+    - Gå igenom förhållandena – ledarens beteende, hur arbetet beskrivs, status och hierarkier, tydlighet, hur misstag tas emot, organisationens sammanhang, tid och forum.
+    - Pröva andra förklaringar till tystnaden, till exempel att inget händer när man säger något, tidsbrist eller okunskap om rutinen.
+    - Välj några konkreta ledarbeteenden – bjuda in, visa egen osäkerhet, tacka för dåliga nyheter, återkoppla vad som hände med synpunkterna.
+    - Inför rutiner som inte hänger på personer, till exempel risker som stående punkt och genomgångar utan skuldfördelning.
+    - Bestäm hur förändringen ska följas upp med iakttagbara tecken och, vid behov, en enkät med sammanställda resultat.
+  en:
+    - Describe which behaviour is missing or present – questions, error reporting, objections, asking for help – and separate observations from interpretations.
+    - Check that the issue is not harassment or misconduct that requires formal handling.
+    - Go through the conditions – leader behaviour, framing of the work, status and hierarchy, clarity, response to mistakes, organisational context, time and forum.
+    - Test other explanations for the silence, for example that nothing happens when people speak, lack of time or not knowing the routine.
+    - Choose a few concrete leader behaviours – inviting input, showing own uncertainty, thanking people for bad news, reporting back on what happened to input.
+    - Introduce routines that do not depend on individuals, such as risks as a standing agenda item and blameless reviews.
+    - Decide how change will be followed up with observable signs and, if needed, a survey with aggregated results.
+examples:
+  - context: public
+    title:
+      sv: Sena avvikelserapporter i hemtjänsten
+      en: Late incident reports in home care
+    text:
+      sv: En ny enhetschef i hemtjänsten märker att läkemedelsavvikelser rapporteras sent och att bara erfarna medarbetare pratar på mötena. Genomgången visar att en historia om en kollega som "hängdes ut" efter en rapport lever kvar, att mötena mest är information och att nyanställda inte känner till rutinen. Chefen börjar varje möte med frågan om vad som varit svårt, tackar för avvikelserapporter innan de diskuteras och inför en kort genomgång utan skuldfördelning varje månad. Efter tre månader följer chefen upp om avvikelser rapporteras tidigare. Förändringen dokumenteras i det systematiska arbetsmiljöarbetet tillsammans med skyddsombudet. (Fiktivt exempel.)
+      en: A new home-care manager notices that medication incidents are reported late and that only experienced staff speak in meetings. The review shows that a story about a colleague who was "singled out" after a report still circulates, that meetings are mostly information items, and that new staff do not know the routine. The manager starts each meeting by asking what has been difficult, thanks people for incident reports before discussing them, and introduces a short blameless review each month. After three months the manager checks whether incidents are reported earlier. The change is documented in the systematic work-environment management together with the safety representative. (Fictional example.)
+  - context: public
+    title:
+      sv: Ett team som redan fungerar
+      en: A team that already works this way
+    text:
+      sv: I ett team av socialsekreterare börjar den som drar ett ärende med vad hen är osäker på, chefen frågar "vad missar vi?" och varje avvikelse följs av en genomgång av rutinen. Analysen bekräftar att arbetssättet stämmer med det forskningen förknippar med psykologisk trygghet och föreslår bara hur det kan skyddas vid personalbyten. (Fiktivt exempel.)
+      en: In a team of social workers, whoever presents a case starts with what they are unsure about, the manager asks "what are we missing?" and every incident is followed by a review of the routine. The analysis confirms that the way of working matches what the research associates with psychological safety and only suggests how to protect it during staff changes. (Fictional example.)
+  - context: general
+    title:
+      sv: Buggar som alla kände till
+      en: Bugs everyone knew about
+    text:
+      sv: I ett utvecklingsteam dyker fel upp i produktion som flera i teamet redan kände till. Retrospektiven är korta och artiga. Genomgången visar att den senaste som tog upp ett problem fick ansvaret för att lösa det över helgen. Teamet inför genomgångar utan skuldfördelning och en stående punkt för risker, och teamledaren slutar fördela extraarbete till den som lyfter problem.
+      en: In a software team, bugs reach production that several people already knew about. Retrospectives are short and polite. The review shows that the last person to raise a problem was made to fix it over the weekend. The team introduces blameless reviews and a standing risk item, and the team lead stops assigning extra work to whoever raises a problem.
+limitations:
+  sv:
+    - En beskrivning från en person är ingen mätning. Tryggheten kan bara mätas med enkät eller strukturerad undersökning, och även då är det en uppfattning vid en viss tidpunkt.
+    - Forskningen bygger mest på tvärsnittsstudier. Den visar samband, och beläggen för att enskilda ledaråtgärder ger effekt är svagare.
+    - Begreppet säger inget om enskilda personer och ska inte användas för att peka ut någon.
+    - Tystnad kan ha andra orsaker än rädsla, till exempel tidsbrist, okunskap eller att det inte leder till något.
+    - Begreppet ersätter inte arbetsgivarens skyldigheter för den organisatoriska och sociala arbetsmiljön.
+  en:
+    - A description from one person is not a measurement. Safety can only be measured with a survey or structured inquiry, and even then it is a perception at a point in time.
+    - The research is mostly cross-sectional. It shows associations, and the evidence that particular leader actions have an effect is weaker.
+    - The construct says nothing about individuals and must not be used to single anyone out.
+    - Silence can have causes other than fear, such as lack of time, lack of knowledge or futility.
+    - The construct does not replace the employer's duties for the organisational and social work environment.
+misreadings:
+  sv:
+    - "\"Psykologisk trygghet betyder att alla ska känna sig bekväma.\" Det handlar om att våga ta mellanmänskliga risker, och det går ihop med tydliga krav och rak återkoppling."
+    - "\"Google bevisade att trygghet är det viktigaste för alla team.\" Project Aristotle är en intern företagsstudie, och Google anger själv att andra organisationer kan hitta andra faktorer."
+    - "\"Vissa medarbetare har låg psykologisk trygghet.\" Begreppet beskriver gruppens klimat, inte personers egenskaper."
+    - "\"Ett anonymt förslagssystem löser problemet.\" Anonyma kanaler kan komplettera, men klimatet avgörs av hur synpunkter tas emot i vardagen."
+  en:
+    - "\"Psychological safety means everyone should feel comfortable.\" It is about daring to take interpersonal risks, and it is compatible with clear demands and direct feedback."
+    - "\"Google proved that safety is what matters most for every team.\" Project Aristotle is an internal company study, and Google itself says other organisations may find different drivers."
+    - "\"Some employees have low psychological safety.\" The construct describes the group's climate, not people's traits."
+    - "\"An anonymous suggestion box solves it.\" Anonymous channels can complement, but the climate is decided by how input is received every day."
+complementary:
+  - method: organizational-sensemaking
+    why:
+      sv: När gruppen har olika tolkningar av vad som hände, till exempel efter en allvarlig händelse.
+      en: When the team holds different interpretations of what happened, for example after a serious incident.
+  - method: double-loop-learning
+    why:
+      sv: När gruppen rättar fel men aldrig ifrågasätter antagandena bakom rutinerna.
+      en: When the team corrects errors but never questions the assumptions behind its routines.
+  - method: pre-mortem
+    why:
+      sv: Som konkret rutin som gör det legitimt att lyfta risker innan ett beslut fattas.
+      en: As a concrete routine that makes it legitimate to raise risks before a decision is made.
+  - method: difficult-conversations
+    why:
+      sv: När chefen behöver förbereda ett enskilt svårt samtal.
+      en: When the manager needs to prepare a specific difficult conversation.
+skills: [psychological-safety]
+sources: [edmondson-1999, edmondson-lei-2014-psychological-safety, frazier-2017-psychological-safety-meta-analysis, newman-2017-psychological-safety-review, edmondson-bransby-2023-psychological-safety, google-rework-2015-team-effectiveness]
+reading: [kahn-1990-engagement, afs-2023-2-osa]
+example_prompts:
+  sv:
+    - Ingen i min arbetsgrupp säger något på mötena. Vad kan det bero på och vad kan jag göra?
+    - Hur bygger vi psykologisk trygghet efter sammanslagningen av två enheter?
+  en:
+    - How do I build psychological safety in a newly merged team?
+    - Is our silence in meetings a psychological safety problem or something else?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

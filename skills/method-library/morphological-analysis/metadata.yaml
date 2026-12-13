@@ -1,0 +1,46 @@
+id: morphological-analysis
+version: 0.1.0
+name:
+  sv: Morfologisk analys
+  en: Morphological Analysis
+summary:
+  sv: Strukturera ett problem med många dimensioner i en morfologisk låda, gör en konsistensbedömning av alla par av värden och utforska de kombinationer som går ihop.
+  en: Structure a many-dimensional problem in a morphological box, assess the consistency of every pair of values and explore the combinations that fit together.
+category: method-library
+tags: [morphological analysis, morfologisk analys, general morphological analysis, GMA, Zwicky, Ritchey, FOI, cross-consistency assessment, konsistensbedömning, morphological box, morfologisk låda, solution space, lösningsrum, scenarios, scenarier, wicked problems]
+audiences: [utredare, analytiker, verksamhetsutvecklare, projektledare, chefer, forskare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Bygg en morfologisk analys över hur kollektivtrafiken på landsbygden kan organiseras.
+  - Gör en konsistensbedömning av vår morfologiska låda för framtidens äldreboende.
+  - Set up a morphological box for our product line and run a cross-consistency check.
+  - Which combinations of these policy options are internally consistent?
+inputs:
+  - Focus question and the problem's dimensions (or a draft box)
+  - Known rules, constraints and expert judgements (optional)
+outputs:
+  - Morphological box with combination counts
+  - Cross-consistency assessment with reasons and open judgements
+  - Remaining configurations grouped into families; next steps
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: Structuring support. Consistency judgements are drafts for the user's experts; possible is not preferable, and the method gives no probabilities.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [zwicky-1969-morphological-approach, ritchey-2011-wicked-problems-social-messes, ritchey-2006-problem-structuring-morphological, rittel-webber-1973-dilemmas]
+upstream: []
+related: [problem-framing, scenarioanalys, prioriteringsmatris, triz, prognosmetodik, utredningsmetodik]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version. Implements the method entry morphological-analysis."}

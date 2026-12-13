@@ -1,0 +1,17 @@
+id: hernan-2004-structural-selection-bias
+title: A structural approach to selection bias
+author_org: Miguel A. Hernán, Sonia Hernández-Díaz & James M. Robins, Epidemiology 15(5):615–625
+url: https://doi.org/10.1097/01.ede.0000135174.63482.43
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2004'
+version: null
+license_or_reuse: Journal article – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- causal-reasoning-reviewer
+supports_claims:
+- Many forms of selection bias share one structure – conditioning on a common effect (collider) of exposure (or its causes) and outcome (or its causes) – which distinguishes them from confounding (common causes)
+limitations: Written for epidemiology; the structural classification is general but the examples are medical.
+verification_status: verified

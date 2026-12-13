@@ -1,0 +1,46 @@
+id: socratic-challenger
+version: 0.1.0
+name:
+  sv: Sokratisk utmanare
+  en: Socratic Challenger
+summary:
+  sv: Pröva en idé, plan eller slutsats med sokratiska frågor om begrepp, antaganden, belägg, perspektiv och följder – som dialog, frågekarta eller snabb utmaning.
+  en: Test an idea, plan or conclusion with Socratic questions about concepts, assumptions, evidence, viewpoints and consequences – as a dialogue, question map or quick challenge.
+category: method-library
+tags: [Socratic questioning, sokratiskt frågande, elenchus, assumptions, antaganden, critical thinking, kritiskt tänkande, guided discovery, utmana, ifrågasätta, frågor, reflektion]
+audiences: [utredare, analytiker, chefer, verksamhetsutvecklare, projektledare, pedagoger, larare, medarbetare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Utmana min idé med sokratiska frågor – en fråga i taget.
+  - Pröva antagandena i det här förslaget innan jag lägger fram det för ledningsgruppen.
+  - Ge mig en frågekarta till seminariet om det här utkastet.
+  - Challenge my plan with Socratic questions. Don't tell me the answer.
+inputs:
+  - A claim, plan, proposal, conclusion or text to examine
+  - Purpose and audience (optional)
+outputs:
+  - Socratic dialogue, one question at a time, with interim and final syntheses
+  - Question map with prioritised questions tied to passages
+  - Quick challenge with the three most decisive questions
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: General thinking support. Not for questioning individuals in case work or investigations, and not therapy. Does not verify facts.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [vlastos-1983-socratic-elenchus, nails-sep-socrates, paul-1990-critical-thinking, paul-elder-2016-socratic-questioning, padesky-1993-socratic-questioning, braun-2015-socratic-questioning-cbt]
+upstream: []
+related: [steelman-reviewer, first-principles-analyst, epistemic-reviewer, problem-framing, cognitive-bias-reviewer, popper-reviewer, intervjumetodik, faktagranskning]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library."}

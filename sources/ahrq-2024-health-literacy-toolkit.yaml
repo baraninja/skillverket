@@ -1,0 +1,17 @@
+id: ahrq-2024-health-literacy-toolkit
+title: AHRQ Health Literacy Universal Precautions Toolkit, 3rd edition (incl. the teach-back tool)
+author_org: Agency for Healthcare Research and Quality (AHRQ), U.S. Department of Health and Human Services, Publication No. 23-0075
+url: https://www.ahrq.gov/health-literacy/improve/precautions/toolkit.html
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2024'
+version: null
+license_or_reuse: US federal government publication; may be used and reprinted without permission for non-commercial purposes unless marked as copyrighted
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- teach-back
+supports_claims:
+- Recommends teach-back – asking people to explain in their own words what they need to know or do, in a caring way, to confirm understanding – as a universal precaution rather than only for people judged to have low health literacy
+limitations: US health-care guidance; adapt to other services and countries.
+verification_status: partially-verified

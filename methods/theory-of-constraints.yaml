@@ -1,0 +1,144 @@
+id: theory-of-constraints
+area: problem-diagnosis
+name:
+  sv: Begränsningsteorin (TOC)
+  en: Theory of constraints
+aka: [TOC, Five focusing steps, Fem fokuseringssteg, Flaskhalsanalys, Bottleneck analysis, Thinking processes]
+summary:
+  sv: Hitta den begränsning som styr hela flödets kapacitet, använd den fullt ut, anpassa resten av verksamheten efter den och förstärk den först därefter – i stället för att förbättra överallt samtidigt.
+  en: Find the constraint that governs the capacity of the whole flow, make full use of it, align the rest of the operation to it and only then reinforce it – instead of improving everywhere at once.
+evidence:
+  type: practice
+  note:
+    sv: Begränsningsteorin är beprövad praxis med lång användning i tillverkning och senare i vård, projektstyrning och tjänster. Belägget består framför allt av fallbeskrivningar. Översikter (Mabin och Balderstone 2003; Bacelar-Silva m.fl. 2022 för vård och omsorg) rapporterar förbättringar i ledtider, genomflöde och väntetider, men bygger till stor del på publicerade framgångar, delvis från konferenser utan sakkunniggranskning, vilket ger risk för publiceringsbias. Kontrollerade jämförelser saknas i stort sett. Grundidén – att ett flödes kapacitet bestäms av dess trångaste steg – är däremot välgrundad i köteori och produktionsekonomi.
+    en: The theory of constraints is established practice with long use in manufacturing and later in health care, project management and services. The evidence consists mainly of case reports. Reviews (Mabin & Balderstone 2003; Bacelar-Silva et al. 2022 for health and social care) report improvements in lead times, throughput and waiting times, but rely largely on published successes, partly from non-peer-reviewed conferences, which carries a risk of publication bias. Controlled comparisons are largely absent. The core idea – that a flow's capacity is set by its tightest step – is, however, well grounded in queueing theory and operations management.
+origin:
+  sv: Fysikern Eliyahu M. Goldratt introducerade idéerna i affärsromanen The Goal (med Jeff Cox, 1984), där en fabrikschef lär sig att fabrikens resultat bestäms av några få flaskhalsar. De fem fokuseringsstegen formulerades uttryckligen i senare upplagor och skrifter kring 1990. Goldratt utvecklade också tankeprocesserna (thinking processes) – bland annat nulägesträd (current reality tree) och konfliktmoln – för begränsningar som består av regler, mått och arbetssätt snarare än maskiner. H. William Dettmer systematiserade tankeprocesserna (1997).
+  en: The physicist Eliyahu M. Goldratt introduced the ideas in the business novel The Goal (with Jeff Cox, 1984), in which a plant manager learns that the plant's results are determined by a few bottlenecks. The five focusing steps were stated explicitly in later editions and writings around 1990. Goldratt also developed the thinking processes – including the current reality tree and the evaporating cloud – for constraints that consist of rules, measures and ways of working rather than machines. H. William Dettmer systematised the thinking processes (1997).
+what:
+  sv: |
+    Begränsningsteorin utgår från att varje system som ska producera något – behandlade patienter, fattade beslut, levererade ärenden – har minst en begränsning som sätter taket för hela systemet. En timme som förloras i begränsningen är en timme som förloras för hela systemet; en timme som sparas någon annanstans ger ofta bara längre köer framför begränsningen.
+
+    De fem fokuseringsstegen är: (1) identifiera begränsningen, (2) bestäm hur den ska utnyttjas fullt ut, (3) underordna allt annat det beslutet, (4) förstärk begränsningen om det behövs, (5) om begränsningen har flyttat, börja om – och låt inte tröghet i gamla regler bli den nya begränsningen. Ofta är begränsningen inte en resurs utan en regel, ett mått eller en arbetsordning (en policybegränsning).
+  en: |
+    The theory of constraints assumes that every system meant to produce something – patients treated, decisions made, cases delivered – has at least one constraint that caps the whole system. An hour lost at the constraint is an hour lost for the whole system; an hour saved elsewhere often just lengthens the queue in front of the constraint.
+
+    The five focusing steps are: (1) identify the constraint, (2) decide how to exploit it fully, (3) subordinate everything else to that decision, (4) elevate the constraint if needed, (5) if the constraint has moved, start again – and do not let inertia in old rules become the new constraint. Often the constraint is not a resource but a rule, a measure or a way of organising work (a policy constraint).
+theory:
+  sv: |
+    Teorin vilar på flödeslogik: i en kedja av beroende steg bestäms genomflödet av det långsammaste steget, och variation fortplantar sig så att köer byggs upp framför det. Därför ger lokala effektiviseringar sällan bättre helhet. Goldratt betonade också att mått som belönar lokal beläggning kan motverka flödet. Tankeprocesserna bygger på tillräcklighetslogik ("om … så …") för att spåra många oönskade effekter tillbaka till några få grundorsaker.
+  en: |
+    The theory rests on flow logic: in a chain of dependent steps, throughput is set by the slowest step, and variation propagates so that queues build up in front of it. Local efficiency gains therefore rarely improve the whole. Goldratt also stressed that measures rewarding local utilisation can work against the flow. The thinking processes use sufficiency logic ("if … then …") to trace many undesirable effects back to a few root causes.
+when:
+  sv:
+    - Ett flöde av ärenden, patienter eller leveranser har långa ledtider eller köer trots att alla verkar ha fullt upp.
+    - Förbättringsinsatser görs på många ställen men helheten blir inte bättre.
+    - Man behöver välja var en begränsad förbättringsresurs gör mest nytta.
+  en:
+    - A flow of cases, patients or deliveries has long lead times or queues although everyone seems busy.
+    - Improvements are made in many places but the whole does not get better.
+    - You need to choose where a limited improvement effort will do most good.
+not_when:
+  sv:
+    - Det finns inget sammanhängande flöde, eller problemet gäller kvalitet och felorsaker snarare än kapacitet – använd rotorsaksanalys.
+    - Efterfrågan, inte kapaciteten, är det som begränsar; då ligger begränsningen utanför flödet.
+  en:
+    - There is no connected flow, or the problem concerns quality and causes of errors rather than capacity – use root cause analysis.
+    - Demand, not capacity, is what limits; the constraint then lies outside the flow.
+steps:
+  sv:
+    - Bestäm systemets mål och hur genomflödet mäts (till exempel avslutade ärenden per vecka).
+    - Kartlägg flödet och leta efter begränsningen – var köerna byggs, var arbetet väntar, vilket steg som alltid är fullbelagt.
+    - Kontrollera att det är en begränsning och inte ett symtom – skulle mer kapacitet just där ge mer genomflöde för helheten?
+    - Utnyttja begränsningen – ta bort spilltid, låt den inte vänta på underlag och låt den inte göra arbete som andra kan göra.
+    - Underordna resten – anpassa takt, prioriteringar och mått i övriga steg efter begränsningen, även om de då får ledig kapacitet.
+    - Förstärk begränsningen bara om det inte räcker – mer personal, ny utrustning eller ändrade regler.
+    - Följ upp om begränsningen har flyttat och börja om; pröva om gamla regler och mått nu är det som begränsar.
+  en:
+    - Decide the system's goal and how throughput is measured (for example cases closed per week).
+    - Map the flow and look for the constraint – where queues build up, where work waits, which step is always fully loaded.
+    - Check that it is a constraint and not a symptom – would more capacity there give more throughput for the whole?
+    - Exploit the constraint – remove idle time, do not let it wait for inputs, do not let it do work others can do.
+    - Subordinate the rest – align pace, priorities and measures in the other steps to the constraint, even if they then have spare capacity.
+    - Elevate the constraint only if that is not enough – more staff, new equipment or changed rules.
+    - Check whether the constraint has moved and start again; test whether old rules and measures are now what limits.
+examples:
+  - context: public
+    title:
+      sv: Bygglovshandläggning
+      en: Building permit processing
+    text:
+      sv: En kommuns byggnadsnämnd har långa handläggningstider. Kartläggningen visar att ärendena väntar längst på att kompletteringar ska begäras, och att det bara görs av två handläggare som också sköter telefonrådgivning. Begränsningen utnyttjas genom att rådgivningen flyttas till andra och kompletteringsgranskningen görs först. Övriga steg underordnas – inskrivningen sorterar ärendena så att granskarna inte behöver göra det. Först när det inte räcker diskuteras nyanställning. (Fiktivt exempel.)
+      en: A municipal building committee has long processing times. Mapping shows that cases wait longest for requests for additional documents, and that this is done by only two officers who also handle telephone advice. The constraint is exploited by moving the advice to others and doing the completeness check first. The other steps are subordinated – registration sorts the cases so that the reviewers do not have to. Only when that is not enough is new hiring discussed. (Fictional example.)
+  - context: public
+    title:
+      sv: Akutmottagningens flöde
+      en: Emergency department flow
+    text:
+      sv: På ett sjukhus står patienter länge på akuten i väntan på vårdplats. Analysen visar att begränsningen inte är akuten utan utskrivningarna på avdelningarna, som sker sent på dagen. Att förstärka akuten skulle bara flytta kön. Åtgärden blir att planera utskrivningar tidigare och mäta flödet över hela kedjan. (Fiktivt exempel.)
+      en: In a hospital, patients wait a long time in the emergency department for a ward bed. The analysis shows that the constraint is not the emergency department but discharges on the wards, which happen late in the day. Reinforcing the emergency department would only move the queue. The action is to plan discharges earlier and measure flow across the whole chain. (Fictional example.)
+  - context: general
+    title:
+      sv: Mjukvaruleveranser
+      en: Software releases
+    text:
+      sv: Ett utvecklingsteam skriver kod snabbare än testmiljön hinner pröva den. Fler utvecklare skulle bara öka högen av otestad kod. Teamet begränsar mängden pågående arbete och flyttar testresurser till flaskhalsen.
+      en: A development team writes code faster than the test environment can check it. More developers would only grow the pile of untested code. The team limits work in progress and moves testing capacity to the bottleneck.
+limitations:
+  sv:
+    - Belägget är främst fallbeskrivningar av framgångar; misslyckanden publiceras sällan.
+    - Begränsningen kan vara svår att hitta i tjänsteflöden med stor variation och flera ärendetyper.
+    - Fokus på genomflöde kan tränga undan kvalitet, rättssäkerhet och likabehandling om de inte ingår i målet.
+    - Begränsningen flyttar; en engångsanalys räcker inte.
+    - Tankeprocesserna (nulägesträd med mera) kräver övning och kan ge skenbar logisk stringens åt antaganden.
+  en:
+    - The evidence is mainly case reports of successes; failures are rarely published.
+    - The constraint can be hard to find in service flows with high variation and several case types.
+    - A focus on throughput can crowd out quality, legal certainty and equal treatment unless they are part of the goal.
+    - The constraint moves; a one-off analysis is not enough.
+    - The thinking processes (current reality tree and others) take practice and can lend spurious logical rigour to assumptions.
+misreadings:
+  sv:
+    - "\"Ta bort flaskhalsen genom att anställa fler där.\" Förstärkning är steg fyra; först ska begränsningen utnyttjas och resten underordnas."
+    - "\"Alla steg ska ha full beläggning.\" I ett flöde med en begränsning måste övriga steg ha ledig kapacitet."
+    - "\"Begränsningen är alltid en resurs.\" Ofta är den en regel, ett mått eller en arbetsordning."
+    - "\"TOC är en lean-metod.\" Den har en egen historia, även om den ofta kombineras med lean."
+  en:
+    - "\"Remove the bottleneck by hiring more people there.\" Elevating is step four; first exploit the constraint and subordinate the rest."
+    - "\"Every step should be fully utilised.\" In a flow with a constraint, the other steps must have spare capacity."
+    - "\"The constraint is always a resource.\" It is often a rule, a measure or a way of organising work."
+    - "\"TOC is a lean method.\" It has its own history, although it is often combined with lean."
+complementary:
+  - method: pareto-analysis
+    why:
+      sv: För att se var köer och förseningar är koncentrerade innan begränsningen pekas ut.
+      en: To see where queues and delays are concentrated before the constraint is named.
+  - method: five-whys
+    why:
+      sv: När begränsningen är en regel eller ett arbetssätt vars orsak behöver förstås.
+      en: When the constraint is a rule or practice whose cause needs to be understood.
+  - method: systems-thinking
+    why:
+      sv: När flödet påverkas av återkopplingar och beteenden som en flödeskarta inte fångar.
+      en: When the flow is affected by feedback and behaviours that a flow map does not capture.
+  - method: a3-problem-solving
+    why:
+      sv: För att dokumentera och följa upp förbättringen av begränsningen på ett ark.
+      en: To document and follow up the improvement of the constraint on one sheet.
+skills: [theory-of-constraints]
+sources: [goldratt-cox-1984-the-goal, dettmer-1997-goldratt-toc, mabin-balderstone-2003-toc-performance, bacelar-silva-2022-toc-healthcare, datt-2024-toc-healthcare-review]
+reading: [modig-ahlstrom-lean]
+example_prompts:
+  sv:
+    - Var sitter flaskhalsen i vårt flöde för ansökningar om försörjningsstöd? Här är stegen och väntetiderna.
+    - Använd de fem fokuseringsstegen på vår handläggning av bygglov.
+    - Vi har förbättrat alla steg men ledtiden är densamma. Varför?
+  en:
+    - Apply the five focusing steps to our patient discharge process.
+    - Is hiring more testers the right fix for our release bottleneck?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

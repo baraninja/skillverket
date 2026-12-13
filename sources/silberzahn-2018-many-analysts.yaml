@@ -1,0 +1,18 @@
+id: silberzahn-2018-many-analysts
+title: 'Many analysts, one data set: Making transparent how variations in analytic choices affect results'
+author_org: Silberzahn, R., Uhlmann, E. L., Martin, D. P. et al. – Advances in Methods and Practices in Psychological Science 1(3), 337–356
+url: https://doi.org/10.1177/2515245917747646
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2018'
+version: null
+license_or_reuse: Journal article; author copies in repositories – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [replication-reviewer]
+supports_claims:
+- Twenty-nine teams with 61 analysts used the same data set to answer the same question (whether football referees give more red cards to dark-skinned players)
+- Estimates ranged from 0.89 to 2.93 in odds-ratio units (median 1.31); 20 teams (69 per cent) found a statistically significant positive effect and 9 did not
+- Variation was not readily explained by analysts' prior beliefs, expertise or peer-rated quality of the analyses – reasonable analytic choices alone can change the conclusion
+limitations: One data set and one question; generalisation to other fields relies on later many-analysts studies. Bibliographic records and abstract-level figures checked in this session.
+verification_status: partially-verified

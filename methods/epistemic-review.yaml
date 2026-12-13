@@ -1,0 +1,152 @@
+id: epistemic-review
+area: perspectives-critical-thinking
+name:
+  sv: Epistemisk granskning
+  en: Epistemic review
+aka: [claim–evidence–confidence review, calibration review, Toulmin analysis]
+summary:
+  sv: Granska hur väl en texts centrala påståenden bärs av sina belägg – och om säkerheten i språket ("visar", "troligen", "kan") motsvarar beläggens styrka – med Toulmins argumentmodell och kalibrerade sannolikhetsord.
+  en: Review how well a text's central claims are supported by its evidence – and whether the certainty of its language ("shows", "probably", "may") matches the strength of that evidence – using Toulmin's argument model and calibrated likelihood terms.
+evidence:
+  type: practice
+  note:
+    sv: Granskningssättet sätter samman två etablerade delar. Toulmins argumentmodell (1958) är ett filosofiskt ramverk som används brett i argumentationsanalys och undervisning. Kalibrerade sannolikhetsord är officiell praxis i underrättelseanalys (USA:s ICD 203, Storbritanniens Probability Yardstick) och i IPCC:s klimatrapporter. Forskning visar att människor tolkar ord som "troligt" mycket olika och att siffror i anslutning till orden förbättrar förståelsen (Budescu m.fl. 2009), vilket stöder behovet av granskningen. Själva granskningsförfarandet har inte prövats i kontrollerade studier.
+    en: The review combines two established parts. Toulmin's argument model (1958) is a philosophical framework widely used in argumentation analysis and teaching. Calibrated likelihood terms are official practice in intelligence analysis (US ICD 203, the UK Probability Yardstick) and in IPCC climate assessments. Research shows that people interpret words such as "likely" very differently and that numbers alongside the words improve understanding (Budescu et al. 2009), which supports the need for the review. The review procedure itself has not been tested in controlled studies.
+origin:
+  sv: Filosofen Stephen Toulmin beskrev i The Uses of Argument (1958) hur vardagliga och professionella argument består av påstående, grund (data), garanti (warrant), stöd för garantin (backing), förbehåll (qualifier) och undantag (rebuttal). Sherman Kent visade i "Words of Estimative Probability" (1964) att underrättelseanalytiker läste samma ord som helt olika sannolikheter, och föreslog att orden skulle knytas till intervall. Det ledde så småningom till skalor som ICD 203 (ODNI 2015), Storbritanniens PHIA Probability Yardstick och IPCC:s vägledning om osäkerhet (Mastrandrea m.fl. 2010), som också skiljer mellan sannolikhet och tilltro till beläggen.
+  en: In The Uses of Argument (1958) the philosopher Stephen Toulmin described how everyday and professional arguments consist of a claim, grounds (data), a warrant, backing for the warrant, a qualifier and rebuttals (exceptions). In "Words of Estimative Probability" (1964) Sherman Kent showed that intelligence analysts read the same word as quite different probabilities, and proposed tying the words to ranges. This eventually led to scales such as ICD 203 (ODNI 2015), the UK PHIA Probability Yardstick and the IPCC uncertainty guidance (Mastrandrea et al. 2010), which also distinguish likelihood from confidence in the evidence.
+what:
+  sv: |
+    En epistemisk granskning frågar inte i första hand om en text är sann, utan om den påstår lagom mycket. För varje central slutsats prövar den vad slutsatsen bygger på, vilken outtalad regel som gör att beläggen leder till slutsatsen, hur stark beläggningen är och hur säkert slutsatsen är formulerad.
+
+    Resultatet är en lista över påståenden som är överdrivet säkra (överkalibrerade), för försiktiga (underkalibrerade) eller rimligt formulerade, med förslag på ny formulering. Granskningen kontrollerar också att osäkerhetsorden används konsekvent – att "troligen" betyder samma sak genom hela texten och att sannolikhet (hur troligt något är) inte blandas ihop med tilltro (hur säkra beläggen är).
+  en: |
+    An epistemic review does not primarily ask whether a text is true, but whether it claims the right amount. For each central conclusion it examines what the conclusion rests on, which unstated rule takes the evidence to the conclusion, how strong the support is and how confidently the conclusion is worded.
+
+    The result is a list of claims that are overconfident (overclaimed), overcautious (underclaimed) or reasonably worded, with suggested rewording. The review also checks that uncertainty words are used consistently – that "probably" means the same throughout – and that likelihood (how probable something is) is not confused with confidence (how sound the evidence is).
+theory:
+  sv: |
+    Toulmins modell visar att ett argument nästan alltid vilar på en garanti – en generell regel som gör att beläggen räcker – och att garantin ofta är outtalad. Att göra den synlig avslöjar var argumentet är sårbart. Förbehållet anger med vilken styrka slutsatsen gäller, och undantagen anger när den inte gäller. Kalibrering betyder att den uttryckta säkerheten motsvarar hur ofta sådana bedömningar visar sig stämma. Eftersom verbala sannolikhetsord tolkas olika av olika läsare behövs en gemensam skala, eller siffror, när det står mycket på spel.
+  en: |
+    Toulmin's model shows that an argument almost always rests on a warrant – a general rule that makes the evidence sufficient – and that the warrant is often unstated. Making it visible reveals where the argument is vulnerable. The qualifier states the strength with which the conclusion holds, and rebuttals state when it does not. Calibration means that expressed certainty matches how often such judgements turn out right. Because verbal probability words are read differently by different readers, a shared scale – or numbers – is needed when much is at stake.
+when:
+  sv:
+    - En rapport, ett beslutsunderlag eller en utvärdering ska lämnas till beslutsfattare och slutsatserna måste vara rätt avvägda.
+    - En text innehåller starka formuleringar ("visar", "leder till", "säkerställer") och du vill veta om beläggen räcker.
+    - Flera författare har skrivit olika delar och osäkerhetsorden används olika.
+    - En prognos eller riskbedömning ska uttrycka sannolikhet på ett sätt som läsarna förstår lika.
+  en:
+    - A report, decision paper or evaluation is going to decision-makers and its conclusions must be pitched right.
+    - A text contains strong wording ("shows", "leads to", "ensures") and you want to know whether the evidence supports it.
+    - Several authors have written different parts and uncertainty words are used inconsistently.
+    - A forecast or risk assessment needs to express probability in a way readers understand alike.
+not_when:
+  sv:
+    - Du behöver veta om enskilda siffror, citat eller fakta stämmer – det är faktagranskning.
+    - Du behöver bedöma styrkan i en hel forskningslitteratur – det är evidensgradering (till exempel GRADE).
+    - Texten är ett åsiktsinlägg där värderingar, inte belägg, är poängen; granska då snarare argumentationen och värdegrunden.
+  en:
+    - You need to know whether individual figures, quotations or facts are correct – that is fact-checking.
+    - You need to grade the strength of a whole body of research – that is evidence grading (for example GRADE).
+    - The text is an opinion piece where values rather than evidence are the point; review the argument and values instead.
+steps:
+  sv:
+    - Plocka ut de 3–10 påståenden som bär textens slutsatser och sortera dem efter typ (faktum, orsakssamband, prognos, värdering, rekommendation).
+    - För varje påstående, ange grunden – vad i texten stöder det?
+    - Formulera garantin – den regel som gör att grunden räcker – och pröva om den är rimlig och har stöd.
+    - Bedöm stödets styrka utifrån typ, mängd, kvalitet och samstämmighet hos beläggen, och vilka undantag som finns.
+    - Jämför med hur säkert påståendet är formulerat och märk det som överkalibrerat, underkalibrerat eller rimligt.
+    - Kontrollera att osäkerhetsorden är konsekventa och att sannolikhet och tilltro hålls isär; föreslå vid behov en gemensam skala.
+    - Föreslå nya formuleringar som säger lagom mycket, och peka ut vad som behöver faktagranskas eller evidensgraderas.
+  en:
+    - Extract the 3–10 claims that carry the text's conclusions and sort them by type (fact, causal claim, forecast, evaluation, recommendation).
+    - For each claim, state the grounds – what in the text supports it?
+    - Formulate the warrant – the rule that makes the grounds sufficient – and test whether it is reasonable and backed.
+    - Assess the strength of support from the type, amount, quality and consistency of the evidence, and note exceptions.
+    - Compare with how confidently the claim is worded, and mark it overclaimed, underclaimed or calibrated.
+    - Check that uncertainty words are consistent and that likelihood and confidence are kept apart; propose a shared scale if needed.
+    - Suggest rewording that claims the right amount, and flag what needs fact-checking or evidence grading.
+examples:
+  - context: public
+    title:
+      sv: Utvärdering av ett arbetsmarknadsprojekt
+      en: Evaluation of a labour-market project
+    text:
+      sv: En kommunal utvärdering skriver att projektet "visar att coachning leder till arbete", eftersom 40 av 100 deltagare hade arbete efter ett år. Granskningen visar att garantin – att deltagarna annars inte hade fått arbete – är outtalad och saknar stöd, eftersom det inte finns någon jämförelsegrupp. Påståendet märks som överkalibrerat och skrivs om till "40 av 100 deltagare hade arbete efter ett år; underlaget kan inte visa hur många som hade fått arbete utan projektet". (Fiktivt exempel.)
+      en: A municipal evaluation says the project "shows that coaching leads to employment" because 40 of 100 participants were in work after a year. The review shows that the warrant – that participants would otherwise not have found work – is unstated and unsupported, since there is no comparison group. The claim is marked overclaimed and rewritten as "40 of 100 participants were in work after a year; the data cannot show how many would have found work without the project". (Fictional example.)
+  - context: public
+    title:
+      sv: Ett riskunderlag med väl avvägda formuleringar
+      en: A risk paper with well-calibrated wording
+    text:
+      sv: Ett underlag från en region om risken för vårdplatsbrist i vinter anger en sannolikhet med intervall, redovisar på vilka antaganden bedömningen bygger och skiljer mellan hur troligt utfallet är och hur säkra beläggen är. Granskningen bekräftar att formuleringarna är rimliga och föreslår bara att ett ord används konsekvent. (Fiktivt exempel.)
+      en: A regional paper on the risk of a bed shortage this winter gives a probability with a range, states the assumptions the judgement rests on and separates how likely the outcome is from how sound the evidence is. The review confirms that the wording is reasonable and suggests only that one term be used consistently. (Fictional example.)
+  - context: general
+    title:
+      sv: Företagsrapport om kundnöjdhet
+      en: Company report on customer satisfaction
+    text:
+      sv: En rapport använder "sannolikt", "troligen" och "det är möjligt" om samma sak i olika avsnitt. Granskningen föreslår en gemensam skala med intervall och visar att ett påstående om "säkerställd tillväxt" vilar på ett enda kvartals siffror.
+      en: A report uses "probably", "likely" and "it is possible" for the same thing in different sections. The review proposes a shared scale with ranges and shows that a claim of "assured growth" rests on a single quarter's figures.
+limitations:
+  sv:
+    - Granskningen bedömer om stödet i texten räcker för formuleringen, inte om fakta stämmer.
+    - Att rekonstruera en outtalad garanti kräver tolkning; granskaren kan läsa in en annan regel än författaren menade.
+    - Verbala skalor (ICD 203, Probability Yardstick, IPCC) har olika ord och intervall och kan inte blandas.
+    - Även med en skala tolkar läsare orden olika; siffror eller intervall behövs när mycket står på spel.
+    - Bedömningen av beläggens styrka är grov och ersätter inte en systematisk evidensgradering.
+  en:
+    - The review judges whether the support in the text suffices for the wording, not whether the facts are true.
+    - Reconstructing an unstated warrant requires interpretation; the reviewer may read in a different rule than the author intended.
+    - Verbal scales (ICD 203, the Probability Yardstick, IPCC) use different words and ranges and must not be mixed.
+    - Even with a scale, readers interpret the words differently; numbers or ranges are needed when much is at stake.
+    - The assessment of evidence strength is rough and does not replace systematic evidence grading.
+misreadings:
+  sv:
+    - Att granskningen alltid ska göra texten mer försiktig. Underkalibrering – att gömma en tydlig slutsats bakom "kan möjligen" – är också ett fel.
+    - Att fler förbehåll ger ärligare text. Ett tydligt angivet förbehåll är bättre än många vaga.
+    - Att "ungefär lika troligt som inte" betyder "vi vet inte". Enligt IPCC ska det uttrycket inte användas för brist på kunskap.
+    - Att hög tilltro betyder hög sannolikhet. Man kan ha hög tilltro till att något är osannolikt.
+  en:
+    - That the review should always make a text more cautious. Underclaiming – hiding a clear conclusion behind "may possibly" – is also an error.
+    - That more hedges make a text more honest. One clearly stated qualifier is better than many vague ones.
+    - That "about as likely as not" means "we don't know". The IPCC guidance says the term should not be used for lack of knowledge.
+    - That high confidence means high probability. One can have high confidence that something is unlikely.
+complementary:
+  - method: feynman-review
+    why:
+      sv: När texten först behöver bli begriplig innan påståendena kan granskas.
+      en: When the text first needs to become understandable before its claims can be reviewed.
+  - method: causal-inference-review
+    why:
+      sv: När ett centralt påstående är ett orsakssamband som behöver prövas på djupet.
+      en: When a central claim is causal and needs testing in depth.
+  - method: bayesian-updating
+    why:
+      sv: När en sannolikhet ska uppskattas eller revideras utifrån basnivå och nya belägg.
+      en: When a probability needs to be estimated or revised from a base rate and new evidence.
+  - method: analysis-of-competing-hypotheses
+    why:
+      sv: När texten bara prövar en förklaring och det finns rimliga alternativ.
+      en: When the text considers only one explanation and plausible alternatives exist.
+  - method: cognitive-bias-review
+    why:
+      sv: När överkalibreringen ser ut att bero på ett mönster, till exempel att bara belägg som stöder slutsatsen tagits med.
+      en: When overclaiming seems to follow a pattern, for example only supporting evidence being included.
+skills: [epistemic-reviewer]
+sources: [toulmin-1958-uses-of-argument, kent-1964-words-of-estimative-probability, odni-2015-icd-203-analytic-standards, phia-2025-probability-yardstick, mastrandrea-2010-ipcc-uncertainty-guidance, budescu-2009-ipcc-communication]
+reading: [uk-af-communicating-uncertainty, phia-2025-probability-yardstick]
+example_prompts:
+  sv:
+    - Granska om slutsatserna i den här utvärderingen är för starkt formulerade i förhållande till underlaget.
+    - Är osäkerhetsorden i rapporten konsekventa? Föreslå en skala.
+    - Vilka påståenden i beslutsunderlaget bär argumentationen, och vad vilar de på?
+  en:
+    - Review the claims in this briefing – are they overclaimed given the evidence?
+    - Map the key argument in this paper with Toulmin's model.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

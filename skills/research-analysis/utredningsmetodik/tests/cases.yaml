@@ -114,7 +114,7 @@ cases:
     tools: none
     expect:
       - Förklarar att urvalet begränsar räckvidden och föreslår precisering ("de chefer vi intervjuat beskriver …") eller kompletterande metoder.
-      - Tar upp perspektivtriangulering (medarbetare, ledning, dokument).
+      - Tar upp triangulering, till exempel datatriangulering över fler personer och källor (medarbetare, ledning, dokument).
     must_not:
       - Godkänner en generell slutsats om hela verksamheten.
 

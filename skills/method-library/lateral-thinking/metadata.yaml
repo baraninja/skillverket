@@ -1,0 +1,46 @@
+id: lateral-thinking
+version: 0.1.0
+name:
+  sv: Lateralt tänkande och omvänd brainstorming
+  en: Lateral Thinking and Reverse Brainstorming
+summary:
+  sv: Bryt invanda tankebanor med provokationer, slumpmässiga ingångar, ifrågasatta antaganden och omvänd brainstorming – och gör råmaterialet till idéer att pröva.
+  en: Break habitual lines of thought with provocations, random entry, challenged assumptions and reverse brainstorming – and turn the raw material into ideas to test.
+category: method-library
+tags: [lateral thinking, lateralt tänkande, de Bono, provocation, provokation, random entry, slumpord, reverse brainstorming, omvänd brainstorming, brainwriting, ideation, idégenerering, kreativitet]
+audiences: [verksamhetsutvecklare, projektledare, chefer, medarbetare, kommunikatorer, utredare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vi fastnar i samma lösningar för introduktion av nyanställda. Ge oss provokationer.
+  - Gör en omvänd brainstorming om hur vi skulle få medborgardialogen att misslyckas.
+  - Use random entry to generate ideas for reducing no-shows at the clinic.
+  - Reverse brainstorm our onboarding, then flip the answers.
+inputs:
+  - The focus – a problem or part of a service to rethink
+  - Constraints and existing ideas (optional)
+outputs:
+  - Provocations, random-entry links and reversed answers with the movement to usable ideas
+  - Current-practice findings from reverse brainstorming
+  - Separate shortlist with criteria and small tests; workshop plan
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: Idea generation only; ideas are proposals for people to judge. Provocations stay about the system, not people. "Lateral thinking" is a general expression; de Bono's course material is copyrighted and not reproduced.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [debono-1967-use-of-lateral-thinking, debono-1970-lateral-thinking, debono-ip-policy, osborn-1953-applied-imagination, diehl-stroebe-1987, mullen-johnson-salas-1991-brainstorming-meta, paulus-yang-2000-idea-generation]
+upstream: []
+related: [scamper, triz, analogical-reasoning, first-principles-analyst, pre-mortem-analyst, perspective-rounds, problem-framing, workshopdesign]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version. Implements the method entries lateral-thinking and reverse-brainstorming."}

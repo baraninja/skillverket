@@ -1,0 +1,146 @@
+id: cross-impact-analysis
+area: strategic-foresight
+name:
+  sv: Korsverkansanalys
+  en: Cross-impact analysis
+aka: [Cross-impact matrix, Korsverkansmatris, Structural analysis, Strukturanalys, MICMAC, Cross-impact balances (CIB)]
+summary:
+  sv: Ställ upp trender, händelser eller faktorer i en matris och bedöm för varje par hur den ena påverkar den andra – för att se vilka faktorer som driver systemet, vilka som mest påverkas och vilka kombinationer som hänger ihop.
+  en: Put trends, events or factors in a matrix and judge for each pair how one affects the other – to see which factors drive the system, which are most affected and which combinations hang together.
+evidence:
+  type: practice
+  note:
+    sv: Korsverkansanalys har använts i framtidsstudier sedan 1960-talet och beskrivs i etablerade metodhandböcker, bland annat Millennium Projects Futures Research Methodology och i underrättelseanalysens strukturerade tekniker. Den sannolikhetsbaserade varianten har en formell grund, men sannolikheterna och påverkanstalen är bedömningar, och det är känt att uppsättningar av sådana bedömningar lätt blir inbördes motsägelsefulla. Vi har inte hittat några jämförande studier som visar att metoden ger bättre beslut eller träffsäkrare framtidsbilder. Resultatet blir aldrig bättre än deltagarnas samlade bedömningar.
+    en: Cross-impact analysis has been used in futures studies since the 1960s and is described in established method handbooks, including the Millennium Project's Futures Research Methodology and the structured analytic techniques of intelligence analysis. The probabilistic variant has a formal basis, but the probabilities and impact ratings are judgements, and sets of such judgements are known to become internally inconsistent easily. We have found no comparative studies showing that the method leads to better decisions or more accurate pictures of the future. The result is never better than the participants' collective judgement.
+origin:
+  sv: Theodore J. Gordon och Olaf Helmer utvecklade korsverkansmetoden 1966, först som ett spel kallat Future för Kaiser Aluminum and Chemical. Frågan var om framtidsbedömningar kan bygga på hur framtida händelser påverkar varandra. Gordon och Hayward beskrev de första datorexperimenten i tidskriften Futures 1968. I Frankrike utvecklade Michel Godet och kollegor strukturanalys med metoden MICMAC, som klassar faktorer efter hur mycket de påverkar och påverkas, också indirekt. Wolfgang Weimer-Jehle (2006) utvecklade cross-impact balances, en kvalitativ variant för att hitta inbördes konsistenta scenarier. Gordon beskriver metoden i kapitlet "Cross-Impact Method" i Futures Research Methodology, version 3.0 (Millennium Project, 2009).
+  en: Theodore J. Gordon and Olaf Helmer developed the cross-impact method in 1966, first as a game called Future for Kaiser Aluminum and Chemical. The question was whether judgements about the future could be based on how future events affect one another. Gordon and Hayward described the first computer experiments in the journal Futures in 1968. In France, Michel Godet and colleagues developed structural analysis with the MICMAC method, which classifies factors by how much they influence and are influenced, including indirectly. Wolfgang Weimer-Jehle (2006) developed cross-impact balances, a qualitative variant for finding internally consistent scenarios. Gordon describes the method in the chapter "Cross-Impact Method" in Futures Research Methodology, version 3.0 (Millennium Project, 2009).
+what:
+  sv: |
+    En korsverkansanalys börjar med en lista över faktorer – trender, möjliga händelser eller tillstånd i systemet – som är viktiga för en fråga. De ställs upp både som rader och kolumner i en matris. För varje cell bedömer gruppen hur raden påverkar kolumnen: förstärker, försvagar eller inte alls, och hur starkt. Summorna per rad och kolumn visar vilka faktorer som är drivande (påverkar mycket, påverkas lite), beroende (påverkas mycket), förmedlande (både och) eller ganska fristående.
+
+    Det finns tre huvudvarianter. Den ursprungliga arbetar med sannolikheter för händelser och hur de ändras om en annan händelse inträffar. Strukturanalys (MICMAC) använder enkla påverkansgrader och söker också indirekta effekter. Kvalitativa varianter som cross-impact balances används för att hitta vilka kombinationer av utvecklingar som är förenliga med varandra – underlag för scenarier. Värdet ligger mest i samtalet om varför en faktor påverkar en annan, inte i siffrorna.
+  en: |
+    A cross-impact analysis starts with a list of factors – trends, possible events or states of the system – that matter for a question. They are set out as both rows and columns of a matrix. For each cell the group judges how the row affects the column: strengthens, weakens or not at all, and how strongly. Row and column totals show which factors are drivers (influence a lot, are influenced little), dependent (influenced a lot), relays (both) or fairly autonomous.
+
+    There are three main variants. The original works with probabilities of events and how they change if another event occurs. Structural analysis (MICMAC) uses simple influence ratings and also looks for indirect effects. Qualitative variants such as cross-impact balances are used to find which combinations of developments are consistent with each other – input to scenarios. The value lies mostly in the conversation about why one factor affects another, not in the numbers.
+theory:
+  sv: |
+    Grundtanken är att framtida utvecklingar inte är oberoende av varandra. En bedömning av en trend i taget missar att en utveckling kan göra en annan mer eller mindre sannolik, starkare eller svagare. Genom att tvinga fram en bedömning av varje par blir antaganden om samband synliga och kan diskuteras. Matrisen beskriver ett system av påverkan, vilket kopplar metoden till systemtänkande; till skillnad från en systemkarta lägger den mindre vikt vid återkopplingsslingor och mer vid att varje par bedöms.
+  en: |
+    The underlying idea is that future developments are not independent of each other. Assessing one trend at a time misses that one development can make another more or less likely, stronger or weaker. By forcing a judgement on every pair, assumptions about links become visible and open to discussion. The matrix describes a system of influences, which links the method to systems thinking; unlike a systems map, it puts less weight on feedback loops and more on judging every pair.
+when:
+  sv:
+    - Flera trender eller osäkerheter påverkar varandra, och ni vill veta vilka som är drivande innan ni bygger scenarier.
+    - Ni vill pröva om scenarier eller antaganden är inbördes konsistenta.
+    - En omvärldsanalys har gett en lång lista med trender som behöver sorteras.
+    - Gruppen behöver göra sina antaganden om samband uttryckliga.
+  en:
+    - Several trends or uncertainties affect each other, and you want to know which are drivers before building scenarios.
+    - You want to test whether scenarios or assumptions are internally consistent.
+    - An environmental scan has produced a long list of trends that needs sorting.
+    - The group needs to make its assumptions about links explicit.
+not_when:
+  sv:
+    - Ni behöver sannolikheter eller prognoser utan data eller expertbedömningar att bygga dem på – matrisen ger inte säkrare siffror än de som matas in.
+    - Det handlar om följderna av en enda händelse – använd framtidshjulet eller andra ordningens tänkande.
+    - Frågan gäller återkommande mönster och återkoppling – använd systemtänkande.
+  en:
+    - You need probabilities or forecasts without data or expert judgements to base them on – the matrix gives no more certain numbers than those put in.
+    - The question is the consequences of a single event – use the futures wheel or second-order thinking.
+    - The question is recurring patterns and feedback – use systems thinking.
+steps:
+  sv:
+    - Formulera frågan och tidshorisonten, och välj 6–15 faktorer som är viktiga, tydligt definierade och inte överlappar.
+    - Ställ upp matrisen med samma faktorer som rader och kolumner; diagonalen lämnas tom.
+    - Bedöm varje cell med en enkel skala – till exempel stark, måttlig, svag eller ingen påverkan, och om den förstärker eller försvagar – och skriv en kort motivering.
+    - Summera per rad (hur mycket faktorn påverkar) och per kolumn (hur mycket den påverkas) och placera faktorerna i ett diagram med påverkan och beroende.
+    - Diskutera resultatet – vilka faktorer är drivande, vilka är förmedlande, vilka bedömningar var osäkra eller omstridda, och vilka indirekta kedjor finns?
+    - Använd resultatet – välj drivande osäkerheter som scenarioaxlar, pröva om kombinationer är konsistenta eller välj faktorer att bevaka.
+  en:
+    - State the question and time horizon, and choose 6–15 factors that matter, are clearly defined and do not overlap.
+    - Set up the matrix with the same factors as rows and columns; leave the diagonal empty.
+    - Rate each cell on a simple scale – for example strong, moderate, weak or no influence, and whether it strengthens or weakens – and write a short reason.
+    - Total each row (how much the factor influences) and each column (how much it is influenced) and plot the factors on an influence–dependence chart.
+    - Discuss the result – which factors are drivers, which are relays, which ratings were uncertain or disputed, and which indirect chains exist?
+    - Use the result – choose driving uncertainties as scenario axes, test whether combinations are consistent, or select factors to monitor.
+examples:
+  - context: public
+    title:
+      sv: Kompetensförsörjning i en kommun
+      en: Workforce supply in a municipality
+    text:
+      sv: En kommun bedömer åtta faktorer för kompetensförsörjningen fram till 2035, bland annat antalet personer i arbetsför ålder, löneläget i regionen, digitalisering av administrativt arbete, pendlingsmöjligheter och arbetsmiljön i omsorgen. Matrisen visar att arbetsmiljön är en förmedlande faktor – den påverkas av digitaliseringen och påverkar i sin tur både rekrytering och sjukfrånvaro. Det gör den till en bättre hävstång än vad gruppen trott. Bedömningarna är gruppens egna och redovisas som sådana. (Fiktivt exempel.)
+      en: A municipality rates eight factors for workforce supply up to 2035, including the working-age population, the regional wage level, digitalisation of administrative work, commuting options and the working environment in care. The matrix shows that the working environment is a relay factor – it is affected by digitalisation and in turn affects both recruitment and sickness absence. That makes it a better lever than the group had thought. The ratings are the group's own and are reported as such. (Fictional example.)
+  - context: general
+    title:
+      sv: Scenarier för en energimarknad
+      en: Scenarios for an energy market
+    text:
+      sv: Ett energibolag vill bygga scenarier kring tio osäkerheter. En kvalitativ korsverkansanalys visar att två kombinationer som gruppen tänkt använda inte går ihop – låga elpriser och snabb utbyggnad av vätgas förutsätter motsatta saker. Scenarierna byggs om kring kombinationer som är inbördes konsistenta.
+      en: An energy company wants to build scenarios around ten uncertainties. A qualitative cross-impact analysis shows that two combinations the group intended to use do not fit together – low electricity prices and rapid hydrogen expansion assume opposite things. The scenarios are rebuilt around internally consistent combinations.
+limitations:
+  sv:
+    - Matrisen växer snabbt – 15 faktorer ger 210 bedömningar – vilket gör arbetet tungt och bedömningarna slarvigare mot slutet.
+    - Resultatet speglar deltagarnas föreställningar; en annan grupp kan få en annan matris.
+    - Summor och diagram ger ett intryck av precision som bedömningarna inte har; små ändringar i några celler kan flytta en faktor mellan kategorier.
+    - Sannolikhetsvarianten kräver många bedömningar av villkorade sannolikheter som lätt blir motsägelsefulla, och ofta programvara.
+    - Faktorer som inte kom med på listan finns inte med i analysen.
+  en:
+    - The matrix grows fast – 15 factors give 210 judgements – which makes the work heavy and the judgements sloppier towards the end.
+    - The result reflects the participants' beliefs; another group could produce a different matrix.
+    - Totals and charts give an impression of precision the judgements do not have; small changes in a few cells can move a factor between categories.
+    - The probabilistic variant needs many judgements of conditional probabilities that easily become inconsistent, and often software.
+    - Factors that did not make the list are not in the analysis.
+misreadings:
+  sv:
+    - "\"Matrisen räknar fram sannolikheter.\" Den ordnar bedömningar; om bedömningarna är gissningar är resultatet det också."
+    - "\"En faktor med hög summa är viktigast.\" Hög påverkan betyder inte hög osäkerhet; drivande faktorer kan vara ganska förutsägbara."
+    - "\"Påverkan är samma sak som orsak.\" Bedömningarna gäller förväntad påverkan, inte belagda orsakssamband."
+    - "\"MICMAC är metoden.\" MICMAC är ett program och en teknik inom fransk strukturanalys; korsverkansanalys kan göras med papper och penna."
+  en:
+    - "\"The matrix calculates probabilities.\" It organises judgements; if the judgements are guesses, so is the result."
+    - "\"A factor with a high total is the most important.\" High influence does not mean high uncertainty; driving factors can be fairly predictable."
+    - "\"Influence is the same as cause.\" The ratings concern expected influence, not established causal relations."
+    - "\"MICMAC is the method.\" MICMAC is a program and technique within French structural analysis; cross-impact analysis can be done with pen and paper."
+complementary:
+  - method: horizon-scanning
+    why:
+      sv: För att ta fram trender och osäkerheter att föra in i matrisen.
+      en: To produce the trends and uncertainties that go into the matrix.
+  - method: scenario-planning
+    why:
+      sv: För att bygga scenarier kring de drivande osäkerheter och konsistenta kombinationer som matrisen visar.
+      en: To build scenarios around the driving uncertainties and consistent combinations the matrix shows.
+  - method: systems-thinking
+    why:
+      sv: När återkopplingsslingor och förlopp över tid är viktigare än parvisa bedömningar.
+      en: When feedback loops and behaviour over time matter more than pairwise judgements.
+  - method: futures-wheel
+    why:
+      sv: När frågan är följderna av en enda händelse snarare än hur flera påverkar varandra.
+      en: When the question is the consequences of a single event rather than how several affect each other.
+  - method: sensitivity-analysis
+    why:
+      sv: För att pröva hur mycket slutsatserna ändras om de osäkraste bedömningarna ändras.
+      en: To test how much the conclusions change if the most uncertain ratings change.
+skills: [cross-impact-analysis]
+sources: [gordon-2009-cross-impact-method, gordon-hayward-1968-cross-impact-matrix, godet-2000-art-of-scenarios, weimer-jehle-2006-cross-impact-balances]
+reading: [heuer-pherson-2011-structured-analytic-techniques, go-science-futures-toolkit]
+trademark:
+  sv: MICMAC är ett program som utvecklats av Michel Godet och LIPSOR (CNAM, Paris). Programmet har distribuerats kostnadsfritt mot registrering, men det är inte öppen källkod och villkoren bör kontrolleras före användning. Skillverket beskriver tekniken med egna ord och varken återger eller kräver programmet.
+  en: MICMAC is software developed by Michel Godet and LIPSOR (CNAM, Paris). It has been distributed free of charge with registration, but it is not open source and its terms should be checked before use. Skillverket describes the technique in its own words and neither reproduces nor requires the software.
+example_prompts:
+  sv:
+    - Gör en korsverkansmatris för de tio trender som påverkar vår kollektivtrafik.
+    - Vilka av våra omvärldsfaktorer är drivande och vilka är beroende?
+    - Hänger de här scenariokombinationerna ihop?
+  en:
+    - Build a cross-impact matrix for the drivers in our foresight report.
+    - Can you give me the probability of each scenario from a cross-impact analysis?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

@@ -1,0 +1,148 @@
+id: organizational-culture
+area: organizational-thinking
+name:
+  sv: Organisationskultur (Scheins tre nivåer)
+  en: Organizational culture (Schein's three levels)
+aka: [Schein's culture model, Three levels of culture, Competing Values Framework]
+summary:
+  sv: Analysera en organisations kultur i tre nivåer – synliga artefakter, uttalade värderingar och tagna-för-givna grundantaganden – och pröva vad kulturen förklarar och vad den inte förklarar i en konkret situation.
+  en: Analyse an organisation's culture at three levels – visible artifacts, espoused values and taken-for-granted basic assumptions – and test what culture does and does not explain in a concrete situation.
+evidence:
+  type: theoretical
+  note:
+    sv: Scheins modell är ett teoretiskt ramverk som bygger på hans erfarenhet som forskare och processkonsult, inte på kontrollerade studier. Den är mycket använd i forskning och praktik. Konkurrerande värderingar-modellen (Competing Values Framework) har prövats empiriskt; en metaanalys fann samband mellan kulturtyper och effektivitetsmått men blandat stöd för antagandet att typerna är tydligt åtskilda och motstridiga (Hartnell m.fl. 2011). Samband mellan kultur och resultat säger inte i sig vad som orsakar vad.
+    en: Schein's model is a theoretical framework based on his experience as a researcher and process consultant, not on controlled studies. It is widely used in research and practice. The Competing Values Framework has been tested empirically; a meta-analysis found associations between culture types and effectiveness criteria but mixed support for the assumption that the types are clearly distinct and competing (Hartnell et al. 2011). Associations between culture and performance do not by themselves show what causes what.
+origin:
+  sv: Edgar H. Schein (1928–2023), MIT, presenterade modellen i "Organizational Culture and Leadership" (1985; femte upplagan 2017 tillsammans med Peter A. Schein). Konkurrerande värderingar-modellen utvecklades av Robert E. Quinn och John Rohrbaugh (1983) och tillämpades på kultur av Kim S. Cameron och Robert E. Quinn i "Diagnosing and Changing Organizational Culture" (1999; tredje upplagan 2011).
+  en: Edgar H. Schein (1928–2023), MIT, presented the model in "Organizational Culture and Leadership" (1985; fifth edition 2017 with Peter A. Schein). The Competing Values Framework was developed by Robert E. Quinn and John Rohrbaugh (1983) and applied to culture by Kim S. Cameron and Robert E. Quinn in "Diagnosing and Changing Organizational Culture" (1999; third edition 2011).
+what:
+  sv: |
+    Schein beskriver kultur som de grundantaganden en grupp har lärt sig när den löst problem med att anpassa sig till omvärlden och hålla ihop internt – antaganden som fungerat så väl att de lärs ut till nya medlemmar som det rätta sättet att se, tänka och känna. Kulturen syns i tre nivåer: *artefakter* (lokaler, rutiner, språk, ceremonier, det man ser och hör), *uttalade värderingar* (det organisationen säger att den står för) och *grundläggande antaganden* (det som tas för givet och sällan uttalas).
+
+    Som lins frågar metoden vilka antaganden som kan förklara det man ser, särskilt när artefakter och uttalade värderingar inte stämmer överens. Den visar varför förändringar som går emot djupa antaganden möter motstånd. Den döljer det som inte är kultur – resurser, regler, incitament och makt – och den kan lura analytikern att se en enhetlig kultur där det finns flera subkulturer.
+  en: |
+    Schein describes culture as the basic assumptions a group has learned while solving problems of adapting to its environment and holding together internally – assumptions that have worked well enough to be taught to new members as the correct way to perceive, think and feel. Culture shows at three levels: *artifacts* (premises, routines, language, ceremonies – what you see and hear), *espoused values* (what the organisation says it stands for) and *basic assumptions* (what is taken for granted and rarely stated).
+
+    As a lens, the method asks which assumptions could explain what is observed, particularly where artifacts and espoused values do not match. It shows why changes that go against deep assumptions meet resistance. It hides what is not culture – resources, rules, incentives and power – and can lead the analyst to see a single culture where there are several subcultures.
+theory:
+  sv: |
+    Enligt Schein är artefakter lätta att observera men svåra att tolka; samma artefakt kan betyda olika saker i olika kulturer. Uttalade värderingar kan vara faktiska drivkrafter eller önskemål. Först när man förstått grundantagandena – om tid, sanning, människans natur, relationer och organisationens förhållande till omvärlden – kan man förklara mönstret. Schein menade att kultur inte kan mätas tillförlitligt med enkäter enbart, utan behöver utforskas i samtal med gruppen.
+
+    Kritiker har ifrågasatt synen på kultur som något organisationen *har* och som ledningen kan styra, i stället för något organisationen *är* (Smircich 1983), och betonat att kulturer ofta är splittrade och tvetydiga (Martin 1992). Konkurrerande värderingar-modellen erbjuder ett annat perspektiv med fyra kulturtyper – klan, adhokrati, marknad och hierarki – längs dimensionerna flexibilitet–stabilitet och intern–extern inriktning.
+  en: |
+    According to Schein, artifacts are easy to observe but hard to interpret; the same artifact can mean different things in different cultures. Espoused values may be real drivers or aspirations. Only when the basic assumptions – about time, truth, human nature, relationships and the organisation's relation to its environment – are understood can the pattern be explained. Schein held that culture cannot be measured reliably by surveys alone and needs to be explored in dialogue with the group.
+
+    Critics have questioned the view of culture as something an organisation *has* and management can steer, rather than something an organisation *is* (Smircich 1983), and stressed that cultures are often fragmented and ambiguous (Martin 1992). The Competing Values Framework offers a different perspective with four culture types – clan, adhocracy, market and hierarchy – along the dimensions flexibility–stability and internal–external focus.
+when:
+  sv:
+    - En förändring eller ett nytt arbetssätt tas inte emot, trots att det beslutats och resurser finns.
+    - Det som sägs i värdegrund och styrdokument stämmer inte med vad som händer i vardagen.
+    - Två verksamheter ska slås ihop eller samarbeta och har olika sätt att arbeta.
+    - En ny chef vill förstå "hur man gör här" innan hen ändrar något.
+  en:
+    - A change or new way of working is not taken up, even though it has been decided and resourced.
+    - What is said in value statements and policy does not match what happens day to day.
+    - Two units are merging or must cooperate and have different ways of working.
+    - A new manager wants to understand "how things are done here" before changing anything.
+not_when:
+  sv:
+    - Problemet förklaras bättre av resurser, regler eller incitament – kalla det inte kultur.
+    - Ni behöver mäta arbetsmiljö eller medarbetarnas uppfattningar – det kräver en medarbetarundersökning eller arbetsmiljöanalys.
+    - Syftet är att bedöma enskilda personer eller gruppers lämplighet.
+  en:
+    - The problem is better explained by resources, rules or incentives – do not call it culture.
+    - You need to measure the work environment or employees' perceptions – that requires an employee survey or a work environment analysis.
+    - The aim is to assess individual people or groups.
+steps:
+  sv:
+    - Beskriv situationen och vad kulturanalysen ska hjälpa till att förstå.
+    - Samla artefakter – rutiner, språk, möten, lokaler, vad som firas och vad som straffas – och skilj iakttagelse från tolkning.
+    - Lista de uttalade värderingarna i dokument och ledningens budskap.
+    - Jämför – var stämmer artefakter och värderingar överens, och var går de isär?
+    - Formulera hypoteser om grundantaganden som kan förklara mönstret och märk dem som hypoteser.
+    - Pröva alternativa förklaringar – resurser, regler, incitament, makt – och subkulturer.
+    - Bedöm hur förändringen förhåller sig till antagandena och vad som behöver prövas i samtal med dem som berörs.
+  en:
+    - Describe the situation and what the culture analysis should help understand.
+    - Collect artifacts – routines, language, meetings, premises, what is celebrated and what is punished – and separate observation from interpretation.
+    - List the espoused values in documents and management messages.
+    - Compare – where do artifacts and values match, and where do they diverge?
+    - Formulate hypotheses about basic assumptions that could explain the pattern and label them as hypotheses.
+    - Test alternative explanations – resources, rules, incentives, power – and subcultures.
+    - Assess how the change relates to the assumptions and what needs to be tested in dialogue with those concerned.
+examples:
+  - context: public
+    title:
+      sv: Digital journalföring som inte används
+      en: Digital case notes that are not used
+    text:
+      sv: En regions vårdcentraler har infört ett nytt journalstöd. Värdegrunden betonar delaktighet och samverkan, men personalen fortsätter att föra lappar vid sidan av. Analysen ser artefakter som "det riktiga arbetet görs i samtal i korridoren" och formulerar hypotesen att ett grundantagande är att erfarna kollegors bedömning väger tyngre än dokumentation. Den prövar också en alternativ förklaring – att systemet tar längre tid – och föreslår att båda prövas i samtal med personalen. (Fiktivt exempel.)
+      en: A region's primary care centres have introduced a new case-note system. The value statement stresses participation and collaboration, but staff keep separate notes. The analysis sees artifacts such as "the real work happens in conversations in the corridor" and formulates the hypothesis that a basic assumption is that experienced colleagues' judgement counts for more than documentation. It also tests an alternative explanation – that the system takes longer – and proposes that both be tested in dialogue with staff. (Fictional example.)
+  - context: general
+    title:
+      sv: Sammanslagning av två avdelningar
+      en: Merging two departments
+    text:
+      sv: En organisation slår ihop en utvecklingsavdelning, där man prövar snabbt och gör fel, med en driftavdelning, där fel ska undvikas. Konkurrerande värderingar-modellen används som jämförande perspektiv (adhokrati mot hierarki) och Scheins nivåer för att förstå vilka antaganden om risk som skiljer dem åt.
+      en: An organisation merges a development department, where people try things quickly and make mistakes, with an operations department, where errors must be avoided. The Competing Values Framework is used as a comparative perspective (adhocracy versus hierarchy) and Schein's levels to understand which assumptions about risk divide them.
+limitations:
+  sv:
+    - Grundantaganden kan inte läsas ut ur dokument. En analys på skrivet underlag ger hypoteser, inte en kulturdiagnos.
+    - Kultur blir lätt en restpost som förklarar allt som annars är oförklarat.
+    - Modellen förutsätter delade antaganden; i många organisationer finns flera subkulturer och mycket tvetydighet.
+    - Synen på kultur som något ledningen kan styra är omstridd.
+    - Samband mellan kultur och resultat bevisar inte orsak.
+  en:
+    - Basic assumptions cannot be read from documents. An analysis of written material gives hypotheses, not a culture diagnosis.
+    - Culture easily becomes a residual category that explains everything otherwise unexplained.
+    - The model assumes shared assumptions; many organisations have several subcultures and much ambiguity.
+    - The view of culture as something management can steer is contested.
+    - Associations between culture and performance do not prove causation.
+misreadings:
+  sv:
+    - "\"Kulturen är vår värdegrund.\" Värdegrunden är uttalade värderingar; kulturen syns i det som faktiskt görs och tas för givet."
+    - "\"Culture eats strategy for breakfast\" (Drucker). Det finns ingen belagd källa för att Peter Drucker skrev detta. Använd det inte som citat."
+    - "\"Kultur kan mätas med en enkät.\" Enkäter fångar uppfattningar och värderingar; Schein menade att grundantaganden behöver utforskas i samtal."
+    - Konkurrerande värderingar-modellens fyra typer är idealtyper, inte fack som en organisation passar in i.
+  en:
+    - "\"Our culture is our value statement.\" The value statement is espoused values; culture shows in what is actually done and taken for granted."
+    - "\"Culture eats strategy for breakfast\" (Drucker). There is no documented source showing that Peter Drucker wrote this. Do not use it as a quotation."
+    - "\"Culture can be measured with a survey.\" Surveys capture perceptions and values; Schein held that basic assumptions need to be explored in dialogue."
+    - The four types of the Competing Values Framework are ideal types, not boxes an organisation fits into.
+complementary:
+  - method: double-loop-learning
+    why:
+      sv: När frågan är varför organisationen inte ifrågasätter sina antaganden även när de skapar problem.
+      en: When the question is why the organisation does not question its assumptions even when they cause problems.
+  - method: institutional-analysis
+    why:
+      sv: För att skilja kultur från formella och informella regler och från tryck att likna andra organisationer.
+      en: To separate culture from formal and informal rules and from pressure to resemble other organisations.
+  - method: incentive-analysis
+    why:
+      sv: För att pröva om beteendet förklaras bättre av vad som mäts och belönas.
+      en: To test whether behaviour is better explained by what is measured and rewarded.
+  - method: psychological-safety
+    why:
+      sv: När kulturen verkar göra det riskabelt att ta upp fel eller ifrågasätta.
+      en: When the culture seems to make it risky to raise errors or question things.
+skills: [organizational-culture-analyst]
+sources: [schein-schein-2017-organizational-culture-leadership, cameron-quinn-2011-diagnosing-changing-culture, quinn-rohrbaugh-1983-competing-values, hartnell-ou-kinicki-2011-cvf-meta-analysis, smircich-1983-concepts-of-culture, martin-1992-cultures-in-organizations, edmondson-1996-three-faces-of-eden]
+reading: [dimaggio-powell-1983-iron-cage]
+trademark:
+  sv: Organizational Culture Assessment Instrument (OCAI) är ett upphovsrättsskyddat frågeformulär av Cameron och Quinn. Skillen återger inte dess frågor eller poängsättning; den beskriver modellen med egna ord och hänvisar till originalet för den som vill använda instrumentet.
+  en: The Organizational Culture Assessment Instrument (OCAI) is a copyrighted questionnaire by Cameron and Quinn. The skill does not reproduce its items or scoring; it describes the framework in its own words and refers to the original for anyone who wants to use the instrument.
+example_prompts:
+  sv:
+    - Varför fastnar vårt nya arbetssätt? Analysera det med Scheins tre kulturnivåer.
+    - Vi ska slå ihop två förvaltningar – vilka kulturskillnader bör vi vara uppmärksamma på?
+    - Vad säger vår värdegrund jämfört med hur vi faktiskt arbetar?
+  en:
+    - Analyse the culture behind this failed change using Schein's levels.
+    - Compare these two teams with the Competing Values Framework – without the OCAI questionnaire.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

@@ -1,0 +1,153 @@
+id: causal-inference-review
+area: perspectives-critical-thinking
+also_areas: [scientific-methods]
+name:
+  sv: Granskning av orsakssamband
+  en: Causal inference review
+aka: [Causal reasoning review, Kausalitetsgranskning, Correlation or causation]
+summary:
+  sv: Pröva om ett påstående om att något orsakat ett utfall håller genom att göra jämförelsen explicit och gå igenom störfaktorer, omvänd kausalitet, selektion, regression mot medelvärdet och samtidiga förändringar.
+  en: Test whether a claim that something caused an outcome holds up by making the comparison explicit and checking confounding, reverse causation, selection, regression to the mean and concurrent changes.
+evidence:
+  type: formal
+  note:
+    sv: Den kontrafaktiska modellen (potentiella utfall) och orsaksdiagram (DAG) är formella metoder med en väl utvecklad teori inom statistik och epidemiologi (Rubin, Holland, Pearl, Hernán och Robins). De ger korrekta slutsatser givet antagandena om orsaksstrukturen – men antagandena måste motiveras med ämneskunskap och kan inte testas fullt ut i data. Bradford Hills synpunkter (1965) är ett etablerat bedömningsstöd, inte ett test. Själva granskningsförfarandet är en tillämpning av dessa och har inte utvärderats i kontrollerade studier.
+    en: The counterfactual (potential-outcomes) model and causal diagrams (DAGs) are formal methods with a well-developed theory in statistics and epidemiology (Rubin, Holland, Pearl, Hernán and Robins). They give correct conclusions given the assumptions about causal structure – but those assumptions must be justified with subject-matter knowledge and cannot be fully tested in the data. Bradford Hill's viewpoints (1965) are an established aid to judgement, not a test. The review procedure itself applies these and has not been evaluated in controlled studies.
+origin:
+  sv: Den moderna kontrafaktiska modellen utvecklades av statistikern Donald Rubin på 1970-talet och sammanfattades av Paul Holland (1986), som kallade det faktum att vi aldrig ser samma enhet både med och utan behandling för kausalinferensens grundproblem. Judea Pearl formaliserade orsaksdiagram och kriterier för vilka variabler som ska kontrolleras (Causality, 2000, andra upplagan 2009), och Sander Greenland, Pearl och James Robins introducerade diagrammen i epidemiologin 1999. Miguel Hernán och James Robins lärobok Causal Inference – What If (2020) förenar traditionerna. Austin Bradford Hill formulerade 1965 nio synpunkter för att bedöma om ett samband i observationsdata är orsakande.
+  en: The modern counterfactual model was developed by the statistician Donald Rubin in the 1970s and summarised by Paul Holland (1986), who called the fact that we never observe the same unit both with and without treatment the fundamental problem of causal inference. Judea Pearl formalised causal diagrams and criteria for which variables to adjust for (Causality, 2000; 2nd ed. 2009), and Sander Greenland, Pearl and James Robins brought the diagrams into epidemiology in 1999. Miguel Hernán and James Robins's textbook Causal Inference – What If (2020) unites the traditions. In 1965 Austin Bradford Hill set out nine viewpoints for judging whether an association in observational data is causal.
+what:
+  sv: |
+    Granskning av orsakssamband är ett sätt att pröva påståenden om att en insats, reform eller faktor "ledde till", "förbättrade" eller "minskade" något. Varje sådant påstående jämför det som hände med det som hade hänt annars. Granskningen gör den jämförelsen synlig och frågar om den är trovärdig.
+
+    Sedan går den igenom de vanligaste alternativa förklaringarna – störfaktorer (gemensamma orsaker), omvänd kausalitet, selektion, regression mot medelvärdet, samtidiga förändringar och ändrad mätning – och bedömer vilka som är rimliga i just det här fallet. Resultatet är en formulering som beläggen faktiskt bär och ett besked om vilka data eller vilken design som skulle avgöra frågan.
+  en: |
+    Causal inference review is a way of testing claims that an intervention, reform or factor "led to", "improved" or "reduced" something. Every such claim compares what happened with what would have happened otherwise. The review makes that comparison visible and asks whether it is credible.
+
+    It then goes through the most common alternative explanations – confounding (common causes), reverse causation, selection, regression to the mean, concurrent changes and changes in measurement – and judges which are plausible in this case. The result is wording the evidence actually supports and a statement of what data or design would settle the question.
+theory:
+  sv: |
+    En orsakseffekt definieras som skillnaden mellan utfallet med och utan orsaken för samma enheter. Eftersom bara det ena går att observera måste en jämförelse stå i för det kontrafaktiska utfallet – en lottad kontrollgrupp, jämförbara enheter eller samma enheter tidigare. Orsaksdiagram visar vilka vägar mellan orsak och utfall som är orsakande och vilka som är skenbara, och därmed vilka variabler som ska kontrolleras och vilka som inte får det. Hills synpunkter – bland annat sambandets styrka, samstämmighet, tidsordning och dos–respons – hjälper bedömningen när experiment saknas, men Hill betonade själv att ingen av dem är avgörande eller nödvändig.
+  en: |
+    A causal effect is defined as the difference between the outcome with and without the cause for the same units. Since only one is observed, a comparison must stand in for the counterfactual outcome – a randomised control group, comparable units or the same units earlier. Causal diagrams show which paths between cause and outcome are causal and which are spurious, and therefore which variables should be adjusted for and which must not be. Hill's viewpoints – among them strength, consistency, temporality and dose–response – aid judgement where experiments are lacking, but Hill himself stressed that none is decisive or necessary.
+when:
+  sv:
+    - En rapport, utvärdering eller tjänsteskrivelse drar slutsatsen att en insats har gett effekt.
+    - En före–efter-jämförelse eller en jämförelse mellan kommuner, skolor eller enheter används som grund för beslut.
+    - Någon frågar om ett samband är ett orsakssamband eller vilka variabler som ska kontrolleras.
+    - En rekommendation förutsätter en effekt som inte har visats.
+  en:
+    - A report, evaluation or memo concludes that an intervention has had an effect.
+    - A before-after comparison or a comparison of municipalities, schools or units is used as the basis for a decision.
+    - Someone asks whether an association is causal or which variables to control for.
+    - A recommendation presupposes an effect that has not been shown.
+not_when:
+  sv:
+    - Du ska planera en ny effektutvärdering – då behövs en utvärderingsdesign, inte en granskning.
+    - Frågan gäller om siffrorna stämmer eller om analysen är rätt beräknad – det kräver faktagranskning eller statistisk analys.
+    - Påståendet är beskrivande och gör inte anspråk på orsak.
+  en:
+    - You need to plan a new impact evaluation – that requires an evaluation design, not a review.
+    - The question is whether the figures are correct or the analysis correctly computed – that requires fact-checking or statistical analysis.
+    - The claim is descriptive and makes no causal claim.
+steps:
+  sv:
+    - Citera orsakspåståendet och ange orsak, utfall, grupp och tidsperiod.
+    - Gör den kontrafaktiska jämförelsen explicit – jämfört med vad?
+    - Bestäm vilken typ av belägg det är (lottad jämförelse, naturligt experiment, justerad jämförelse, före–efter, enskilt fall) och hur starkt påstående den kan bära.
+    - Gå igenom alternativa förklaringar – störfaktorer, omvänd kausalitet, selektion, regression mot medelvärdet, samtidiga förändringar, ändrad mätning, slump – och motivera vilka som är rimliga här.
+    - Om analysen kontrollerar för variabler, granska vilken roll varje variabel har (se störfaktoranalys).
+    - Använd Hills synpunkter som stöd för helhetsbedömningen, inte som poänglista.
+    - Skriv den starkaste formulering som beläggen bär och ange vad som skulle avgöra frågan.
+  en:
+    - Quote the causal claim and name the cause, outcome, population and time frame.
+    - Make the counterfactual comparison explicit – compared with what?
+    - Classify the evidence (randomised comparison, natural experiment, adjusted comparison, before-after, single case) and the strongest claim it can carry.
+    - Go through alternative explanations – confounding, reverse causation, selection, regression to the mean, concurrent changes, measurement change, chance – and justify which are plausible here.
+    - If the analysis adjusts for variables, review the role of each variable (see confounding analysis).
+    - Use Hill's viewpoints to support the overall judgement, not as a scorecard.
+    - Write the strongest wording the evidence supports and state what would settle the question.
+examples:
+  - context: public
+    title:
+      sv: Heltidsreform och personalomsättning
+      en: Full-time reform and staff turnover
+    text:
+      sv: En kommun skriver att heltid som norm minskade personalomsättningen i äldreomsorgen, eftersom omsättningen sjönk året efter reformen. Granskningen visar att samma år höjdes lönerna i hela regionen och arbetslösheten ökade, vilket också kan minska omsättningen. Formuleringen ändras till att omsättningen minskade efter reformen, med en rekommendation att jämföra med kommuner som inte införde reformen samma år. (Fiktivt exempel.)
+      en: A municipality writes that making full-time work the norm reduced staff turnover in elderly care, because turnover fell the year after the reform. The review shows that wages rose across the region and unemployment increased in the same year, both of which can also reduce turnover. The wording is changed to say that turnover fell after the reform, with a recommendation to compare with municipalities that did not introduce the reform that year. (Fictional example.)
+  - context: public
+    title:
+      sv: Extra resurser till de svagaste skolorna
+      en: Extra resources for the weakest schools
+    text:
+      sv: De fem skolor som hade lägst resultat ett år fick extra läsresurser och förbättrade sig året efter. Eftersom skolorna valdes ut för sina extrema resultat kan en del av förbättringen vara regression mot medelvärdet. Granskningen föreslår en jämförelse med skolor som hade lika låga resultat men inte fick resurserna. (Fiktivt exempel.)
+      en: The five schools with the lowest results one year received extra reading support and improved the following year. Because the schools were chosen for their extreme results, part of the improvement may be regression to the mean. The review proposes a comparison with schools that had equally low results but did not receive support. (Fictional example.)
+  - context: general
+    title:
+      sv: En app och färre sjukhusinläggningar
+      en: An app and fewer hospital admissions
+    text:
+      sv: Ett företag skriver att patienter som använde dess app lades in mer sällan på sjukhus och att appen därför förebygger inläggningar. Granskningen pekar på självselektion – friskare och mer motiverade patienter använder appen oftare – och föreslår formuleringen "användare lades in mer sällan" tills en lottad eller stegvis införd jämförelse finns.
+      en: A company writes that patients who used its app were admitted to hospital less often and that the app therefore prevents admissions. The review points to self-selection – healthier and more motivated patients use the app more – and proposes the wording "users were admitted less often" until a randomised or staged comparison exists.
+limitations:
+  sv:
+    - Granskningen bedömer slutsatsen, inte verkligheten. En svag design visar inte att effekten saknas.
+    - Vilka variabler som orsakar vilka är en ämnesbedömning. Orsaksdiagram gör antagandena synliga men testar dem inte.
+    - Utan data går det inte att beräkna hur stor en snedvridning är; granskningen resonerar om riktning och rimlighet.
+    - Hills synpunkter är bedömningsstöd. De ger ingen gräns för när ett samband är orsakande.
+    - Granskningen ersätter inte en väl utformad utvärdering eller en kontroll av själva beräkningarna.
+  en:
+    - The review judges the conclusion, not the world. A weak design does not show that there is no effect.
+    - Which variables cause which is a subject-matter judgement. Causal diagrams make assumptions visible but do not test them.
+    - Without data the size of a bias cannot be calculated; the review reasons about direction and plausibility.
+    - Hill's viewpoints aid judgement. They give no threshold at which an association becomes causal.
+    - The review does not replace a well-designed evaluation or a check of the calculations themselves.
+misreadings:
+  sv:
+    - "\"Korrelation är inte kausalitet\" räcker som invändning. Det säger inget förrän man anger vilken annan förklaring som är rimlig och hur den kan prövas."
+    - "\"Hills kriterier\" är en checklista där ett visst antal uppfyllda kriterier bevisar orsak. Hill kallade dem synpunkter och skrev att ingen av dem är avgörande eller nödvändig."
+    - Att kontrollera för fler variabler gör alltid skattningen bättre. Kontroll för mellanliggande variabler eller kolliderande variabler kan skapa eller dölja samband.
+    - En stark design behöver också en lång lista med tänkbara störfaktorer. Lottning hanterar störfaktorer i förväntan; då gäller frågorna bortfall, mätning och generaliserbarhet.
+  en:
+    - "\"Correlation is not causation\" is enough as an objection. It says nothing until you name which other explanation is plausible and how it could be checked."
+    - "\"Hill's criteria\" are a checklist where a certain number met proves causation. Hill called them viewpoints and wrote that none is decisive or necessary."
+    - Adjusting for more variables always improves the estimate. Adjusting for mediators or colliders can create or hide associations.
+    - A strong design also needs a long list of possible confounders. Randomisation handles confounding in expectation; the questions then concern attrition, measurement and generalisability.
+complementary:
+  - method: confounding-analysis
+    why:
+      sv: När analysen kontrollerar för variabler och frågan är vilka som är störfaktorer, mediatorer eller kolliderande variabler.
+      en: When the analysis adjusts for variables and the question is which are confounders, mediators or colliders.
+  - method: theory-of-change
+    why:
+      sv: För att formulera hur en insats förväntas verka innan effekten utvärderas.
+      en: To set out how an intervention is expected to work before its effect is evaluated.
+  - method: analysis-of-competing-hypotheses
+    why:
+      sv: När flera förklaringar till en händelse ska vägas systematiskt mot beläggen.
+      en: When several explanations of an event must be weighed systematically against the evidence.
+  - method: research-design-review
+    why:
+      sv: När hela undersökningsupplägget behöver granskas, inte bara orsaksslutsatsen.
+      en: When the whole study design needs review, not only the causal conclusion.
+  - method: cognitive-bias-review
+    why:
+      sv: När problemet är beslutsprocessen runt slutsatsen, till exempel överoptimism, snarare än själva slutledningen.
+      en: When the problem is the decision process around the conclusion, such as over-optimism, rather than the inference itself.
+skills: [causal-reasoning-reviewer]
+sources: [holland-1986-statistics-causal-inference, hernan-robins-2020-what-if, pearl-2009-causality, greenland-pearl-robins-1999-causal-diagrams, hill-1965-association-causation, wakeford-2015-hill-half-century, barnett-2005-regression-to-the-mean, hernan-2018-c-word]
+reading: [hernan-2004-structural-selection-bias, elwert-winship-2014-endogenous-selection]
+example_prompts:
+  sv:
+    - Rapporten säger att heltidsreformen minskade personalomsättningen. Håller det?
+    - Snabb koll – kan vi skriva att satsningen förbättrade resultaten?
+    - Vilka alternativa förklaringar finns till att väntetiderna minskade efter omorganisationen?
+  en:
+    - Is this before-after comparison enough to say the programme worked?
+    - Our study meets most of Bradford Hill's criteria – is causation established?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

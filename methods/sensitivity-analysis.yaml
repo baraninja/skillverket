@@ -1,0 +1,159 @@
+id: sensitivity-analysis
+area: scientific-methods
+also_areas: [decision-making]
+name:
+  sv: Känslighetsanalys
+  en: Sensitivity analysis
+aka: [Switching value analysis, Break-even analysis, Brytpunktsanalys, Scenario analysis, Tornado diagram, Global sensitivity analysis]
+summary:
+  sv: Pröva hur mycket en kalkyl, en rangordning eller en prognos ändras när osäkra antaganden ändras – vilka antaganden som driver resultatet, var slutsatsen slår om och om den håller när flera osäkerheter varierar samtidigt.
+  en: Test how much an appraisal, a ranking or a forecast changes when uncertain assumptions change – which assumptions drive the result, where the conclusion flips and whether it holds when several uncertainties vary at once.
+evidence:
+  type: formal
+  note:
+    sv: Känslighetsanalys är en formell metod som bygger på matematisk modellering och sannolikhetslära. De globala metoderna (till exempel variansbaserade index) är korrekta givet modellen och de antagna fördelningarna; frågan är om modellen och fördelningarna är rimliga. Att känslighetsanalys behövs i beslutsunderlag är etablerad praxis och ett krav i vägledning som HM Treasurys Green Book (2026). En systematisk genomgång av publicerade analyser (Saltelli m.fl. 2019) visade att många bara varierar en faktor i taget och därför missar samspel mellan osäkerheter. Det finns inga studier som visar att beslut blir bättre av en viss typ av känslighetsanalys.
+    en: Sensitivity analysis is a formal method based on mathematical modelling and probability. Global methods (for example variance-based indices) are correct given the model and the assumed distributions; the question is whether the model and the distributions are reasonable. That appraisals need sensitivity analysis is established practice and a requirement in guidance such as HM Treasury's Green Book (2026). A systematic review of published analyses (Saltelli et al. 2019) found that many vary only one factor at a time and therefore miss interactions between uncertainties. There are no studies showing that decisions improve with a particular kind of sensitivity analysis.
+origin:
+  sv: Att variera antaganden i en kalkyl är lika gammalt som kalkylen. Brytpunkts- och switching value-analys är standard i samhällsekonomiska analyser och anges som minimikrav i HM Treasurys Green Book (2026), som också beskriver scenarioanalys och Monte Carlo-simulering. Den globala känslighetsanalysen utvecklades inom matematisk modellering från 1990-talet, bland annat av Ilya Sobol' (variansbaserade index) och Max Morris (screeningmetod), och sammanfattades av Andrea Saltelli och medförfattare i Global Sensitivity Analysis – The Primer (2008). Saltelli m.fl. (2019) granskade hur metoden används i praktiken.
+  en: Varying the assumptions in a calculation is as old as calculation itself. Break-even and switching value analysis are standard in cost–benefit analysis and set as a minimum requirement in HM Treasury's Green Book (2026), which also describes scenario analysis and Monte Carlo simulation. Global sensitivity analysis was developed in mathematical modelling from the 1990s, among others by Ilya Sobol' (variance-based indices) and Max Morris (a screening method), and summarised by Andrea Saltelli and co-authors in Global Sensitivity Analysis – The Primer (2008). Saltelli et al. (2019) reviewed how the method is used in practice.
+what:
+  sv: |
+    Ett beslutsunderlag bygger nästan alltid på antaganden som ingen vet säkert: volymer, kostnader, effekter, vikter, diskonteringsränta, framtida efterfrågan. Känslighetsanalys visar vad som händer med resultatet när antagandena ändras. Den svarar på tre frågor: Vilka antaganden spelar störst roll? Hur mycket måste ett antagande ändras för att slutsatsen ska slå om (brytpunkt eller switching value)? Håller slutsatsen när flera osäkerheter slår till samtidigt?
+
+    Den enklaste formen ändrar ett antagande i taget och visar resultatet i ett tornadodiagram. Scenarioanalys ändrar flera antaganden i sammanhängande kombinationer. Global känslighetsanalys varierar alla osäkra antaganden samtidigt över sina rimliga intervall och visar hur mycket av osäkerheten i resultatet som beror på vart och ett, inklusive samspel.
+  en: |
+    An appraisal almost always rests on assumptions that nobody knows for certain: volumes, costs, effects, weights, discount rate, future demand. Sensitivity analysis shows what happens to the result when the assumptions change. It answers three questions: Which assumptions matter most? How far must an assumption change for the conclusion to flip (break-even or switching value)? Does the conclusion hold when several uncertainties strike at once?
+
+    The simplest form changes one assumption at a time and shows the result in a tornado diagram. Scenario analysis changes several assumptions in coherent combinations. Global sensitivity analysis varies all uncertain assumptions simultaneously over their plausible ranges and shows how much of the uncertainty in the result is due to each, including interactions.
+theory:
+  sv: |
+    Saltelli och medförfattare skiljer mellan osäkerhetsanalys (hur osäkert är resultatet?) och känslighetsanalys (vilka osäkra antaganden orsakar osäkerheten?). Att variera en faktor i taget runt ett basfall utforskar bara en liten del av alla möjliga kombinationer, och den missar samspel – till exempel att ett projekt bara blir olönsamt när både kostnaden och efterfrågan avviker. Globala metoder varierar alla faktorer samtidigt; screeningmetoder (Morris) sorterar ut de faktorer som inte spelar roll, och variansbaserade metoder (Sobol') delar upp resultatets varians i bidrag från varje faktor och från samspel.
+
+    I beslutsanalys är det ofta inte resultatets exakta värde som spelar roll utan om rangordningen eller beslutet ändras. Därför är brytpunkter och switching values centrala: de visar hur fel ett antagande får vara innan beslutet borde bli ett annat, och låter beslutsfattaren bedöma om en sådan avvikelse är trolig.
+  en: |
+    Saltelli and co-authors distinguish uncertainty analysis (how uncertain is the result?) from sensitivity analysis (which uncertain assumptions cause the uncertainty?). Varying one factor at a time around a base case explores only a small part of all possible combinations, and it misses interactions – for example a project that becomes unprofitable only when both cost and demand deviate. Global methods vary all factors at once; screening methods (Morris) sort out factors that do not matter, and variance-based methods (Sobol') split the variance of the result into contributions from each factor and from interactions.
+
+    In decision analysis it is often not the exact value of the result that matters but whether the ranking or the decision changes. That is why break-even points and switching values are central: they show how wrong an assumption may be before the decision should be different, and let the decision-maker judge whether such a deviation is likely.
+when:
+  sv:
+    - En samhällsekonomisk analys, investeringskalkyl eller kostnadsjämförelse ska ligga till grund för beslut.
+    - En multikriterieanalys eller prioriteringsmatris bygger på vikter och poäng som är omdömen.
+    - En prognos eller befolkningsframskrivning ska användas för dimensionering.
+    - Ett resultat presenteras som ett enda tal utan osäkerhet, och du vill veta hur robust det är.
+  en:
+    - A cost–benefit analysis, investment appraisal or cost comparison is going to inform a decision.
+    - A multi-criteria analysis or prioritisation matrix rests on weights and scores that are judgements.
+    - A forecast or population projection will be used for capacity planning.
+    - A result is presented as a single figure without uncertainty and you want to know how robust it is.
+not_when:
+  sv:
+    - Osäkerheten är så djup att sannolikheter och intervall inte går att ange – använd scenarioplanering eller robust beslutsfattande.
+    - Du behöver bygga själva kalkylen från början – använd kostnadsnyttoanalys eller investeringsbedömning först.
+    - Frågan gäller om en effekt finns i data, inte om en kalkyl är robust – använd statistisk analys eller effektutvärdering.
+  en:
+    - Uncertainty is so deep that probabilities and ranges cannot be given – use scenario planning or robust decision-making.
+    - You need to build the calculation itself from scratch – use cost–benefit analysis or investment appraisal first.
+    - The question is whether an effect exists in the data, not whether a calculation is robust – use statistical analysis or impact evaluation.
+steps:
+  sv:
+    - Skriv ut vad som ska vara robust – nettonuvärdet, valet av alternativ, rangordningen eller en prognos – och vilket beslut det gäller.
+    - Lista de osäkra antagandena och ange för varje ett rimligt intervall med motivering och källa; märk egna antaganden.
+    - Ändra ett antagande i taget mellan låg och hög nivå och visa effekten i ett tornadodiagram, så att de viktigaste antagandena syns.
+    - Räkna brytpunkter eller switching values för de viktigaste antagandena – hur mycket måste de ändras för att slutsatsen ska slå om – och bedöm om det är troligt.
+    - Bygg sammanhängande scenarier där flera antaganden ändras samtidigt, till exempel ett pessimistiskt och ett optimistiskt fall.
+    - Om modellen är beräkningsbar och insatserna stora, gör en global analys (Monte Carlo, screening eller variansbaserade index) som fångar samspel.
+    - Redovisa vilka slutsatser som håller, vilka som är känsliga och för vad, och vilken information som skulle minska osäkerheten mest.
+  en:
+    - Write down what should be robust – the net present value, the choice of option, the ranking or a forecast – and which decision it concerns.
+    - List the uncertain assumptions and give each a plausible range with a reason and source; label your own assumptions.
+    - Change one assumption at a time between low and high values and show the effect in a tornado diagram, so the most important assumptions stand out.
+    - Calculate break-even points or switching values for the most important assumptions – how far they must change for the conclusion to flip – and judge whether that is likely.
+    - Build coherent scenarios in which several assumptions change together, for example a pessimistic and an optimistic case.
+    - If the model is computable and the stakes are high, run a global analysis (Monte Carlo, screening or variance-based indices) that captures interactions.
+    - Report which conclusions hold, which are sensitive and to what, and which information would reduce the uncertainty most.
+examples:
+  - context: public
+    title:
+      sv: Ny simhall – håller kalkylen?
+      en: A new swimming pool – does the appraisal hold?
+    text:
+      sv: En kommun jämför att renovera eller bygga ny simhall. Kalkylen visar att nybygget ger lägre kostnad per besök över 30 år. Ett tornadodiagram visar att resultatet främst beror på antalet besök och byggkostnaden. Switching value-analysen visar att nybygget slutar vara förmånligast om byggkostnaden blir omkring en femtedel högre än i kalkylen – en avvikelse som är vanlig i byggprojekt. I ett scenario med högre kostnad och färre besök samtidigt vänder slutsatsen. Underlaget till nämnden redovisar därför slutsatsen som känslig och föreslår en fast offert innan beslut. (Fiktivt exempel.)
+      en: A municipality compares renovating with building a new swimming pool. The appraisal shows that a new build gives a lower cost per visit over 30 years. A tornado diagram shows that the result depends mainly on the number of visits and the construction cost. The switching value analysis shows that the new build stops being preferable if construction costs are about a fifth higher than assumed – an overrun that is common in building projects. In a scenario with higher costs and fewer visits at the same time the conclusion reverses. The report to the committee therefore presents the conclusion as sensitive and proposes a fixed-price quotation before the decision. (Fictional example.)
+  - context: public
+    title:
+      sv: Vikterna i en prioriteringsmatris
+      en: The weights in a prioritisation matrix
+    text:
+      sv: En region rangordnar tolv digitaliseringsprojekt med fem viktade kriterier. Analytikern varierar varje vikt med plus minus hälften och testar lika vikter. De tre projekt som ligger i topp gör det i alla varianter; plats fyra till åtta byter ordning beroende på vikten för "invånarnytta". Resultatet redovisas som en robust toppgrupp och ett känsligt mittfält, och vikten för invånarnytta lyfts som en värderingsfråga för politiken. (Fiktivt exempel.)
+      en: A region ranks twelve digitalisation projects with five weighted criteria. The analyst varies each weight by plus or minus half and tests equal weights. The top three projects stay on top in every variant; places four to eight change order depending on the weight for "benefit to residents". The result is reported as a robust top group and a sensitive middle, and the weight for resident benefit is raised as a value question for elected members. (Fictional example.)
+  - context: general
+    title:
+      sv: Klimatmodell med samspel
+      en: Climate model with interactions
+    text:
+      sv: En modell för översvämningsrisk analyserades först genom att ändra en parameter i taget, vilket visade låg känslighet för markens genomsläpplighet. En global analys visade att parametern spelar stor roll tillsammans med nederbördsintensitet – ett samspel som envägsanalysen inte kunde se.
+      en: A flood-risk model was first analysed by changing one parameter at a time, which showed low sensitivity to soil permeability. A global analysis showed that the parameter matters greatly in combination with rainfall intensity – an interaction the one-way analysis could not see.
+limitations:
+  sv:
+    - Analysen är aldrig bättre än intervallen. Om intervallen är för snäva eller valda för att ge ett visst resultat blir slutsatsen falskt robust.
+    - Att ändra en faktor i taget missar samspel och underskattar ofta osäkerheten när flera antaganden kan slå fel samtidigt.
+    - Global analys kräver en beräkningsbar modell och antagna fördelningar; den kan ge en skenbar exakthet om fördelningarna är gissningar.
+    - Känslighetsanalys prövar osäkerhet i antagandena, inte om modellen själv är rätt byggd eller om viktiga effekter saknas.
+    - Vissa osäkerheter är värderingar – till exempel vikter och diskonteringsränta – och bör redovisas som val för beslutsfattaren, inte som teknisk osäkerhet.
+  en:
+    - The analysis is never better than its ranges. If ranges are too narrow or chosen to produce a particular result, the conclusion becomes falsely robust.
+    - Changing one factor at a time misses interactions and often understates uncertainty when several assumptions can go wrong together.
+    - Global analysis needs a computable model and assumed distributions; it can give spurious precision if the distributions are guesses.
+    - Sensitivity analysis tests uncertainty in the assumptions, not whether the model itself is built correctly or whether important effects are missing.
+    - Some uncertainties are value judgements – such as weights and the discount rate – and should be shown as choices for the decision-maker, not as technical uncertainty.
+misreadings:
+  sv:
+    - "\"Vi har gjort känslighetsanalys\" när bara ett antagande ändrats med plus minus tio procent. Intervallen ska spegla verklig osäkerhet, och de viktigaste antagandena ska prövas."
+    - "\"Resultatet är robust eftersom inget enskilt antagande vänder det.\" Flera antaganden kan vända det tillsammans – pröva scenarier eller global analys."
+    - Ett optimistiskt, ett troligt och ett pessimistiskt scenario är inte en sannolikhetsfördelning. Det troliga fallet är inte nödvändigtvis det mest sannolika.
+    - Monte Carlo-simulering ger inte säkrare svar än antagandena den bygger på.
+    - En brytpunkt är inte en prognos. Den säger hur fel ett antagande får vara, inte hur troligt det är att det blir så fel.
+  en:
+    - "\"We did a sensitivity analysis\" when one assumption was changed by plus or minus ten per cent. Ranges should reflect real uncertainty, and the most important assumptions should be tested."
+    - "\"The result is robust because no single assumption reverses it.\" Several assumptions can reverse it together – test scenarios or run a global analysis."
+    - An optimistic, a central and a pessimistic scenario are not a probability distribution. The central case is not necessarily the most likely.
+    - Monte Carlo simulation does not give more certain answers than the assumptions it rests on.
+    - A switching value is not a forecast. It says how wrong an assumption may be, not how likely it is to be that wrong.
+complementary:
+  - method: weighted-decision-matrix
+    why:
+      sv: När det som ska prövas är vikter och poäng i en prioritering.
+      en: When what needs testing is the weights and scores in a prioritisation.
+  - method: decision-tree-analysis
+    why:
+      sv: När osäkerheten gäller händelser i följd och beslut som fattas i steg.
+      en: When the uncertainty concerns events in sequence and decisions taken in stages.
+  - method: value-of-information
+    why:
+      sv: När känslighetsanalysen visar vilka antaganden som spelar roll och frågan är om det lönar sig att ta reda på mer innan beslut.
+      en: When the sensitivity analysis shows which assumptions matter and the question is whether it pays to learn more before deciding.
+  - method: robust-decision-making
+    why:
+      sv: När osäkerheten är för djup för sannolikheter och målet är ett beslut som fungerar i många framtider.
+      en: When uncertainty is too deep for probabilities and the goal is a decision that works across many futures.
+  - method: reference-class-forecasting
+    why:
+      sv: För att sätta realistiska intervall för kostnader och tider utifrån liknande projekt, i stället för att gissa.
+      en: To set realistic ranges for costs and durations from similar projects instead of guessing.
+skills: [sensitivity-analysis]
+sources: [saltelli-2008-global-sensitivity-primer, saltelli-2019-sensitivity-analyses-false, hm-treasury-green-book-2026]
+reading: [hm-treasury-mcda-2024, trafikverket-asek]
+example_prompts:
+  sv:
+    - Gör en känslighetsanalys av den här kostnadsnyttokalkylen och visa var slutsatsen slår om.
+    - Hur känslig är rangordningen i vår prioriteringsmatris för vikterna?
+    - Vilka antaganden i befolkningsprognosen spelar störst roll för behovet av förskoleplatser?
+  en:
+    - Calculate switching values for the key assumptions in this business case.
+    - Is a one-at-a-time sensitivity analysis enough for this model?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

@@ -1,0 +1,145 @@
+id: contribution-analysis
+area: scientific-methods
+name:
+  sv: Bidragsanalys
+  en: Contribution analysis
+aka: [Contribution analysis, CA, Bidragsanalys, Contribution story, Bidragsberättelse]
+summary:
+  sv: Bedöm om det är rimligt att en insats bidrog till ett observerat resultat, när ingen jämförelsegrupp finns, genom att pröva förändringsteorin länk för länk och väga in andra förklaringar.
+  en: Assess whether it is reasonable to conclude that an intervention contributed to an observed result, when no comparison group exists, by testing the theory of change link by link and weighing other explanations.
+evidence:
+  type: practice
+  note:
+    sv: Bidragsanalys är en etablerad teoribaserad utvärderingsansats med många publicerade tillämpningar, främst inom offentlig förvaltning, bistånd och folkhälsa, och den lyfts fram i utvärderingsvägledningar som HM Treasurys Magenta Book. Det finns inga jämförande studier av hur ofta bidragsanalyser når rätt slutsats. En genomgång av litteraturen (Nielsen och Lemire) konstaterar att metoden ofta används till namnet men inte i praktiken och efterlyser gemensamma kvalitetsstandarder. Styrkan i en slutsats beror på hur väl förändringsteorin och de alternativa förklaringarna faktiskt prövats.
+    en: Contribution analysis is an established theory-based evaluation approach with many published applications, mainly in public administration, development cooperation and public health, and it is featured in evaluation guidance such as HM Treasury's Magenta Book. There are no comparative studies of how often contribution analyses reach the right conclusion. A review of the literature (Nielsen & Lemire) notes that the method is often applied in name but not in practice and calls for shared quality standards. The strength of a conclusion depends on how well the theory of change and the alternative explanations have actually been tested.
+origin:
+  sv: John Mayne, vid Riksrevisionen i Kanada (Office of the Auditor General), utvecklade bidragsanalysen som ett sätt att använda resultatuppföljning förnuftigt när en insats effekt inte kan isoleras. Den presenterades i en diskussionsrapport 1999 och i artikeln "Addressing attribution through contribution analysis" i Canadian Journal of Program Evaluation (2001). Mayne beskrev sex steg i en kort vägledning (2008), satte metoden i ett bredare utvärderingssammanhang i ett temanummer av tidskriften Evaluation (2012) och förtydligade den i "Revisiting contribution analysis" (2019). Andra, bland dem Delahais och Toulemonde (2012) och Befani och Mayne (2014), har utvecklat verktyg för att pröva de enskilda orsakslänkarna.
+  en: John Mayne, at the Office of the Auditor General of Canada, developed contribution analysis as a way of using performance information sensibly when an intervention's effect cannot be isolated. It was presented in a discussion paper in 1999 and in the article "Addressing attribution through contribution analysis" in the Canadian Journal of Program Evaluation (2001). Mayne described six steps in a short brief (2008), placed the method in a wider evaluation context in a special issue of the journal Evaluation (2012) and clarified it in "Revisiting contribution analysis" (2019). Others, among them Delahais and Toulemonde (2012) and Befani and Mayne (2014), have developed tools for testing the individual causal links.
+what:
+  sv: |
+    Bidragsanalys svarar på frågan "är det rimligt att tro att insatsen bidrog till det vi ser, och hur säkra kan vi vara?" i stället för "hur stor effekt hade insatsen?". Den används när det inte går att skapa en trovärdig jämförelse – insatsen gäller alla, eller verkar i ett komplext system tillsammans med många andra faktorer.
+
+    Utgångspunkten är en förändringsteori med orsakslänkar och antaganden. För varje länk samlas belägg: genomfördes insatsen, inträffade de förväntade förändringarna, höll antagandena, och vilka andra faktorer kan förklara utfallet? Sammantaget blir det en *bidragsberättelse* – ett resonemang om insatsens bidrag – som prövas mot sina svagaste punkter och stärks med ny datainsamling där den är svag. Slutsatsen är att insatsen sannolikt bidrog, inte att den ensam orsakade resultatet.
+  en: |
+    Contribution analysis answers the question "is it reasonable to believe that the intervention contributed to what we see, and how sure can we be?" rather than "how large was the intervention's effect?". It is used when a credible comparison cannot be created – the intervention covers everyone, or it operates in a complex system together with many other factors.
+
+    The starting point is a theory of change with causal links and assumptions. For each link evidence is gathered: was the intervention delivered, did the expected changes occur, did the assumptions hold, and which other factors could explain the outcome? Together this becomes a *contribution story* – a reasoned case about the intervention's contribution – which is tested against its weakest points and strengthened with new data collection where it is weak. The conclusion is that the intervention probably contributed, not that it alone caused the result.
+theory:
+  sv: |
+    Bidragsanalysen bygger på att orsaker sällan verkar ensamma. Mayne använde Mackies idé om orsakspaket: en insats är ofta en otillräcklig men nödvändig del av en uppsättning villkor som tillsammans räcker för utfallet. Frågan blir då om insatsen var en del av det paket som gav resultatet. Enligt Mayne (2011) kan man sluta sig till ett bidrag när förändringsteorin är rimlig, insatsen genomfördes som planerat, de centrala leden bekräftas av belägg, andra påverkande faktorer har vägts in och alternativa förklaringar har kunnat avfärdas. Metoden är metodneutral; den föreskriver ingen viss datainsamling, men slutsatsens styrka följer av hur väl varje led har prövats.
+  en: |
+    Contribution analysis rests on the idea that causes rarely act alone. Mayne used Mackie's idea of causal packages: an intervention is often an insufficient but necessary part of a set of conditions that together are sufficient for the outcome. The question then becomes whether the intervention was part of the package that produced the result. According to Mayne (2011), a contribution can be inferred when the theory of change is plausible, the intervention was implemented as planned, the key links are confirmed by evidence, other influencing factors have been accounted for and alternative explanations have been ruled out. The method is methods-neutral; it does not prescribe particular data collection, but the strength of the conclusion follows from how well each link has been tested.
+when:
+  sv:
+    - En insats gäller alla i målgruppen, eller införs samtidigt överallt, så att ingen jämförelsegrupp finns.
+    - Insatsen är en av många faktorer som påverkar utfallet, till exempel ett statsbidrag, en samverkansstruktur eller en informationskampanj.
+    - Nämnd, styrelse eller finansiär frågar vad insatsen har åstadkommit och svaret måste bygga på uppföljning och annan befintlig information.
+    - En förändringsteori finns eller ska tas fram, och ni vill använda den för att faktiskt pröva insatsens bidrag.
+  en:
+    - An intervention covers everyone in the target group, or is introduced everywhere at once, so no comparison group exists.
+    - The intervention is one of many factors influencing the outcome, for example a government grant, a partnership structure or an information campaign.
+    - A committee, board or funder asks what the intervention has achieved and the answer must rest on monitoring and other existing information.
+    - A theory of change exists or is to be developed, and you want to use it to actually test the intervention's contribution.
+not_when:
+  sv:
+    - När en trovärdig jämförelse går att ordna – då ger en effektutvärdering ett starkare svar på frågan om effektens storlek.
+    - När beställaren behöver ett mått på hur stor del av förändringen som beror på insatsen; bidragsanalys ger normalt en bedömning, inte en andel.
+    - För att i efterhand rättfärdiga en insats; analysen måste kunna komma fram till att bidraget är svagt eller oklart.
+  en:
+    - When a credible comparison can be arranged – an impact evaluation then gives a stronger answer to the question of effect size.
+    - When the client needs a measure of how much of the change is due to the intervention; contribution analysis normally gives a judgement, not a share.
+    - To justify an intervention after the fact; the analysis must be able to conclude that the contribution is weak or unclear.
+steps:
+  sv:
+    - Ställ orsaksfrågan – vilket resultat, vilken typ av bidrag ska bedömas, och hur säker behöver slutsatsen vara?
+    - Ta fram eller granska förändringsteorin med orsakslänkar, antaganden för varje länk, andra påverkande faktorer och risker.
+    - Samla befintliga belägg för varje länk – genomförande, observerade förändringar och om antagandena höll.
+    - Sätt ihop bidragsberättelsen och pröva den – var är den stark, var svag, och vilka alternativa förklaringar finns?
+    - Samla nya belägg riktat mot de svagaste länkarna och de mest trovärdiga alternativa förklaringarna.
+    - Revidera och stärk bidragsberättelsen, och gå tillbaka till prövningen om insatsen verkar i ett komplext sammanhang.
+    - Redovisa slutsatsen i ord, med hur starkt underbyggd varje länk är och vad analysen inte kan visa.
+  en:
+    - Set out the cause–effect question – which result, what kind of contribution is to be assessed, and how confident must the conclusion be?
+    - Develop or review the theory of change with causal links, assumptions for each link, other influencing factors and risks.
+    - Gather existing evidence for each link – implementation, observed changes and whether the assumptions held.
+    - Assemble the contribution story and test it – where is it strong, where weak, and what alternative explanations exist?
+    - Gather new evidence targeted at the weakest links and the most credible alternative explanations.
+    - Revise and strengthen the contribution story, and return to the testing step if the intervention operates in a complex setting.
+    - Report the conclusion in words, with how well supported each link is and what the analysis cannot show.
+examples:
+  - context: public
+    title:
+      sv: Statsbidrag för ökad bemanning i äldreomsorgen
+      en: Government grant for increased staffing in elderly care
+    text:
+      sv: En myndighet ska redovisa vad ett statsbidrag för fler undersköterskor har bidragit till. Alla kommuner fick bidraget samma år, så ingen jämförelsegrupp finns. Förändringsteorin är bidrag → fler anställda → mer tid per brukare → högre upplevd kvalitet. Beläggen visar att bemanningen ökade i de flesta kommuner, men personalenkäter och tidsstudier saknas för länken till mer tid per brukare, och en samtidig satsning på kompetensutveckling kan förklara en del av den högre nöjdheten. Slutsatsen blir att bidraget sannolikt bidrog till ökad bemanning, medan bidraget till kvaliteten är osäkert; analysen föreslår vilka data som behövs. (Fiktivt exempel.)
+      en: A government agency must report what a grant for more assistant nurses has contributed to. All municipalities received the grant in the same year, so there is no comparison group. The theory of change is grant → more staff → more time per care recipient → higher perceived quality. The evidence shows that staffing increased in most municipalities, but staff surveys and time studies are lacking for the link to more time per care recipient, and a simultaneous investment in skills development could explain part of the higher satisfaction. The conclusion is that the grant probably contributed to increased staffing, while its contribution to quality is uncertain; the analysis proposes which data are needed. (Fictional example.)
+  - context: general
+    title:
+      sv: En stiftelses påverkansarbete
+      en: A foundation's advocacy work
+    text:
+      sv: En stiftelse vill veta om dess rapporter bidrog till en ny lag. Analysen följer kedjan från rapport till medial uppmärksamhet, kontakter med beslutsfattare och formuleringar i lagförslaget, och prövar alternativa förklaringar som andra organisationers påverkan och en uppmärksammad händelse. Slutsatsen blir att stiftelsen bidrog till hur problemet beskrevs, men inte att den avgjorde beslutet.
+      en: A foundation wants to know whether its reports contributed to a new law. The analysis follows the chain from report to media attention, contacts with decision-makers and wording in the bill, and tests alternative explanations such as other organisations' advocacy and a high-profile event. The conclusion is that the foundation contributed to how the problem was framed, but not that it decided the outcome.
+limitations:
+  sv:
+    - Bidragsanalys visar rimlighet, inte bevis; slutsatsen är så stark som den svagaste prövade länken.
+    - Den ger normalt inte ett mått på effektens storlek eller hur stor andel av förändringen som beror på insatsen.
+    - Risk för bekräftelsebias – den som tagit fram förändringsteorin söker gärna belägg som stöder den.
+    - Metoden är resurskrävande om den görs ordentligt; ofta kan bara några få orsakslänkar prövas på djupet.
+    - Olika utvärderare tillämpar stegen olika, och det saknas gemensamma kvalitetsstandarder.
+  en:
+    - Contribution analysis shows plausibility, not proof; the conclusion is only as strong as the weakest tested link.
+    - It does not normally give an estimate of the effect size or of how much of the change is due to the intervention.
+    - Risk of confirmation bias – whoever developed the theory of change tends to seek evidence that supports it.
+    - Done properly, the method is resource-intensive; often only a few causal links can be tested in depth.
+    - Evaluators apply the steps differently, and shared quality standards are lacking.
+misreadings:
+  sv:
+    - "\"Bidragsanalys är en svagare effektutvärdering.\" Den ställer en annan fråga – om insatsen bidrog, inte hur mycket – och passar när en jämförelse inte går att få."
+    - "\"Om resultatet inträffade och insatsen genomfördes har den bidragit.\" Varje länk och de alternativa förklaringarna måste prövas."
+    - "\"Bidragsberättelsen är en kommunikationstext.\" Den är ett prövat argument med belägg för varje led och redovisade svagheter."
+    - "\"Att ha en förändringsteori räcker.\" Teorin är utgångspunkten; analysen består i att pröva den."
+  en:
+    - "\"Contribution analysis is a weaker impact evaluation.\" It asks a different question – whether the intervention contributed, not how much – and fits when a comparison cannot be obtained."
+    - "\"If the result occurred and the intervention was delivered, it contributed.\" Each link and the alternative explanations must be tested."
+    - "\"The contribution story is a communications piece.\" It is a tested argument with evidence for each link and its weaknesses reported."
+    - "\"Having a theory of change is enough.\" The theory is the starting point; the analysis consists of testing it."
+complementary:
+  - method: theory-of-change
+    why:
+      sv: För att ta fram den förändringsteori som bidragsanalysen prövar.
+      en: To develop the theory of change that contribution analysis tests.
+  - method: realist-evaluation
+    why:
+      sv: När frågan också är för vem och under vilka förhållanden insatsen bidrar.
+      en: When the question is also for whom and under what conditions the intervention contributes.
+  - method: analysis-of-competing-hypotheses
+    why:
+      sv: För att systematiskt väga alternativa förklaringar mot varandra.
+      en: To weigh alternative explanations against each other systematically.
+  - method: bayesian-updating
+    why:
+      sv: För att bedöma hur mycket ett enskilt belägg stärker eller försvagar bidragsberättelsen, som i processpårning.
+      en: To judge how much a single piece of evidence strengthens or weakens the contribution story, as in process tracing.
+  - method: triangulation
+    why:
+      sv: För att pröva varje länk med flera oberoende datakällor.
+      en: To test each link with several independent data sources.
+skills: [contribution-analysis]
+sources: [mayne-2001-contribution-analysis, mayne-2008-contribution-analysis-brief, mayne-2012-contribution-analysis-coming-of-age, mayne-2019-revisiting-contribution-analysis, nielsen-lemire-2025-taking-stock-contribution-analysis, delahais-toulemonde-2012-applying-contribution-analysis, befani-mayne-2014-process-tracing-contribution]
+reading: [hm-treasury-magenta-book-2020, weiss-1995-theory-based-evaluation, funnell-rogers-2011-purposeful-program-theory]
+example_prompts:
+  sv:
+    - Vi har ingen jämförelsegrupp – hur kan vi ändå säga något om vad satsningen bidragit till?
+    - Granska vår bidragsberättelse inför årsredovisningen. Håller den?
+    - Hjälp oss ta fram en förändringsteori som går att pröva.
+  en:
+    - Help me structure a contribution analysis for a national programme that every region joined at once.
+    - Which links in our theory of change are weakest, and what evidence would test them?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

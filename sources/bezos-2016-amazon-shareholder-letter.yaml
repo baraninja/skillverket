@@ -1,0 +1,20 @@
+id: bezos-2016-amazon-shareholder-letter
+title: Amazon.com 2015 Letter to Shareholders (published April 2016)
+author_org: Jeffrey P. Bezos – Amazon.com, Inc. (exhibit 99.1 to SEC filing)
+url: https://www.sec.gov/Archives/edgar/data/1018724/000119312516530910/d168744dex991.htm
+type: etablerad-praxis
+normative_status: etablerad-praxis
+published: '2016'
+version: null
+license_or_reuse: Company document filed with the SEC – short quotations with attribution
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- reversibility-analyst
+supports_claims:
+- Distinguishes consequential, irreversible or nearly irreversible decisions ("one-way doors", Type 1) that should be made methodically and carefully from changeable, reversible ones ("two-way doors", Type
+  2) that can be made quickly by individuals or small groups
+- Warns that large organisations tend to use the heavyweight Type 1 process for Type 2 decisions, causing slowness and aversion to experiment
+limitations: A corporate executive's management heuristic, not research. Often misdated as the "2015 letter" – it is the letter on fiscal year 2015, published in 2016. Wording checked against the SEC filing
+  in this session.
+verification_status: verified

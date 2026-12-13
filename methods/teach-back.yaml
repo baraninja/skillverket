@@ -1,0 +1,141 @@
+id: teach-back
+area: learning-knowledge
+also_areas: [negotiation-collaboration]
+name:
+  sv: Teach-back – återberättande för att kontrollera förståelse
+  en: Teach-back
+aka: [teach-back method, återberättandemetoden, "show me", closing the loop]
+summary:
+  sv: Kontrollera att en person har förstått viktig information genom att be hen förklara med egna ord vad hen ska göra – och förklara om på ett annat sätt om något blev oklart.
+  en: Check that a person has understood important information by asking them to explain in their own words what they need to do – and re-explain differently if something was unclear.
+evidence:
+  type: empirical
+  note:
+    sv: Teach-back har empiriskt stöd från hälso- och sjukvården. En systematisk översikt (Talevski med flera 2020) omfattade 20 studier och fann att teach-back var effektivt i 19 av dem, med utfall från att patienter mindes informationen till färre återinläggningar. Studiekvaliteten var måttlig och sammanhangen och utfallsmåtten varierade mycket. En tidig observationsstudie (Schillinger med flera 2003) fann att läkare kontrollerade patienters förståelse i bara en femtedel av besöken och att det hängde ihop med bättre blodsockerkontroll, men studien var liten och visar ett samband, inte en effekt. Den amerikanska myndigheten AHRQ rekommenderar teach-back som en universell försiktighetsåtgärd. För medborgarkommunikation i andra verksamheter är stödet en rimlig överföring, inte prövat.
+    en: Teach-back has empirical support from health care. A systematic review (Talevski et al. 2020) included 20 studies and found teach-back effective in 19 of them, with outcomes ranging from patients' recall of information to fewer readmissions. Study quality was moderate and settings and outcome measures varied widely. An early observational study (Schillinger et al. 2003) found that physicians checked patients' understanding in only a fifth of visits and that doing so was associated with better glycaemic control, but the study was small and shows an association, not an effect. The US agency AHRQ recommends teach-back as a universal precaution. For citizen communication in other services the support is a reasonable transfer, not tested.
+origin:
+  sv: Metoden växte fram inom hälso- och sjukvårdens arbete med hälsolitteracitet, alltså människors förmåga att förstå och använda hälsoinformation, under 1990- och 2000-talen. Schillinger med flera beskrev 2003 hur läkare "sluter cirkeln" genom att kontrollera förståelse. Agency for Healthcare Research and Quality (AHRQ) i USA har gjort teach-back till ett av verktygen i sin Health Literacy Universal Precautions Toolkit (tredje upplagan 2024).
+  en: The method grew out of health-care work on health literacy – people's ability to understand and use health information – in the 1990s and 2000s. Schillinger et al. described in 2003 how physicians "close the loop" by checking understanding. The US Agency for Healthcare Research and Quality (AHRQ) made teach-back one of the tools in its Health Literacy Universal Precautions Toolkit (third edition 2024).
+what:
+  sv: |
+    Teach-back betyder att den som informerar ber mottagaren återge med egna ord det viktigaste: "Jag vill vara säker på att jag förklarat tydligt. Kan du berätta hur du ska göra när du kommer hem?" Det är ett test av hur väl informationen förmedlats, inte ett förhör av personen.
+
+    Om återberättelsen visar att något missförståtts förklarar man igen, på ett annat sätt, och frågar på nytt. Metoden används för det som verkligen är viktigt – läkemedel, tider, krav, nästa steg – och kombineras med klarspråk och skriftligt stöd.
+  en: |
+    Teach-back means that the person giving information asks the recipient to restate the most important points in their own words: "I want to be sure I explained this clearly. Can you tell me how you will do this when you get home?" It is a test of how well the information was conveyed, not a quiz of the person.
+
+    If the restatement shows a misunderstanding, you explain again, differently, and ask again. The method is used for what really matters – medicines, times, requirements, next steps – and is combined with plain language and written support.
+theory:
+  sv: |
+    Människor minns och förstår ofta bara en del av det de får höra vid ett möte, och många som inte förstått säger ändå ja på frågan "Har du förstått?". Att be om en återberättelse med egna ord gör förståelsen synlig och flyttar ansvaret för tydligheten till den som informerar. Det är också en form av återhämtning ur minnet, vilket kan stärka minnet av informationen.
+  en: |
+    People often remember and understand only part of what they are told in a meeting, and many who have not understood still answer yes to "Do you understand?". Asking for a restatement in their own words makes understanding visible and places responsibility for clarity on the person giving information. It is also a form of retrieval from memory, which may strengthen memory of the information.
+when:
+  sv:
+    - Du ger viktig information som personen ska agera på – i vården, på ett handläggningsmöte, i ett beslut som ska följas upp.
+    - Informationen gäller tider, krav, rättigheter, läkemedel eller nästa steg.
+    - Mottagaren har annat modersmål, låg läsförmåga eller är stressad – men använd metoden med alla, inte bara med dem du tror inte förstår.
+    - Du vill pröva om ett brev, en instruktion eller ett informationsblad går att förstå.
+  en:
+    - You are giving important information the person must act on – in health care, at a case meeting, in a decision to be followed up.
+    - The information concerns times, requirements, rights, medicines or next steps.
+    - The recipient has another first language, low literacy or is stressed – but use the method with everyone, not only those you assume do not understand.
+    - You want to test whether a letter, instruction or leaflet can be understood.
+not_when:
+  sv:
+    - Det rör sig om ett förhör eller en bedömning av personens förmåga – teach-back testar förklaringen.
+    - Situationen är akut och kräver omedelbar handling.
+    - Informationen är oviktig – metoden ska användas för det som verkligen spelar roll.
+  en:
+    - It is an interrogation or assessment of the person's ability – teach-back tests the explanation.
+    - The situation is acute and requires immediate action.
+    - The information is unimportant – the method is for what really matters.
+steps:
+  sv:
+    - Bestäm de två till tre viktigaste saker personen måste förstå eller göra.
+    - Förklara dem med vardagliga ord, i små portioner, gärna med visat exempel eller skriftligt stöd.
+    - Be personen återge med egna ord, och ta på dig ansvaret ("så att jag vet att jag förklarat bra").
+    - Lyssna på vad som stämmer och vad som saknas eller blivit fel.
+    - Förklara det som blev oklart på ett annat sätt och be om en ny återberättelse.
+    - Dokumentera vid behov att förståelsen kontrollerats, och lämna skriftlig information att ta med.
+  en:
+    - Decide the two or three most important things the person must understand or do.
+    - Explain them in everyday words, in small portions, ideally with a demonstration or written support.
+    - Ask the person to restate in their own words, taking responsibility yourself ("so I know I explained it well").
+    - Listen for what is right and what is missing or wrong.
+    - Explain the unclear part differently and ask for a new restatement.
+    - Where relevant, record that understanding was checked, and give written information to take away.
+examples:
+  - context: public
+    title:
+      sv: Utskrivning från sjukhus
+      en: Hospital discharge
+    text:
+      sv: En sjuksköterska förklarar för en patient hur hen ska ta ett nytt läkemedel och vilka tecken som ska få hen att söka vård. Hon ber patienten berätta hur hen ska göra i morgon bitti. Patienten säger att tabletten ska tas "när det gör ont", fast den ska tas varje morgon. Sjuksköterskan förklarar igen med doseringsasken framför sig och frågar på nytt. (Fiktivt exempel.)
+      en: A nurse explains to a patient how to take a new medicine and which signs should make them seek care. She asks the patient to say how they will do it tomorrow morning. The patient says the tablet should be taken "when it hurts", although it should be taken every morning. The nurse explains again with the pill organiser in front of them and asks again. (Fictional example.)
+  - context: public
+    title:
+      sv: Komplettering av en ansökan om försörjningsstöd
+      en: Completing an application for financial assistance
+    text:
+      sv: En handläggare förklarar vilka handlingar som saknas och när de senast ska lämnas in. I stället för att fråga "Är det tydligt?" säger hon "Jag vill vara säker på att jag förklarat rätt – vad ska du skicka in, och till när?". Den sökande nämner kontoutdragen men inte hyresavtalet, så handläggaren förklarar det igen och skriver ner båda på en lapp. (Fiktivt exempel.)
+      en: A caseworker explains which documents are missing and the deadline for submitting them. Instead of asking "Is that clear?", she says "I want to be sure I explained it right – what will you send in, and by when?". The applicant mentions the bank statements but not the tenancy agreement, so the caseworker explains it again and writes both down on a note. (Fictional example.)
+  - context: general
+    title:
+      sv: Kundsupport för ett nytt program
+      en: Customer support for new software
+    text:
+      sv: En supporttekniker ber kunden beskriva stegen för att återställa lösenordet innan samtalet avslutas, och upptäcker att kunden inte vet var länken skickas.
+      en: A support technician asks the customer to describe the steps to reset the password before ending the call and discovers the customer does not know where the link is sent.
+limitations:
+  sv:
+    - Forskningen kommer främst från hälso- och sjukvården; överföringen till andra verksamheter är rimlig men inte prövad.
+    - Studierna är av blandad kvalitet och mäter olika utfall.
+    - Kan upplevas som förhör eller nedlåtande om det görs fel.
+    - Tar lite längre tid per möte, vilket måste vägas mot minskade missförstånd.
+    - Ersätter inte tolk när det behövs, eller begriplig skriftlig information.
+  en:
+    - The research comes mainly from health care; transfer to other services is reasonable but untested.
+    - The studies are of mixed quality and measure different outcomes.
+    - Can feel like a test or condescending if done badly.
+    - Takes a little more time per meeting, which must be weighed against fewer misunderstandings.
+    - Does not replace an interpreter when one is needed, or understandable written information.
+misreadings:
+  sv:
+    - "\"Teach-back är att fråga 'Har du förstått?'\" Ja/nej-frågor visar inte förståelse."
+    - "\"Det är för personer med låg hälsolitteracitet.\" Metoden rekommenderas som standard för alla, eftersom man inte kan se vem som inte förstått."
+    - "\"Det är ett test av mottagaren.\" Det är ett test av hur väl du förklarat."
+    - "\"Personen ska upprepa ordagrant.\" Poängen är egna ord – att upprepa visar inte förståelse."
+  en:
+    - "\"Teach-back is asking 'Do you understand?'\" Yes/no questions do not show understanding."
+    - "\"It is for people with low health literacy.\" The method is recommended as standard for everyone, because you cannot see who has not understood."
+    - "\"It tests the recipient.\" It tests how well you explained."
+    - "\"The person should repeat word for word.\" The point is their own words – repeating does not show understanding."
+complementary:
+  - method: feynman-technique
+    why:
+      sv: När det är du själv som ska lära dig och pröva din förståelse, snarare än att kontrollera någon annans.
+      en: When you yourself are learning and testing your understanding, rather than checking someone else's.
+  - method: retrieval-practice
+    why:
+      sv: När informationen ska kommas ihåg över tid, till exempel i en utbildning.
+      en: When the information must be remembered over time, for example in training.
+  - method: perspective-taking
+    why:
+      sv: För att förstå mottagarens situation och vad som kan göra informationen svår att ta emot.
+      en: To understand the recipient's situation and what may make the information hard to take in.
+skills: [teach-back]
+sources: [ahrq-2024-health-literacy-toolkit, talevski-2020-teach-back-review, schillinger-2003-closing-the-loop]
+example_prompts:
+  sv:
+    - Hur använder jag teach-back när jag förklarar ett beslut om bostadsanpassning för en äldre person?
+    - Skriv teach-back-frågor till vår information om att ansöka om skolskjuts.
+  en:
+    - Create teach-back prompts for explaining a new medication to patients.
+    - Train our call-centre staff to use teach-back – what should they say?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

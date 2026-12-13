@@ -1,0 +1,46 @@
+id: cynefin-analyst
+version: 0.1.0
+name:
+  sv: Cynefinanalys
+  en: Cynefin Analyst
+summary:
+  sv: Bedöm del för del om en situation är tydlig, komplicerad, komplex, kaotisk eller oklar, och välj arbetssätt därefter – beprövad praxis, expertanalys, små försök eller stabiliserande handling.
+  en: Judge part by part whether a situation is clear, complicated, complex, chaotic or confused, and choose the way of working accordingly – established practice, expert analysis, small probes or stabilising action.
+category: method-library
+tags: [Cynefin, complexity, komplexitet, complex vs complicated, komplext, komplicerat, sense-making, meningsskapande, safe-to-fail, probe-sense-respond, krishantering, crisis management, Snowden, osäkerhet, försöksverksamhet]
+audiences: [chefer, verksamhetsutvecklare, projektledare, utredare, analytiker, digitaliseringsstrateger]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vilka delar av införandet av vår nya e-tjänst är komplexa och vilka är komplicerade?
+  - Hjälp krisledningen att sortera vad som kräver snabb handling och vad som kan utredas.
+  - Should we plan this reorganisation in detail or run pilots? Use Cynefin.
+  - Is our team treating a complex problem as if it were complicated?
+inputs:
+  - Description of the situation, project or decision and its parts
+  - Current way of working or plan (optional)
+outputs:
+  - Part-by-part placement with reasons from the material
+  - Matching approach and mismatches with the current way of working
+  - Signals of movement between domains and, in deep mode, safe-to-fail probe designs
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: General sense-making support. Placements are interpretations to be discussed with people who know the situation; the skill does not decide the substance. Experiments in public services need a legal basis and attention to equal treatment. Not endorsed by The Cynefin Company.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [kurtz-snowden-2003-new-dynamics, snowden-boone-2007-leaders-framework, cynefin-company-cynefin-wiki, snowden-rancati-2021-eu-field-guide]
+upstream: []
+related: [problem-framing, ooda-loop, complexity-leadership, systems-thinker, design-thinking, utredningsmetodik, risk-och-sarbarhetsanalys, rotorsaksanalys]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version. Implements the method entry cynefin. Trademark note added; framework described in own words from published sources."}

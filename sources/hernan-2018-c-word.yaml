@@ -1,0 +1,17 @@
+id: hernan-2018-c-word
+title: 'The C-Word: Scientific Euphemisms Do Not Improve Causal Inference From Observational Data'
+author_org: Miguel A. Hernán, American Journal of Public Health 108(5):616–619
+url: https://doi.org/10.2105/AJPH.2018.304337
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2018'
+version: null
+license_or_reuse: Journal article – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- causal-reasoning-reviewer
+supports_claims:
+- Observational studies often have causal goals; stating the causal question explicitly (rather than speaking only of "associations") reduces ambiguity and analysis errors
+limitations: Commentary with published responses; some commentators stressed the risks of over-claiming.
+verification_status: verified

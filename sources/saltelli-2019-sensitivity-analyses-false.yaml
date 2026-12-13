@@ -1,0 +1,18 @@
+id: saltelli-2019-sensitivity-analyses-false
+title: 'Why so many published sensitivity analyses are false: A systematic review of sensitivity analysis practices'
+author_org: Saltelli, A., Aleksankina, K., Becker, W., Fennell, P., Ferretti, F., Holst, N., Li, S. & Wu, Q. – Environmental Modelling & Software 114, 29–39
+url: https://doi.org/10.1016/j.envsoft.2019.01.012
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2019'
+version: Preprint arXiv:1711.11359
+license_or_reuse: Open access, CC BY 4.0 – quote with attribution
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [sensitivity-analysis]
+supports_claims:
+- A bibliometric review of papers reporting sensitivity analysis found that many fail to explore the input space properly, mostly because they vary one factor at a time
+- '"The misuse of sensitivity analysis in mathematical modelling is at least as serious as the misuse of the p-test." (abstract)'
+- Mature global methods have existed for decades; the paper ends with guidance on proper use
+limitations: Review centred on highly cited modelling papers; the share of poor practice varies by discipline. Abstract checked in this session (arXiv).
+verification_status: verified

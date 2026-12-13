@@ -1,0 +1,46 @@
+id: first-principles-analyst
+version: 0.1.0
+name:
+  sv: Grundprincipsanalys
+  en: First-Principles Analyst
+summary:
+  sv: Skilj verkliga begränsningar från vanor och antaganden i en process, kostnad eller ett förslag – och bygg upp lösningen på nytt utifrån det som håller.
+  en: Separate real constraints from habits and assumptions in a process, cost or proposal – and rebuild the solution from what holds.
+category: method-library
+tags: [first principles, grundprinciper, constraints, begränsningar, assumptions, antaganden, conventions, konventioner, rutiner, lagkrav, process redesign, kostnadsnedbrytning, innovation]
+audiences: [utredare, analytiker, verksamhetsutvecklare, chefer, projektledare, digitaliseringsstrateger]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vilka av kraven i den här processen är verkliga begränsningar och vilka är bara vana?
+  - Gör en grundprincipsanalys av varför vår upphandling av skolskjutsar tar ett halvår.
+  - Break this cost estimate down to first principles – what must it really cost?
+  - Is this a legal requirement or just a routine?
+inputs:
+  - Description of the process, cost, proposal or problem
+  - Known requirements, rules and figures (optional)
+outputs:
+  - Table of conditions classified as constraint, convention, assumption or unclear, with basis and tests
+  - One or more rebuilt options and what each relaxes
+  - Checks needed before change, including legal review
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: medel
+  notes: Output may influence how public services are organised. The skill does not determine legal requirements; it flags where legal review is needed and treats conventions that carry legal certainty or equal treatment with care.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [aristotle-physics-hardie-gaye, levine-2013-musk-aps-interview]
+upstream: []
+related: [socratic-challenger, strategic-assumption-testing, second-order-thinker, problem-framing, analogical-reasoning, pre-mortem-analyst, kostnadsnyttoanalys, processkartlaggning, beslutsunderlag]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library."}

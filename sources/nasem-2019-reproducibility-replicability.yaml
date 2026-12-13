@@ -1,0 +1,20 @@
+id: nasem-2019-reproducibility-replicability
+title: Reproducibility and Replicability in Science
+author_org: National Academies of Sciences, Engineering, and Medicine – The National Academies Press, Washington, DC
+url: https://doi.org/10.17226/25303
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2019'
+version: Consensus study report, 2019
+license_or_reuse: Free to read online and as PDF from the National Academies Press; copyrighted – summarise in own words, quote short definitions with attribution
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [replication-reviewer]
+supports_claims:
+- Defines reproducibility as obtaining consistent computational results using the same input data, computational steps, methods, code and conditions of analysis
+- Defines replicability as obtaining consistent results across studies aimed at answering the same scientific question, each of which has obtained its own data
+- Non-replicability can arise for many reasons that do not necessarily mean something is wrong, and replication is often a matter of degree rather than a binary success or failure
+- The validity of scientific results should be judged in the context of the whole body of evidence rather than a single study or a single replication
+- Terms are used inconsistently across disciplines, so the meaning should be stated
+limitations: Definitions and key points checked via the report's executive summary as indexed and quoted by the National Academies site in this session; the full report was not read. US committee report; terminology differs in some fields (for example some computational fields swap the two terms).
+verification_status: partially-verified

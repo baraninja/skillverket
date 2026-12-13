@@ -1,0 +1,144 @@
+id: causal-layered-analysis
+area: strategic-foresight
+also_areas: [perspectives-critical-thinking]
+name:
+  sv: Kausal skiktanalys
+  en: Causal layered analysis
+aka: [CLA, Causal Layered Analysis, Skiktad orsaksanalys]
+summary:
+  sv: Analysera en fråga i fyra skikt – den vedertagna bilden (litanian), systemorsakerna, världsbilden och den djupa berättelsen eller metaforen – för att se varför vissa lösningar och framtider verkar självklara och vilka andra som är möjliga.
+  en: Analyse an issue in four layers – the accepted picture (the litany), the systemic causes, the worldview and the deep story or metaphor – to see why certain solutions and futures seem obvious and which others are possible.
+evidence:
+  type: theoretical
+  note:
+    sv: Kausal skiktanalys är en teori och metod från kritiska framtidsstudier, med rötter i poststrukturalism och makrohistoria. Den har en omfattande litteratur med fallstudier och används i framsynsarbete i offentlig sektor och organisationer. Upphovsmannen Sohail Inayatullah skrev 2004 själv att empiriska fallstudier som visar att metoden ger effektivare policy ännu inte hade gjorts. Vi har inte hittat några senare jämförande studier. Metoden hjälper till att ställa bättre frågor; den ger inga säkra svar.
+    en: Causal layered analysis is a theory and method from critical futures studies, rooted in poststructuralism and macrohistory. It has an extensive literature of case studies and is used in foresight work in the public sector and organisations. Its originator Sohail Inayatullah wrote in 2004 that empirically based case studies showing that the method makes policy more effective had yet to be completed. We have found no later comparative studies. The method helps ask better questions; it does not deliver certain answers.
+origin:
+  sv: 'Framtidsforskaren Sohail Inayatullah presenterade metoden i artikeln "Causal layered analysis: Poststructuralism as method" i tidskriften Futures 1998. En utvidgad beskrivning finns i The Causal Layered Analysis (CLA) Reader (Tamkang University Press, 2004). I artikeln "Six pillars: futures thinking for transforming" (Foresight, 2008) placerar Inayatullah metoden som verktyg för att fördjupa framtiden, tillsammans med framtidstriangeln och andra metoder.'
+  en: 'The futures scholar Sohail Inayatullah presented the method in the article "Causal layered analysis: Poststructuralism as method" in the journal Futures in 1998. An extended account is in The Causal Layered Analysis (CLA) Reader (Tamkang University Press, 2004). In the article "Six pillars: futures thinking for transforming" (Foresight, 2008) Inayatullah places the method as a tool for deepening the future, alongside the futures triangle and other methods.'
+what:
+  sv: |
+    Kausal skiktanalys delar upp en fråga i fyra skikt. **Litanian** är den vedertagna, sällan ifrågasatta bilden – rubrikerna, statistiken, "så här är det". **Systemorsakerna** är de sociala, ekonomiska, politiska och tekniska förklaringarna, som organisation, regler och resurser. **Världsbilden** (diskursen) är de underförstådda antagandena om vad som är verkligt, viktigt och normalt, och hur olika aktörer ser på saken. **Myten eller metaforen** är den djupa, ofta känslomässiga berättelsen som gör allt det andra rimligt.
+
+    Analysen rör sig nedåt för att förstå frågan och uppåt igen för att hitta åtgärder. Varje skikt ger olika slags lösningar: snabba åtgärder på litaniskiktet, systemförändringar på andra skiktet, och långsiktiga förändringar av synsätt och berättelser längst ner. Ofta används analysen för att formulera nya metaforer och bygga scenarier som skiljer sig på djupet, inte bara på ytan.
+  en: |
+    Causal layered analysis divides an issue into four layers. The **litany** is the accepted, usually unquestioned picture – the headlines, the statistics, "this is how it is". The **systemic causes** are the social, economic, political and technical explanations, such as organisation, rules and resources. The **worldview** (discourse) is the implicit assumptions about what is real, important and normal, and how different actors see the issue. The **myth or metaphor** is the deep, often emotional story that makes everything else seem reasonable.
+
+    The analysis moves down to understand the issue and back up to find actions. Each layer gives a different kind of solution: quick measures at the litany layer, system changes at the second, and long-term changes of outlook and story at the bottom. The analysis is often used to formulate new metaphors and to build scenarios that differ in depth, not only on the surface.
+theory:
+  sv: |
+    Metoden bygger på poststrukturalistisk teori: det vi uppfattar som fakta och självklara lösningar formas av diskurser och berättelser. Inayatullah menar att varje skikt är sant på sin nivå och att lösningar behövs på varje nivå. Ett problem som bara behandlas på ytan återkommer, eftersom det som håller det på plats ligger djupare. Metodens syfte, med hans ord, är inte att förutsäga framtiden utan att skapa utrymme för alternativa framtider.
+  en: |
+    The method rests on poststructuralist theory: what we take as facts and obvious solutions is shaped by discourses and stories. Inayatullah holds that each layer is true at its own level and that solutions are needed at each level. A problem treated only at the surface returns, because what holds it in place lies deeper. The method's purpose, in his words, is not to predict the future but to create space for alternative futures.
+when:
+  sv:
+    - Samma problem återkommer trots att åtgärder genomförs, och ni misstänker att något djupare håller det på plats.
+    - Olika aktörer talar förbi varandra eftersom de utgår från olika världsbilder.
+    - Ni vill bygga scenarier eller visioner som skiljer sig i grunden, inte bara i grad.
+    - En strategi eller ett policyförslag behöver prövas på vilka antaganden och berättelser det bygger på.
+  en:
+    - The same problem keeps returning despite measures, and you suspect something deeper holds it in place.
+    - Actors talk past each other because they start from different worldviews.
+    - You want scenarios or visions that differ fundamentally, not only in degree.
+    - A strategy or policy proposal needs testing for the assumptions and stories it rests on.
+not_when:
+  sv:
+    - Ni behöver en rotorsaksanalys av en konkret händelse eller ett fel – använd rotorsaksanalys.
+    - Det finns inte tid eller förtroende i gruppen för att diskutera värderingar och berättelser.
+    - Ni behöver mätbara samband eller effekter – metoden tolkar, den mäter inte.
+  en:
+    - You need a root-cause analysis of a specific incident or failure – use root-cause analysis.
+    - There is no time or trust in the group to discuss values and stories.
+    - You need measurable relationships or effects – the method interprets, it does not measure.
+steps:
+  sv:
+    - Formulera frågan och skriv ner litanian – hur frågan brukar beskrivas i rubriker, rapporter och vardagstal.
+    - Analysera systemorsakerna – vilka sociala, ekonomiska, politiska och tekniska faktorer förklarar litanian?
+    - Lyft fram världsbilderna – vilka antaganden bär systemet, och hur ser olika aktörer på frågan?
+    - Formulera myten eller metaforen – vilken berättelse eller bild gör allt detta rimligt?
+    - Formulera en alternativ metafor eller berättelse och arbeta uppåt igen – vilken världsbild, vilka system och vilken ny litania skulle följa?
+    - Ta fram skiktade åtgärder – kortsiktiga, mer långsiktiga och mycket långsiktiga – och använd skikten som underlag för scenarier om det behövs.
+  en:
+    - State the issue and write down the litany – how it is usually described in headlines, reports and everyday talk.
+    - Analyse the systemic causes – which social, economic, political and technical factors explain the litany?
+    - Bring out the worldviews – which assumptions underpin the system, and how do different actors see the issue?
+    - Formulate the myth or metaphor – which story or image makes all of this seem reasonable?
+    - Formulate an alternative metaphor or story and work back up – which worldview, systems and new litany would follow?
+    - Develop layered actions – short-term, longer-term and very long-term – and use the layers as input to scenarios if needed.
+examples:
+  - context: public
+    title:
+      sv: Ungas psykiska ohälsa i en kommun
+      en: Young people's mental ill-health in a municipality
+    text:
+      sv: "Litanian: \"allt fler unga mår dåligt, köerna växer\". Systemorsaker: få resurser i elevhälsan, långa väntetider till specialistvård, ändrade sociala medievanor. Världsbild: psykisk hälsa ses som en fråga för vården, och lösningen som fler behandlare. Metafor: \"ungdomar som patienter i kö\". En alternativ metafor – \"en stad som bär sina unga\" – leder uppåt till en annan världsbild (hälsa skapas i skola, fritid och familj), andra system (samverkan mellan skola, fritid och socialtjänst) och en ny litania med andra mått. Åtgärderna blir skiktade: kortare köer nu, ny samverkan på några års sikt, ändrade synsätt på längre sikt. (Fiktivt exempel.)"
+      en: "Litany: \"more and more young people are unwell, the queues are growing\". Systemic causes: limited resources in school health services, long waits for specialist care, changing social media habits. Worldview: mental health is seen as a matter for health care, and the solution as more therapists. Metaphor: \"young people as patients in a queue\". An alternative metaphor – \"a town that carries its young\" – leads back up to another worldview (health is created in school, leisure and family), other systems (cooperation between school, leisure services and social services) and a new litany with different measures. The actions become layered: shorter queues now, new cooperation over a few years, changed outlooks in the longer run. (Fictional example.)"
+  - context: general
+    title:
+      sv: Trängsel i en stad
+      en: Congestion in a city
+    text:
+      sv: Inayatullah använder själv trängsel som exempel. På litaniskiktet syns köer och utsläpp, och lösningen blir fler vägar. På systemskiktet handlar det om planering och teknik. På världsbildsskiktet framträder den centraliserade moderna staden, och på myt-skiktet berättelsen om att större är bättre. Den djupare analysen öppnar för andra framtider än fler filer.
+      en: Inayatullah himself uses congestion as an example. At the litany layer there are queues and emissions, and the solution is more roads. At the systemic layer it is about planning and technology. At the worldview layer the centralised modern city appears, and at the myth layer the story that bigger is better. The deeper analysis opens up other futures than more lanes.
+limitations:
+  sv:
+    - Analysen av världsbild och myt är tolkning; olika analytiker kan komma fram till olika metaforer, och det finns inget facit.
+    - Metoden kräver vana vid tolkande och kritiskt tänkande; Inayatullah konstaterar att den kan vara svår där en enda kultur eller ett strikt empiriskt synsätt dominerar.
+    - Den kan leda till handlingsförlamning om problematiseringen tar överhanden och inga åtgärder formuleras.
+    - En AI eller en extern analytiker kan inte känna till en organisations berättelser – de måste komma från deltagarna, och AI:ns förslag är hypoteser.
+    - Det saknas jämförande studier av om metoden leder till bättre policy.
+  en:
+    - The analysis of worldview and myth is interpretation; different analysts can arrive at different metaphors, and there is no answer key.
+    - The method requires familiarity with interpretive and critical thinking; Inayatullah notes it can be hard to use where one culture or a strictly empiricist outlook dominates.
+    - It can lead to paralysis if problematising takes over and no actions are formulated.
+    - An AI or an outside analyst cannot know an organisation's stories – they must come from the participants, and the AI's suggestions are hypotheses.
+    - There are no comparative studies of whether the method leads to better policy.
+misreadings:
+  sv:
+    - "\"Litanian är fel och det djupa är sanningen.\" Varje skikt är sant på sin nivå; lösningar behövs på alla nivåer."
+    - "\"Kausal betyder att metoden belägger orsakssamband.\" Skikten är tolkningsnivåer, inte statistiskt prövade orsakskedjor."
+    - "\"Det räcker att gå nedåt.\" Utan att arbeta uppåt igen till system och åtgärder blir analysen bara bättre kategorier, inte klokare politik."
+    - "\"Metoden förutsäger framtiden.\" Syftet är att öppna för alternativa framtider."
+  en:
+    - "\"The litany is wrong and the deep layers are the truth.\" Each layer is true at its own level; solutions are needed at all levels."
+    - "\"Causal means the method establishes causal relations.\" The layers are levels of interpretation, not statistically tested causal chains."
+    - "\"Going down is enough.\" Without working back up to systems and actions, the analysis only produces better categories, not wiser policy."
+    - "\"The method predicts the future.\" Its purpose is to open up alternative futures."
+complementary:
+  - method: futures-triangle
+    why:
+      sv: För att först kartlägga vad som drar, trycker och tynger, och sedan fördjupa med skikten.
+      en: To first map what pulls, pushes and weighs, and then deepen with the layers.
+  - method: scenario-planning
+    why:
+      sv: För att bygga scenarier kring de olika världsbilder och metaforer som analysen visar.
+      en: To build scenarios around the different worldviews and metaphors the analysis reveals.
+  - method: systems-thinking
+    why:
+      sv: För att kartlägga andra skiktets systemorsaker och återkopplingar mer noggrant.
+      en: To map the second layer's systemic causes and feedback loops more carefully.
+  - method: three-horizons
+    why:
+      sv: För att koppla en ny berättelse till konkreta innovationer och vad som ska bevaras i dagens system.
+      en: To link a new story to concrete innovations and to what should be kept in today's system.
+  - method: problem-framing
+    why:
+      sv: När frågan först behöver avgränsas och formuleras.
+      en: When the issue first needs to be bounded and stated.
+skills: [causal-layered-analysis]
+sources: [inayatullah-1998-causal-layered-analysis, inayatullah-2004-cla-reader, inayatullah-2008-six-pillars]
+reading: [go-science-futures-toolkit]
+example_prompts:
+  sv:
+    - Gör en kausal skiktanalys av den långa väntetiden till bygglov.
+    - Vilka metaforer ligger bakom hur vi talar om äldreomsorgen?
+    - Planera en workshop med CLA för vår klimatstrategi.
+  en:
+    - Run a causal layered analysis on the debate about remote work.
+    - What is the difference between CLA and root-cause analysis?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

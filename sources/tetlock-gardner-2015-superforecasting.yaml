@@ -1,0 +1,17 @@
+id: tetlock-gardner-2015-superforecasting
+title: 'Superforecasting: The Art and Science of Prediction'
+author_org: Philip E. Tetlock & Dan Gardner, Crown Publishers
+url: null
+type: bok
+normative_status: forskningsbaserad-metodik
+published: '2015'
+version: null
+license_or_reuse: Copyrighted book – paraphrase
+last_checked: '2026-12-13'
+next_check: '2030-12-13'
+supports_skills: [bayesian-reviewer]
+supports_claims:
+- Accurate forecasters start from an outside view (base rate of a reference class), then adjust for the specifics of the case, and update incrementally as new information arrives
+- Breaking a hard question into estimable parts (Fermi-style estimation) helps when no direct data exist
+limitations: Popular book based on the Good Judgment Project forecasting tournaments; content from standard summaries, not re-read in this session.
+verification_status: partially-verified

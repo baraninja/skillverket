@@ -1,0 +1,47 @@
+id: contribution-analysis
+version: 0.1.0
+name:
+  sv: Bidragsanalys och förändringsteori
+  en: Contribution Analysis
+summary:
+  sv: Ta fram och pröva förändringsteorier och bedöm om en insats rimligen bidrog till resultaten när ingen jämförelsegrupp finns – länk för länk, med alternativa förklaringar.
+  en: Build and test theories of change and assess whether an intervention plausibly contributed to results when no comparison group exists – link by link, with rival explanations.
+category: method-library
+tags: [contribution analysis, bidragsanalys, theory of change, förändringsteori, programme theory, programteori, logic model, programlogik, Mayne, contribution story, bidragsberättelse, attribution, theory-based evaluation, teoribaserad utvärdering, statsbidrag, resultatredovisning]
+audiences: [utredare, analytiker, verksamhetsutvecklare, projektledare, chefer, kvalitetsutvecklare, ekonomer, forskare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vi har ingen jämförelsegrupp – hur kan vi ändå säga något om vad satsningen bidragit till?
+  - Hjälp oss ta fram en förändringsteori som går att pröva.
+  - Review our contribution story before the annual report. Does it hold up?
+  - Which links in our theory of change are weakest, and what evidence would test them?
+inputs:
+  - Description of the intervention, its theory of change or logic model, and the results claimed
+  - Available monitoring data, reports or other evidence (optional)
+  - The decision or report the analysis is for (optional)
+outputs:
+  - Testable theory of change with causal-link assumptions, influencing factors and indicators
+  - Evidence table per link with rival explanations
+  - Verbal contribution verdict per link and overall, evidence gaps and a targeted data plan
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: medel
+  notes: Contribution verdicts inform decisions about continuing, scaling or funding programmes. The skill structures and appraises; it does not collect evidence, and verdicts must be checked by an evaluator and by people who know the programme before they are reported.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [mayne-2001-contribution-analysis, mayne-2008-contribution-analysis-brief, mayne-2012-contribution-analysis-coming-of-age, mayne-2019-revisiting-contribution-analysis, nielsen-lemire-2025-taking-stock-contribution-analysis, delahais-toulemonde-2012-applying-contribution-analysis, befani-mayne-2014-process-tracing-contribution, weiss-1995-theory-based-evaluation, funnell-rogers-2011-purposeful-program-theory, hm-treasury-magenta-book-2020]
+upstream: []
+related: [realist-evaluation, effektutvardering, causal-reasoning-reviewer, competing-hypotheses-analyst, bayesian-reviewer, research-design-review, verksamhetsuppfoljning, nyttorealisering, problem-framing]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Implements the methods contribution-analysis and theory-of-change."}

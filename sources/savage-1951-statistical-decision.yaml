@@ -1,0 +1,19 @@
+id: savage-1951-statistical-decision
+title: The Theory of Statistical Decision
+author_org: Leonard J. Savage – Journal of the American Statistical Association 46(253):55–67
+url: null
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '1951'
+version: null
+license_or_reuse: Copyrighted article – cite and paraphrase
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- robust-decision-making
+supports_claims:
+- Introduces the minimax regret criterion – for each state of the world, the "loss" (regret) of an action is the difference from the best action in that state; choose the action whose largest regret is
+  smallest
+limitations: Savage himself called it "loss" and preferred Bayesian methods later; minimax regret can violate independence of irrelevant alternatives (adding an option can change the ranking). Bibliographic
+  record and secondary descriptions checked in this session.
+verification_status: partially-verified

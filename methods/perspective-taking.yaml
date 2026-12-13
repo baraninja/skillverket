@@ -1,0 +1,130 @@
+id: perspective-taking
+area: negotiation-collaboration
+name:
+  sv: Perspektivtagande
+  en: Perspective taking
+aka: [perspective getting, perspektivinhämtning, empathy map, empatikarta, att sätta sig in i någon annans situation]
+summary:
+  sv: Försök förstå hur en annan person eller grupp ser på en situation – och pröva förståelsen genom att fråga dem, eftersom forskning visar att det är säkrare än att bara föreställa sig.
+  en: Try to understand how another person or group sees a situation – and test that understanding by asking them, since research shows that is more reliable than imagining alone.
+evidence:
+  type: empirical
+  note:
+    sv: Perspektivtagande är väl studerat i socialpsykologisk forskning. Experiment visar att instruktionen att föreställa sig en annan persons perspektiv kan minska stereotypt tänkande och favorisering av den egna gruppen (Galinsky och Moskowitz 2000). Men i 24 experiment förbättrade perspektivtagande inte förmågan att träffa rätt om vad andra känner och tycker, och ökade ibland självsäkerheten utan att träffsäkerheten ökade. Att fråga personen själv – perspektivinhämtning – gav däremot bättre träffsäkerhet (Eyal, Steffel och Epley 2018). Empatikartan är ett populärt workshopverktyg utan egen utvärdering.
+    en: Perspective taking is well studied in social psychology. Experiments show that being asked to imagine another person's perspective can reduce stereotyping and in-group favouritism (Galinsky & Moskowitz 2000). But across 24 experiments, perspective taking did not improve accuracy about what others feel and think, and sometimes increased confidence without increasing accuracy. Asking the person directly – perspective getting – did improve accuracy (Eyal, Steffel & Epley 2018). The empathy map is a popular workshop tool with no evaluation of its own.
+origin:
+  sv: Perspektivtagande har studerats inom utvecklings- och socialpsykologi sedan mitten av 1900-talet. Adam Galinsky och Gordon Moskowitz (2000) visade dess effekter på stereotyper. Nicholas Epley och kollegor har sedan visat gränserna för att läsa andras tankar och myntade skillnaden mellan att ta och att hämta in perspektiv (Eyal, Steffel och Epley 2018). Empatikartan utvecklades av Dave Gray vid konsultföretaget XPLANE och beskrevs i "Gamestorming" (2010).
+  en: Perspective taking has been studied in developmental and social psychology since the mid-twentieth century. Adam Galinsky and Gordon Moskowitz (2000) showed its effects on stereotyping. Nicholas Epley and colleagues have since shown the limits of reading other minds and drew the distinction between taking and getting perspective (Eyal, Steffel & Epley 2018). The empathy map was developed by Dave Gray at the consultancy XPLANE and described in "Gamestorming" (2010).
+what:
+  sv: |
+    Perspektivtagande innebär att medvetet försöka se en situation ur en annan persons eller grupps synvinkel – en medborgare, en brukare, en kollega eller en motpart. Det hjälper till att upptäcka egna antaganden och att formulera bättre frågor.
+
+    Det viktigaste resultatet från forskningen är att föreställningen inte räcker. Vi tror ofta att vi vet hur andra tänker, men gissar fel. Metoden består därför av två delar: först formulerar man sina antaganden om den andres perspektiv, sedan prövar man dem genom att fråga, lyssna och läsa vad gruppen själv säger.
+  en: |
+    Perspective taking means deliberately trying to see a situation from another person's or group's point of view – a citizen, a service user, a colleague or a counterpart. It helps uncover one's own assumptions and formulate better questions.
+
+    The most important research finding is that imagining is not enough. We often believe we know how others think, but guess wrong. The method therefore has two parts: first state your assumptions about the other's perspective, then test them by asking, listening and reading what the group itself says.
+theory:
+  sv: |
+    Människor utgår lätt från sitt eget perspektiv och justerar för lite (egocentrism). Att föreställa sig någon annans situation kan minska avståndet och stereotyperna, men det ger ingen ny information om vad den andra faktiskt tänker. Ny information kommer från personen själv. Därför kombinerar metoden föreställning (för att upptäcka egna antaganden) med inhämtning (för att pröva dem).
+  en: |
+    People readily start from their own perspective and adjust too little (egocentrism). Imagining another's situation can reduce distance and stereotyping, but it gives no new information about what the other actually thinks. New information comes from the person. The method therefore combines imagining (to uncover one's own assumptions) with getting (to test them).
+when:
+  sv:
+    - Innan en tjänst, ett beslut, ett brev eller en förändring utformas för medborgare eller brukare.
+    - Inför en förhandling eller ett svårt samtal.
+    - När en grupp har fastnat i sin egen bild av en motpart eller av "medborgarna".
+  en:
+    - Before designing a service, decision, letter or change for citizens or service users.
+    - Before a negotiation or a difficult conversation.
+    - When a group is stuck in its own picture of a counterpart or of "the public".
+not_when:
+  sv:
+    - Som ersättning för att fråga de berörda – en workshop om hur medborgare tänker är inte medborgardialog.
+    - När du behöver en systematisk kartläggning av intressenter, inflytande och delaktighet.
+  en:
+    - As a substitute for asking those affected – a workshop on how citizens think is not citizen dialogue.
+    - When you need a systematic mapping of stakeholders, influence and participation.
+steps:
+  sv:
+    - Bestäm vems perspektiv ni vill förstå och varför. Var konkret – vilken grupp, i vilken situation?
+    - Skriv ner era antaganden om hur gruppen ser på situationen – till exempel vad de säger, tänker, gör och känner – och märk dem som antaganden.
+    - Leta efter vad gruppen själv har sagt – synpunkter, klagomål, enkäter, intervjuer, remissvar.
+    - Fråga – intervjuer, samtal, användartester eller dialog med personer ur gruppen.
+    - Jämför antagandena med svaren. Var hade ni fel?
+    - Använd det ni lärt er i beslutet eller utformningen och återkoppla till dem ni frågat.
+  en:
+    - Decide whose perspective you want to understand and why. Be concrete – which group, in which situation?
+    - Write down your assumptions about how the group sees the situation – for example what they say, think, do and feel – and mark them as assumptions.
+    - Look for what the group itself has said – feedback, complaints, surveys, interviews, consultation responses.
+    - Ask – interviews, conversations, user tests or dialogue with people from the group.
+    - Compare the assumptions with the answers. Where were you wrong?
+    - Use what you learned in the decision or design, and report back to those you asked.
+examples:
+  - context: public
+    title:
+      sv: Brev om försörjningsstöd
+      en: Letter about social assistance
+    text:
+      sv: En socialförvaltning ska skriva om ett beslutsbrev. Gruppen gör en empatikarta och antar att mottagarna främst vill veta beloppet. När de sedan testar brevet med några personer som fått liknande beslut visar det sig att det viktigaste är vad de ska göra om de inte håller med och när pengarna kommer. Brevet skrivs om utifrån det. (Fiktivt exempel.)
+      en: A social services department is rewriting a decision letter. The group makes an empathy map and assumes recipients mainly want to know the amount. When they then test the letter with a few people who have received similar decisions, it turns out the most important things are what to do if they disagree and when the money arrives. The letter is rewritten accordingly. (Fictional example.)
+  - context: general
+    title:
+      sv: Chef och nyanställd
+      en: Manager and new employee
+    text:
+      sv: En chef tror att en nyanställd är missnöjd med sina arbetsuppgifter. I stället för att agera på gissningen frågar chefen. Det visar sig att det är arbetstiderna som är problemet.
+      en: A manager believes a new employee is unhappy with their tasks. Instead of acting on the guess, the manager asks. It turns out the working hours are the problem.
+limitations:
+  sv:
+    - Föreställt perspektivtagande ger ofta fel bild men känns säkert.
+    - De man frågar representerar inte alltid hela gruppen.
+    - Människor säger inte alltid vad de tycker, särskilt till en myndighet med makt över dem.
+    - Perspektivtagande kan användas för att manipulera – att förstå någon för att utnyttja dem.
+  en:
+    - Imagined perspective taking often gives a wrong picture while feeling certain.
+    - Those you ask do not always represent the whole group.
+    - People do not always say what they think, especially to an authority with power over them.
+    - Perspective taking can be used to manipulate – understanding someone in order to exploit them.
+misreadings:
+  sv:
+    - En empatikarta är inte kunskap om användarna. Den är en lista med antaganden att pröva.
+    - Att förstå någons perspektiv är inte att hålla med.
+    - Perspektivtagande och empati är inte samma sak. Man kan förstå någon utan att känna med dem och tvärtom.
+  en:
+    - An empathy map is not knowledge about users. It is a list of assumptions to test.
+    - Understanding someone's perspective is not agreeing with it.
+    - Perspective taking and empathy are not the same. One can understand someone without feeling with them, and vice versa.
+complementary:
+  - method: steelmanning
+    why:
+      sv: När det gäller att förstå motpartens argument snarare än erfarenheter och känslor.
+      en: When the aim is to understand the other side's arguments rather than experiences and feelings.
+  - method: interest-mapping
+    why:
+      sv: Inför en förhandling, för att ordna det ni lärt er som intressen.
+      en: Before a negotiation, to organise what you learned as interests.
+  - method: cognitive-bias-review
+    why:
+      sv: När gruppens bild av andra präglas av egocentrism eller stereotyper.
+      en: When the group's picture of others is shaped by egocentrism or stereotypes.
+  - method: difficult-conversations
+    why:
+      sv: För att förbereda ett samtal där den andras perspektiv är avgörande.
+      en: To prepare a conversation in which the other's perspective is crucial.
+skills: [perspective-taking]
+sources: [galinsky-moskowitz-2000-perspective-taking, eyal-steffel-epley-2018-perspective-mistaking, gray-2010-gamestorming]
+reading: [oecd-citizen-participation-guidelines-2022]
+example_prompts:
+  sv:
+    - Hur ser föräldrarna på beslutet att flytta förskolan? Hjälp oss sätta oss in i deras situation och planera hur vi frågar dem.
+    - Gör en empatikarta för de äldre som ska använda den nya digitala tjänsten.
+  en:
+    - Help me understand how my counterpart sees this negotiation – and what I should ask them.
+    - We made an empathy map of our users. How do we check if it is right?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

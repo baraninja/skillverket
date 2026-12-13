@@ -1,0 +1,137 @@
+id: spaced-repetition
+area: learning-knowledge
+name:
+  sv: Utspridd repetition
+  en: Spaced repetition
+aka: [distributed practice, spacing effect, spridningseffekten, Leitner system, Leitnersystemet]
+summary:
+  sv: Sprid ut repetitionerna över tid i stället för att plugga allt på en gång – och öka avstånden när kunskapen sitter – så minns du mer och längre.
+  en: Spread repetitions out over time instead of cramming – and lengthen the gaps as the knowledge sticks – to remember more for longer.
+evidence:
+  type: empirical
+  note:
+    sv: Spridningseffekten är väl belagd. En metaanalys av Cepeda med flera (2006) omfattade 839 jämförelser i 317 experiment och visade att utspridd inlärning ger bättre minne än samlad, och att det bästa avståndet mellan repetitionerna växer med hur länge man vill minnas. Dunlosky med flera (2013) bedömde utspridd övning som en av två tekniker med hög nytta. Stödet för att just ökande avstånd är bättre än jämna avstånd är svagare (Latimier med flera 2021). Det finns inga exakta optimala intervall som gäller generellt; scheman i appar och kortlådor är tumregler.
+    en: The spacing effect is well established. A meta-analysis by Cepeda et al. (2006) covered 839 comparisons in 317 experiments and showed that spaced learning yields better memory than massed learning, and that the best gap between repetitions grows with how long you want to remember. Dunlosky et al. (2013) rated distributed practice as one of two high-utility techniques. Evidence that expanding gaps specifically beat equal gaps is weaker (Latimier et al. 2021). There are no exact optimal intervals that apply generally; schedules in apps and card boxes are rules of thumb.
+origin:
+  sv: Hermann Ebbinghaus beskrev i Über das Gedächtnis (1885) hur glömskan sker över tid och att utspridda repetitioner var effektivare än samlade. Sebastian Leitner beskrev i So lernt man lernen (1972) en kortlåda där kort man kan flyttas till fack som repeteras mer sällan. Moderna program med frågekort bygger på samma princip, ofta med algoritmer som räknar ut nästa repetition.
+  en: Hermann Ebbinghaus described in Über das Gedächtnis (1885) how forgetting proceeds over time and that spaced repetitions were more effective than massed ones. Sebastian Leitner described in So lernt man lernen (1972) a card box in which cards you know move to compartments reviewed less often. Modern flashcard programs build on the same principle, often with algorithms that calculate the next review.
+what:
+  sv: |
+    Utspridd repetition betyder att du repeterar samma innehåll vid flera tillfällen med mellanrum, i stället för många gånger i följd. Mellanrummen kan vara korta i början och längre när kunskapen sitter.
+
+    Metoden kombineras nästan alltid med återhämtningsövning: vid varje repetition försöker du minnas svaret innan du tittar. I Leitnersystemet flyttas ett kort du kan till nästa fack, som repeteras mer sällan, medan ett kort du missar flyttas tillbaka till första facket.
+  en: |
+    Spaced repetition means reviewing the same content on several occasions with gaps between, instead of many times in a row. The gaps can be short at first and longer once the knowledge sticks.
+
+    The method is almost always combined with retrieval practice: at each review you try to recall the answer before looking. In the Leitner system a card you know moves to the next box, reviewed less often, while a card you miss goes back to the first box.
+theory:
+  sv: |
+    Om man repeterar när man håller på att glömma, kräver återhämtningen mer ansträngning och stärker minnet mer. Samlad inlärning ger snabba resultat på kort sikt men dåligt minne på lång sikt – därför känns plugg natten före prov effektivt men ger lite kvar efter några veckor.
+  en: |
+    Reviewing when you are starting to forget makes retrieval more effortful and strengthens memory more. Massed learning yields quick short-term results but poor long-term memory – which is why cramming the night before feels effective but leaves little after a few weeks.
+when:
+  sv:
+    - Du behöver minnas många begrepp, glosor, regler eller fakta över månader.
+    - Du planerar en kurs eller utbildning och kan återkomma till innehållet vid flera tillfällen.
+    - En personalutbildning är en enstaka dag och du vill att kunskapen ska sitta kvar.
+  en:
+    - You need to remember many concepts, words, rules or facts over months.
+    - You are planning a course or training and can return to the content on several occasions.
+    - A staff training is a one-off day and you want the knowledge to last.
+not_when:
+  sv:
+    - Provet eller tillfället är i morgon – då hinner spridningen inte ge effekt, även om några korta pass ändå är bättre än ett långt.
+    - Innehållet ska bara användas en gång och inte kommas ihåg.
+    - Målet är djup förståelse av ett enskilt sammanhang snarare än att minnas – börja då med att förstå.
+  en:
+    - The test or event is tomorrow – there is no time for spacing to work, although a few short sessions are still better than one long one.
+    - The content is used once and need not be remembered.
+    - The goal is deep understanding of a single context rather than remembering – start with understanding.
+steps:
+  sv:
+    - Bestäm vad som ska kommas ihåg och hur länge (till ett prov om sex veckor, i arbetet i ett år).
+    - Gör om innehållet till frågor eller frågekort.
+    - Lägg in en första repetition inom en dag eller två efter inlärningen.
+    - Öka avstånden när svaren sitter, och korta dem för det du missar (till exempel med Leitnerlådor).
+    - Blanda olika ämnen eller typer av frågor i samma pass.
+    - Planera in repetitionerna i kalendern eller kursplanen, så att de faktiskt blir av.
+  en:
+    - Decide what must be remembered and for how long (for a test in six weeks, at work for a year).
+    - Turn the content into questions or flashcards.
+    - Schedule a first review within a day or two of learning.
+    - Lengthen the gaps when answers stick and shorten them for what you miss (for example with Leitner boxes).
+    - Mix different topics or question types in the same session.
+    - Put the reviews in the calendar or course plan so that they actually happen.
+examples:
+  - context: public
+    title:
+      sv: Uppföljning efter en utbildningsdag om dataskydd
+      en: Follow-up after a training day on data protection
+    text:
+      sv: En statlig myndighet har en utbildningsdag om dataskydd för nya medarbetare. I stället för att låta det stanna vid dagen får deltagarna fem frågor efter två dagar, efter två veckor och efter två månader, med facit. Frågorna som oftast besvaras fel tas upp på nästa arbetsplatsträff. (Fiktivt exempel.)
+      en: A government agency holds a training day on data protection for new employees. Instead of leaving it at that, participants receive five questions after two days, two weeks and two months, with answers. The questions most often answered wrongly are discussed at the next team meeting. (Fictional example.)
+  - context: public
+    title:
+      sv: SFI-elever övar ord med kortlåda
+      en: Adult language learners practise vocabulary with a card box
+    text:
+      sv: I svenska för invandrare gör eleverna egna frågekort med vardagsord och använder en enkel Leitnerlåda med tre fack. Läraren visar hur kort flyttas och påminner om repetition i början av varje vecka. (Fiktivt exempel.)
+      en: In a Swedish course for adult immigrants, learners make their own vocabulary cards and use a simple Leitner box with three compartments. The teacher shows how cards move and reminds them to review at the start of each week. (Fictional example.)
+  - context: general
+    title:
+      sv: Läkarstudent med frågekortsprogram
+      en: A medical student with a flashcard program
+    text:
+      sv: En läkarstudent använder ett program som schemalägger repetitioner. Hon gör korten själv efter varje föreläsning och kontrollerar dem mot kurslitteraturen.
+      en: A medical student uses a program that schedules reviews. She makes the cards herself after each lecture and checks them against the course literature.
+limitations:
+  sv:
+    - Det finns inga allmängiltiga optimala intervall; de beror på materialet, personen och hur länge kunskapen ska sitta.
+    - Fungerar bäst för avgränsade fakta och begrepp; svårare att tillämpa på sammansatta färdigheter.
+    - Kräver planering och uthållighet – många repetitioner blir aldrig av.
+    - Frågekort kan locka till lösryckt kunskap utan sammanhang.
+    - Exakta siffror i populära glömskekurvor kommer sällan från Ebbinghaus egna data och bör inte återges som fakta.
+  en:
+    - There are no universal optimal intervals; they depend on the material, the person and how long the knowledge must last.
+    - Works best for discrete facts and concepts; harder to apply to complex skills.
+    - Requires planning and persistence – many reviews never happen.
+    - Flashcards can encourage isolated knowledge without context.
+    - Exact figures in popular forgetting curves rarely come from Ebbinghaus's own data and should not be presented as facts.
+misreadings:
+  sv:
+    - "\"Det finns ett vetenskapligt optimalt schema (1–3–7–21 dagar).\" Sådana scheman är tumregler, inte forskningsresultat."
+    - "\"Utspridd repetition är att läsa om samma text flera gånger.\" Effekten blir störst när varje repetition är en återhämtning."
+    - "\"Vi glömmer 70 procent på en dag.\" Hur snabbt man glömmer beror på materialet; Ebbinghaus testade meningslösa stavelser på sig själv."
+  en:
+    - "\"There is a scientifically optimal schedule (1–3–7–21 days).\" Such schedules are rules of thumb, not research findings."
+    - "\"Spaced repetition is rereading the same text several times.\" The effect is greatest when each review is a retrieval."
+    - "\"We forget 70 per cent in a day.\" How fast we forget depends on the material; Ebbinghaus tested nonsense syllables on himself."
+complementary:
+  - method: retrieval-practice
+    why:
+      sv: Varje repetition bör vara ett försök att minnas, inte en omläsning.
+      en: Each review should be an attempt to recall, not a reread.
+  - method: deliberate-practice
+    why:
+      sv: För färdigheter som behöver målinriktad övning med återkoppling snarare än frågekort.
+      en: For skills that need goal-directed practice with feedback rather than flashcards.
+  - method: transfer-of-learning
+    why:
+      sv: När kunskapen inte bara ska minnas utan också användas i arbetet.
+      en: When knowledge must not only be remembered but also used at work.
+skills: [retrieval-practice]
+sources: [ebbinghaus-1885-memory, cepeda-2006-distributed-practice, dunlosky-2013-learning-techniques, latimier-2021-spaced-retrieval, leitner-1972-so-lernt-man-lernen]
+reading: [roediger-karpicke-2006]
+example_prompts:
+  sv:
+    - Gör ett repetitionsschema för de här 40 begreppen inför tentan om sex veckor.
+    - Hur lägger jag upp repetition efter vår introduktionsdag så att det sitter kvar?
+  en:
+    - Build a spaced review schedule for my driving theory test in a month.
+    - Explain the Leitner system and set one up for my Spanish vocabulary.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

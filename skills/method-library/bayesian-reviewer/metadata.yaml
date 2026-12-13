@@ -1,0 +1,46 @@
+id: bayesian-reviewer
+version: 0.1.0
+name:
+  sv: Bayesiansk granskning
+  en: Bayesian Reviewer
+summary:
+  sv: Bedöm hur mycket ett belägg bör ändra en bedömning – med basnivå, sannolikhetskvot och naturliga frekvenser, och utan falsk precision.
+  en: Judge how much evidence should change an assessment – with base rates, likelihood ratios and natural frequencies, and without false precision.
+category: method-library
+tags: [Bayes, Bayesian updating, bayesiansk uppdatering, base rate, basnivå, likelihood ratio, sannolikhetskvot, natural frequencies, naturliga frekvenser, false positives, falska positiva, screening, riskmodell, prognos, sannolikhet]
+audiences: [utredare, analytiker, statistiker, forskare, chefer, digitaliseringsstrateger]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Modellen hittar 90 procent av felen – hur många av de flaggade ärendena är då egentligen fel?
+  - Hur mycket bör det här nya beskedet ändra vår bedömning? Räkna med naturliga frekvenser.
+  - Vi har inga bra data – kan du göra en grov uppskattning i storleksordning?
+  - A screening test is 95 % accurate. If someone tests positive, how likely is it that they have the condition?
+inputs:
+  - Hypothesis and evidence to assess
+  - Base rate, hit rate and false-positive rate if available (otherwise estimated and labelled)
+outputs:
+  - Natural-frequency tree or table with the updated probability as a range
+  - Labelled assumptions and a sensitivity check
+  - The most diagnostic next piece of evidence, and communication advice
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: medel
+  notes: Results may influence decisions about screening, risk models and checks that affect individuals. Group probabilities must not alone decide individual cases; human assessment required.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [bayes-1763-doctrine-of-chances, kahneman-tversky-1973-psychology-of-prediction, koehler-1996-base-rate-fallacy, gigerenzer-hoffrage-1995-frequency-formats, mcdowell-jacobs-2017-natural-frequencies, tetlock-gardner-2015-superforecasting]
+upstream: []
+related: [outside-view-analyst, competing-hypotheses-analyst, popper-reviewer, sensitivity-analysis, epistemic-reviewer, statistisk-analys, riskanalys, ai-riskbedomning]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library."}

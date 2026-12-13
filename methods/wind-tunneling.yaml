@@ -1,0 +1,139 @@
+id: wind-tunneling
+area: strategic-foresight
+name:
+  sv: Vindtunneltest
+  en: Wind tunnelling
+aka: [Wind tunneling, Strategy stress-testing, Stresstest mot scenarier, Policy stress-testing]
+summary:
+  sv: Pröva en strategi, plan eller investering mot flera tydligt olika scenarier för att se vad som fungerar i alla, vad som bara fungerar i ett och vad som behöver göras flexibelt – utan att gissa vilken framtid som blir verklighet.
+  en: Test a strategy, plan or investment against several clearly different scenarios to see what works in all of them, what works in only one and what needs to be made flexible – without guessing which future will happen.
+evidence:
+  type: practice
+  note:
+    sv: Vindtunneltest är den vanligaste användningen av scenarier i strategiarbete och beskrivs i scenariolitteraturen och i offentliga framsynsvägledningar, till exempel brittiska Government Office for Science och OECD. Ett fåtal fältexperiment tyder på att bedömare som prövar investeringar mot flera scenarier ändrar sina bedömningar efter hur investeringen klarar sig i scenarierna och föredrar mer flexibla alternativ (Phadnis m.fl. 2015). Det finns inga studier av beslutens långsiktiga utfall.
+    en: Wind tunnelling is the most common use of scenarios in strategy work and is described in the scenario literature and in public foresight guidance, such as the UK Government Office for Science and the OECD. A few field experiments suggest that assessors who test investments against several scenarios change their judgements according to how the investment performs in the scenarios and come to prefer more flexible options (Phadnis et al. 2015). There are no studies of the long-term outcomes of the decisions.
+origin:
+  sv: Bilden av scenarier som vindtunnlar – där en strategi prövas mot olika förhållanden, som en flygplansmodell prövas mot olika vindar – är förknippad med Kees van der Heijden, tidigare chef för Shells scenarioarbete, och boken Scenarios – The Art of Strategic Conversation (1996). Metoden har rötter i Shells praktik att pröva affärsidéer mot scenarier. Brittiska Government Office for Science beskriver motsvarande steg som stresstest av policy i sin Futures Toolkit, och OECD:s framsynsverktyg (2025) har stresstest av strategier som ett centralt steg.
+  en: The image of scenarios as wind tunnels – where a strategy is tested against different conditions, as an aircraft model is tested against different winds – is associated with Kees van der Heijden, former head of Shell's scenario work, and his book Scenarios – The Art of Strategic Conversation (1996). The method has roots in Shell's practice of testing business ideas against scenarios. The UK Government Office for Science describes a corresponding step as policy stress-testing in its Futures Toolkit, and the OECD foresight toolkit (2025) has strategy stress-testing as a central step.
+what:
+  sv: |
+    I ett vindtunneltest ställs de åtgärder som ingår i en strategi eller plan – eller de alternativ som övervägs – mot varje scenario. För varje kombination frågar man: fungerar åtgärden här, blir den onödig, eller blir den direkt skadlig? Resultatet sammanställs i en tabell med åtgärder i rader och scenarier i kolumner.
+
+    Åtgärderna sorteras sedan i tre grupper. Robusta åtgärder fungerar i alla eller de flesta scenarier och kan genomföras nu. Förberedda åtgärder (optioner) behövs bara i vissa scenarier och förbereds så att de kan aktiveras när tidiga tecken visar sig. Sårbara åtgärder fungerar bara i ett scenario och bör omprövas, göras reversibla eller skjutas upp.
+  en: |
+    In a wind-tunnel test the actions in a strategy or plan – or the options under consideration – are set against each scenario. For each combination you ask: does the action work here, become unnecessary, or become harmful? The result is compiled in a table with actions in rows and scenarios in columns.
+
+    The actions are then sorted into three groups. Robust actions work in all or most scenarios and can be carried out now. Prepared actions (options) are needed only in some scenarios and are prepared so that they can be activated when early signs appear. Vulnerable actions work in only one scenario and should be reconsidered, made reversible or postponed.
+theory:
+  sv: |
+    Grundtanken är att man under djup osäkerhet inte kan optimera mot en förväntad framtid, men kan söka åtgärder som håller i många framtider – robusthet i stället för optimalitet. Det knyter an till beslutsteorins arbete om robusta beslut och om värdet av flexibilitet. Testet blir aldrig bättre än scenarierna: om de är för lika varandra visar testet för lite.
+  en: |
+    The basic idea is that under deep uncertainty you cannot optimise for an expected future, but you can look for actions that hold up in many futures – robustness instead of optimality. This links to decision-theory work on robust decisions and on the value of flexibility. The test is never better than the scenarios: if they are too similar, the test reveals too little.
+when:
+  sv:
+    - Det finns en strategi, plan eller större investering som ska hålla i tio år eller mer.
+    - Scenarier har tagits fram och ska användas, inte bara läggas i en rapport.
+    - Flera alternativ ska jämföras med hänsyn till osäker framtid.
+    - Du vill veta vilka beslut som kan fattas nu och vilka som bör förberedas eller vänta.
+  en:
+    - There is a strategy, plan or major investment that must hold for ten years or more.
+    - Scenarios have been developed and are to be used, not just put in a report.
+    - Several options are to be compared with an uncertain future in mind.
+    - You want to know which decisions can be made now and which should be prepared or wait.
+not_when:
+  sv:
+    - När det saknas scenarier som är tydligt olika – ta fram dem först.
+    - När beslutet är kortsiktigt och lätt att ändra.
+    - När frågan är om en åtgärd är kostnadseffektiv givet en känd utveckling; då passar kalkyl och känslighetsanalys bättre.
+  en:
+    - When there are no clearly different scenarios – develop them first.
+    - When the decision is short-term and easy to change.
+    - When the question is whether an action is cost-effective given a known development; calculation and sensitivity analysis fit better then.
+steps:
+  sv:
+    - Utgå från en uppsättning rimliga, tydligt olika scenarier som är relevanta för beslutet.
+    - Lista de åtgärder, mål eller alternativ som ska prövas, konkret nog för att kunna bedömas.
+    - Bedöm varje åtgärd i varje scenario – fungerar den, blir den onödig eller skadlig? – och skriv en kort motivering.
+    - Sortera åtgärderna i robusta, förberedda (optioner) och sårbara.
+    - Leta efter luckor – vad skulle behövas i ett scenario men saknas helt i planen?
+    - Föreslå justeringar som gör sårbara åtgärder mer flexibla eller reversibla.
+    - Koppla förberedda åtgärder till tidiga tecken som visar när de ska aktiveras.
+  en:
+    - Start from a set of plausible, clearly different scenarios relevant to the decision.
+    - List the actions, goals or options to be tested, concretely enough to be assessed.
+    - Assess each action in each scenario – does it work, become unnecessary or harmful? – and write a short reason.
+    - Sort the actions into robust, prepared (options) and vulnerable.
+    - Look for gaps – what would be needed in a scenario but is missing from the plan altogether?
+    - Propose adjustments that make vulnerable actions more flexible or reversible.
+    - Link prepared actions to early signs that show when they should be activated.
+examples:
+  - context: public
+    title:
+      sv: Kompetensförsörjningsplan i en kommun
+      en: A municipality's workforce plan
+    text:
+      sv: En kommun prövar sin kompetensförsörjningsplan mot fyra scenarier för 2035. Satsningen på att utbilda egna undersköterskor fungerar i alla – robust. Planen att rekrytera från andra regioner fungerar bara i scenariot där grannkommunerna minskar sin efterfrågan – sårbar. Ett nytt digitalt arbetssätt behövs i två scenarier och förbereds som option med ett tidigt tecken kopplat till hur snabbt tekniken införs i jämförbara kommuner. (Fiktivt exempel.)
+      en: A municipality tests its workforce plan against four scenarios for 2035. The investment in training its own nursing assistants works in all of them – robust. The plan to recruit from other regions works only in the scenario where neighbouring municipalities reduce their demand – vulnerable. A new digital way of working is needed in two scenarios and is prepared as an option, with an early sign linked to how fast the technology is adopted in comparable municipalities. (Fictional example.)
+  - context: general
+    title:
+      sv: En investering i en ny fabrik
+      en: An investment in a new plant
+    text:
+      sv: Ett företag prövar en planerad fabrik mot tre scenarier. Den är lönsam i två men blir en belastning i ett där efterfrågan flyttar till en annan region. I stället för att stoppa investeringen bygger företaget i etapper, så att den andra etappen kan avstås om tidiga tecken pekar mot det svåra scenariot.
+      en: A company tests a planned plant against three scenarios. It is profitable in two but becomes a burden in one where demand moves to another region. Instead of stopping the investment, the company builds in stages, so that the second stage can be dropped if early signs point towards the difficult scenario.
+limitations:
+  sv:
+    - Resultatet beror helt på scenarierna; scenarier som är för lika ger en falsk känsla av robusthet.
+    - Bedömningarna är kvalitativa och påverkas av vilka som deltar.
+    - En åtgärd som är robust kan ändå vara dyr eller ha låg effekt – robusthet är inte samma sak som bäst.
+    - Metoden säger inget om hur sannolika scenarierna är, och ska inte göra det.
+    - Kräver att åtgärderna är konkreta; vaga mål kan inte vindtunneltestas.
+  en:
+    - The result depends entirely on the scenarios; scenarios that are too similar give a false sense of robustness.
+    - The assessments are qualitative and shaped by who takes part.
+    - A robust action may still be expensive or have little effect – robustness is not the same as best.
+    - The method says nothing about how likely the scenarios are, and should not.
+    - It requires concrete actions; vague goals cannot be wind-tunnelled.
+misreadings:
+  sv:
+    - "\"Välj den strategi som fungerar bäst i det troligaste scenariot.\" Då har man slutat använda scenarier; poängen är att se vad som håller i flera."
+    - "\"En sårbar åtgärd ska strykas.\" Den kan behövas men göras reversibel eller etappvis."
+    - "Vindtunneltest är inte en känslighetsanalys av en kalkyl. Det prövar mot olika logiker i omvärlden, inte mot olika värden på en parameter."
+  en:
+    - "\"Choose the strategy that works best in the most likely scenario.\" Then you have stopped using scenarios; the point is to see what holds in several."
+    - "\"A vulnerable action should be dropped.\" It may be needed but made reversible or staged."
+    - "Wind tunnelling is not a sensitivity analysis of a calculation. It tests against different logics in the outside world, not against different values of a parameter."
+complementary:
+  - method: scenario-planning
+    why:
+      sv: För att ta fram de scenarier som testet behöver.
+      en: To develop the scenarios the test needs.
+  - method: robust-decision-making
+    why:
+      sv: När testet behöver göras kvantitativt mot många möjliga framtider.
+      en: When the test needs to be done quantitatively against many possible futures.
+  - method: pre-mortem
+    why:
+      sv: För att fråga hur strategin kan misslyckas även i scenarier där den ser ut att fungera.
+      en: To ask how the strategy could fail even in scenarios where it seems to work.
+  - method: reversibility-analysis
+    why:
+      sv: För att avgöra hur sårbara åtgärder kan göras reversibla eller etappvisa.
+      en: To decide how vulnerable actions can be made reversible or staged.
+skills: [scenarioanalys]
+sources: [van-der-heijden-1996-scenarios, go-science-futures-toolkit, oecd-foresight-toolkit-2025, phadnis-2015-scenario-planning-experts]
+reading: [wack-1985-scenarios-uncharted-waters]
+example_prompts:
+  sv:
+    - Vindtunneltesta vår översiktsplan mot de fyra scenarierna.
+    - Vilka av åtgärderna i lokalförsörjningsplanen är robusta?
+    - Hjälp mig göra en vindtunneltabell för regionens digitaliseringsstrategi.
+  en:
+    - Stress-test this five-year strategy against our four scenarios.
+    - Which of these investment options are robust, and which should be staged?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

@@ -1,0 +1,46 @@
+id: deliberate-practice
+version: 0.1.0
+name:
+  sv: Avsiktlig övning
+  en: Deliberate Practice
+summary:
+  sv: Gör om "jag vill bli bättre på" till en övningsplan med delmål, återkoppling och progression – och är ärlig om vad forskningen visar.
+  en: Turns "I want to get better at" into a practice plan with sub-goals, feedback and progression – and is honest about what the evidence shows.
+category: method-library
+tags: [deliberate practice, avsiktlig övning, practice plan, övningsplan, feedback, återkoppling, expertise, expertis, 10000 hours, 10 000 timmar, plateau, platå, coaching, handledning, kompetensutveckling]
+audiences: [medarbetare, larare, studenter, chefer, pedagoger]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig lägga upp övning för att bli bättre på att presentera för nämnden.
+  - Jag har varit handläggare i tio år men står still i svåra samtal. Hur övar jag?
+  - Design a practice plan to improve my technical writing over two months.
+  - Is the 10,000-hour rule true?
+inputs:
+  - The skill, the current level or an example, time available
+  - Criteria for good performance (optional)
+outputs:
+  - Skill breakdown with a focus sub-skill
+  - Session goals, exercises and feedback sources
+  - Progress checks and limits
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: Individual development support. Does not assess employees; flags when performance problems are organisational rather than individual.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [ericsson-1993-deliberate-practice, macnamara-2014-deliberate-practice-meta, macnamara-2016-deliberate-practice-sports, ericsson-harwell-2019-deliberate-practice-limits, ericsson-pool-2016-peak]
+upstream: []
+related: [reflective-practice, cognitive-load-reviewer, transfer-of-learning, retrieval-practice, feynman-tutor, arbetsmiljoanalys, rotorsaksanalys]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version."}

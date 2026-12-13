@@ -1,0 +1,19 @@
+id: raiffa-1968-decision-analysis
+title: 'Decision Analysis: Introductory Lectures on Choices under Uncertainty'
+author_org: Howard Raiffa – Addison-Wesley, Reading, MA
+url: https://www.informs.org/About-INFORMS/History-and-Traditions/Biographical-Profiles/Raiffa-Howard
+type: bok
+normative_status: forskningsbaserad-metodik
+published: '1968'
+version: null
+license_or_reuse: Copyrighted book – summarise in own words with reference
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- decision-tree-analyst
+supports_claims:
+- Foundational textbook presenting decision analysis as lectures – structuring choices under uncertainty as decision trees with decision and chance nodes, assigning subjective probabilities and utilities,
+  and folding back the tree to compare expected values
+- Introduces the value of information (perfect and sample information) within the decision-tree framework
+limitations: Bibliographic record (catalogues, INFORMS profile) checked in this session; book not read in full. Mathematical rather than organisational treatment; later texts (Clemen) are more accessible.
+verification_status: partially-verified

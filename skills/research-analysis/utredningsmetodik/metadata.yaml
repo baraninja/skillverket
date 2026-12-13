@@ -1,5 +1,5 @@
 id: utredningsmetodik
-version: 0.1.1
+version: 0.1.2
 name:
   sv: Utredningsmetodik
   en: Inquiry and policy investigation methodology
@@ -35,7 +35,7 @@ platforms:
   codex: paketerad
   gemini-cli: paketerad
   m365-copilot: paketerad
-sources: [kommitteforordningen-1998-1474, kommittehandboken-ds-2000-1, forordning-2024-183-konsekvensutredningar, forordning-2007-1244-upphavd, kommunallagen-2017-725, myndighetsforordningen-2007-515, tf-1949-105, regeringsformen-1974-152, myndigheternas-skrivregler, statskontoret]
+sources: [kommitteforordningen-1998-1474, kommittehandboken-ds-2000-1, forordning-2024-183-konsekvensutredningar, forordning-2007-1244-upphavd, kommunallagen-2017-725, myndighetsforordningen-2007-515, tf-1949-105, regeringsformen-1974-152, myndigheternas-skrivregler, statskontoret, denzin-1970-research-act, flick-1992-triangulation-revisited]
 upstream: []
 related: [kallkritik, forskningsoversikt, konsekvensanalys, beslutsunderlag, tjansteskrivelse, intervjumetodik, enkatkonstruktion, tematisk-analys, internationell-jamforelse, dokumentanalys, intressentanalys, rattsutredning]
 license: CC-BY-4.0
@@ -44,6 +44,7 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.2, date: 2026-12-13, change: "Trianguleringsavsnittet följer Denzins fyra typer (data, utredare, teori, metod) i stället för den egna typen perspektivtriangulering; tillagt Flicks förbehåll att samstämmighet inte bevisar ett resultat och att underlag som går isär ska förklaras. Nya källor denzin-1970-research-act och flick-1992-triangulation-revisited."}
   - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 12 av 13 testfall godkända (92 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:opus. Testfallen användes också för att hitta bristerna i förbättringen. Se tests/results/2026-12-11-skill.json och docs/testresultat/2026-12-11-forbattring-svaga-skills.md."}
   - {version: 0.1.1, date: 2026-12-11, change: "Förtydligat övergången från förordningen (2007:1244) till (2024:183) med datum, 14 § kommittéförordningen och övergångsregel; ny grundregel om att författningsförslag alltid är utkast som juristgranskas; ny grundregel om att arbeta med underlaget i samtalet i stället för att leta efter filer; källkritisk granskning med hänvisning till kallkritik i analyssteget."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

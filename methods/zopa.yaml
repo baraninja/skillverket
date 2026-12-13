@@ -1,0 +1,123 @@
+id: zopa
+area: negotiation-collaboration
+name:
+  sv: ZOPA – möjligt förhandlingsutrymme
+  en: ZOPA – zone of possible agreement
+aka: [ZOPA, bargaining zone, zone of agreement, förhandlingsutrymme, reservationspris]
+summary:
+  sv: Bedöm om det finns ett utrymme där båda parters reservationspunkter överlappar – och därmed om ett avtal alls är möjligt och var det kan hamna.
+  en: Assess whether there is a range where both parties' reservation points overlap – and so whether an agreement is possible at all and where it might land.
+evidence:
+  type: formal
+  note:
+    sv: ZOPA är ett analytiskt begrepp i förhandlingsanalysen, som bygger på beslutsteori. Det är logiskt korrekt givet sina antaganden – att varje part har en reservationspunkt och föredrar avtal som är bättre än den. Svårigheten ligger i att reservationspunkterna i praktiken är osäkra, ofta hemliga och kan ändras under förhandlingen.
+    en: ZOPA is an analytical concept from negotiation analysis, which rests on decision theory. It is logically correct given its assumptions – that each party has a reservation point and prefers agreements better than it. The difficulty is that in practice reservation points are uncertain, often secret and can change during the negotiation.
+origin:
+  sv: Howard Raiffa analyserade i "The Art and Science of Negotiation" (1982) fördelningsförhandlingar utifrån parternas reservationspriser och det avtalsområde som uppstår där de överlappar. Förkortningen ZOPA blev sedan standard i förhandlingsundervisningen. Vem som först myntade förkortningen har inte gått att fastställa.
+  en: In "The Art and Science of Negotiation" (1982), Howard Raiffa analysed distributive bargaining in terms of the parties' reservation prices and the zone of agreement where they overlap. The acronym ZOPA later became standard in negotiation teaching. Who first coined the acronym has not been established.
+what:
+  sv: |
+    Varje part har en reservationspunkt – det sämsta avtal den kan godta, härlett ur dess bästa alternativ (BATNA). Om köparens högsta pris är högre än säljarens lägsta pris finns ett möjligt förhandlingsutrymme mellan dem. Om de inte överlappar finns inget avtal som båda tjänar på, hur skickligt man än förhandlar.
+
+    När flera frågor förhandlas samtidigt kan utrymmet vidgas genom att parterna byter saker de värderar olika – det är där intressen och kreativa alternativ gör skillnad.
+  en: |
+    Each party has a reservation point – the worst agreement it can accept, derived from its best alternative (BATNA). If the buyer's maximum is higher than the seller's minimum, there is a zone of possible agreement between them. If they do not overlap, there is no agreement both gain from, however skilfully one negotiates.
+
+    When several issues are negotiated together, the zone can be widened by trading things the parties value differently – that is where interests and creative options make a difference.
+theory:
+  sv: |
+    Begreppet hör till förhandlingsanalysen, som kombinerar beslutsteori med studier av verkliga förhandlingar. Ett avtal inom utrymmet är bättre för båda än inget avtal. Var inom utrymmet avtalet hamnar avgör hur värdet fördelas, och påverkas av bland annat förstabud, information och alternativ.
+  en: |
+    The concept belongs to negotiation analysis, which combines decision theory with the study of real negotiations. Any agreement inside the zone is better for both than no agreement. Where inside the zone it lands determines how value is divided, and is affected by first offers, information and alternatives, among other things.
+when:
+  sv:
+    - När ni vill bedöma om en förhandling är värd att föra.
+    - När ni ska bestämma förstabud och reservationspunkt.
+    - När förhandlingen kört fast och ni misstänker att det inte finns något överlapp i en enda fråga.
+  en:
+    - When you want to judge whether a negotiation is worth pursuing.
+    - When setting a first offer and a reservation point.
+    - When talks are stuck and you suspect there is no overlap on a single issue.
+not_when:
+  sv:
+    - När förhandlingen gäller värden eller principer som inte går att uttrycka som en skala.
+    - I upphandling, där priset avgörs genom anbud och utvärdering enligt lag snarare än förhandling.
+  en:
+    - When the negotiation concerns values or principles that cannot be expressed on a scale.
+    - In procurement, where price is set by tenders and evaluation under the law rather than by negotiation.
+steps:
+  sv:
+    - Bestäm er egen reservationspunkt utifrån ert BATNA.
+    - Uppskatta motpartens reservationspunkt och ange osäkerheten som ett intervall.
+    - Jämför – överlappar intervallen? Om inte, finns det inget avtal i den här frågan i dess nuvarande form.
+    - Om utrymmet är litet eller saknas – lägg till frågor, byt sådant ni värderar olika eller förbättra alternativen.
+    - Använd analysen för att välja förstabud och planera eftergifter.
+  en:
+    - Set your own reservation point from your BATNA.
+    - Estimate the other side's reservation point, stating the uncertainty as a range.
+    - Compare – do the ranges overlap? If not, there is no deal on this issue in its current form.
+    - If the zone is small or missing – add issues, trade things you value differently or improve the alternatives.
+    - Use the analysis to choose a first offer and plan concessions.
+examples:
+  - context: public
+    title:
+      sv: Hyra av lokal för ett bibliotek
+      en: Renting premises for a library
+    text:
+      sv: En kommun har budget för en viss högsta hyra för en ny bibliotekslokal, härledd ur alternativet att bygga om en befintlig skollokal. Fastighetsägaren har en lägsta hyra som motsvarar marknadshyran för kontor. Analysen visar att det inte finns något överlapp i hyran ensam, men att avtalstid, egna investeringar i lokalen och hyresgästanpassning kan skapa ett utrymme. (Fiktivt exempel.)
+      en: A municipality has a budget for a maximum rent for new library premises, derived from the alternative of converting an existing school building. The property owner has a minimum rent matching office market rents. The analysis shows no overlap on rent alone, but that contract length, the owner's investment in the premises and fit-out could create a zone. (Fictional example.)
+  - context: general
+    title:
+      sv: Försäljning av en begagnad bil
+      en: Selling a used car
+    text:
+      sv: Säljaren vill ha minst ett visst belopp eftersom en bilfirma erbjudit det. Köparen kan betala som mest ett högre belopp eftersom en motsvarande bil kostar så mycket hos en annan säljare. Avtalet kommer att hamna någonstans mellan beloppen.
+      en: The seller wants at least a certain amount because a dealer has offered it. The buyer can pay at most a higher amount because an equivalent car costs that elsewhere. The deal will land somewhere between the two amounts.
+limitations:
+  sv:
+    - Motpartens reservationspunkt är nästan alltid okänd och måste uppskattas.
+    - Reservationspunkter kan ändras under förhandlingen när ny information kommer fram.
+    - Modellen förenklar till en dimension och fångar inte relationer, rättvisa eller värderingar.
+    - Falsk precision är en risk – ett intervall är ärligare än ett exakt belopp.
+  en:
+    - The other side's reservation point is almost always unknown and must be estimated.
+    - Reservation points can change during the negotiation as new information emerges.
+    - The model simplifies to one dimension and does not capture relationships, fairness or values.
+    - False precision is a risk – a range is more honest than an exact figure.
+misreadings:
+  sv:
+    - Att det finns ett utrymme betyder inte att parterna hittar det. Förhandlingar misslyckas även när utrymmet finns.
+    - ZOPA är inte detsamma som "mitt emellan". Var avtalet hamnar beror på information och förhandling.
+    - Avsaknad av utrymme i en fråga betyder inte att avtal är omöjligt om fler frågor kan läggas till.
+  en:
+    - A zone existing does not mean the parties will find it. Negotiations fail even when a zone exists.
+    - ZOPA is not the same as "splitting the difference". Where the deal lands depends on information and bargaining.
+    - No zone on one issue does not mean agreement is impossible if more issues can be added.
+complementary:
+  - method: batna
+    why:
+      sv: Reservationspunkterna härleds ur parternas alternativ.
+      en: The reservation points are derived from the parties' alternatives.
+  - method: interest-mapping
+    why:
+      sv: Intressen visar vilka frågor som kan läggas till för att vidga utrymmet.
+      en: Interests show which issues can be added to widen the zone.
+  - method: sensitivity-analysis
+    why:
+      sv: För att se hur slutsatsen förändras när uppskattningarna av reservationspunkterna ändras.
+      en: To see how the conclusion changes when the estimates of the reservation points change.
+skills: [principled-negotiation]
+sources: [raiffa-1982-art-science-negotiation, lax-sebenius-1986-manager-as-negotiator, fisher-ury-1981-getting-to-yes]
+example_prompts:
+  sv:
+    - Finns det något förhandlingsutrymme alls mellan vårt bud och fastighetsägarens krav?
+    - Hjälp mig bedöma motpartens reservationspunkt utan att gissa för exakt.
+  en:
+    - Is there a ZOPA in this deal, and how could we widen it?
+    - Help me set a first offer based on the bargaining zone.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

@@ -1,0 +1,149 @@
+id: confounding-analysis
+area: scientific-methods
+also_areas: [perspectives-critical-thinking]
+name:
+  sv: Störfaktoranalys
+  en: Confounding analysis
+aka: [Confounder analysis, Covariate selection, Analys av störfaktorer, Confounding]
+summary:
+  sv: Avgör vilka tredje variabler som kan skapa eller dölja ett samband – störfaktorer, mediatorer och kolliderande variabler – och om justeringen i en analys är rätt gjord, inklusive kvarstående och okänd confounding.
+  en: Decide which third variables could create or hide an association – confounders, mediators and colliders – and whether the adjustment in an analysis was done right, including residual and unmeasured confounding.
+evidence:
+  type: formal
+  note:
+    sv: De strukturella definitionerna av confounding, mediering och kolliderande variabler och kriterierna för vilka variabler som ska kontrolleras (till exempel bakdörrskriteriet) är formella resultat i orsaksdiagrammens teori (Pearl; Greenland, Pearl och Robins 1999; Hernán och Robins). Simuleringsstudier visar att kvarstående och okänd confounding ensam kan ge samband av den storlek som ofta rapporteras i observationsstudier (Fewell med flera 2007). Slutsatserna gäller givet den antagna orsaksstrukturen, som måste motiveras med ämneskunskap.
+    en: The structural definitions of confounding, mediation and colliders and the criteria for which variables to adjust for (for example the back-door criterion) are formal results in the theory of causal diagrams (Pearl; Greenland, Pearl and Robins 1999; Hernán and Robins). Simulation studies show that residual and unmeasured confounding alone can produce associations of the size often reported in observational studies (Fewell et al. 2007). The conclusions hold given the assumed causal structure, which must be justified with subject-matter knowledge.
+origin:
+  sv: Begreppet confounding har använts i epidemiologi och statistik sedan mitten av 1900-talet, men länge definierades det med statistiska tumregler (variabeln ska hänga ihop med både exponering och utfall). Med orsaksdiagrammen – Judea Pearl på 1990-talet och Greenland, Pearl och Robins i Epidemiology 1999 – fick confounding en strukturell definition, gemensamma orsaker, och kunde skiljas från selektionsbias, som uppstår när man betingar på en gemensam effekt (Hernán, Hernández-Díaz och Robins 2004; Elwert och Winship 2014).
+  en: Confounding has been discussed in epidemiology and statistics since the mid-twentieth century, but was long defined by statistical rules of thumb (the variable must be associated with both exposure and outcome). With causal diagrams – Judea Pearl in the 1990s and Greenland, Pearl and Robins in Epidemiology in 1999 – confounding received a structural definition, common causes, and could be distinguished from selection bias, which arises from conditioning on a common effect (Hernán, Hernández-Díaz and Robins 2004; Elwert and Winship 2014).
+what:
+  sv: |
+    Störfaktoranalys är ett sätt att avgöra vilka variabler en analys behöver ta hänsyn till för att ett samband ska kunna tolkas som en effekt – och vilka den inte får ta hänsyn till.
+
+    Varje variabel klassas efter sin roll: en **störfaktor** (confounder) påverkar både orsak och utfall och ska kontrolleras; en **mediator** ligger på vägen mellan orsak och utfall och tar bort en del av effekten om den kontrolleras; en **kolliderande variabel** (collider) påverkas av både orsak och utfall och skapar ett skensamband om man kontrollerar för den eller väljer urval efter den. Därefter bedöms det som justeringen inte klarar: störfaktorer som mätts grovt (kvarstående confounding) och störfaktorer som saknas helt (okänd confounding).
+  en: |
+    Confounding analysis is a way of deciding which variables an analysis must take into account for an association to be interpreted as an effect – and which it must not.
+
+    Each variable is classified by its role: a **confounder** affects both cause and outcome and should be adjusted for; a **mediator** lies on the path from cause to outcome and removes part of the effect if adjusted for; a **collider** is affected by both cause and outcome and creates a spurious association if you adjust for it or select the sample on it. The analysis then judges what adjustment cannot handle: confounders measured crudely (residual confounding) and confounders missing altogether (unmeasured confounding).
+theory:
+  sv: |
+    I ett orsaksdiagram finns två slags vägar mellan orsak och utfall: orsakande vägar (framåt från orsaken) och bakdörrsvägar (via gemensamma orsaker). En justering ger en okonfunderad skattning om den blockerar alla bakdörrsvägar utan att öppna nya – vilket den gör om man betingar på en kolliderande variabel – och utan att blockera de orsakande vägar man vill mäta. Det betyder att valet av kontrollvariabler bygger på antaganden om orsaksordning, inte på vilka variabler som är statistiskt signifikanta eller råkar finnas i datamaterialet.
+  en: |
+    In a causal diagram there are two kinds of path between cause and outcome: causal paths (forward from the cause) and back-door paths (through common causes). An adjustment gives an unconfounded estimate if it blocks every back-door path without opening new ones – which conditioning on a collider does – and without blocking the causal paths you want to measure. Choosing control variables therefore rests on assumptions about causal order, not on which variables are statistically significant or happen to be in the data.
+when:
+  sv:
+    - En regressionsmodell eller justerad jämförelse används för att visa en effekt.
+    - Du ska välja kontrollvariabler i en analys.
+    - Ett justerat resultat skiljer sig från det ojusterade och du vill förstå varför.
+    - En studie bygger på ett urval, till exempel deltagare, svarande eller inskrivna, och du undrar om urvalet snedvrider sambandet.
+  en:
+    - A regression model or adjusted comparison is used to show an effect.
+    - You have to choose control variables in an analysis.
+    - An adjusted result differs from the unadjusted one and you want to understand why.
+    - A study is based on a selected group, for example participants, respondents or enrolled patients, and you wonder whether the selection distorts the association.
+not_when:
+  sv:
+    - Jämförelsen är lottad och välgenomförd – då är confounding i princip hanterad och andra frågor viktigare.
+    - Syftet är prediktion snarare än orsaksförklaring; då gäller andra regler för variabelval.
+    - Du behöver köra eller kontrollera själva beräkningarna – det är statistisk analys.
+  en:
+    - The comparison is randomised and well conducted – confounding is then handled in principle and other questions matter more.
+    - The aim is prediction rather than causal explanation; different rules apply to variable choice.
+    - You need to run or check the calculations themselves – that is statistical analysis.
+steps:
+  sv:
+    - Formulera orsaksfrågan – vilken effekt av vad på vad, i vilken grupp?
+    - Rita eller skriv ned den antagna orsaksstrukturen som pilar mellan orsak, utfall och övriga variabler, och markera vad som är antaganden.
+    - Klassa varje variabel som störfaktor, mediator, kolliderande variabel eller irrelevant, med en kort motivering.
+    - Kontrollera att alla viktiga störfaktorer finns med och att inga mediatorer eller kolliderande variabler har kontrollerats – inte heller genom urvalet.
+    - Bedöm kvarstående confounding – är störfaktorerna mätta grovt eller genom ersättningsmått?
+    - Bedöm okänd confounding – vilka gemensamma orsaker saknas, och hur stark skulle en sådan behöva vara för att förklara resultatet?
+    - Kontrollera att bara huvudskattningen tolkas som effekt, inte kontrollvariablernas koefficienter.
+  en:
+    - State the causal question – the effect of what on what, in which population?
+    - Draw or write down the assumed causal structure as arrows between cause, outcome and other variables, and mark what is assumed.
+    - Classify each variable as confounder, mediator, collider or irrelevant, with a short reason.
+    - Check that all important confounders are included and that no mediators or colliders have been adjusted for – including through sample selection.
+    - Assess residual confounding – are confounders measured crudely or through proxies?
+    - Assess unmeasured confounding – which common causes are missing, and how strong would one have to be to explain the result?
+    - Check that only the main estimate is interpreted as an effect, not the coefficients of the control variables.
+examples:
+  - context: public
+    title:
+      sv: Sjukfrånvaro som kontrollvariabel
+      en: Sick leave as a control variable
+    text:
+      sv: En region analyserar om heltidstjänster minskar personalomsättningen och kontrollerar för sjukfrånvaro. Eftersom heltid kan påverka arbetsbelastningen och därmed sjukfrånvaron är sjukfrånvaron troligen en mediator. Kontrollen tar bort en del av den effekt som frågan gäller. Analysen görs om med kontroll bara för störfaktorer som ålder, yrke och arbetsplats. (Fiktivt exempel.)
+      en: A region analyses whether full-time posts reduce staff turnover and adjusts for sick leave. Because full-time work can affect workload and thereby sick leave, sick leave is probably a mediator. Adjusting for it removes part of the effect the question is about. The analysis is redone adjusting only for confounders such as age, occupation and workplace. (Fictional example.)
+  - context: public
+    title:
+      sv: Urval till en arbetsmarknadsinsats
+      en: Selection into a labour-market programme
+    text:
+      sv: Bland deltagarna i en coachningsinsats fick de med längre utbildning jobb långsammare. Deltagandet påverkas både av utbildning och av svårigheter att få jobb, så urvalet fungerar som en kolliderande variabel och kan skapa ett negativt samband som inte finns i hela befolkningen. (Fiktivt exempel.)
+      en: Among participants in a coaching programme, those with more education found work more slowly. Participation depends on both education and difficulty finding work, so the selection acts as a collider and can create a negative association that does not exist in the whole population. (Fictional example.)
+  - context: general
+    title:
+      sv: Vård i hemmet och återinläggningar
+      en: Hospital at home and readmissions
+    text:
+      sv: En observationsstudie jämför patienter som vårdats hemma med patienter som vårdats på sjukhus och justerar för ålder, diagnos och ett grovt sjuklighetsindex. Granskningen pekar på kvarstående confounding genom indexets grovhet och på att friskare patienter troligen valts ut till hemvård (confounding by indication).
+      en: An observational study compares patients treated at home with patients treated in hospital and adjusts for age, diagnosis and a crude comorbidity index. The review points to residual confounding from the crudeness of the index and to the likelihood that healthier patients were selected for home care (confounding by indication).
+limitations:
+  sv:
+    - Analysen är bara så bra som antagandena om orsaksordning. Fel antagen pil kan göra en störfaktor till en mediator och tvärtom.
+    - Okänd confounding kan aldrig uteslutas i observationsdata, bara bedömas.
+    - Känslighetsmått som E-värdet säger hur stark en okänd störfaktor skulle behöva vara, inte om den finns.
+    - Variabler kan ha flera roller samtidigt, till exempel både störfaktor och kolliderande variabel; då finns ibland ingen justering som tar bort all bias.
+    - Analysen ersätter inte en bättre design, till exempel lottning eller naturliga experiment.
+  en:
+    - The analysis is only as good as the assumptions about causal order. A wrongly assumed arrow can turn a confounder into a mediator and vice versa.
+    - Unmeasured confounding can never be ruled out in observational data, only assessed.
+    - Sensitivity measures such as the E-value say how strong an unmeasured confounder would need to be, not whether one exists.
+    - Variables can play several roles at once, for example both confounder and collider; sometimes no adjustment removes all bias.
+    - The analysis does not replace a better design such as randomisation or a natural experiment.
+misreadings:
+  sv:
+    - Kontrollera för allt som finns i datamaterialet. Fler kontrollvariabler kan öka biasen om de är mediatorer eller kolliderande variabler.
+    - En variabel är en störfaktor om den hänger ihop statistiskt med både orsak och utfall. Det är en orsaksfråga, inte en statistisk – även mediatorer och kolliderande variabler hänger ihop med båda.
+    - När man har justerat är confounding hanterad. Grovt mätta och saknade störfaktorer finns kvar.
+    - Alla koefficienter i regressionstabellen är effekter (den så kallade Table 2-felslutningen).
+  en:
+    - Adjust for everything in the data. More control variables can increase bias if they are mediators or colliders.
+    - A variable is a confounder if it is statistically associated with both cause and outcome. That is a causal question, not a statistical one – mediators and colliders are associated with both too.
+    - Once adjusted, confounding is dealt with. Crudely measured and missing confounders remain.
+    - Every coefficient in the regression table is an effect (the so-called Table 2 fallacy).
+complementary:
+  - method: causal-inference-review
+    why:
+      sv: För helhetsbedömningen av om orsaksslutsatsen håller, inklusive omvänd kausalitet, regression mot medelvärdet och samtidiga förändringar.
+      en: For the overall judgement of whether the causal conclusion holds, including reverse causation, regression to the mean and concurrent changes.
+  - method: sensitivity-analysis
+    why:
+      sv: För att pröva hur känsligt resultatet är för antaganden om okänd confounding och andra modellval.
+      en: To test how sensitive the result is to assumptions about unmeasured confounding and other model choices.
+  - method: research-design-review
+    why:
+      sv: När upplägget behöver ändras för att confounding ska kunna hanteras, till exempel genom jämförelsegrupper eller lottning.
+      en: When the design must change so that confounding can be handled, for example through comparison groups or randomisation.
+  - method: measurement-validity
+    why:
+      sv: När störfaktorer eller utfall mäts med ersättningsmått och kvarstående confounding är en risk.
+      en: When confounders or outcomes are measured by proxies and residual confounding is a risk.
+skills: [causal-reasoning-reviewer]
+sources: [greenland-pearl-robins-1999-causal-diagrams, pearl-2009-causality, hernan-robins-2020-what-if, hernan-2004-structural-selection-bias, elwert-winship-2014-endogenous-selection, fewell-2007-residual-confounding, westreich-greenland-2013-table-2-fallacy, vanderweele-ding-2017-e-value]
+reading: [holland-1986-statistics-causal-inference]
+example_prompts:
+  sv:
+    - Ska vi kontrollera för sjukskrivningar när vi analyserar effekten av arbetstid på personalomsättning?
+    - Vilka variabler i den här regressionen är störfaktorer, mediatorer eller kolliderande variabler?
+    - Varför försvann sambandet när vi justerade för inkomst?
+  en:
+    - Which variables in this regression are confounders, mediators or colliders?
+    - How worried should I be about residual confounding from a three-category income variable?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

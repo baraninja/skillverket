@@ -1,0 +1,18 @@
+id: mastrandrea-2010-ipcc-uncertainty-guidance
+title: Guidance Note for Lead Authors of the IPCC Fifth Assessment Report on Consistent Treatment of Uncertainties
+author_org: Michael D. Mastrandrea, Christopher B. Field, Thomas F. Stocker et al., Intergovernmental Panel on Climate Change (IPCC)
+url: https://www.ipcc.ch/site/assets/uploads/2017/08/AR5_Uncertainty_Guidance_Note.pdf
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2010'
+version: Cross-Working Group Meeting, Jasper Ridge, July 2010; finalised November 2010
+license_or_reuse: IPCC material – cite with attribution; short passages may be quoted
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [epistemic-reviewer]
+supports_claims:
+- Separates confidence (qualitative; based on type, amount, quality and consistency of evidence – summarised as limited, medium or robust – and degree of agreement – low, medium or high) from likelihood (quantified probability)
+- 'Likelihood scale: virtually certain 99–100 %, very likely 90–100 %, likely 66–100 %, about as likely as not 33–66 %, unlikely 0–33 %, very unlikely 0–10 %, exceptionally unlikely 0–1 %; boundaries are fuzzy'
+- '"About as likely as not" should not be used to express a lack of knowledge; when the data allow, give the probability range itself; authors should give a traceable account of evidence and agreement'
+limitations: Written for climate assessment. Readers interpret the verbal terms less extremely than intended (see budescu-2009-ipcc-communication).
+verification_status: verified

@@ -1,0 +1,153 @@
+id: scamper
+area: creativity-innovation
+name:
+  sv: SCAMPER
+  en: SCAMPER
+aka: [SCAMPER, Osborns checklista, Osborn's checklist]
+summary:
+  sv: Utveckla en befintlig tjänst, process eller produkt genom att systematiskt ställa sju typer av frågor – ersätta, kombinera, anpassa, ändra, använda på annat sätt, ta bort och vända eller ordna om.
+  en: Develop an existing service, process or product by systematically asking seven kinds of question – substitute, combine, adapt, modify, put to other uses, eliminate, and reverse or rearrange.
+evidence:
+  type: heuristic
+  note:
+    sv: SCAMPER är en praktisk checklista som har använts länge i undervisning och idéarbete, men den har knappt prövats i kontrollerade studier. Den bygger på Alex Osborns frågelista från 1950-talet, och Bob Eberle gjorde om den till en minnesregel för kreativitetsövningar med barn (1971). Forskningen om idégenerering visar generellt att uppmaningar och strukturerade frågor kan öka antalet idéer, men det säger inget om idéernas kvalitet eller om SCAMPER är bättre än andra frågelistor.
+    en: SCAMPER is a practical checklist with long use in teaching and ideation, but it has hardly been tested in controlled studies. It builds on Alex Osborn's list of questions from the 1950s, which Bob Eberle turned into a mnemonic for creativity games with children (1971). Research on idea generation generally shows that prompts and structured questions can increase the number of ideas, but says nothing about the quality of ideas or whether SCAMPER beats other question lists.
+origin:
+  sv: Reklammannen Alex F. Osborn publicerade i Applied Imagination (1953) en lista med idéväckande frågor, till exempel om något kan användas på annat sätt, anpassas, förstoras, förminskas, ersättas, ordnas om, vändas eller kombineras. Läraren Bob Eberle valde ut och ordnade frågorna till minnesregeln SCAMPER i boken SCAMPER (1971), skriven som övningar för barn.
+  en: The advertising executive Alex F. Osborn published a list of idea-spurring questions in Applied Imagination (1953) – for example whether something could be put to other uses, adapted, magnified, minified, substituted, rearranged, reversed or combined. The educator Bob Eberle selected and arranged the questions into the mnemonic SCAMPER in the book SCAMPER (1971), written as games for children.
+what:
+  sv: |
+    SCAMPER är en frågelista för att förändra något som redan finns. Varje bokstav står för en typ av förändring:
+
+    - **S – Ersätta (Substitute):** vad kan bytas ut – material, steg, aktör, kanal, regel?
+    - **C – Kombinera (Combine):** vad kan slås ihop med något annat?
+    - **A – Anpassa (Adapt):** vad kan lånas från ett annat sammanhang som löst ett liknande problem?
+    - **M – Ändra (Modify, magnify, minify):** vad kan göras större, mindre, oftare, kortare eller annorlunda?
+    - **P – Använda på annat sätt (Put to other uses):** vem mer kan ha nytta av detta, eller vad annat kan det användas till?
+    - **E – Ta bort (Eliminate):** vad händer om ett steg, ett krav eller en del tas bort?
+    - **R – Vända eller ordna om (Reverse, rearrange):** vad händer om ordningen ändras eller rollerna byts?
+
+    Frågorna ger förslag att pröva, inte färdiga lösningar. Bedömningen av förslagen görs i ett separat steg.
+  en: |
+    SCAMPER is a question list for changing something that already exists. Each letter stands for one type of change:
+
+    - **S – Substitute:** what could be swapped – material, step, actor, channel, rule?
+    - **C – Combine:** what could be merged with something else?
+    - **A – Adapt:** what could be borrowed from another setting that solved a similar problem?
+    - **M – Modify (magnify, minify):** what could be made bigger, smaller, more frequent, shorter or different?
+    - **P – Put to other uses:** who else could benefit from this, or what else could it be used for?
+    - **E – Eliminate:** what happens if a step, a requirement or a part is removed?
+    - **R – Reverse or rearrange:** what happens if the order changes or the roles are swapped?
+
+    The questions produce proposals to test, not finished solutions. The proposals are evaluated in a separate step.
+theory:
+  sv: |
+    SCAMPER saknar en egen teori. Idén är att idéer sällan uppstår ur ingenting utan genom förändringar av det som finns, och att en fast uppsättning förändringstyper hjälper oss att se möjligheter vi annars hoppar över. Det knyter an till Osborns brainstormingregler om att skjuta upp bedömningen och sträva efter många idéer. Senare forskning har visat att muntlig brainstorming i grupp ger färre idéer än samma antal personer som arbetar var för sig, så frågorna fungerar ofta bättre om man först skriver enskilt.
+  en: |
+    SCAMPER has no theory of its own. The idea is that new ideas rarely come from nothing but from changes to what exists, and that a fixed set of change types helps us see possibilities we would otherwise skip. It connects to Osborn's brainstorming rules of deferring judgement and aiming for many ideas. Later research has shown that spoken group brainstorming yields fewer ideas than the same number of people working alone, so the questions often work better if people first write individually.
+when:
+  sv:
+    - Ni vill förbättra en befintlig tjänst, blankett, process eller produkt, inte uppfinna något helt nytt.
+    - Ett idémöte behöver en enkel struktur som alla förstår direkt.
+    - Gruppen har fastnat i små justeringar och behöver bredda förslagen.
+  en:
+    - You want to improve an existing service, form, process or product, not invent something entirely new.
+    - An ideation meeting needs a simple structure everyone understands at once.
+    - The group is stuck in small tweaks and needs to widen the proposals.
+not_when:
+  sv:
+    - Ni ännu inte vet vilket problem som ska lösas – formulera problemet först.
+    - Det finns en svår teknisk eller logisk motsättning i kärnan – en motsägelseinriktad metod passar bättre.
+    - Förändringen styrs av lag eller föreskrift som inte kan ändras; använd frågorna bara inom de ramarna.
+  en:
+    - You do not yet know which problem to solve – frame the problem first.
+    - There is a hard technical or logical contradiction at the core – a contradiction-oriented method fits better.
+    - The change is bound by law or regulation that cannot be changed; use the questions only within those limits.
+steps:
+  sv:
+    - Beskriv det som ska förändras konkret – tjänsten, stegen, vilka som berörs – och vilket problem förändringen ska lösa.
+    - Gå igenom bokstäverna en i taget. Skriv först egna förslag var för sig i några minuter och dela sedan.
+    - Skjut upp bedömningen. Samla även udda förslag; de kan leda till bättre.
+    - Hoppa inte över frågor som känns konstiga; "ta bort" och "vända" ger ofta de mest oväntade förslagen.
+    - Gruppera förslagen och välj några att utveckla med tydliga kriterier (nytta för målgruppen, genomförbarhet, rättsliga ramar, kostnad).
+    - Pröva de valda förslagen i liten skala innan beslut.
+  en:
+    - Describe concretely what is to be changed – the service, its steps, who is affected – and what problem the change should solve.
+    - Go through the letters one at a time. Have people first write their own proposals for a few minutes, then share.
+    - Defer judgement. Collect odd proposals too; they can lead to better ones.
+    - Do not skip questions that feel strange; "eliminate" and "reverse" often give the most unexpected proposals.
+    - Group the proposals and choose a few to develop using clear criteria (value to users, feasibility, legal limits, cost).
+    - Test the chosen proposals on a small scale before deciding.
+examples:
+  - context: public
+    title:
+      sv: Ansökan om parkeringstillstånd för rörelsehindrade
+      en: Application for a disabled parking permit
+    text:
+      sv: En kommuns handläggare går igenom ansökningsprocessen med SCAMPER. Ersätta – kan läkarintyget skickas digitalt direkt från vården? Kombinera – kan förnyelse samordnas med annan uppföljning? Ta bort – behövs foto vid varje förnyelse? Vända – kan kommunen påminna i stället för att den sökande måste komma ihåg? Förslagen bedöms sedan mot vad lagen kräver och vad som kan prövas utan stora kostnader. (Fiktivt exempel.)
+      en: Case officers in a municipality work through the application process with SCAMPER. Substitute – could the medical certificate be sent digitally straight from the health service? Combine – could renewal be coordinated with other follow-up? Eliminate – is a photo needed at every renewal? Reverse – could the municipality send reminders instead of the applicant having to remember? The proposals are then assessed against what the law requires and what can be tried without major cost. (Fictional example.)
+  - context: general
+    title:
+      sv: Ett café som vill nå fler
+      en: A café that wants to reach more people
+    text:
+      sv: Ett café använder frågan "använda på annat sätt" och kommer på att lokalen står tom på kvällarna. Förslaget att hyra ut den till studiecirklar prövas en månad innan det blir permanent.
+      en: A café uses the "put to other uses" question and realises that the premises stand empty in the evenings. The idea of renting them to study circles is tried for a month before it becomes permanent.
+limitations:
+  sv:
+    - Metoden är knappt utvärderad; den ökar troligen antalet idéer men inte nödvändigtvis kvaliteten.
+    - Den utgår från något som redan finns och leder lätt till förbättringar snarare än nytänkande.
+    - Den hjälper inte till att avgöra vilket problem som är värt att lösa.
+    - Frågor tillämpade mekaniskt ger många ytliga förslag.
+    - Förslagen måste prövas mot rättsliga ramar, likabehandling och kostnad – det gör inte metoden själv.
+  en:
+    - The method is hardly evaluated; it probably increases the number of ideas but not necessarily their quality.
+    - It starts from something that exists and easily leads to improvements rather than new thinking.
+    - It does not help decide which problem is worth solving.
+    - Questions applied mechanically yield many shallow proposals.
+    - Proposals must be checked against legal limits, equal treatment and cost – the method does not do that by itself.
+misreadings:
+  sv:
+    - SCAMPER är inte Eberles egen uppfinning från grunden; frågorna kommer i huvudsak från Osborn.
+    - Bokstäverna är inte en ordning som måste följas eller en fullständig lista över alla sätt att förändra något.
+    - Fler idéer betyder inte bättre idéer; urvalet är ett eget steg.
+    - Det är inte en metod för att ta bort krav som är rättsligt bindande.
+  en:
+    - SCAMPER is not Eberle's invention from scratch; the questions come mainly from Osborn.
+    - The letters are not an order that must be followed or a complete list of all ways to change something.
+    - More ideas do not mean better ideas; selection is a separate step.
+    - It is not a method for removing requirements that are legally binding.
+complementary:
+  - method: problem-framing
+    why:
+      sv: Formulera först vilket problem förändringen ska lösa, så att frågorna riktas rätt.
+      en: First frame which problem the change should solve, so the questions are aimed correctly.
+  - method: triz
+    why:
+      sv: När förbättringen stöter på en motsättning (snabbare men mer rättssäkert) och frågelistan inte räcker.
+      en: When the improvement runs into a contradiction (faster but with stronger legal safeguards) and the checklist is not enough.
+  - method: analogical-reasoning
+    why:
+      sv: För att fördjupa A-frågan (anpassa) med strukturella analogier från andra områden.
+      en: To deepen the A question (adapt) with structural analogies from other fields.
+  - method: weighted-decision-matrix
+    why:
+      sv: För att välja bland förslagen med uttalade kriterier.
+      en: To choose among the proposals with explicit criteria.
+skills: [scamper]
+sources: [osborn-1953-applied-imagination, eberle-1971-scamper, diehl-stroebe-1987]
+reading: [paulus-yang-2000-idea-generation]
+example_prompts:
+  sv:
+    - Använd SCAMPER på vår process för bostadsanpassningsbidrag.
+    - Ge oss SCAMPER-frågor till workshopen om biblioteket som mötesplats.
+    - Hur kan vi förenkla blanketten för ansökan om färdtjänst? Gå igenom SCAMPER.
+  en:
+    - Run SCAMPER on our customer onboarding process.
+    - Give me SCAMPER prompts for redesigning our volunteer programme.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

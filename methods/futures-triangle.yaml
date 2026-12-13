@@ -1,0 +1,132 @@
+id: futures-triangle
+area: strategic-foresight
+name:
+  sv: Framtidstriangeln
+  en: Futures triangle
+aka: [Futures Triangle, Framtidens triangel]
+summary:
+  sv: Kartlägg en fråga med tre krafter – framtidsbildernas dragningskraft, nuets tryck från trender och drivkrafter, och historiens tyngd från det som håller emot – för att se vilken framtid som är rimlig och var förändring är möjlig.
+  en: Map an issue with three forces – the pull of images of the future, the push of present trends and drivers, and the weight of history that holds things back – to see which future is plausible and where change is possible.
+evidence:
+  type: heuristic
+  note:
+    sv: Framtidstriangeln är en enkel kartläggningsteknik som upphovsmannen Sohail Inayatullah beskriver och har använt i många workshoppar, bland annat med kommuner. Den bygger på idéer från framtidsforskning och makrohistoria – särskilt Fred Polaks tanke om framtidsbildernas betydelse – men är inte prövad i jämförande studier. Den fungerar som ett stöd för tanken och samtalet, inte som belägg.
+    en: The futures triangle is a simple mapping technique that its originator Sohail Inayatullah describes and has used in many workshops, including with municipalities. It draws on ideas from futures studies and macrohistory – especially Fred Polak's idea of the importance of images of the future – but it has not been tested in comparative studies. It works as an aid to thinking and conversation, not as evidence.
+origin:
+  sv: 'Sohail Inayatullah tog fram framtidstriangeln vid en workshop med forskare vid Southern Cross University i Lismore, Australien, i januari 1997. Han beskriver den som första verktyget i "Six pillars: futures thinking for transforming" (Foresight, 2008) och redogör för hur den vuxit fram och utvecklats i "The Futures Triangle: Origins and Iterations" (World Futures Review, 2023).'
+  en: 'Sohail Inayatullah developed the futures triangle at a workshop with academics at Southern Cross University in Lismore, Australia, in January 1997. He describes it as an early tool in "Six pillars: futures thinking for transforming" (Foresight, 2008) and gives an account of how it emerged and developed in "The Futures Triangle: Origins and Iterations" (World Futures Review, 2023).'
+what:
+  sv: |
+    Framtidstriangeln har tre hörn. **Framtidens dragningskraft** är de bilder av framtiden som drar oss framåt – visioner och föreställningar om hur det kan eller borde bli. **Nuets tryck** är trender och drivkrafter som redan förändrar läget och som oftast kan visas med siffror, till exempel en åldrande befolkning. **Historiens tyngd** är det som håller emot förändringen – strukturer, intressen, vanor och invanda föreställningar.
+
+    Genom att se hur de tre krafterna samverkar blir det lättare att bedöma vilken framtid som är rimlig, och var en organisation har handlingsutrymme. Man kan göra flera trianglar för konkurrerande framtidsbilder, eftersom varje bild har sitt eget tryck och sin egen tyngd.
+  en: |
+    The futures triangle has three corners. The **pull of the future** is the images of the future that draw us forward – visions and ideas of how things could or should be. The **push of the present** is trends and drivers already changing the situation, usually shown with numbers, for example an ageing population. The **weight of history** is what holds change back – structures, interests, habits and ingrained beliefs.
+
+    Seeing how the three forces interact makes it easier to judge which future is plausible and where an organisation has room to act. Several triangles can be drawn for competing images of the future, since each image has its own push and its own weight.
+theory:
+  sv: |
+    Triangeln bygger på två idéer. Den ena kommer från Fred Polak – att samhällen och organisationer med en tydlig framtidsbild och tro på sin förmåga att påverka har större möjlighet att forma sin framtid. Den andra kommer från makrohistoriker som Ibn Khaldun och P. R. Sarkar – att djupa historiska mönster och maktförhållanden gör förändring svår. Triangeln håller visionen, trenderna och motståndet i samma bild.
+  en: |
+    The triangle builds on two ideas. One comes from Fred Polak – that societies and organisations with a clear image of the future and a belief in their ability to influence it are better able to shape their future. The other comes from macrohistorians such as Ibn Khaldun and P. R. Sarkar – that deep historical patterns and power relations make change hard. The triangle holds the vision, the trends and the resistance in one picture.
+when:
+  sv:
+    - Ni vill starta ett framtidssamtal med en låg tröskel, även med deltagare utan förkunskaper.
+    - En vision finns men det är oklart varför den inte förverkligas.
+    - Ni vill jämföra flera konkurrerande framtidsbilder för en kommun, en verksamhet eller en sektor.
+    - Som första kartläggning före scenarier eller en kausal skiktanalys.
+  en:
+    - You want to start a conversation about the future with a low threshold, even with participants who have no prior knowledge.
+    - A vision exists but it is unclear why it is not being realised.
+    - You want to compare several competing images of the future for a municipality, an organisation or a sector.
+    - As a first mapping before scenarios or a causal layered analysis.
+not_when:
+  sv:
+    - Ni behöver fånga svaga signaler och oväntade störningar – triangeln bygger på dagens bilder och trender; använd horisontspaning.
+    - Ni behöver en prognos – triangeln ger en bedömning av rimlighet, inte sannolikheter.
+  en:
+    - You need to capture weak signals and unexpected disruptions – the triangle rests on today's images and trends; use horizon scanning.
+    - You need a forecast – the triangle gives a judgement of plausibility, not probabilities.
+steps:
+  sv:
+    - Formulera frågan och tidshorisonten.
+    - "Dragningskraft: beskriv framtidsbilden eller de konkurrerande bilderna, gärna som konkreta bilder av hur det ser ut."
+    - "Tryck: lista de trender och drivkrafter som redan verkar, med siffror och källor där det går."
+    - "Tyngd: lista det som håller emot – strukturer, intressen, vanor, regler och föreställningar – som deltagarnas bedömningar."
+    - Diskutera samspelet – vilka krafter är starkast, var krockar de, och vilken framtid är rimlig om inget görs?
+    - Formulera vad som kan stärka dragningskraften, använda trycket och minska eller hantera tyngden – och vad som bör fördjupas med andra metoder.
+  en:
+    - State the issue and the time horizon.
+    - "Pull: describe the image of the future or the competing images, ideally as concrete pictures of what it looks like."
+    - "Push: list the trends and drivers already at work, with figures and sources where possible."
+    - "Weight: list what holds change back – structures, interests, habits, rules and beliefs – as the participants' judgements."
+    - Discuss the interplay – which forces are strongest, where do they clash, and which future is plausible if nothing is done?
+    - Formulate what could strengthen the pull, use the push and reduce or handle the weight – and what should be deepened with other methods.
+examples:
+  - context: public
+    title:
+      sv: Den bilfria stadskärnan
+      en: The car-free town centre
+    text:
+      sv: "En kommun gör en framtidstriangel för stadskärnan 2040. Dragningskraft: en grön, gångvänlig kärna. Tryck: fler unga utan körkort, ökad e-handel och klimatmål (siffror hämtas ur kommunens egna underlag). Tyngd: handlarnas oro för färre kunder, ett parkeringsnormtänkande och berättelsen om \"bilen som frihet\". Samtalet visar att tyngden är starkast, och att visionen behöver ett försök med tydlig uppföljning snarare än fler planer. (Fiktivt exempel.)"
+      en: "A municipality draws a futures triangle for the town centre in 2040. Pull: a green, walkable centre. Push: more young people without driving licences, growing online retail and climate targets (figures taken from the municipality's own material). Weight: retailers' worry about fewer customers, parking-norm thinking and the story of \"the car as freedom\". The conversation shows that the weight is strongest, and that the vision needs a trial with clear follow-up rather than more plans. (Fictional example.)"
+  - context: general
+    title:
+      sv: Ett museum som vill bjuda in besökarna
+      en: A museum that wants to involve visitors
+    text:
+      sv: Ett museum har visionen att besökarna ska vara med och skapa utställningar. Trycket finns i form av efterfrågan på delaktighet. Tyngden visar sig vara intern – vad händer med intendenternas roll? Strategin blir att förena det nya med expertisen i stället för att ersätta den. (Förenklat efter ett exempel hos Inayatullah 2023.)
+      en: A museum has the vision that visitors should help create exhibitions. The push exists as demand for participation. The weight turns out to be internal – what happens to the curators' role? The strategy becomes combining the new with the expertise instead of replacing it. (Simplified from an example in Inayatullah 2023.)
+limitations:
+  sv:
+    - Triangeln fångar inte svaga signaler eller störningar; den bygger på dagens framtidsbilder, inte morgondagens.
+    - Samma kraft kan höra till flera hörn – en trend kan vara både tryck, tyngd och vision för olika grupper – vilket gör kartan oskarp när frågan är komplex.
+    - Bedömningen av vilken kraft som är starkast är ett omdöme, inte en mätning.
+    - Den ger en översikt men sällan djup; Inayatullah använder den som ett första steg före andra metoder.
+  en:
+    - The triangle does not capture weak signals or disruptions; it rests on today's images of the future, not tomorrow's.
+    - The same force can belong to several corners – a trend can be push, weight and vision for different groups – which blurs the map when the issue is complex.
+    - Judging which force is strongest is a judgement, not a measurement.
+    - It gives an overview but seldom depth; Inayatullah uses it as a first step before other methods.
+misreadings:
+  sv:
+    - "\"Triangeln visar vad som kommer att hända.\" Den visar en bedömning av vad som är rimligt givet krafterna, inte en prognos."
+    - "\"Tyngden är bara motstånd som ska övervinnas.\" Tyngden kan också vara sådant som är värt att bevara, som kunskap och traditioner."
+    - "\"Det finns en framtidsbild.\" Det finns ofta flera konkurrerande bilder, och var och en kan behöva en egen triangel."
+  en:
+    - "\"The triangle shows what will happen.\" It shows a judgement of what is plausible given the forces, not a forecast."
+    - "\"The weight is just resistance to overcome.\" The weight can also be things worth keeping, such as expertise and traditions."
+    - "\"There is one image of the future.\" There are often several competing images, and each may need its own triangle."
+complementary:
+  - method: causal-layered-analysis
+    why:
+      sv: För att fördjupa förståelsen av tyngden och framtidsbilderna – vilka världsbilder och berättelser bär dem?
+      en: To deepen the understanding of the weight and the images of the future – which worldviews and stories carry them?
+  - method: horizon-scanning
+    why:
+      sv: För att fånga svaga signaler och störningar som triangeln missar.
+      en: To capture weak signals and disruptions that the triangle misses.
+  - method: scenario-planning
+    why:
+      sv: För att utveckla de konkurrerande framtidsbilderna till scenarier.
+      en: To develop the competing images of the future into scenarios.
+  - method: three-horizons
+    why:
+      sv: För att koppla visionen till innovationer som pågår och vad i dagens system som ska bevaras.
+      en: To link the vision to innovations in play and to what in today's system should be kept.
+skills: [causal-layered-analysis]
+sources: [inayatullah-2008-six-pillars, inayatullah-2023-futures-triangle-origins]
+reading: [inayatullah-2004-cla-reader]
+example_prompts:
+  sv:
+    - Gör en framtidstriangel för kommunens vision om en fossilfri kollektivtrafik.
+    - Varför kommer vi inte närmare vår digitala vision? Använd framtidstriangeln.
+  en:
+    - Map the pull, push and weight for the future of our public libraries.
+    - Draw futures triangles for three competing visions of the city centre.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

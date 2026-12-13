@@ -1,0 +1,18 @@
+id: vesely-1981-fault-tree-handbook
+title: Fault Tree Handbook (NUREG-0492)
+author_org: W.E. Vesely, F.F. Goldberg, N.H. Roberts, D.F. Haasl; U.S. Nuclear Regulatory Commission
+url: https://www.nrc.gov/reading-rm/doc-collections/nuregs/staff/sr0492/index.html
+type: metodhandbok
+normative_status: etablerad-praxis
+published: 1981-01
+version: NUREG-0492, January 1981 (manuscript completed March 1980)
+license_or_reuse: U.S. government publication – public; cite and summarise
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [rotorsaksanalys]
+supports_claims:
+- Fault tree analysis is a deductive method that decomposes an undesired top event through logic gates (AND/OR) into basic events
+- Minimal cut sets show the smallest combinations of basic events that produce the top event; quantitative evaluation requires failure data for the basic events
+- Fault tree analysis originated at Bell Telephone Laboratories in the early 1960s in a safety study of the Minuteman launch control system (H.A. Watson), and was extended by Boeing
+limitations: The NRC page blocked automatic retrieval (403) on 2026-12-13; bibliographic data confirmed via NRC, OSTI and DTIC records. The Bell Labs 1962 origin is confirmed by DTIC records of the 1962 Launch Control Safety Study and secondary histories, not read in the handbook itself. Written for nuclear and technical systems.
+verification_status: partially-verified

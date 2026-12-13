@@ -1,0 +1,47 @@
+id: incentive-analysis
+version: 0.1.0
+name:
+  sv: Incitamentsanalys
+  en: Incentive Analysis
+summary:
+  sv: Analysera vad mått, mål, ersättningar och avtal faktiskt belönar, risken för spel och undanträngd motivation, och principal–agentrelationer mellan beställare och utförare.
+  en: Analyse what measures, targets, payments and contracts actually reward, the risk of gaming and crowded-out motivation, and principal–agent relationships between purchaser and provider.
+category: method-library
+tags: [incentives, incitament, perverse incentives, gaming, spel, targets, målstyrning, Goodhart, Campbell, Kerr, motivation crowding, undanträngning, principal-agent, agentteori, stewardship, förvaltarskapsteori, ersättningsmodell, beställare-utförare, performance management]
+audiences: [chefer, ekonomer, verksamhetsutvecklare, utredare, analytiker, upphandlare, hr-specialister, politiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vi ska införa ersättning per besök för hemtjänstens utförare. Vilka beteenden kan det belöna som vi inte vill ha?
+  - Finns det risk för spel med det nya nyckeltalet för handläggningstid?
+  - What behaviour does this bonus scheme actually reward?
+  - Use agency theory to analyse this outsourcing contract.
+inputs:
+  - Description of the measure, target, payment model, contract or rule and its purpose
+  - Who is affected and how results are reported (anonymised)
+outputs:
+  - Purpose compared with what is actually rewarded
+  - Gaming and crowding-out risks with warning signs
+  - Principal–agent reading of delegated relationships
+  - Adjustments with their own side effects, and what to monitor
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: medel
+  notes: May influence decisions on payment models, targets and staff conditions. Gives hypotheses, not predictions; does not set individual pay or assess individuals. Decisions on pay and contracts need review by responsible decision-makers and HR, legal or procurement functions.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [kerr-1975-folly-of-rewarding, goodhart-1975-monetary-management, campbell-1979-planned-social-change, strathern-1997-improving-ratings, bevan-hood-2006-whats-measured, hood-2006-gaming-in-targetworld, deci-koestner-ryan-1999-meta-analysis, eisenberger-cameron-1996-detrimental-effects, frey-jegen-2001-motivation-crowding, gneezy-rustichini-2000-fine-is-a-price, gneezy-meier-reybiel-2011-incentives, holmstrom-milgrom-1991-multitask, jensen-meckling-1976-theory-of-firm, eisenhardt-1989-agency-theory, davis-schoorman-donaldson-1997-stewardship, le-grand-2003-knights-and-knaves, sou-2018-47-tillitsdelegationen]
+upstream: []
+related: [measurement-validity, second-order-thinker, systems-thinker, street-level-bureaucracy, institutional-analysis, verksamhetsuppfoljning, kostnadsanalys, kostnadsnyttoanalys, upphandlingsforberedelse, nyckeltalsanalys]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Implements the method entries incentive-analysis and principal-agent-theory."}

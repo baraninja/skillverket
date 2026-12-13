@@ -1,0 +1,48 @@
+id: realist-evaluation
+version: 0.1.0
+name:
+  sv: Realistisk utvärdering
+  en: Realist Evaluation
+summary:
+  sv: Planera, genomföra och granska realistiska utvärderingar och synteser – vad fungerar för vem, under vilka omständigheter och hur, med kontext–mekanism–utfall.
+  en: Plan, conduct and appraise realist evaluations and syntheses – what works for whom, in what circumstances and how, using context–mechanism–outcome.
+category: method-library
+tags: [realist evaluation, realistisk utvärdering, realist synthesis, realistisk syntes, realist review, CMO, context mechanism outcome, kontext mekanism utfall, programme theory, programteori, Pawson, Tilley, RAMESES, teoribaserad utvärdering, theory-based evaluation]
+audiences: [utredare, analytiker, forskare, verksamhetsutvecklare, kvalitetsutvecklare, projektledare, chefer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Varför fungerade insatsen i två stadsdelar men inte i den tredje? Hjälp mig ta fram kontext–mekanism–utfall-konfigurationer.
+  - Granska om den här rapporten verkligen är en realistisk utvärdering.
+  - Help me draft an initial programme theory for a realist evaluation of a youth mentoring scheme.
+  - Is this a mechanism or just an activity?
+inputs:
+  - Description of the intervention, its documents or an evaluation report
+  - Information about where and for whom outcomes differ (optional)
+  - Available data and resources for the evaluation (optional)
+outputs:
+  - Fit assessment and initial programme theory
+  - CMO configurations labelled as propositions, with data to test each
+  - Appraisal of a realist report against realist principles and RAMESES themes
+  - Synthesis protocol for a realist review (deep mode)
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: medel
+  notes: Evaluation findings inform decisions about programmes, resources and who receives services. The skill drafts and appraises; configurations must be tested with real data and checked by people who know the programme and by an experienced evaluator.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [pawson-tilley-1997-realistic-evaluation, wong-2016-rameses-ii-realist-evaluations, wong-2013-rameses-realist-syntheses, pawson-2005-realist-review, dalkin-2015-whats-in-a-mechanism, shaw-2018-mechanisms-contexts-contention, nielsen-lemire-2025-taking-stock-contribution-analysis, weiss-1995-theory-based-evaluation]
+upstream: []
+related: [contribution-analysis, effektutvardering, systems-thinker, research-design-review, causal-reasoning-reviewer, tematisk-analys, intervjumetodik, forskningsoversikt]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Implements the method realist-evaluation."}

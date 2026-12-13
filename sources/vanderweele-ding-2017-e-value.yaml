@@ -1,0 +1,17 @@
+id: vanderweele-ding-2017-e-value
+title: 'Sensitivity Analysis in Observational Research: Introducing the E-Value'
+author_org: Tyler J. VanderWeele & Peng Ding, Annals of Internal Medicine 167(4):268–274
+url: https://doi.org/10.7326/M16-2607
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2017'
+version: null
+license_or_reuse: Journal article – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- causal-reasoning-reviewer
+supports_claims:
+- The E-value expresses how strongly an unmeasured confounder would have to be associated with both exposure and outcome to explain away an observed association
+limitations: One of several sensitivity-analysis approaches; it does not show that such a confounder exists or does not exist, and its interpretation has been debated.
+verification_status: verified

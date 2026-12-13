@@ -28,3 +28,7 @@ Tre förhållanden styr utformningen:
 - Metodposterna är långa (tvåspråkig text). Det är priset för att webbinnehållet har en enda källa. Texten skrivs för människor; instruktionerna till modellen står i skillen.
 - Engelska skills avviker från Skillverkets svenska huvudspråk. Avvikelsen är avgränsad till kategorin `method-library` och kontrolleras av valideringen.
 - Metodsidorna är framtagna med AI-stöd. De märks som ej granskade av ämnesexpert tills `review.human_review` är ifyllt, på samma sätt som skills.
+
+## Tillägg 2026-12-13: överlapp med roadmapen
+
+Två planerade svenska skills förverkligas helt av Metodbiblioteket och har tagits bort ur `registry/roadmap.yaml`: `kanslighetsanalys` (nu `sensitivity-analysis`) och `forskningsdesign` (nu `research-design-review` tillsammans med `hypothesis-design`). Hänvisningar i befintliga skills pekar om till de nya id:na. `indikatorutveckling` och `pedagogisk-granskning` ligger kvar: de är bredare arbetsuppgifter som metodskillsen `measurement-validity` respektive `cognitive-load-reviewer` och `bloom-learning-designer` bara täcker delvis.

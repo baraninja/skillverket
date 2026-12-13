@@ -1,0 +1,138 @@
+id: inversion
+area: perspectives-critical-thinking
+also_areas: [decision-making]
+name:
+  sv: Inversion
+  en: Inversion
+aka: [Invert, always invert, Via negativa, Thinking backwards, Omvänt tänkande, Baklängestänkande]
+summary:
+  sv: Vänd på frågan – i stället för "hur lyckas vi?" fråga "vad skulle garantera att vi misslyckas?" – och använd svaret för att undvika det som säkert leder fel.
+  en: Turn the question around – instead of "how do we succeed?" ask "what would guarantee that we fail?" – and use the answer to avoid what is sure to go wrong.
+evidence:
+  type: heuristic
+  note:
+    sv: Inversion är en praktisk heuristik. Att lösa problem baklänges är en etablerad teknik inom matematik och logik (till exempel motsägelsebevis), men inversion som besluts- och planeringsmetod har inte prövats i kontrollerade studier. Den har spridits främst genom investeraren Charlie Munger och populärlitteraturen om "mentala modeller". Den närliggande pre-mortem-metoden har något mer empiriskt stöd.
+    en: Inversion is a practical heuristic. Solving problems backwards is an established technique in mathematics and logic (for example proof by contradiction), but inversion as a decision and planning method has not been tested in controlled studies. It has spread mainly through the investor Charlie Munger and popular writing on "mental models". The related pre-mortem has somewhat more empirical support.
+origin:
+  sv: Maximen "man muss immer umkehren" (man måste alltid vända på det) tillskrivs matematikern Carl Gustav Jacob Jacobi (1804–1851), men inget belägg finns i hans egna skrifter. Den äldsta kända källan är matematikern Edward B. Van Vleck (1916), som bara skriver att Jacobi "is said to have" sagt så till sina studenter (Molinsky 2024). Charlie Munger gjorde uttrycket "Invert, always invert" känt, bland annat i sitt tal "How to Guarantee a Life of Misery" vid Harvard School 1986. Närliggande är via negativa – att nå kunskap eller förbättring genom att ta bort – som kommer från den apofatiska teologin och populariserades i beslutssammanhang av Nassim Nicholas Taleb ("Antifragile", 2012).
+  en: The maxim "man muss immer umkehren" (one must always invert) is attributed to the mathematician Carl Gustav Jacob Jacobi (1804–1851), but no evidence for it has been found in his own writings. The oldest known source is the mathematician Edward B. Van Vleck (1916), who writes only that Jacobi "is said to have" told his students this (Molinsky 2024). Charlie Munger made the phrase "Invert, always invert" famous, among other places in his speech "How to Guarantee a Life of Misery" at the Harvard School in 1986. A close relative is via negativa – reaching knowledge or improvement by subtraction – which comes from apophatic theology and was popularised in decision-making by Nassim Nicholas Taleb ("Antifragile", 2012).
+what:
+  sv: |
+    Inversion vänder målet till sin motsats. Om målet är en bra introduktion för nyanställda frågar man: "Hur skulle vi göra för att de nyanställda ska känna sig ovälkomna, förvirrade och vilja sluta inom tre månader?" Svaren – ingen dator första dagen, ingen kontaktperson, tio olika system på en gång – är ofta lättare att komma på och mer konkreta än svaren på den positiva frågan. Sedan vänds de tillbaka till saker att undvika eller säkra.
+
+    Metoden används för att hitta fallgropar, för att granska en plan och som motvikt till optimism. Den skiljer sig från pre-mortem genom att den inte kräver en färdig plan – den frågar vad som generellt leder till misslyckande, inte varför just den här planen misslyckades.
+  en: |
+    Inversion turns the goal into its opposite. If the goal is a good induction for new staff, you ask: "How would we make new staff feel unwelcome, confused and want to leave within three months?" The answers – no computer on day one, no contact person, ten different systems at once – are often easier to think of and more concrete than answers to the positive question. They are then turned back into things to avoid or secure.
+
+    The method is used to find pitfalls, to review a plan and as a counterweight to optimism. It differs from the pre-mortem in that it does not need a finished plan – it asks what generally leads to failure, not why this particular plan failed.
+theory:
+  sv: |
+    Inversion bygger på att det ofta är lättare att se vad som säkert är fel än vad som är bäst, och att många misslyckanden beror på att man gjort något uppenbart dumt snarare än att man missat något briljant. Inom matematik och logik är baklängesarbete en klassisk problemlösningsstrategi. Via negativa lägger till en asymmetri – kunskap om vad som skadar är ofta säkrare än kunskap om vad som hjälper, så att ta bort skadliga inslag kan vara ett robustare första steg än att lägga till nya.
+  en: |
+    Inversion rests on the observation that it is often easier to see what is surely wrong than what is best, and that many failures come from doing something obviously foolish rather than from missing something brilliant. In mathematics and logic, working backwards is a classic problem-solving strategy. Via negativa adds an asymmetry – knowledge of what harms is often more reliable than knowledge of what helps, so removing harmful elements can be a more robust first step than adding new ones.
+when:
+  sv:
+    - Ni har ett mål men ingen färdig plan och vill veta vad som måste undvikas.
+    - Diskussionen fastnar i vad som vore idealt.
+    - Ni vill granska en verksamhet eller rutin och hitta det som aktivt motverkar målet.
+    - Ni vill förbättra något genom att ta bort snarare än att lägga till.
+  en:
+    - You have a goal but no finished plan and want to know what must be avoided.
+    - Discussion is stuck on what would be ideal.
+    - You want to review an operation or routine and find what actively works against the goal.
+    - You want to improve something by removing rather than adding.
+not_when:
+  sv:
+    - Det finns en färdig plan som ska granskas – pre-mortem ger då mer konkreta svar.
+    - Ni behöver en heltäckande riskanalys med sannolikheter – använd en formell riskanalys.
+    - Målet är oklart; att invertera ett oklart mål ger oklara svar.
+  en:
+    - There is a finished plan to review – a pre-mortem then gives more concrete answers.
+    - You need a comprehensive risk analysis with likelihoods – use a formal risk analysis.
+    - The goal is unclear; inverting an unclear goal gives unclear answers.
+steps:
+  sv:
+    - Formulera målet konkret – vad ska uppnås, för vem och när?
+    - Vänd målet – vad skulle garantera motsatsen, eller göra resultatet så dåligt som möjligt?
+    - Lista så många konkreta sätt att misslyckas som möjligt, även uppenbara och pinsamma.
+    - Kontrollera för varje punkt om ni redan gör något av det, helt eller delvis – det är ofta den viktigaste upptäckten.
+    - Vänd tillbaka punkterna till saker att undvika, sluta med eller säkra, och prioritera de allvarligaste.
+    - Komplettera med den positiva frågan – att undvika misstag räcker inte alltid för att lyckas.
+  en:
+    - State the goal concretely – what is to be achieved, for whom and by when?
+    - Invert the goal – what would guarantee the opposite, or make the result as bad as possible?
+    - List as many concrete ways to fail as possible, including obvious and embarrassing ones.
+    - For each item check whether you already do any of it, wholly or partly – often the most important finding.
+    - Turn the items back into things to avoid, stop or secure, and prioritise the most serious.
+    - Complement with the positive question – avoiding mistakes is not always enough to succeed.
+examples:
+  - context: public
+    title:
+      sv: Medborgardialog som ingen vill delta i
+      en: A public consultation nobody wants to join
+    text:
+      sv: En kommun planerar en dialog om en ny stadsdelspark. Inversionsfrågan – "Hur ser vi till att ingen kommer och att de som kommer känner sig lurade?" Svaren – möten dagtid på vardagar, inbjudan bara på webben, beslutet redan fattat, ingen återkoppling efteråt. Två punkter visar sig redan ingå i planen (dagtidsmöte och inbjudan bara digitalt). De ändras, och kommunen bestämmer att tydligt säga vad som går att påverka. (Fiktivt exempel.)
+      en: A municipality is planning a consultation on a new neighbourhood park. The inversion question – "How do we make sure nobody comes and that those who do feel deceived?" The answers – daytime meetings on weekdays, invitations only online, the decision already made, no feedback afterwards. Two items turn out to be in the plan already (a daytime meeting and digital-only invitations). They are changed, and the municipality decides to state clearly what can be influenced. (Fictional example.)
+  - context: general
+    title:
+      sv: Hur förstör man ett team?
+      en: How do you ruin a team?
+    text:
+      sv: En chef frågar sitt ledningsteam vad som säkrast skulle få de bästa medarbetarna att sluta. Listan – oklara prioriteringar, möten utan beslut, belöna de som syns i stället för de som levererar. Teamet känner igen två av punkterna och slutar med dem innan något nytt införs.
+      en: A manager asks the leadership team what would most surely make the best staff leave. The list – unclear priorities, meetings without decisions, rewarding visibility rather than delivery. The team recognises two items and stops them before introducing anything new.
+limitations:
+  sv:
+    - Att undvika misstag är inte samma sak som att lyckas. Inversion hittar fallgropar men inte nödvändigtvis den bästa vägen.
+    - Listan kan bli lång och trivial; prioritering krävs.
+    - Gruppen hittar bara de sätt att misslyckas som den kan föreställa sig.
+    - Metoden ger inga sannolikheter och ersätter inte en riskanalys.
+    - Den är en heuristik som inte har utvärderats i jämförande studier.
+  en:
+    - Avoiding mistakes is not the same as succeeding. Inversion finds pitfalls but not necessarily the best path.
+    - The list can become long and trivial; prioritisation is needed.
+    - The group finds only the ways of failing it can imagine.
+    - The method gives no probabilities and does not replace a risk analysis.
+    - It is a heuristic that has not been evaluated in comparative studies.
+misreadings:
+  sv:
+    - "\"Jacobi sa 'invert, always invert'.\" Det finns inget belägg i Jacobis egna skrifter; den äldsta källan (Van Vleck 1916) anger det som något han sägs ha sagt. Mungers engelska formulering är hans egen återgivning."
+    - "\"Inversion är att vara negativ.\" Syftet är att stärka arbetet, inte att avfärda det."
+    - "\"Det räcker att undvika det dumma.\" Ofta ja – men inte när målet kräver nya lösningar."
+    - "\"Inversion och pre-mortem är samma sak.\" Pre-mortem utgår från en konkret plan som tänks ha misslyckats; inversion vänder målet och kräver ingen plan."
+  en:
+    - "\"Jacobi said 'invert, always invert'.\" There is no evidence in Jacobi's own writings; the oldest source (Van Vleck 1916) gives it as something he is said to have said. Munger's English wording is his own rendering."
+    - "\"Inversion means being negative.\" The purpose is to strengthen the work, not to dismiss it."
+    - "\"Avoiding stupidity is enough.\" Often yes – but not when the goal requires new solutions."
+    - "\"Inversion and the pre-mortem are the same.\" The pre-mortem starts from a concrete plan imagined to have failed; inversion turns the goal around and needs no plan."
+complementary:
+  - method: pre-mortem
+    why:
+      sv: När det finns en konkret plan att föreställa sig misslyckas.
+      en: When there is a concrete plan to imagine failing.
+  - method: reverse-brainstorming
+    why:
+      sv: När inversionen ska användas för idégenerering i en större grupp.
+      en: When inversion is to be used for idea generation in a larger group.
+  - method: second-order-thinking
+    why:
+      sv: För att se vad som händer när ni slutar med något – även borttagningar har följder.
+      en: To see what happens when you stop doing something – removals have consequences too.
+  - method: first-principles-reasoning
+    why:
+      sv: När den positiva frågan också behöver besvaras från grunden.
+      en: When the positive question also needs answering from the ground up.
+skills: [pre-mortem-analyst]
+sources: [munger-1986-guarantee-misery, van-vleck-1916-current-tendencies, molinsky-2024-quotations-jacobi, taleb-2012-antifragile]
+example_prompts:
+  sv:
+    - Vad skulle garantera att vår nya e-tjänst inte används? Vänd sedan på det.
+    - Använd inversion på vår plan för kompetensförsörjning.
+  en:
+    - Invert this goal – how would we guarantee that the project fails?
+    - What should we stop doing? Use via negativa on our onboarding process.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

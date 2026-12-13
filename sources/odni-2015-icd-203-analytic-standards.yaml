@@ -1,0 +1,17 @@
+id: odni-2015-icd-203-analytic-standards
+title: Intelligence Community Directive 203 – Analytic Standards
+author_org: Office of the Director of National Intelligence (ODNI), United States
+url: https://www.dni.gov/files/documents/ICD/ICD-203.pdf
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2015-01-02'
+version: ICD 203, effective 2 January 2015 (check for later revisions)
+license_or_reuse: US federal government work – not subject to US copyright
+last_checked: '2026-12-13'
+next_check: '2027-12-13'
+supports_skills: [epistemic-reviewer, competing-hypotheses-analyst]
+supports_claims:
+- Requires analytic products to express and explain uncertainty, to distinguish underlying information from assumptions and judgements, and to consider alternative analysis
+- Uses a seven-band likelihood scale from "almost no chance" (about 1–5 %) to "almost certain" (about 95–99 %), and asks analysts not to combine likelihood and confidence in the same sentence
+limitations: US intelligence standard; the PDF could not be retrieved in this session (access denied), so the scale wording rests on secondary reproductions and should be checked against the current directive before quoting.
+verification_status: partially-verified

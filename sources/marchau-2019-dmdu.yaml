@@ -1,0 +1,19 @@
+id: marchau-2019-dmdu
+title: 'Decision Making under Deep Uncertainty: From Theory to Practice'
+author_org: Vincent A. W. J. Marchau, Warren E. Walker, Pieter J. T. M. Bloemen & Steven W. Popper (eds) – Springer, Cham
+url: https://doi.org/10.1007/978-3-030-05252-2
+type: bok
+normative_status: forskningsbaserad-metodik
+published: '2019'
+version: null
+license_or_reuse: Open access, CC BY (version 4.0 per Springer open access policy) – reuse with attribution
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- robust-decision-making
+supports_claims:
+- Overview of approaches to decision making under deep uncertainty, including Robust Decision Making, Dynamic Adaptive Planning, Dynamic Adaptive Policy Pathways, Info-Gap decision theory and engineering
+  options analysis, with applications
+- Deep uncertainty is where parties do not know or cannot agree on system models, probability distributions or how to value outcomes
+limitations: Edited volume by the method developers; comparative evaluations of the approaches are limited. Bibliographic record and licence checked in this session.
+verification_status: partially-verified

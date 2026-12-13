@@ -1,0 +1,47 @@
+id: complexity-leadership
+version: 0.1.0
+name:
+  sv: Komplexitetsledarskap
+  en: Complexity Leadership
+summary:
+  sv: Analysera var ledarskap faktiskt sker i en organisation – formellt, informellt och i kopplingen mellan dem – skilj tekniska utmaningar från adaptiva och utforma förutsättningar för att nya lösningar ska nå fram till beslut.
+  en: Analyse where leadership actually happens in an organisation – formally, informally and in the connection between them – separate technical from adaptive challenges and design conditions that let new solutions reach decisions.
+category: method-library
+tags: [complexity leadership, komplexitetsledarskap, adaptive challenge, adaptiv utmaning, adaptive space, Uhl-Bien, Heifetz, enabling leadership, möjliggörande ledarskap, innovation, pilots, piloter, tillitsbaserad styrning, emergence]
+audiences: [chefer, verksamhetsutvecklare, utredare, projektledare, politiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Våra förbättringspiloter i äldreomsorgen sprids aldrig. Hur kan vi se på det med komplexitetsledarskap?
+  - Är det här en teknisk eller en adaptiv utmaning?
+  - Our innovation teams keep clashing with operations. How do we create adaptive space?
+  - Use complexity leadership to analyse why our cross-department initiative stalls.
+inputs:
+  - Description of the challenge, the units involved and the formal structure
+  - What is known about informal networks, pilots and where ideas stop (optional)
+outputs:
+  - Technical versus adaptive parts with reasons
+  - Map of administrative, adaptive and enabling leadership and the main tension
+  - Enabling moves, what stays formal, signals to follow up
+  - What the lens reveals and hides
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: General analytical support. A theoretical lens with mainly case-based evidence; formal decisions and accountability remain with those who hold them.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [uhl-bien-marion-mckelvey-2007-complexity-leadership, uhl-bien-arena-2018-adaptive-space, heifetz-1994-leadership-without-easy-answers, rosenhead-2019-complexity-leadership-critique, kurtz-snowden-2003-new-dynamics]
+upstream: []
+related: [cynefin-analyst, systems-thinker, network-governance, psychological-safety, problem-framing, double-loop-learning, forandringsledning, intressentanalys]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library."}

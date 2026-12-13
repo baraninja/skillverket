@@ -1,0 +1,143 @@
+id: principal-agent-theory
+area: organizational-thinking
+name:
+  sv: Principal–agentteori
+  en: Principal–agent theory
+aka: [Agency theory, Huvudman–agentteori, Agency problem]
+summary:
+  sv: Analysera en uppdragsrelation där en huvudman (principal) låter en agent handla för sin räkning – vilka mål som skiljer sig, vem som vet mer och hur kontrakt, uppföljning och tillit kan hantera det.
+  en: Analyse a relationship in which a principal has an agent act on its behalf – where goals differ, who knows more, and how contracts, monitoring and trust can handle it.
+evidence:
+  type: theoretical
+  note:
+    sv: Principal–agentteorin är en formell ekonomisk teori med en stor empirisk litteratur, främst om bolagsstyrning och ersättningar i privata företag. Teorin är korrekt givet sina antaganden – egenintresse, målkonflikt och informationsövertag – men frågan är om antagandena håller i det enskilda fallet. Här klassas den som teoretiskt ramverk eftersom den används som analyslins, inte som beräkningsmodell. I offentlig sektor används den mest som analysram, och förvaltarskapsteorin (stewardship theory) visar att kontroll som utformats för egenintresserade agenter kan försvaga agenter som redan delar huvudmannens mål (Davis, Schoorman och Donaldson 1997).
+    en: Principal–agent theory is a formal economic theory with a large empirical literature, mostly on corporate governance and executive pay in private firms. The theory is correct given its assumptions – self-interest, goal conflict and information asymmetry – but the question is whether they hold in the case at hand. It is classified here as a theoretical framework because it is used as an analytical lens, not as a calculation model. In the public sector it is mostly used as an analytical frame, and stewardship theory shows that controls designed for self-interested agents can weaken agents who already share the principal's goals (Davis, Schoorman & Donaldson 1997).
+origin:
+  sv: Teorin formulerades på 1970-talet inom ekonomi. Michael C. Jensen och William H. Meckling (1976) definierade agentrelationen och agentkostnaderna i en teori om företaget. Kathleen M. Eisenhardt gav en översikt för organisationsforskningen i "Agency theory – an assessment and review" (Academy of Management Review, 1989). Bengt Holmström och Paul Milgrom (1991) visade hur incitament fungerar när agenten har flera uppgifter. James H. Davis, F. David Schoorman och Lex Donaldson (1997) formulerade förvaltarskapsteorin som ett alternativ.
+  en: The theory was formulated in economics in the 1970s. Michael C. Jensen and William H. Meckling (1976) defined the agency relationship and agency costs in a theory of the firm. Kathleen M. Eisenhardt reviewed it for organisation research in "Agency theory – an assessment and review" (Academy of Management Review, 1989). Bengt Holmström and Paul Milgrom (1991) showed how incentives work when the agent has several tasks. James H. Davis, F. David Schoorman and Lex Donaldson (1997) formulated stewardship theory as an alternative.
+what:
+  sv: |
+    En principal–agentrelation finns när en part (huvudmannen) ger en annan (agenten) i uppdrag att handla för sin räkning och delegerar en del av beslutanderätten. Problem uppstår när parterna har olika mål och agenten vet mer om sitt arbete än huvudmannen. Huvudmannen kan då inte se om ett dåligt resultat beror på agentens insats eller på omständigheter.
+
+    I offentlig sektor finns kedjor av sådana relationer – medborgare och förtroendevalda, regering och myndighet, stat och kommun, nämnd och förvaltning, beställare och utförare, chef och medarbetare. Linsen visar varför uppföljning, avtal och ersättning ser ut som de gör och var de kan brista. Den döljer att agenter ofta drivs av yrkesetik och gemensamma mål, och att relationen också är politisk och rättslig, inte bara ett kontrakt.
+  en: |
+    A principal–agent relationship exists when one party (the principal) engages another (the agent) to act on its behalf and delegates some decision-making authority. Problems arise when the parties have different goals and the agent knows more about its work than the principal. The principal then cannot see whether a poor result is due to the agent's effort or to circumstances.
+
+    In the public sector there are chains of such relationships – citizens and elected representatives, government and agency, state and municipality, committee and administration, purchaser and provider, manager and staff. The lens shows why follow-up, contracts and payment look as they do and where they may fail. It hides that agents are often driven by professional ethics and shared goals, and that the relationship is also political and legal, not just a contract.
+theory:
+  sv: |
+    Teorin beskriver två huvudproblem: *dolt handlande* (moral hazard – huvudmannen kan inte se agentens insats) och *dold information* (adverse selection – huvudmannen kan inte se agentens förmåga eller förutsättningar i förväg). Huvudmannen kan välja mellan resultatbaserade kontrakt, som flyttar risk till agenten, och beteendebaserade kontrakt med uppföljning av hur arbetet görs, samt investera i informationssystem. Alla val har agentkostnader – för uppföljning, för garantier och för den förlust som ändå uppstår.
+
+    När agenten har flera uppgifter och bara vissa kan mätas, leder starka resultatincitament till att de omätbara uppgifterna blir lidande (Holmström och Milgrom 1991). Förvaltarskapsteorin menar att när agenten identifierar sig med organisationen och relationen bygger på tillit, kan kontroll göra mer skada än nytta. Vilken modell som passar beror på både agentens motivation och huvudmannens val.
+  en: |
+    The theory describes two main problems: *hidden action* (moral hazard – the principal cannot see the agent's effort) and *hidden information* (adverse selection – the principal cannot see the agent's ability or conditions in advance). The principal can choose between outcome-based contracts, which shift risk to the agent, and behaviour-based contracts with monitoring of how the work is done, and can invest in information systems. Every choice has agency costs – for monitoring, for bonding and for the loss that occurs anyway.
+
+    When the agent has several tasks and only some can be measured, strong outcome incentives make the unmeasurable tasks suffer (Holmström & Milgrom 1991). Stewardship theory argues that when the agent identifies with the organisation and the relationship rests on trust, control can do more harm than good. Which model fits depends on both the agent's motivation and the principal's choices.
+when:
+  sv:
+    - Ett uppdrag ska läggas ut på en utförare, ett avtal eller en ersättningsmodell ska utformas.
+    - Staten styr kommuner eller myndigheter med riktade bidrag, villkor eller återrapportering.
+    - En nämnd eller ledning upplever att den inte vet vad som händer i verksamheten.
+    - Uppföljningen växer men förtroendet minskar.
+  en:
+    - A task is to be contracted out, or a contract or payment model is to be designed.
+    - Central government steers municipalities or agencies through earmarked grants, conditions or reporting requirements.
+    - A board or management feels it does not know what happens in operations.
+    - Monitoring grows while trust shrinks.
+not_when:
+  sv:
+    - Frågan är juridisk – vem har ansvar enligt lag, avtal eller delegation. Då behövs juridisk bedömning.
+    - Relationen bygger på gemensamma mål och full insyn; då tillför teorin lite.
+    - Ni behöver bedöma en enskild chefs eller medarbetares lojalitet – teorin gäller relationer och strukturer, inte personer.
+  en:
+    - The question is legal – who is responsible under law, contract or delegation. That needs legal assessment.
+    - The relationship rests on shared goals and full transparency; the theory then adds little.
+    - You need to assess an individual manager's or employee's loyalty – the theory concerns relationships and structures, not persons.
+steps:
+  sv:
+    - Identifiera huvudman och agent – och om det finns en kedja med flera led.
+    - Beskriv vad huvudmannen vill uppnå och vad agenten har för mål och drivkrafter.
+    - Kartlägg informationen – vad vet agenten som huvudmannen inte vet, och tvärtom?
+    - Beskriv kontraktet – vad styrs på resultat, vad styrs på hur arbetet görs, hur fördelas risken?
+    - Pröva flera uppgifter – vilka delar av uppdraget kan inte mätas och riskerar att trängas undan?
+    - Pröva förvaltarskapsalternativet – delar agenten redan målen, och vad gör kontrollen då med motivationen?
+    - Föreslå justeringar i kontrakt, uppföljning och informationsutbyte, och redovisa vad de kostar och vad de kan leda till.
+  en:
+    - Identify the principal and the agent – and whether there is a chain of several links.
+    - Describe what the principal wants to achieve and what goals and drivers the agent has.
+    - Map the information – what does the agent know that the principal does not, and vice versa?
+    - Describe the contract – what is steered by outcomes, what by how the work is done, and how is risk shared?
+    - Test multiple tasks – which parts of the assignment cannot be measured and risk being crowded out?
+    - Test the stewardship alternative – does the agent already share the goals, and what does control then do to motivation?
+    - Propose adjustments to contract, monitoring and information sharing, and report what they cost and what they might lead to.
+examples:
+  - context: public
+    title:
+      sv: Riktat statsbidrag med återrapportering
+      en: Earmarked state grant with reporting requirements
+    text:
+      sv: Staten ger kommunerna ett riktat bidrag för att minska personalomsättningen i äldreomsorgen, med krav på detaljerad återrapportering. Analysen ser staten som huvudman och kommunerna som agenter med egna prioriteringar och bättre kunskap om lokala förhållanden. Den visar att återrapporteringen mäter genomförda insatser snarare än effekt, att den kostar administration och att kommuner som redan arbetar med frågan kan uppleva kontrollen som misstro. Den påpekar också att relationen styrs av den kommunala självstyrelsen, inte bara av ett kontrakt. (Fiktivt exempel.)
+      en: Central government gives municipalities an earmarked grant to reduce staff turnover in elderly care, with detailed reporting requirements. The analysis treats the state as principal and the municipalities as agents with their own priorities and better knowledge of local conditions. It shows that the reporting measures activities rather than effects, that it costs administration, and that municipalities already working on the issue may experience the control as mistrust. It also points out that the relationship is governed by local self-government, not only by a contract. (Fictional example.)
+  - context: general
+    title:
+      sv: Ersättning till en extern konsult
+      en: Paying an external consultant
+    text:
+      sv: Ett företag anlitar en konsult på löpande räkning. Konsulten vet mer om hur lång tid arbetet tar. Analysen jämför fast pris (risken hos konsulten, frestelse att snåla på kvalitet) med löpande räkning (risken hos beställaren, behov av insyn).
+      en: A company hires a consultant on a time-and-materials basis. The consultant knows more about how long the work takes. The analysis compares a fixed price (risk with the consultant, temptation to skimp on quality) with time-and-materials (risk with the client, need for insight).
+limitations:
+  sv:
+    - Teorin antar egenintresse och målkonflikt. Där agenten delar målen kan den ge fel råd.
+    - Offentliga relationer styrs av lag, politik och demokratiskt ansvar, inte bara av kontrakt.
+    - Teorin säger vad som kan gå fel men sällan hur stort problemet är.
+    - Långa kedjor med flera huvudmän (till exempel både nämnd, profession och brukare) passar dåligt i en enkel tvåpartsmodell.
+    - Kontroll har kostnader som analysen lätt underskattar – administration, minskad tillit och undanträngd motivation.
+  en:
+    - The theory assumes self-interest and goal conflict. Where the agent shares the goals it can give the wrong advice.
+    - Public relationships are governed by law, politics and democratic accountability, not just by contracts.
+    - The theory says what can go wrong but rarely how big the problem is.
+    - Long chains with several principals (for example a committee, a profession and service users at once) fit poorly in a simple two-party model.
+    - Control has costs that the analysis easily underestimates – administration, reduced trust and crowded-out motivation.
+misreadings:
+  sv:
+    - "\"Agenter är fuskare.\" Teorin säger att målen kan skilja sig och att information är ojämnt fördelad, inte att människor är oärliga."
+    - "\"Mer uppföljning löser problemet.\" Uppföljning har kostnader och kan tränga undan motivation och omätbara uppgifter."
+    - "\"Resultatbaserad ersättning är alltid effektivare.\" Det beror på hur väl resultatet kan mätas, hur mycket agenten kan påverka det och hur mycket risk agenten kan bära."
+  en:
+    - "\"Agents are cheats.\" The theory says that goals may differ and information is unevenly distributed, not that people are dishonest."
+    - "\"More monitoring solves the problem.\" Monitoring has costs and can crowd out motivation and unmeasurable tasks."
+    - "\"Outcome-based pay is always more efficient.\" It depends on how well the outcome can be measured, how much the agent can influence it and how much risk the agent can bear."
+complementary:
+  - method: incentive-analysis
+    why:
+      sv: För att analysera vilka beteenden de valda måtten och ersättningarna faktiskt belönar.
+      en: To analyse which behaviours the chosen measures and payments actually reward.
+  - method: network-governance
+    why:
+      sv: När relationen inte är en kedja av uppdrag utan ett nätverk av ömsesidigt beroende parter.
+      en: When the relationship is not a chain of assignments but a network of interdependent parties.
+  - method: institutional-analysis
+    why:
+      sv: För att se de formella och informella regler som omger kontraktet.
+      en: To see the formal and informal rules that surround the contract.
+  - method: measurement-validity
+    why:
+      sv: För att pröva om resultatmåtten i kontraktet mäter det huvudmannen vill uppnå.
+      en: To test whether the outcome measures in the contract measure what the principal wants to achieve.
+skills: [incentive-analysis]
+sources: [jensen-meckling-1976-theory-of-firm, eisenhardt-1989-agency-theory, holmstrom-milgrom-1991-multitask, davis-schoorman-donaldson-1997-stewardship, le-grand-2003-knights-and-knaves]
+reading: [sou-2018-47-tillitsdelegationen]
+example_prompts:
+  sv:
+    - Analysera relationen mellan beställare och utförare i vår LOV-upphandling med principal–agentteori.
+    - Varför växer återrapporteringskraven från staten, och vad kostar de?
+    - Passar förvaltarskapsteori bättre än agentteori för vår relation till de kommunala bolagen?
+  en:
+    - Use agency theory to analyse this outsourcing contract.
+    - Where is the information asymmetry between headquarters and the regional offices?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

@@ -1,0 +1,145 @@
+id: scenario-planning
+area: strategic-foresight
+name:
+  sv: Scenarioanalys
+  en: Scenario planning
+aka: [Scenario analysis, Intuitive logics, Scenariokors, 2x2 scenarios, Scenarioplanering]
+summary:
+  sv: Ta fram några rimliga, tydligt olika framtider utifrån de viktigaste osäkerheterna och använd dem för att pröva planer och beslut – scenarier beskriver vad som kan hända, inte vad som kommer att hända.
+  en: Develop a few plausible, clearly different futures from the most important uncertainties and use them to test plans and decisions – scenarios describe what could happen, not what will happen.
+evidence:
+  type: practice
+  note:
+    sv: Scenarioanalys har lång dokumenterad användning i företag och offentlig förvaltning och beskrivs i vägledningar från bland annat OECD. Den mest kända framgångsberättelsen – Shell inför oljekrisen 1973 – är en efterhandsbeskrivning, inte en utvärdering. Det finns ett mindre antal experimentella studier som tyder på att scenarier kan minska inramningseffekter och göra bedömare mer benägna att välja flexibla alternativ (Meissner och Wulf 2013; Phadnis m.fl. 2015), men studierna är små och mäter bedömningar snarare än beslutens långsiktiga utfall.
+    en: Scenario planning has long documented use in companies and public administration and is described in guidance from, among others, the OECD. The best-known success story – Shell before the 1973 oil crisis – is a retrospective account, not an evaluation. A small number of experimental studies suggest that scenarios can reduce framing effects and make assessors more inclined to choose flexible options (Meissner & Wulf 2013; Phadnis et al. 2015), but the studies are small and measure judgements rather than the long-term outcomes of decisions.
+origin:
+  sv: Scenariotänkandet har rötter i militär planering och i Herman Kahns arbete vid RAND och Hudson Institute på 1950- och 60-talen. Den form som blivit vanligast – ofta kallad intuitiv logik – utvecklades vid Royal Dutch/Shell från slutet av 1960-talet av bland andra Pierre Wack, som beskrev arbetet i två artiklar i Harvard Business Review 1985. Peter Schwartz (The Art of the Long View, 1991) och Kees van der Heijden (Scenarios, 1996) gjorde metoden känd. Börjeson m.fl. (2006) delade in scenariostudier i prediktiva, explorativa och normativa.
+  en: Scenario thinking has roots in military planning and in Herman Kahn's work at RAND and the Hudson Institute in the 1950s and 60s. The form that has become most common – often called intuitive logics – was developed at Royal Dutch/Shell from the late 1960s by, among others, Pierre Wack, who described the work in two articles in Harvard Business Review in 1985. Peter Schwartz (The Art of the Long View, 1991) and Kees van der Heijden (Scenarios, 1996) made the method widely known. Börjeson et al. (2006) divided scenario studies into predictive, explorative and normative.
+what:
+  sv: |
+    Scenarioanalys utgår från en fokusfråga kopplad till ett beslut, till exempel "Hur bör kommunen planera för skollokaler fram till 2040?". Man samlar drivkrafter brett och skiljer förutbestämda element – sådant som är någorlunda givet, som åldersstrukturen om femton år – från genuina osäkerheter. De två osäkerheter som har störst påverkan och är mest osäkra, och som är oberoende av varandra, blir axlar i ett scenariokors. De fyra fälten blir fyra scenarier, som får namn och korta berättelser.
+
+    Scenarierna används sedan: för att pröva planer och strategier (vindtunneltest), för att hitta robusta åtgärder och för att formulera tidiga tecken som visar vilken framtid man är på väg mot. Värdet ligger i hur scenarierna ändrar samtalet och besluten, inte i berättelserna själva.
+  en: |
+    Scenario planning starts from a focal question linked to a decision, for example "How should the municipality plan school premises up to 2040?". Drivers are collected broadly and predetermined elements – things that are fairly given, such as the age structure in fifteen years – are separated from genuine uncertainties. The two uncertainties with the greatest impact and the highest uncertainty, which are independent of each other, become the axes of a scenario cross. The four quadrants become four scenarios, which are given names and short narratives.
+
+    The scenarios are then used: to test plans and strategies (wind tunnelling), to find robust actions and to formulate early signs showing which future you are heading towards. The value lies in how the scenarios change the conversation and the decisions, not in the narratives themselves.
+theory:
+  sv: |
+    Wack menade att scenarier är meningsfulla först när de ändrar beslutsfattarnas föreställningar om hur världen fungerar – deras mentala modeller. Genom att tvinga fram flera rimliga framtider motverkar metoden att planeringen bygger på en enda förväntad utveckling. Börjesons indelning visar att explorativa scenarier (vad kan hända?) och normativa scenarier (hur når vi ett mål?) besvarar olika frågor och inte ska blandas ihop med prognoser (vad kommer att hända?).
+  en: |
+    Wack argued that scenarios become meaningful only when they change decision-makers' assumptions about how the world works – their mental models. By forcing several plausible futures into view, the method counters planning built on a single expected development. Börjeson's typology shows that explorative scenarios (what could happen?) and normative scenarios (how do we reach a goal?) answer different questions and should not be confused with forecasts (what will happen?).
+when:
+  sv:
+    - Långsiktiga beslut under stor osäkerhet, till exempel översiktsplan, lokalförsörjning, infrastruktur eller kompetensförsörjning.
+    - När organisationen riskerar att planera för en enda förväntad framtid.
+    - För att stresstesta en befintlig strategi eller investering.
+    - När flera aktörer behöver ett gemensamt språk för osäkerheten.
+  en:
+    - Long-term decisions under high uncertainty, for example comprehensive plans, premises planning, infrastructure or workforce supply.
+    - When the organisation risks planning for a single expected future.
+    - To stress-test an existing strategy or investment.
+    - When several actors need a shared language for the uncertainty.
+not_when:
+  sv:
+    - När osäkerheten är liten och en framskrivning eller prognos räcker.
+    - När ingen kommer att använda scenarierna för att pröva beslut.
+    - När någon vill ha ett "troligaste scenario" med sannolikhet – det är en annan metod.
+  en:
+    - When uncertainty is small and a projection or forecast is enough.
+    - When nobody will use the scenarios to test decisions.
+    - When someone wants a "most likely scenario" with a probability – that is a different method.
+steps:
+  sv:
+    - Formulera en fokusfråga kopplad till ett beslut, och välj en tidshorisont där genuin osäkerhet spelar roll (ofta 10–25 år).
+    - Samla drivkrafter brett och skilj förutbestämda element från osäkerheter.
+    - Bedöm osäkerheterna efter påverkan och osäkerhet, och välj två kritiska, oberoende osäkerheter som axlar med två rimliga ytterlägen.
+    - Bygg scenariokorset, ge varje scenario ett namn och kontrollera att alla fyra är rimliga, olika och internt konsistenta.
+    - Skriv korta scenarioberättelser med en väg dit, konsekvenser för verksamheten och tidiga tecken – och märk dem som konstruktioner.
+    - Pröva planer och alternativ mot varje scenario och sortera åtgärderna i robusta, förberedda och sårbara.
+    - För in de tidiga tecknen i omvärldsbevakningen och bestäm när scenarierna ska omprövas.
+  en:
+    - Formulate a focal question linked to a decision, and choose a time horizon where genuine uncertainty matters (often 10–25 years).
+    - Collect drivers broadly and separate predetermined elements from uncertainties.
+    - Rate the uncertainties by impact and uncertainty, and choose two critical, independent uncertainties as axes with two plausible extremes.
+    - Build the scenario cross, name each scenario and check that all four are plausible, distinct and internally consistent.
+    - Write short scenario narratives with a path to get there, consequences for the organisation and early signs – and label them as constructions.
+    - Test plans and options against each scenario and sort actions into robust, prepared and vulnerable.
+    - Feed the early signs into environmental scanning and decide when the scenarios will be revisited.
+examples:
+  - context: public
+    title:
+      sv: Skollokaler till 2040
+      en: School premises to 2040
+    text:
+      sv: En kommun ska planera skollokaler fram till 2040. Antalet barn de närmaste tio åren är till stor del givet, men två osäkerheter bedöms avgörande – om inflyttningen till kommunen blir hög eller låg, och om undervisningen blir mer platsbunden eller mer flexibel. Korset ger fyra scenarier. Vindtunneltestet visar att en stor ny skola i centrum bara fungerar i ett av dem, medan flexibla moduler och samnyttjade lokaler fungerar i alla. (Fiktivt exempel.)
+      en: A municipality is planning school premises up to 2040. The number of children over the next ten years is largely given, but two uncertainties are judged decisive – whether in-migration to the municipality will be high or low, and whether teaching becomes more place-bound or more flexible. The cross produces four scenarios. The wind-tunnel test shows that a large new central school works in only one of them, while flexible modules and shared premises work in all. (Fictional example.)
+  - context: general
+    title:
+      sv: Bra, mellan och dålig
+      en: Good, middling and bad
+    text:
+      sv: Ett företag tar fram tre scenarier – ett optimistiskt, ett pessimistiskt och ett mitt emellan – och ledningen väljer genast mittenscenariot som plan. En granskare påpekar att scenarierna bara skiljer sig i grad, inte i logik. När de byggs om kring två oberoende osäkerheter framträder en framtid som ingen hade planerat för.
+      en: A company develops three scenarios – an optimistic, a pessimistic and one in between – and management immediately adopts the middle one as the plan. A reviewer points out that the scenarios differ only in degree, not in logic. When they are rebuilt around two independent uncertainties, a future emerges that nobody had planned for.
+limitations:
+  sv:
+    - Scenarierna är aldrig bättre än drivkrafterna och osäkerheterna de bygger på; det som ingen tänkt på finns inte med.
+    - Två axlar kan förenkla för mycket när fler osäkerheter är avgörande.
+    - Processen kräver tid och deltagande från verksamheten; scenarier som tas fram av en ensam utredare påverkar sällan besluten.
+    - Det är svårt att visa att scenarioarbete leder till bättre beslut; belägget är främst praktikerfarenhet och några små experiment.
+    - Konkreta detaljer i berättelserna kan misstas för fakta eller prognoser.
+  en:
+    - The scenarios are never better than the drivers and uncertainties they rest on; what nobody thought of is not included.
+    - Two axes can oversimplify when more uncertainties are decisive.
+    - The process needs time and participation from the organisation; scenarios produced by a lone analyst rarely influence decisions.
+    - It is hard to show that scenario work leads to better decisions; the evidence is mainly practitioner experience and a few small experiments.
+    - Concrete details in the narratives can be mistaken for facts or forecasts.
+misreadings:
+  sv:
+    - "\"Scenarier är prognoser.\" De beskriver möjliga framtider och har inga sannolikheter."
+    - "\"Ett av scenarierna är det troligaste.\" Att utse ett troligaste scenario gör att man slutar tänka på de andra."
+    - "\"Shell förutsåg oljekrisen.\" Scenarierna förutsade inte när eller hur en kris skulle komma. Wacks poäng är att de gjorde ledningen mentalt förberedd på att en sådan förändring var möjlig."
+    - Ett bra, ett dåligt och ett mitt emellan är inte scenarier i metodens mening – de skiljer sig i grad, inte i logik.
+  en:
+    - "\"Scenarios are forecasts.\" They describe possible futures and have no probabilities."
+    - "\"One of the scenarios is the most likely.\" Naming a most likely scenario makes people stop thinking about the others."
+    - "\"Shell predicted the oil crisis.\" The scenarios did not forecast when or how a crisis would come. Wack's point is that they prepared management mentally for the possibility of such a change."
+    - A good, a bad and a middle case are not scenarios in the method's sense – they differ in degree, not in logic.
+complementary:
+  - method: horizon-scanning
+    why:
+      sv: För att få fram drivkrafter, osäkerheter och möjliga störningar inför scenariobygget.
+      en: To bring out drivers, uncertainties and possible disruptions before building the scenarios.
+  - method: wind-tunneling
+    why:
+      sv: För att använda scenarierna till att pröva en strategi eller plan.
+      en: To use the scenarios to test a strategy or plan.
+  - method: backcasting
+    why:
+      sv: När målet är givet och frågan är hur det kan nås, snarare än vad som kan hända.
+      en: When the goal is given and the question is how to reach it, rather than what could happen.
+  - method: cross-impact-analysis
+    why:
+      sv: När fler än två osäkerheter påverkar varandra och konsistensen behöver prövas systematiskt.
+      en: When more than two uncertainties affect each other and consistency needs testing systematically.
+  - method: strategic-assumption-testing
+    why:
+      sv: För att lyfta fram och pröva de antaganden som dagens plan vilar på.
+      en: To surface and test the assumptions today's plan rests on.
+skills: [scenarioanalys]
+sources: [wack-1985-scenarios-uncharted-waters, schwartz-1991-art-of-the-long-view, borjeson-2006-scenariotyper, meissner-wulf-2013-scenario-planning-biases, phadnis-2015-scenario-planning-experts]
+reading: [van-der-heijden-1996-scenarios, oecd-foresight-toolkit-2025, go-science-futures-toolkit]
+example_prompts:
+  sv:
+    - Ta fram fyra scenarier för äldreomsorgen i vår kommun 2040.
+    - Vilka kritiska osäkerheter borde vi bygga scenarier kring för kollektivtrafiken?
+    - Hjälp mig planera tre scenarioworkshoppar med förvaltningsledningen.
+  en:
+    - Build a 2x2 scenario set for the future of public libraries.
+    - Our scenarios are best case, base case and worst case – what is wrong with that?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

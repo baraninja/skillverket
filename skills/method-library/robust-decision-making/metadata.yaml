@@ -1,0 +1,48 @@
+id: robust-decision-making
+version: 0.1.0
+name:
+  sv: Robust beslutsfattande
+  en: Robust Decision Making
+summary:
+  sv: Stresstesta strategier mot många möjliga framtider, hitta när de misslyckas, gör dem anpassningsbara med signaler och utlösare, och jämför alternativ utan sannolikheter med en ångertabell.
+  en: Stress-test strategies across many possible futures, find when they fail, make them adaptive with signposts and triggers, and compare options without probabilities using a regret table.
+category: method-library
+tags: [robust decision making, robust beslutsfattande, RDM, deep uncertainty, djup osäkerhet, DMDU, stress test, stresstest, adaptive pathways, anpassningsbara handlingsvägar, signposts, triggers, minimax regret, ånger, regret theory, Savage]
+audiences: [utredare, analytiker, chefer, projektledare, verksamhetsutvecklare, politiker, ekonomer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Stresstesta vår lokalförsörjningsplan mot olika befolkningsutvecklingar.
+  - Gör en ångertabell för våra tre lokalalternativ.
+  - Under what conditions does our ten-year strategy fail?
+  - Help me design an adaptive plan with triggers for changing course.
+inputs:
+  - The strategy, plan or options to test
+  - Goals and acceptable thresholds (optional – proposed as assumptions if missing)
+  - Known uncertainties, forecasts or scenarios (optional)
+outputs:
+  - Uncertain factors with plausible ranges and the futures tested
+  - Vulnerabilities stated as conditions, with plausibility
+  - Improved, adaptive strategy with signposts, triggers and actions
+  - Regret table with minimax-regret comparison
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: medel
+  notes: Outputs can shape long-term decisions about budgets, premises and services. Without a model the analysis is a labelled qualitative stress test; thresholds and trade-offs are left to decision-makers; vulnerabilities are reported with their plausibility.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [lempert-popper-bankes-2003-shaping, rand-2013-rdm-brief, marchau-2019-dmdu, haasnoot-2013-adaptive-pathways, savage-1951-statistical-decision, loomes-sugden-1982-regret-theory, bezos-2001-academy-of-achievement]
+upstream: []
+related: [scenarioanalys, reversibility-analyst, decision-tree-analyst, sensitivity-analysis, pre-mortem-analyst, second-order-thinker, prognosmetodik, riskanalys, kostnadsnyttoanalys]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version."}

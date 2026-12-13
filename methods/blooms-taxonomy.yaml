@@ -1,0 +1,142 @@
+id: blooms-taxonomy
+area: learning-knowledge
+name:
+  sv: Blooms taxonomi
+  en: Bloom's taxonomy
+aka: [Taxonomy of Educational Objectives, Revised Bloom's Taxonomy, Anderson & Krathwohl taxonomy]
+summary:
+  sv: Ett klassificeringssystem för lärandemål – från att minnas och förstå till att analysera, värdera och skapa – som hjälper lärare att formulera mål och få undervisning och examination att hänga ihop.
+  en: A classification of learning objectives – from remembering and understanding to analysing, evaluating and creating – that helps teachers write objectives and align teaching and assessment with them.
+evidence:
+  type: theoretical
+  note:
+    sv: Blooms taxonomi är ett teoretiskt ramverk och ett gemensamt språk för lärandemål, inte en empiriskt prövad undervisningsmetod. Den ursprungliga taxonomin (1956) togs fram av examinatorer för att klassificera provfrågor. Revideringen (Anderson och Krathwohl 2001) lade till en kunskapsdimension och mjukade upp kravet på en strikt hierarki. Det finns forskning om hur väl kategorierna går att skilja åt och om rangordningen, med blandade resultat. Konstruktiv länkning (Biggs 1996) är ett väl spritt ramverk för att koppla mål till aktiviteter och examination, men även det har begränsat jämförande effektstöd.
+    en: Bloom's taxonomy is a theoretical framework and a shared language for learning objectives, not an empirically tested teaching method. The original taxonomy (1956) was developed by examiners to classify test items. The revision (Anderson & Krathwohl 2001) added a knowledge dimension and relaxed the requirement of a strict hierarchy. Research on how well the categories can be distinguished and on their ordering has produced mixed results. Constructive alignment (Biggs 1996) is a widely used framework for linking objectives to activities and assessment, but it too has limited comparative evidence of effect.
+origin:
+  sv: Benjamin S. Bloom ledde en grupp amerikanska examinatorer som 1956 gav ut Taxonomy of Educational Objectives, Handbook I – Cognitive Domain, med sex kategorier – kunskap, förståelse, tillämpning, analys, syntes och värdering. 2001 publicerade Lorin W. Anderson och David R. Krathwohl en reviderad version med verbformer (minnas, förstå, tillämpa, analysera, värdera, skapa) och en separat kunskapsdimension. John Biggs beskrev 1996 konstruktiv länkning (constructive alignment), som ofta används tillsammans med taxonomin.
+  en: Benjamin S. Bloom led a group of American examiners who in 1956 published Taxonomy of Educational Objectives, Handbook I – Cognitive Domain, with six categories – knowledge, comprehension, application, analysis, synthesis and evaluation. In 2001 Lorin W. Anderson and David R. Krathwohl published a revised version using verbs (remember, understand, apply, analyse, evaluate, create) and a separate knowledge dimension. John Biggs described constructive alignment in 1996, which is often used together with the taxonomy.
+what:
+  sv: |
+    Taxonomin delar in vad en elev ska kunna göra med kunskapen. Den reviderade versionen har två dimensioner. Den kognitiva processen anger vad eleven gör: minnas, förstå, tillämpa, analysera, värdera eller skapa. Kunskapsdimensionen anger vilken sorts kunskap det gäller: fakta, begrepp, procedurer eller metakognitiv kunskap (kunskap om det egna lärandet).
+
+    I praktiken används taxonomin för att skriva tydliga lärandemål ("eleven ska kunna jämföra …" i stället för "eleven ska känna till …"), för att se om en kurs bara prövar minneskunskap och för att kontrollera att undervisningen och examinationen faktiskt övar och prövar det som målen säger.
+  en: |
+    The taxonomy classifies what a learner should be able to do with knowledge. The revised version has two dimensions. The cognitive process says what the learner does: remember, understand, apply, analyse, evaluate or create. The knowledge dimension says what kind of knowledge is involved: factual, conceptual, procedural or metacognitive (knowledge about one's own learning).
+
+    In practice the taxonomy is used to write clear learning objectives ("the learner can compare …" rather than "the learner knows about …"), to see whether a course tests only recall, and to check that teaching and assessment actually practise and test what the objectives say.
+theory:
+  sv: |
+    Taxonomin bygger på idén att lärandemål kan beskrivas som observerbara handlingar och att mer komplexa processer ofta bygger på enklare. Revideringen behåller en ordning efter komplexitet men tillåter att kategorierna överlappar. Konstruktiv länkning lägger till att eleven konstruerar sin förståelse genom det hen gör – därför ska aktiviteterna och examinationen kräva samma kognitiva process som målet.
+  en: |
+    The taxonomy rests on the idea that learning objectives can be described as observable actions and that more complex processes often build on simpler ones. The revision keeps an ordering by complexity but allows the categories to overlap. Constructive alignment adds that learners construct understanding through what they do – so activities and assessment should require the same cognitive process as the objective.
+when:
+  sv:
+    - Du skriver eller reviderar lärandemål för en kurs, ett lektionsupplägg eller en personalutbildning.
+    - Du vill se om examinationen prövar det som målen säger, eller mest minneskunskap.
+    - Du planerar progression över en kurs eller ett utbildningsprogram.
+    - Du ska ta fram frågor på olika nivåer för diskussion eller prov.
+  en:
+    - You are writing or revising learning objectives for a course, lesson plan or staff training.
+    - You want to see whether assessment tests what the objectives say, or mostly recall.
+    - You are planning progression across a course or programme.
+    - You need questions at different levels for discussion or tests.
+not_when:
+  sv:
+    - Du behöver bedöma en enskild elevs prestation eller sätta betyg – taxonomin är inget bedömningsinstrument.
+    - Målen är främst praktiska färdigheter eller attityder – andra taxonomier och färdighetsbeskrivningar passar bättre.
+    - Läroplan eller kursplan redan anger mål och kunskapskrav som måste följas ordagrant.
+  en:
+    - You need to grade an individual learner – the taxonomy is not an assessment instrument.
+    - The objectives are mainly practical skills or attitudes – other taxonomies and skill descriptions fit better.
+    - A national curriculum or syllabus already sets objectives and criteria that must be followed as written.
+steps:
+  sv:
+    - Skriv ner vad deltagarna ska kunna efter utbildningen, med ett verb och ett innehåll per mål.
+    - Klassificera varje mål efter kognitiv process och kunskapstyp, och byt vaga verb ("känna till", "förstå") mot observerbara.
+    - Kontrollera balansen – finns det mål på de nivåer som uppdraget kräver, inte bara minnas och förstå?
+    - Para ihop varje mål med en aktivitet där deltagarna övar just den processen.
+    - Para ihop varje mål med en examinationsuppgift som prövar samma process och kunskapstyp.
+    - Justera mål, aktiviteter eller examination där de inte hänger ihop, och pröva med en kollega.
+  en:
+    - Write down what participants should be able to do after the training, with one verb and one content per objective.
+    - Classify each objective by cognitive process and knowledge type, and replace vague verbs ("know about", "understand") with observable ones.
+    - Check the balance – are there objectives at the levels the remit requires, not only remember and understand?
+    - Pair each objective with an activity in which participants practise that very process.
+    - Pair each objective with an assessment task that tests the same process and knowledge type.
+    - Adjust objectives, activities or assessment where they do not align, and test with a colleague.
+examples:
+  - context: public
+    title:
+      sv: Introduktionsutbildning om dokumentation i socialtjänsten
+      en: Induction training on record-keeping in social services
+    text:
+      sv: En kommun har en introduktion för nya handläggare med målet "känna till dokumentationsreglerna" och ett flervalstest om vad paragraferna heter. Med taxonomin skrivs målet om till "kunna avgöra vad som ska dokumenteras i ett ärende och formulera en anteckning som är saklig och begriplig för den enskilde" (tillämpa och värdera, procedurkunskap). Testet byts mot ett fiktivt ärende där deltagarna skriver en journalanteckning och får återkoppling. (Fiktivt exempel.)
+      en: A municipality runs an induction for new caseworkers with the objective "know the record-keeping rules" and a multiple-choice test on the names of provisions. Using the taxonomy, the objective is rewritten as "be able to decide what must be recorded in a case and write a note that is factual and understandable to the individual" (apply and evaluate, procedural knowledge). The test is replaced by a fictional case in which participants write a record entry and receive feedback. (Fictional example.)
+  - context: public
+    title:
+      sv: Lärare ser över ett prov i historia
+      en: A teacher reviews a history test
+    text:
+      sv: En lärare klassificerar frågorna i sitt prov och ser att nästan alla prövar att eleverna minns årtal och namn, fast kursmålet säger att de ska kunna jämföra orsaker. Hon behåller några faktafrågor och lägger till en uppgift där eleverna jämför två förklaringar med stöd i källor. (Fiktivt exempel.)
+      en: A teacher classifies the questions in her test and sees that almost all of them test recall of dates and names, although the course objective says students should be able to compare causes. She keeps a few factual questions and adds a task in which students compare two explanations using sources. (Fictional example.)
+  - context: general
+    title:
+      sv: Onboarding i ett mjukvaruföretag
+      en: Onboarding in a software company
+    text:
+      sv: Ett företags onboarding består av videor och ett quiz. Med taxonomin läggs ett mål till om att kunna felsöka ett vanligt kundproblem, med en övning i en testmiljö som både övar och prövar det.
+      en: A company's onboarding consists of videos and a quiz. Using the taxonomy, an objective is added on troubleshooting a common customer problem, with an exercise in a test environment that both practises and tests it.
+limitations:
+  sv:
+    - Kategorierna är inte skarpt avgränsade; samma uppgift kan kräva olika processer för olika elever beroende på vad de redan kan.
+    - Ett verb i ett mål avgör inte vad eleven faktiskt gör – det är uppgiften som avgör.
+    - Taxonomin säger inget om hur man undervisar eller hur mycket övning som behövs.
+    - Den kognitiva domänen täcker inte färdigheter, attityder och samarbete.
+    - Verblistor från internet används ofta mekaniskt och ibland felaktigt.
+  en:
+    - The categories are not sharply bounded; the same task can require different processes for different learners depending on what they already know.
+    - A verb in an objective does not decide what the learner actually does – the task does.
+    - The taxonomy says nothing about how to teach or how much practice is needed.
+    - The cognitive domain does not cover skills, attitudes and collaboration.
+    - Verb lists from the internet are often used mechanically and sometimes wrongly.
+misreadings:
+  sv:
+    - "\"De lägre nivåerna är mindre värda.\" Faktakunskap och förståelse är grunden för analys och värdering; det går inte att resonera om något man inte kan."
+    - "\"Man måste gå igenom nivåerna i tur och ordning.\" Revideringen tillåter överlappning, och elever kan lära sig genom att tillämpa eller skapa tidigt."
+    - "\"Taxonomin är en pyramid.\" Pyramidbilden kommer inte från Bloom eller från revideringen och förstärker missförståndet om värde."
+    - "\"Taxonomin visar att elever har olika lärstilar.\" Den har inget med lärstilar att göra, och matchning efter lärstil saknar belägg."
+  en:
+    - "\"The lower levels are less valuable.\" Factual knowledge and understanding are the basis for analysis and evaluation; you cannot reason about something you do not know."
+    - "\"You must go through the levels in order.\" The revision allows overlap, and learners can learn by applying or creating early."
+    - "\"The taxonomy is a pyramid.\" The pyramid image does not come from Bloom or the revision and reinforces the misreading about value."
+    - "\"The taxonomy shows that learners have different learning styles.\" It has nothing to do with learning styles, and matching teaching to learning styles lacks evidence."
+complementary:
+  - method: cognitive-load-theory
+    why:
+      sv: När målen är klara men materialet riskerar att överbelasta nybörjare.
+      en: When the objectives are clear but the material risks overloading novices.
+  - method: retrieval-practice
+    why:
+      sv: För att låta deltagarna öva på målen med frågor som de besvarar ur minnet.
+      en: To let participants practise the objectives with questions they answer from memory.
+  - method: transfer-of-learning
+    why:
+      sv: När målet är att kunskapen ska användas i arbetet, inte bara visas på ett prov.
+      en: When the goal is that knowledge is used at work, not just shown on a test.
+skills: [bloom-learning-designer]
+sources: [bloom-1956-taxonomy, anderson-krathwohl-2001-taxonomy, krathwohl-2002-revision-bloom, biggs-1996-constructive-alignment]
+reading: [pashler-2008-learning-styles]
+example_prompts:
+  sv:
+    - Hjälp mig skriva om lärandemålen för vår introduktionsutbildning så att de går att examinera.
+    - Prövar mitt prov det som kursmålen säger? Här är målen och frågorna.
+    - Ta fram diskussionsfrågor på olika nivåer om klimatanpassning för gymnasiet.
+  en:
+    - Align these learning outcomes with the assessment for my first-year course.
+    - Classify my quiz questions using the revised Bloom's taxonomy.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

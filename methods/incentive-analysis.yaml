@@ -1,0 +1,159 @@
+id: incentive-analysis
+area: organizational-thinking
+also_areas: [decision-making]
+name:
+  sv: Incitamentsanalys
+  en: Incentive analysis
+aka: [Rewarding A while hoping for B, Perverse incentives, Gaming analysis, Motivation crowding]
+summary:
+  sv: Analysera hur mått, ersättningar, mål och regler påverkar beteende – vad som faktiskt belönas jämfört med vad man hoppas på, var det finns risk för spel och undanträngning av inre motivation.
+  en: Analyse how measures, payments, targets and rules shape behaviour – what is actually rewarded compared with what is hoped for, and where there is risk of gaming and crowding out intrinsic motivation.
+evidence:
+  type: theoretical
+  note:
+    sv: Ett analytiskt ramverk som bygger på flera forskningstraditioner. Att mål och mått leder till spel och snedvridning är väl dokumenterat i fallstudier av offentlig sektor, till exempel den engelska sjukvårdens målstyrning (Bevan och Hood 2006). Att yttre belöningar kan tränga undan inre motivation har stöd i experiment och metaanalyser (Deci, Koestner och Ryan 1999), men effektens storlek och räckvidd är omdiskuterad (Eisenberger och Cameron 1996), och belöningar kan under vissa villkor också stärka motivationen (Frey och Jegen 2001). Själva analysmetoden har inte utvärderats; den hjälper till att formulera risker och hypoteser, inte att förutsäga effekter.
+    en: An analytical framework drawing on several research traditions. That targets and measures lead to gaming and distortion is well documented in case studies of the public sector, for example target management in the English NHS (Bevan & Hood 2006). That external rewards can crowd out intrinsic motivation is supported by experiments and meta-analyses (Deci, Koestner & Ryan 1999), but the size and reach of the effect are disputed (Eisenberger & Cameron 1996), and rewards can under some conditions also strengthen motivation (Frey & Jegen 2001). The analysis method itself has not been evaluated; it helps formulate risks and hypotheses, not predict effects.
+origin:
+  sv: Steven Kerr beskrev i "On the folly of rewarding A, while hoping for B" (Academy of Management Journal, 1975) hur belöningssystem ofta betalar för annat än det man vill ha. Charles Goodhart (1975) och Donald T. Campbell (1979) visade hur indikatorer förlorar sitt värde när de används för styrning, och Marilyn Strathern (1997) gav Goodharts lag dess vanliga formulering. Gwyn Bevan och Christopher Hood (2006) analyserade målstyrning och spel i den engelska sjukvården. Bruno Frey och andra utvecklade teorin om undanträngning av motivation (motivation crowding).
+  en: Steven Kerr described in "On the folly of rewarding A, while hoping for B" (Academy of Management Journal, 1975) how reward systems often pay for something other than what is wanted. Charles Goodhart (1975) and Donald T. Campbell (1979) showed how indicators lose their value when used for control, and Marilyn Strathern (1997) gave Goodhart's law its usual wording. Gwyn Bevan and Christopher Hood (2006) analysed targets and gaming in the English NHS. Bruno Frey and others developed the theory of motivation crowding.
+what:
+  sv: |
+    Incitamentsanalys kartlägger vad människor och organisationer faktiskt belönas och bestraffas för – i pengar, i uppföljning, i status, i arbetsbörda – och jämför det med vad man egentligen vill uppnå. Den letar efter tre typer av problem: *fel sak belönas* (Kerr), *måttet blir målet* så att det som mäts förbättras medan det som inte mäts försämras (Goodhart, Campbell, Bevan och Hood), och *undanträngning*, där yttre belöningar och kontroll försvagar yrkesstolthet och inre motivation.
+
+    Som lins visar metoden hur rimliga människor kan göra det som systemet premierar även när det motverkar syftet. Den döljer det som inte styrs av incitament – kunskap, resurser, kultur, värderingar – och kan få människor att framstå som mer beräknande än de är.
+  en: |
+    Incentive analysis maps what people and organisations are actually rewarded and penalised for – in money, in follow-up, in status, in workload – and compares it with what is really wanted. It looks for three kinds of problem: *the wrong thing is rewarded* (Kerr), *the measure becomes the target* so that what is measured improves while what is not measured deteriorates (Goodhart, Campbell, Bevan & Hood), and *crowding out*, where external rewards and control weaken professional pride and intrinsic motivation.
+
+    As a lens, the method shows how reasonable people can do what the system rewards even when it works against the purpose. It hides what is not driven by incentives – knowledge, resources, culture, values – and can make people look more calculating than they are.
+theory:
+  sv: |
+    Analysen bygger på ekonomisk teori om incitament och kontrakt, särskilt principal–agentteorin och dess insikt att när bara vissa uppgifter kan mätas leder starka incitament på dem till att andra uppgifter blir lidande (Holmström och Milgrom 1991). Från förvaltningsforskningen kommer beskrivningar av spel under mål: spärreffekter (man håller tillbaka för att slippa högre mål nästa år), tröskeleffekter (prestationen dras mot målet, även nedåt) och manipulation av redovisade resultat (Hood 2006).
+
+    Från psykologin och beteendeekonomin kommer teorin om undanträngning: belöningar och böter kan ändra hur en uppgift uppfattas, så att en moralisk eller professionell fråga blir en fråga om pris. Ett välkänt fältexperiment visade att böter för sena hämtningar på förskolor ökade antalet sena hämtningar (Gneezy och Rustichini 2000).
+  en: |
+    The analysis builds on economic theory of incentives and contracts, especially principal–agent theory and its insight that when only some tasks can be measured, strong incentives on them make other tasks suffer (Holmström & Milgrom 1991). From public administration research come descriptions of gaming under targets: ratchet effects (holding back to avoid higher targets next year), threshold effects (performance pulled towards the target, even downwards) and manipulation of reported results (Hood 2006).
+
+    From psychology and behavioural economics comes the theory of crowding out: rewards and fines can change how a task is perceived, so that a moral or professional question becomes a question of price. A well-known field experiment showed that fines for late pick-ups at day-care centres increased the number of late pick-ups (Gneezy & Rustichini 2000).
+when:
+  sv:
+    - Ett nytt mål, nyckeltal, ersättningssystem eller en ny ersättningsmodell för utförare ska införas.
+    - Resultaten på ett mått förbättras men verksamheten upplevs inte bli bättre.
+    - Medarbetare eller utförare beter sig på ett sätt som verkar irrationellt eller motverkar syftet.
+    - Ni vill förstå varför en styrmodell inte ger avsedd effekt.
+  en:
+    - A new target, indicator, pay system or provider payment model is about to be introduced.
+    - Results on a measure improve but the service does not seem to get better.
+    - Staff or providers behave in ways that seem irrational or work against the purpose.
+    - You want to understand why a management model does not have the intended effect.
+not_when:
+  sv:
+    - Ni behöver bestämma enskilda personers lön eller bedöma deras prestation – det är ett arbetsgivarbeslut med egna regler och avtal.
+    - Frågan är om ett mått är giltigt och tillförlitligt som mått – använd mätvaliditetsgranskning.
+    - Ni behöver beräkna kostnader eller effekter av en ersättningsmodell – det kräver kostnadsanalys eller utvärdering med data.
+  en:
+    - You need to set individuals' pay or assess their performance – that is an employer decision with its own rules and agreements.
+    - The question is whether a measure is valid and reliable as a measure – use a measurement validity review.
+    - You need to calculate the costs or effects of a payment model – that requires cost analysis or evaluation with data.
+steps:
+  sv:
+    - Skriv ned syftet – vad är det man egentligen vill uppnå (B)?
+    - Kartlägg vad som faktiskt belönas och bestraffas (A) – ersättning, mål, uppföljning, uppmärksamhet, arbetsbörda, karriär.
+    - Jämför A och B – var belönas något annat än syftet, och vad i syftet belönas inte alls?
+    - Pröva spelrisker för varje mått – spärr, tröskel, snedvridning mot det mätbara, manipulation av data, att välja bort svåra fall.
+    - Bedöm risken för undanträngning – hur viktig är inre motivation och yrkesetik för uppgiften, och hur upplevs styrningen?
+    - Identifiera vem som har informationsövertag och vilka uppgifter som inte går att mäta.
+    - Föreslå justeringar – fler eller kompletterande mått, svagare koppling till pengar, kvalitativ uppföljning, dialog – och vad de i sin tur kan leda till.
+    - Redovisa vad som är hypoteser och hur de kan prövas med data eller samtal med dem som berörs.
+  en:
+    - Write down the purpose – what is it you really want to achieve (B)?
+    - Map what is actually rewarded and penalised (A) – payment, targets, follow-up, attention, workload, careers.
+    - Compare A and B – where is something other than the purpose rewarded, and what part of the purpose is not rewarded at all?
+    - Test gaming risks for each measure – ratchet, threshold, distortion towards the measurable, data manipulation, avoiding difficult cases.
+    - Assess the risk of crowding out – how important are intrinsic motivation and professional ethics for the task, and how is the control perceived?
+    - Identify who has an information advantage and which tasks cannot be measured.
+    - Propose adjustments – more or complementary measures, a weaker link to money, qualitative follow-up, dialogue – and what they in turn might lead to.
+    - Report what is hypothesis and how it can be tested with data or conversations with those concerned.
+examples:
+  - context: public
+    title:
+      sv: Ersättning per besök i hemtjänsten
+      en: Payment per visit in home care
+    text:
+      sv: En kommun överväger att ersätta hemtjänstens utförare per utfört besök. Syftet är att de äldre ska få det stöd de behöver med kontinuitet och god kvalitet. Analysen visar att ersättningen belönar många korta besök och att kontinuitet, samordning och tid för samtal inte syns i ersättningen. Den pekar på risken att svåra eller tidskrävande besök väljs bort och föreslår kompletterande uppföljning av kontinuitet och brukarnas upplevelse – och att dessa mått i sin tur kan bli föremål för spel. (Fiktivt exempel.)
+      en: A municipality is considering paying home care providers per completed visit. The purpose is that older people receive the support they need, with continuity and good quality. The analysis shows that the payment rewards many short visits and that continuity, coordination and time for conversation are invisible in the payment. It points to the risk that difficult or time-consuming visits will be avoided and proposes complementary follow-up of continuity and service users' experience – noting that these measures can in turn be gamed. (Fictional example.)
+  - context: public
+    title:
+      sv: Målet om handläggningstid
+      en: The processing-time target
+    text:
+      sv: En myndighet har ett mål att 90 procent av ärendena ska avgöras inom tre månader. Analysen visar en tröskeleffekt – ärenden som redan passerat tre månader prioriteras ned, eftersom de inte längre påverkar måluppfyllelsen – och föreslår att också redovisa de äldsta ärendena. (Fiktivt exempel.)
+      en: An agency has a target that 90 per cent of cases should be decided within three months. The analysis shows a threshold effect – cases that have already passed three months are deprioritised because they no longer affect target attainment – and suggests also reporting the oldest cases. (Fictional example.)
+  - context: general
+    title:
+      sv: Bonus för stängda supportärenden
+      en: Bonus for closed support tickets
+    text:
+      sv: Ett företag ger bonus för antal stängda ärenden. Antalet stiger, men samma kunder återkommer med samma problem. Måttet belönar att stänga, inte att lösa.
+      en: A company pays a bonus for the number of closed tickets. The number rises, but the same customers return with the same problems. The measure rewards closing, not solving.
+limitations:
+  sv:
+    - Analysen ger hypoteser om beteende, inte förutsägelser. Hur människor reagerar beror på sammanhang, normer och hur styrningen införs.
+    - Den kan överdriva egenintresse och undervärdera yrkesetik och inre motivation – eller tvärtom.
+    - Forskningen om undanträngning är omdiskuterad; effekten varierar mellan uppgifter och grupper.
+    - Att påvisa spel kräver data; i analysen är det en risk, inte en iakttagelse, om inte underlaget visar det.
+    - Lösningar som fler mått kan skapa nya problem, till exempel mer administration och nya spel.
+  en:
+    - The analysis gives hypotheses about behaviour, not predictions. How people react depends on context, norms and how the control is introduced.
+    - It can overstate self-interest and undervalue professional ethics and intrinsic motivation – or the reverse.
+    - The research on crowding out is disputed; the effect varies between tasks and groups.
+    - Demonstrating gaming requires data; in the analysis it is a risk, not an observation, unless the material shows it.
+    - Remedies such as more measures can create new problems, for example more administration and new gaming.
+misreadings:
+  sv:
+    - "\"Alla mål leder till spel, så vi ska inte mäta.\" Mått behövs; frågan är hur de används, hur starkt de kopplas till konsekvenser och vad som kompletterar dem."
+    - "\"When a measure becomes a target, it ceases to be a good measure\" är inte Goodharts ord. Formuleringen är Marilyn Stratherns (1997); Goodhart skrev om penningpolitiska mål."
+    - Kobraeffekten (belöning för döda kobror som ledde till kobrauppfödning) är en spridd anekdot utan säker historisk källa. Använd den som illustration, inte som belagt fall.
+    - "\"Pengar motiverar inte.\" Forskningen visar att yttre belöningar kan både tränga undan och stärka motivation beroende på uppgift och utformning."
+  en:
+    - "\"All targets lead to gaming, so we should not measure.\" Measures are needed; the question is how they are used, how strongly they are tied to consequences and what complements them."
+    - "\"When a measure becomes a target, it ceases to be a good measure\" is not Goodhart's wording. The phrasing is Marilyn Strathern's (1997); Goodhart wrote about monetary targets."
+    - The cobra effect (a bounty on dead cobras leading to cobra breeding) is a widely told anecdote without a secure historical source. Use it as an illustration, not as a documented case.
+    - "\"Money does not motivate.\" The research shows that external rewards can both crowd out and strengthen motivation depending on the task and design."
+complementary:
+  - method: principal-agent-theory
+    why:
+      sv: För att analysera relationen mellan beställare och utförare, informationsövertag och kontraktsval mer precist.
+      en: To analyse the relationship between purchaser and provider, information asymmetry and contract choice more precisely.
+  - method: measurement-validity
+    why:
+      sv: För att pröva om måtten mäter det de ska innan de kopplas till konsekvenser.
+      en: To test whether the measures measure what they should before they are tied to consequences.
+  - method: second-order-thinking
+    why:
+      sv: För att följa vad en ny styrmodell leder till i nästa och tredje led.
+      en: To follow what a new management model leads to in the second and third order.
+  - method: systems-thinking
+    why:
+      sv: När incitamenten ingår i återkopplingsslingor som förstärker problemet över tid.
+      en: When the incentives are part of feedback loops that reinforce the problem over time.
+  - method: street-level-bureaucracy
+    why:
+      sv: För att förstå hur frontlinjepersonal hanterar mål och regler i mötet med medborgare.
+      en: To understand how frontline staff handle targets and rules where they meet citizens.
+skills: [incentive-analysis]
+sources: [kerr-1975-folly-of-rewarding, goodhart-1975-monetary-management, campbell-1979-planned-social-change, strathern-1997-improving-ratings, bevan-hood-2006-whats-measured, hood-2006-gaming-in-targetworld, holmstrom-milgrom-1991-multitask, deci-koestner-ryan-1999-meta-analysis, eisenberger-cameron-1996-detrimental-effects, frey-jegen-2001-motivation-crowding, gneezy-rustichini-2000-fine-is-a-price, gneezy-meier-reybiel-2011-incentives]
+reading: [le-grand-2003-knights-and-knaves, sou-2018-47-tillitsdelegationen]
+example_prompts:
+  sv:
+    - Vi ska införa ersättning per besök för hemtjänstens utförare. Vilka beteenden kan det belöna som vi inte vill ha?
+    - Måluppfyllelsen ökar men verksamheten blir inte bättre – gör en incitamentsanalys.
+    - Finns det risk för spel med det nya nyckeltalet för handläggningstid?
+  en:
+    - What behaviour does this bonus scheme actually reward?
+    - Analyse the gaming risks in this target before we introduce it.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

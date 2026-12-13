@@ -1,0 +1,151 @@
+id: steelmanning
+area: perspectives-critical-thinking
+also_areas: [negotiation-collaboration]
+name:
+  sv: Starkaste motargumentet (steelmanning)
+  en: Steelmanning
+aka: [Steelman, Steel-manning, Principle of charity, Välvillig tolkning, Rapoport's Rules, Ideological Turing test]
+summary:
+  sv: Återge en ståndpunkt du inte delar i dess starkaste rättvisa form – så att motparten skulle känna igen den – innan du värderar eller bemöter den, och hitta de frågor oenigheten egentligen hänger på.
+  en: Restate a position you disagree with in its strongest fair form – one its holders would recognise – before you evaluate or answer it, and find the questions the disagreement really turns on.
+evidence:
+  type: heuristic
+  note:
+    sv: Välviljeprincipen (principle of charity) är en central idé i tolkningsfilosofin (Wilson 1959, Quine 1960, Davidson från 1973). Steelmanning och de regler för kritik som Daniel Dennett återger som Rapoports regler är praktiska tumregler för argumentation. De rekommenderas brett men har inte prövats i kontrollerade studier som teknik. Närliggande forskning – till exempel att äkta oliktänkande förbättrar gruppers resonemang mer än rollspelad kritik – ger bara indirekt stöd.
+    en: The principle of charity is a central idea in the philosophy of interpretation (Wilson 1959, Quine 1960, Davidson from 1973). Steelmanning and the rules for criticism that Daniel Dennett presents as Rapoport's Rules are practical rules of thumb for argument. They are widely recommended but have not been tested in controlled studies as a technique. Related research – for example that authentic dissent improves group reasoning more than role-played criticism – gives only indirect support.
+origin:
+  sv: Begreppet principle of charity myntades av filosofen Neil L. Wilson 1959 och utvecklades av W. V. O. Quine (Word and Object, 1960) och Donald Davidson, som gjorde det till ett villkor för att över huvud taget kunna tolka andra. Daniel Dennett återgav i Intuition Pumps and Other Tools for Thinking (2013) fyra regler för kritik som han tillskrev spelteoretikern Anatol Rapoport; formuleringen är Dennetts. Ekonomen Bryan Caplan föreslog 2011 det ideologiska Turingtestet. Ordet steelman är en senare populär term, belagd från omkring 2012 i nätgemenskaper, bildad som motsats till straw man (halmgubbe).
+  en: The term principle of charity was coined by the philosopher Neil L. Wilson in 1959 and developed by W. V. O. Quine (Word and Object, 1960) and Donald Davidson, who made it a condition for interpreting others at all. In Intuition Pumps and Other Tools for Thinking (2013), Daniel Dennett set out four rules for criticism that he attributed to the game theorist Anatol Rapoport; the wording is Dennett's. The economist Bryan Caplan proposed the ideological Turing test in 2011. The word steelman is a recent popular term, attested from around 2012 in online communities, formed as the opposite of straw man.
+what:
+  sv: |
+    Steelmanning är att bygga den starkaste rättvisa versionen av en ståndpunkt man inte delar och bemöta den – i stället för att bemöta en karikatyr. Det skiljer sig från att hålla med: rekonstruktionen kommer först och värderingen sedan, i ett eget steg.
+
+    Metoden håller isär tre nivåer: argumentet som det faktiskt framförts, en välvillig läsning där oklarheter tolkas på det rimligaste sättet, och en förstärkt version där man själv lägger till de bästa argumenten. Den sista nivån ska alltid märkas som egen rekonstruktion. Därefter letar man efter punkter där man är överens och efter de frågor som oenigheten hänger på – sakfrågor som kan utredas och värdefrågor som måste avgöras.
+  en: |
+    Steelmanning means building the strongest fair version of a position you do not share and answering that – instead of answering a caricature. It differs from agreeing: reconstruction comes first, evaluation afterwards, as a separate step.
+
+    The method keeps three levels apart: the argument as actually put forward, a charitable reading in which ambiguities are resolved in the most plausible way, and a strengthened version to which you add the best arguments yourself. The last level must always be labelled as your own reconstruction. You then look for points of agreement and for the questions the disagreement turns on – factual questions that can be investigated and value questions that must be decided.
+theory:
+  sv: |
+    I tolkningsfilosofin betyder välviljeprincipen att vi måste anta att andra i stort sett resonerar rimligt för att alls förstå dem; en tolkning som gör någon absurd är oftast en dålig tolkning. Som argumentationsregel betyder det att man prövar sina egna slutsatser mot den starkaste motsatta positionen, inte den svagaste. Dennett beskriver reglerna som ett motgift mot att karikera motståndare, och poängen är också praktisk: den som känner sig rättvist återgiven är mer mottaglig för kritik.
+  en: |
+    In the philosophy of interpretation, the principle of charity means we must assume that others by and large reason sensibly in order to understand them at all; an interpretation that makes someone absurd is usually a bad interpretation. As a rule of argument it means testing your own conclusions against the strongest opposing position, not the weakest. Dennett describes the rules as an antidote to caricaturing opponents, and the point is also practical: people who feel fairly represented are more receptive to criticism.
+when:
+  sv:
+    - Du ska bemöta kritik, remissvar, invändningar i en fullmäktigedebatt eller synpunkter från allmänheten.
+    - Du vill pröva om en text är rättvis mot dem den argumenterar emot.
+    - En grupp är oenig och behöver förstå motsidans bästa argument innan beslut.
+    - Du vill testa din egen förståelse – kan du formulera motsidans syn så att de skulle godta den?
+  en:
+    - You need to respond to criticism, consultation responses, objections in a council debate or public comments.
+    - You want to test whether a text is fair to those it argues against.
+    - A group disagrees and needs to understand the other side's best case before deciding.
+    - You want to test your own understanding – can you state the other side's view so they would accept it?
+not_when:
+  sv:
+    - Du vill stresstesta din egen plan – då passar red teaming eller pre-mortem bättre.
+    - Ståndpunkten finns inte i underlaget och ingen har framfört den – då riskerar man att bygga ett argument som ingen har.
+    - Frågan är en ren sakfråga som kan avgöras med fakta – då behövs faktagranskning.
+  en:
+    - You want to stress-test your own plan – red teaming or a pre-mortem fits better.
+    - The position is not in the material and no one has put it forward – you risk building an argument nobody holds.
+    - The question is purely factual and can be settled with evidence – fact-checking is needed.
+steps:
+  sv:
+    - Ange ståndpunkten, vem som framfört den och var – citera kärnan.
+    - Skriv argumentet som det framförts, som premisser och slutsats, med de mål och värden det tjänar.
+    - Gör en välvillig läsning – tolka oklarheter på det rimligaste sättet och lägg till outtalade premisser som de som har ståndpunkten skulle godta.
+    - Förstärk argumentet med de bästa belägg och skäl som finns, och märk allt du lagt till som egen rekonstruktion.
+    - Kontrollera att de som har ståndpunkten skulle känna igen och godta versionen.
+    - Ange vad ni är överens om och vad du kan lära av ståndpunkten.
+    - Identifiera de frågor oenigheten hänger på och dela in dem i sakfrågor, värdefrågor och frågor om begrepp eller inramning.
+    - Värdera först nu – var är även den starkaste versionen sårbar, och vad betyder det för ditt svar?
+  en:
+    - State the position, who put it forward and where – quote the core.
+    - Write the argument as put forward, as premises and conclusion, with the goals and values it serves.
+    - Make a charitable reading – resolve ambiguities in the most plausible way and add unstated premises the holders would accept.
+    - Strengthen the argument with the best evidence and reasons available, and label everything you add as your own reconstruction.
+    - Check that the holders would recognise and accept the version.
+    - State what you agree on and what you can learn from the position.
+    - Identify the questions the disagreement turns on and sort them into factual questions, value questions and questions of concepts or framing.
+    - Only now evaluate – where is even the strongest version vulnerable, and what does that mean for your response?
+examples:
+  - context: public
+    title:
+      sv: Föräldrarnas invändningar mot en skolnedläggning
+      en: Parents' objections to a school closure
+    text:
+      sv: En förvaltning föreslår att en liten byskola läggs ned. Föräldraföreningens synpunkter återges först som de framförts, sedan välvilligt – skolan som social infrastruktur, barnens restid, kostnader för skolskjuts som inte räknats in och risken för utflyttning. Parterna är överens om att lärarrekryteringen är ett problem. Oenigheten hänger på två sakfrågor (restider och totala kostnader), som utreds, och en värdefråga (hur mycket byns fortlevnad ska väga), som redovisas öppet för nämnden. (Fiktivt exempel.)
+      en: An administration proposes closing a small village school. The parents' association's comments are first restated as put forward, then charitably – the school as social infrastructure, children's travel time, school-transport costs not included and the risk of families moving away. The parties agree that teacher recruitment is a problem. The disagreement turns on two factual questions (travel times and total costs), which are investigated, and a value question (how much weight the village's survival should have), which is presented openly to the committee. (Fictional example.)
+  - context: public
+    title:
+      sv: Ett rättvist debattinlägg
+      en: A fair opinion piece
+    text:
+      sv: Ett utkast till debattinlägg om avgiftsfri kollektivtrafik för pensionärer återger kritikernas argument med källa, medger att de har en poäng och redovisar sitt eget värdeval öppet. Granskningen bekräftar att texten är rättvis mot motsidan och föreslår inga större ändringar. (Fiktivt exempel.)
+      en: A draft opinion piece on free public transport for pensioners restates critics' arguments with a source, concedes that they have a point and states its own value choice openly. The review confirms that the text is fair to the other side and proposes no major changes. (Fictional example.)
+  - context: general
+    title:
+      sv: Fyra dagars arbetsvecka
+      en: A four-day working week
+    text:
+      sv: En ledningsgrupp som vill pröva fyradagarsvecka bygger det starkaste argumentet emot – kundernas tillgänglighet, risken att arbetet komprimeras och ökar stressen, svårigheten att mäta produktivitet – och ser att oenigheten mest hänger på en sakfråga om produktiviteten som kan prövas i ett försök.
+      en: A management team that wants to trial a four-day week builds the strongest case against it – customer availability, the risk that work is compressed and stress rises, the difficulty of measuring productivity – and sees that the disagreement mainly turns on a factual question about productivity that a trial can test.
+limitations:
+  sv:
+    - Steelmanning visar inte vem som har rätt. Rekonstruktionen ersätter inte värderingen.
+    - Det är lätt att bygga en starkare version än den motparten faktiskt har och därmed missa vad de bryr sig om.
+    - Metoden rekonstruerar argument, inte motiv eller känslor; där behövs perspektivtagande eller samtal.
+    - Alla ståndpunkter blir inte starka. Efter en rättvis rekonstruktion kan slutsatsen vara att argumentet är svagt.
+    - Välvillig rekonstruktion av ett förslag som strider mot lag eller grundläggande rättigheter gör det inte godtagbart.
+  en:
+    - Steelmanning does not show who is right. Reconstruction does not replace evaluation.
+    - It is easy to build a stronger version than the other side actually holds and thereby miss what they care about.
+    - The method reconstructs arguments, not motives or feelings; perspective-taking or dialogue is needed for those.
+    - Not every position becomes strong. After fair reconstruction the conclusion may be that the argument is weak.
+    - Charitable reconstruction of a proposal that conflicts with law or fundamental rights does not make it acceptable.
+misreadings:
+  sv:
+    - Att steelmanna är att hålla med. Det är att förstå innan man värderar.
+    - Ju starkare version, desto bättre. Målet är en version som motparten känner igen, inte ett nytt argument som ingen har.
+    - Steelmanning och välviljeprincipen är samma sak. Välviljeprincipen gäller tolkning av vad någon menar; steelmanning kan gå längre och förstärka argumentet, och det ska då märkas.
+    - Rapoports regler är Rapoports egna ord. Formuleringen är Dennetts (2013).
+  en:
+    - Steelmanning means agreeing. It means understanding before evaluating.
+    - The stronger the version, the better. The goal is a version the other side recognises, not a new argument nobody holds.
+    - Steelmanning and the principle of charity are the same. Charity concerns interpreting what someone means; steelmanning can go further and strengthen the argument, which must then be labelled.
+    - Rapoport's Rules are Rapoport's own words. The wording is Dennett's (2013).
+complementary:
+  - method: red-teaming
+    why:
+      sv: När den egna planen ska prövas mot de invändningar som håller efter rekonstruktionen.
+      en: When your own plan must be tested against the objections that survive reconstruction.
+  - method: perspective-taking
+    why:
+      sv: När målet är att förstå andras erfarenheter och intressen, inte bara deras argument.
+      en: When the aim is to understand others' experiences and interests, not only their arguments.
+  - method: analysis-of-competing-hypotheses
+    why:
+      sv: När oenigheten gäller olika tolkningar av samma underlag.
+      en: When the disagreement concerns different interpretations of the same evidence.
+  - method: socratic-questioning
+    why:
+      sv: För att i samtal hjälpa parterna att själva hitta de frågor oenigheten hänger på.
+      en: To help the parties find the questions their disagreement turns on through dialogue.
+skills: [steelman-reviewer]
+sources: [wilson-1959-substances-without-substrata, quine-1960-word-and-object, iep-davidson-language, dennett-2013-intuition-pumps, caplan-2011-ideological-turing-test, aikin-casey-2011-straw-weak-hollow, wiktionary-steelman]
+reading: [rapoport-1960-fights-games-debates, nemeth-2001-authentic-dissent]
+example_prompts:
+  sv:
+    - Vad är det starkaste argumentet mot att slå ihop våra två gymnasieskolor?
+    - Hjälp oss förstå remissinstansernas invändningar i sin starkaste form.
+    - Är vi rättvisa mot kritikerna i det här debattinlägget?
+  en:
+    - Steelman the case against a four-day working week for our agency.
+    - Which questions does this disagreement really turn on – facts or values?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

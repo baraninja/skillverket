@@ -1,6 +1,6 @@
 # Metodik för rotorsaksanalys
 
-Innehåll: 1. Problemformulering · 2. 5 varför · 3. Fiskbensdiagram · 4. Orsaksträd och felträd · 5. Åtgärdshierarki · 6. Data för att pröva hypoteser · 7. Systemtänkande
+Innehåll: 1. Problemformulering · 2. 5 varför · 3. Fiskbensdiagram · 4. Orsaksträd och felträd · 5. Åtgärdshierarki · 6. Data för att pröva hypoteser och paretoanalys · 7. Systemtänkande
 
 ## 1. Problemformulering
 
@@ -13,7 +13,7 @@ En bra problemformulering svarar på: Vad? Var? När? Hur ofta/hur mycket? Vilke
 
 ## 2. 5 varför
 
-Fråga "varför?" upprepade gånger tills du når en orsak som går att påverka på systemnivå. Siffran fem är en tumregel, inte ett krav.
+Fråga "varför?" upprepade gånger tills du når en orsak som går att påverka på systemnivå. Siffran fem är en tumregel, inte ett krav. Metoden beskrevs av Taiichi Ohno i Toyotas produktionssystem (Ohno 1978, engelska 1988); den tillskrivs ofta Sakichi Toyoda, men det finns ingen förstahandskälla för det.
 
 **Begränsningar** (Card 2017 och erfarenhet från vården):
 - Ger en enda linjär kedja; verkliga händelser har nästan alltid flera samverkande orsaker.
@@ -25,7 +25,7 @@ Fråga "varför?" upprepade gånger tills du når en orsak som går att påverka
 
 ## 3. Fiskbensdiagram (Ishikawa)
 
-Problemet står vid "huvudet"; huvudben är orsakskategorier; mindre ben är konkreta faktorer. Kategorierna ska passa verksamheten. Förslag för offentlig verksamhet:
+Orsak–verkan-diagrammet beskrevs av Kaoru Ishikawa (Guide to Quality Control, engelska 1976) som ett av grundverktygen i kvalitetsarbete. Problemet står vid "huvudet"; huvudben är orsakskategorier; mindre ben är konkreta faktorer. Kategorierna ska passa verksamheten. Förslag för offentlig verksamhet:
 
 - Rutiner och regelverk
 - Kompetens och introduktion
@@ -42,7 +42,14 @@ I text kan diagrammet återges som en indragen lista eller tabell (kategori → 
 
 **Orsaksträd (händelseanalys):** utgå från händelsen och bygg nedåt: direkta orsaker → bakomliggande orsaker → grundorsaker. Skilj mellan orsaker som tillsammans var nödvändiga ("och") och alternativa vägar ("eller"). Stanna när orsaken ligger utanför verksamhetens påverkan eller när en åtgärd kan formuleras.
 
-**Felträd (grunder):** en topphändelse bryts ned med logiska grindar (OCH/ELLER) till grundhändelser. Används framför allt för tekniska och säkerhetskritiska system. OCH-grindar visar var flera barriärer måste fallera samtidigt – och därmed var ytterligare en barriär ger mest skydd. Kvantitativa sannolikheter kräver tillförlitliga felfrekvenser; utan sådana – använd felträdet kvalitativt.
+**Felträd (grunder):** felträdsanalys är deduktiv – den börjar uppifrån med en exakt definierad oönskad *topphändelse* (till exempel "utbetalning sker utan att inkomsten kontrollerats") och frågar vad som måste hända för att den ska inträffa. Används framför allt för tekniska och säkerhetskritiska system; standardverket är NRC:s Fault Tree Handbook (NUREG-0492, Vesely m.fl. 1981).
+- **ELLER-grind:** var och en av händelserna under grinden räcker för att händelsen ovanför ska ske. En ELLER-grind direkt under topphändelsen betyder att ett enda fel räcker – en svag punkt.
+- **OCH-grind:** alla händelser under grinden måste inträffa samtidigt. OCH-grindar visar var flera barriärer måste fallera – och därmed var ytterligare en barriär ger mest skydd.
+- Nedbrytningen fortsätter till *grundhändelser* som inte behöver brytas ned mer.
+- **Minimala snittmängder:** de minsta kombinationerna av grundhändelser som räcker för att topphändelsen ska ske. En snittmängd med en enda händelse är en enskild felpunkt; snittmängder med två eller fler visar vilka fel som måste sammanfalla. I en kvalitativ analys räcker det att resonera fram dem ur trädet.
+- Två kontroller ger inte dubbelt skydd om de har en gemensam orsak (samma person, samma system, samma information).
+
+Kvantitativa sannolikheter kräver tillförlitliga felfrekvenser för grundhändelserna; utan sådana – använd felträdet kvalitativt och redovisa inga beräknade sannolikheter.
 
 **Barriäranalys:** vilka skydd fanns (kontroller, larm, dubbelsignering), vilka fungerade, vilka saknades eller kringgicks och varför?
 
@@ -60,7 +67,7 @@ Svaga åtgärder kan behövas som tillfälliga åtgärder eller som komplement, 
 
 **Mått per åtgärd:** processmått (genomförd? används?) och utfallsmått (färre händelser, kortare tid). Bestäm när uppföljningen görs och av vem.
 
-## 6. Data för att pröva hypoteser
+## 6. Data för att pröva hypoteser och paretoanalys
 
 | Hypotes gäller | Möjliga data |
 |---|---|
@@ -69,6 +76,17 @@ Svaga åtgärder kan behövas som tillfälliga åtgärder eller som komplement, 
 | Rutin | Stickprov: följs rutinen? Är den känd, begriplig, möjlig att följa? |
 | Kompetens | Andel nyanställda bland ärenden med fel, introduktionsplaner |
 | Mönster | Stratifiering per enhet, veckodag, tid på dygnet, ärendetyp; paretodiagram; run chart |
+
+**Paretoanalys – så här:**
+1. Bestäm vad som ska mätas – antal händelser, kostnad, tidsåtgång eller allvarlighet – och för vilken period.
+2. Definiera kategorierna så att de är ömsesidigt uteslutande och används lika av alla som registrerar.
+3. Räkna per kategori och sortera i fallande ordning.
+4. Beräkna varje kategoris andel och den kumulativa andelen; rita gärna staplar med kumulativ kurva.
+5. Kontrollera om bilden ändras med en annan indelning, ett annat mått eller en annan period.
+6. Väg in allvarlighet – vikta vid behov så att sällsynta men allvarliga händelser inte försvinner bland de vanliga.
+7. Välj de största kategorierna för fördjupad orsaksanalys – paretodiagrammet visar *var* problemet är koncentrerat, inte *varför*.
+
+"80/20" är en tendens och en tumregel, inte en lag; proportionerna varierar från fall till fall. Juran, som gav principen namnet, medgav senare att Pareto aldrig formulerat någon sådan allmän princip (Juran 1975), och föredrog "de få viktiga och de många användbara" så att övriga orsaker inte avfärdas.
 
 Tänk på små tal: några händelser räcker sällan för slutsatser om mönster. Korrelation i tid är inte bevis på orsak. Sök aktivt efter data som skulle motbevisa hypotesen.
 

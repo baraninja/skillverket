@@ -1,0 +1,20 @@
+id: osc-2015-reproducibility-psychology
+title: Estimating the reproducibility of psychological science
+author_org: Open Science Collaboration – Science 349(6251), aac4716
+url: https://doi.org/10.1126/science.aac4716
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2015'
+version: null
+license_or_reuse: Journal article; author copies in institutional repositories – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [replication-reviewer]
+supports_claims:
+- Replicated 100 experimental and correlational studies published in three psychology journals
+- 97 per cent of the original studies had statistically significant results; 36 per cent of the replications did
+- The mean effect size in the replications was about half that of the originals; 47 per cent of original effect sizes fell within the replication's 95 per cent confidence interval
+- Replication success was better predicted by the strength of the original evidence than by characteristics of the teams
+- Several indicators of replication were used, showing that "did it replicate?" has more than one reasonable answer
+limitations: One discipline and three journals in one period; the sample of studies was not random. Gilbert et al. (2016) criticised the fidelity of some replications and the statistical interpretation; the authors replied in the same issue. Abstract and bibliographic records checked in this session.
+verification_status: partially-verified
