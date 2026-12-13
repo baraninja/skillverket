@@ -52,16 +52,24 @@ def plugin_defs(skills: list[core.Skill]) -> list[dict]:
         members = sorted(s.id for s in skills if s.meta["category"] == cat["id"])
         if not members:
             continue
+        en = cat["id"] == "method-library"   # internationellt bibliotek med engelska instruktioner (ADR-0009)
         defs.append({
             "name": cat["id"] if not cat.get("internal") else "skillverket-forvaltning",
-            "display": f"Skillverket: {cat['sv']}",
-            "description": cat["description_sv"],
+            "display": f"Skillverket: {cat['en'] if en else cat['sv']}",
+            "description": cat["description_en"] if en else cat["description_sv"],
             "skills": members, "kind": "category", "internal": bool(cat.get("internal")),
-            "keywords": ["offentlig-sektor", "kommun", "region", "myndighet", cat["id"]],
+            "keywords": ["method-library", "critical-thinking", "public-sector"] if en else ["offentlig-sektor", "kommun", "region", "myndighet", cat["id"]],
         })
     for col in core.collections()["collections"]:
         members = [s for s in col["skills"] if s in ids]
         if not members:
+            continue
+        if col.get("kind") == "method-area":
+            defs.append({
+                "name": col["id"], "display": f"Skillverket Method Library: {col['en'].split(': ', 1)[-1]}", "description": col["description_en"],
+                "skills": members, "kind": "collection", "internal": False,
+                "keywords": ["method-library", "toolbox", col["area"]],
+            })
             continue
         defs.append({
             "name": col["id"], "display": f"Skillverket: {col['sv']}", "description": col["description_sv"],

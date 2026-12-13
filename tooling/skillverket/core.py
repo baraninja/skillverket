@@ -14,17 +14,29 @@ import yaml
 ROOT = Path(__file__).resolve().parents[2]
 SKILLS_DIR = ROOT / "skills"
 SOURCES_DIR = ROOT / "sources"
+METHODS_DIR = ROOT / "methods"
 REGISTRY_DIR = ROOT / "registry"
 SHARED_DIR = ROOT / "shared"
 SCHEMAS_DIR = ROOT / "schemas"
 
 # Filer som byggsteget lägger in i varje exporterad skill. De får refereras från
-# SKILL.md utan att finnas i källträdet.
+# SKILL.md utan att finnas i källträdet. Skills med engelska instruktioner (Metodbiblioteket,
+# ADR-0009) får de engelska motsvarigheterna, så att instruktionerna hålls på ett språk.
 INJECTED_FILES = {
     "references/skillverket-principer.md": SHARED_DIR / "policies" / "skillverket-principer.md",
     "references/kallor.md": None,  # genereras från metadata.sources + sources/
     "LICENSE.txt": None,  # genereras från licensfilen
 }
+INJECTED_FILES_EN = {
+    "references/skillverket-principles.md": SHARED_DIR / "policies" / "skillverket-principles.md",
+    "references/sources.md": None,
+    "LICENSE.txt": None,
+}
+
+
+def injected_files(lang: str = "sv") -> dict:
+    """Injicerade filer för instruktionsspråket ``lang`` (sv eller en)."""
+    return INJECTED_FILES_EN if lang == "en" else INJECTED_FILES
 
 FRONTMATTER_RE = re.compile(r"\A---\n(.*?)\n---\n(.*)\Z", re.S)
 PLATFORM_GROUPS = ("cli", "m365")
@@ -70,8 +82,54 @@ def taxonomy() -> dict:
 
 @lru_cache(maxsize=1)
 def collections() -> dict:
+    """Verktygslådor: de redaktionella i registry/collections.yaml plus en per metodområde (genererade)."""
     p = REGISTRY_DIR / "collections.yaml"
-    return load_yaml(p) if p.exists() else {"collections": []}
+    data = load_yaml(p) if p.exists() else {"collections": []}
+    data = {**data, "collections": list(data.get("collections") or []) + method_area_collections()}
+    return data
+
+
+@lru_cache(maxsize=1)
+def methods() -> dict[str, dict]:
+    """Metodbibliotekets metoder (methods/<id>.yaml), en fil per metod som källregistret (ADR-0009)."""
+    out = {}
+    if METHODS_DIR.exists():
+        for p in sorted(METHODS_DIR.glob("*.yaml")):
+            try:
+                data = load_yaml(p) or {}
+            except Exception as e:  # noqa: BLE001 – rapporteras av valideringen
+                data = {"id": p.stem, "_error": f"ogiltig YAML: {str(e).splitlines()[0]}"}
+            out[data.get("id") or p.stem] = data
+    return out
+
+
+def method_areas() -> list[dict]:
+    return taxonomy().get("method_areas", [])
+
+
+def area_methods(area_id: str) -> list[dict]:
+    """Metoderna i ett område (huvudområde eller also_areas), sorterade efter engelskt namn."""
+    ms = [m for m in methods().values() if "_error" not in m and (m.get("area") == area_id or area_id in (m.get("also_areas") or []))]
+    return sorted(ms, key=lambda m: ((m.get("name") or {}).get("en") or m["id"]).lower())
+
+
+def method_area_collections() -> list[dict]:
+    """Verktygslådor per metodområde, genererade ur methods/ så att områdets innehåll har en enda källa."""
+    cols = []
+    for a in method_areas():
+        skills: list[str] = []
+        for m in area_methods(a["id"]):
+            for sid in m.get("skills") or []:
+                if sid not in skills:
+                    skills.append(sid)
+        cols.append({
+            "id": f"{a['id']}-toolbox", "kind": "method-area", "area": a["id"], "generated": True,
+            "sv": f"Verktygslåda: {a['sv']}", "en": f"Toolbox: {a['en']}",
+            "description_sv": a.get("description_sv", ""), "description_en": a.get("description_en", ""),
+            "icon": a.get("icon"), "accent": a.get("accent"), "motif": f"icon:{a.get('icon') or 'blocks'}",
+            "audiences": [], "skills": skills,
+        })
+    return cols
 
 
 def platform_blocks(text: str) -> tuple[list[tuple[int, int, list[str]]], list[str]]:
@@ -133,6 +191,12 @@ class Skill:
     @property
     def category(self) -> str:
         return self.path.parent.name
+
+    @property
+    def language(self) -> str:
+        """Instruktionsspråket (SKILL.md metadata.language). Svenska om inget anges."""
+        md = self.frontmatter.get("metadata") or {}
+        return md.get("language") or "sv"
 
     @property
     def internal(self) -> bool:

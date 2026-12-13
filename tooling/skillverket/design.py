@@ -53,6 +53,10 @@ ICONS: dict[str, str] = {
     "layers": '<path d="m12 4 8.5 4.5L12 13 3.5 8.5z"/><path d="m3.5 12.5 8.5 4.5 8.5-4.5"/><path d="m3.5 16 8.5 4.5 8.5-4.5"/>',
     "doc": '<path d="M7 3.5h7l4 4V20.5H7z"/><path d="M14 3.5v4h4"/><path d="M9.5 12h6M9.5 15h6M9.5 18h4"/>',
     "flask": '<path d="M9.5 3.5h5M10.5 3.5v5L5.5 18a1.8 1.8 0 0 0 1.6 2.5h9.8a1.8 1.8 0 0 0 1.6-2.5l-5-9.5v-5"/><path d="M7.5 14.5h9"/>',
+    "book": '<path d="M12 6.5c-1.8-1.3-4.3-2-7.5-2v13c3.2 0 5.7.7 7.5 2 1.8-1.3 4.3-2 7.5-2v-13c-3.2 0-5.7.7-7.5 2z"/><path d="M12 6.5v13"/>',
+    "lens": '<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>',
+    "horizon": '<path d="M3 16.5h18"/><path d="M6.5 16.5a5.5 5.5 0 0 1 11 0"/><path d="M12 4.5v3M5.2 7.7l2 2M18.8 7.7l-2 2M5 20h14"/>',
+    "library": '<path d="M5 4.5v15M9 4.5v15"/><path d="m13 5.5 3.5-1 3.5 14.5-3.5 1z"/><path d="M3.5 19.5h17"/>',
     # gränssnittsikoner
     "search": '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>',
     "filter": '<path d="M4 6h16M7 12h10M10 18h4"/>',
@@ -445,6 +449,20 @@ def _m_map():
 MOTIFS["map"] = _m_map
 
 
+def _m_library():
+    """Metodbiblioteket: en bokhylla med böcker av olika höjd och en lupp."""
+    books = [(22, 34, "var(--c1)"), (40, 22, "var(--c2)"), (56, 40, "var(--c1)"), (74, 28, "var(--c2)"), (90, 18, "var(--c1)")]
+    out = _paper(10, 6, 160, 98)
+    out += "".join(f'<rect x="{x}" y="{y}" width="14" height="{88 - y}" rx="2" fill="{c}" {_LN}/>' for x, y, c in books)
+    out += '<path d="M108 88 L124 30 L138 34 L122 92 Z" fill="var(--ill-paper)" ' + _LN + '/>'
+    out += '<path d="M16 88H164" ' + _LN + '/>' + _rows(140, 40, 18, 3, 10)
+    return out
+
+
+MOTIFS["library"] = _m_library
+DEFAULT_CATEGORY_MOTIFS["method-library"] = "library"
+
+
 def _toolbox(tones: list[str]) -> str:
     """Öppen verktygslåda i ett 120×96-fält med ett block per skill."""
     n = max(len(tones), 1)
@@ -473,7 +491,8 @@ def collection_illustration(col: dict, member_categories: list[dict], fmt: str =
     from collections import Counter
     ranked = [cid for cid, _ in Counter(c.get("id", "") for c in member_categories).most_common()]
     main = next((c for c in member_categories if ranked and c.get("id") == ranked[0]), {"id": col.get("id", "")})
-    motif = col.get("motif") if col.get("motif") in MOTIFS else motif_name(main)
+    cm = col.get("motif") or ""
+    motif = cm if cm in MOTIFS or (cm.startswith("icon:") and cm[5:] in ICONS) else motif_name(main)
     art = _m_icon(motif[5:]) if motif.startswith("icon:") else MOTIFS[motif]()
     tone = {cid: ("var(--c1)", "var(--c2)")[i] if i < 2 else "var(--c3)" for i, cid in enumerate(ranked)}
     box = _toolbox([tone[c.get("id", "")] for c in member_categories][:14])

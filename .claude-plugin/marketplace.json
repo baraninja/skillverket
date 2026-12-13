@@ -167,6 +167,17 @@
       ]
     },
     {
+      "name": "method-library",
+      "source": "./plugins/method-library",
+      "description": "Established methods, theories and thinking tools for reasoning, analysis, decisions, learning and collaboration – operationalised as AI skills with sources, limitations and complementary methods. Skill instructions are in English and respond in the user's language.",
+      "category": "public-sector",
+      "tags": [
+        "method-library",
+        "critical-thinking",
+        "public-sector"
+      ]
+    },
+    {
       "name": "skillverket-forvaltning",
       "source": "./plugins/skillverket-forvaltning",
       "description": "Interna skills för att utveckla, granska, testa och publicera Skillverket. Visas inte i den publika katalogen som verksamhetsskills.",
@@ -311,6 +322,17 @@
         "analytiker",
         "statistiker",
         "verksamhetsutvecklare"
+      ]
+    },
+    {
+      "name": "perspectives-critical-thinking-toolbox",
+      "source": "./plugins/perspectives-critical-thinking-toolbox",
+      "description": "Review reasoning, arguments and evidence from several perspectives – clarity, evidence, causality, falsifiability, counter-arguments, system effects and ethics.",
+      "category": "collection",
+      "tags": [
+        "method-library",
+        "toolbox",
+        "perspectives-critical-thinking"
       ]
     }
   ]

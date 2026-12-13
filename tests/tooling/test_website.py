@@ -209,6 +209,8 @@ def test_verktygsladeillustrationer():
     motifs = []
     cols = core.collections()["collections"]
     assert cols, "inga verktygslådor hittades"
+    # Genererade lådor för metodområden utan publicerade skills ännu hoppas över (ADR-0009).
+    cols = [c for c in cols if not (c.get("generated") and not any(s in skill_cat for s in c["skills"]))]
     for col in cols:
         members = [cats[skill_cat[s]] for s in col["skills"] if s in skill_cat]
         assert members, f"{col['id']}: inga kända skills"

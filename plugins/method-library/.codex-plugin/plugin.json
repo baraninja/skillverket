@@ -1,0 +1,16 @@
+{
+  "name": "method-library",
+  "version": "0.1.0",
+  "description": "Established methods, theories and thinking tools for reasoning, analysis, decisions, learning and collaboration – operationalised as AI skills with sources, limitations and complementary methods. Skill instructions are in English and respond in the user's language.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Method Library",
+    "shortDescription": "Established methods, theories and thinking tools for reasoning, analysis, decisions, learning and collaboration – operationalised as AI skills with sources, limitations and complementary methods. Skil",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

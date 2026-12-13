@@ -30,6 +30,7 @@ Status per skill och plattform. Definitioner: `paketerad` = exportpaketet följe
 | `excel-rapport` | paketerad | paketerad | paketerad | paketerad |
 | `faktagranskning` | paketerad | paketerad | paketerad | paketerad |
 | `faktapromemoria` | paketerad | paketerad | paketerad | paketerad |
+| `feynman-reviewer` | paketerad | paketerad | paketerad | paketerad |
 | `forandringsledning` | paketerad | paketerad | paketerad | paketerad |
 | `forskningsoversikt` | paketerad | paketerad | paketerad | paketerad |
 | `grafisk-profil` | paketerad | paketerad | paketerad | paketerad |

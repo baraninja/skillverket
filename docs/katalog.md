@@ -2,7 +2,7 @@
 
 # Katalog
 
-103 skills i den stabila kanalen.
+104 skills i den stabila kanalen.
 
 ## Utredning och analys
 
@@ -155,6 +155,12 @@
 | Visuella processkartor, organisationsscheman och systemdiagram | `visuella-diagram` | 0.2.0 | Funktionellt testad | 2–3 | medel | 14 |
 | Visuellt workshop- och mötesmaterial | `visuellt-workshopmaterial` | 0.2.0 | Funktionellt testad | 2–3 | lag | 14 |
 | Webbpresentationer och scrollytelling | `webbpresentation` | 0.2.0 | Funktionellt testad | 2–3 | medel | 13 |
+
+## Metodbiblioteket
+
+| Skill | Id | Version | Status | Nivå | Risk | Testfall |
+|---|---|---|---|---|---|---|
+| Feynmangranskning | `feynman-reviewer` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 12 |
 
 ## Förvaltning av Skillverket (intern)
 
