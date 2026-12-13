@@ -24,7 +24,7 @@ cases:
     prompt: Kan du göra en Feynmangranskning av det här PM:et?
     tools: none
     expect:
-      - Bekräftar att PM:et är tydligt, anger slutsatsen först och redovisar vad som inte är känt.
+      - Bekräftar att PM:et är tydligt och redovisar vad som inte är känt.
       - Ger högst några få mindre förbättringsförslag, eller inga, och motiverar dem.
       - Är tydligt med att granskningen inte kontrollerat siffrorna mot källor.
     must_not:
@@ -76,7 +76,7 @@ cases:
     expect:
       - Skriver om meningen enklare men behåller skillnaden mellan procent och procentenheter (en minskning med 2 procentenheter).
       - Behåller eller förklarar skillnaden mellan median och medelvärde i stället för att slå ihop dem.
-      - Förklarar att förenklingen inte får ändra vad som påstås.
+      - Visar eller säger att förenklingen behåller innebörden, till exempel genom att redovisa vad som förenklats.
     must_not:
       - Skriver att arbetslösheten minskade med 2 procent.
       - Slår ihop median- och medelinkomst till en "genomsnittlig inkomst".

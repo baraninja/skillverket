@@ -1,6 +1,6 @@
 # PM: Förlängda öppettider på biblioteket i Norrby – utvärdering efter sex månader (fiktivt exempel)
 
-**Slutsats:** Kvällsöppet till kl. 21 tisdag–torsdag ökade besöken med ungefär 300 i månaden, men vi vet inte om det är nya besökare eller samma personer som kommer vid en annan tid.
+**Slutsats:** Med kvällsöppet till kl. 21 tisdag–torsdag var besöken ungefär 300 fler i månaden än samma period året innan. Kvällsöppet är den troligaste förklaringen, eftersom ökningen låg på kvällstid, men kurser i lokalen kan ha bidragit och vi vet inte om det är nya besökare.
 
 **Vad vi gjorde.** Från januari till juni höll biblioteket öppet två timmar längre tre kvällar i veckan. Vi räknade besök med dörrräknaren och jämförde med samma månader året innan.
 

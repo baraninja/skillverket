@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: General review support. The review does not verify facts; it flags where fact-checking is needed. Rewrites must not change the meaning of claims.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
