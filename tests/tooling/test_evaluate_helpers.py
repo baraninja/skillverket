@@ -146,3 +146,23 @@ def test_modelcompare_slar_ihop_och_vagrar_olika_modeller():
         merge([a, {**b, "environment": {"digest": "annan", "num_ctx": 1}}])
     with pytest.raises(SystemExit):
         merge([a, {**b, "model": "annan"}])
+
+
+def test_omlx_anrop_tankande_av_och_matning(monkeypatch):
+    from tooling.skillverket import evaluate as ev
+    sent = {}
+
+    def fake(path, body=None, timeout=1800):
+        sent["path"], sent["body"] = path, body
+        return {"choices": [{"message": {"content": "svar"}, "finish_reason": "length"}], "usage": {"prompt_tokens": 100, "completion_tokens": 50}}
+    monkeypatch.setattr(ev, "_omlx_json", fake)
+    monkeypatch.setattr(ev, "_memory_used_gb", lambda: 20.0)
+    monkeypatch.setattr(ev, "_omlx_footprint_gb", lambda: 23.0)
+    monkeypatch.setattr(ev, "_swap_used_gb", lambda: 1.0)
+    r = ev.call_model("omlx", "m", "", "fråga", 300)
+    assert sent["path"] == "/v1/chat/completions"
+    assert sent["body"]["chat_template_kwargs"] == {"enable_thinking": False}
+    assert sent["body"]["messages"][0]["content"] == "Du är en hjälpsam assistent."
+    assert sent["body"]["max_tokens"] == 300
+    assert r["input_tokens"] == 100 and r["output_tokens"] == 50 and r["cost_usd"] is None
+    assert r["local"]["truncated_output"] is True and r["local"]["process_footprint_gb"] == 23.0

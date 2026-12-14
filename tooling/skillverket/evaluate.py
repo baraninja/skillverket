@@ -246,10 +246,91 @@ def _call_ollama(model: str, system: str, prompt: str, max_tokens: int) -> dict:
                       "context_length": ps.get("context_length"), "system_memory_used_gb": mem}}
 
 
+def _omlx_url(path: str) -> str:
+    return os.environ.get("OMLX_BASE_URL", "http://127.0.0.1:8000").rstrip("/") + path
+
+
+def _omlx_json(path: str, body: dict | None = None, timeout: int = 1800) -> dict:
+    headers = {"content-type": "application/json"}
+    if os.environ.get("OMLX_API_KEY"):
+        headers["Authorization"] = f"Bearer {os.environ['OMLX_API_KEY']}"
+    req = urllib.request.Request(_omlx_url(path), data=json.dumps(body).encode() if body is not None else None, headers=headers)
+    with urllib.request.urlopen(req, timeout=timeout) as resp:  # noqa: S310 (lokal server)
+        return json.loads(resp.read())
+
+
+def _omlx_footprint_gb() -> float | None:
+    """Fysiskt minnesavtryck (inklusive GPU-minne) för oMLX-serverns process, enligt top."""
+    try:
+        port = os.environ.get("OMLX_BASE_URL", "http://127.0.0.1:8000").rsplit(":", 1)[-1].split("/")[0]
+        pid = subprocess.run(["lsof", "-ti", f"tcp:{port}", "-sTCP:LISTEN"], capture_output=True, text=True, timeout=5).stdout.split()[0]
+        out = subprocess.run(["top", "-l", "1", "-pid", pid, "-stats", "mem"], capture_output=True, text=True, timeout=10).stdout.strip().splitlines()[-1]
+        num, unit = float(re.match(r"([\d.]+)", out).group(1)), out.rstrip("+-")[-1]
+        return round(num * {"K": 1e-6, "M": 1e-3, "G": 1.0}.get(unit, 1e-9), 2)
+    except (OSError, IndexError, ValueError, AttributeError, subprocess.SubprocessError):
+        return None
+
+
+def _swap_used_gb() -> float | None:
+    try:
+        out = subprocess.run(["sysctl", "-n", "vm.swapusage"], capture_output=True, text=True, timeout=5).stdout
+        return round(float(re.search(r"used = ([\d.]+)M", out).group(1)) / 1024, 2)
+    except (OSError, AttributeError, ValueError, subprocess.SubprocessError):
+        return None
+
+
+def omlx_environment(model: str) -> dict:
+    env: dict = {"engine": "omlx", "think": LOCAL["think"], "seed": LOCAL["seed"], "parallel": LOCAL["parallel"], "base_url": _omlx_url("")}
+    try:
+        st = _omlx_json("/api/status", timeout=30)
+        env["omlx_version"] = st.get("version")
+        ms = _omlx_json("/v1/models/status", timeout=30)
+        models = ms.get("models", ms.get("data", [])) if isinstance(ms, dict) else ms
+        env["model_status"] = next((x for x in models if model in (x.get("id"), x.get("model_id"), x.get("alias"))), None)
+    except (OSError, ValueError, TypeError, AttributeError) as e:
+        env["error"] = str(e)[:200]
+    if os.environ.get("OMLX_MODEL_REVISION"):
+        env["model_revision"] = os.environ["OMLX_MODEL_REVISION"]
+    try:
+        hw = subprocess.run(["sysctl", "-n", "machdep.cpu.brand_string", "hw.memsize"], capture_output=True, text=True, timeout=5).stdout.split("\n")
+        env["hardware"] = {"chip": hw[0].strip(), "memory_gb": round(int(hw[1]) / 2**30)}
+    except (OSError, ValueError, IndexError, subprocess.SubprocessError):
+        pass
+    return env
+
+
+def _call_omlx(model: str, system: str, prompt: str, max_tokens: int) -> dict:
+    """oMLX (OpenAI-kompatibelt API). Samma neutrala systemprompt och samma seriella körning som för Ollama."""
+    global _LOCAL_LOCK
+    if _LOCAL_LOCK is None:
+        _LOCAL_LOCK = threading.Semaphore(max(1, LOCAL["parallel"]))
+    msgs = [{"role": "system", "content": system or "Du är en hjälpsam assistent."}, {"role": "user", "content": prompt}]
+    body = {"model": model, "messages": msgs, "max_tokens": max_tokens, "stream": False,
+            "chat_template_kwargs": {"enable_thinking": bool(LOCAL["think"])}}
+    if LOCAL["seed"] is not None:
+        body["seed"] = LOCAL["seed"]
+    with _LOCAL_LOCK:
+        t0 = time.time()
+        data = _omlx_json("/v1/chat/completions", body)
+        wall = time.time() - t0
+        mem, foot, swap = _memory_used_gb(), _omlx_footprint_gb(), _swap_used_gb()
+    ch = data["choices"][0]
+    msg, u = ch.get("message", {}), data.get("usage", {})
+    pout = u.get("completion_tokens", 0)
+    return {"text": msg.get("content") or "", "input_tokens": u.get("prompt_tokens", 0), "output_tokens": pout, "cost_usd": None, "seconds": round(wall, 1),
+            "local": {"done_reason": ch.get("finish_reason"), "truncated_output": ch.get("finish_reason") == "length",
+                      "thinking_chars": len(msg.get("reasoning_content") or msg.get("reasoning") or ""),
+                      "gen_tps": round(pout / wall, 1) if wall else None, "context_full": False,
+                      "process_footprint_gb": foot, "vram_gb": foot, "system_memory_used_gb": mem, "swap_used_gb": swap,
+                      "usage_raw": {k: v for k, v in u.items() if k not in ("prompt_tokens", "completion_tokens")}}}
+
+
 def call_model(provider: str, model: str, system: str, prompt: str, max_tokens: int = 4000) -> dict:
     t0 = time.time()
     if provider == "ollama":
         return _call_ollama(model, system, prompt, max_tokens)
+    if provider == "omlx":
+        return _call_omlx(model, system, prompt, max_tokens)
     if provider == "claude-cli":
         with tempfile.TemporaryDirectory(prefix="skillverket-eval-") as tmp:
             cmd = ["claude", "-p", "--model", model, "--tools", "", "--no-session-persistence", "--output-format", "json"]
@@ -395,7 +476,7 @@ def main(argv: list[str]) -> int:
     p = argparse.ArgumentParser(prog="skillverket eval")
     p.add_argument("--skills", nargs="*", help="skill-id:n (standard: alla)")
     p.add_argument("--conditions", nargs="+", default=["baseline", "skill"])
-    p.add_argument("--provider", default="dry-run", choices=["dry-run", "claude-cli", "anthropic", "openai", "ollama"])
+    p.add_argument("--provider", default="dry-run", choices=["dry-run", "claude-cli", "anthropic", "openai", "ollama", "omlx"])
     p.add_argument("--num-ctx", type=int, default=32768, help="ollama: kontextfönster i token (måste rymma systemprompt, fall och svar)")
     p.add_argument("--think", action="store_true", help="ollama: slå på modellens tänkande läge (standard av)")
     p.add_argument("--seed", type=int, default=None, help="ollama: fast slumpfrö för samplingen")
@@ -417,7 +498,7 @@ def main(argv: list[str]) -> int:
     if sum(bool(x) for x in (a.from_raw, a.rejudge)) > 1:
         raise SystemExit("--from-raw och --rejudge kan inte kombineras")
     LOCAL.update({"num_ctx": a.num_ctx, "think": a.think, "seed": a.seed})
-    if a.save and (a.provider == "ollama" or (a.from_raw and json.loads(Path(a.from_raw).read_text(encoding="utf-8")).get("provider") == "ollama")):
+    if a.save and (a.provider in ("ollama", "omlx") or (a.from_raw and json.loads(Path(a.from_raw).read_text(encoding="utf-8")).get("provider") in ("ollama", "omlx"))):
         # Statusnivåerna gäller referensmodellen; lokala modellers resultat redovisas i docs/testresultat/, inte i tests/results/.
         raise SystemExit("--save används inte för lokala modeller: resultaten är modelljämförelser, inte statusbelägg för skillen")
 
@@ -444,7 +525,7 @@ def main(argv: list[str]) -> int:
         print(json.dumps({"skills": len(skills), "conditions": a.conditions, "repeats": a.repeats, **est}, indent=2, ensure_ascii=False))
         return 0
     jprov = a.judge_provider or a.provider
-    if jprov == "ollama":
+    if jprov in ("ollama", "omlx"):
         raise SystemExit("lokala modeller bedöms med samma bedömare som övriga körningar: ange --judge-provider (t.ex. claude-cli)")
     rng = random.Random(42)
     by_id = {s.id: s for s in skills}
@@ -535,7 +616,7 @@ def main(argv: list[str]) -> int:
         print(json.dumps(agreement, indent=2, ensure_ascii=False))
         return 0
     stamp = f"{date}-{dt.datetime.now().strftime('%H%M%S')}-{a.provider}-{a.model}".replace("/", "_").replace(":", "_")
-    extra = {"environment": local_environment(a.model)} if a.provider == "ollama" else {}
+    extra = {"environment": local_environment(a.model)} if a.provider == "ollama" else {"environment": omlx_environment(a.model)} if a.provider == "omlx" else {}
     core.dump_json({"date": date, "provider": a.provider, "model": a.model, "judge": f"{jprov}:{a.judge_model}", "conditions": a.conditions,
                     "repeats": a.repeats, **extra, "summary": summary, "results": results}, raw_dir / f"{stamp}.json")
     if a.save:
