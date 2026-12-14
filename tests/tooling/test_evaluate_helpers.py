@@ -166,3 +166,25 @@ def test_omlx_anrop_tankande_av_och_matning(monkeypatch):
     assert sent["body"]["max_tokens"] == 300
     assert r["input_tokens"] == 100 and r["output_tokens"] == 50 and r["cost_usd"] is None
     assert r["local"]["truncated_output"] is True and r["local"]["process_footprint_gb"] == 23.0
+
+
+def test_complete_judging_bedomer_bara_svar_utan_giltig_bedomning(tmp_path, monkeypatch):
+    import json
+    from tooling.skillverket import core, evaluate as ev
+    s = next(x for x in core.discover_skills() if x.id == "motessammanfattning")
+    case = core.load_yaml(s.path / "tests" / "cases.yaml")["cases"][0]
+    ok = {"skill": s.id, "case": case["id"], "type": case["type"], "condition": "skill", "repeat": 1, "answer": "a",
+          "checks": [], "verdict": {"expected": [], "forbidden": []}, "passed": True}
+    judge_failed = {**ok, "condition": "baseline", "verdict": {"error": "limit"}, "passed": False}
+    no_answer = {"skill": s.id, "case": case["id"], "type": case["type"], "condition": "skill", "repeat": 2, "error": "limit", "passed": False}
+    src = tmp_path / "2026-12-14-100000-omlx-X.json"
+    src.write_text(json.dumps({"date": "2026-12-14", "provider": "omlx", "model": "X", "judge": "claude-cli:sonnet",
+                               "environment": {"server": "omlx"}, "results": [ok, judge_failed, no_answer]}), encoding="utf-8")
+    calls = []
+    monkeypatch.setattr(ev, "judge", lambda *a, **k: calls.append(a[:2]) or {"expected": [], "forbidden": []})
+    monkeypatch.setattr(ev.core, "ROOT", tmp_path)
+    assert ev.complete_judging(src, {s.id: s}, 2) == 0
+    out = json.loads(next((tmp_path / "tests" / "comparative" / "runs").glob("*.json")).read_text(encoding="utf-8"))
+    assert calls == [("claude-cli", "sonnet")]
+    assert out["environment"] == {"server": "omlx"} and out["judging_completed_from"] == src.name
+    assert [ev.is_valid(r) for r in out["results"]] == [True, True, False]

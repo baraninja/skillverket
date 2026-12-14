@@ -472,6 +472,41 @@ def estimate(skills, conditions, repeats, model):
     return {"calls": calls, "input_tokens_est": tin, "output_tokens_est": tout, "usd_est": round(usd, 2), "price_basis": [pin, pout]}
 
 
+def complete_judging(src: Path, by_id: dict, workers: int) -> int:
+    """Bedöm de svar i en råfil som saknar giltig bedömning, med filens egen bedömare. Modellsvaren körs inte om.
+
+    Rader där modellen själv inte svarade lämnas som fel (kör dem med --resume). Resultatet skrivs som en ny råfil
+    med samma metadata och fältet ``judging_completed_from``."""
+    d = json.loads(src.read_text(encoding="utf-8"))
+    jprov, jmodel = d["judge"].split(":", 1)
+    todo = [i for i, r in enumerate(d["results"]) if r.get("answer") and not is_valid(r) and r["skill"] in by_id]
+    no_answer = sum(1 for r in d["results"] if not r.get("answer"))
+    print(f"Kompletterar bedömningen: {len(todo)} svar bedöms med {d['judge']}, {no_answer} rader saknar svar och lämnas.", flush=True)
+
+    def job(i):
+        r = d["results"][i]
+        s = by_id[r["skill"]]
+        c = next(x for x in core.load_yaml(s.path / "tests" / "cases.yaml")["cases"] if x["id"] == r["case"])
+        checks = run_checks(r["answer"], c.get("checks"))
+        verdict = judge(jprov, jmodel, c, user_prompt(s, c), r["answer"], is_method_skill(s))
+        kept = {k: v for k, v in r.items() if k != "error"}
+        return i, {**kept, "checks": checks, "verdict": verdict, "passed": case_passed(checks, verdict)}
+
+    results = list(d["results"])
+    with cf.ThreadPoolExecutor(max_workers=workers) as ex:
+        for n, (i, r) in enumerate(ex.map(job, todo), 1):
+            results[i] = r
+            err = (r.get("verdict") or {}).get("error")
+            print(f"[{n}/{len(todo)}] {r['skill']} {r['case']} {r['condition']}: {'GODKÄND' if r['passed'] else 'EJ GODKÄND'}{' (fel: ' + str(err)[:80] + ')' if err else ''}", flush=True)
+    parts = src.stem.split("-", 4)
+    name = f"{dt.date.today().isoformat()}-{dt.datetime.now().strftime('%H%M%S')}-{parts[4] if len(parts) > 4 else src.stem}.json"
+    core.dump_json({**d, "summary": summarize(results), "results": results, "judging_completed_from": src.name},
+                   core.ROOT / "tests" / "comparative" / "runs" / name)
+    left = sum(1 for r in results if not is_valid(r))
+    print(f"Skrev {name}: {len(results) - left} giltiga rader, {left} kvar med fel.", flush=True)
+    return 0
+
+
 def main(argv: list[str]) -> int:
     p = argparse.ArgumentParser(prog="skillverket eval")
     p.add_argument("--skills", nargs="*", help="skill-id:n (standard: alla)")
@@ -493,10 +528,12 @@ def main(argv: list[str]) -> int:
     p.add_argument("--from-raw", default=None, help="spara och rapportera från en befintlig råfil, utan nya modellanrop")
     p.add_argument("--rejudge", default=None, help="befintlig råfil vars svar bedöms om med --judge-model (svaren körs inte om)")
     p.add_argument("--sample", type=int, default=None, help="med --rejudge: antal svar per falltyp och villkor (standard: alla)")
+    p.add_argument("--complete-judging", default=None,
+                   help="råfil där bedömaren föll bort (t.ex. användningsgräns): bedöm bara svar som saknar giltig bedömning, med filens egen bedömare; svaren körs inte om")
     p.add_argument("--note", default=None, help="kort anmärkning som följer med resultatfilerna (t.ex. vilken principversion som testades)")
     a = p.parse_args(argv)
-    if sum(bool(x) for x in (a.from_raw, a.rejudge)) > 1:
-        raise SystemExit("--from-raw och --rejudge kan inte kombineras")
+    if sum(bool(x) for x in (a.from_raw, a.rejudge, a.complete_judging)) > 1:
+        raise SystemExit("--from-raw, --rejudge och --complete-judging kan inte kombineras")
     LOCAL.update({"num_ctx": a.num_ctx, "think": a.think, "seed": a.seed})
     if a.save and (a.provider in ("ollama", "omlx") or (a.from_raw and json.loads(Path(a.from_raw).read_text(encoding="utf-8")).get("provider") in ("ollama", "omlx"))):
         # Statusnivåerna gäller referensmodellen; lokala modellers resultat redovisas i docs/testresultat/, inte i tests/results/.
@@ -529,6 +566,9 @@ def main(argv: list[str]) -> int:
         raise SystemExit("lokala modeller bedöms med samma bedömare som övriga körningar: ange --judge-provider (t.ex. claude-cli)")
     rng = random.Random(42)
     by_id = {s.id: s for s in skills}
+
+    if a.complete_judging:
+        return complete_judging(Path(a.complete_judging), by_id, a.workers)
 
     orig = None
     if a.rejudge:
