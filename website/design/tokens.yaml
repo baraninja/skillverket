@@ -42,6 +42,8 @@ color:
   danger-soft:   ["#f8e4e1", "#351a17"]
   info:          ["#24557a", "#9cc4e6"]
   info-soft:     ["#e2ecf4", "#162433"]
+  chart-base:    ["#a06a12", "#c4861c"]   # dataserie: utan skill (validerad med dataviz-validatorn mot surface)
+  chart-skill:   ["#358a63", "#45ad79"]   # dataserie: med skill
   # Kod
   code-bg:       ["#18221e", "#0a100d"]
   code-ink:      ["#e8efe9", "#e2e9e3"]

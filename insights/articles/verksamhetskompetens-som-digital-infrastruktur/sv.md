@@ -4,7 +4,7 @@ slug: verksamhetskompetens-som-digital-infrastruktur
 summary: Diskussionen om AI i offentlig sektor handlar mest om vilken modell som ska köpas in. Den här artikeln argumenterar för att den strukturerade, förvaltade verksamhetskompetensen kan vara en lika viktig investering – och redovisar vad som talar emot.
 ---
 
-Den här artikeln är tredje delen i serien *Testa, förstå, tillämpa*. Den första delen redovisar Skillverkets tester av mindre och större modeller, den andra diskuterar varför strukturerade arbetsmetoder kan fungera som en beräkningsmässig genväg. Här handlar det om vad det kan betyda för organisationer. Texten är ett perspektiv: den skiljer på vad som är belagt, vad som är tolkning och vad som är hypotes.
+Den här artikeln är tredje delen i serien *Testa, förstå, tillämpa*. [Den första delen](insikt:nar-mindre-modell-overtraffar-storre) redovisar Skillverkets tester av mindre och större modeller, [den andra](insikt:skills-som-berakningsmassig-genvag) diskuterar varför strukturerade arbetsmetoder kan fungera som en beräkningsmässig genväg. Här handlar det om vad det kan betyda för organisationer. Texten är ett perspektiv: den skiljer på vad som är belagt, vad som är tolkning och vad som är hypotes.
 
 ## Organisationens viktigaste AI-tillgång kanske inte är AI-modellen
 
@@ -35,7 +35,7 @@ Skillverkets katalog visar hur det kan se ut i praktiken. [Tjänsteskrivelse](sk
 
 Andra exempel är [statistisk analys](skill:statistisk-analys), [kommunanalys](skill:kommunanalys), [utredningsmetodik](skill:utredningsmetodik), [intern kontroll](skill:intern-kontroll), [kompetensförsörjningsanalys](skill:kompetensforsorjningsanalys) och [verksamhetsplanering](skill:verksamhetsplanering). Varje skill har mellan 10 och 14 testfall som beskriver vad ett bra svar ska innehålla och vad det inte får innehålla.
 
-Det finns forskningsstöd för idén att skilja modellens allmänna förmåga från ett externt kunskapslager. Lewis med flera visade att språkmodeller med tillgång till ett externt minne presterade bättre på kunskapsintensiva uppgifter,[@lewis] och Atlas-studien visade att en modell med hämtning kunde överträffa en betydligt större modell i en frågebesvarandeuppgift – med ett kunskapsindex som dessutom kan uppdateras utan att modellen ändras.[@atlas] SkillsBench, som ännu bara finns som preprint, fann att kurerade skills i genomsnitt höjde lösningsgraden från 33,9 till 50,5 procent i 87 uppgifter, och att fokuserade skills fungerade bättre än stora heltäckande paket.[@skillsbench]
+Det finns forskningsstöd för idén att skilja modellens allmänna förmåga från ett externt kunskapslager. Lewis med flera visade att språkmodeller med tillgång till ett externt minne presterade bättre på kunskapsintensiva uppgifter,[@lewis] och Atlas-studien visade att en modell med hämtning kunde överträffa en betydligt större modell i en frågebesvarandeuppgift – med ett kunskapsindex som dessutom kan uppdateras utan att modellen ändras.[@atlas] SkillsBench, som ännu bara finns som preprint, fann att kurerade skills i genomsnitt höjde lösningsgraden från 33,9 till 50,5 procent i 87 uppgifter, och att uppgifter med en till tre skills förbättrades mer än uppgifter med fyra eller fler.[@skillsbench]
 
 ## Två kompletterande investeringsstrategier
 

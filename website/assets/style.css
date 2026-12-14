@@ -610,3 +610,8 @@ html:not(.js) .js-only { display: none !important; }
 @media print { .ins-side, .ins-related, header.site, footer.site { display: none; } }
 .ins-head h1, .ins-prose h2 { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: normal; word-break: normal; }
 @media (max-width: 520px) { .ins-head h1 { font-size: 1.7rem; line-height: 1.15; } .ins-prose h2 { font-size: var(--fs-xl); } .ins-fig { padding: var(--s-2); margin-inline: calc(var(--s-2) * -1); } }
+.ins-data { margin-top: var(--s-3); font-size: var(--fs-sm); }
+.ins-data summary { cursor: pointer; font-weight: 600; color: var(--link); }
+.ins-data table { margin-top: var(--s-2); border-collapse: collapse; width: 100%; max-width: 36rem; }
+.ins-data th, .ins-data td { text-align: left; padding: .3rem .6rem; border-bottom: 1px solid var(--line); }
+.ins-data th[scope=colgroup] { color: var(--ink-3); font-size: var(--fs-xs); padding-top: .7rem; }

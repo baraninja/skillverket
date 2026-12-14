@@ -155,3 +155,13 @@ def test_produktion_stoppar_utkast(tmp_path):
     (site / "x" / "index.html").write_text('<article data-draft="1"></article>', encoding="utf-8")
     assert deploy.prepare("production", site=site) == 1
     assert deploy.prepare("dev", site=site) == 0
+
+
+def test_datadiagram_laser_vardena_ur_testrapporterna():
+    from tooling.skillverket import insights_figures as f
+    rows = {r[0]: r for r in f.md_table("2026-12-11-sonnet-alla-skills.md", "## Fynd 2")}
+    assert f.frac(rows["utanfor-syfte"][1]) == (7, 92) and f.frac(rows["utanfor-syfte"][2]) == (84, 92)
+    svg = f.figure("modeller", "sv")
+    assert "Claude Haiku: 9 → 64 %" in svg and "Claude Sonnet: 38 → 88 %" in svg and "<table>" in svg
+    assert "Outside the scope: 8 → 91 %" in f.figure("falltyper", "en")
+    assert "INTE MÄTDATA" in f.figure("budgetkurva", "sv") and "påhittade" in f.figure("budget", "sv")

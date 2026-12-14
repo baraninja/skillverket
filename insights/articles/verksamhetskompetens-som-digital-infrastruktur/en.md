@@ -4,7 +4,7 @@ slug: organizational-expertise-as-digital-infrastructure
 summary: Most discussion of AI in the public sector is about which model to buy. This article argues that structured, maintained organizational expertise may be an equally important investment – and sets out what speaks against it.
 ---
 
-This article is the third part of the series *Test, understand, apply*. The first part reports Skillverket's tests of smaller and larger models; the second discusses why structured working methods may act as a computational shortcut. This part asks what that could mean for organizations. It is a perspective piece, and it separates what is established from what is interpretation and what is hypothesis.
+This article is the third part of the series *Test, understand, apply*. [The first part](insikt:nar-mindre-modell-overtraffar-storre) reports Skillverket's tests of smaller and larger models; [the second](insikt:skills-som-berakningsmassig-genvag) discusses why structured working methods may act as a computational shortcut. This part asks what that could mean for organizations. It is a perspective piece, and it separates what is established from what is interpretation and what is hypothesis.
 
 ## An organization's most important AI asset may not be the model
 
@@ -35,7 +35,7 @@ Skillverket's catalogue shows what this can look like in practice. The skill for
 
 Further examples include [statistical analysis](skill:statistisk-analys), [municipal comparison](skill:kommunanalys), [inquiry methodology](skill:utredningsmetodik), [internal control](skill:intern-kontroll), [workforce planning](skill:kompetensforsorjningsanalys) and [operational planning](skill:verksamhetsplanering). Each skill has between 10 and 14 test cases describing what a good answer should contain and what it must not contain. The skills are written for Swedish public administration and are currently available in Swedish.
 
-There is research support for separating a model's general capability from an external knowledge layer. Lewis and colleagues showed that language models with access to an external memory performed better on knowledge-intensive tasks,[@lewis] and the Atlas study showed that a model with retrieval could outperform a much larger model on a question-answering task – with a knowledge index that can be updated without changing the model.[@atlas] SkillsBench, so far available only as a preprint, found that curated skills raised the average task resolution rate from 33.9 to 50.5 per cent across 87 tasks, and that focused skills worked better than large comprehensive packages.[@skillsbench]
+There is research support for separating a model's general capability from an external knowledge layer. Lewis and colleagues showed that language models with access to an external memory performed better on knowledge-intensive tasks,[@lewis] and the Atlas study showed that a model with retrieval could outperform a much larger model on a question-answering task – with a knowledge index that can be updated without changing the model.[@atlas] SkillsBench, so far available only as a preprint, found that curated skills raised the average task resolution rate from 33.9 to 50.5 per cent across 87 tasks, and that tasks with one to three skills improved more than tasks with four or more.[@skillsbench]
 
 ## Two complementary investment strategies
 
