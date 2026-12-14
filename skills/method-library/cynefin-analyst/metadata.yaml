@@ -1,5 +1,5 @@
 id: cynefin-analyst
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Cynefinanalys
   en: Cynefin Analyst
@@ -43,4 +43,5 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: '2026-12-14', change: "Deepened testing (5 repeats, Opus re-judging, held-out cases): acute crises placed as chaotic or edge of chaos; an explicit verdict on a placement the user has made comes first; sound plans get a short confirmation; routing names skills by id."}
   - {version: 0.1.0, date: '2026-12-13', change: "First version. Implements the method entry cynefin. Trademark note added; framework described in own words from published sources."}

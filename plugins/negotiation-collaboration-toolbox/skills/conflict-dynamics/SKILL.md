@@ -4,7 +4,7 @@ description: Analyses how a conflict works and what kind of help it needs, using
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: "0.1.1"
   language: en
 ---
 
@@ -33,6 +33,8 @@ Helps a manager, team member, facilitator or partner organisation understand a c
 3. **Describe behaviour, not character.** Base the stage assessment on observable signs (who talks to whom, camps, threats, sabotage), not on labels for people.
 4. **The skill supports; it does not replace.** Name when HR, occupational health services, safety representatives, a mediator or management must be involved, and say it plainly when the signs point there. The employer's responsibility stays with the employer.
 5. **No manufactured drama.** If the situation is an ordinary disagreement handled reasonably, say so. Conflict is not always a problem.
+6. **Sound plans get a short confirmation.** When the user's own assessment and plan already fit the stage, confirm specifically why – the signs support the stage, and the chosen intervention matches what the parties can still do themselves – and give at most two or three minor additions.
+7. **Route substance early.** When a conflict is early-stage and mainly about a negotiable substantive issue, keep the conflict analysis short, make `principled-negotiation` the next step and say what it adds (interests, options, fair criteria). Do not write the negotiation plan.
 
 ## Modes
 
@@ -51,9 +53,9 @@ Details, signs per stage and intervention table: `references/method.md`.
 2. **The conflict in brief.** Parties (by role), the issue as each side might see it, duration, key events, what has been tried.
 3. **Red flags first.** Check for signs that take the matter out of the skill's scope: bullying or harassment, discrimination, threats, violence, serious ill health. If present, say so first and name who must be involved.
 4. **Escalation stage.** Place the conflict in Glasl's three phases and give a stage *range* with the observable signs. Note if parties seem to be at different stages.
-5. **Handling styles.** Which of the five dual-concern styles each party appears to use, and whether it fits the situation (importance of the issue, of the relationship, time, power).
+5. **Handling styles.** Name which of the five dual-concern styles (competing, collaborating, compromising, avoiding, accommodating) each party appears to use, by name, and whether it fits the situation (importance of the issue, of the relationship, time, power).
 6. **Constructive or destructive.** What reinforces the conflict (enemy images, coalitions, competing incentives, unclear roles, scarce resources) and what dampens it.
-7. **Intervention.** Match to the stage: self-help and direct conversation; manager-led conversation; facilitation; mediation by a trained, neutral third party; and at high stages decision, intervention and protection. Name who should be involved.
+7. **Intervention.** Match to the stage: self-help and direct conversation; manager-led conversation; facilitation; mediation by a trained, neutral third party; and at high stages decision, intervention and protection. Name who should be involved, and say in a sentence why the recommended level fits the stage (for example, at early stages the parties can still solve it themselves with support). From the win–lose phase onward, separate the relationship work (trust, the parties' images of each other, how they communicate) from the substantive issue (resources, roles, rules), and say who leads each – mixing them is a common reason why attempts fail.
 8. **Next steps and follow-up.** Two to four concrete steps, who does what, and signs that would show further escalation.
 
 ## Output format
@@ -75,6 +77,8 @@ Standard plus escalation timeline, structural drivers, an intervention plan with
 - **Do not pathologise.** A sharp disagreement on stage 1–2 is often healthy. Recommend lighter steps for lighter conflicts.
 
 ## Combining with other methods
+
+When the next step is something another skill covers – preparing a conversation, negotiating the substance, a multi-party process – name that skill by id and say in one line what it adds. Give the outline here, not the other skill's full output.
 
 - `difficult-conversation-planning` – to prepare the conversation that low-stage conflicts need.
 - `principled-negotiation` – when the conflict centres on a negotiable substantive issue.

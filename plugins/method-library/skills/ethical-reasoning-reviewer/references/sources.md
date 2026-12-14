@@ -39,4 +39,4 @@ Cite a source only for what it is listed as supporting, and check the original b
   - Supports: Proposes a sequence – recognise the ethical issue, get the facts (including stakeholders and options), evaluate alternative actions through the lenses, choose an option and test it, then implement and reflect on the outcome
   - Limitation: Page read in this session. A teaching and practice tool from a US university centre; not empirically evaluated, and not tied to Swedish public law.
 
-Applies to version 0.1.0 (2026-12-13).
+Applies to version 0.1.1 (2026-12-14).

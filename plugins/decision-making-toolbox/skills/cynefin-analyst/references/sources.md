@@ -28,4 +28,4 @@ Cite a source only for what it is listed as supporting, and check the original b
   - Limitation: Repository record and secondary descriptions read; full PDF not read in this session. Some catalogues give 2020 as the year.
   - Verification status: partially-verified – check the claim.
 
-Applies to version 0.1.0 (2026-12-13).
+Applies to version 0.1.1 (2026-12-14).

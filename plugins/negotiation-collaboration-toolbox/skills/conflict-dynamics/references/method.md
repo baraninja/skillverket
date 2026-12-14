@@ -13,6 +13,7 @@
 
 | Perspective | Source | Evidence status |
 |---|---|---|
+| Separating people from the problem | Roger Fisher & William Ury, *Getting to Yes* (1981) | Practice recommendation from negotiation research; see `principled-negotiation` |
 | Escalation stages | Friedrich Glasl, *Konfliktmanagement* (1980, many later editions); English introduction *Confronting Conflict* (1999) | Model from consulting practice; widely used in mediation; little empirical testing |
 | Conflict-handling styles | Kenneth W. Thomas, "Conflict and conflict management" (1976), building on Blake & Mouton's managerial grid (1964) | Dual concern theory has meta-analytic support in negotiation research (De Dreu, Weingart & Kwon 2000) |
 | Constructive vs destructive conflict | Morton Deutsch, *The Resolution of Conflict* (1973) | Theory grounded in experimental research on cooperation and competition, largely laboratory-based |
@@ -36,6 +37,8 @@ Glasl deliberately pictures escalation as a staircase *downwards*: each step dow
 | | 9 Together into the abyss | Destroying the other even at the cost of oneself | Power intervention; protection of people |
 
 Use: assess the stage from signs, give a range, and note asymmetry (one party may be further down than the other). In workplaces, stages 4 and above almost always need outside help – HR, occupational health services, an external facilitator or a mediator – and from stage 6 the employer usually needs to decide and act. The table is an aid to judgement; Glasl's own intervention scheme is more detailed.
+
+**Relationship and substance.** From the win–lose phase, attempts often fail because the parties' images of each other and the substantive issue are handled in the same meeting. Separate the relationship work (perceptions, communication, trust) from the substantive negotiation (resources, roles, rules), in line with the principle of separating the people from the problem (Fisher & Ury 1981; see `principled-negotiation`). This is a practice recommendation, not an empirical finding about Glasl's stages.
 
 ## 3. The dual concern model – five styles
 

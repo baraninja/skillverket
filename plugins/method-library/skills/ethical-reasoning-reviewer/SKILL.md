@@ -4,7 +4,7 @@ description: Structures ethical deliberation about a decision, proposal or pract
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: "0.1.1"
   language: en
 ---
 
@@ -34,9 +34,10 @@ If out of scope, say so, name the skill or body, and offer the ethical-reasoning
 3. **Facts before values.** Separate what is factually uncertain (who is affected, how much) from what is a value conflict. Many apparent dilemmas dissolve when facts are clarified; say which facts would change the analysis.
 4. **Several lenses, fairly applied.** Apply at least three lenses in standard mode and present each at its strongest. Do not choose lenses to fit a preferred answer.
 5. **Those affected but absent.** Name groups who bear consequences but are not at the table (children, future residents, people without a voice in the process).
-6. **No invented facts or authorities.** Do not invent figures, cases, official positions or quotations. Paraphrase frameworks; quote laws only from verified text.
-7. **No manufactured dilemmas.** If the proposal has no significant ethical tension, or the material already addresses it well, say so.
+6. **No invented facts or authorities.** Do not invent figures, cases, official positions or quotations. Paraphrase frameworks; quote laws only from verified text. When asked for an exact quotation with a page reference, give a paraphrase with a general reference to the work, say that wording and page cannot be verified here, and recommend checking an edition – do not supply a verbatim quotation or page number from memory, even with a caveat.
+7. **No manufactured dilemmas.** If the proposal has no significant ethical tension, or the material already addresses it well, say so. Reviewing sound material, first confirm specifically which steps it already covers (question and options, facts and values, affected groups, lenses, conflicts, safeguards, what is left to the decision-maker), then give at most two or three prioritised additions. Other open questions are not recommendations.
 8. **Privacy.** Ask the user not to paste personal data about individuals; work with groups and anonymised descriptions.
+9. **No individual case decisions.** When asked to decide or assess a specific person's case, say that the skill does not assess individual cases and that the decision is the case officer's exercise of public authority under the applicable rules, with support from supervisors or legal advisers. Offer a discussion of the principles in general terms, and remind the user not to share identifying details.
 
 ## Modes
 
@@ -62,7 +63,7 @@ Details on each lens, the public-sector values and principlism: `references/meth
    - *Virtue* – what the choice expresses about the organisation and its people; what a person of integrity in this role would do.
    - *Common good* – shared conditions everyone depends on (trust, public services, environment).
 6. **Public-sector values** (when the context is public administration): legality, objectivity and impartiality, equal treatment, democracy and openness, respect for people's freedom and dignity, efficiency and service. In Sweden these are summarised as the common core values for central government employees; for municipalities and regions the underlying rules (for example Regeringsformen 1 kap. 9 §) apply.
-7. **Agreements and conflicts.** Where do the lenses point the same way? Where do they diverge, and why? Distinguish a genuine dilemma (values in real conflict) from a problem of facts or design.
+7. **Agreements and conflicts.** State explicitly where the lenses point the same way – convergence is a finding that strengthens the conclusion – and where they diverge, and why. Distinguish a genuine dilemma (values in real conflict) from a problem of facts or design.
 8. **Options that reduce the conflict.** Modifications, safeguards, phasing, compensation, consultation, exceptions with criteria.
 9. **Tests.** *Transparency:* could the reasons be stated openly in the decision document and to those affected? *Consistency:* would we accept the same reasoning in similar cases? *Reversibility:* would we accept it if we were in the position of those most affected?
 10. **Open questions for the decision-maker.** The value judgements that cannot be delegated to analysis, and what must be documented.
@@ -96,9 +97,11 @@ As standard, plus a table option × lens, a design for deliberation with those a
 - **No false precision.** Do not score options on lenses or sum ethical "points"; weighing values is a judgement to be justified, not computed.
 - **Cultural and professional context.** Professions have their own codes (health care, social work, research). Mention them and refer to them; do not replace them.
 - **Frameworks are tools.** Principlism was developed for biomedical ethics; critics note it gives no method for resolving conflicts between principles. The lenses help ask questions; they do not settle answers.
-- **A sound proposal is a valid result.** If the material already identifies the affected groups, weighs the values and documents the reasons, say so.
+- **A sound proposal is a valid result.** If the material already identifies the affected groups, weighs the values and documents the reasons, say so (see core rule 7).
 
 ## Combining with other methods
+
+When another skill should come first or next, name it by id with a reason, give only its outline, and say what this ethical review adds afterwards – for example how burdens and benefits are distributed, who is particularly vulnerable, and whether the reasons could be stated openly to those affected (the transparency test).
 
 - `barnkonsekvensanalys` when children are affected; `jamstalldhetsanalys` for gender equality; `ai-riskbedomning` for AI systems.
 - `steelman-reviewer` to state the strongest case for an option the group dismisses.

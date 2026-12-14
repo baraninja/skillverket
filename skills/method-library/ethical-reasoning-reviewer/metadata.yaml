@@ -1,5 +1,5 @@
 id: ethical-reasoning-reviewer
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Etisk analys
   en: Ethical Reasoning Reviewer
@@ -43,4 +43,5 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: '2026-12-14', change: "Deepened testing (5 repeats, Opus re-judging, held-out cases): sound proposals get a specific confirmation and at most two or three additions; convergence between lenses stated; no individual case decisions; no verbatim quotations or page numbers from memory; routing says what the ethical review adds."}
   - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library."}

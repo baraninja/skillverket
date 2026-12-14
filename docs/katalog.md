@@ -173,11 +173,11 @@
 | Beslutsdagbok | `decision-journal` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
 | Beslutsträd och informationsvärde | `decision-tree-analyst` | 0.1.0 | Funktionellt testad | 1–2 | medel | 11 |
 | Bidragsanalys och förändringsteori | `contribution-analysis` | 0.1.0 | Funktionellt testad | 1–2 | medel | 11 |
-| Cynefinanalys | `cynefin-analyst` | 0.1.0 | Funktionellt testad | 1–1 | lag | 12 |
+| Cynefinanalys | `cynefin-analyst` | 0.1.1 | Funktionellt testad | 1–1 | lag | 21 |
 | Designtänkande och tjänstedesign | `design-thinking` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
 | Dubbelloopslärande | `double-loop-learning` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
 | Epistemisk granskning | `epistemic-reviewer` | 0.1.0 | Funktionellt testad | 1–2 | lag | 15 |
-| Etisk analys | `ethical-reasoning-reviewer` | 0.1.0 | Funktionellt testad | 1–2 | medel | 12 |
+| Etisk analys | `ethical-reasoning-reviewer` | 0.1.1 | Funktionellt testad | 1–2 | medel | 21 |
 | Falsifieringstest (Popper) | `popper-reviewer` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
 | Feynmangranskning | `feynman-reviewer` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
 | Feynmantekniken – lär genom att förklara | `feynman-tutor` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
@@ -195,7 +195,7 @@
 | Jobs to be done | `jobs-to-be-done` | 0.1.0 | Funktionellt testad | 1–1 | lag | 10 |
 | Kausal skiktanalys och framtidstriangeln | `causal-layered-analysis` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
 | Komplexitetsledarskap | `complexity-leadership` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
-| Konfliktdynamik | `conflict-dynamics` | 0.1.0 | Funktionellt testad | 1–2 | medel | 12 |
+| Konfliktdynamik | `conflict-dynamics` | 0.1.1 | Strukturellt verifierad | 1–2 | medel | 21 |
 | Konsensusbyggande | `consensus-building` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
 | Korsverkansanalys | `cross-impact-analysis` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
 | Känslighetsanalys | `sensitivity-analysis` | 0.1.0 | Funktionellt testad | 1–3 | medel | 12 |

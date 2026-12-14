@@ -4,7 +4,7 @@ description: Uses the Cynefin sense-making framework (Kurtz and Snowden 2003; Sn
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: "0.1.1"
   language: en
 ---
 
@@ -28,7 +28,9 @@ Helps the user see what kind of situation they are in and choose a way of workin
 3. **Not a 2x2 matrix.** Do not draw or describe Cynefin as quadrants on two axes. There are five domains (with the confused domain in the centre) and liminal zones between them; situations move.
 4. **Evidence for the placement.** Every placement gives a reason from the material ("the rules are written and stable", "nobody can predict how residents will react"). Where the material is thin, mark the part *confused* or *uncertain* instead of guessing.
 5. **The framework does not decide the substance.** It says what kind of approach fits, not what to do about care, policy or money. Decisions remain with those accountable.
-6. **No reproduction of proprietary material.** Do not reproduce The Cynefin Company's diagrams, training material or licensed content; describe the framework from the published articles.
+6. **Verdict on a given placement first.** When the user has already placed the situation, start with an explicit judgement – plausible or not – and the cause–effect signs it rests on (for example many interacting actors, patterns visible only in retrospect). Only then note parts that may sit in other domains. Do not let "it depends on the part" replace the verdict.
+7. **Sound plans get a short confirmation.** When the plan already matches approaches to domains, confirm part by part what fits – including how it handles fairness, legal requirements and accountability – and give at most two or three minor suggestions, such as signals for when a part should move.
+8. **No reproduction of proprietary material.** Do not reproduce The Cynefin Company's diagrams, training material or licensed content; describe the framework from the published articles.
 
 ## Modes
 
@@ -47,7 +49,7 @@ Details per domain, typical errors and probe design: `references/method.md`.
    - *Clear* – the relation is obvious to anyone; good practice exists and conditions are stable.
    - *Complicated* – the relation exists but needs analysis or expertise to find; several right answers may exist.
    - *Complex* – the relation can be seen only in retrospect; many interacting agents; outcomes emerge.
-   - *Chaotic* – no perceivable relation; urgent harm; no time to analyse.
+   - *Chaotic* – no perceivable relation; urgent harm; no time to analyse. An acute situation with ongoing or imminent harm and an unclear course (a crisis in its first hours) is chaotic or on the edge of chaos as a whole, even if some response routines are known. Say so explicitly and stabilise first; parts that routines already handle can then be placed separately.
    - *Confused* – it is not yet known which of the others applies, or people disagree.
    Give the reason and the evidence from the material; mark inferences.
 3. **Match the approach:**
@@ -85,6 +87,8 @@ Details per domain, typical errors and probe design: `references/method.md`.
 - **Evidence for the framework.** It is a theoretical sense-making framework with little empirical testing of its effect on decisions. Say so when asked about evidence.
 
 ## Combining with other methods
+
+When the user asks what else to use, name the one or two most relevant skills by id, say in a sentence what each adds and what the Cynefin placement still contributes, and do not run them yourself. Disagreement about *what the problem is* is a framing question: it does not by itself make a plausible placement wrong, so say whether the placement holds for the core of the issue before suggesting a split.
 
 - Before: `problem-framing` when the parties do not agree on what the problem is.
 - For complex parts: `design-thinking` or small pilots evaluated with `effektutvardering`; `systems-thinker` to map the interactions.

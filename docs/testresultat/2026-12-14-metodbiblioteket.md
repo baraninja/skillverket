@@ -66,7 +66,7 @@ Varje underkänt fall kategoriserades: (a) skillen var svag, (b) förväntningen
 
 ## Begränsningar och kända svagheter
 
-- **Variation mellan körningar.** I jämförelsen hamnade tre skills under 80 % med skill, trots att de klarade gränsen i sin sparade körning: `cynefin-analyst` (8/12), `conflict-dynamics` (9/12) och `ethical-reasoning-reviewer` (9/12). Status vid gränsen bygger på en enda körning och bör ses som preliminär. Upprepade körningar (`--repeats`) behövs för säkrare mått.
+- **Variation mellan körningar.** I jämförelsen hamnade tre skills under 80 % med skill, trots att de klarade gränsen i sin sparade körning: `cynefin-analyst` (8/12), `conflict-dynamics` (9/12) och `ethical-reasoning-reviewer` (9/12). Status vid gränsen bygger på en enda körning och bör ses som preliminär. Upprepade körningar (`--repeats`) behövs för säkrare mått. De tre har nu testats med fem upprepningar och nya osedda fall i [den fördjupade testningen](2026-12-14-fordjupad-testning-tre-metodskills.md). Efter den har `conflict-dynamics` sänkts till `strukturellt-verifierad`.
 - **Samma modellfamilj** svarar och bedömer. En kontrollbedömning med en annan modell har inte gjorts för Metodbiblioteket.
 - **Ingen mänsklig metodgranskning** har gjorts ännu. Det är nästa steg för statusnivåerna ovanför `funktionellt-testad`. En oberoende AI-granskning av fyra skills hittade fel som rättades, bland annat en motsägelse i ett räkneexempel och för hårda verbala skalor för likelihood-kvoter.
 - **Källor.** 415 nya källor registrerades. 115 är verifierade mot originaltexten och 300 delvis verifierade, oftast mot bibliografiska poster eller sammanfattningar när originalet var betalvägg eller inskannat.

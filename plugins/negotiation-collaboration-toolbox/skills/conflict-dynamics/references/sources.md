@@ -48,6 +48,10 @@ Cite a source only for what it is listed as supporting, and check the original b
   - Supports: Links the escalation stage to the type of intervention that can still help, from self-help and facilitation at low stages to mediation, arbitration or power intervention at high stages
   - Limitation: Model developed from consulting practice; it has been little tested empirically. German Wikipedia summary and Open Library record checked in this session; book not read.
   - Verification status: partially-verified – check the claim.
+- **Getting to Yes: Negotiating Agreement Without Giving In**, 1st edition 1981; 2nd edition 1991 (Penguin); 3rd edition 2011. Roger Fisher and William Ury (Bruce Patton, editor; co-author from the 2nd edition 1991), Harvard Negotiation Project – Houghton Mifflin, Boston (1981) – https://www.pon.harvard.edu/history-of-the-harvard-negotiation-project/
+  - Supports: Presents principled negotiation (negotiation on the merits) as an alternative to positional bargaining, built on four elements – separate the people from the problem, focus on interests not positions, invent options for mutual gain, insist on using objective criteria
+  - Supports: Introduces BATNA, the best alternative to a negotiated agreement, as the standard against which any proposed agreement should be measured
+  - Limitation: Prescriptive practitioner book based on the Harvard Negotiation Project's experience, not an empirical study. Bibliographic record (Open Library) and the Program on Negotiation's history and BATNA pages checked in this session; book not re-read in full. Contains no ZOPA concept.
 - **Confronting Conflict: A First-Aid Kit for Handling Conflict**. Friedrich Glasl – Hawthorn Press, Stroud (1999)
   - Supports: English-language introduction to Glasl's escalation stages and to self-help for people involved in conflicts
   - Limitation: Popular introduction; bibliographic record (Open Library) checked, book not read in this session.
@@ -61,4 +65,4 @@ Cite a source only for what it is listed as supporting, and check the original b
   - Supports: The instrument is a commercial product - the name TKI is used with the ® mark by The Myers-Briggs Company
   - Limitation: Publisher information, not independent research on the instrument's validity.
 
-Applies to version 0.1.0 (2026-12-13).
+Applies to version 0.1.1 (2026-12-14).

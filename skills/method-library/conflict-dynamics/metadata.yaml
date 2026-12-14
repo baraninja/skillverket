@@ -1,5 +1,5 @@
 id: conflict-dynamics
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Konfliktdynamik
   en: Conflict Dynamics
@@ -28,13 +28,13 @@ capability:
 risk:
   class: medel
   notes: Concerns personnel matters and may involve sensitive personal data. The skill reminds users not to paste identifiable personal data, works with roles, treats one account as provisional, does not assess individuals or apportion blame, and refers bullying, harassment, threats and formal personnel matters to the employer's procedures, HR, safety representatives and occupational health. Does not reproduce the commercial TKI.
-status: funktionellt-testad
+status: strukturellt-verifierad
 platforms:
   claude-code: paketerad
   codex: paketerad
   gemini-cli: paketerad
   m365-copilot: paketerad
-sources: [glasl-1980-konfliktmanagement, glasl-1999-confronting-conflict, thomas-1976-conflict-management, blake-mouton-1964-managerial-grid, deutsch-1973-resolution-of-conflict, de-dreu-2000-social-motives-negotiation, kilmann-diagnostics-tki, afs-2023-1-sam, afs-2023-2-osa, diskrimineringslagen-2008-567, gdpr-2016-679]
+sources: [glasl-1980-konfliktmanagement, fisher-ury-1981-getting-to-yes, glasl-1999-confronting-conflict, thomas-1976-conflict-management, blake-mouton-1964-managerial-grid, deutsch-1973-resolution-of-conflict, de-dreu-2000-social-motives-negotiation, kilmann-diagnostics-tki, afs-2023-1-sam, afs-2023-2-osa, diskrimineringslagen-2008-567, gdpr-2016-679]
 upstream: []
 related: [difficult-conversation-planning, principled-negotiation, perspective-taking, consensus-building, psychological-safety, systems-thinker, arbetsmiljoanalys, forandringsledning]
 license: CC-BY-4.0
@@ -43,4 +43,5 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: '2026-12-14', change: "Deepened testing (5 repeats, Opus re-judging, held-out cases): relationship work separated from the substantive issue from the win–lose phase (Fisher & Ury 1981); handling styles named; reason for the intervention level stated; sound plans get a short confirmation; early substantive disputes routed to principled-negotiation."}
   - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Implements conflict dynamics (Glasl, Thomas, Deutsch)."}
