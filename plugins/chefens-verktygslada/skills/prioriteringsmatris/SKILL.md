@@ -4,7 +4,7 @@ description: Stödjer transparent prioritering i offentlig verksamhet – val av
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.2.0
   language: sv
 ---
 
@@ -41,6 +41,7 @@ Vad ska prioriteras, av vem, med vilket mandat och när? Finns bindande ramar (l
 | Snabb sortering av många idéer i en workshop | Nytta/insats-matris (2×2) |
 | Krav eller leveranser inom ett givet projekt och tidsram | MoSCoW (måste, bör, kan, inte nu) |
 | Egna eller enhetens uppgifter över tid | Eisenhower (viktigt/brådskande) |
+| Tidigt skede, få och skissartade alternativ som ska förbättras och sållas | Pughmatris: jämförelse mot ett referensalternativ med bättre/lika/sämre, utan vikter (valfri variant) |
 | Ett tiotal alternativ, flera mål, behov av spårbarhet | Kriteriebaserad poängsättning med viktning |
 | Stora, omstridda beslut med många intressenter | Formell MCDA med swing-viktning, känslighetsanalys och dokumenterad process |
 | Få alternativ, ett dominerande mål | Kanske ingen matris alls – en välskriven jämförelse räcker |

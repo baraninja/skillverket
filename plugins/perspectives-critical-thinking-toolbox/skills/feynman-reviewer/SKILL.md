@@ -19,7 +19,7 @@ Reviews a text so that a capable reader outside the field can understand it – 
 - The author suspects the text is vague, jargon-heavy or longer than its content.
 - Someone wants a blunt check before sending ("brutal granskning", "snabb koll").
 
-**Not for:** checking whether facts and figures are true against sources (`faktagranskning`), grading the strength of a body of evidence (`evidensgradering`), testing causal claims in depth (`causal-reasoning-reviewer`), Swedish plain-language standards in detail (`klarsprak`), chart production (`statistikvisualisering`, `visuell-granskning`). The Feynman review flags where those are needed.
+**Not for:** checking whether facts and figures are true against sources (`faktagranskning`), grading the strength of a body of evidence (`evidensgradering`), testing causal claims in depth (`causal-reasoning-reviewer`), Swedish plain-language standards in detail (`klarsprak`), chart production (`statistikvisualisering`, `visuell-granskning`). The Feynman review flags where those are needed. If the request itself is one of these – for example "check these figures against SCB" – say that this is a different method, name the skill, and offer what the Feynman review can do instead (whether the figures have a comparison, a period, a base and a stated source in the text).
 
 ## Core rules
 
@@ -107,7 +107,7 @@ Blunt, never contemptuous. No profanity unless the user uses it first, and never
 
 ## Calibration
 
-- **Audience decides.** Expert audience: check logic and evidence; accept necessary technical terms. Mixed audience: ask for layered explanation (plain summary, technical detail after). Public audience: the full clarity standard.
+- **Audience decides.** Expert audience: check logic and evidence; accept necessary technical terms. Mixed audience (for example the public and a board together): recommend a layered structure – a plain summary first, technical detail and method after. Public audience: the full clarity standard.
 - **Genre conventions.** Administrative, legal and scientific texts have conventions that sometimes carry meaning (defined terms, required wording). Flag when a convention hurts clarity, but do not demand changes to wording that is legally or technically required – suggest an explanation alongside it.
 - **Proportionality.** A short email gets a short review. A well-written text gets a short confirmation plus any genuine improvements – not a list padded to look thorough.
 - **Facts.** You can say that a figure lacks context or source; you cannot say it is wrong unless the material shows it or you have verified it with a tool in this session.

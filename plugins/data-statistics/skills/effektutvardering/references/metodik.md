@@ -14,7 +14,7 @@ Fördjupning till SKILL.md. Huvudsaklig metodkälla är HM Treasurys *Magenta Bo
 
 ## 1. Förändringsteori och programlogik
 
-En **förändringsteori** (theory of change) beskriver hur och varför insatsen förväntas leda till önskade effekter. En **programlogik** (logic model) är den förenklade kedjan:
+En **förändringsteori** (theory of change) beskriver hur och *varför* insatsen förväntas leda till önskade effekter: de orsaksantaganden och mekanismer som ska verka, de förutsättningar som måste finnas och det sammanhang där insatsen förväntas fungera (Weiss 1995). En **programlogik** (logic model) är ett sätt att återge den, som en förenklad kedja:
 
 ```text
 Resurser → Aktiviteter → Prestationer → Kortsiktiga resultat → Långsiktiga effekter
@@ -28,10 +28,12 @@ För varje pil: vilka **antaganden** måste hålla (deltagarna kommer, coachning
 - formulera alternativa förklaringar som designen måste hantera;
 - tolka resultat: uteblev effekten för att teorin var fel (teorifel) eller för att insatsen inte genomfördes som tänkt (implementeringsfel)?
 
+**Programlogik är inte förändringsteori.** Kedjan visar *vad* som ska hända i vilken ordning; förändringsteorin säger *varför* varje led ska leda till nästa, för vem och under vilka villkor. Funnell och Rogers (2011) skiljer mellan teorin om förändring (hur förändringen uppstår, till exempel att deltagarna får tilltro till sin förmåga) och teorin om handling (hur insatsens aktiviteter ska sätta igång den). En linjär kedja kan dölja att flera faktorer måste samverka, att effekten bara uppstår i vissa sammanhang eller att det finns återkopplingar. Välj en framställning som passar insatsen – en enkel kedja räcker för enkla insatser, men vid komplicerade eller komplexa insatser behöver mekanismer, villkor och samverkande orsaker beskrivas uttryckligen. Förändringsteorin är en hypotes som ska prövas, inte ett belägg för att insatsen fungerar.
+
 Ta fram förändringsteorin tillsammans med verksamheten. Den Magenta Book rekommenderar att den görs tidigt och används genom hela utvärderingen.
 
 ### Teoribaserade ansatser
-När ingen jämförelsegrupp går att få fram kan teoribaserade ansatser (t.ex. contribution analysis, process tracing, realistisk utvärdering) pröva om det är rimligt att insatsen bidrog, genom att systematiskt samla belägg för varje länk i kedjan och pröva alternativa förklaringar. De ger inte en effektstorlek och ska redovisas som bidragsbedömningar, inte som skattade effekter.
+När ingen jämförelsegrupp går att få fram kan teoribaserade ansatser (t.ex. contribution analysis, process tracing, realistisk utvärdering) pröva om det är rimligt att insatsen bidrog, genom att systematiskt samla belägg för varje länk i kedjan och pröva alternativa förklaringar. De ger inte en effektstorlek och ska redovisas som bidragsbedömningar, inte som skattade effekter. Metodskillen `contribution-analysis` stöder bidragsanalys, och `realist-evaluation` passar när frågan är vad som fungerar för vem, under vilka omständigheter och genom vilka mekanismer. Båda bygger vidare på förändringsteorin och kan komplettera en effektutvärdering.
 
 ## 2. Utvärderingsfrågor och OECD/DAC-kriterier
 

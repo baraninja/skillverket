@@ -38,4 +38,12 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Diskonteringsmetoden uppdaterades i oktober 2026 efter Green Book Discount Rate Review 2026
   - Begränsning: Brittiska parametrar (diskonteringsränta, värderingar) gäller inte svenska förhållanden – använd metodlogiken, inte talen. 2022-utgåvan är ersatt.
 
-Gäller version 0.1.0 (2026-12-11).
+## Etablerad praxis
+
+- **Total Design: Integrated Methods for Successful Product Engineering**, 1991; method first presented in Pugh, "Concept selection – a method that works", ICED Rome 1981, pp. 497–506. Stuart Pugh, Addison-Wesley (1991)
+  - Stöder: Pugh's concept selection compares alternatives against a reference concept (datum) criterion by criterion with better/same/worse (+/S/−), without weights, and repeats the comparison with a stronger concept as new datum
+  - Stöder: The purpose of the Pugh matrix is to improve and converge on concepts, not to compute a final score
+  - Begränsning: Book not read in this session; method description confirmed via the 1981 ICED citation and design-methodology sources (Delft Design Guide, Cambridge IfM).
+  - Verifieringsstatus: partially-verified – kontrollera uppgiften.
+
+Gäller version 0.2.0 (2026-12-13).

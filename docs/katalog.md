@@ -161,74 +161,74 @@
 | Skill | Id | Version | Status | Nivå | Risk | Testfall |
 |---|---|---|---|---|---|---|
 | A3-problemlösning | `a3-problem-solving` | 0.1.0 | Funktionellt testad | 1–1 | lag | 12 |
-| Alternativkostnadsanalys | `opportunity-cost-analyst` | 0.1.0 | Strukturellt verifierad | 1–1 | lag | 10 |
-| Analogiskt resonerande och begreppsblandning | `analogical-reasoning` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 10 |
-| Analys av konkurrerande hypoteser | `competing-hypotheses-analyst` | 0.1.0 | Funktionellt testad | 1–2 | medel | 11 |
+| Alternativkostnadsanalys | `opportunity-cost-analyst` | 0.1.0 | Funktionellt testad | 1–1 | lag | 10 |
+| Analogiskt resonerande och begreppsblandning | `analogical-reasoning` | 0.1.0 | Funktionellt testad | 1–2 | lag | 10 |
+| Analys av konkurrerande hypoteser | `competing-hypotheses-analyst` | 0.1.0 | Funktionellt testad | 1–2 | medel | 14 |
 | Andra ordningens tänkande och framtidshjul | `second-order-thinker` | 0.1.0 | Funktionellt testad | 1–2 | medel | 12 |
-| Antagandeprövning | `strategic-assumption-testing` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 11 |
-| Avsiktlig övning | `deliberate-practice` | 0.1.0 | Strukturellt verifierad | 1–1 | lag | 11 |
+| Antagandeprövning | `strategic-assumption-testing` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
+| Avsiktlig övning | `deliberate-practice` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
 | Bayesiansk granskning | `bayesian-reviewer` | 0.1.0 | Funktionellt testad | 1–2 | medel | 11 |
-| Begreppskartor | `concept-mapping` | 0.1.0 | Strukturellt verifierad | 1–1 | lag | 11 |
+| Begreppskartor | `concept-mapping` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
 | Begränsningsteorin (TOC) | `theory-of-constraints` | 0.1.0 | Funktionellt testad | 1–2 | medel | 12 |
-| Beslutsdagbok | `decision-journal` | 0.1.0 | Strukturellt verifierad | 1–1 | lag | 11 |
-| Beslutsträd och informationsvärde | `decision-tree-analyst` | 0.1.0 | Strukturellt verifierad | 1–2 | medel | 11 |
-| Bidragsanalys och förändringsteori | `contribution-analysis` | 0.1.0 | Strukturellt verifierad | 1–2 | medel | 11 |
+| Beslutsdagbok | `decision-journal` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
+| Beslutsträd och informationsvärde | `decision-tree-analyst` | 0.1.0 | Funktionellt testad | 1–2 | medel | 11 |
+| Bidragsanalys och förändringsteori | `contribution-analysis` | 0.1.0 | Funktionellt testad | 1–2 | medel | 11 |
 | Cynefinanalys | `cynefin-analyst` | 0.1.0 | Funktionellt testad | 1–1 | lag | 12 |
-| Designtänkande och tjänstedesign | `design-thinking` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 11 |
-| Dubbelloopslärande | `double-loop-learning` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 12 |
-| Epistemisk granskning | `epistemic-reviewer` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
-| Etisk analys | `ethical-reasoning-reviewer` | 0.1.0 | Strukturellt verifierad | 1–2 | medel | 12 |
+| Designtänkande och tjänstedesign | `design-thinking` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
+| Dubbelloopslärande | `double-loop-learning` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
+| Epistemisk granskning | `epistemic-reviewer` | 0.1.0 | Funktionellt testad | 1–2 | lag | 15 |
+| Etisk analys | `ethical-reasoning-reviewer` | 0.1.0 | Funktionellt testad | 1–2 | medel | 12 |
 | Falsifieringstest (Popper) | `popper-reviewer` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
 | Feynmangranskning | `feynman-reviewer` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
-| Feynmantekniken – lär genom att förklara | `feynman-tutor` | 0.1.0 | Strukturellt verifierad | 1–1 | lag | 11 |
-| Förbereda svåra samtal | `difficult-conversation-planning` | 0.1.0 | Strukturellt verifierad | 1–2 | medel | 12 |
-| Granskning av forskningsdesign | `research-design-review` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
-| Granskning av kognitiv belastning | `cognitive-load-reviewer` | 0.1.0 | Strukturellt verifierad | 1–1 | lag | 11 |
+| Feynmantekniken – lär genom att förklara | `feynman-tutor` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
+| Förbereda svåra samtal | `difficult-conversation-planning` | 0.1.0 | Funktionellt testad | 1–2 | medel | 12 |
+| Granskning av forskningsdesign | `research-design-review` | 0.1.0 | Funktionellt testad | 1–2 | lag | 15 |
+| Granskning av kognitiv belastning | `cognitive-load-reviewer` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
 | Granskning av kognitiva fällor i beslut | `cognitive-bias-reviewer` | 0.1.0 | Funktionellt testad | 1–2 | medel | 11 |
 | Granskning av orsakssamband | `causal-reasoning-reviewer` | 0.1.0 | Funktionellt testad | 1–2 | medel | 12 |
-| Granskning av replikerbarhet | `replication-reviewer` | 0.1.0 | Strukturellt verifierad | 1–2 | medel | 11 |
-| Grundprincipsanalys | `first-principles-analyst` | 0.1.0 | Funktionellt testad | 1–2 | medel | 11 |
-| Gräsrotsbyråkrati | `street-level-bureaucracy` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 11 |
+| Granskning av replikerbarhet | `replication-reviewer` | 0.1.0 | Funktionellt testad | 1–2 | medel | 11 |
+| Grundprincipsanalys | `first-principles-analyst` | 0.1.0 | Funktionellt testad | 1–2 | medel | 14 |
+| Gräsrotsbyråkrati | `street-level-bureaucracy` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
 | Hypotesutformning | `hypothesis-design` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
-| Incitamentsanalys | `incentive-analysis` | 0.1.0 | Strukturellt verifierad | 1–2 | medel | 12 |
-| Institutionell analys | `institutional-analysis` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 11 |
-| Jobs to be done | `jobs-to-be-done` | 0.1.0 | Strukturellt verifierad | 1–1 | lag | 10 |
-| Kausal skiktanalys och framtidstriangeln | `causal-layered-analysis` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 11 |
-| Komplexitetsledarskap | `complexity-leadership` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 12 |
-| Konfliktdynamik | `conflict-dynamics` | 0.1.0 | Strukturellt verifierad | 1–2 | medel | 12 |
-| Konsensusbyggande | `consensus-building` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 12 |
-| Korsverkansanalys | `cross-impact-analysis` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 11 |
-| Känslighetsanalys | `sensitivity-analysis` | 0.1.0 | Strukturellt verifierad | 1–3 | medel | 12 |
-| Lateralt tänkande och omvänd brainstorming | `lateral-thinking` | 0.1.0 | Strukturellt verifierad | 1–1 | lag | 11 |
-| Lärandemål med Blooms taxonomi | `bloom-learning-designer` | 0.1.0 | Strukturellt verifierad | 1–1 | lag | 11 |
-| Meningsskapande i organisationer | `organizational-sensemaking` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 12 |
-| Morfologisk analys | `morphological-analysis` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 10 |
+| Incitamentsanalys | `incentive-analysis` | 0.1.0 | Funktionellt testad | 1–2 | medel | 12 |
+| Institutionell analys | `institutional-analysis` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
+| Jobs to be done | `jobs-to-be-done` | 0.1.0 | Funktionellt testad | 1–1 | lag | 10 |
+| Kausal skiktanalys och framtidstriangeln | `causal-layered-analysis` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
+| Komplexitetsledarskap | `complexity-leadership` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
+| Konfliktdynamik | `conflict-dynamics` | 0.1.0 | Funktionellt testad | 1–2 | medel | 12 |
+| Konsensusbyggande | `consensus-building` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
+| Korsverkansanalys | `cross-impact-analysis` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
+| Känslighetsanalys | `sensitivity-analysis` | 0.1.0 | Funktionellt testad | 1–3 | medel | 12 |
+| Lateralt tänkande och omvänd brainstorming | `lateral-thinking` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
+| Lärandemål med Blooms taxonomi | `bloom-learning-designer` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
+| Meningsskapande i organisationer | `organizational-sensemaking` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
+| Morfologisk analys | `morphological-analysis` | 0.1.0 | Funktionellt testad | 1–2 | lag | 10 |
 | Mätningens validitet och reliabilitet | `measurement-validity` | 0.1.0 | Funktionellt testad | 1–2 | medel | 12 |
-| Nätverksstyrning och samverkan | `network-governance` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 12 |
-| OODA-loopen | `ooda-loop` | 0.1.0 | Strukturellt verifierad | 1–1 | lag | 10 |
-| Organisationskulturanalys | `organizational-culture-analyst` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 11 |
-| Perspektivrundor | `perspective-rounds` | 0.1.0 | Strukturellt verifierad | 1–1 | lag | 11 |
-| Perspektivtagande | `perspective-taking` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 11 |
+| Nätverksstyrning och samverkan | `network-governance` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
+| OODA-loopen | `ooda-loop` | 0.1.0 | Funktionellt testad | 1–1 | lag | 10 |
+| Organisationskulturanalys | `organizational-culture-analyst` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
+| Perspektivrundor | `perspective-rounds` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
+| Perspektivtagande | `perspective-taking` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
 | Pre-mortem och inversion | `pre-mortem-analyst` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
-| Principfast förhandling | `principled-negotiation` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 12 |
+| Principfast förhandling | `principled-negotiation` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
 | Problemformulering | `problem-framing` | 0.1.0 | Funktionellt testad | 1–1 | lag | 12 |
 | Problemspecifikation (är/är inte) | `problem-specification` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
-| Psykologisk trygghet | `psychological-safety` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 12 |
-| Realistisk utvärdering | `realist-evaluation` | 0.1.0 | Strukturellt verifierad | 1–2 | medel | 11 |
-| Red team-granskning | `red-team-reviewer` | 0.1.0 | Funktionellt testad | 1–2 | medel | 12 |
-| Referensklassprognos (utifrånperspektivet) | `outside-view-analyst` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 12 |
-| Reflekterande praktik | `reflective-practice` | 0.1.0 | Strukturellt verifierad | 1–1 | lag | 11 |
-| Reversibilitetsanalys | `reversibility-analyst` | 0.1.0 | Strukturellt verifierad | 1–1 | lag | 10 |
-| Robust beslutsfattande | `robust-decision-making` | 0.1.0 | Strukturellt verifierad | 1–2 | medel | 11 |
-| SCAMPER | `scamper` | 0.1.0 | Strukturellt verifierad | 1–1 | lag | 11 |
-| Sokratisk utmanare | `socratic-challenger` | 0.1.0 | Funktionellt testad | 1–1 | lag | 12 |
+| Psykologisk trygghet | `psychological-safety` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
+| Realistisk utvärdering | `realist-evaluation` | 0.1.0 | Funktionellt testad | 1–2 | medel | 11 |
+| Red team-granskning | `red-team-reviewer` | 0.1.0 | Funktionellt testad | 1–2 | medel | 15 |
+| Referensklassprognos (utifrånperspektivet) | `outside-view-analyst` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
+| Reflekterande praktik | `reflective-practice` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
+| Reversibilitetsanalys | `reversibility-analyst` | 0.1.0 | Funktionellt testad | 1–1 | lag | 10 |
+| Robust beslutsfattande | `robust-decision-making` | 0.1.0 | Funktionellt testad | 1–2 | medel | 11 |
+| SCAMPER | `scamper` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
+| Sokratisk utmanare | `socratic-challenger` | 0.1.0 | Funktionellt testad | 1–1 | lag | 15 |
 | Starkaste motargumentet (steelmanning) | `steelman-reviewer` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
 | Systemtänkande | `systems-thinker` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
-| TRIZ | `triz` | 0.1.0 | Strukturellt verifierad | 1–1 | lag | 10 |
-| Teach-back – kontrollera förståelse | `teach-back` | 0.1.0 | Strukturellt verifierad | 1–1 | lag | 11 |
-| Transfer av lärande | `transfer-of-learning` | 0.1.0 | Strukturellt verifierad | 1–1 | lag | 11 |
-| Tre horisonter | `three-horizons` | 0.1.0 | Strukturellt verifierad | 1–2 | lag | 11 |
-| Återhämtningsövning och utspridd repetition | `retrieval-practice` | 0.1.0 | Strukturellt verifierad | 1–1 | lag | 11 |
+| TRIZ | `triz` | 0.1.0 | Funktionellt testad | 1–1 | lag | 10 |
+| Teach-back – kontrollera förståelse | `teach-back` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
+| Transfer av lärande | `transfer-of-learning` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
+| Tre horisonter | `three-horizons` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
+| Återhämtningsövning och utspridd repetition | `retrieval-practice` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
 
 ## Förvaltning av Skillverket (intern)
 

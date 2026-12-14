@@ -1,0 +1,17 @@
+{
+  "name": "problem-diagnosis-toolbox",
+  "version": "0.1.0",
+  "displayName": "Skillverket Method Library: Problem Diagnosis",
+  "description": "Understand the problem before solving it – problem framing, problem trees, root causes, constraints and what kind of situation you are in.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "toolbox",
+    "problem-diagnosis"
+  ]
+}

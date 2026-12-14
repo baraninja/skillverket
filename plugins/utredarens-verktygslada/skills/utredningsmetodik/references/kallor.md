@@ -52,4 +52,16 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: ESV:s tidigare webbplats esv.se är nedlagd (404 vid kontroll 2026-12-08); stödmaterialet finns på statskontoret.se och forum.statskontoret.se
   - Begränsning: Gamla ESV-länkar och -publikationer kan vara inaktuella; kontrollera att vägledningar flyttats och fortfarande gäller.
 
-Gäller version 0.1.1 (2026-12-11).
+## Forskningsbaserad metodik
+
+- **The Research Act: A Theoretical Introduction to Sociological Methods**, First edition 1970; 2nd edition McGraw-Hill 1978 (some sources cite the typology from the 1978 edition). Denzin, N. K. – Aldine, Chicago (1970)
+  - Stöder: Four types of triangulation – data (time, space, persons), investigator, theory and methodological (within-method and between-method)
+  - Begränsning: Denzin's original view of triangulation as convergent validation has been criticised (e.g. for assuming that different methods measure the same thing); later writers treat triangulation as a way to gain a fuller picture rather than proof. Typology checked via encyclopaedia entries in this session; the book was not re-read, and the edition in which the typology first appears is cited inconsistently.
+  - Verifieringsstatus: partially-verified – kontrollera uppgiften.
+- **Triangulation revisited: Strategy of validation or alternative?**, JTSB 22(2), 1992. Uwe Flick, Journal for the Theory of Social Behaviour 22(2), 175–197 (1992) – https://doi.org/10.1111/j.1468-5914.1992.tb00215.x
+  - Stöder: Triangulation is less a strategy for validating results than an alternative to validation that adds breadth, depth and consistency; different methods construct their objects differently, so agreement between them does not by itself prove a finding
+  - Stöder: Divergent results from different methods are informative and should be explained, not averaged away
+  - Begränsning: Bibliographic record verified via Crossref; argument confirmed via Flick's later writing (e.g. Doing Triangulation and Mixed Methods, 2018) as cited in secondary sources.
+  - Verifieringsstatus: partially-verified – kontrollera uppgiften.
+
+Gäller version 0.1.2 (2026-12-13).
