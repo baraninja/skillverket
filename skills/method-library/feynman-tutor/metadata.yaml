@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Learning support. Does not write graded work for submission. Content supplied by the skill is general knowledge to be checked against the learner's course material.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

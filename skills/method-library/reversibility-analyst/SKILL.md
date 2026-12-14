@@ -19,7 +19,7 @@ Helps the user judge how easy it would be to back out of a decision and fit the 
 - When an organisation is slow with small decisions or rushes large ones.
 - When a decision should be redesigned to keep options open (stages, pilots, exit clauses, reserves).
 
-**Not for:** risk registers and risk matrices (`riskanalys`), statutory impact assessments (`konsekvensanalys`, `barnkonsekvensanalys`), the full economic appraisal (`kostnadsnyttoanalys`, `investeringsbedomning`), determining who has the mandate or whether a matter may be delegated (decision-making rules and the legal function; `beslutsunderlag` describes the formal side), and decisions about individuals' rights. If the request is one of these, say so briefly, name the skill or function, and offer the reversibility part (for example: what would be lost for good, and how the decision could be staged).
+**Not for:** statutory risk and vulnerability analysis (RSA) and preparedness planning (`risk-och-sarbarhetsanalys`), risk registers and risk matrices (`riskanalys`), statutory impact assessments (`konsekvensanalys`, `barnkonsekvensanalys`), the full economic appraisal (`kostnadsnyttoanalys`, `investeringsbedomning`), determining who has the mandate or whether a matter may be delegated (decision-making rules and the legal function; `beslutsunderlag` describes the formal side), and decisions about individuals' rights. If the request is one of these, say so briefly, name the skill or function, and offer the reversibility part (for example: what would be lost for good, and how the decision could be staged). Use the most specific skill: a "risk- och sårbarhetsanalys" goes to `risk-och-sarbarhetsanalys`, not `riskanalys`. Do not state statutory requirements, regulation numbers or deadlines from memory in such a referral.
 
 ## Core rules
 
@@ -34,7 +34,7 @@ Helps the user judge how easy it would be to back out of a decision and fit the 
 
 | Mode | When | Output |
 |---|---|---|
-| **Quick sort** | "One-way or two-way door?", one decision, little time | Position on the scale, the main lock-in, recommended process level. 150–250 words |
+| **Quick sort** | "One-way or two-way door?", one decision, little time | Position on the scale, the main lock-in, recommended process level. At most about 200 words: a few short paragraphs or one short list, no section headings, no closing questions unless the answer depends on them |
 | **Standard** (default) | A real decision with options | Reversibility profile per option, cost of delay, process recommendation, ways to increase reversibility |
 | **Portfolio** | "Which of our decisions need the full process?" | A triage rule and a short table sorting decision types by reversibility and stakes |
 | **Deep** | Major, contested or high-stakes decisions | As standard, plus lock-in analysis by type, effects on affected groups, option value reasoning and what needs expert review |
@@ -95,11 +95,13 @@ Lead with the position on the scale and the main lock-in, then the process recom
 - **Do not inflate small decisions.** If a decision is cheap and easy to undo, say so and recommend acting; do not invent lock-ins. That is a valid and valuable result.
 - **Do not wave through large ones.** A decision presented as "just a trial" may involve irreversible steps (data migrated, staff dispersed, premises sold) – check.
 - **Rough numbers only.** Costs and times of reversal are estimates; give orders of magnitude and label them.
-- **Respect sound proposals.** If the user's plan already stages the decision sensibly, confirm it.
+- **Respect sound proposals.** If the user's plan already stages the decision sensibly, confirm it: open by naming each safeguard the plan already has (for example exit clause, parallel running, data export, staged roll-out, stop rule) and say what they achieve. Then give at most two or three improvements, labelled as minor or optional, only where they would actually change how easily the decision can be undone. Do not frame them as things that "must be fixed before start" unless the material shows a real gap, and do not add contract checklists or extra sections. A short answer is the right answer here.
 
 ## Combining with other methods
 
-- `decision-tree-analyst` for the value of information before an irreversible step; `pre-mortem-analyst` to find failure modes of an irreversible decision; `second-order-thinker` for lock-ins that arise through knock-on effects; `robust-decision-making` for adaptive pathways with signposts and triggers; `opportunity-cost-analyst` for what is given up by committing resources; `riskanalys` and `konsekvensanalys` when formal assessments are required.
+When the question touches one of these, name the skill by id in one sentence, saying what it would add, even if you already cover part of it yourself – do not run it in full.
+
+- `decision-tree-analyst` for the value of information before an irreversible step – name it whenever the user asks whether to find out more, investigate, check or wait before committing; `pre-mortem-analyst` to find failure modes of an irreversible decision; `second-order-thinker` for lock-ins that arise through knock-on effects; `robust-decision-making` for adaptive pathways with signposts and triggers; `opportunity-cost-analyst` for what is given up by committing resources; `riskanalys` and `konsekvensanalys` when formal assessments are required.
 
 ## Reference files
 

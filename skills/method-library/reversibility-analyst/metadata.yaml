@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Thinking support for fitting the decision process. Does not change mandates, delegation or required consultation and assessments; highlights irreversibility for affected individuals.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

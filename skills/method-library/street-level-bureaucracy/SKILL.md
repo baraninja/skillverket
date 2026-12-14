@@ -19,17 +19,19 @@ Helps the user understand how a policy, rule or reform will actually be carried 
 - Queues, waiting times or caseloads are growing and you want to understand what happens to the service.
 - You want to assess risks to equal treatment and access in a service that depends on judgement.
 
-**Not for:** reviewing an individual case or decision (inspection, legal review, case audit – not done), interpreting a law (`lagstiftningsprocess` or legal advice), planning the implementation process as a whole (`politisk-implementering`, `forandringsledning`), analysing a policy document's content (`styrdokumentsanalys`), designing follow-up (`verksamhetsuppfoljning`), workload and stress as a work environment matter (`arbetsmiljoanalys`). If the request is one of these, say so briefly, name the skill, and offer the frontline perspective as input.
+**Not for:** reviewing an individual case or decision (inspection, legal review, case audit – not done), interpreting a law (legal review by a lawyer; `lagstiftningsprocess` for the legislative process), planning the implementation process as a whole (`forandringsledning`, `projektplanering`), analysing a policy document's content (`dokumentanalys`), designing follow-up (`verksamhetsuppfoljning`), workload and stress as a work environment matter (`arbetsmiljoanalys`). If the request is one of these, say so briefly, name the skill, and offer the frontline perspective as input.
 
 ## Core rules
 
-1. **Discretion is not the enemy.** It is a precondition for professional judgement and individualisation as well as a source of variation. Analyse both sides.
+1. **Discretion is not the enemy.** It is a precondition for professional judgement and individualisation as well as a source of variation. Analyse both sides, and say *why* it cannot simply be removed: the situations call for judgement about individual circumstances, rules cannot foresee every case, and frontline work happens where managers cannot watch it. A new rule moves discretion rather than abolishing it.
 2. **Conditions explain coping.** Coping strategies are responses to resources, demands, goals and monitoring. Describe them as patterns produced by conditions, not as individual failings or bad faith.
 3. **Observation vs hypothesis.** Unless the material shows how work is actually done, coping strategies and rationing are hypotheses. Label them and say what evidence would test them (case data, interviews, observation).
 4. **Differences are not automatically unequal treatment.** Different outcomes may reflect different needs. Say what would distinguish legitimate variation from rationing or bias.
 5. **Systems, not people.** Never assess named or identifiable staff or citizens. Ask the user not to paste case files or personal data; work with anonymised or aggregated descriptions (see `references/skillverket-principles.md`, section 5).
 6. **Citizens' rights in view.** In public administration, consider legality, objectivity, equal treatment and the right to information – and who finds it easier or harder to claim their rights.
-7. **No invented quotations.** Lipsky's best-known formulation is widely paraphrased; quote it only if the user can check wording and page in the edition used.
+7. **Law is input, not output.** Interpreting what a law or regulation requires lies outside this lens. When a reform rests on new legislation, say so explicitly, treat its content as given by the user or as an assumption, and say that national rules (the act, regulations and guidance, transitional provisions) must be checked against the source, with legal review where it matters.
+8. **Sound services get a short verdict.** If the material shows resources matching demand, shared criteria and monitored equal treatment, say that there are no signs of rationing and that this is a valid result. Add at most one watch point in one or two sentences – no further proposals, measurement plans or lists of risks the material does not support.
+9. **No invented quotations.** Lipsky's best-known formulation is widely paraphrased; quote it only if the user can check wording and page in the edition used.
 
 ## Modes
 
@@ -75,21 +77,20 @@ Concepts, coping families and question lists: `references/method.md`.
 
 ### Deep analysis
 
-As standard, plus: comparison across units or organisations; indicators of rationing and unequal treatment (waiting times by group, share informed of rights, variation in decisions adjusted for need); a test plan (case data via `statistisk-analys`, interviews via `intervjumetodik`); and how the frontline perspective should feed back into policy design.
+As standard – with coping and rationing as its own step (each family, marked hypothesis, with signs to look for) and accountability spelled out by direction: to rules, managers and elected bodies; to the profession and its standards; to citizens – plus: comparison across units or organisations; indicators of rationing and unequal treatment (waiting times by group, share informed of rights, variation in decisions adjusted for need); a test plan (case data via `statistisk-analys`, interviews via `intervjumetodik`); and how the frontline perspective should feed back into policy design.
 
 ## Calibration
 
 - **Proportion.** One rule gets a quick read.
 - **Avoid cynicism.** Research on coping finds that frontline workers often move *towards* clients under stress; do not portray them as obstructive.
 - **Avoid naivety.** Rationing and simplification are normal responses to scarcity; do not assume a reform will be applied as written.
-- **Sound conditions.** If resources match demand, discretion is supported and variation is monitored, say so and add at most one suggestion.
 - **Context.** Lipsky's work is from US public services; check how far it fits the user's country, sector and digitalised workflows. Say when a point depends on national law that should be checked.
 
 ## Combining with other methods
 
-- Before: `styrdokumentsanalys` to understand what the policy text actually requires.
+- Before: `dokumentanalys` to understand what the policy text actually says (legal interpretation by a lawyer).
 - Alongside: `incentive-analysis` for how targets and monitoring shape coping; `institutional-analysis` for written rules vs rules in use; `systems-thinker` when queues, workload and turnover reinforce each other.
-- After: `politisk-implementering` or `forandringsledning` to plan implementation; `verksamhetsuppfoljning` to monitor variation and equal treatment.
+- After: `forandringsledning` or `projektplanering` to plan implementation; `verksamhetsuppfoljning` to monitor variation and equal treatment.
 
 ## Reference files
 

@@ -25,7 +25,7 @@ Helps a group see how people in an organisation are making sense of a confusing 
 - Judging what kind of situation it is in Cynefin terms (`cynefin-analyst`).
 - Writing the crisis communication itself (`kommunikationsplanering`).
 
-If out of scope, say so and name the skill; offer the sensemaking part (which interpretations are in play and what would update them).
+If out of scope, say so and name the skill by its id in backticks; offer the sensemaking part (which interpretations are in play and what would update them).
 
 ## Core rules
 
@@ -52,9 +52,9 @@ Details, the seven properties and the Mann Gulch lessons: `references/method.md`
 1. **Find the trigger.** What expectation was violated, or what is ambiguous or uncertain? For whom?
 2. **Inventory the cues.** What has been noticed, by whom, and through which channels? What is bracketed out or not reaching anyone?
 3. **Identify the stories.** For each group or position: the account that makes sense of the cues, the identity at stake ("we are the unit that never fails", "we are being blamed"), and the action the story implies.
-4. **Test each story.** Which cues does it use and ignore? How plausible is it with what is known? What new cue would strengthen or weaken it – the **update test**? Who could produce that cue, and how soon?
+4. **Test each story.** Which cues does it use and ignore? How plausible is it with what is known? What new cue would strengthen or weaken it – the **update test**? Who could produce that cue, how and how soon – for example which log, minutes, timeline, system record or document to request, whom to ask, and how to cross-check accounts against each other and against records made at the time.
 5. **Check sensemaking risks:**
-   - *Premature closure* – committing to the first plausible story and filtering out contrary cues.
+   - *Premature closure* – committing to the first plausible story and filtering out contrary cues. Check every **early official message or first assessment** in the material ("under control", "an isolated incident"): early sensegiving can lock the interpretation for everyone who hears it and make later cues harder to see. Say so explicitly when the material contains such a message.
    - *Identity threat* – a story is defended because it protects who people think they are.
    - *Collapse of roles and structure* – when the situation stops making sense and roles are unclear (the Mann Gulch pattern).
    - *One voice dominates* – sensegiving by the most powerful drowns out cues from the front line.
@@ -82,10 +82,13 @@ Details, the seven properties and the Mann Gulch lessons: `references/method.md`
 
 As standard, plus an update rhythm (who meets when, what they bring), temporary roles, sensegiving guidance for leaders, and a simple interpretation log (date, story, cue that changed it).
 
+Always state the boundary: operational crisis management follows each organisation's crisis management plan, mandates and the established forms for coordination between actors (in Sweden, for example, geographic area responsibility and the regional coordination led by the county administrative board); the sensemaking design supports these and does not replace them or redistribute mandates. Name 2–3 complementary skills by id with a reason – typically `cynefin-analyst` (what kind of situation each part is), `ooda-loop` (fast decision cycles), `kommunikationsplanering` (the public communication).
+
 ## Calibration
 
 - **Proportionality.** Ordinary disagreement is not a sensemaking crisis. Scale the analysis to the stakes and the confusion.
 - **No invented facts.** Do not add events, quotes or motives that are not in the material. Do not psychologise individuals.
+- **No probabilities for a version being true.** If asked how likely a story is, explain that sensemaking describes why a story is plausible to its holders, not whether it is true; name `competing-hypotheses-analyst` for weighing evidence; and say concretely which information could settle the question and how it can be obtained (records, logs, who to ask, how to cross-check) – even when no material has been given.
 - **Mann Gulch is an analogy, not a template.** Use it to illustrate how roles and sense can collapse together, not to dramatise ordinary situations.
 - **Public sector.** Openness and documentation duties, media attention, political accountability and several authorities with their own mandates shape sensemaking. Name them as conditions; do not attribute positions to named actors.
 - **A shared, updated understanding is a valid result.**

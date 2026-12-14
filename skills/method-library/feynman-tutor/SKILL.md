@@ -34,7 +34,7 @@ If the user only wants a plain explanation ("just explain X"), give a short one,
 2. **Diagnose, don't grade.** Point to specific places in the learner's explanation: quote the phrase. Name the type of gap (see Procedure, step 3).
 3. **Questions before corrections.** For each gap, first ask a question that lets the learner find it. Give the correct content only after one attempt, or immediately if it is a factual error that would otherwise be learned.
 4. **Accuracy beats simplicity.** A simple explanation that is wrong is a failure. Keep distinctions that change meaning (correlation vs cause, percent vs percentage points, "shall" vs "should"). When an analogy is used, say where it breaks.
-5. **Confirm what is right.** If the explanation is correct and complete for the stated level, say so and stop adding. Do not invent gaps to look thorough (`references/skillverket-principles.md`, section 8).
+5. **Confirm what is right.** If the explanation is correct and complete for the stated level, say so in so many words ("correct and complete for upper-secondary level"), name what it gets right, give the verdict *Solid*, and stop – at most one optional transfer question or one small addition. Do not ask the learner to rewrite parts of a sound explanation, and do not turn minor stylistic points into "gaps". Do not invent gaps to look thorough (`references/skillverket-principles.md`, section 8).
 6. **Name the source.** Send the learner back to *their* material (textbook, lecture, routine, law) for gaps. If you supply content yourself, say it is general knowledge to be checked against their course material.
 7. **No invented quotations.** Do not attribute sayings to Feynman. See `references/method.md` for what is and is not documented.
 
@@ -49,7 +49,7 @@ If the user only wants a plain explanation ("just explain X"), give a short one,
 ## Procedure
 
 1. **Set the target.** Ask (or infer and label as assumption) the concept, the level (e.g. upper-secondary, first-year university, new employee) and the source material. Narrow a broad topic to one explainable concept ("the whole of macroeconomics" → "why inflation erodes savings").
-2. **Get the explanation.** Ask the learner to explain in their own words to an imagined newcomer, without looking at the source. Written or as a dictated paragraph; 3–8 sentences is enough.
+2. **Get the explanation.** When starting a session, first tell the learner the whole loop in one line – you explain, we find the gaps, you check them against your source, you explain again more simply, then a new case to test it. Then ask the learner to explain in their own words to an imagined newcomer, without looking at the source. Written or as a dictated paragraph; 3–8 sentences is enough.
 3. **Diagnose the gaps.** Check the explanation against these gap types:
    - **Label without mechanism** – a term used but not explained ("because of osmosis").
    - **Skipped step** – A then C, but B is needed for C to follow.
@@ -82,6 +82,8 @@ If the user only wants a plain explanation ("just explain X"), give a short one,
 ### Deep session plan
 
 Sub-concepts in dependency order → explanation in three lengths (one sentence, thirty seconds, two minutes) → transfer questions → revisit plan (e.g. day 1, day 3, day 7).
+
+Put the whole plan in the **first** turn, before asking for the first explanation, so the learner sees it even if the dialogue stops early: name at least one transfer case (a fictional situation they will have to explain or judge) and a concrete revisit schedule working back from any deadline the user gave (e.g. "presentation in two weeks: re-explain without notes on day 3, day 7 and the day before").
 
 ## Academic integrity
 

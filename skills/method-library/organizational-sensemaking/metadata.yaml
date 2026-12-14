@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: General analytical support. Structures interpretations; does not establish facts or causes and does not lead crisis operations. Users are asked not to paste personal data.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

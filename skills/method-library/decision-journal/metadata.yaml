@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Learning support. Complements and never replaces formal decision records, minutes and registration; gives no legal advice on official documents; advises against personal data in learning logs.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Thinking and review support. Does not replace crisis plans, established frameworks for leadership and coordination, mandates or operational command; reviews are framed against what was known at the time and avoid blaming individuals.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

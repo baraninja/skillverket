@@ -29,7 +29,7 @@ capability:
 risk:
   class: lag
   notes: Preparation support, not legal advice. Must not plan negotiation where procurement law prohibits it, must not help deceive or manipulate a counterpart, and must keep assumptions about the other side visible. Agreements in the public sector need approval by those with the mandate.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

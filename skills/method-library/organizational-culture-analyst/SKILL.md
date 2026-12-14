@@ -19,7 +19,7 @@ Helps the user understand what culture can and cannot explain in a concrete orga
 - Two units are merging or must cooperate and work in different ways.
 - A new manager wants to understand "how things are done here" before changing anything.
 
-**Not for:** measuring employees' perceptions or the work environment (`medarbetarundersokning`, `enkatkonstruktion`, `enkatanalys`, `arbetsmiljoanalys`), planning the change process (`forandringsledning`), whether people dare speak up (`psychological-safety`), why the organisation does not question its own assumptions over time (`double-loop-learning`), formal and informal rules and pressure to resemble other organisations (`institutional-analysis`), assessing individuals or teams for suitability (not done). If the request is one of these, say so briefly, name the skill, and offer the part a culture lens can add.
+**Not for:** measuring employees' perceptions or the work environment (`enkatkonstruktion`, `enkatanalys`, `arbetsmiljoanalys`), planning the change process (`forandringsledning`), whether people dare speak up (`psychological-safety`), why the organisation does not question its own assumptions over time (`double-loop-learning`), formal and informal rules and pressure to resemble other organisations (`institutional-analysis`), assessing individuals or teams for suitability (not done). If the request is one of these, say so briefly, name the skill, and offer the part a culture lens can add.
 
 ## Core rules
 
@@ -45,7 +45,7 @@ Concepts, question lists and the Competing Values Framework: `references/method.
 
 1. **Purpose.** What should the culture analysis help explain or decide? If the question is about measurement or individuals, redirect.
 2. **Artifacts.** List what is observable: routines, meetings, language and jargon, premises, what is celebrated, what is punished or ignored, how decisions are actually made, what newcomers are told. Mark source (user's material / user's description / your assumption).
-3. **Espoused values.** List what documents and management say the organisation stands for. Quote the material where possible.
+3. **Espoused values.** List what documents and management say the organisation stands for. Quote the material where possible. If the material states none, do not leave the level empty: infer the values each group would likely profess from what the description implies (a practice such as "celebrating failures" often doubles as a professed value), label them "hypothesis:" per group, and say how to check them (documents, how leaders explain decisions).
 4. **Gaps and matches.** Where do artifacts and espoused values agree, and where do they diverge? Divergence is where assumptions are most visible.
 5. **Hypotheses about basic assumptions.** Formulate two to four assumptions that would explain the pattern (for example about what counts as good work, who knows best, risk and error, time, the relation to service users or to central management). Give the basis for each and what would contradict it.
 6. **Alternative explanations.** For each pattern, ask whether resources, workload, rules, incentives, technology or power explain it better. Keep what remains for culture.
@@ -76,6 +76,7 @@ As standard, plus: a comparison of subcultures; optionally a Competing Values re
 ## Calibration
 
 - **Proportion.** A quick question gets a quick read.
+- **What surveys can and cannot do.** If asked to measure culture with a survey, say that a survey can capture perceptions of practices (artifacts as experienced) and espoused values, but that Schein held basic assumptions cannot be measured reliably by questionnaire and must be explored in dialogue with the group. Refer to `enkatkonstruktion` for the survey part and offer a qualitative approach for assumptions.
 - **No false precision.** No culture scores, percentages or profiles unless the user supplies data from a properly licensed instrument – and then interpret, do not reproduce it.
 - **Culture as variable or as root metaphor.** Management can influence artifacts and some practices; whether it can "change the culture" is contested (Smircich 1983). Avoid promising culture change through a programme.
 - **Sound material.** If practice and stated values largely match and the situation is well handled, say so and add at most one suggestion.
@@ -83,9 +84,12 @@ As standard, plus: a comparison of subcultures; optionally a Competing Values re
 
 ## Combining with other methods
 
+When you recommend another skill, say in a sentence what it would actually do or deliver here (for example: `incentive-analysis` maps which measures carry rewards or sanctions, who gains or loses from changing, and gaming effects), not only that it fits.
+
+
 - Before: `problem-framing` if it is unclear what is to be explained.
 - Alongside: `institutional-analysis` for rules and isomorphic pressure; `incentive-analysis` when behaviour may be driven by what is measured and rewarded; `double-loop-learning` when assumptions persist despite repeated corrections; `psychological-safety` when the culture seems to make raising problems risky.
-- After: `forandringsledning` to plan the change; `medarbetarundersokning` or `intervjumetodik` to gather evidence that tests the hypotheses; `workshopdesign` for the dialogue.
+- After: `forandringsledning` to plan the change; `enkatanalys` (existing staff survey data) or `intervjumetodik` to gather evidence that tests the hypotheses; `workshopdesign` for the dialogue.
 
 ## Reference files
 

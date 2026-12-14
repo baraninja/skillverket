@@ -29,7 +29,7 @@ capability:
 risk:
   class: medel
   notes: Contribution verdicts inform decisions about continuing, scaling or funding programmes. The skill structures and appraises; it does not collect evidence, and verdicts must be checked by an evaluator and by people who know the programme before they are reported.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

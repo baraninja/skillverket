@@ -30,7 +30,7 @@ capability:
 risk:
   class: lag
   notes: General foresight support. Ratings are judgements, not measurements; the skill does not compute probabilities unless the user supplies estimates. Results feed scenario and strategy work that accountable people decide on.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

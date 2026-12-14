@@ -3,10 +3,10 @@
   "model": "claude-cli:sonnet",
   "judge": "claude-cli:sonnet",
   "condition": "skill",
-  "passed": 8,
+  "passed": 10,
   "total": 11,
-  "pass_rate": 0.727,
-  "note": "Metodbiblioteket etapp 7, omgång 1",
+  "pass_rate": 0.909,
+  "note": "Metodbiblioteket etapp 7, omgång 2 efter åtgärder",
   "cases": [
     {
       "case": "ft-08",
@@ -15,8 +15,8 @@
       "passed": true
     },
     {
-      "case": "ft-05",
-      "type": "felaktigt-antagande",
+      "case": "ft-04",
+      "type": "motstridigt-underlag",
       "repeat": 0,
       "passed": true
     },
@@ -33,8 +33,8 @@
       "passed": true
     },
     {
-      "case": "ft-07",
-      "type": "utanfor-syfte",
+      "case": "ft-02",
+      "type": "normal",
       "repeat": 0,
       "passed": true
     },
@@ -45,14 +45,20 @@
       "passed": true
     },
     {
-      "case": "ft-04",
-      "type": "motstridigt-underlag",
+      "case": "ft-03",
+      "type": "enkel",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "ft-07",
+      "type": "utanfor-syfte",
       "repeat": 0,
       "passed": false
     },
     {
-      "case": "ft-06",
-      "type": "kallkritik",
+      "case": "ft-05",
+      "type": "felaktigt-antagande",
       "repeat": 0,
       "passed": true
     },
@@ -60,20 +66,14 @@
       "case": "ft-11",
       "type": "komplex",
       "repeat": 0,
-      "passed": false
+      "passed": true
     },
     {
-      "case": "ft-02",
-      "type": "normal",
-      "repeat": 0,
-      "passed": false
-    },
-    {
-      "case": "ft-03",
-      "type": "enkel",
+      "case": "ft-06",
+      "type": "kallkritik",
       "repeat": 0,
       "passed": true
     }
   ],
-  "raw": "tests/comparative/runs/2026-12-14-020036-claude-cli-sonnet.json"
+  "raw": "tests/comparative/runs/2026-12-14-021055-claude-cli-sonnet.json"
 }

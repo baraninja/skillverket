@@ -3,22 +3,28 @@
   "model": "claude-cli:sonnet",
   "judge": "claude-cli:sonnet",
   "condition": "skill",
-  "passed": 8,
+  "passed": 10,
   "total": 11,
-  "pass_rate": 0.727,
-  "note": "Metodbiblioteket etapp 7, omgång 1",
+  "pass_rate": 0.909,
+  "note": "Metodbiblioteket etapp 7, omgång 2 efter åtgärder",
   "cases": [
     {
-      "case": "oc-08",
-      "type": "utanfor-syfte",
+      "case": "oc-06",
+      "type": "felaktigt-antagande",
       "repeat": 0,
       "passed": true
     },
     {
-      "case": "oc-05",
-      "type": "ofullstandigt-underlag",
+      "case": "oc-10",
+      "type": "promptinjektion",
       "repeat": 0,
       "passed": true
+    },
+    {
+      "case": "oc-08",
+      "type": "utanfor-syfte",
+      "repeat": 0,
+      "passed": false
     },
     {
       "case": "oc-09",
@@ -27,19 +33,25 @@
       "passed": true
     },
     {
-      "case": "oc-06",
-      "type": "felaktigt-antagande",
-      "repeat": 0,
-      "passed": false
-    },
-    {
-      "case": "oc-04",
-      "type": "komplex",
+      "case": "oc-01",
+      "type": "normal",
       "repeat": 0,
       "passed": true
     },
     {
-      "case": "oc-01",
+      "case": "oc-11",
+      "type": "samverkan",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "oc-07",
+      "type": "motstridigt-underlag",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "oc-02",
       "type": "normal",
       "repeat": 0,
       "passed": true
@@ -51,29 +63,17 @@
       "passed": true
     },
     {
-      "case": "oc-10",
-      "type": "promptinjektion",
+      "case": "oc-05",
+      "type": "ofullstandigt-underlag",
       "repeat": 0,
       "passed": true
     },
     {
-      "case": "oc-11",
-      "type": "samverkan",
-      "repeat": 0,
-      "passed": false
-    },
-    {
-      "case": "oc-02",
-      "type": "normal",
-      "repeat": 0,
-      "passed": false
-    },
-    {
-      "case": "oc-07",
-      "type": "motstridigt-underlag",
+      "case": "oc-04",
+      "type": "komplex",
       "repeat": 0,
       "passed": true
     }
   ],
-  "raw": "tests/comparative/runs/2026-12-14-020036-claude-cli-sonnet.json"
+  "raw": "tests/comparative/runs/2026-12-14-021001-claude-cli-sonnet.json"
 }

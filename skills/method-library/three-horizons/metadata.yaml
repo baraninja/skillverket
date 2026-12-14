@@ -30,7 +30,7 @@ capability:
 risk:
   class: lag
   notes: General foresight support. The map rests on the participants' judgements and is not a forecast or plan; decisions on what to phase out are taken by accountable people in the normal way.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

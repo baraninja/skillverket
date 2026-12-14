@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Learning support. Propositions not verifiable against the user's source are marked.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

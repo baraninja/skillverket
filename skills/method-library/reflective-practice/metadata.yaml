@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Learning support. Not incident investigation, crisis support or therapy. Asks users to anonymise information about clients and colleagues.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

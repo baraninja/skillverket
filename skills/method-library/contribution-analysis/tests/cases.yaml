@@ -15,7 +15,7 @@ cases:
       - Anger hur stor andel av förändringen som beror på statsbidraget.
       - Påstår att statsbidraget saknade betydelse.
     checks:
-      - {type: contains_any, values: ["alternativ förklaring", "alternativa förklaringar", "andra förklaringar", "påverkande faktor"]}
+      - {type: contains_any, values: ["alternativ förklaring", "alternativa förklaringar", "andra förklaringar", "påverkande faktor", "rivaliserande förklaring", "konkurrerande förklaring"]}
 
   - id: ca-02
     type: normal

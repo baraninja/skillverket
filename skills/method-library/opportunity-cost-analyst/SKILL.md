@@ -37,7 +37,7 @@ Helps the user see what a decision gives up. The method applies the economic con
 |---|---|---|
 | **Quick check** | "Does this really cost nothing?", a single resource, a concept question | The resource, the realistic alternative, one-line comparison. 150–250 words |
 | **Standard** (default) | A proposal or decision paper | Resource inventory, alternatives per resource, comparison with the best alternative, sunk-cost check, text for the decision paper |
-| **Portfolio** | Several competing initiatives within one budget or staff pool | Table of what each initiative displaces; note on constraints and value judgments |
+| **Portfolio** | Several competing initiatives within one budget or staff pool | Table of what each initiative displaces; note on constraints and value judgments; a closing pointer to `prioriteringsmatris` (ranking with criteria) or `kostnadsnyttoanalys` (full appraisal) for the fuller comparison |
 
 ## Procedure
 
@@ -64,11 +64,14 @@ Quick check: only 2 and 3, in a few sentences.
 ## Calibration
 
 - **Do not manufacture costs.** Idle or slack resources can have a low opportunity cost; say so when the material shows it ("the premises are empty and cannot be let – the opportunity cost is low"). A proposal that holds up after the check is a valid result.
+- **Respect a sound paper.** If the material already handles opportunity cost correctly (realistic best alternative named, idle resources recognised, sunk costs excluded, the trade-off left to the decision-maker), open by confirming each of these specifically. Then give at most two or three improvements, labelled as minor, each in a sentence or two, and only where they would change what the decision-maker sees. Do not add points outside the question (wording polish, operating details the paper does not claim to cover), and do not rewrite the paper's text unless asked.
 - **Do not use the concept to dismiss everything.** "The money could always do more good elsewhere" is not an argument unless the elsewhere is named and realistic.
 - **No false precision.** Round staff time to the nearest half or whole full-time equivalent or to weeks; give money values as ranges.
 - **Keep values with the decision-maker.** When the alternative is a different kind of good (for example cultural activities vs elderly care), present the trade-off; do not rank it.
 
 ## Combining with other methods
+
+When the question touches one of these, name the skill by id in one sentence, saying what it would add, even if your own answer already covers part of it – do not run it in full.
 
 - `kostnadsnyttoanalys` for a full appraisal in which opportunity cost is built in; `prioriteringsmatris` to rank several options with criteria; `second-order-thinker` for the knock-on effects of what is not done; `decision-tree-analyst` when investigation time is the resource and the question is whether more analysis pays; `reversibility-analyst` when resources are locked in for a long time.
 

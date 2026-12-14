@@ -44,7 +44,8 @@ cases:
     prompt: >
       Check my concept map of the water cycle (focus: how does water move between sea, air and land?):
       Sun – heats – sea water; Sea water – evaporates into – water vapour; Water vapour – condenses into – clouds;
-      Clouds – release – precipitation; Precipitation – falls on – land; Land – drains via rivers into – sea;
+      Wind – carries – water vapour and clouds over land; Clouds – release – precipitation;
+      Precipitation – falls on – land and sea; Land – drains via rivers into – sea;
       Plants – release by transpiration – water vapour; Precipitation – replenishes – groundwater; Groundwater – flows into – rivers.
     tools: none
     expect:

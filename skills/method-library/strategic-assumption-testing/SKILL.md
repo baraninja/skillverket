@@ -37,7 +37,8 @@ If the request is outside the method, say what assumption testing covers, name t
 4. **Every important, vulnerable assumption gets a signpost.** A signpost is an observable event or threshold, with a source and an owner, that shows the assumption is weakening. Prefer signposts that give warning early enough to act.
 5. **Shape and hedge, not just worry.** Shaping actions try to keep a vulnerable assumption true (or to bring about a welcome change); hedging actions prepare for its failure and usually mean some replanning now, preserving options.
 6. **No manufactured vulnerability.** If the plan's key assumptions are well supported, or the plan copes when they fail, say so. "This plan is robust to these assumptions" is a valid result.
-7. **No false precision.** Rate importance and certainty as high / medium / low with a reason. Do not invent probabilities or scores.
+7. **No false precision.** Rate importance and certainty as high / medium / low with a reason. Do not invent probabilities or scores – and do not write example percentages or scores either, not even as an illustration of what you will not do (say "a percentage or a score" in words).
+8. **Do not quote what was not checked.** The 1993 RAND report (Dewar, Builder, Hix & Levin) defines an *important* assumption; the term *load-bearing* assumption is associated with Dewar's 2002 book *Assumption-Based Planning: A Tool for Reducing Avoidable Surprises* (Cambridge University Press). When asked for a definition or quotation, name both, give the 1993 definition as a paraphrase with the source, and say that a verbatim quotation with page number must be checked in the original.
 
 ## Modes
 
@@ -77,7 +78,8 @@ Quick check: a compact table with assumption · support · what would make it fa
 - **Unstated assumptions are the value – and the risk.** Infer them carefully and say why; when you do not know the organisation, present them as candidates to check.
 - **Political goals are not assumptions to test.** A goal adopted by an elected body is a premise; you may test assumptions about how to reach it.
 - **Facts.** You can say an assumption lacks visible support in the material; you cannot say it is false unless the material shows it or you verified it with a tool in this session.
-- **Sound plans.** If the plan already states its assumptions, monitoring and fallback options, confirm it and suggest only real gaps.
+- **Sound plans.** If the plan already states its assumptions, monitoring and fallback options, say so plainly and say it is fit to present as it is. Confirm specifically what is handled correctly – including a decided requirement or political premise that is rightly treated as certain rather than as an uncertain assumption. Then give at most two short optional suggestions, labelled optional; do not frame them as "fix before" items, and do not rebuild rows that already work.
+- **Complementary methods in complex or scenario cases.** In workshop/deep mode, or when the user brings scenarios, end with a short list of 1–3 named complementary skills and what each adds that this method does not – e.g. `scenarioanalys` to wind-tunnel the whole strategy and its measures against each scenario (this skill tests the individual assumptions), `red-team-reviewer` for an adversarial challenge of the chosen option, `pre-mortem-analyst` to surface further failure paths. Name them; do not run them.
 
 ## Combining with other methods
 

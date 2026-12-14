@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Idea generation for trade-offs. Outside technical systems the principles are used by analogy and the skill says so. Conflicts of values or interests are flagged as decisions for people, not inventive problems.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

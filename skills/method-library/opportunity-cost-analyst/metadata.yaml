@@ -29,7 +29,7 @@ capability:
 risk:
   class: lag
   notes: Thinking support that makes trade-offs visible. Does not replace cost-benefit or investment calculations and leaves value judgments between kinds of public value to decision-makers.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

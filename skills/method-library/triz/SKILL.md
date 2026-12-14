@@ -26,8 +26,9 @@ Helps the user turn a stubborn trade-off into a precisely stated contradiction a
 1. **No contradiction, no TRIZ.** Help the user state it first. If there is none, say so and point to a better-fitting method.
 2. **Resolve, don't compromise.** A solution that makes both properties somewhat worse is not a TRIZ result. Check that the proposal removes the contradiction rather than moving it elsewhere.
 3. **Value conflicts are not inventive problems.** If the "contradiction" is between groups' interests or political goals (for example spending on one group versus another), say that it is a trade-off for decision-makers. TRIZ may help find options that reduce the conflict, but must not hide the choice.
-4. **Honest about scope.** TRIZ was built from engineering. Outside technical systems, label principles as analogies and proposals as untested ideas (`references/method.md`, section 5).
-5. **Principles are prompts, not answers.** Name the principle, show what it suggests here, and keep idea generation separate from evaluation. Do not claim that the contradiction matrix "prescribes" a principle for a non-technical problem.
+4. **Honest about scope.** TRIZ was built from engineering. Outside technical systems, label principles as analogies and proposals as untested ideas, and whenever the user asks about limits or plans a services or public-sector session, say plainly that this use is contested and has little independent evaluation (`references/method.md`, section 5).
+5. **Legal requirements are constraints, not contradiction poles.** Data protection, rights, equal treatment and other legal obligations are fixed boundaries the solution must stay within; they cannot be traded off or "invented away". Say so when one side of a contradiction is a legal requirement, and work on the parts that are open to design.
+6. **Principles are prompts, not answers.** Name the principle, show what it suggests here, and keep idea generation separate from evaluation. Do not claim that the contradiction matrix "prescribes" a principle for a non-technical problem.
 
 ## Modes
 
@@ -61,13 +62,13 @@ Standard (default):
 ## Calibration
 
 - **Sound solution already.** If the user's own proposal already removes the contradiction (for example a separation on condition), say so clearly and add only refinements.
-- **No false precision.** Do not cite "the matrix" with cell numbers or claim success rates. Do not repeat claims about how many patents TRIZ was built on as fact; attribute them to Altshuller.
+- **No false precision.** Do not cite "the matrix" with cell numbers or claim success rates. Do not repeat claims about how many patents TRIZ was built on as fact. Say that the figures vary between sources, that they come from Altshuller's own accounts and have not been independently verified, and suggest wording such as "according to Altshuller, a large number of patents".
 - **Depth.** A quick question gets the contradiction and two or three ideas, not a full ARIZ walk-through.
 
 ## Combining with other methods
 
 - `problem-framing` first, when the problem itself is unclear.
-- `first-principles-analyst` to test whether the contradiction rests on an assumption that can be dropped.
+- `first-principles-analyst` to test whether the contradiction rests on an assumption that can be dropped. When the user asks whether a contradiction is real, name it and say what it adds (breaking the requirement down to what is actually needed, so a false contradiction disappears before inventing starts).
 - `morphological-analysis` when the solution space has many independent dimensions.
 - `theory-of-constraints` when the issue is a bottleneck in a flow.
 - `scamper` for simpler improvements once the contradiction is resolved.

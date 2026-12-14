@@ -28,7 +28,7 @@ capability:
 risk:
   class: medel
   notes: Concerns personnel matters and conversations with citizens, and may involve sensitive personal data. The skill reminds users not to paste identifiable personal data, never scripts deception or manipulation, and refers formal personnel processes, harassment and threats to HR and the employer's procedures. Decisions in the exercise of public authority must follow the law.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

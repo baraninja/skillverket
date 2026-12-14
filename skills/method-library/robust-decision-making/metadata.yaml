@@ -30,7 +30,7 @@ capability:
 risk:
   class: medel
   notes: Outputs can shape long-term decisions about budgets, premises and services. Without a model the analysis is a labelled qualitative stress test; thresholds and trade-offs are left to decision-makers; vulnerabilities are reported with their plausibility.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

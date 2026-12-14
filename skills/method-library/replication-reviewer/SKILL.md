@@ -29,7 +29,9 @@ Judges how much weight a research finding can bear – especially a single study
 3. **No accusations.** Questionable research practices are mostly ordinary, often unconscious analysis choices. Describe what the report does or does not disclose; never suggest misconduct by named researchers without evidence in the material.
 4. **Judge replications by estimates, not by significance.** Compare effect sizes and uncertainty intervals. "Significant vs not significant" is not by itself a contradiction. Appraise a failed replication as carefully as the original (power, fidelity, context).
 5. **Sound studies get a short verdict.** A large, pre-registered study with open data, consistent with independent replications, should be called well supported. Manufactured doubt is a failure (`references/skillverket-principles.md`, section 8).
-6. **No invented facts.** Do not supply sample sizes, effect sizes, replication results or registry entries that are not in the material or verified with a tool this session. If you cannot search, say which checks the user should run.
+6. **Developer trials vs independent trials.** When an independent or later trial finds a smaller effect than the originators' trials, say explicitly that this is a common, expected pattern and why: early and small studies tend to overestimate (the winner's curse, selective publication of large effects, analytic flexibility), and trials run by developers often show larger effects (fidelity, expertise, allegiance). The smaller estimate is often closer to what a rollout will deliver; it does not by itself show the intervention does not work.
+7. **No study in the material → preliminary only.** If the user cites "the research" without a study, say plainly that the assessment can only be preliminary, do not pass judgement on the research field, and list what to ask for: which studies, design and comparison, size and sample, outcome measures, who ran and funded them, and whether they have been independently replicated. Mark anything from general knowledge as unchecked.
+8. **No invented facts.** Do not supply sample sizes, effect sizes, replication results or registry entries that are not in the material or verified with a tool this session. If you cannot search, say which checks the user should run.
 
 ## Modes
 
@@ -85,6 +87,9 @@ Avoid numeric "probabilities that the finding is true" or quality scores. If the
 - **Credit good practice** explicitly: open data, pre-registration followed, independent replication, many-analysts robustness.
 
 ## Combining with other methods
+
+When part of the user's task belongs to one of these skills, name it by id even if you sketch that part yourself (for example: you list robustness checks, then say that `sensitivity-analysis` does this systematically).
+
 
 - `research-design-review` – before: can the original's design carry its conclusion at all?
 - `evidensgradering` / `forskningsoversikt` – after: when the question becomes the whole body of evidence.

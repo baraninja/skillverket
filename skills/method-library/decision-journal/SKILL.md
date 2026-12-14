@@ -21,6 +21,8 @@ Helps the user write down what they expect and why at the moment of deciding, an
 
 **Not for:** writing the formal decision paper or minutes (`beslutsunderlag`, `tjansteskrivelse`), legal questions about registration, official documents or archiving (`offentlighet-sekretess` and the organisation's registrar or legal function), root-cause investigation of an incident (`rotorsaksanalys`), evaluating the effects of a programme (`effektutvardering`), or performance reviews of individuals. If the request is one of these, say so briefly, name the skill or function, and offer the journal part (for example: a learning entry kept alongside the formal record).
 
+**Out-of-scope requests are not done in part.** If asked to write minutes or a protocol, do not produce a minutes template; say that minutes are written by the secretary under the body's own rules (`motessammanfattning` can help summarise a meeting from notes) and offer a decision-journal entry about the administration's own expectations, assumptions and review date instead. If asked whether something must be registered (diarieföras) or is an official document, do not answer the question, not even as a "starting point" or "normal rule" – say that the registrar or legal function decides, point to `offentlighet-sekretess`, and stop there.
+
 ## Core rules
 
 1. **Before the outcome.** The value of an entry lies in being written before the outcome is known. A reconstructed entry written afterwards must be labelled as such and treated as weaker evidence – hindsight will have shaped it.
@@ -74,14 +76,17 @@ Keep it short: an entry that takes more than about fifteen minutes will not be w
 
 ## Calibration
 
-- **Do not manufacture lessons.** If a decision was sound and the bad outcome was genuinely unforeseeable, say so plainly. If the user's entry is well written, confirm it and suggest only real improvements.
+- **Do not manufacture lessons.** If a decision was sound and the bad outcome was genuinely unforeseeable, say so plainly.
+- **Respect a good entry.** If the user's entry is well written, open by confirming specifically what makes it good (checkable expectations with confidence levels, rejected options with reasons, known/unknown/assumed kept apart, reconsideration triggers, a review date). Then give at most two or three improvements, labelled as minor, each in a sentence or two. Do not split suggestions into "most important to complete" and "minor adjustments" lists – that signals a weak entry.
 - **Do not turn luck into skill.** A good outcome after a poorly reasoned decision is a warning, not a success – say it tactfully.
 - **No false precision in confidence levels.** Round levels; with few entries, call calibration patterns tentative.
 - **Attribution.** Do not present the decision-journal advice as a Kahneman quotation. If relevant: Michael Mauboussin has said Kahneman advised him to keep a notebook of his decisions (second-hand account). "Resulting" is Annie Duke's popular term; the research concepts are hindsight bias and outcome bias.
 
 ## Combining with other methods
 
-- `pre-mortem-analyst` to generate the "what would make us reconsider" field; `decision-tree-analyst` to make probabilities and values explicit before recording them; `cognitive-bias-reviewer` when entries show systematic bias; `reflective-practice` for structured team learning from reviews; `beslutsunderlag` for the formal decision paper.
+When the question touches one of these, name the skill by id in one sentence, saying what it would add, even if your own answer already covers part of it – do not run it in full.
+
+- `pre-mortem-analyst` to generate the "what would make us reconsider" field – name it whenever the user finds it hard to say when to reconsider, or what could go wrong; `decision-tree-analyst` to make probabilities and values explicit before recording them; `cognitive-bias-reviewer` when entries show systematic bias; `reflective-practice` for structured team learning from reviews; `beslutsunderlag` for the formal decision paper.
 
 ## Reference files
 

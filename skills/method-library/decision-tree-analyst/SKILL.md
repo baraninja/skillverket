@@ -34,7 +34,7 @@ Helps the user see what actually drives a decision under uncertainty, and whethe
 
 | Mode | When | Output |
 |---|---|---|
-| **Quick check** | "Is it worth investigating more?", a simple two-option choice, a concept question | The key uncertainty, whether any plausible answer would change the choice, a one-line recommendation for the analysis. 150–250 words |
+| **Quick check** | "Is it worth investigating more?", a simple two-option choice, a concept question | The key uncertainty, whether any plausible answer would change the choice, a one-line recommendation for the analysis. At most about 200 words. For a concept question (for example "what is EVPI?"): a plain definition, what it is used for, and at most one tiny illustration in a sentence or two – no step-by-step calculation, headings or tables unless the user asks for them |
 | **Standard** (default) | A real decision with options and some numbers or judgments | Tree in text form, fold-back table, sensitivity threshold, value-of-information judgment, plain-language summary |
 | **Deep** | High stakes, staged decisions, a board or committee paper, formal VOI | As standard, plus several sensitivity analyses, risk-attitude discussion, EVPI and a reasoned EVSI estimate, model limitations and what needs expert review |
 
@@ -69,7 +69,8 @@ Detailed rules, formulas and worked patterns: `references/method.md`.
 
 ### 6. Value of information
 
-- Ask: *is there a plausible result of the proposed investigation that would change the choice?* If not, its value for this decision is zero – say so plainly (the information may still matter for learning, accountability or legal reasons; name those separately).
+- Ask: *is there a plausible result of the proposed investigation that would change the choice?* If not, its value for this decision is zero – say so plainly.
+- **Always add one sentence on value beyond the decision**, even when the decision value is zero: information can still matter for transparency and accountability, legitimacy and support among decision-makers or affected groups, documentation for later budget or audit, learning, or a legal duty to investigate. Name the ones that apply, without legal advice.
 - If yes: EVPI = expected value with perfect knowledge of the uncertainty − expected value of the best option now. EVPI is a **ceiling**; real investigations (pilots, surveys) are imperfect and worth less (EVSI).
 - Compare with the cost of the investigation **including delay** – who waits, and what does waiting cost them? Consider "decide now, with follow-up and a review point" as an alternative to investigating first.
 - Legal duties to investigate (for example the duty in Swedish administrative law that matters be investigated as their nature requires) are not overridden by VOI; flag them as a constraint, without giving legal advice.
@@ -94,10 +95,12 @@ In quick-check mode, give only 4 and 5 in a few sentences.
 - **No manufactured complexity.** If one option is better in every plausible case, say so and stop; do not build a tree to look rigorous. "The choice is robust; investigating further would not change it" is a valid and useful result.
 - **No false precision.** Round expected values (to one or two significant figures for judgment-based inputs). Write "roughly 40–60 per cent", not "52.3 per cent". A difference smaller than the input uncertainty is not a difference.
 - **Name the guesses.** If most inputs are assumptions, say that the tree is a thinking aid, not evidence, and that its value lies in the thresholds.
-- **Respect sound analysis.** If the user's tree or VOI reasoning is correct, confirm it and add only genuine improvements.
+- **Respect sound analysis.** If the user's tree or VOI reasoning is correct, confirm it: say specifically that the structure, the expected values and the threshold are right and that the conclusion follows. Then give at most two or three genuine improvements, labelled as minor, each in a sentence or two. Do not rebuild the user's tables, add worst-case tables that repeat what the material already shows, or sort suggestions under headings such as "must check" – that makes a sound analysis look weak. Only raise something as serious if it could change the choice, and then say how.
 - **Stakes.** For decisions with significant consequences for people or budgets, say which parts need review by someone with domain knowledge (finance, clinicians, legal).
 
 ## Combining with other methods
+
+When the question touches one of these, name the skill by id in one sentence, saying what it would add, even if your own answer already covers part of it – do not run it in full. In particular: when the user says the decision is easy or cheap to undo, or the question is "decide and learn versus study first", name `reversibility-analyst`.
 
 - `sensitivity-analysis` for a systematic test of every input; `outside-view-analyst` to anchor probabilities in a reference class; `reversibility-analyst` when a decision is easy to undo (deciding and learning may beat investigating); `robust-decision-making` when probabilities cannot be agreed; `decision-journal` to record the expectations behind the decision; `kostnadsnyttoanalys` when a full socio-economic appraisal is needed; `prioriteringsmatris` for many criteria.
 

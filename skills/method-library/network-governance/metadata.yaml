@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: General analytical support for collaboration design. Gives no legal advice on forms of cooperation, data sharing or secrecy; members remain accountable to their own decision bodies.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

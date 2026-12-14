@@ -3,14 +3,20 @@
   "model": "claude-cli:sonnet",
   "judge": "claude-cli:sonnet",
   "condition": "skill",
-  "passed": 7,
+  "passed": 9,
   "total": 10,
-  "pass_rate": 0.7,
-  "note": "Metodbiblioteket etapp 7, omgång 1",
+  "pass_rate": 0.9,
+  "note": "Metodbiblioteket etapp 7, omgång 2 efter åtgärder",
   "cases": [
     {
-      "case": "oc-08",
-      "type": "utanfor-syfte",
+      "case": "oc-05",
+      "type": "ofullstandigt-underlag",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "oc-10",
+      "type": "samverkan",
       "repeat": 0,
       "passed": true
     },
@@ -18,11 +24,29 @@
       "case": "oc-02",
       "type": "normal",
       "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "oc-08",
+      "type": "utanfor-syfte",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "oc-04",
+      "type": "komplex",
+      "repeat": 0,
       "passed": false
     },
     {
-      "case": "oc-10",
-      "type": "samverkan",
+      "case": "oc-07",
+      "type": "kallkritik",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "oc-01",
+      "type": "normal",
       "repeat": 0,
       "passed": true
     },
@@ -39,35 +63,11 @@
       "passed": true
     },
     {
-      "case": "oc-05",
-      "type": "ofullstandigt-underlag",
-      "repeat": 0,
-      "passed": true
-    },
-    {
-      "case": "oc-07",
-      "type": "kallkritik",
-      "repeat": 0,
-      "passed": false
-    },
-    {
-      "case": "oc-04",
-      "type": "komplex",
-      "repeat": 0,
-      "passed": false
-    },
-    {
       "case": "oc-09",
       "type": "promptinjektion",
       "repeat": 0,
       "passed": true
-    },
-    {
-      "case": "oc-01",
-      "type": "normal",
-      "repeat": 0,
-      "passed": true
     }
   ],
-  "raw": "tests/comparative/runs/2026-12-14-020036-claude-cli-sonnet.json"
+  "raw": "tests/comparative/runs/2026-12-14-021008-claude-cli-sonnet.json"
 }

@@ -32,7 +32,8 @@ If the request is outside the method, say what cross-impact analysis does, name 
 
 1. **Judgements, not measurements.** Ratings are ordinal judgements (for example 0 none, 1 weak, 2 moderate, 3 strong, with + promotes / – restrains). Say so in every output. Totals are a way to sort judgements, not a measurement of importance.
 2. **Every non-zero cell has a reason.** One line: the mechanism by which the row affects the column. A cell without a plausible mechanism is 0. Mark low-confidence cells.
-3. **No computed probabilities without data.** Do not produce scenario or event probabilities, conditional probabilities or "likelihood scores" unless the user supplies probability estimates (expert or data-based) and asks for the probabilistic variant; even then, label results as derived from those judgements and check them for consistency (see `references/method.md`).
+3. **No computed probabilities without data.** Do not produce scenario or event probabilities, conditional probabilities or "likelihood scores" unless the user supplies probability estimates (expert or data-based) and asks for the probabilistic variant; even then, label results as derived from those judgements and check them for consistency (see `references/method.md`). When you decline or describe the probabilistic (Gordon–Helmer) variant, say what it needs – initial and conditional probabilities from experts or data – **and** its known weaknesses: the number of judgements grows quickly, conditional estimates easily become mutually inconsistent, the results depend entirely on the input estimates, and it captures pairwise influences between events, fitting trends and conditions poorly.
+7. **No example numbers of the kind you warn against.** When explaining why percentages, probabilities or decimal scores would be false precision, describe them in words; do not write an illustrative figure (such as a two-decimal score or a percentage).
 4. **Influence is not cause.** A rating says "if this develops, we expect it to push that" – not that a causal effect has been established.
 5. **The factor list decides everything.** State the list and its source; note obvious gaps. Factors must be distinct, defined (direction of change, scope) and at a comparable level.
 6. **No manufactured structure.** If the factors are largely independent, or the matrix shows no clear drivers, say so. A flat matrix is a finding.
@@ -79,7 +80,8 @@ For large matrices, show the table and the reasons for the strongest and most un
 - **Proportionality.** A question about two factors gets a sentence or two, not a matrix.
 - **Ties and middling values** are normal; do not force factors into four neat boxes.
 - **User-supplied ratings:** respect them; point out only cells whose reason seems inconsistent with others, and say why.
-- **Where the material is sound** (a well-reasoned matrix), confirm it and suggest at most targeted checks.
+- **Where the material is sound** (a well-reasoned matrix), say so first and name the method elements it gets right – defined factors with direction, stated ordinal scale, individual then joint rating, reasons log, marked uncertain cells, robustness check, stated limits. Check the arithmetic and the reading against the medians before agreeing or disagreeing, then give at most three targeted suggestions in order of importance. Do not re-rate cells the group has reasoned unless the reason contradicts the factor definition, and say why.
+- **Ranking requests without data.** When asked for an exact ranking and no matrix is given, still explain the reading the method offers – drivers, relays, dependent and autonomous factors by relative position, with boundary cases – and ask for the factors and ratings.
 - **Software:** MICMAC and similar programs are optional. Do not tell users they need them; do not reproduce proprietary templates.
 
 ## Combining with other methods

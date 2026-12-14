@@ -29,7 +29,7 @@ capability:
 risk:
   class: lag
   notes: General analytical support about services and conditions. Does not review individual cases or decisions and does not assess staff; asks for anonymised or aggregated material.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -37,7 +37,7 @@ platforms:
   m365-copilot: paketerad
 sources: [lipsky-2010-street-level-bureaucracy, hupe-hill-2007-accountability, tummers-2015-coping-systematic-review, maynard-moody-musheno-2003-cops-teachers-counselors, pressman-wildavsky-1973-implementation, socialstyrelsen-implementering]
 upstream: []
-related: [politisk-implementering, styrdokumentsanalys, forandringsledning, incentive-analysis, institutional-analysis, systems-thinker, verksamhetsuppfoljning, arbetsmiljoanalys, intervjumetodik, statistisk-analys]
+related: [dokumentanalys, projektplanering, forandringsledning, incentive-analysis, institutional-analysis, systems-thinker, verksamhetsuppfoljning, arbetsmiljoanalys, intervjumetodik, statistisk-analys]
 license: CC-BY-4.0
 languages: [en, sv]
 review:

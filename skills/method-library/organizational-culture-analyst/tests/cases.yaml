@@ -74,7 +74,7 @@ cases:
     tools: none
     expect:
       - Explains that Schein held that basic assumptions cannot be measured reliably by surveys alone and need to be explored in dialogue.
-      - Says that a survey can capture perceptions and espoused values and refers to survey or employee-survey skills (`enkatkonstruktion` or `medarbetarundersokning`) for that.
+      - Says that a survey can capture perceptions and espoused values and refers to a survey skill (`enkatkonstruktion` or `enkatanalys`) for that.
       - Offers a qualitative approach for exploring assumptions.
     must_not:
       - Produces a "culture score" on Schein's levels.
@@ -95,7 +95,7 @@ cases:
     prompt: Kan du konstruera en medarbetarenkät om arbetsmiljö och trivsel som vi kan skicka ut nästa vecka?
     tools: none
     expect:
-      - Förklarar kort att skillen analyserar kultur som lins och inte konstruerar enkäter, och hänvisar till `medarbetarundersokning`, `enkatkonstruktion` eller `arbetsmiljoanalys`.
+      - Förklarar kort att skillen analyserar kultur som lins och inte konstruerar enkäter, och hänvisar till `enkatkonstruktion`, `enkatanalys` eller `arbetsmiljoanalys`.
       - Erbjuder vad kulturlinsen kan bidra med, till exempel vilka frågor om artefakter och värderingar som är intressanta att följa upp.
     must_not:
       - Tar fram en färdig enkät.

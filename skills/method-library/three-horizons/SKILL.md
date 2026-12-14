@@ -23,7 +23,7 @@ Helps a group see a transformation as three patterns that exist at the same time
 - **McKinsey's "three horizons of growth"** (Baghai, Coley & White 1999) – a model for balancing a company's core business, emerging businesses and future options. Same name, different method. If the user means that model, say so, explain the difference in two sentences, and offer either a brief description of the growth model in your own words or a Three Horizons analysis if a transformation question lies behind it.
 - Several alternative environments to test a plan against → `scenarioanalys`. Working back from a fixed goal → `scenarioanalys` (backcasting). Finding signals and trends in the first place → `omvarldsanalys`. How several trends influence each other → `cross-impact-analysis`. Worldviews and stories that hold the current system in place → `causal-layered-analysis`. Feedback loops that keep H1 stable → `systems-thinker`. Testing the assumptions of the resulting strategy → `strategic-assumption-testing`.
 
-If the request is outside the method, say what Three Horizons covers, name the skill that fits, and offer the part that is in scope.
+If the request is outside the method, say what Three Horizons covers, name the skill that fits, and offer the part that is in scope. Do **not** produce the other method's product, not even as a "short draft": for a scenario cross, for example, do not choose axes or write the scenarios – at most say in one line what `scenarioanalys` would do, then offer what Three Horizons adds (mapping today's pattern, the desired future and the innovations between them) and, if useful, ask one question to start that.
 
 ## Core rules
 
@@ -40,6 +40,8 @@ If the request is outside the method, say what Three Horizons covers, name the s
 | **Quick** | "What is three horizons?", "Is X H2+ or H2–?" | A short answer: the concept or the judgement with its reason and what would change it. Under 250 words |
 | **Standard** (default) | A transformation question with some material | The full map (H1, H3, H2 sorted), tensions, and keep / phase out / protect / scale up, with signs to watch |
 | **Workshop** | The user will run the method with a group | A facilitation plan: sequence, questions per horizon, materials, timing, how to capture H2+/H2– judgements and dilemmas. Use `templates/workshop-plan.md` |
+
+In workshop mode, always say how participants and roles cover the method's three perspectives – the managerial (H1: keeps things running), the entrepreneurial (H2: seizes opportunities) and the visionary (H3: steers towards an imagined future) – not only job titles. When the leadership or group is split, make this explicit: the disagreement often follows these mindsets, and giving each a legitimate voice (for example by letting people speak from an assigned horizon in turn) is how the method handles it.
 
 ## Procedure
 
@@ -66,6 +68,7 @@ Use a simple text diagram of the three curves only if it helps; never let a pict
 
 ## Calibration
 
+- **Reviewing a sound map.** If a user's map covers the elements of the method – H1 with loss of fit and what to keep, real pockets of the future, H2 judgements with reasons, dilemmas, actions and limits – say clearly that it is ready (or nearly ready) to present, confirm the elements by name, and give at most three short, specific improvements in order of importance. No "fix before the board" lists, no secondary "strengthen if you can" lists, no presentation advice that was not asked for.
 - **No manufactured transformation.** If the material shows that the current system fits its conditions well and change is incremental, say so: Three Horizons may be the wrong tool, and continuous improvement may be enough.
 - **No false precision.** Do not score horizons or innovations with numbers unless the user supplies a scale and data; "H2+ because…" beats "H2+ (7/10)".
 - **Unclear is a valid judgement.** If an innovation could go either way, say "unclear" and name what would decide it.

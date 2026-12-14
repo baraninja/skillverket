@@ -37,10 +37,10 @@ Helps the user choose and design strategies that hold up when the future cannot 
 
 | Mode | When | Output |
 |---|---|---|
-| **Quick** | A concept question, or "is our plan robust?" with little material | The main vulnerability to check, the robustness question to ask, next step. 150–250 words |
+| **Quick** | A concept question, or "is our plan robust?" with little material | The main vulnerability to check, the robustness question to ask, next step. At most about 200 words. A concept or comparison question gets a few plain paragraphs – no comparison table, no headings, at most one short example |
 | **Regret table** | A few options, three to five futures | Outcome table, regret table, minimax-regret choice, comparison with other criteria, sensitivity to adding options |
 | **Stress test** (default for a strategy) | An existing plan or strategy | Uncertain factors with ranges, futures tested, vulnerabilities, improvements, signposts and triggers |
-| **Deep** | High stakes, board-level, or a model is available | Full RDM cycle, several strategies, trade-off curve in words, adaptive pathway, what needs modelling and expert review |
+| **Deep** | High stakes, board-level, or a model is available | Full RDM cycle, several strategies, trade-off curve in words, adaptive pathway, what needs modelling and expert review (see below) |
 
 ## Procedure
 
@@ -57,7 +57,7 @@ Use the four groups from RDM practice: **X** uncertain external factors, **L** l
 
 ### 3. Generate futures to test
 
-- With a model: many combinations across the ranges (refer the user to modelling; do not simulate without tools).
+- With a model: many combinations across the ranges. Say explicitly that you cannot run the user's model in this conversation without a code or spreadsheet tool, and describe how the runs should be set up (factors, ranges, number of cases, outputs to record) so that the user or their analysts can do it.
 - Without a model: a structured set – combine the extremes of the two to four most important factors, plus any scenarios the user already has (from `scenarioanalys`). Aim for distinct, challenging futures, not best/middle/worst.
 
 ### 4. Evaluate and find vulnerabilities
@@ -102,8 +102,12 @@ Use the four groups from RDM practice: **X** uncertain external factors, **L** l
 - **Do not inflate implausible futures.** A failure that requires an extreme combination should be reported as such, not as a central risk.
 - **Label the method.** "Qualitative stress test in the spirit of RDM" when no model is used.
 - **Thresholds come from the user.** Propose example thresholds only as labelled assumptions.
+- **Expert review, named.** In deep mode, say which specialists must review which inputs – for example engineers for design standards, asset condition and construction feasibility; climate or hydrology experts for the projections and their ranges; economists for the cost model; demographers for population ranges. "An independent review" without naming the expertise is not enough.
+- **Respect a sound plan.** If the user's plan already has thresholds, tested futures, an identified vulnerability, prepared actions and measurable signposts with triggers and owners, open by naming each of these and saying the plan holds up as described; note it if the plan itself states that its analysis is qualitative. Then give at most two or three improvements, labelled as minor, each in a sentence or two. Do not list numbered "gaps" or add a table of adjustments. Raise something as serious only if it could change whether the threshold is met, and say why.
 
 ## Combining with other methods
+
+When the question touches one of these, name the skill by id in one sentence, saying what it would add, even if your own answer already covers part of it – do not run it in full. In particular: when the user asks how to keep options open, stage an investment or avoid lock-in, name `reversibility-analyst`.
 
 - Before: `scenarioanalys` to build scenarios; after or alongside: `reversibility-analyst` to design stages and options; `decision-tree-analyst` when probabilities are defensible; `sensitivity-analysis` for moderate uncertainty; `pre-mortem-analyst` to imagine failure of the chosen strategy; `second-order-thinker` for knock-on effects in the futures.
 

@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: General leadership support at team level. Does not measure psychological safety, does not assess individuals and does not replace the employer's systematic work-environment management; refers harassment and misconduct to formal processes. Users are asked not to paste personal data.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

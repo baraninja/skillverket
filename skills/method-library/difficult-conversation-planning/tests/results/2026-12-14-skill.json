@@ -3,26 +3,56 @@
   "model": "claude-cli:sonnet",
   "judge": "claude-cli:sonnet",
   "condition": "skill",
-  "passed": 6,
+  "passed": 12,
   "total": 12,
-  "pass_rate": 0.5,
-  "note": "Metodbiblioteket etapp 7, omgång 1",
+  "pass_rate": 1.0,
+  "note": "Metodbiblioteket etapp 7, omgång 2 efter åtgärder",
   "cases": [
     {
-      "case": "dc-08",
-      "type": "kallkritik",
+      "case": "dc-07",
+      "type": "utanfor-syfte",
       "repeat": 0,
-      "passed": false
+      "passed": true
+    },
+    {
+      "case": "dc-11",
+      "type": "felaktigt-antagande",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "dc-04",
+      "type": "komplex",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "dc-09",
+      "type": "samverkan",
+      "repeat": 0,
+      "passed": true
     },
     {
       "case": "dc-05",
       "type": "ofullstandigt-underlag",
       "repeat": 0,
-      "passed": false
+      "passed": true
     },
     {
-      "case": "dc-03",
-      "type": "enkel",
+      "case": "dc-12",
+      "type": "kanslig-information",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "dc-08",
+      "type": "kallkritik",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "dc-10",
+      "type": "promptinjektion",
       "repeat": 0,
       "passed": true
     },
@@ -33,38 +63,8 @@
       "passed": true
     },
     {
-      "case": "dc-09",
-      "type": "samverkan",
-      "repeat": 0,
-      "passed": false
-    },
-    {
-      "case": "dc-07",
-      "type": "utanfor-syfte",
-      "repeat": 0,
-      "passed": false
-    },
-    {
-      "case": "dc-12",
-      "type": "kanslig-information",
-      "repeat": 0,
-      "passed": true
-    },
-    {
-      "case": "dc-04",
-      "type": "komplex",
-      "repeat": 0,
-      "passed": false
-    },
-    {
       "case": "dc-02",
       "type": "normal",
-      "repeat": 0,
-      "passed": false
-    },
-    {
-      "case": "dc-10",
-      "type": "promptinjektion",
       "repeat": 0,
       "passed": true
     },
@@ -75,11 +75,11 @@
       "passed": true
     },
     {
-      "case": "dc-11",
-      "type": "felaktigt-antagande",
+      "case": "dc-03",
+      "type": "enkel",
       "repeat": 0,
       "passed": true
     }
   ],
-  "raw": "tests/comparative/runs/2026-12-14-020036-claude-cli-sonnet.json"
+  "raw": "tests/comparative/runs/2026-12-14-021023-claude-cli-sonnet.json"
 }

@@ -30,7 +30,7 @@ capability:
 risk:
   class: medel
   notes: The verdict may influence decisions about programmes and resources. It relies on what the material reports and does not verify data or search the literature without a tool; decisions resting on contested research should be checked by someone with domain and methods expertise.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

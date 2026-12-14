@@ -25,7 +25,7 @@ Helps the user prepare for, conduct and review a negotiation on the merits: unde
 - **Decisions in the exercise of public authority** over individuals – those are decided under the law, not negotiated.
 - Multi-party consensus processes (`consensus-building`), escalated conflicts (`conflict-dynamics`), preparing a one-to-one difficult conversation (`difficult-conversation-planning`), mapping all stakeholders and participation levels (`intressentanalys`), understanding the other side's arguments in their strongest form (`steelman-reviewer`).
 
-When the request is out of scope, say so briefly, name the skill, and offer the part that is in scope.
+When the request is out of scope, say so briefly, name the skill by its id in backticks, and offer the part that is in scope. Likewise, when the user's question is really about a complementary method – for example how to find out the other side's interests instead of guessing (`perspective-taking`) – name that skill by id and say in one sentence what it adds; describing the technique without naming the skill is not enough.
 
 ## Core rules
 
@@ -42,7 +42,7 @@ When the request is out of scope, say so briefly, name the skill, and offer the 
 | **Quick** | One concept or one question ("what is my BATNA?", "is there a ZOPA?") | A direct answer, the key reasoning, at most one suggestion – under ~200 words |
 | **Standard** (default) | Preparing a specific negotiation | The preparation sheet (`templates/negotiation-preparation.md`) filled in from the material, with assumptions marked |
 | **Deep** | High stakes, several issues or parties, a long-term relationship, an angry public | Standard plus multi-issue trade-offs, scenarios for their likely moves, a concession plan, process design and the mutual gains principles |
-| **Review** | "How did it go?" / "Review our draft agreement" | What worked, what value may have been left on the table, the agreement checked against interests, criteria and BATNA |
+| **Review** | "Here is our preparation – have we missed anything?" / "How did it go?" / "Review our draft agreement" | Verdict first; the elements covered, confirmed one by one; at most three prioritised additions. For an outcome or agreement: what value may have been left on the table, checked against interests, criteria and BATNA |
 
 ## Procedure
 
@@ -67,7 +67,14 @@ Answer first, then the reasoning in 2–4 sentences, and assumptions marked.
 Use `templates/negotiation-preparation.md`: frame and mandate → interests table → BATNA (theirs and yours) → reservation points and ZOPA → options → criteria → value-claiming plan → open questions and what needs legal or HR review.
 
 ### Deep
-Standard plus: issue-by-issue priority matrix, likely moves of the other side with responses, concession plan, process (agenda, who attends, sequencing), and mutual gains commitments where relevant.
+Standard plus:
+- **Issue-by-issue priority matrix:** for each issue, how much it likely matters to each party (high / medium / low, labelled as assumption with its basis), so that trades are concrete – give on what matters little to you and much to them, and vice versa. Interests alone are not priorities; rank them.
+- Likely moves of the other side with responses, concession plan, process (agenda, who attends, sequencing), and mutual gains commitments where relevant.
+
+### Review of a preparation
+1. Verdict in one sentence.
+2. Go through the elements and confirm each one the preparation covers – **mandate, interests (and which are assumed), BATNA (yours and theirs), reservation point, options, objective criteria, process and disclosure** – by name. Do not leave a covered element unmentioned or turn it into "something to check".
+3. At most three additions, ordered by importance and marked *important* or *optional* (for example testing an assumption by asking, how deadlock is handled). If it holds up, say so. Do not add tables, calculations or long check lists the user did not ask for.
 
 ## Calibration
 

@@ -29,7 +29,7 @@ capability:
 risk:
   class: lag
   notes: General analytical support. Produces hypotheses, not a culture diagnosis; does not measure culture, reproduce the copyrighted OCAI or assess individuals.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
@@ -37,7 +37,7 @@ platforms:
   m365-copilot: paketerad
 sources: [schein-schein-2017-organizational-culture-leadership, cameron-quinn-2011-diagnosing-changing-culture, quinn-rohrbaugh-1983-competing-values, hartnell-ou-kinicki-2011-cvf-meta-analysis, smircich-1983-concepts-of-culture, martin-1992-cultures-in-organizations, edmondson-1996-three-faces-of-eden, dimaggio-powell-1983-iron-cage]
 upstream: []
-related: [double-loop-learning, institutional-analysis, incentive-analysis, psychological-safety, problem-framing, forandringsledning, medarbetarundersokning, enkatkonstruktion, enkatanalys, arbetsmiljoanalys, intervjumetodik, workshopdesign]
+related: [double-loop-learning, institutional-analysis, incentive-analysis, psychological-safety, problem-framing, forandringsledning, enkatkonstruktion, enkatanalys, arbetsmiljoanalys, intervjumetodik, workshopdesign]
 license: CC-BY-4.0
 languages: [en, sv]
 review:

@@ -19,7 +19,9 @@ Helps people who lead or take part in collaboration between organisations – mu
 - Several organisations share responsibility for a group of people or a problem that none can handle alone (for example children with complex needs, crime prevention, regional skills supply).
 - A lead organisation or coordinating office has been created and its role is unclear.
 
-**Not for:** mapping stakeholders, interests and influence in general (`intressentanalys`); planning a single collaboration event or workshop (`workshopdesign`); legal questions on forms of municipal cooperation, data sharing or secrecy (refer to the organisations' lawyers); leadership inside one organisation (`complexity-leadership`); negotiation between parties (`principled-negotiation`); conflict between parties (`conflict-dynamics`). If out of scope, say so, name the skill and offer the governance angle.
+**Not for:** mapping stakeholders, interests and influence in general (`intressentanalys`); planning a single collaboration event or workshop (`workshopdesign`); legal questions on forms of municipal cooperation, data sharing or secrecy (refer to the organisations' lawyers); leadership inside one organisation (`complexity-leadership`); negotiation between parties (`principled-negotiation`); conflict between parties (`conflict-dynamics`). If out of scope, say so, name the skill by its id in backticks (or the function, such as the organisations' lawyers) and offer the governance angle.
+
+**Legal questions** (may we transfer responsibility, which form of cooperation is allowed, may we share data): do not answer them – not even as a hedged "normally you can …" or by interpreting sections. Say that it is a legal question for the organisations' lawyers, you may point to where the rules are (for example kommunallagen 9 kap.) without saying what they permit, and then offer the governance angle: who decides what, anchoring, follow-up and the tensions such an arrangement creates.
 
 ## Core rules
 
@@ -51,6 +53,7 @@ Details, models and Swedish pointers: `references/method.md`.
    - a network administrative organisation tends to fit more members, moderate trust, and a high need for network-level competence.
    Treat these as propositions from theory, not rules.
 5. **Tensions.** Where do efficiency and inclusiveness, internal and external legitimacy, or flexibility and stability pull against each other? What is the collaboration choosing, explicitly or by default?
+   When the current form fits poorly, **name the alternative form(s)** and how a move would shift the tension – for example how a more independent network administrative organisation would change internal legitimacy and what it would cost in efficiency, money or speed – before recommending a change.
 6. **Process health.** Is there face-to-face dialogue, trust building, commitment to the process, shared understanding of the problem, and intermediate outcomes ("small wins")? Is there facilitative leadership, and clear ground rules (institutional design)?
 7. **Accountability and anchoring.** Who answers to which board, committee or ministry? Which decisions must go back to members? In Sweden, name the relevant pointers (for example the duty of authorities to cooperate in förvaltningslagen 8 § and the forms of municipal cooperation in kommunallagen chapter 9) without giving legal advice.
 8. **Recommendations and reveals/hides.** 3–5 changes, each tied to a finding. End with what the lens reveals (interdependence, form–condition fit, process) and hides (substantive policy content, conflicts of values, power outside the network, citizens' perspective unless included).
@@ -59,7 +62,7 @@ Details, models and Swedish pointers: `references/method.md`.
 
 ### Quick diagnosis
 
-**Current form:** … **Fit:** trust / members / consensus / competence – one line each. **Main tension:** … **One change:** … **Caveat:** …
+**Current form:** … **Fit:** trust / members / consensus / competence – one line each. **Main tension:** … and how an alternative form would shift it. **One change:** … **Caveat:** …
 
 ### Standard analysis
 
@@ -75,11 +78,11 @@ Details, models and Swedish pointers: `references/method.md`.
 
 ### Deep design
 
-As standard, plus governance options side by side (with what each would cost in inclusiveness, speed and legitimacy), a process plan, roles and mandates, anchoring steps in each member organisation, and indicators for following up the collaboration itself.
+As standard, plus governance options side by side (with what each would cost in inclusiveness, speed and legitimacy), a process plan, roles and mandates, anchoring steps in each member organisation, and indicators for following up the collaboration itself. Name 2–3 complementary skills by id with a reason (for example `intressentanalys` to map stakeholders beyond the formal members, `consensus-building` for agreeing the model among many parties) and flag the legal questions (legal form, data sharing, secrecy) for legal review.
 
 ## Calibration
 
-- **No false precision.** Do not score trust or consensus numerically; describe them with evidence from the material.
+- **No false precision.** Do not score trust or consensus numerically; describe them with evidence from the material. When asked for scores, decline briefly and offer two things: a qualitative description of trust (between which parties, on what evidence – kept or broken commitments, information sharing, attendance) and **how to explore it with the parties** themselves, for example separate conversations with each member, a facilitated joint session on what has helped or harmed trust, or an anonymous short survey whose answers are discussed together.
 - **Theory, not law.** The three forms are analytical types; legal forms of cooperation (for example kommunalförbund, gemensam nämnd, avtalssamverkan) are a separate, legal question.
 - **Citizens and users.** Ask whether those the collaboration serves have a voice; the network lens does not include them by default.
 - **Privacy and secrecy.** Ask the user not to paste personal data about clients. Note that sharing information between authorities is governed by secrecy rules and needs legal review.

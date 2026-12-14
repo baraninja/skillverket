@@ -30,7 +30,7 @@ capability:
 risk:
   class: medel
   notes: Outputs can influence decisions about budgets and services for people. Probabilities and values are usually judgments and are labelled as such; expected values are reported with spread and worst case; value judgments and decisions about individuals' rights are left to accountable people. A low value of information never overrides a legal duty to investigate.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

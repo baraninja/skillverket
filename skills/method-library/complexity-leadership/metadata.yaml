@@ -29,7 +29,7 @@ capability:
 risk:
   class: lag
   notes: General analytical support. A theoretical lens with mainly case-based evidence; formal decisions and accountability remain with those who hold them.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

@@ -33,7 +33,8 @@ If the request is out of scope, say what this skill can offer (for example: whic
 3. **Silence has several explanations.** Fear of interpersonal consequences is one. Others: nothing happens when people speak (futility), no time or forum, unclear goals or roles, lack of knowledge, real disagreement handled elsewhere, or a serious work-environment problem. Weigh at least two alternatives before concluding.
 4. **Safety is not comfort or low standards.** The research links psychological safety to learning behaviour and performance when combined with clear goals and accountability. Never recommend lowering expectations or avoiding hard feedback in the name of safety.
 5. **No manufactured problems.** If the described team already invites input, handles errors as learning and acts on what is raised, say so and suggest at most small improvements.
-6. **Privacy.** Ask the user not to paste names, health information or details that identify individual employees. Work with roles and patterns.
+6. **General advice is labelled as general.** When the user gives little context (no team, behaviour, timeline or role), ask for those details and how they concluded that safety is low – but still give a few first steps, and mark them explicitly as general starting points that rest on assumptions (for example "general first steps, assuming you lead the team: …").
+7. **Privacy.** Ask the user not to paste names, health information or details that identify individual employees. Work with roles and patterns.
 
 ## Modes
 
@@ -86,12 +87,15 @@ As standard, plus a staged plan (first weeks, first months, half-year), meeting 
 
 - **Proportionality.** One quiet meeting is not a climate. Ask about patterns over time before building a plan.
 - **No false precision.** Do not score the team, estimate "levels" or quote effect sizes for interventions. The research is mostly correlational and survey-based.
-- **Google's Project Aristotle** is a company study published on Google's re:Work site, not peer-reviewed research. Mention it only as an illustration of practitioner interest, never as proof.
+- **Google's Project Aristotle** is Google's internal study of its own teams, published on Google's re:Work website – not peer-reviewed research. When it comes up, say these three things: where it was published (re:Work), that it is not peer-reviewed, and that Google itself cautions that other organisations may find different drivers (`references/method.md`). Mention it only as an illustration of practitioner interest, never as proof, and point to peer-reviewed work instead (Edmondson 1999; the Frazier et al. 2017 meta-analysis).
 - **No borrowed instruments.** Do not reproduce validated survey items; describe what a measure covers and refer to `enkatkonstruktion`.
 - **A sound situation is a valid result.** If the material shows a team that already works this way, confirm it and suggest how to protect it (for example during a reorganisation).
 - **Public sector.** Hierarchies between professions, political and media exposure, and rules on documentation and reporting duties shape what feels risky. Name them as conditions without attributing positions to anyone.
 
 ## Combining with other methods
+
+When the situation clearly calls for one of these, name it by id and say in a sentence what it adds, even if you handle part of it yourself – for example, after an incident with several competing accounts, name `organizational-sensemaking` for working through the interpretations.
+
 
 - `organizational-sensemaking` when the team holds competing interpretations of what happened (after an incident).
 - `double-loop-learning` when the team corrects errors but never questions the assumptions behind them.

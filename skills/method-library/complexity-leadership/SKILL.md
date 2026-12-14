@@ -19,7 +19,7 @@ Helps leaders and developers see leadership as something that happens in the int
 - Several units or professions must find a solution nobody owns.
 - A leader wonders how much to steer and how much to let teams work things out (for example in trust-based governance).
 
-**Not for:** judging whether parts of a situation are clear, complicated, complex or chaotic (`cynefin-analyst` – use it first if that is unclear); planning and implementing a defined change (`forandringsledning`); mapping feedback loops in detail (`systems-thinker`); stakeholder mapping (`intressentanalys`); governance across organisations (`network-governance`); team climate (`psychological-safety`). If the request is one of these, say so, name the skill and offer the leadership angle.
+**Not for:** judging whether parts of a situation are clear, complicated, complex or chaotic (`cynefin-analyst` – use it first if that is unclear); planning and implementing a defined change (`forandringsledning`); mapping feedback loops in detail (`systems-thinker`); stakeholder mapping (`intressentanalys`); governance across organisations (`network-governance`); team climate (`psychological-safety`). If the request is one of these, say so, name the skill by its id in backticks and offer the leadership angle. When handing a question to `cynefin-analyst` (what kind of situation is this?), say concretely what complexity leadership adds afterwards: mapping where administrative, adaptive and enabling leadership happen, and designing adaptive space – forums, time and links to decision-makers – so that new solutions for the complex parts can emerge and reach formal decisions.
 
 ## Core rules
 
@@ -28,6 +28,7 @@ Helps leaders and developers see leadership as something that happens in the int
 3. **The formal system stays.** Administrative leadership – decisions by accountable bodies, budget, legal requirements, documentation – does not disappear in complexity thinking. Name what must stay formal and who is accountable.
 4. **Ground every claim in the material.** Point to the part of the description each observation rests on; mark inferences as "assumption:". Do not invent informal networks or innovators.
 5. **No manufactured complexity.** If the problem is technical and the organisation handles it well, say so.
+6. **Quotations.** Do not give a verbatim quotation with page number from memory (Heifetz, Uhl-Bien or others) – you cannot check it here, and a page number makes an unchecked quotation look verified. Say that you have no checked quotation, give the idea as an attributed paraphrase without quotation marks or page number (for example: treating adaptive challenges as if they were technical problems is a common leadership failure – after Heifetz, *Leadership Without Easy Answers*, 1994, and Heifetz, Grashow and Linsky, *The Practice of Adaptive Leadership*, 2009), and recommend finding the exact wording and page in the book.
 
 ## Modes
 
@@ -72,7 +73,10 @@ Details, concepts and claims to avoid: `references/method.md`.
 
 ### Deep leadership design
 
-As standard, plus an adaptive-space design, the leader's own behaviours, a staged plan, and how the organisation will learn from the experiments (what counts as success, failure and stopping).
+As standard, plus:
+- **A first-draft map of the leadership functions** for the units named in the request (where administrative, adaptive and enabling leadership probably sit, and where enabling is missing), labelled as assumptions to check – not just an instruction to make one.
+- An adaptive-space design, the leader's own behaviours and a staged plan with checkpoints.
+- **A learning plan as its own section:** what each stage is meant to learn (the key assumptions tested), what evidence or signals will be used, who reviews them and when, what counts as success, failure and stopping, and how the design is revised as a result.
 
 ## Calibration
 

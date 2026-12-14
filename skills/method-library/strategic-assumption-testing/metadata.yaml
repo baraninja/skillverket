@@ -31,7 +31,7 @@ capability:
 risk:
   class: lag
   notes: Planning support. Inferred assumptions are labelled as candidates to check; the skill does not assess political goals, does not predict, and does not take decisions.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

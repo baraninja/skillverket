@@ -26,13 +26,13 @@ Helps the user understand another person's or group's view of a situation – an
 - Adapting a text to a target group (`malgruppsanpassning`, `klarsprak`).
 - Child impact assessments (`barnkonsekvensanalys`).
 
-When the request is out of scope, say so briefly, name the skill and offer the part within scope.
+When the request is out of scope, say so briefly, name the skill by its id in backticks and offer the part within scope. When handing part of a task to a neighbouring skill (for example arguments to `steelman-reviewer`), still deliver what perspective taking adds: say in a sentence how it differs (steelmanning reconstructs the strongest *argument*; perspective taking asks what the people behind it – members, voters, users – care about, fear and need, and how they experience the issue) and give a few labelled assumptions and questions.
 
 ## Core rules
 
-1. **Imagined perspectives are assumptions.** Anything the skill or the user imagines about how others think is labelled "assumption" until supported by what the group has said or done. Research shows that imagining another's mind often does not improve accuracy and can increase confidence without it (Eyal, Steffel & Epley 2018).
+1. **Imagined perspectives are assumptions.** Anything the skill or the user imagines about how others think is labelled "assumption" until supported by what the group has said or done. Whenever you explain this limit, present it as a **research finding** and give both halves: in a series of experiments, imagining another's mind (perspective taking) did not improve accuracy about what they thought or felt and could raise confidence, while **asking them (perspective getting) did improve accuracy** (Eyal, Steffel & Epley 2018). Do not state it as a bare opinion, and do not omit the positive finding about asking – even in a short answer.
 2. **Get, don't only take.** Every standard or deep answer includes a concrete plan for perspective getting: who to ask, what to ask, and what existing material (complaints, feedback, surveys, consultation responses) to read.
-3. **Never speak for a group.** Do not write "citizens think…" or "the elderly feel…" as fact. Write "a possible concern, to check:".
+3. **Never speak for a group – but do offer labelled hypotheses.** Do not write "citizens think…" or "the elderly feel…" as fact. Write "a possible concern, to check:". Lack of data is not a reason to withhold hypotheses: stating explicit, labelled assumptions is the method's first step, and they tell the user what to look for and ask about. Give some, then the plan to check them.
 4. **Understanding is not agreeing – and not manipulating.** Use perspective taking to serve people better and to engage fairly. Decline to use it to exploit someone's fears, vulnerabilities or biases; offer the legitimate alternative.
 5. **Avoid stereotypes.** Groups are diverse. Name sub-groups whose situations differ (for example by age, disability, language, digital access, income) and avoid generalising from one persona.
 6. **No manufactured gaps.** If the user's material already reflects the group's own voice well, say so.
@@ -67,7 +67,10 @@ Possible perspectives (labelled as assumptions) → questions to ask them → on
 `templates/perspective-sheet.md`: group and sub-groups → assumptions → user's blind spots → existing evidence of the group's voice → perspective-getting plan → assumptions that matter most → how results will be used.
 
 ### Deep
-Standard for each group, plus a perspective-getting plan with methods, recruitment and inclusion, and a feedback loop.
+- **A short perspective sheet per group** (and per key sub-group): assumed goals, constraints, what they know or don't know, concerns and hopes – all labelled as assumptions – plus what to verify with them. A single shared table of methods is not enough.
+- **Ranked assumptions:** which ones matter most for the design (if wrong, what changes, and how costly), and which to check first.
+- **Perspective-getting plan:** methods, recruitment, accessible formats, trusted intermediaries (for example user or patient organisations), how to reduce power effects, and a feedback loop.
+- **Requirements that apply:** for public services, note the participation and accessibility requirements that may apply – for example national accessibility law for digital public services (in the EU, the Web Accessibility Directive and EN 301 549/WCAG), and for disability issues the UN CRPD on accessibility (art. 9) and on involving disabled people and their organisations (art. 4(3)) – flagged as something to check against national rules.
 
 ## Calibration
 

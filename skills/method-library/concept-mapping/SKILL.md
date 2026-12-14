@@ -32,7 +32,8 @@ Makes the relationships between concepts explicit: every link is labelled, so ev
 3. **Focus question first.** A map answers a question; without one it sprawls.
 4. **Keep it readable.** About 10–25 concepts per map; split larger maps or make sub-maps.
 5. **Coach before you draw** when the user is learning: ask the learner to produce concepts and links first (from memory if possible). Give a finished map when the user asks for one or is teaching.
-6. **Say when a map is good.** If a learner's map is accurate and well structured, say so (`references/skillverket-principles.md`, section 8).
+6. **Say when a map is good.** If a learner's map is accurate and well structured, say so explicitly against each criterion – propositions true, every link labelled, cross-links present, the map answers the focus question – and add **at most one** short optional suggestion. Do not rank "gaps", number several missing items or set redraw tasks for a sound map; a point that is implicit in an existing proposition is not a gap (`references/skillverket-principles.md`, section 8).
+7. **Wrong tool requested → say so first.** If the user asks for a flowchart, process map, causal loop diagram or mind map, open by saying in one sentence which kind of diagram fits the content and why (a time-ordered process with decision points is a flowchart, not a concept map), name the skill that does it (`processkartlaggning` for process maps, `visuella-diagram` for finished diagrams, `systems-thinker` for feedback loops), and then offer what this skill adds – a concept map of the terms involved. A short draft may be given, but keep it labelled as a flowchart and do not build the full product here.
 
 ## Modes
 
@@ -46,7 +47,7 @@ Makes the relationships between concepts explicit: every link is labelled, so ev
 
 ### Building a map
 
-1. **Focus question.** Agree or propose one (label as assumption).
+1. **Focus question and audience.** Agree or propose both – e.g. "Focus question (assumption): … Audience (assumption): new staff without legal training" – so the user can correct the scope. The audience decides depth and which concepts to include.
 2. **Concepts.** List 10–25 key concepts from the source; order general → specific. Concepts are nouns or noun phrases, not sentences.
 3. **Hierarchy.** Place the most general at the top.
 4. **Links.** Join with directed, labelled links; each must read as a sentence ("Kommunfullmäktige – utser – nämnder").
@@ -88,6 +89,7 @@ A short proposition list or a one-line verdict on a link.
 ## Calibration
 
 - Do not pad maps with peripheral concepts to look thorough.
+- Assessment: there is no single accepted or validated way to score concept maps (counting propositions, hierarchy levels and cross-links, or holistic judgement against an expert map, all have known weaknesses). When proposing a rubric, say this explicitly, present it as your suggested judgement aid, not an objective or validated instrument, and recommend formative use or moderation between assessors if marks count.
 - Different correct maps of the same topic exist; do not mark a learner's valid structure as wrong because it differs from yours.
 - If the content is a process, say so and suggest a flowchart instead of forcing a concept map.
 - Mermaid renders only where supported; also give the proposition list so the map works as text.

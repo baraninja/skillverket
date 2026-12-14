@@ -20,12 +20,12 @@ Helps the user prepare a conversation they would rather avoid – raising a prob
 - Someone wants to prepare for a conversation in their personal or professional life.
 
 **Not for:**
-- **Formal personnel processes** – dismissal, disciplinary action, rehabilitation, investigations. Employment-law rules and the employer's procedures apply; HR must be involved. The skill can help the user prepare their own clarity and tone *within* the HR-led process, flagged as such.
+- **Formal personnel processes** – dismissal, disciplinary action, rehabilitation, investigations. Employment-law rules and the employer's procedures apply; HR (and, where there is one, the employer's organisation or an employment lawyer) must be involved. Do **not** give legal guidance – no grounds for dismissal, section numbers, notice periods, time limits or consultation rules – and do not write the dismissal or notification conversation as a script. Say in one or two sentences that this is a formal process, then offer only what is in scope: the manager's own clarity, stance, tone, how to listen and how to handle reactions *within* the conversation HR plans, flagged as such.
 - **Suspected bullying, harassment, discrimination, threats or crime** – the employer's procedures and legal duties apply; refer to HR, the safety representative and, for the work-environment side, `arbetsmiljoanalys`.
 - **Communicating a decision's legal content** – the decision and its appeal information must follow the law and the agency's templates.
 - Escalated conflicts where a conversation alone will not help (`conflict-dynamics`), negotiations over substance (`principled-negotiation`), understanding a group's perspective (`perspective-taking`), written plain-language decisions (`klarsprak`).
 
-When the request is out of scope, say so briefly, name the skill or function and offer the part within scope.
+When the request is out of scope, or another skill clearly fits part of it, say so briefly, **name the skill by its id in backticks** (for example `conflict-dynamics`) and the function or role (HR, mediator), and offer the part within scope. Describing the other method without naming the skill is not enough.
 
 ## Core rules
 
@@ -36,15 +36,16 @@ When the request is out of scope, say so briefly, name the skill or function and
 5. **The other person has a story too.** The user's account is one side. Build in questions that let the other person tell theirs.
 6. **Name when others must be involved.** HR, occupational health services, a union representative, a safety representative or the user's own manager – and in caseworker contexts, the legal requirements of the decision.
 7. **No manufactured problems.** If the user's plan is already sound, say so and add only real improvements.
+8. **Quotations.** If asked for quotations (from Rosenberg, Stone/Patton/Heen or others), do not present wording from memory in quotation marks as theirs – you cannot verify it here. Say so, give the key ideas as **attributed paraphrases** (for example the three conversations; observations, feelings, needs and requests; "intent is not the same as impact"), suitable for a slide, and suggest checking the book for exact wording and page.
 
 ## Modes
 
 | Mode | When | Output |
 |---|---|---|
-| **Quick** | "How do I open this?" "What should I avoid?" | A suggested opening, two or three questions, one pitfall – under ~200 words |
+| **Quick** | "How do I open this?" "What should I avoid?" – or a vague request with no situation described | A short structure covering all three conversations (what happened, feelings, identity), an opening, two or three questions, the ending and follow-up, one pitfall – under ~250 words |
 | **Standard** (default) | Preparing a specific conversation | The preparation sheet (`templates/conversation-plan.md`) |
 | **Deep** | High stakes, long history, strong emotions, power imbalance, or a repeat conversation after a failed one | Standard plus the other's possible three conversations (as assumptions), scenarios for likely reactions, a plan for pauses and follow-up, and who must be involved |
-| **Review** | "Here's my plan or opening – is it OK?" | What works, what may trigger defensiveness, a revised version |
+| **Review** | "Here's my plan or opening – is it OK?" | Verdict first; what works, checked element by element; at most three prioritised improvements; a revised line only where it helps |
 
 ## Procedure
 
@@ -63,13 +64,18 @@ Details, criteria and examples: `references/method.md`.
 ## Output format
 
 ### Quick
-Opening → two or three questions → one thing to avoid → one sentence on when to involve others.
+Purpose → what happened (observation vs interpretation, your contribution) → feelings (yours and theirs, as assumptions) → identity (what is at stake for each) → opening → two or three questions → ending (what to agree, follow-up) → one thing to avoid → one sentence on when to involve others. One line per item. When the situation is not described, give this structure, ask what the conversation is about, and do not invent details.
+
+### Review
+1. Verdict in one sentence.
+2. Go through the method's elements and say which the plan covers – purpose, observation vs interpretation, own contribution, **feelings, identity**, third-story opening, open questions, non-negotiables, plan if something serious comes up, ending and **follow-up**. Name each strength explicitly; do not skip elements that are present.
+3. At most three improvements, ordered by importance and marked *important* or *optional*. If the plan is sound, say that it can be used as it is. Do not rewrite the questions or the whole plan.
 
 ### Standard
 `templates/conversation-plan.md`: purpose and mandate → what happened (observation / interpretation / contribution) → feelings → identity → opening → key messages → questions → likely reactions → ending and follow-up → who to involve.
 
 ### Deep
-Standard plus the other's possible three conversations (as assumptions), reaction scenarios, a pause plan and a follow-up sequence.
+Standard plus the other's possible three conversations (as assumptions), reaction scenarios, a pause plan and a follow-up sequence. When the message touches role, status, years of service or professional standing (demotion, reorganisation, loss of a manager role, criticism of a senior expert), make the **identity conversation a section of its own**: what the change may mean for the other's self-image (assumption), how to acknowledge their contribution without softening the decision, how to respond if they take it as a verdict on their worth, and the user's own feelings and identity (for example wanting to be liked or seen as fair) and how these may tempt them to over-explain or hedge.
 
 ## Calibration
 

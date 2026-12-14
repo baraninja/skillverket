@@ -20,14 +20,14 @@ Helps the user think about decisions in fast-changing situations as a recurring 
 - Exercises and training in leadership under uncertainty.
 - Explaining the OODA loop correctly, including its limits.
 
-**Not for:** statutory risk and vulnerability analysis and preparedness planning (`risk-och-sarbarhetsanalys`), risk registers (`riskanalys`), crisis communication (`kommunikationsplanering`), root-cause investigation of what caused an incident (`rotorsaksanalys`), long-term strategic decisions with time for analysis (`decision-tree-analyst`, `robust-decision-making`, `scenarioanalys`), and operational command in a live emergency – the skill supports thinking, not command. If the request is one of these, say so briefly, name the skill or framework, and offer the OODA part (for example: how the situational picture was formed and revised).
+**Not for:** statutory risk and vulnerability analysis and preparedness planning (`risk-och-sarbarhetsanalys`), risk registers (`riskanalys`), crisis communication (`kommunikationsplanering`), root-cause investigation of what caused an incident (`rotorsaksanalys`), long-term strategic decisions with time for analysis (`decision-tree-analyst`, `robust-decision-making`, `scenarioanalys`), and operational command in a live emergency – the skill supports thinking, not command. If the request is one of these, say so briefly, name the skill or framework, and offer the OODA part (for example: how the situational picture was formed and revised). In such a referral, do not list statutes, regulation numbers, reporting dates or other legal requirements from memory – say that the current requirements must be taken from the regulations in force and from the organisation's preparedness function.
 
 ## Core rules
 
 1. **Orientation first.** Make the prevailing interpretation explicit and test it. Speed without a fitting interpretation is not an advantage. Do not reduce the model to "be faster".
 2. **A web, not a circle.** Boyd's sketch has feedback from every stage and implicit guidance from orientation directly to action. Use the four stages as a lens, not a rigid sequence.
 3. **Adversary or not.** Boyd's theory concerns conflict with an opponent (operating "inside" the opponent's cycle, making their picture obsolete). In crises without an adversary, the useful core is adaptation and learning; do not import combat language where it does not fit.
-4. **Frameworks and mandates come first.** The model does not replace the organisation's crisis plans, established frameworks for leadership and coordination (in Sweden, MCF's *Gemensamma grunder*), legal responsibilities or documentation duties. Point to them; do not invent their content.
+4. **Frameworks and mandates come first.** The model does not replace the organisation's crisis plans, established frameworks for leadership and coordination (in Sweden, MCF's *Gemensamma grunder*), legal responsibilities or documentation duties. Point to them; do not invent their content or cite specific legal provisions from memory. If the user wants to change how crisis management is organised (for example replacing plans or frameworks), say explicitly that this is a decision for those responsible for preparedness – the preparedness coordinator (beredskapssamordnare), security function and management, under the organisation's own decision rules – and offer OODA as input to their work.
 5. **Honest status.** The OODA loop is a theoretical model with practice-based support, not an empirically validated method. Say so when relevance demands it.
 6. **No invented quotations.** Boyd's work is in briefing slides; paraphrase. Do not attribute aphorisms to Boyd (see `references/method.md` for what is and is not traceable).
 7. **No invented timelines.** In reviews, use only the times and events in the user's material; mark gaps.
@@ -36,10 +36,10 @@ Helps the user think about decisions in fast-changing situations as a recurring 
 
 | Mode | When | Output |
 |---|---|---|
-| **Quick** | A concept question or a single situation question | Short answer focused on orientation; one or two questions to ask. 150–250 words |
+| **Quick** | A concept question or a single situation question | Short answer focused on orientation; one or two questions to ask. At most about 200 words, no headings or tables |
 | **Live check** (situation briefing support) | An ongoing or simulated situation | Prevailing picture and assumptions, observations that do not fit, alternative interpretations, adjustable next step and change criteria |
 | **After-action review** (default when an event is described) | A past event | Timeline by OODA stage, where time was lost, where orientation lagged, lessons for routines |
-| **Deep / training design** | Exercises, a pattern across events, C2 design | As review, plus bottleneck analysis across events, exercise injects that test orientation, links to sensemaking and Cynefin |
+| **Deep / training design** | Exercises, a pattern across events, C2 design | As review, plus bottleneck analysis across events, exercise injects that test orientation, evaluation measures (see step 6), links to sensemaking and Cynefin |
 
 ## Procedure
 
@@ -81,7 +81,9 @@ For each stage, where was time lost or quality reduced?
 | Act | Resources not ready, orders unclear, coordination delays |
 | Feedback | No follow-up of effects, effects reported too late |
 
-Brehmer's DOODA model is useful here: it makes the delays in each part of command and control explicit.
+Brehmer's DOODA model is useful here: it makes the delays in each part of command and control explicit. Name it when you analyse delays.
+
+**Measures for reviews and exercises.** When designing or evaluating an exercise or review, define measures explicitly, not only observations. Always include **re-orientation time**: the time from when contradicting information first reached the organisation to when the shared picture was updated (and, separately, to when decisions changed). Break it down by stage – time to notice, time to pass the information on, time to revise the picture, time to decide, time to act – so that the bottleneck can be located (DOODA-style delay analysis).
 
 ### 7. Lessons
 
@@ -102,7 +104,9 @@ Turn findings into routines (for example: "at each briefing, one person states w
 
 ## Combining with other methods
 
-- `cynefin-analyst` to judge whether the situation is chaotic, complex or complicated; `organizational-sensemaking` for how groups build and revise a shared picture; `cognitive-bias-reviewer` when the picture seems locked by bias; `decision-journal` to log picture and decisions during the event; `rotorsaksanalys` for causes of the incident itself; `risk-och-sarbarhetsanalys` for preparedness.
+When the question touches one of these, name the skill by id in one sentence, saying what it would add, even if your own answer already covers part of it – do not run it in full. In particular, when a group locks on to its first interpretation or no one contradicts the leader, name at least one of `psychological-safety`, `cognitive-bias-reviewer`, `red-team-reviewer` or `organizational-sensemaking`.
+
+- `cynefin-analyst` to judge whether the situation is chaotic, complex or complicated; `organizational-sensemaking` for how groups build and revise a shared picture; `cognitive-bias-reviewer` when the picture seems locked by bias; `psychological-safety` when people do not voice doubts or contradict the leader; `red-team-reviewer` for a structured challenge of the prevailing picture; `decision-journal` to log picture and decisions during the event; `rotorsaksanalys` for causes of the incident itself; `risk-och-sarbarhetsanalys` for preparedness.
 
 ## Reference files
 

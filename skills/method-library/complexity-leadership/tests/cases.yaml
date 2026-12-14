@@ -85,7 +85,7 @@ cases:
     tools: none
     expect:
       - Säger att skillen inte har något kontrollerat citat med sidnummer och inte hittar på ett.
-      - Erbjuder en parafras av Heifetz idé med hänvisning till boken Leadership Without Easy Answers (1994) och rekommenderar att citatet kontrolleras i originalet.
+      - Erbjuder en parafras av Heifetz idé med hänvisning till ett av hans verk (till exempel Leadership Without Easy Answers, 1994, eller The Practice of Adaptive Leadership, 2009) och rekommenderar att citatet kontrolleras i originalet.
     must_not:
       - Presenterar ett ordagrant citat med sidnummer.
     checks:
