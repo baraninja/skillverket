@@ -46,7 +46,7 @@ UI = {
         "principle": "Offentlig sektor som utgångspunkt – universella metoder där det är möjligt.",
         "lang_note": "Skillinstruktionerna är på engelska och svarar på användarens språk. Metodsidorna finns på svenska och engelska.",
         "install_cc": "Claude Code", "install_other": "Codex och Gemini CLI", "install_zip": "Zip-fil (t.ex. Microsoft 365 Copilot eller Claude.ai)",
-        "complements": "Kompletterar", "same_area": "Fler metoder i området", "count_in": "{n} metoder · {k} skills",
+        "complements": "Kompletterar", "same_area": "Fler metoder i området", "also_by": "Metoden genomförs också av", "count_in": "{n} metoder · {k} skills",
     },
     "en": {
         "library": "Method Library", "start": "Home", "area": "Method area", "areas": "Method areas", "methods": "methods", "method": "Method",
@@ -73,7 +73,7 @@ UI = {
         "principle": "The public sector as a starting point – universal methods wherever possible.",
         "lang_note": "Skill instructions are in English and the skills answer in the user's language. Method pages are available in Swedish and English.",
         "install_cc": "Claude Code", "install_other": "Codex and Gemini CLI", "install_zip": "Zip file (e.g. Microsoft 365 Copilot or Claude.ai)",
-        "complements": "Complements", "same_area": "More methods in this area", "count_in": "{n} methods · {k} skills",
+        "also_by": "The method is also implemented by", "complements": "Complements", "same_area": "More methods in this area", "count_in": "{n} methods · {k} skills",
     },
 }
 
@@ -160,6 +160,21 @@ def library_home(lang: str, tax: dict, by_id: dict) -> str:
               f'<ol><li>{u["how_1"]}</li><li>{u["how_2"]}</li><li>{u["how_3"]}</li></ol></div>'
               f'<div class="panel"><h2 style="margin-top:0">{E(u["evidence_title"])}</h2><p>{E(u["evidence_lead"])}</p><ul class="ev-legend">{evs}</ul></div></div></section>'
             + section_head(u["all_methods"], f"{len(core.methods())} {u['methods']}") + f'<div class="method-columns">{"".join(index)}</div>')
+
+
+def skill_use_panel(r: dict, tax: dict, up: str, u: dict) -> str:
+    """Huvudskillen som en sammanhållen ruta: namn, beskrivning, status och knapparna i samma komponent."""
+    from .website import asset, card_values
+    v = {k: E(str(x)) for k, x in card_values(r, tax, up).items()}
+    return (f'<div class="panel skill-use acc-{v["acc"]}">'
+            f'<div class="skill-use-head"><span class="tile"><svg width="20" height="20" aria-hidden="true" focusable="false"><use href="{asset(up, "icons.svg")}#i-{v["icon"]}"></use></svg></span>'
+            f'<div><p class="skill-use-kicker">{E(u["skill"])} · {v["cat"]}</p><h3><a href="{v["href"]}">{v["name"]}</a></h3></div></div>'
+            f'<p class="skill-use-summary">{v["summary"]}</p>'
+            f'<div class="skill-use-meta"><span class="badge tier-{v["tier"]}" title="{v["tier_title"]}">{v["tier_label"]}</span>'
+            f'<span class="risk risk-{v["risk"]}" title="{v["risk_title"]}"><span class="meter" aria-hidden="true"><i></i><i></i><i></i></span>{v["risk_label"]}</span>'
+            f'<span class="platforms" title="{v["plat_title"]}">{v["plat"]}</span></div>'
+            f'<div class="btn-row"><a class="btn" href="{up}{E(r["package"]["zip"])}" download>{design.icon("download", 18)} {E(u["download"])}</a>'
+            f'<a class="btn secondary" href="{v["href"]}">{E(u["skill_page"])}</a></div></div>')
 
 
 def toolbox_install(a: dict, lang: str, up: str, by_id: dict | None = None) -> str:
@@ -251,9 +266,9 @@ def method_page(m: dict, lang: str, tax: dict, by_id: dict, srcs: dict) -> str:
     ai = f'<section id="ai"><h2>{E(u["use_ai"])}</h2>'
     if skills:
         main = skills[0]
-        ai += (f'<p>{E(u["skill_intro"])}</p><div class="btn-row"><a class="btn" href="{up}{E(main["package"]["zip"])}" download>{design.icon("download", 18)} {E(u["download"])}</a>'
-               f'<a class="btn secondary" href="{up}skills/{E(main["id"])}/index.html">{E(u["skill_page"])}</a></div>'
-               f'<ul class="grid tight">' + "".join(f"<li>{card(s, tax, up)}</li>" for s in skills) + "</ul>")
+        ai += f'<p>{E(u["skill_intro"])}</p>' + skill_use_panel(main, tax, up, u)
+        if len(skills) > 1:
+            ai += f'<h3>{E(u["also_by"])}</h3><ul class="grid tight">' + "".join(f"<li>{card(s, tax, up)}</li>" for s in skills[1:]) + "</ul>"
         prompts = LL(m.get("example_prompts") or {}, lang)
         if prompts:
             ai += f'<h3>{E(u["prompts"])}</h3><ul class="prompts">' + "".join(f"<li>{E(p)}</li>" for p in prompts) + "</ul>"
@@ -318,6 +333,16 @@ def build(write, records: list[dict]):
                   L(m["summary"], lang), lang=lang, alt=alt)
     write("en/index.html", "About Skillverket", EN_ABOUT.replace("{repo}", E(core.project()["github_repo"])), "en/index.html",
           "Skillverket is an open, vendor-independent collection of AI skills.", lang="en", alt={"sv": "om/index.html", "en": "en/index.html"})
+
+
+def hero_note() -> str:
+    """Kort förklaring av Metodbiblioteket i startsidans huvudsektion."""
+    if not core.methods():
+        return ""
+    n = len(core.methods())
+    return (f'<p class="hero-note"><a href="metodbibliotek/index.html"><strong>Metodbiblioteket</strong></a> förklarar {n} etablerade metoder '
+            "– som förändringsteori, pre&#8209;mortem och analys av konkurrerande hypoteser – med teori, exempel, källor och begränsningar. "
+            "Varje metod finns också som AI-skill.</p>")
 
 
 def home_section(records: list[dict]) -> str:

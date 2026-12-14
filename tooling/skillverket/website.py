@@ -388,7 +388,7 @@ def home(records, tax, cols, roadmap, demos, platform_pages: set[str]) -> str:
     tasks = cfg.get("tasks", [])
     suggest = "".join(f'<a href="katalog/index.html?q={E(t["q"])}">{E(loc(t))}</a>' for t in tasks[:4])
     stats = [(len(public), "skills", "publicerade i katalogen"), (len(cats), "kategorier", "verksamhetsområden"),
-             (len(tax["platforms"]), "AI-plattformar", "samma skill överallt"), (len(cols), "verktygslådor", "för yrkesroller"),
+             (len(tax["platforms"]), "AI-plattformar", "samma skill överallt"), (len(cols), "verktygslådor", "för roller och metodområden"),
              (cases_defined, "definierade testfall", f"{len(runs)} skills har körda tester")]
     stat_html = "".join(f'<li class="stat"><b>{n}</b><span>{E(a)}</span><small>{E(b)}</small></li>' for n, a, b in stats)
     task_html = "".join(f'<li><a class="task" href="katalog/index.html?q={E(t["q"])}"><span class="tile acc-{design.ACCENTS[i % len(design.ACCENTS)]}">{design.icon(t.get("icon", "blocks"))}</span>'
@@ -415,6 +415,7 @@ def home(records, tax, cols, roadmap, demos, platform_pages: set[str]) -> str:
     total_runs = sum(x["total"] for x in runs)
     from . import methodsite
     method_html = methodsite.home_section(records)
+    method_note = methodsite.hero_note()
     gal = [d for d in demos if d["status"] == "ok" and d.get("previews")][:3]
     gal_html = ('<section class="section"><div class="wrap">' + section_head("Exempel på resultat", "Riktiga filer som skillsens skript har producerat – presentationer, kartor, diagram och dokument.", ("galleri/index.html", "Hela galleriet"))
                 + f'<ul class="gallery">{gallery_cards(gal, "")}</ul></div></section>') if gal else ""
@@ -423,7 +424,8 @@ def home(records, tax, cols, roadmap, demos, platform_pages: set[str]) -> str:
 <div class="hero-copy">
 <p class="pill-note"><span class="dot">Öppen källkod</span> Oberoende projekt</p>
 <h1>Bättre AI.<span>För hela offentlig sektor.</span></h1>
-<p class="lead">Skills är återanvändbara arbetsmetoder som gör AI-assistenter bättre på verkliga uppgifter – från beslutsunderlag och enkätanalys till statistik och kommunikation. Fria att använda, granska och förbättra.</p>
+<p class="lead">Utforska återanvändbara AI-skills och etablerade arbetsmetoder för analys, beslutsfattande, kommunikation och verksamhetsutveckling. Öppet, källförankrat och fritt att använda, granska och förbättra.</p>
+{method_note}
 <form class="searchbar" action="katalog/index.html" method="get" role="search">{design.icon("search", 20)}
 <label class="visually-hidden" for="hq">{E(S("search_label"))}</label>
 <input id="hq" name="q" type="search" placeholder="{E(S('search_placeholder'))}" autocomplete="off">
@@ -460,7 +462,7 @@ def home(records, tax, cols, roadmap, demos, platform_pages: set[str]) -> str:
 </div></section>
 
 <section class="section"><div class="wrap">
-{section_head("Verktygslådor", "Färdiga samlingar för yrkesroller och arbetsprocesser. Installera en hel låda i stället för hela biblioteket.", ("verktygslador/index.html", "Alla verktygslådor"))}
+{section_head("Verktygslådor", "Färdiga samlingar för yrkesroller, arbetsprocesser och metodområden. Installera en hel låda i stället för hela biblioteket.", ("verktygslador/index.html", "Alla verktygslådor"))}
 <ul class="grid">{kit_html}</ul>
 </div></section>
 
@@ -822,7 +824,7 @@ def collections_page(cols, records_by_id, tax) -> str:
     items = "".join(
         f"<li>{cover_card(c, f'{c['id']}/index.html', loc(c), loc_field(c, 'description'), f'{len([s for s in c['skills'] if s in records_by_id])} skills · ' + ', '.join(tax['audiences'].get(a, a) for a in c.get('audiences', [])), 'kit', art=kit_art(c, records_by_id, tax))}</li>"
         for c in cols)
-    return (page_head("Verktygslådor", "Färdiga samlingar av skills för yrkesroller, verksamheter och arbetsprocesser. Installera en hel låda i stället för hela biblioteket.", "Samlingar")
+    return (page_head("Verktygslådor", "Färdiga samlingar av skills för yrkesroller, verksamheter, arbetsprocesser och metodområden. Installera en hel låda i stället för hela biblioteket.", "Samlingar")
             + f'<h2 class="visually-hidden">Alla verktygslådor</h2><ul class="grid">{items}</ul>')
 
 

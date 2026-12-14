@@ -1,4 +1,4 @@
-# Skillpaket (verktygslådor) för yrkesroller. Genereras till plattformspaket av byggsystemet.
+# Skillpaket (verktygslådor) för yrkesroller, arbetsprocesser och metodområden. Genereras till plattformspaket av byggsystemet.
 # En skill kan ingå i flera paket; innehållet dupliceras aldrig i källträdet.
 collections:
   - id: utredarens-verktygslada
