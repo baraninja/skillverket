@@ -8,6 +8,7 @@
 | Innehåll | **CC BY 4.0** | SKILL.md, `references/`, mallar, exempel, testfall, dokumentation, `sources/` och galleriets texter. Licensen anges per skill i `license` i `metadata.yaml` och SKILL.md. |
 | Data | **Källans villkor** | `shared/assets/geodata/` (SCB, CC0) och värden i galleriet (SCB CC0, Kolada enligt Koladas villkor). Projektets licenser omfattar inte datan. Se [NOTICE](../NOTICE). |
 | Bidrag | **DCO 1.1** | Alla commits signeras med `git commit -s`. Se [CONTRIBUTING.md](../CONTRIBUTING.md). |
+| Författarporträtt | **Alla rättigheter förbehållna** | Bilderna i `insights/authors/`. De omfattas inte av CC BY 4.0 och får inte återanvändas utan personens tillstånd. Artiklarnas texter och figurer i `insights/` omfattas av CC BY 4.0. |
 | Namn och logotyp | **Varumärkespolicy** | Ingår inte i licenserna. Se [varumarkespolicy.md](varumarkespolicy.md). |
 
 ## Varför modell A

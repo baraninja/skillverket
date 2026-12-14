@@ -1,0 +1,16 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# Författare till Skillverket Insikter. En post per person; id används i artiklarnas meta.yaml.
+# portrait är en sökväg relativt insights/ (valfri – utan porträtt visas initialer).
+# Gästskribenter läggs till på samma sätt.
+
+anders-barane:
+  name: Anders Barane
+  role:
+    sv: Grundare av Skillverket
+    en: Founder of Skillverket
+  bio:
+    sv: Anders Barane grundade Skillverket, ett oberoende och öppet projekt som utvecklar, testar och delar AI-skills och arbetsmetoder för offentlig sektor.
+    en: Anders Barane founded Skillverket, an independent open project that develops, tests and shares AI skills and working methods for the public sector.
+  portrait: authors/anders-barane.webp
+  links:
+    github: https://github.com/baraninja

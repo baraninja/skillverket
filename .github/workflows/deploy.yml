@@ -55,6 +55,9 @@ jobs:
           python -m tooling.skillverket scan
           python -m pytest -q
       - name: Bygg webbplatsen
+        env:
+          # Utkast till Insikter-artiklar byggs bara för dev (skyddad av Access), aldrig för produktion (ADR-0010).
+          SKILLVERKET_DRAFTS: ${{ env.TARGET == 'dev' && '1' || '' }}
         run: python -m tooling.skillverket build
       - name: Förbered för miljön (headers, robots, exponerings- och länkkontroll)
         env:

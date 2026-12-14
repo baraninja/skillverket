@@ -138,6 +138,9 @@ def prepare(env: str, index: bool = False, site: Path = SITE) -> int:
     for junk in (".nojekyll",):
         (site / junk).unlink(missing_ok=True)
     problems = exposure_check(site) + broken_links(site)
+    if env == "production":  # utkast till Insikter-artiklar får aldrig nå produktion (ADR-0010)
+        problems += [f"utkast i produktionsbygget: {p.relative_to(site).as_posix()}" for p in site.rglob("*.html")
+                     if 'data-draft="1"' in p.read_text(encoding="utf-8", errors="ignore")]
     for pr in problems:
         print(f"FEL  {pr}", file=sys.stderr)
     if problems:
