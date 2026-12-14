@@ -1,0 +1,46 @@
+id: ethical-reasoning-reviewer
+version: 0.1.0
+name:
+  sv: Etisk analys
+  en: Ethical Reasoning Reviewer
+summary:
+  sv: Strukturera den etiska prövningen av ett beslut eller förslag med flera perspektiv – konsekvenser, rättigheter och plikter, rättvisa, omsorg, dygd och offentliga värden – och visa var de stämmer överens och var de krockar, utan att fälla moraliska eller juridiska avgöranden.
+  en: Structure the ethical deliberation on a decision or proposal using several lenses – consequences, rights and duties, justice, care, virtue and public-sector values – and show where they agree and conflict, without issuing moral or legal verdicts.
+category: method-library
+tags: [ethics, etik, ethical reasoning, etisk analys, ethical dilemma, etiskt dilemma, värdekonflikt, value conflict, den statliga värdegrunden, public sector values, objektivitet, likabehandling, principlism, Markkula, fairness, rättvisa]
+audiences: [chefer, utredare, handlaggare, jurister, politiker, analytiker, verksamhetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör en etisk analys av förslaget att stänga två filialbibliotek.
+  - Är det etiskt försvarbart att använda besöksdata från appen för att planera hemtjänsten?
+  - Walk us through the ethical dimensions of prioritising waiting lists by predicted benefit.
+  - Is it ethical to require digital-only applications? Show the main value conflicts.
+inputs:
+  - Description of the decision or proposal, the options and those affected (without personal data)
+  - Relevant facts, data and legal context known to the user (optional)
+outputs:
+  - Question, options, facts and gaps, legal pointers and stakeholders
+  - Lens-by-lens analysis and public-sector values, with agreements and conflicts
+  - Options that reduce the conflict, transparency/consistency/reversibility tests and open questions for the decision-maker
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: medel
+  notes: The analysis may influence decisions about resources, people and rights. It structures deliberation and does not issue moral verdicts or legal advice; legal requirements are flagged for legal review and the decision remains with the accountable body. Users are asked not to paste personal data.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [markkula-2021-ethical-decision-making, beauchamp-childress-2019-principles-biomedical-ethics, clouser-gert-1990-critique-principlism, regeringsformen-1-kap-1-och-9-paragraf, statskontoret-statliga-vardegrunden, etikprovningslagen-2003-460]
+upstream: []
+related: [barnkonsekvensanalys, jamstalldhetsanalys, ai-riskbedomning, steelman-reviewer, intressentanalys, konsekvensanalys, consensus-building, beslutsunderlag]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library."}

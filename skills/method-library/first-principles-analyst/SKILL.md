@@ -54,7 +54,7 @@ Details and worked patterns: `references/method.md`.
    - *Unclear* – could be a constraint; say what would settle it and who can check.
 4. **Test the conventions.** For each: what reason does it serve (quality, legal certainty, safety, accountability, coordination)? What would happen if it changed? Could the reason be met another way?
 5. **Test the assumptions.** For each: what would show it to be wrong? Is there data, a sample, a pilot or a person who knows?
-6. **Break down where useful.** For costs or lead times, split into components (materials, labour, waiting, rework, hand-offs) and mark which component each constraint binds. Use the user's figures; label any estimate as an estimate with its basis; never invent figures.
+6. **Break down where useful.** For costs or lead times, split into components (materials, labour, waiting, rework, hand-offs) and mark which component each constraint binds. When the subject is a single activity (a meeting, a call, a form, a step) and its content is not given, still list its likely components yourself, labelled "assumed components – please correct" (for example identity check, information, questions, consents, documentation, admin), and say which of them a claimed requirement could bind. Do not postpone the breakdown until the user sends an agenda. Use the user's figures; label any estimate as an estimate with its basis; never invent figures.
 7. **Rebuild.** Construct one or more solutions from the verified constraints plus the conventions deliberately kept. Show which conditions each option relaxes.
 8. **Check before change.** List what must be verified (legal review, data, stakeholders) and any second-order risks of removing a convention.
 

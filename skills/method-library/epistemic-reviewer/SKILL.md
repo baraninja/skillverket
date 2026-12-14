@@ -55,7 +55,7 @@ Details, the Toulmin elements, the scales and signal lists: `references/method.m
    - **Underclaimed** – wording weaker than support, or a clear finding lost in hedges.
    - **Calibrated** – wording fits support.
    In Swedish answers use the verdicts **för starkt formulerat (överkalibrerat)**, **för svagt formulerat (underkalibrerat)** and **kalibrerat**, so the reader sees the method's terms.
-6. **Uncertainty language audit** (standard and deep). Is the same term used for different levels? Are likelihood and confidence mixed in one sentence? Are there hedge pile-ups? If the text needs a scale, propose one existing scale – do not mix scales – and pair terms with ranges.
+6. **Uncertainty language audit** (standard and deep). Is the same term used for different levels? Are likelihood and confidence mixed in one sentence? Are there hedge pile-ups? If the text needs a scale, propose one existing scale – do not mix scales – and pair terms with ranges. Say that a scale does not remove the problem on its own: readers (including decision-makers and the public) still read verbal terms differently even when a scale is printed in an annex, so put the range next to the term in key judgements and, for high-stakes texts, test the wording on readers.
 7. **Rewrite.** For each over- or underclaimed claim, give wording that says the right amount. Keep the author's meaning; use placeholders where a missing figure would be needed.
 8. **Hand over.** List what needs fact-checking (`faktagranskning`), evidence grading (`evidensgradering`) or causal review (`causal-reasoning-reviewer`).
 

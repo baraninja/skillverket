@@ -1,0 +1,47 @@
+id: institutional-analysis
+version: 0.1.0
+name:
+  sv: Institutionell analys
+  en: Institutional Analysis
+summary:
+  sv: Analysera hur skrivna och faktiska regler formar samspelet kring en gemensam resurs eller samverkan – med Ostroms IAD-ramverk, regeltyper, nivåer och designprinciper.
+  en: Analyse how written and actual rules shape interaction around a shared resource or cooperation – with Ostrom's IAD framework, rule types, levels and design principles.
+category: method-library
+tags: [institutional analysis, institutionell analys, Ostrom, IAD, rules-in-use, regler, commons, allmänning, gemensam resurs, design principles, designprinciper, collective action, kollektivt handlande, samverkan, isomorphism, isomorfism, logic of appropriateness, lämplighetslogik]
+audiences: [utredare, analytiker, chefer, verksamhetsutvecklare, politiker, forskare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vår gemensamma vikariepool fungerar inte. Gör en institutionell analys med Ostroms ramverk.
+  - Vilka regler styr egentligen samverkan mellan skola och socialtjänst hos oss?
+  - Use the IAD framework to analyse why our shared data platform is poorly maintained.
+  - Which of Ostrom's design principles are missing in this arrangement?
+inputs:
+  - Description of the recurring situation, the actors and the rules (anonymised)
+  - Agreements, guidelines or cooperation documents (optional)
+outputs:
+  - Action situation, conditions and rules sorted by type (written vs in use)
+  - What the rules make rational and the outcomes against explicit criteria
+  - Comparison with design principles where a shared resource is involved
+  - Change options with level (operational, collective choice, constitutional) and owner
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: General analytical support about rules and cooperation. Does not interpret law or predict outcomes; rules-in-use are marked as sourced or assumed.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [ostrom-1990-governing-the-commons, ostrom-2005-understanding-institutional-diversity, ostrom-2011-iad-background, cox-arnold-villamayor-2010-design-principles, crawford-ostrom-1995-grammar-of-institutions, ostrom-2007-beyond-panaceas, dimaggio-powell-1983-iron-cage, march-olsen-1989-rediscovering-institutions]
+upstream: []
+related: [incentive-analysis, systems-thinker, street-level-bureaucracy, organizational-culture-analyst, network-governance, problem-framing, intressentanalys, processkartlaggning, styrdokumentsanalys, workshopdesign]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library."}

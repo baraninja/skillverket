@@ -1,0 +1,150 @@
+id: reference-class-forecasting
+area: perspectives-critical-thinking
+also_areas: [decision-making, strategic-foresight]
+name:
+  sv: Referensklassprognos
+  en: Reference class forecasting
+aka: [Outside view, Utifrånperspektivet, RCF, Optimism bias adjustment]
+summary:
+  sv: Bedöm kostnad, tid eller nytta för ett planerat projekt utifrån hur det faktiskt gick för en klass av jämförbara, genomförda projekt – i stället för bara utifrån planens egna detaljer.
+  en: Estimate the cost, time or benefit of a planned project from what actually happened in a class of comparable completed projects – rather than only from the plan's own details.
+evidence:
+  type: formal
+  note:
+    sv: Metoden bygger på statistisk logik – en bedömning dras mot medelvärdet i en referensklass i den mån det enskilda fallet är svårt att förutsäga – och på forskning som visar att intuitiva prognoser förbiser information om hur det brukar gå (Kahneman och Tversky 1979). Den används i brittisk infrastrukturplanering sedan 2004. Stödet för att den ger träffsäkrare prognoser kommer till stor del från förespråkarens egna datamängder (Flyvbjerg), och tolkningen av data om kostnadsöverskridanden är omdebatterad. Metoden är aldrig bättre än referensklassen och de data som finns.
+    en: The method rests on statistical logic – an estimate is pulled toward the mean of a reference class to the extent that the individual case is hard to predict – and on research showing that intuitive forecasts neglect information on how things usually turn out (Kahneman & Tversky 1979). It has been used in British infrastructure appraisal since 2004. Evidence that it gives more accurate forecasts comes largely from its advocate's own data sets (Flyvbjerg), and the interpretation of cost-overrun data is contested. The method is never better than the reference class and the data available.
+origin:
+  sv: Daniel Kahneman och Amos Tversky föreslog 1979 en korrigerande metod för intuitiva prognoser i fem steg, som börjar med att välja en referensklass. Dan Lovallo och Kahneman beskrev 2003 i Harvard Business Review skillnaden mellan inifrån- och utifrånperspektivet som förklaring till planeringsmisstaget. Planeringsforskaren Bent Flyvbjerg gjorde metoden praktisk för projektplanering och tog 2004 tillsammans med konsultföretaget COWI fram underlag för brittiska transportdepartementet, som tillsammans med finansdepartementet (HM Treasury) började använda den samma år.
+  en: Daniel Kahneman and Amos Tversky proposed a five-step corrective procedure for intuitive forecasts in 1979, beginning with the choice of a reference class. Dan Lovallo and Kahneman described the difference between the inside and outside view as an explanation of the planning fallacy in Harvard Business Review in 2003. The planning researcher Bent Flyvbjerg made the method practical for project planning and in 2004, together with the consultancy COWI, produced guidance for the UK Department for Transport, which together with HM Treasury began using it the same year.
+what:
+  sv: |
+    Den som planerar ett projekt bedömer oftast tid och kostnad utifrån planen: vilka moment som ska göras och hur lång tid de borde ta. Det är *inifrånperspektivet*. *Utifrånperspektivet* frågar i stället hur det gick för jämförbara projekt som redan är genomförda.
+
+    En referensklassprognos väljer en klass av jämförbara projekt, tar fram hur utfallen fördelade sig och placerar det aktuella projektet i den fördelningen. Resultatet blir ett spann, och beslutsfattarna kan välja vilken risk för överskridande de är beredda att ta. Det svåra är att välja referensklass: den ska vara bred nog för att det ska finnas data och snäv nog för att projekten ska vara jämförbara.
+  en: |
+    Whoever plans a project usually estimates time and cost from the plan: which tasks must be done and how long they ought to take. That is the *inside view*. The *outside view* asks instead how comparable projects that have already been completed turned out.
+
+    A reference class forecast chooses a class of comparable projects, establishes how their outcomes were distributed and places the current project in that distribution. The result is a range, and decision-makers can choose what risk of overrun they are willing to accept. The hard part is choosing the reference class: broad enough to have data, narrow enough for the projects to be comparable.
+theory:
+  sv: |
+    Kahneman och Tversky skilde mellan information om det enskilda fallet och information om hur det brukar gå i liknande fall. Människor väger det enskilda fallet för tungt och fördelningen för lätt. Om fallets särdrag har dålig förmåga att förutsäga utfallet ska bedömningen därför dras mot referensklassens medelvärde. Flyvbjerg skiljer dessutom mellan omedveten optimism och medveten felrepresentation för att få ett projekt beslutat; utifrånperspektivet hjälper mot det första, medan det andra också kräver styrning och oberoende granskning.
+  en: |
+    Kahneman and Tversky distinguished information about the individual case from information about how things usually turn out in similar cases. People give too much weight to the case and too little to the distribution. If the features of the case predict the outcome poorly, the estimate should therefore be pulled toward the mean of the reference class. Flyvbjerg further distinguishes unintentional optimism from deliberate misrepresentation to get a project approved; the outside view helps against the first, while the second also requires governance and independent review.
+when:
+  sv:
+    - En budget, tidsplan eller prognos för ett projekt, en upphandling, ett bygge eller ett IT-system ska beslutas.
+    - Någon frågar om en bedömning är realistisk eller varför projekt "alltid" blir försenade och dyrare.
+    - Ett beslutsunderlag behöver ett riskpåslag med redovisad grund.
+    - En bedömning behöver en basnivå för hur ofta något brukar inträffa.
+  en:
+    - A budget, timeline or forecast for a project, procurement, building or IT system is about to be decided.
+    - Someone asks whether an estimate is realistic or why projects "always" run late and over budget.
+    - A business case needs a risk allowance with a stated basis.
+    - An assessment needs a base rate for how often something usually happens.
+not_when:
+  sv:
+    - Det saknas helt utfallsdata för jämförbara projekt och det inte går att ta fram – då blir det en plan för datainsamling, inte en prognos.
+    - Prognosen gäller en tidsserie som befolkning eller ärendeflöden; då passar statistiska prognosmetoder.
+    - Projektet är så nytt att inga jämförbara fall finns; då blir referensklassen svag och spannet måste vara brett.
+  en:
+    - There are no outcome data for comparable projects and they cannot be obtained – then the result is a data plan, not a forecast.
+    - The forecast concerns a time series such as population or case flows; statistical forecasting methods fit better.
+    - The project is so new that no comparable cases exist; then the reference class is weak and the range must be wide.
+steps:
+  sv:
+    - Bestäm exakt vad som ska prognostiseras och från vilken utgångspunkt, till exempel månader från beslut till drift.
+    - Skriv ner den nuvarande bedömningen och vad den bygger på.
+    - Föreslå två eller tre referensklasser och ange vad som gör projekten jämförbara.
+    - Ta fram utfallen för klasserna – helst egna slutredovisningar – och redovisa få fall ett och ett.
+    - Placera projektet i fördelningen och justera mot klassen i den mån projektets särdrag inte bevisligen förutsäger utfallet.
+    - Visa hur mycket svaret ändras med en annan referensklass.
+    - Pröva om bedömningen påverkas av optimism eller av tryck att få projektet beslutat.
+    - Redovisa ett spann, den risknivå det motsvarar och vad som skulle ändra prognosen.
+  en:
+    - Decide exactly what is to be forecast and from which baseline, for example months from decision to go-live.
+    - Write down the current estimate and what it rests on.
+    - Propose two or three reference classes and state what makes the projects comparable.
+    - Obtain the outcomes for the classes – preferably the organisation's own final reports – and report a few cases one by one.
+    - Place the project in the distribution and adjust toward the class to the extent that the project's features have not been shown to predict the outcome.
+    - Show how much the answer changes with another reference class.
+    - Test whether the estimate is affected by optimism or by pressure to get the project approved.
+    - Report a range, the risk level it corresponds to and what would change the forecast.
+examples:
+  - context: public
+    title:
+      sv: Tidsplanen för en ny skola
+      en: The timeline for a new school
+    text:
+      sv: En kommun planerar en ny grundskola på 24 månader från beslut till invigning. Kommunens sex tidigare skolbyggen tog mellan 22 och 38 månader, och fyra av sex tog längre tid än planerat. Eftersom fallen är få redovisas de ett och ett. Bygget använder en ny stomme av trä, vilket talar emot att justera mindre. Nämnden får ett spann och väljer själv vilken risk för försening den accepterar. (Fiktivt exempel.)
+      en: A municipality plans a new primary school in 24 months from decision to opening. The municipality's six earlier school buildings took between 22 and 38 months, and four of six took longer than planned. Because the cases are few, they are reported one by one. The building uses a new timber frame, which argues against adjusting less. The committee receives a range and chooses what risk of delay it accepts. (Fictional example.)
+  - context: public
+    title:
+      sv: Ett väl underbyggt underlag
+      en: A well-founded estimate
+    text:
+      sv: Kalkylen för en ny förskola bygger redan på kommunens elva tidigare förskolebyggen med samma upphandlingsform och samma utgångspunkt, och risknivån är redovisad för nämnden. Granskningen bekräftar att underlaget håller och föreslår bara en alternativ referensklass som känslighetskontroll. (Fiktivt exempel.)
+      en: The estimate for a new preschool already rests on the municipality's eleven earlier preschool buildings with the same procurement form and baseline, and the risk level is reported to the committee. The review confirms that the estimate holds up and only suggests an alternative reference class as a sensitivity check. (Fictional example.)
+  - context: general
+    title:
+      sv: En flytt av en dataplattform
+      en: A data-platform migration
+    text:
+      sv: Ett företag räknar med sex månader för en migrering. Fyra tidigare migreringar i företaget planerades till 4–8 månader och tog 8–11 månader. Utifrånperspektivet visar att bedömningen ligger i den optimistiska änden av företagets egen historik, och teamet tar fram en tidsplan med ett spann och tydliga kontrollpunkter.
+      en: A company estimates six months for a migration. Four earlier migrations in the company were planned at 4–8 months and took 8–11 months. The outside view shows that the estimate sits at the optimistic end of the company's own record, and the team produces a timeline with a range and clear checkpoints.
+limitations:
+  sv:
+    - Utan utfallsdata för en relevant referensklass finns ingen prognos, bara en plan för att ta fram data.
+    - Valet av referensklass bygger på bedömning, och olika rimliga klasser kan ge olika svar.
+    - Historiska klasser kan missa extrema utfall och helt nya slags projekt.
+    - Metoden avslöjar orealistiska bedömningar men hindrar inte medveten felrepresentation; det kräver styrning.
+    - Publicerade påslag och överskridanden hör till sina datamängder, länder och utgångspunkter och kan inte flyttas över som siffror.
+  en:
+    - Without outcome data for a relevant reference class there is no forecast, only a plan for obtaining data.
+    - Choosing the reference class involves judgement, and different reasonable classes can give different answers.
+    - Historical classes may miss extreme outcomes and entirely new kinds of project.
+    - The method exposes unrealistic estimates but does not prevent deliberate misrepresentation; that requires governance.
+    - Published uplifts and overruns belong to their data sets, countries and baselines and cannot be transferred as numbers.
+misreadings:
+  sv:
+    - "\"Lägg på 50 procent på allt.\" Påslaget beror på referensklassen, dess data och den risknivå beslutsfattaren väljer."
+    - "\"The iron law visar att alla projekt överskrids.\" Flyvbjergs formulering bygger på data om megaprojekt och är omdebatterad."
+    - "\"Utifrånperspektivet betyder att projektets särdrag inte spelar roll.\" Särdragen ska vägas in, men bara i den mån de bevisligen förutsäger utfallet."
+    - "\"Referensklassen är självklar.\" Valet är det svåraste steget och ska alltid prövas mot ett alternativ."
+  en:
+    - "\"Add 50 per cent to everything.\" The uplift depends on the reference class, its data and the risk level the decision-maker chooses."
+    - "\"The iron law shows that all projects overrun.\" Flyvbjerg's formulation rests on megaproject data and is contested."
+    - "\"The outside view means the project's features don't matter.\" They should be weighed in, but only insofar as they have been shown to predict the outcome."
+    - "\"The reference class is obvious.\" Choosing it is the hardest step and should always be tested against an alternative."
+complementary:
+  - method: bayesian-updating
+    why:
+      sv: När basnivån från referensklassen ska uppdateras med ny information om just det här projektet.
+      en: When the base rate from the reference class must be updated with new information about this project.
+  - method: pre-mortem
+    why:
+      sv: För att hitta projektets särskilda risker när utifrånperspektivet har satt spannet.
+      en: To find the project's specific risks once the outside view has set the range.
+  - method: cognitive-bias-review
+    why:
+      sv: För att granska hela beslutsprocessen kring bedömningen.
+      en: To review the whole decision process around the estimate.
+  - method: sensitivity-analysis
+    why:
+      sv: För att pröva vilka antaganden i kalkylen som avgör resultatet.
+      en: To test which assumptions in the estimate drive the result.
+skills: [outside-view-analyst]
+sources: [kahneman-tversky-1979-intuitive-prediction, lovallo-kahneman-2003-delusions-of-success, flyvbjerg-2006-getting-risks-right, flyvbjerg-2008-curbing-optimism-bias, flyvbjerg-2014-megaprojects-overview, love-ahiaga-dagbui-2018-cost-underestimation, hm-treasury-2013-optimism-bias]
+reading: [tetlock-gardner-2015-superforecasting, flyvbjerg-2018-five-things-cost-overrun]
+example_prompts:
+  sv:
+    - Är 24 månader från beslut till invigning realistiskt för vår nya skola? Gör en referensklassprognos.
+    - Hur ska vi välja jämförbara projekt för att pröva budgeten för det nya verksamhetssystemet?
+  en:
+    - Our IT team says the migration will take six months. What would the outside view say?
+    - Which reference class should we use for this infrastructure cost estimate?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

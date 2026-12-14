@@ -1,0 +1,151 @@
+id: ethical-reasoning
+area: perspectives-critical-thinking
+also_areas: [decision-making]
+name:
+  sv: Etisk analys
+  en: Ethical reasoning
+aka: [Ethical lenses, Etiska perspektiv, Ethical decision-making framework, Principlism]
+summary:
+  sv: Pröva ett beslut eller förslag ur flera etiska perspektiv – konsekvenser, rättigheter och plikter, rättvisa, omsorg, dygd och offentliga värden – och redovisa var de stämmer överens, var de krockar och vad beslutsfattaren måste väga.
+  en: Examine a decision or proposal through several ethical lenses – consequences, rights and duties, justice, care, virtue and public-sector values – and show where they agree, where they conflict and what the decision-maker must weigh.
+evidence:
+  type: practice
+  note:
+    sv: Att pröva beslut ur flera etiska perspektiv är beprövad praxis i undervisning och yrkesetik och bygger på långa filosofiska traditioner. Ramverk som Markkula Centers används brett, och principetiken (Beauchamp och Childress) är etablerad inom vård- och forskningsetik. Inget av ramverken har prövats som beslutsmetod med mätta effekter, och principetiken har kritiserats för att inte ge någon metod för att avgöra konflikter mellan principerna (Clouser och Gert 1990). De offentliga värdena vilar på grundlag och lag.
+    en: Examining decisions through several ethical lenses is established practice in teaching and professional ethics and draws on long philosophical traditions. Frameworks such as the Markkula Center's are widely used, and principlism (Beauchamp & Childress) is established in health care and research ethics. None of the frameworks has been tested as a decision method with measured effects, and principlism has been criticised for offering no method to resolve conflicts between its principles (Clouser & Gert 1990). The public-sector values rest on constitutional and statutory law.
+origin:
+  sv: Perspektiven kommer från moralfilosofins huvudtraditioner – konsekvensetik, plikt- och rättighetsetik, rättviseteorier, dygdetik och omsorgsetik. Markkula Center for Applied Ethics vid Santa Clara University har samlat dem i ett ramverk för etiska beslut med sex perspektiv (senast reviderat 2021). Tom Beauchamp och James Childress formulerade fyra principer för medicinsk etik 1979 (åttonde upplagan 2019). För svensk offentlig förvaltning anger regeringsformen grunderna – den offentliga makten utövas under lagarna, och myndigheter ska beakta allas likhet inför lagen och iaktta saklighet och opartiskhet – och Statskontoret sammanfattar den statliga värdegrunden i sex principer.
+  en: The lenses come from the main traditions of moral philosophy – consequentialism, ethics of duty and rights, theories of justice, virtue ethics and care ethics. The Markkula Center for Applied Ethics at Santa Clara University has combined them in a framework for ethical decision-making with six lenses (last revised 2021). Tom Beauchamp and James Childress formulated four principles for biomedical ethics in 1979 (eighth edition 2019). For Swedish public administration, the Instrument of Government sets out the foundations – public power is exercised under the law, and authorities shall observe the equality of all before the law and maintain objectivity and impartiality – and Statskontoret summarises the common core values for central government employees in six principles.
+what:
+  sv: |
+    Etisk analys är ett strukturerat sätt att tänka igenom vad som står på spel i ett beslut, för vem och varför. Analysen skiljer först på sakfrågor (vem påverkas och hur mycket), rättsliga krav och värdefrågor. Därefter prövas varje alternativ ur flera perspektiv: vilka konsekvenser det får, vilka rättigheter och plikter som berörs, om fördelar och bördor fördelas rättvist, vilka som är sårbara och beroende, vad valet uttrycker om organisationen och vad det betyder för det gemensamma.
+
+    I offentlig verksamhet prövas förslaget också mot de offentliga värdena – legalitet, saklighet och opartiskhet, likabehandling, demokrati och öppenhet, respekt samt effektivitet och service. Resultatet är inte ett avgörande om vad som är rätt, utan en redovisning av var perspektiven stämmer överens, var de krockar, vilka alternativ som minskar konflikten och vilka avvägningar beslutsfattaren måste göra och motivera.
+  en: |
+    Ethical reasoning is a structured way of thinking through what is at stake in a decision, for whom and why. The analysis first separates factual questions (who is affected and how much), legal requirements and value questions. Each option is then examined through several lenses: what consequences it has, which rights and duties are involved, whether benefits and burdens are fairly distributed, who is vulnerable and dependent, what the choice expresses about the organisation and what it means for the common good.
+
+    In public administration the proposal is also checked against public-sector values – legality, objectivity and impartiality, equal treatment, democracy and openness, respect, and efficiency and service. The result is not a verdict on what is right but an account of where the lenses agree, where they conflict, which options reduce the conflict and which trade-offs the decision-maker must make and justify.
+theory:
+  sv: |
+    Ingen enskild moralteori har vunnit allmän acceptans, och de olika teorierna lyfter fram olika saker som har moralisk betydelse. Genom att använda flera perspektiv blir det svårare att bara se det som stöder ett önskat svar. Principetiken bygger på samma tanke: principer på mellannivå som många kan enas om oavsett teori, men som måste preciseras och vägas mot varandra i det enskilda fallet. Kritiken är att vägningen då förblir ett omdöme – vilket analysen ska göra synligt snarare än dölja.
+  en: |
+    No single moral theory has won general acceptance, and the different theories highlight different things of moral importance. Using several lenses makes it harder to see only what supports a preferred answer. Principlism rests on the same idea: mid-level principles that many can agree on regardless of theory, but which must be specified and weighed against each other in the individual case. The criticism is that the weighing then remains a judgement – which the analysis should make visible rather than hide.
+when:
+  sv:
+    - Ett förslag påverkar grupper olika, innebär prioriteringar eller begränsar någons valfrihet, till exempel nedläggningar, ransonering, övervakning eller användning av data.
+    - Något känns "lagligt men inte rätt" och behöver tänkas igenom.
+    - Ett beslutsunderlag behöver ett avsnitt om etiska överväganden, eller en arbetsgrupp är oense om värderingar.
+  en:
+    - A proposal affects groups differently, involves prioritisation or restricts someone's choices, for example closures, rationing, surveillance or use of data.
+    - Something feels "legal but not right" and needs thinking through.
+    - A decision memo needs a section on ethical considerations, or a working group disagrees about values.
+not_when:
+  sv:
+    - Frågan är vad som är rättsligt tillåtet – det är en juridisk bedömning.
+    - Det finns ett särskilt förfarande, till exempel etikprövning av forskning, barnkonsekvensanalys eller klinisk etisk konsultation.
+    - Beslutet gäller en enskild persons ärende; analysen kan diskutera principer men inte pröva ärendet.
+  en:
+    - The question is what is legally permitted – that is a legal assessment.
+    - There is a specific procedure, such as research ethics review, child impact assessment or clinical ethics consultation.
+    - The decision concerns an individual's case; the analysis can discuss principles but not decide the case.
+steps:
+  sv:
+    - Formulera den etiska frågan, vem som beslutar och vilka alternativ som finns, inklusive att inte göra något.
+    - Skilj på sakfrågor, rättsliga krav och värdefrågor, och notera vilka fakta som saknas.
+    - Ta reda på vilka som berörs, särskilt de som inte är med när beslutet förbereds.
+    - Pröva varje alternativ ur flera perspektiv – konsekvenser, rättigheter och plikter, rättvisa, omsorg, dygd och det gemensamma.
+    - Pröva alternativen mot de offentliga värdena när det gäller offentlig verksamhet.
+    - Visa var perspektiven stämmer överens och var de krockar, och skilj ett verkligt dilemma från en fråga om fakta eller utformning.
+    - Leta efter alternativ som minskar konflikten, till exempel skyddsåtgärder, övergångstider eller undantag med kriterier.
+    - Gör testerna – kan skälen redovisas öppet, skulle vi resonera likadant i liknande fall, och skulle vi godta beslutet om vi var de mest berörda?
+  en:
+    - State the ethical question, who decides and which options exist, including doing nothing.
+    - Separate factual questions, legal requirements and value questions, and note which facts are missing.
+    - Identify who is affected, especially those not present when the decision is prepared.
+    - Examine each option through several lenses – consequences, rights and duties, justice, care, virtue and the common good.
+    - Check the options against public-sector values when the context is public administration.
+    - Show where the lenses agree and conflict, and distinguish a real dilemma from a question of facts or design.
+    - Look for options that reduce the conflict, such as safeguards, transition periods or exceptions with criteria.
+    - Apply the tests – can the reasons be stated openly, would we reason the same way in similar cases, and would we accept the decision if we were the most affected?
+examples:
+  - context: public
+    title:
+      sv: Nedläggning av två filialbibliotek
+      en: Closing two branch libraries
+    text:
+      sv: En kommun föreslår att två av fem filialbibliotek läggs ner för att spara pengar. Analysen visar att besparingen ska vägas mot sämre tillgång för skolklasser, äldre och personer utan internet hemma, att båda nedläggningarna sker i områden med lägre inkomster och att uppgifter om avstånd och kollektivtrafik saknas. Bibliotekslagen pekas ut för juridisk bedömning. Alternativ som minskar konflikten är kortare öppettider, bokbuss eller bemannat bibliotek i en skola. Nämnden får de avvägningar den måste göra, inte ett svar på om nedläggningen är rätt. (Fiktivt exempel.)
+      en: A municipality proposes closing two of five branch libraries to save money. The analysis shows that the saving must be weighed against reduced access for school classes, older people and people without internet at home, that both closures fall in lower-income districts, and that data on distances and public transport are missing. The library act is flagged for legal review. Options that reduce the conflict are shorter opening hours, a mobile library or a staffed library in a school. The committee receives the trade-offs it must make, not an answer on whether the closure is right. (Fictional example.)
+  - context: public
+    title:
+      sv: Digital ansökan som enda väg
+      en: Digital-only applications
+    text:
+      sv: En förvaltning vill att föreningsbidrag bara ska kunna sökas digitalt och skriver att inga grupper påverkas negativt. Analysen pekar på pensionärsföreningar och föreningar för nyanlända som hittills ofta sökt på papper, prövar förslaget mot likabehandling och service, och föreslår ansökningshjälp och en övergångsperiod. (Fiktivt exempel.)
+      en: A department wants association grants to be applied for only digitally and states that no groups are negatively affected. The analysis points to pensioners' associations and newcomers' associations that have often applied on paper, checks the proposal against equal treatment and service, and suggests application support and a transition period. (Fictional example.)
+  - context: general
+    title:
+      sv: Prioritering av en väntelista
+      en: Prioritising a waiting list
+    text:
+      sv: Ett sjukhus vill prioritera sin väntelista med en modell som förutsäger nyttan av en operation. Analysen skiljer frågan om modellens träffsäkerhet från värdefrågorna, väger störst nytta mot likabehandling och mot dem som väntat längst, och föreslår skyddsåtgärder som manuell prövning och uppföljning av skillnader mellan grupper.
+      en: A hospital wants to prioritise its waiting list with a model that predicts the benefit of surgery. The analysis separates the question of the model's accuracy from the value questions, weighs greatest benefit against equal treatment and those who have waited longest, and suggests safeguards such as manual review and monitoring of differences between groups.
+limitations:
+  sv:
+    - Analysen avgör inte vad som är rätt. Vägningen av värden är ett omdöme som de ansvariga måste göra och motivera.
+    - Den ger inga juridiska besked; rättsliga krav pekas ut för juridisk bedömning.
+    - Valet av perspektiv och hur frågan formuleras påverkar resultatet. Flera perspektiv minskar men tar inte bort det.
+    - Ramverken är inte prövade som beslutsmetoder med mätta effekter.
+    - Analysen ser bara det som beskrivs. De som berörs bör höras när det är möjligt.
+  en:
+    - The analysis does not decide what is right. Weighing values is a judgement those accountable must make and justify.
+    - It gives no legal answers; legal requirements are flagged for legal review.
+    - The choice of lenses and how the question is framed affect the result. Several lenses reduce but do not remove this.
+    - The frameworks have not been tested as decision methods with measured effects.
+    - The analysis sees only what is described. Those affected should be heard when possible.
+misreadings:
+  sv:
+    - "\"Det är lagligt, alltså är det etiskt.\" Lag och etik överlappar men är inte samma sak."
+    - "\"Etisk analys ger ett facit.\" Den gör avvägningarna synliga; beslutet och ansvaret ligger kvar hos beslutsfattaren."
+    - "\"Man kan poängsätta alternativen och räkna ihop.\" Värden kan inte summeras utan att det ger falsk precision."
+    - "\"Den statliga värdegrunden gäller bara statligt anställda.\" Sammanfattningen riktar sig till staten, men grundlagens krav på saklighet, opartiskhet och likabehandling gäller all offentlig förvaltning."
+  en:
+    - "\"It is legal, so it is ethical.\" Law and ethics overlap but are not the same."
+    - "\"Ethical analysis gives the answer.\" It makes the trade-offs visible; the decision and the responsibility remain with the decision-maker."
+    - "\"Options can be scored and added up.\" Values cannot be summed without false precision."
+    - "\"The state's core values only concern central government employees.\" The summary is addressed to the state, but the constitutional requirements of objectivity, impartiality and equal treatment apply to all public administration."
+complementary:
+  - method: steelmanning
+    why:
+      sv: För att formulera det starkaste argumentet för ett alternativ som gruppen avfärdar innan den etiska avvägningen görs.
+      en: To state the strongest case for an option the group dismisses before the ethical weighing is done.
+  - method: perspective-taking
+    why:
+      sv: För att förstå hur beslutet ser ut för de mest berörda.
+      en: To understand how the decision looks to those most affected.
+  - method: consensus-building
+    why:
+      sv: När en grupp ska nå en gemensam hållning i en värdekonflikt.
+      en: When a group must reach a joint position on a value conflict.
+  - method: second-order-thinking
+    why:
+      sv: För att följa konsekvenserna av ett alternativ längre än de första effekterna.
+      en: To follow the consequences of an option beyond the first effects.
+skills: [ethical-reasoning-reviewer]
+sources: [markkula-2021-ethical-decision-making, beauchamp-childress-2019-principles-biomedical-ethics, clouser-gert-1990-critique-principlism, regeringsformen-1-kap-1-och-9-paragraf, statskontoret-statliga-vardegrunden]
+reading: [etikprovningslagen-2003-460]
+trademark:
+  sv: Markkula Centers ramverk är upphovsrättsskyddat (© Santa Clara University). Skillverket beskriver strukturen med egna ord och återger inte ramverkets text eller frågelistor. Metodsidan och skillen är inte knutna till eller godkända av Markkula Center.
+  en: The Markkula Center framework is copyrighted (© Santa Clara University). Skillverket describes its structure in its own words and does not reproduce the framework's text or question lists. The method page and skill are not affiliated with or endorsed by the Markkula Center.
+example_prompts:
+  sv:
+    - Gör en etisk analys av förslaget att stänga två filialbibliotek.
+    - Är det etiskt försvarbart att bara erbjuda digital ansökan?
+  en:
+    - Walk us through the ethical dimensions of prioritising waiting lists by predicted benefit.
+    - Which values conflict in this data-sharing proposal, and what would reduce the conflict?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

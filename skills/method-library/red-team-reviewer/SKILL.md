@@ -60,7 +60,7 @@ Details per technique: `references/method.md`.
 ## Output format
 
 ### Quick check
-**Question:** one line. **Top weaknesses:** 1–3, each with the passage it concerns and a one-line fix. **Holds up:** one or two sentences. **Next step:** one line.
+**Question:** one line. **Top weaknesses:** 1–3, each with the passage it concerns and a one-line fix. **Holds up:** one or two sentences. **Next step:** one line. Stay under about 250 words in total: at most one closing sentence on limits (for example "based only on your description; assumptions to test"), no separate paragraphs on independence, legal checks or other methods unless the user asked.
 
 ### Standard review
 1. **Red-team question and scope** – including what was not reviewed.

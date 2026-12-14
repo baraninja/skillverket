@@ -1,0 +1,46 @@
+id: teach-back
+version: 0.1.0
+name:
+  sv: Teach-back – kontrollera förståelse
+  en: Teach-back
+summary:
+  sv: Hjälper personal att kontrollera att medborgare, patienter och andra förstått viktig information – genom att be om en återberättelse med egna ord och förklara om vid behov.
+  en: Helps staff check that citizens, patients and others have understood important information – by asking for a restatement in their own words and re-explaining when needed.
+category: method-library
+tags: [teach-back, återberättande, health literacy, hälsolitteracitet, förståelse, understanding, medborgarkommunikation, citizen communication, patientkommunikation, bemötande, AHRQ, samtalsguide]
+audiences: [handlaggare, medarbetare, kommunikatorer, pedagoger, larare, chefer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hur använder jag teach-back när jag förklarar ett beslut om bostadsanpassning för en äldre person?
+  - Skriv teach-back-frågor till vår information om att ansöka om skolskjuts.
+  - Create teach-back prompts for explaining a new medication to patients.
+  - Train our call-centre staff to use teach-back – what should they say?
+inputs:
+  - The information to convey and the setting
+  - Audience and constraints (time, channel, interpreter)
+outputs:
+  - Key points, teach-back questions and re-explain options
+  - Conversation guide or staff training outline
+  - Review of a letter or leaflet's must-know points
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: Communication support. Does not decide medical, legal or benefit content; marks content for checking by the responsible professional.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [ahrq-2024-health-literacy-toolkit, talevski-2020-teach-back-review, schillinger-2003-closing-the-loop, subramony-2014-mythical-retention-chart]
+upstream: []
+related: [klarsprak, lattlast, malgruppsanpassning, perspective-taking, feynman-tutor, retrieval-practice]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version."}

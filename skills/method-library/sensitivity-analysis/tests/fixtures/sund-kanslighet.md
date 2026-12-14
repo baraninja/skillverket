@@ -8,8 +8,8 @@ Nettonuvärde i basfallet: 14 miljoner kronor (alternativ A jämfört med nollal
 
 **Brytpunkter:** nettonuvärdet blir noll vid 35 % högre byggkostnad eller 70 % beläggning (under det observerade intervallet).
 
-**Scenarier:** pessimistiskt (byggkostnad +30 %, beläggning 80 %): −4 miljoner kronor; optimistiskt: 27 miljoner kronor.
+**Scenarier:** pessimistiskt (byggkostnad +30 %, beläggning 80 %): −4 miljoner kronor; optimistiskt (byggkostnad +0 %, beläggning 95 %, personalkostnad −8 %, lägre kalkylränta): 27 miljoner kronor.
 
 **Monte Carlo** (10 000 körningar, fördelningar enligt underlaget ovan, beräknat i kalkylprogram): nettonuvärdet positivt i 86 % av körningarna.
 
-**Slutsats:** lönsamt i de flesta rimliga fall; känsligast för byggkostnaden. En fast offert minskar osäkerheten mest.
+**Slutsats:** lönsamt i de flesta rimliga fall men inte i alla: negativt om byggkostnaden överstiger +35 %, som i det pessimistiska scenariot. Känsligast för byggkostnaden. En fast offert minskar osäkerheten mest.

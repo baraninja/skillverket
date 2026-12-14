@@ -1,0 +1,49 @@
+id: strategic-assumption-testing
+version: 0.1.0
+name:
+  sv: Antagandeprövning
+  en: Strategic Assumption Testing
+summary:
+  sv: Ta fram och pröva de antaganden en strategi eller plan vilar på, och gör om de viktiga och sårbara till signalposter, påverkande åtgärder och garderingar.
+  en: Surface and test the assumptions a strategy or plan rests on, and turn the important, vulnerable ones into signposts, shaping actions and hedges.
+category: method-library
+tags: [assumption testing, antagandeprövning, key assumptions check, nyckelantaganden, assumption-based planning, antagandebaserad planering, SAST, signposts, signalposter, hedging, garderingar, strategy, strategi, planering]
+audiences: [utredare, analytiker, chefer, politiker, verksamhetsutvecklare, projektledare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vilka antaganden bygger vår nya äldreomsorgsplan på, och vilka är sårbara?
+  - Ta fram signalposter och garderingar för vår lokalförsörjningsplan.
+  - Gör en snabb prövning av nyckelantagandena i den här strategin.
+  - Run an assumption-based planning exercise on our five-year strategy.
+inputs:
+  - The strategy, plan or decision proposal
+  - Planning horizon (optional)
+  - Scenarios or environmental scan results (optional)
+  - Options and participants, for workshop mode (optional)
+outputs:
+  - Assumption register with source, importance and certainty
+  - Vulnerabilities, signposts, shaping actions and hedging actions
+  - What holds up and when to review
+  - SAST workshop plan with dialectical debate
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: Planning support. Inferred assumptions are labelled as candidates to check; the skill does not assess political goals, does not predict, and does not take decisions.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [dewar-1993-assumption-based-planning, dewar-2002-assumption-based-planning, mason-mitroff-1981-challenging-strategic-planning-assumptions, mitroff-emshoff-1979-strategic-assumption-making, us-gov-2009-tradecraft-primer, mason-1969-dialectical-strategic-planning, schweiger-1986-dialectical-inquiry, schwenk-1990-devils-advocacy-meta-analysis, heuer-pherson-2011-structured-analytic-techniques]
+upstream: []
+related: [red-team-reviewer, pre-mortem-analyst, scenarioanalys, omvarldsanalys, riskanalys, popper-reviewer, competing-hypotheses-analyst, beslutsunderlag]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Implements strategic assumption testing (Key Assumptions Check, Assumption-Based Planning, SAST)."}
