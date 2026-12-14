@@ -520,3 +520,17 @@ html:not(.js) .js-only { display: none !important; }
 .complements li { margin-bottom: .5rem; }
 .card.example .badge { align-self: flex-start; }
 @media (max-width: 640px) { .ev-legend li { grid-template-columns: 1fr; } }
+
+/* Metodsida: huvudskillen som en sammanhållen ruta (namn, status och knappar i samma komponent) */
+.skill-use { display: grid; gap: var(--s-3); max-width: 46rem; }
+.skill-use-head { display: flex; align-items: center; gap: var(--s-3); }
+.skill-use-head h3 { margin: 0; font-size: var(--fs-lg, 1.2rem); line-height: 1.25; }
+.skill-use-head h3 a { color: var(--ink); text-decoration: none; }
+.skill-use-head h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+.skill-use-kicker { margin: 0 0 .15rem; font-size: var(--fs-xs); color: var(--ink-3); font-weight: 550; }
+.skill-use-summary { margin: 0; color: var(--ink-2); }
+.skill-use-meta { display: flex; flex-wrap: wrap; gap: .45rem .7rem; align-items: center; }
+.skill-use .btn-row { margin-top: var(--s-2); }
+@media (max-width: 559px) { .skill-use .btn-row .btn { width: 100%; justify-content: center; } }
+.hero-note { max-width: 40rem; margin: calc(-1 * var(--s-2)) 0 var(--s-4); padding-left: var(--s-3); border-left: 3px solid var(--acc, var(--brand)); color: var(--ink-2); font-size: var(--fs-sm, .95rem); }
+.hero-note a { color: var(--ink); }
