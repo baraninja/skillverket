@@ -112,3 +112,37 @@ def test_save_sparras_for_lokala_modeller():
     from tooling.skillverket import evaluate
     with pytest.raises(SystemExit, match="lokala modeller"):
         evaluate.main(["--provider", "ollama", "--model", "m:1", "--judge-provider", "claude-cli", "--skills", "klarsprak", "--save"])
+
+
+def test_modelcompare_statistik():
+    from tooling.skillverket.modelcompare import compare, mcnemar_exact, wilson
+    lo, hi = wilson(8, 10)
+    assert 0.49 < lo < 0.5 and 0.94 < hi < 0.95
+    assert mcnemar_exact(0, 6) < 0.05 and mcnemar_exact(3, 3) == 1.0
+
+    def raw(model, passes):
+        return {"provider": "x", "model": model, "judge": "j", "results": [
+            {"skill": "s", "case": c, "type": "normal", "condition": cond, "repeat": 0, "passed": p, "answer": "a",
+             "usage": {"input_tokens": 10, "output_tokens": 5, "seconds": 2.0}}
+            for (c, cond), p in passes.items()]}
+    a = raw("a", {("s-01", "baseline"): False, ("s-01", "skill"): True, ("s-x1", "baseline"): False, ("s-x1", "skill"): True})
+    b = raw("b", {("s-01", "baseline"): True, ("s-x1", "baseline"): False})
+    res = compare({"a": a, "b": b})
+    assert res["skill_effect"]["a"]["diff_pp"] == 100.0
+    assert res["models"]["a"]["rates"]["skill/osedda"]["k"] == 1
+    pair = next(p for p in res["pairs"] if p["a"] == "a/skill" and p["b"] == "b/baseline" and p["group"] == "alla")
+    assert pair["n"] == 2 and pair["only_a"] == 1 and pair["only_b"] == 0
+    assert res["models"]["a"]["resources"]["skill"]["seconds_per_pass"] == 2.0
+
+
+def test_modelcompare_slar_ihop_och_vagrar_olika_modeller():
+    import pytest
+    from tooling.skillverket.modelcompare import merge
+    row = lambda c: {"skill": "s", "case": c, "type": "normal", "condition": "skill", "repeat": 0, "passed": True}  # noqa: E731
+    a = {"provider": "ollama", "model": "m", "judge": "j", "environment": {"digest": "d", "num_ctx": 1}, "results": [row("s-01")]}
+    b = {"provider": "ollama", "model": "m", "judge": "j", "environment": {"digest": "d", "num_ctx": 1}, "results": [row("s-02"), row("s-01")]}
+    assert len(merge([a, b])["results"]) == 2
+    with pytest.raises(SystemExit):
+        merge([a, {**b, "environment": {"digest": "annan", "num_ctx": 1}}])
+    with pytest.raises(SystemExit):
+        merge([a, {**b, "model": "annan"}])
