@@ -21,3 +21,4 @@ m365_app:
   terms_url: https://github.com/baraninja/skillverket/blob/main/docs/villkor.md
   accent_color: "#1F4E79"
   max_skills_per_agent: 8
+  max_skills_per_plugin: 20  # agentSkills maxItems i Microsofts manifestschema (v1.28); större samlingar får inget plugin-app-paket

@@ -260,7 +260,13 @@ def build_m365_packages(bundles: list[dict], m365_root: Path, records: dict, pk:
             deterministic_zip(da, pk / "m365-app" / f"{pid}-agent.zip", prefix=None)
             index.append({"id": pid, "bundle": b["id"], "kind": b["kind"], "skills": part,
                           "agent_builder": f"packages/m365-agent-builder/{pid}-agent-builder.zip", "declarative_agent": f"packages/m365-app/{pid}-agent.zip"})
-        # 3. Plugin-app-paket (Cowork, Chat-plugins och organisationsdistribution till PowerPoint/Excel) – hela paketet
+        # 3. Plugin-app-paket (Cowork, Chat-plugins och organisationsdistribution till PowerPoint/Excel) – hela paketet.
+        # Manifestschemat tillåter högst max_skills_per_plugin skills; större samlingar (t.ex. hela Metodbiblioteket)
+        # får inget plugin-app-paket – deras områden har egna, mindre paket.
+        if len(b["skills"]) > project()["m365_app"].get("max_skills_per_plugin", 20):
+            if not any(it["bundle"] == b["id"] for it in index):
+                index.append({"id": b["id"], "bundle": b["id"], "kind": b["kind"], "skills": b["skills"]})
+            continue
         pl = work / "plugin" / b["id"]
         (pl / "skills").mkdir(parents=True)
         for sid in b["skills"]:
