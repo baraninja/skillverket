@@ -557,6 +557,9 @@ def main(argv: list[str]) -> int:
         print(json.dumps(d["summary"]["by_condition"], indent=2, ensure_ascii=False))
         return 0
 
+    if a.complete_judging:
+        return complete_judging(Path(a.complete_judging), {s.id: s for s in skills}, a.workers)
+
     if a.provider == "dry-run" and not a.rejudge:
         est = estimate(skills, a.conditions, a.repeats, a.model)
         print(json.dumps({"skills": len(skills), "conditions": a.conditions, "repeats": a.repeats, **est}, indent=2, ensure_ascii=False))
@@ -566,9 +569,6 @@ def main(argv: list[str]) -> int:
         raise SystemExit("lokala modeller bedöms med samma bedömare som övriga körningar: ange --judge-provider (t.ex. claude-cli)")
     rng = random.Random(42)
     by_id = {s.id: s for s in skills}
-
-    if a.complete_judging:
-        return complete_judging(Path(a.complete_judging), by_id, a.workers)
 
     orig = None
     if a.rejudge:

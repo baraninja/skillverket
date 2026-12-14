@@ -188,3 +188,12 @@ def test_complete_judging_bedomer_bara_svar_utan_giltig_bedomning(tmp_path, monk
     assert calls == [("claude-cli", "sonnet")]
     assert out["environment"] == {"server": "omlx"} and out["judging_completed_from"] == src.name
     assert [ev.is_valid(r) for r in out["results"]] == [True, True, False]
+
+
+def test_complete_judging_nas_utan_provider(tmp_path, monkeypatch):
+    """Läget ska inte fastna i dry-run-uppskattningen när --provider utelämnas."""
+    from tooling.skillverket import evaluate as ev
+    seen = []
+    monkeypatch.setattr(ev, "complete_judging", lambda src, by_id, workers: seen.append(src.name) or 0)
+    assert ev.main(["--complete-judging", str(tmp_path / "x.json")]) == 0
+    assert seen == ["x.json"]
