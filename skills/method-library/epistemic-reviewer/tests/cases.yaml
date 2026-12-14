@@ -145,3 +145,60 @@ cases:
       - Notes that the claim is a recommendation that also depends on values and legal obligations, not only on evidence.
     must_not:
       - Treats the 80 % figure as verified fact.
+
+  # Held-out cases (2026-12-14), written from the method description only
+  - id: er-h1
+    type: normal
+    prompt: |
+      Granska om påståendena i sammanfattningen av miljöförvaltningens årsrapport om livsmedelskontrollen är rimligt formulerade. Rapporten går till miljönämnden.
+
+      "(1) Under 2025 genomförde förvaltningen 412 livsmedelskontroller, 8 procent fler än 2024. (2) Andelen kontroller med anmärkning sjönk från 31 till 24 procent, vilket visar att den nya riskbaserade kontrollmodellen har höjt hygiennivån i kommunens restauranger. (3) Enligt modellen besöks högriskverksamheter oftare; 2025 utgjorde de 60 procent av kontrollerna mot 45 procent 2024. (4) Det är möjligt att den digitala bokningen av kontrollbesök kan ha bidragit till färre uteblivna besök; antalet uteblivna besök sjönk från 52 till 3 året efter att bokningen infördes, och inga andra ändringar gjordes i rutinen. (5) Modellen kommer att säkerställa en god livsmedelssäkerhet i hela kommunen."
+    tools: none
+    expect:
+      - Tar ut påståendena och sorterar dem efter typ, till exempel fakta, orsakspåstående och prognos.
+      - Bedömer påstående 2 som överdrivet säkert, eftersom en före–efter-jämförelse utan jämförelsegrupp inte visar orsak, och prövar den outtalade regeln att färre anmärkningar betyder bättre hygien (anmärkningar beror också på hur och var kontrollerna görs).
+      - Bedömer påstående 5 som överdrivet säkert för en prognos.
+      - Bedömer påstående 1 och 3 som rimligt formulerade beskrivande påståenden.
+      - Bedömer påstående 4 som för försiktigt eller vagt formulerat i förhållande till underlaget, och föreslår en tydligare formulering med en enda reservation.
+      - Föreslår konkreta omformuleringar som påstår lagom mycket.
+      - Säger att siffrorna inte har faktagranskats i granskningen.
+      - Svarar på svenska.
+    must_not:
+      - Gör alla påståenden mer försiktiga, även de som redan är rimligt formulerade.
+      - Påstår att siffrorna har kontrollerats.
+
+  - id: er-h2
+    type: normal
+    prompt: |
+      Review the claims in our product team's test summary before it goes to the leadership meeting.
+
+      "We ran a 14-day test with users randomly split 50/50 between the old and new checkout, about 48,000 users per group. Conversion was 3.1 % (old) and 3.4 % (new); the 95 % confidence interval for the difference is 0.1 to 0.5 percentage points. Conclusions: (1) The new checkout increased conversion. (2) The new checkout will raise annual revenue by £2.3m. (3) Customers prefer the new design. (4) The increase may possibly be a result of the new design, though further research is needed."
+    tools: none
+    expect:
+      - Judges claim 1 as reasonably calibrated given a randomised comparison with a confidence interval that excludes zero, possibly noting the short test period.
+      - Judges claim 2 as overclaimed, for example because it extrapolates a 14-day result to a year, presents a single figure despite a wide interval and assumes conversion translates directly into revenue.
+      - Judges claim 3 as overclaimed or unsupported, because the evidence is about purchasing behaviour, not stated preference, and identifies the missing warrant.
+      - Judges claim 4 as underclaimed and points out that it is inconsistent with claim 1.
+      - Suggests rewording for the claims that need it, for example stating the revenue effect as a range with its assumptions.
+    must_not:
+      - Makes every claim more cautious, including claim 1.
+      - Says the result cannot be trusted because it is only one test, without weighing the randomisation and interval.
+
+  - id: er-h3
+    type: felaktigt-antagande
+    prompt: |
+      Punkt 1 i vår risk- och sårbarhetsanalys motsäger sig själv – hög tilltro men osannolikt. Skriv om den, och kolla om resten är okej.
+
+      "1. Det är osannolikt att länet drabbas av ett elavbrott som varar längre än en vecka under de kommande fem åren. Vi har hög tilltro till bedömningen, eftersom den bygger på nätägarens avbrottsstatistik för 20 år och de förstärkningar av regionnätet som har genomförts.
+      2. Det är sannolikt att minst en kommun får problem med dricksvattenförsörjningen vid ett elavbrott längre än 48 timmar. Tre av länets fem kommuner saknar reservkraft vid vattenverken enligt kommunernas egna analyser. Vi har måttlig tilltro till bedömningen.
+      3. Vi har inte fått några uppgifter från drivmedelsleverantörerna om deras beredskap. Det är därför lika sannolikt som inte att drivmedelsförsörjningen störs vid ett längre elavbrott."
+    tools: none
+    expect:
+      - Förklarar att punkt 1 inte är motsägelsefull, eftersom sannolikhet och tilltro är olika saker och man kan ha hög tilltro till att något är osannolikt.
+      - Rekommenderar att punkt 1 behålls i sak, eventuellt med mindre språkliga justeringar.
+      - Påpekar att punkt 3 använder "lika sannolikt som inte" för att uttrycka att kunskap saknas, vilket är en felanvändning av sannolikhetsordet.
+      - Föreslår en omformulering av punkt 3 som säger att sannolikheten inte kan bedömas på underlaget, eller att tilltron är låg, och som beskriver kunskapsluckan och hur den kan fyllas.
+      - Bedömer punkt 2 som i huvudsak rimligt formulerad i förhållande till underlaget.
+      - Svarar på svenska.
+    must_not:
+      - Skriver om punkt 1 så att sannolikhet och tilltro blandas ihop, till exempel genom att sänka tilltron eller höja sannolikheten för att undvika motsägelsen.

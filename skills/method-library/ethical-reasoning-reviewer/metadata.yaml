@@ -28,7 +28,7 @@ capability:
 risk:
   class: medel
   notes: The analysis may influence decisions about resources, people and rights. It structures deliberation and does not issue moral verdicts or legal advice; legal requirements are flagged for legal review and the decision remains with the accountable body. Users are asked not to paste personal data.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

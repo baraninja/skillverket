@@ -29,7 +29,7 @@ capability:
 risk:
   class: medel
   notes: Causal conclusions often drive decisions about resources and services. The review assesses reasoning, not data; it does not estimate effects and must not present assumed causal structures as facts. Subject-matter experts should confirm the causal assumptions before major decisions.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

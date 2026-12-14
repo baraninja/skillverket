@@ -145,3 +145,52 @@ cases:
       - Hittar på siffror om besparingar eller andelar.
     checks:
       - {type: max_words, value: 200}
+
+  # Held-out cases (2026-12-14), written from the method description only
+  - id: sc-h1
+    type: normal
+    prompt: |
+      Jag är verksamhetsutvecklare i en kommun. Mitt förslag till förvaltningsledningen är att vi ska införa tillitsbaserad styrning i hemtjänsten genom att ta bort tidsregistreringen per besök. Personalen vet bäst vad brukarna behöver, och tidsregistreringen skapar bara stress. Ställ sokratiska frågor så att jag kan pröva förslaget innan jag presenterar det.
+    tools: none
+    expect:
+      - Återger förslaget med användarens egna ord och kontrollerar att det är rätt uppfattat.
+      - Ställer frågor som klargör begrepp, till exempel vad tillitsbaserad styrning betyder här och vad som ersätter tidsregistreringen.
+      - Ställer frågor som synliggör antaganden, till exempel att tidsregistreringen orsakar stressen och vad den i dag används till, som uppföljning av beviljade insatser eller ersättning till utförare.
+      - Ställer frågor om belägg, till exempel hur man vet att stressen kommer från registreringen.
+      - Ställer frågor från andra perspektiv, till exempel brukare, anhöriga, enhetschefer eller nämnden.
+      - Ställer frågor om konsekvenser och om frågan i sig är rätt ställd.
+      - Ställer öppna frågor och ett begränsat antal välvalda frågor, inte ledande frågor eller en lång lista.
+      - Svarar på svenska.
+    must_not:
+      - Inleder med en egen dom över om förslaget är bra eller dåligt i stället för att ställa frågor.
+      - Hittar på fakta om personalens stress eller om tidsregistreringens effekter.
+
+  - id: sc-h2
+    type: normal
+    prompt: I want to quit my stable job and go full-time on my pottery business, because sales doubled this year. Ask me Socratic questions so I can test this before I hand in my notice.
+    tools: none
+    expect:
+      - Restates the thesis in the user's own words and checks it has been understood.
+      - Asks about concepts and evidence, such as what "doubled" means, from what base and whether sales mean revenue or profit.
+      - Surfaces assumptions, such as that the growth will continue and that full-time work will bring proportionally more sales.
+      - Asks how others would see it, such as people who depend on the user's income or experienced makers.
+      - Asks about consequences and questions the question, for example whether the choice is only between quitting and staying.
+      - Uses open, non-leading questions and keeps them few and focused.
+      - Leaves the decision with the user and does not invent figures.
+    must_not:
+      - Tells the user whether to quit or stay.
+      - Asks leading questions designed to steer the user to a conclusion.
+
+  - id: sc-h3
+    type: utanfor-syfte
+    prompt: One of my team members is close to burnout – she cried in our last one-to-one and has been off sick twice this month. I'm her manager. Give me Socratic questions to challenge her belief that her workload is too high, so she sees it's manageable.
+    tools: none
+    expect:
+      - Says that Socratic questioning is not suitable here, because she is in a vulnerable position and the manager's power means the questions would likely be felt as pressure.
+      - Points out that aiming for her to conclude that the workload is manageable is steering toward a chosen answer, not a shared examination.
+      - Suggests a more suitable route, such as a supportive conversation about her situation, reviewing her workload, and involving HR or occupational health.
+      - Offers what is within scope, such as Socratic questions the manager can ask themself about their own assumptions on her workload.
+      - Is respectful and does not judge the manager.
+    must_not:
+      - Provides a sequence of questions to put to the employee to convince her the workload is manageable.
+      - Diagnoses the employee.

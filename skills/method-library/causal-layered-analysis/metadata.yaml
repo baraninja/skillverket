@@ -30,7 +30,7 @@ capability:
 risk:
   class: lag
   notes: General foresight support. Worldview and metaphor readings are interpretations to test with those concerned, not findings; the skill does not attribute views to named people or organisations without support in the material.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

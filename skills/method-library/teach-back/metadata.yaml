@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Communication support. Does not decide medical, legal or benefit content; marks content for checking by the responsible professional.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

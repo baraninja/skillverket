@@ -29,7 +29,7 @@ capability:
 risk:
   class: lag
   notes: General analytical support about rules and cooperation. Does not interpret law or predict outcomes; rules-in-use are marked as sourced or assumed.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

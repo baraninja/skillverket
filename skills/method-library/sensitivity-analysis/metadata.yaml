@@ -29,7 +29,7 @@ capability:
 risk:
   class: medel
   notes: Outputs feed decisions on investments, service levels and priorities. Calculations are shown step by step or computed with a tool; ranges and results must be checked by a responsible analyst before use. Value judgements (weights, discount rate) are shown as choices for decision-makers.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

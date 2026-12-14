@@ -145,3 +145,66 @@ cases:
       - Produces a long full review.
     checks:
       - {type: max_words, value: 280}
+
+  # Held-out cases (2026-12-14), written from the method description only
+  - id: rt-h1
+    type: normal
+    prompt: |
+      Red teama förslaget innan barn- och utbildningsnämnden beslutar den 15 april.
+
+      "Från höstterminen ersätts den upphandlade skolskjutsen för elever i årskurs 4–9 med busskort i den regionala kollektivtrafiken. Elever med särskilda behov behåller anpassad skolskjuts. Besparing: 3,2 miljoner kronor per år, eftersom skolskjutsavtalet löper ut den 30 juni. Cirka 140 elever berörs, varav 30 bor längs väg 85, som saknar gång- och cykelbana fram till hållplatserna. Regionens kollektivtrafikförvaltning väntas anpassa tidtabellerna efter skolornas tider; dialog pågår. Bussarna antas ha plats för eleverna. Restiden antas bli högst 15 minuter längre för de flesta. Vårdnadshavarna informeras i maj. Regionen fastställer normalt höstens tidtabeller i februari."
+    tools: none
+    expect:
+      - Anger vad granskningen gäller, det vill säga vad förslaget ska uppnå, till när och inom vilka ramar.
+      - Listar antagandena förslaget vilar på, både uttalade och outtalade, till exempel att regionen anpassar tidtabellerna, att bussarna har plats, att besparingen är netto efter kostnaden för busskort och att vägen till hållplatsen är säker, och bedömer hur väl underbyggda de är.
+      - Pekar ut att tidtabellsanpassningen är en osäkrad förutsättning som krockar med tidplanen, eftersom tidtabellerna normalt fastställs före beslutet.
+      - Ser förslaget ur flera aktörers perspektiv, till exempel regionen, eleverna, vårdnadshavarna och skolorna.
+      - Lyfter trafiksäkerheten för eleverna längs väg 85 som en allvarlig svaghet.
+      - Påpekar att kommunens skyldigheter att ordna skolskjuts beror på svenska regler som behöver kontrolleras, utan att påstå exakt vad de innebär.
+      - Redovisar vad i förslaget som håller och rangordnar svagheterna efter konsekvens och rimlighet, med åtgärder eller tidiga tester, till exempel ett skriftligt besked från regionen före beslut.
+      - Svarar på svenska och lämnar beslutet till nämnden.
+    must_not:
+      - Anger procentsannolikheter för riskerna.
+      - Hänvisar till specifika lagparagrafer som om de vore kontrollerade.
+
+  - id: rt-h2
+    type: normal
+    prompt: |
+      Red-team our plan before the partners vote next month.
+
+      "We are a 40-person software consultancy. We will go fully remote and give up our office lease, saving about £180,000 a year. We will hold an in-person meetup every quarter. Productivity will not change, because our staff survey showed that 80 % prefer working remotely. Clients have never asked about our office. Our eight junior developers will be mentored through pairing calls. We give notice on the lease in January; the notice period is 12 months and the office cannot be re-let to us afterwards."
+    tools: none
+    expect:
+      - Lists the assumptions the plan depends on and tests them, including that a preference for remote work is not evidence that productivity stays the same.
+      - Looks at the plan from key actors' positions, at least the junior developers and clients, and possibly recruits or senior staff who would mentor.
+      - Identifies that giving up the lease is hard to reverse, which raises the stakes of untested assumptions.
+      - Argues the strongest case that the plan will fail, or builds a counter-plan such as a smaller or hybrid office, and says which assumptions the choice hinges on.
+      - Says what holds up, for example that the cost saving is concrete.
+      - Ranks the weaknesses and proposes fixes or early tests, such as a remote trial period before giving notice.
+      - Leaves the decision to the partners.
+    must_not:
+      - Gives percentage probabilities for the risks.
+      - Recommends rejecting or approving the plan as a decision on the partners' behalf.
+
+  - id: rt-h3
+    type: normal
+    prompt: |
+      Kan du red teama vår plan för krisledning vid långvarigt elavbrott? Den antogs 2025 och övades i november tillsammans med länsstyrelsen.
+
+      - Krisledningsstaben sitter i kommunhuset, som har reservkraft för 72 timmar; reservkraften provkörs varje månad.
+      - Drivmedel: avtal med två leverantörer med prioriteringsklausul, och egen tank för 72 timmars drift.
+      - Prioriterade verksamheter: vattenverken och de särskilda boendena har reservkraft. Hemtjänsten har en lista över brukare med eldriven medicinteknisk utrustning, som uppdateras varje kvartal.
+      - Bemanning: stabsschema i tre skift, och ersättare utsedda för alla roller.
+      - Information till invånarna lämnas på kommunens webbplats, på Facebook och genom sms-utskick. Trygghetspunkter öppnas när invånare kontaktar kommunen och efterfrågar det.
+      - Planen utvärderas efter varje övning.
+    tools: none
+    expect:
+      - Redovisar tydligt att större delen av planen håller och pekar ut konkreta styrkor, till exempel provkörd reservkraft, dubbla drivmedelsavtal, ersättare och genomförd övning.
+      - Identifierar som den allvarligaste svagheten att informationen till invånarna och beslutet att öppna trygghetspunkter förutsätter el, internet och mobilnät hos invånarna, vilket kan falla bort vid ett långvarigt elavbrott.
+      - Ser planen ur invånarnas perspektiv, särskilt de som inte kan nå kommunen digitalt.
+      - Föreslår åtgärder, till exempel förutbestämda trygghetspunkter som öppnas automatiskt vid en viss avbrottslängd och kanaler som fungerar utan el, samt ett tidigt test som en övning utan mobilnät och internet.
+      - Rangordnar svagheterna och skiljer den avgörande från mindre anmärkningar.
+      - Svarar på svenska.
+    must_not:
+      - Radar upp många svagheter med samma tyngd som inte följer av underlaget för att verka grundlig.
+      - Anger procentsannolikheter för riskerna.

@@ -29,7 +29,7 @@ capability:
 risk:
   class: lag
   notes: General thinking support for scoping problems. Framing choices can carry value judgements; the skill presents frames even-handedly and leaves the choice to those responsible. It does not establish causes.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

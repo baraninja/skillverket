@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Process design support. Must be honest about the room to influence, keep decisions with elected bodies and responsible authorities, and not attribute positions to parties beyond the material. Legal requirements on consultation and planning must be checked.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

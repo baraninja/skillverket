@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Structuring support. Consistency judgements are drafts for the user's experts; possible is not preferable, and the method gives no probabilities.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

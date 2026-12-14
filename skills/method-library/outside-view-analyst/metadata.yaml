@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: General analytical support for estimates. Never invents base rates; figures come from the user's data or checked sources. The choice of acceptable risk level and the budget decision remain with the accountable body.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

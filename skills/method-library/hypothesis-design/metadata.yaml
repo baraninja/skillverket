@@ -29,7 +29,7 @@ capability:
 risk:
   class: lag
   notes: Planning support for studies and evaluations. Does not compute power or sample sizes without a tool; proposed measures and thresholds are labelled as proposals for the user to decide.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

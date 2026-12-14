@@ -28,7 +28,7 @@ capability:
 risk:
   class: medel
   notes: Analyses can influence decisions about resources and, when hypotheses concern people, investigations. The result supports human judgement and investigation under applicable rules; it is not a finding about individuals. Experimental evidence does not show a debiasing effect.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

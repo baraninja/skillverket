@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Design support for teachers and trainers. Does not grade learners or interpret national grading criteria authoritatively.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

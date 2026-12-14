@@ -29,7 +29,7 @@ capability:
 risk:
   class: medel
   notes: Output may influence decisions on targets, resources and services. Consequences are labelled by plausibility; the skill does not replace formal impact assessments or consultation with affected groups.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

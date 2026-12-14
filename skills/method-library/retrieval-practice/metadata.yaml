@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Low-stakes practice questions. Content must come from the user's material; not for high-stakes tests or ranking staff.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

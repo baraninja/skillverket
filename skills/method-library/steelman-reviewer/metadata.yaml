@@ -29,7 +29,7 @@ capability:
 risk:
   class: lag
   notes: General thinking method. The skill must not attribute positions to organisations or persons that are not evident from the material, and must keep its own reconstruction separate from what others said.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

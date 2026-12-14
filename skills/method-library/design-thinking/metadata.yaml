@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Design support. Separates observation from interpretation, never invents user quotes or findings, flags accessibility, equal treatment and legal review. Prototype tests do not settle rights or prioritisation. Double Diamond is CC BY 4.0 (Design Council) – credit when used.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Review support for decision papers. Judges support offered in the text, not factual truth; hands over to fact-checking and evidence grading.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

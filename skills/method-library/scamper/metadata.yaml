@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Idea generation only. Proposals that touch legal requirements, rights or equal treatment are flagged for human review; the skill does not decide.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

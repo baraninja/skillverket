@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Planning support for training. Does not evaluate individual staff or establish causal impact of programmes.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

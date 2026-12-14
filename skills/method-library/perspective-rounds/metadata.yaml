@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Structures discussion only; does not analyse evidence or decide. "Six Thinking Hats" and "Parallel Thinking" are trademarks claimed by Edward de Bono Ltd; the skill describes the method in its own words, reproduces no licensed material and is not endorsed by the rights holder. The skill id and display name avoid both trademarks.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

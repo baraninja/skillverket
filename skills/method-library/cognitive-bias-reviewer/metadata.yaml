@@ -29,7 +29,7 @@ capability:
 risk:
   class: medel
   notes: Findings may influence decisions about resources and people. The review identifies risk signals in a process, not biases in persons; it must not label named individuals as biased or speculate about motives, and must distinguish robust from non-replicated research findings.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

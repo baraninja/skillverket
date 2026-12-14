@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Appraisal support. The review relies on what the material reports and does not verify data; conclusions about high-stakes decisions should be checked by someone with domain expertise.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

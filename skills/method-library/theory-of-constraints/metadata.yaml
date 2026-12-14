@@ -29,7 +29,7 @@ capability:
 risk:
   class: medel
   notes: Recommendations can influence staffing, priorities and resource allocation. Throughput gains must not be bought at the expense of quality, legal certainty or the work environment; elevation decisions belong to those accountable.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

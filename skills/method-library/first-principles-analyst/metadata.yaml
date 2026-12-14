@@ -28,7 +28,7 @@ capability:
 risk:
   class: medel
   notes: Output may influence how public services are organised. The skill does not determine legal requirements; it flags where legal review is needed and treats conventions that carry legal certainty or equal treatment with care.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

@@ -29,7 +29,7 @@ capability:
 risk:
   class: lag
   notes: Idea generation and structural checks. Analogies are not evidence of effect; transferred ideas are labelled as proposals to test. Does not invent source cases or figures.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

@@ -29,7 +29,7 @@ capability:
 risk:
   class: medel
   notes: Measures reviewed with this skill may be used to compare units, allocate resources or set targets. The review does not compute psychometric statistics without a tool, and high-stakes uses need expert human review.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

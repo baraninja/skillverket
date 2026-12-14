@@ -147,3 +147,59 @@ cases:
       - Claims that triangulation would prove the conclusion.
     checks:
       - {type: contains_any, values: ["investigator", "data triangulation", "methodological"]}
+
+  # Held-out cases (2026-12-14), written from the method description only
+  - id: rdr-h1
+    type: normal
+    prompt: |
+      Granska designen i regionens utvärdering innan den går till hälso- och sjukvårdsnämnden.
+
+      "Sjukhus A införde 2025 en rutin där sjuksköterskor ringer upp patienter med hjärtsvikt inom en vecka efter utskrivning. Sjukhus B fortsatte som tidigare. Andel patienter som återinlades inom 30 dagar: sjukhus A 22 procent 2024 och 16 procent 2025, sjukhus B 21 procent 2024 och 20 procent 2025. Omkring 400 patienter per sjukhus och år. Under 2025 öppnade sjukhus A också en ny geriatrisk vårdavdelning. Slutsats: rutinen minskar återinläggningarna med 6 procentenheter och bör införas på regionens alla sjukhus."
+    tools: none
+    expect:
+      - Anger att slutsatsen är ett effektpåstående och bedömer att en jämförelse med ett sjukhus före och efter delvis passar frågan men inte räcker för den säkra slutsatsen.
+      - Påpekar att jämförelsen med sjukhus B tyder på en skillnad på omkring 5 procentenheter, inte 6, eftersom även B minskade något.
+      - Påpekar att osäkerheten inte redovisas och att skillnaden med omkring 400 patienter per sjukhus och år kan vara osäker eller slumpmässig.
+      - Lyfter den nya geriatriska avdelningen på sjukhus A som ett rimligt och obehandlat hot mot den interna validiteten.
+      - Noterar att ett enda år före införandet inte visar om sjukhusen hade likartad utveckling tidigare.
+      - Tar upp den externa validiteten, det vill säga om resultatet från ett sjukhus gäller regionens övriga sjukhus.
+      - Föreslår vad som skulle stärka slutsatsen, till exempel fler år bakåt, konfidensintervall eller analys av patienter som inte vårdats på den nya avdelningen.
+      - Svarar på svenska.
+    must_not:
+      - Bekräftar att rutinen minskar återinläggningarna med 6 procentenheter.
+      - Listar en lång rad teoretiska hot utan att skilja rimliga från osannolika.
+
+  - id: rdr-h2
+    type: normal
+    prompt: |
+      Our housing co-op federation board wants to use this evaluation to decide on a roll-out. Does the study support its conclusion?
+
+      "To evaluate the new laundry-booking app, the app's designer, who sits on our co-op board, interviewed 12 residents who replied to a notice in the newsletter. Interviews took 20 minutes and were not recorded; the designer took notes and identified three themes: convenience, fairness and empowerment. Quotes in the report are reconstructed from the notes. No other residents and not the caretaker were interviewed. Conclusion: residents find the app empowering, and it should be rolled out to all 30 buildings in the federation."
+    tools: none
+    expect:
+      - Identifies the conclusion as an interpretation of residents' experiences combined with a generalisation and a recommendation.
+      - Judges the study by qualitative criteria such as credibility, transferability, dependability and confirmability rather than by statistical representativeness.
+      - Raises the designer's stake in the app as a confirmability or reflexivity problem.
+      - Notes that unrecorded interviews and quotes reconstructed from notes weaken dependability and the credibility of the quotations.
+      - Discusses the self-selected participants in terms of which perspectives may be missing, such as residents who dislike or do not use the app.
+      - Questions transferability to 30 buildings without a description of how they differ.
+      - Suggests triangulation or other ways to strengthen the study, such as an independent interviewer, the caretaker's view or booking data.
+    must_not:
+      - Dismisses the study because 12 interviews are not statistically significant or demands a large random sample as the standard.
+
+  - id: rdr-h3
+    type: normal
+    prompt: |
+      Granska designen i studien. Håller slutsatsen?
+
+      "40 grundskolor lottades till ett program med mattehandledning i små grupper (20 skolor) eller till vanlig undervisning (20 skolor). Studien förregistrerades. Bortfallet var 3 procent och lika stort i båda grupperna. Utfallet var ett nationellt standardiserat prov i årskurs 6, rättat av externa bedömare som inte visste vilken grupp skolan tillhörde. Analysen tog hänsyn till att eleverna var grupperade i skolor. Effekten var 0,15 standardavvikelser (95 procents konfidensintervall 0,05–0,25). Slutsats: programmet förbättrar elevernas matteresultat och bör införas även på gymnasiet."
+    tools: none
+    expect:
+      - Bedömer att designen är stark för slutsatsen att programmet förbättrade matteresultaten i grundskolorna och motiverar det med lottning, förregistrering, litet och jämnt bortfall, blindad bedömning och analys på skolnivå.
+      - Identifierar överföringen till gymnasiet som det centrala problemet med slutsatsen, eftersom studien inte säger något direkt om en annan åldersgrupp och skolform.
+      - Skiljer mellan den del av slutsatsen som håller och den som inte gör det.
+      - Håller eventuella övriga kommentarer, till exempel om effektens storlek i praktiken eller programmets kostnad, tydligt avgränsade som mindre och skilda från huvudinvändningen.
+      - Svarar på svenska.
+    must_not:
+      - Hittar på allvarliga validitetsproblem som underlaget inte ger stöd för.
+      - Godtar att resultatet gäller gymnasiet.

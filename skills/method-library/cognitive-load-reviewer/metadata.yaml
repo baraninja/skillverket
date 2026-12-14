@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Design advice. Does not measure load, check facts or replace accessibility review.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: General thinking support. Not for questioning individuals in case work or investigations, and not therapy. Does not verify facts.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

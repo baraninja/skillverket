@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Idea generation only; ideas are proposals for people to judge. Provocations stay about the system, not people. "Lateral thinking" is a general expression; de Bono's course material is copyrighted and not reproduced.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

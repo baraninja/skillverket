@@ -29,7 +29,7 @@ capability:
 risk:
   class: medel
   notes: Findings may influence decisions about resources, organisation and services. The review is a challenge function, not a decision; it is not independent of the user's framing and should be complemented by challenge from people with real stakes when stakes are high. It does not test AI systems or IT security and does not produce instructions for wrongdoing.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

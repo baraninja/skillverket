@@ -29,7 +29,7 @@ capability:
 risk:
   class: lag
   notes: General analytical support about organisational patterns. Theory-in-use is presented as inference; the skill does not assess individuals and asks for anonymised material.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

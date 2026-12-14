@@ -29,7 +29,7 @@ capability:
 risk:
   class: medel
   notes: May influence decisions on payment models, targets and staff conditions. Gives hypotheses, not predictions; does not set individual pay or assess individuals. Decisions on pay and contracts need review by responsible decision-makers and HR, legal or procurement functions.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

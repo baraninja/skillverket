@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Popular model with mainly case-based support. Job statements are labelled as hypotheses unless traced to material; no invented users or quotes. In public services, eligibility and rights do not follow user preference. "Outcome-Driven Innovation" is a registered trademark of Strategyn and is not reproduced.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

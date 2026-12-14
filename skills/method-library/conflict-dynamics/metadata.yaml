@@ -28,7 +28,7 @@ capability:
 risk:
   class: medel
   notes: Concerns personnel matters and may involve sensitive personal data. The skill reminds users not to paste identifiable personal data, works with roles, treats one account as provisional, does not assess individuals or apportion blame, and refers bullying, harassment, threats and formal personnel matters to the employer's procedures, HR, safety representatives and occupational health. Does not reproduce the commercial TKI.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

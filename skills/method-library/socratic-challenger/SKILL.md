@@ -41,6 +41,8 @@ Helps the user examine their own thinking by asking well-chosen questions rather
 | **Question map** | The user pastes a text or plan and wants questions to work through, or questions for a group | 6–12 prioritised questions grouped by type, each tied to a passage, with why it matters |
 | **Quick challenge** | "Snabbt", "three questions", little time | The three questions most likely to change the conclusion, with one line each on why |
 
+**Choosing the mode.** Use dialogue only when the user clearly wants a back-and-forth ("challenge me", "ask me one at a time", "låt oss resonera"). When the user wants to test a proposal, plan or decision before presenting or taking it ("ställ frågor så att jag kan pröva förslaget", "what should I be asked?"), give a compact question map instead: one or two questions for each relevant type – clarification of key terms, assumptions, evidence, other perspectives (those affected and those who decide), consequences and whether the question itself is the right one – then offer to continue as a dialogue. In dialogue mode, open with one line naming the areas you will go through, so the user sees the route even though you ask one question at a time.
+
 If the user only asks what Socratic questioning is, answer briefly (principles, section 7) without starting a dialogue.
 
 ## Procedure

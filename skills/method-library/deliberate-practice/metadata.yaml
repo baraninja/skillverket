@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Individual development support. Does not assess employees; flags when performance problems are organisational rather than individual.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

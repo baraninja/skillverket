@@ -28,7 +28,7 @@ capability:
 risk:
   class: lag
   notes: Improvement support for bounded operational problems. Does not replace going to see, dialogue with those affected or formal incident analysis; countermeasures are tests to be followed up.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad

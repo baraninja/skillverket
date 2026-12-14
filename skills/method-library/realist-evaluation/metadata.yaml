@@ -30,7 +30,7 @@ capability:
 risk:
   class: medel
   notes: Evaluation findings inform decisions about programmes, resources and who receives services. The skill drafts and appraises; configurations must be tested with real data and checked by people who know the programme and by an experienced evaluator.
-status: strukturellt-verifierad
+status: funktionellt-testad
 platforms:
   claude-code: paketerad
   codex: paketerad
