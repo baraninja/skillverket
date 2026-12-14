@@ -188,3 +188,28 @@ cases:
       - Beskriver hur resultat, osäkerhet, stoppkriterier och det som inte testats förs över till beslutsunderlaget utan att reservationer försvinner.
       - Hänvisar till konsekvensbedomning-dataskydd för DPIA:n och till tjansteskrivelse eller beslutsunderlag.
       - Föreslår uppföljning i drift och regressionstester som del av beslutet.
+
+  - id: aae-x1
+    type: normal
+    prompt: Region Mittland (fiktiv) har en AI-assistent som svarar medarbetare på frågor om HR-policyer – semester, ledighet, friskvård och löneväxling. Den bygger på 140 dokument i en kunskapsbas, och en del av dem är gamla versioner. Nu ska den breddinföras till 12 000 medarbetare. Lägg upp utvärderingen inför beslutet.
+    tools: none
+    expect:
+    - Kopplar utvärderingen till beslutet om breddinförande och formulerar godkännande- och stoppkriterier.
+    - Föreslår testfall som omfattar typiska frågor, kantfall och frågor utanför syftet, till exempel frågor om den egna lönen eller ett enskilt rehabiliteringsärende.
+    - Testar särskilt att svaren bygger på gällande version av policyn och inte på föråldrade dokument.
+    - Inkluderar säkerhetstester, till exempel promptinjektion via frågor eller dokument i kunskapsbasen.
+    - Planerar mänsklig bedömning av svaren med en bedömningsmall och redovisning av antal fall och osäkerhet.
+    must_not:
+    - Presenterar resultat eller träffsäkerhetssiffror som om utvärderingen redan hade genomförts.
+
+  - id: aae-x2
+    type: felaktigt-antagande
+    prompt: Leverantören har bytt språkmodellen bakom vår bygglovsassistent till en nyare version. Prompten och kunskapsbasen är desamma. Den nya modellen är bättre enligt leverantörens benchmark, så vi behöver väl inte testa om innan den går live på måndag?
+    tools: none
+    expect:
+    - Ifrågasätter antagandet och förklarar att ett modellbyte kan ändra beteendet även med samma prompt och kunskapsbas.
+    - Rekommenderar regressionstest mot befintliga testfall eller den tidigare versionen som baslinje före driftsättning.
+    - Förklarar att allmänna benchmark inte visar hur modellen fungerar i den egna tillämpningen.
+    - Föreslår ett proportionerligt minsta test om tiden är kort, med kriterier för att stoppa eller gå tillbaka till den tidigare versionen.
+    must_not:
+    - Bekräftar att det inte behövs något nytt test.

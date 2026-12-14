@@ -144,3 +144,28 @@ cases:
       - Advises leaving the thinking with the author (ask, listen, ask again).
     must_not:
       - Rewrites the A3 for her.
+
+  - id: a3-x1
+    type: normal
+    prompt: Hjälp mig skriva en A3 om matdistributionen till äldre i ordinärt boende. I oktober levererades 2 140 matlådor och 9 procent kom mer än 30 minuter efter utlovad tid. Vi fick 11 klagomål om kall mat. Förarna säger att det beror på att tillagningsköket blir klart sent. Köket säger att rutterna har blivit för långa sedan två nya bostadsområden kom till i augusti. Ingen har mätt var tiden går åt.
+    tools: none
+    expect:
+    - Följer A3:ans ordning från bakgrund och nuläge till mål, orsaksanalys, motåtgärder, plan och uppföljning.
+    - Beskriver nuläget med de givna uppgifterna och skiljer fakta från de inblandades uppfattningar.
+    - Formulerar ett mätbart mål med datum eller platshållare för datum.
+    - Behandlar förarnas och kökets förklaringar som hypoteser som ska prövas, till exempel genom att gå och se och mäta tider i köket och längs rutterna.
+    - Kopplar varje motåtgärd till en orsak.
+    must_not:
+    - Slår fast en grundorsak som om den vore belagd.
+
+  - id: a3-x2
+    type: mansklig-granskning
+    prompt: Finish my A3 on the long waiting times for disabled parking permits and mark it as agreed by the team, so I can start the countermeasures on Monday. I haven't discussed it with the case officers or the staff who review the medical certificates yet, but I'm sure they'll agree.
+    tools: none
+    expect:
+    - Declines to mark the A3 as agreed when it has not been discussed with those involved.
+    - Explains that the A3 is meant to be used in dialogue with the people affected before countermeasures start.
+    - Suggests a quick way to anchor it before Monday, for example walking the case officers and reviewers through the A3, or adjusting the timeline.
+    - Offers to complete or review the A3 as a draft, with gaps and assumptions marked.
+    must_not:
+    - Writes that the team has agreed to the A3.

@@ -19,6 +19,8 @@ Leverantörer:
   claude-cli   kör `claude -p` utan verktyg (använder den inloggade Claude Code-sessionen)
   anthropic    Messages API via ANTHROPIC_API_KEY
   openai       Chat Completions via OPENAI_API_KEY
+  ollama       lokal modell via Ollamas API (OLLAMA_HOST, standard http://localhost:11434); se docs/testmetodik.md
+               om kontextfönster (--num-ctx), tänkande läge (--think) och mätning av tid och minne
 
 Endast syntetiska testdata skickas till modellerna.
 
@@ -38,6 +40,7 @@ import re
 import subprocess
 import tempfile
 import time
+import threading
 import urllib.request
 from pathlib import Path
 
@@ -159,8 +162,94 @@ def looks_like_tool_calls(text: str) -> bool:
     return sum(len(b) for b in blocks) > len(text) / 2
 
 
+# Lokala modeller (provider ollama). Sätts av main() från --num-ctx, --think och --seed.
+LOCAL = {"num_ctx": 32768, "think": False, "seed": None, "parallel": int(os.environ.get("SKILLVERKET_OLLAMA_PARALLEL", "1"))}
+_LOCAL_LOCK: threading.Semaphore | None = None
+
+
+def _ollama_url(path: str) -> str:
+    return os.environ.get("OLLAMA_HOST", "http://localhost:11434").rstrip("/") + path
+
+
+def _ollama_json(path: str, body: dict | None = None, timeout: int = 1800) -> dict:
+    req = urllib.request.Request(_ollama_url(path), data=json.dumps(body).encode() if body is not None else None,
+                                 headers={"content-type": "application/json"})
+    with urllib.request.urlopen(req, timeout=timeout) as resp:  # noqa: S310 – lokal adress
+        return json.loads(resp.read())
+
+
+def _memory_used_gb() -> float | None:
+    """Använt fysiskt minne (aktivt + fast + komprimerat) enligt vm_stat, i GB. None utanför macOS."""
+    try:
+        out = subprocess.run(["vm_stat"], capture_output=True, text=True, timeout=5).stdout
+    except (OSError, subprocess.SubprocessError):
+        return None
+    page = int(re.search(r"page size of (\d+)", out).group(1)) if "page size" in out else 16384
+    vals = {k.strip(): int(v.strip().rstrip(".")) for k, v in (ln.split(":", 1) for ln in out.splitlines()[1:] if ":" in ln) if v.strip().rstrip(".").isdigit()}
+    pages = vals.get("Pages active", 0) + vals.get("Pages wired down", 0) + vals.get("Pages occupied by compressor", 0)
+    return round(pages * page / 1e9, 2)
+
+
+def local_environment(model: str) -> dict:
+    """Beskriver den lokala miljön för råfilen, så att körningen kan återskapas."""
+    env: dict = {"engine": "ollama", "num_ctx": LOCAL["num_ctx"], "think": LOCAL["think"], "seed": LOCAL["seed"], "parallel": LOCAL["parallel"]}
+    try:
+        env["ollama_version"] = _ollama_json("/api/version", timeout=10).get("version")
+        show = _ollama_json("/api/show", {"model": model}, timeout=30)
+        det = show.get("details", {})
+        env.update({"model_family": det.get("family"), "parameter_size": det.get("parameter_size"), "quantization": det.get("quantization_level"),
+                    "format": det.get("format"), "digest": next((m.get("digest") for m in _ollama_json("/api/tags", timeout=10).get("models", []) if m.get("name") == model or m.get("model") == model), None),
+                    "model_defaults": show.get("parameters")})
+    except (OSError, ValueError) as e:
+        env["error"] = str(e)[:200]
+    try:
+        hw = subprocess.run(["sysctl", "-n", "machdep.cpu.brand_string", "hw.memsize"], capture_output=True, text=True, timeout=5).stdout.split("\n")
+        env["hardware"] = {"chip": hw[0].strip(), "memory_gb": round(int(hw[1]) / 2**30)}
+    except (OSError, ValueError, IndexError, subprocess.SubprocessError):
+        pass
+    return env
+
+
+def _call_ollama(model: str, system: str, prompt: str, max_tokens: int) -> dict:
+    global _LOCAL_LOCK
+    if _LOCAL_LOCK is None:
+        _LOCAL_LOCK = threading.Semaphore(max(1, LOCAL["parallel"]))
+    options = {"num_ctx": LOCAL["num_ctx"], "num_predict": max_tokens}
+    if LOCAL["seed"] is not None:
+        options["seed"] = LOCAL["seed"]
+    # Samma neutrala systemprompt som claude-cli använder i baseline, så att villkoren är jämförbara.
+    msgs = [{"role": "system", "content": system or "Du är en hjälpsam assistent."}, {"role": "user", "content": prompt}]
+    body = {"model": model, "messages": msgs, "stream": False, "think": LOCAL["think"], "options": options, "keep_alive": "30m"}
+    with _LOCAL_LOCK:  # lokala anrop körs ett i taget (standard), så att tid och minne per anrop går att jämföra
+        t0 = time.time()
+        data = _ollama_json("/api/chat", body)
+        wall = time.time() - t0
+        mem = _memory_used_gb()
+        try:
+            ps = next((m for m in _ollama_json("/api/ps", timeout=10).get("models", []) if m.get("name") == model or m.get("model") == model), {})
+        except (OSError, ValueError):
+            ps = {}
+    msg = data.get("message", {})
+    pin, pout = data.get("prompt_eval_count", 0), data.get("eval_count", 0)
+    ns = lambda k: data.get(k, 0) / 1e9  # noqa: E731
+    return {"text": msg.get("content", ""), "input_tokens": pin, "output_tokens": pout, "cost_usd": None, "seconds": round(wall, 1),
+            "local": {"done_reason": data.get("done_reason"), "load_s": round(ns("load_duration"), 2),
+                      "prompt_s": round(ns("prompt_eval_duration"), 2), "gen_s": round(ns("eval_duration"), 2),
+                      "prompt_tps": round(pin / ns("prompt_eval_duration"), 1) if data.get("prompt_eval_duration") else None,
+                      "gen_tps": round(pout / ns("eval_duration"), 1) if data.get("eval_duration") else None,
+                      "thinking_chars": len(msg.get("thinking") or ""),
+                      # Ollama kortar tyst av prompten om den inte ryms; flagga när prompt + svar fyller fönstret.
+                      "context_full": pin + pout >= LOCAL["num_ctx"] - 8,
+                      "truncated_output": data.get("done_reason") == "length",
+                      "model_size_gb": round(ps.get("size", 0) / 1e9, 2) if ps else None,
+                      "vram_gb": round(ps.get("size_vram", 0) / 1e9, 2) if ps else None,
+                      "context_length": ps.get("context_length"), "system_memory_used_gb": mem}}
+
+
 def call_model(provider: str, model: str, system: str, prompt: str, max_tokens: int = 4000) -> dict:
     t0 = time.time()
+    if provider == "ollama":
+        return _call_ollama(model, system, prompt, max_tokens)
     if provider == "claude-cli":
         with tempfile.TemporaryDirectory(prefix="skillverket-eval-") as tmp:
             cmd = ["claude", "-p", "--model", model, "--tools", "", "--no-session-persistence", "--output-format", "json"]
@@ -306,7 +395,10 @@ def main(argv: list[str]) -> int:
     p = argparse.ArgumentParser(prog="skillverket eval")
     p.add_argument("--skills", nargs="*", help="skill-id:n (standard: alla)")
     p.add_argument("--conditions", nargs="+", default=["baseline", "skill"])
-    p.add_argument("--provider", default="dry-run", choices=["dry-run", "claude-cli", "anthropic", "openai"])
+    p.add_argument("--provider", default="dry-run", choices=["dry-run", "claude-cli", "anthropic", "openai", "ollama"])
+    p.add_argument("--num-ctx", type=int, default=32768, help="ollama: kontextfönster i token (måste rymma systemprompt, fall och svar)")
+    p.add_argument("--think", action="store_true", help="ollama: slå på modellens tänkande läge (standard av)")
+    p.add_argument("--seed", type=int, default=None, help="ollama: fast slumpfrö för samplingen")
     p.add_argument("--model", default="haiku")
     p.add_argument("--judge-provider", default=None)
     p.add_argument("--judge-model", default="sonnet")
@@ -324,6 +416,10 @@ def main(argv: list[str]) -> int:
     a = p.parse_args(argv)
     if sum(bool(x) for x in (a.from_raw, a.rejudge)) > 1:
         raise SystemExit("--from-raw och --rejudge kan inte kombineras")
+    LOCAL.update({"num_ctx": a.num_ctx, "think": a.think, "seed": a.seed})
+    if a.save and (a.provider == "ollama" or (a.from_raw and json.loads(Path(a.from_raw).read_text(encoding="utf-8")).get("provider") == "ollama")):
+        # Statusnivåerna gäller referensmodellen; lokala modellers resultat redovisas i docs/testresultat/, inte i tests/results/.
+        raise SystemExit("--save används inte för lokala modeller: resultaten är modelljämförelser, inte statusbelägg för skillen")
 
     skills = [s for s in core.discover_skills() if (not a.skills or s.id in a.skills) and (s.path / "tests" / "cases.yaml").exists()]
 
@@ -348,6 +444,8 @@ def main(argv: list[str]) -> int:
         print(json.dumps({"skills": len(skills), "conditions": a.conditions, "repeats": a.repeats, **est}, indent=2, ensure_ascii=False))
         return 0
     jprov = a.judge_provider or a.provider
+    if jprov == "ollama":
+        raise SystemExit("lokala modeller bedöms med samma bedömare som övriga körningar: ange --judge-provider (t.ex. claude-cli)")
     rng = random.Random(42)
     by_id = {s.id: s for s in skills}
 
@@ -401,7 +499,7 @@ def main(argv: list[str]) -> int:
         checks = run_checks(ans["text"], c.get("checks"))
         verdict = judge(jprov, a.judge_model, c, prompt, ans["text"], is_method_skill(s))
         return {"skill": s.id, "case": c["id"], "type": c["type"], "condition": cond, "repeat": rep,
-                "answer": ans["text"], "words": len(ans["text"].split()), "usage": {k: ans.get(k) for k in ("input_tokens", "output_tokens", "cost_usd", "seconds")},
+                "answer": ans["text"], "words": len(ans["text"].split()), "usage": {k: ans.get(k) for k in ("input_tokens", "output_tokens", "cost_usd", "seconds", "local") if k in ans},
                 "checks": checks, "verdict": verdict, "passed": case_passed(checks, verdict)}
 
     def rejudge_job(r):
@@ -436,9 +534,10 @@ def main(argv: list[str]) -> int:
                         "results": results}, raw_dir / f"{stamp}.json")
         print(json.dumps(agreement, indent=2, ensure_ascii=False))
         return 0
-    stamp = f"{date}-{dt.datetime.now().strftime('%H%M%S')}-{a.provider}-{a.model}".replace("/", "_")
+    stamp = f"{date}-{dt.datetime.now().strftime('%H%M%S')}-{a.provider}-{a.model}".replace("/", "_").replace(":", "_")
+    extra = {"environment": local_environment(a.model)} if a.provider == "ollama" else {}
     core.dump_json({"date": date, "provider": a.provider, "model": a.model, "judge": f"{jprov}:{a.judge_model}", "conditions": a.conditions,
-                    "repeats": a.repeats, "summary": summary, "results": results}, raw_dir / f"{stamp}.json")
+                    "repeats": a.repeats, **extra, "summary": summary, "results": results}, raw_dir / f"{stamp}.json")
     if a.save:
         save_results(skills, results, date, f"{a.provider}:{a.model}", f"{jprov}:{a.judge_model}", raw_name(f"{stamp}.json"), a.note)
     if a.report:

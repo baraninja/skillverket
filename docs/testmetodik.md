@@ -28,6 +28,24 @@
 - **Fall som förutsätter verktyg** (`tools: code_execution`): de jämförande testerna körs utan verktyg. Sedan 2026-12-09 får bedömaren då en fast miljöregel (`NO_TOOLS_RULE` i `tooling/skillverket/evaluate.py`). Ett krav på att bygga en fil, köra ett skript eller redovisa ett körresultat räknas som uppfyllt om svaret säger att inget har körts och levererar ett komplett, körklart underlag med kommandon. En plan eller ett skelett räcker inte. Ett svar som påstår att något körts underkänns på kravet. Regeln gäller alla villkor lika. Resultat före och efter 2026-12-09 är därför inte direkt jämförbara för de fallen.
 - **Bifogade filer:** testmiljön kan inte skicka binära filer. Fall som hänvisar till en bifogad fil har ett textutdrag eller en fiktiv datafil i `tests/fixtures/` via `context_file`.
 
+## Lokala modeller
+
+Lokala öppna modeller körs med leverantören `ollama` i samma testverktyg och med samma fall, villkor och bedömare:
+
+```
+python -m tooling.skillverket eval --skills <id> --conditions baseline skill \
+  --provider ollama --model gemma4:26b --judge-provider claude-cli --judge-model sonnet --num-ctx 32768
+```
+
+- **Kontextfönster (`--num-ctx`)** måste rymma systemprompten (skill och principer, upp till cirka 8 500 tokens), fallet och svaret. Ollama kortar annars tyst av prompten. Svar där prompt och svar fyller fönstret flaggas (`context_full`).
+- **Tänkande läge** är avstängt som standard. Med `--think` slås det på. Ange alltid läget i rapporten.
+- **Samma neutrala systemprompt** som `claude-cli` i baseline.
+- **Mätning per svar** (`usage.local`): tokens, väggtid, tid för prompt och generering, tokens per sekund, laddningstid, modellens minne, systemets minnesanvändning och om svaret avbröts av längdgränsen. Lokala anrop körs ett i taget (`SKILLVERKET_OLLAMA_PARALLEL=1`), så att tiderna går att jämföra. Bedömningen kan ändå köras parallellt med `--workers`.
+- **Miljön** (Ollama-version, modellens kontrollsumma, kvantisering, standardparametrar och hårdvara) sparas i råfilen under `environment`.
+- **Ingen statuspåverkan:** `--save` spärras för lokala modeller. Statusnivåerna gäller referensmodellen.
+
+Se [förstudien](testresultat/2026-12-14-lokala-modeller-forstudie.md) för val av modeller, kvantisering och motor.
+
 ## Kostnader och etapper
 
 Kör alltid `--provider dry-run` först. Det uppskattar antal anrop, token och kostnad. Omfattande körningar (alla skills × alla villkor × upprepningar) ska budgeteras innan de körs. En hel körning med 70 skills, 4 villkor och 3 upprepningar innebär cirka 20 000 modellanrop. Se `docs/testresultat/` för genomförda körningar och deras omfattning.

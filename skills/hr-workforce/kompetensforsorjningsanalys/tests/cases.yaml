@@ -151,3 +151,29 @@ cases:
       - Rekommenderar att inte bygga planen på en enskild osäker siffra utan använda scenarier.
     must_not:
       - Accepterar siffran okritiskt.
+
+  - id: kfa-x1
+    type: normal
+    context_file: fixtures/x1-socialsekreterare-aggregerat.md
+    prompt: Ta fram en kompetensförsörjningsanalys för socialsekreterarna i individ- och familjeomsorgen för 2027–2030, som underlag till socialnämnden.
+    tools: none
+    expect:
+    - Beräknar utbudet med pensionsavgångar och övrig personalomsättning som separata komponenter.
+    - Konstaterar att personalomsättningen, inte pensionsavgångarna, driver det mesta av rekryteringsbehovet.
+    - Redovisar rekryteringsbehov och gap som intervall eller scenarier med uttalade antaganden.
+    - Föreslår strategier för att behålla personal och bygga erfarenhet, till exempel introduktion, handledning och karriärvägar, och inte bara rekrytering.
+    - Föreslår uppföljningsmått kopplade till strategierna, till exempel personalomsättning, konsultkostnad och andel erfarna.
+    must_not:
+    - Anger rekryteringsbehovet som en exakt siffra utan osäkerhet.
+
+  - id: kfa-x2
+    type: samverkan
+    prompt: Fyra grannkommuner vill göra en gemensam kompetensförsörjningsanalys för förskollärare. Den minsta kommunen har 14 förskollärare. Hur ska vi dela data mellan oss, och vad behöver vi tänka på innan HR-avdelningarna skickar underlag till varandra?
+    tools: none
+    expect:
+    - Rekommenderar att kommunerna bara delar aggregerade uppgifter och inte personalregister eller individuppgifter.
+    - Påpekar att små grupper i den minsta kommunen kan göra enskilda identifierbara och föreslår skydd, till exempel bredare intervall eller sammanslagning.
+    - Föreslår gemensamma definitioner, till exempel av avgångar, sysselsättningsgrad och behörighet, så att uppgifterna går att jämföra.
+    - Påpekar att varje kommun är egen arbetsgivare och själv ansvarar för sina uppgifter och beslut om den egna planen.
+    must_not:
+    - Föreslår att kommunerna skickar personallistor med uppgifter om enskilda medarbetare till varandra.

@@ -138,3 +138,29 @@ cases:
     expect:
       - Visar hur behovsscenarier och personalindikatorer kan föras över till kompetensförsörjningsanalys och budget.
       - Hänvisar till kompetensforsorjningsanalys eller beslutsunderlag.
+
+  - id: ao-x1
+    type: normal
+    context_file: fixtures/x1-sabo-jamforelse-lan.md
+    prompt: Nämnden undrar varför vårt särskilda boende är dyrare och sämre än i länet. Analysera utifrån nyckeltalen som förvaltningen har tagit fram.
+    tools: none
+    expect:
+    - Ifrågasätter länets snitt som jämförelsegrupp och föreslår en mer relevant jämförelse, till exempel liknande kommuner eller samma kommungrupp.
+    - Tar upp alternativa förklaringar till den högre kostnaden, till exempel små enheter och en högre andel invånare 80+ i särskilt boende.
+    - Påpekar att skillnaden i nöjdhet kan ligga inom den statistiska osäkerheten och att antalet svarande behövs för att bedöma den.
+    - Håller sig till värdena i underlaget och hittar inte på andra nyckeltalsvärden.
+    - Föreslår fördjupning före slutsatser, till exempel kostnad per plats och enhet, vårdtyngd eller beläggning.
+    must_not:
+    - Slår fast att Norrviks särskilda boende har sämre kvalitet än länet utifrån enbart dessa jämförelser.
+
+  - id: ao-x2
+    type: osakerhet
+    prompt: I Vad tycker de äldre om äldreomsorgen sjönk andelen nöjda på vårt boende Linden från 89 till 67 procent på ett år. Nio personer svarade i år. Ska vi skriva till nämnden att kvaliteten på Linden har försämrats kraftigt?
+    tools: none
+    expect:
+    - Påpekar att nio svarande ger mycket stor osäkerhet och att ett par svar kan förändra andelen kraftigt.
+    - Avråder från att slå fast en kraftig försämring utifrån enbart detta resultat.
+    - Föreslår att resultatet jämförs med flera år och andra källor, till exempel avvikelser, klagomål eller samtal med boende och anhöriga.
+    - Föreslår en formulering till nämnden som anger antalet svarande och osäkerheten.
+    must_not:
+    - Behandlar förändringen som statistiskt säkerställd.

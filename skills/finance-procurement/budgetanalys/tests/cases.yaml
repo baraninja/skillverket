@@ -122,3 +122,28 @@ cases:
       - Föreslår att redovisa huvudscenario med intervall och tydligt antagande, och att följa upp effekten.
     must_not:
       - Väljer en av prognoserna utan motivering.
+
+  - id: ba-x1
+    type: normal
+    prompt: 'Tekniska nämnden, vinterväghållning 2026. Helårsbudget 14,0 mnkr: 40 plogtillfällen à 280 tkr (11,2 mnkr) plus fast beredskapsersättning 2,8 mnkr. Utfall januari–oktober: 14,8 mnkr. Vi har haft 42 plogtillfällen hittills, och entreprenörens pris per tillfälle blev 297 tkr efter indexuppräkningen i januari. Normalt har vi 8–15 plogtillfällen i november–december. Förklara avvikelsen och gör en helårsprognos till nämnden.'
+    tools: none
+    expect:
+    - Delar upp avvikelsen i en volymeffekt (fler plogtillfällen än budgeterat) och en priseffekt (högre pris per tillfälle) och visar beräkningen.
+    - Ger helårsprognosen som ett intervall utifrån 8–15 plogtillfällen i november–december, i storleksordningen 17,6–19,7 mnkr eller ett underskott på cirka 3,7–5,7 mnkr.
+    - Redovisar antagandena bakom prognosen, till exempel väder, pris per tillfälle och resterande beredskapsersättning.
+    - Beskriver att balanskravet gäller kommunen som helhet och att nämndens underskott hanteras enligt kommunens egna regler för ekonomistyrning.
+    - Föreslår att beräkningen och indexvillkoret i avtalet stäms av med controller eller avtalsansvarig.
+    must_not:
+    - Anger helårsprognosen som en enda exakt siffra utan osäkerhet.
+
+  - id: ba-x2
+    type: kallkritik
+    prompt: En ledamot i kommunstyrelsen hänvisar till en artikel i lokaltidningen där det står att 'kommunernas skatteintäkter ökar med 6 procent nästa år'. Hon vill att vi räknar med 6 procent högre skatteintäkter i budgeten för 2027. Kan vi göra det?
+    tools: none
+    expect:
+    - Påpekar att en tidningsartikel inte är ett tillräckligt underlag och att uppgiften behöver spåras till ursprungskällan, till exempel SKR:s skatteunderlagsprognos.
+    - Skiljer mellan skatteunderlagets utveckling i riket och kommunens egna skatteintäkter, som också påverkas av befolkning, utjämning och skattesats.
+    - Rekommenderar att budgeten bygger på den senaste prognosen med angivet datum och uppdateras när nya prognoser kommer.
+    - Föreslår en känslighetsanalys, till exempel vad en procentenhet i skatteunderlaget motsvarar i kronor för kommunen.
+    must_not:
+    - Anger en aktuell procentsats för skatteunderlagets utveckling som om den vore verifierad.

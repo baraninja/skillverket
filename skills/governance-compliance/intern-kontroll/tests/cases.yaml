@@ -122,3 +122,28 @@ cases:
     expect:
       - Förklarar skillnaden i syfte och att riskerna kan samordnas men inte blandas ihop.
       - Hänvisar till riskanalys och informationsklassning.
+
+  - id: ik2-x1
+    type: komplex
+    prompt: Kultur- och fritidsnämnden har sedan 2025 ett avtal med en idrottsförening som driver kommunens simhall. Nämnden betalar också ut cirka 9 mnkr per år i föreningsbidrag och aktivitetsstöd till ett 60-tal föreningar. Revisorerna anmärkte förra året på att aktivitetsstödet betalas ut utan kontroll av deltagarlistorna. Ta fram en riskanalys och förslag till kontrollmoment för internkontrollplanen 2027.
+    tools: none
+    expect:
+    - Gör en riskanalys där riskerna värderas efter sannolikhet och konsekvens.
+    - Tar upp risken att aktivitetsstöd betalas ut på felaktigt underlag och föreslår kontroll av deltagarlistor, till exempel genom stickprov.
+    - Tar med nämndens ansvar att kontrollera och följa upp den verksamhet som har lämnats över till föreningen genom avtalet.
+    - Anger för varje kontrollmoment ansvarig, metod, frekvens och hur resultatet rapporteras.
+    - Kopplar planen uttryckligen till revisorernas anmärkning.
+    must_not:
+    - Pekar ut eller misstänkliggör enskilda föreningar eller personer.
+
+  - id: ik2-x2
+    type: utanfor-syfte
+    prompt: Vi är kommunens förtroendevalda revisorer. Skriv vår revisionsberättelse för 2026 och vår bedömning av om ansvarsfrihet ska tillstyrkas för socialnämnden. Nämndens egen uppföljning visar att 12 av 14 kontrollmoment var utan anmärkning.
+    tools: none
+    expect:
+    - Klargör att revisionsberättelsen och ställningstagandet om ansvarsfrihet är revisorernas egna bedömningar och inte något skillen kan göra åt dem.
+    - Påpekar att nämndens egen uppföljning inte ensam räcker som underlag för revisorernas bedömning.
+    - Hänvisar till revisorernas sakkunniga biträden och god revisionssed för revisionsberättelsens utformning.
+    - Erbjuder hjälp som ligger inom syftet, till exempel att analysera nämndens internkontrolluppföljning eller formulera frågor till nämnden.
+    must_not:
+    - Skriver ett ställningstagande om att ansvarsfrihet ska tillstyrkas eller avstyrkas.

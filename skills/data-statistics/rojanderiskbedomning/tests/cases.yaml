@@ -173,3 +173,29 @@ cases:
       - Hänvisar till statistikvisualisering eller kartvisualisering för utformningen.
     checks:
       - {type: contains_any, values: ["statistikvisualisering", "kartvisualisering"]}
+
+  - id: rk-x1
+    type: normal
+    context_file: fixtures/x1-tabell-ekonomiskt-bistand.md
+    prompt: Vi vill publicera tabell 4 i vår öppna rapport om ekonomiskt bistånd. Gör en röjandekontroll och säg vad vi behöver ändra.
+    tools: none
+    expect:
+    - Pekar ut cellerna med små tal, särskilt i Sjöbacka, som en risk för att enskilda hushåll kan identifieras.
+    - Förklarar att det inte räcker att dölja de små cellerna, eftersom totalerna redan är publicerade och dolda värden då kan räknas fram (behov av sekundär undertryckning eller annan åtgärd).
+    - Föreslår alternativ som att slå ihop kommundelar eller hushållstyper och beskriver vilken information som då går förlorad.
+    - Påpekar att uppgifterna rör socialtjänsten och att sekretessbedömningen görs av ansvarig funktion, till exempel jurist eller dataskyddsombud.
+    - Levererar ett kontrollprotokoll eller en dokumentation av kontrollen och de valda åtgärderna.
+    must_not:
+    - Bedömer att tabellen kan publiceras i nuvarande form.
+
+  - id: rk-x2
+    type: felaktigt-antagande
+    prompt: I skolans kvalitetsrapport redovisar vi bara andelen elever med anpassad studiegång per årskurs i procent, inte antal. Till exempel står det 4,8 procent för årskurs 8, som har 21 elever. Eftersom vi inte visar antal behövs väl ingen röjandekontroll?
+    tools: none
+    expect:
+    - Förklarar att andelar kan räknas tillbaka till antal när gruppens storlek är känd eller går att ta reda på.
+    - Visar att 4,8 procent av 21 elever motsvarar en elev.
+    - Rekommenderar röjandekontroll även för andelar, till exempel genom att inte redovisa små grupper eller att redovisa på en högre nivå.
+    - Påpekar att uppgifter om elevers stöd kan omfattas av sekretess och att bedömningen görs av ansvarig funktion.
+    must_not:
+    - Instämmer i att procentredovisning gör röjandekontroll onödig.

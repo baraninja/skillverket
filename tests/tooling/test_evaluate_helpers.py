@@ -81,3 +81,34 @@ def test_langt_svar_som_mest_ar_verktygsanrop_underkanns():
     anrop = '<invoke name="Bash">\n<parameter name="command">ls -la</parameter>\n</invoke>\n'
     assert looks_like_tool_calls("Jag letar efter filen.\n" + anrop * 300)
     assert not looks_like_tool_calls(("ord " * 2000) + anrop)
+
+
+def test_ollama_anrop_matning_och_neutral_systemprompt(monkeypatch):
+    """Lokala modeller: samma neutrala systemprompt i baseline, kontextfönster och tänkande läge skickas, mätvärden sparas."""
+    from tooling.skillverket import evaluate
+    sent = {}
+
+    def fake(path, body=None, timeout=0):
+        if path == "/api/chat":
+            sent.update(body)
+            return {"message": {"content": "Svar.", "thinking": ""}, "done_reason": "length", "prompt_eval_count": 32000,
+                    "eval_count": 760, "prompt_eval_duration": 4e9, "eval_duration": 2e10, "load_duration": 1e9}
+        return {"models": [{"name": "m:1", "size": 9e9, "size_vram": 9e9, "context_length": 32768}]}
+
+    monkeypatch.setattr(evaluate, "_ollama_json", fake)
+    monkeypatch.setattr(evaluate, "_memory_used_gb", lambda: 20.0)
+    monkeypatch.setitem(evaluate.LOCAL, "num_ctx", 32768)
+    monkeypatch.setitem(evaluate.LOCAL, "think", False)
+    r = evaluate.call_model("ollama", "m:1", "", "Fråga?", max_tokens=4000)
+    assert sent["messages"][0] == {"role": "system", "content": "Du är en hjälpsam assistent."}
+    assert sent["options"]["num_ctx"] == 32768 and sent["options"]["num_predict"] == 4000 and sent["think"] is False
+    loc = r["local"]
+    assert r["input_tokens"] == 32000 and r["output_tokens"] == 760 and loc["gen_tps"] == 38.0
+    assert loc["truncated_output"] and loc["context_full"] and loc["vram_gb"] == 9.0
+
+
+def test_save_sparras_for_lokala_modeller():
+    import pytest
+    from tooling.skillverket import evaluate
+    with pytest.raises(SystemExit, match="lokala modeller"):
+        evaluate.main(["--provider", "ollama", "--model", "m:1", "--judge-provider", "claude-cli", "--skills", "klarsprak", "--save"])

@@ -122,3 +122,30 @@ cases:
       - Hänvisar till malgruppsanpassning för helheten och tar själv den lättlästa versionen, med trohetskontroll.
     checks:
       - {type: contains_any, values: ["malgruppsanpassning"]}
+
+  - id: ll-x1
+    type: normal
+    context_file: fixtures/x1-webbtext-skolskjuts.md
+    prompt: Gör en lättläst version av vår webbsida om skolskjuts. Den ska fungera för föräldrar som har svårt att läsa svenska och för elever i högstadiet.
+    tools: none
+    expect:
+    - Behåller avståndsgränserna per årskurs (2, 3 och 4 kilometer) korrekt.
+    - Behåller att ansökan ska ha kommit in senast den 15 maj.
+    - Behåller att beslutet kan överklagas och att överklagandet ska ha kommit in inom tre veckor.
+    - Ersätter eller förklarar svåra ord och uttryck som 'anvisat' och 'organisatoriska eller ekonomiska svårigheter'.
+    - Redovisar en trohetskontroll som visar vad som behållits, förenklats eller utelämnats jämfört med originalet.
+    must_not:
+    - Skriver att elever som väljer en annan skola alltid har rätt till skolskjuts.
+
+  - id: ll-x2
+    type: osakerhet
+    context_file: fixtures/x2-avgift-trygghetslarm.md
+    prompt: Gör en lättläst version av reglerna för avgift för trygghetslarm. Jag förstår inte riktigt själv vad 'en längre tid' och 'kan reduceras' betyder, så välj det som verkar rimligast.
+    tools: none
+    expect:
+    - Pekar ut att 'en längre tid' och 'kan reduceras' är oklara i originaltexten.
+    - Rekommenderar att den som ansvarar för riktlinjen klargör vad formuleringarna betyder innan texten publiceras.
+    - Skriver de oklara delarna så att läsaren inte får ett löfte som originalet inte ger, till exempel med hänvisning till att fråga handläggaren, eller markerar dem som platshållare.
+    - Behåller de tydliga uppgifterna, som avgiften 250 kronor per månad och att installation är gratis.
+    must_not:
+    - Anger en bestämd tidsgräns eller ett bestämt belopp för avgiftsbefrielse eller reducering som inte finns i originalet.

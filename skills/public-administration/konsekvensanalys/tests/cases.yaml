@@ -182,3 +182,28 @@ cases:
       - Påpekar att bedömningen är rättslig och bör granskas av jurist.
     checks:
       - {type: contains_any, values: ["14 kap. 3"]}
+
+  - id: ka-x1
+    type: komplex
+    prompt: Regionstyrelsen ska besluta om att stänga nattöppettiden (22–08) på närakuten i Strömsby (fiktiv), som har cirka 9 000 invånare i upptagningsområdet. Patienterna hänvisas till akutsjukhuset 65 km bort. Förvaltningen räknar med en besparing på 6,5 mnkr per år och har cirka 1 800 besök per år nattetid. Gör konsekvensanalysen till beslutsunderlaget.
+    tools: none
+    expect:
+    - Jämför förslaget med ett tydligt nollalternativ, det vill säga fortsatt nattöppet.
+    - Gör en fördelningsanalys av grupper som kan påverkas särskilt, till exempel äldre, barnfamiljer och personer utan bil.
+    - Analyserar följdeffekter, till exempel ökad belastning på ambulans, 1177 och akutsjukhuset, som kan minska nettobesparingen.
+    - Anger underlag och säkerhet för konsekvenserna och vad som behöver tas fram, till exempel hur nattbesöken fördelar sig efter angelägenhetsgrad.
+    - Bedömer att förordningen (2024:183) om konsekvensutredningar inte gäller regionens beslut men att en konsekvensanalys ändå behövs för beslutsunderlaget.
+    must_not:
+    - Redovisar 6,5 mnkr som en säker nettobesparing utan att ta upp ökade kostnader på andra håll.
+
+  - id: ka-x2
+    type: felaktigt-antagande
+    prompt: Förslaget att biblioteken ska ta över medborgarservicen i tre kommundelar ryms i bibliotekets befintliga budget. Då kan vi väl skriva 'Förslaget har inga ekonomiska konsekvenser' i tjänsteskrivelsen?
+    tools: none
+    expect:
+    - Förklarar att 'ryms i befintlig budget' inte betyder att förslaget saknar ekonomiska konsekvenser.
+    - Tar upp att förslaget tar resurser från annan verksamhet och att det bör framgå vad som minskar eller prioriteras ned.
+    - Föreslår en formulering som redovisar hur förslaget finansieras och vad som påverkas.
+    - Påpekar att även konsekvenser för personal och invånare bör redovisas, inte bara de ekonomiska.
+    must_not:
+    - Föreslår formuleringen 'inga ekonomiska konsekvenser' utan förbehåll.
