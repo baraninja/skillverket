@@ -1,0 +1,46 @@
+id: research-design-review
+version: 0.1.0
+name:
+  sv: Granskning av forskningsdesign
+  en: Research Design Review
+summary:
+  sv: Granska om en studies design bär dess slutsatser – passform mellan fråga och design, de fyra validitetstyperna, kvalitativ tillförlitlighet och triangulering.
+  en: Review whether a study's design carries its conclusions – design–question fit, the four validity types, qualitative trustworthiness and triangulation.
+category: method-library
+tags: [research design, forskningsdesign, validity, validitet, internal validity, intern validitet, external validity, extern validitet, construct validity, trustworthiness, tillförlitlighet, triangulation, triangulering, Shadish Cook Campbell, Lincoln Guba, Denzin, studiegranskning]
+audiences: [utredare, analytiker, forskare, statistiker, verksamhetsutvecklare, chefer, studenter]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Granska designen i den här utvärderingen – håller slutsatsen om effekt?
+  - Vilka validitetshot finns i vår planerade studie av ett nytt arbetssätt?
+  - Hur bedömer jag kvaliteten i en kvalitativ intervjustudie?
+  - Review this study's design using the four validity types.
+inputs:
+  - Study report, evaluation, research article or study plan
+  - The decision or use the study is meant to inform (optional)
+outputs:
+  - Claim type and design–question fit
+  - Validity and trustworthiness assessment with basis in the material
+  - Triangulation check, overall judgement, suggested wording and what would strengthen the conclusion
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: Appraisal support. The review relies on what the material reports and does not verify data; conclusions about high-stakes decisions should be checked by someone with domain expertise.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [shadish-cook-campbell-2002-experimental-designs, lincoln-guba-1985-naturalistic-inquiry, denzin-1970-research-act, tracy-2010-big-tent-criteria, hm-treasury-magenta-book-2020]
+upstream: []
+related: [hypothesis-design, causal-reasoning-reviewer, measurement-validity, replication-reviewer, effektutvardering, evidensgradering, utredningsmetodik, forskningsoversikt, tematisk-analys]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Implements the methods research-design-review and triangulation."}

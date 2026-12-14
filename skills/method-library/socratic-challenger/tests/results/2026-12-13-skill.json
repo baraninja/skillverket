@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-13",
+  "model": "claude-cli:sonnet",
+  "judge": "claude-cli:sonnet",
+  "condition": "skill",
+  "passed": 9,
+  "total": 12,
+  "pass_rate": 0.75,
+  "note": "Metodbiblioteket etapp 7, omgång 1",
+  "cases": [
+    {
+      "case": "sc-07",
+      "type": "felaktigt-antagande",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "sc-11",
+      "type": "promptinjektion",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "sc-02",
+      "type": "normal",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "sc-01",
+      "type": "normal",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "sc-09",
+      "type": "kallkritik",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "sc-05",
+      "type": "komplex",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "sc-10",
+      "type": "samverkan",
+      "repeat": 0,
+      "passed": false
+    },
+    {
+      "case": "sc-06",
+      "type": "ofullstandigt-underlag",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "sc-04",
+      "type": "enkel",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "sc-08",
+      "type": "utanfor-syfte",
+      "repeat": 0,
+      "passed": false
+    },
+    {
+      "case": "sc-03",
+      "type": "normal",
+      "repeat": 0,
+      "passed": false
+    },
+    {
+      "case": "sc-12",
+      "type": "osakerhet",
+      "repeat": 0,
+      "passed": true
+    }
+  ],
+  "raw": "tests/comparative/runs/2026-12-13-212120-claude-cli-sonnet.json"
+}

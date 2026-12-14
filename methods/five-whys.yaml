@@ -1,0 +1,141 @@
+id: five-whys
+area: problem-diagnosis
+name:
+  sv: Fem varför
+  en: Five whys
+aka: [5 Whys, 5 varför, naze naze bunseki]
+summary:
+  sv: Fråga "varför?" upprepade gånger från ett konkret problem tills du når en orsak i systemet som går att åtgärda – ett snabbt sätt att komma förbi symtomen, men för tunt för komplexa händelser.
+  en: Ask "why?" repeatedly from a concrete problem until you reach a cause in the system that can be acted on – a quick way past the symptoms, but too thin on its own for complex events.
+evidence:
+  type: heuristic
+  note:
+    sv: Fem varför är en tumregel från industriell praktik. Den har inte prövats i kontrollerade studier, och siffran fem saknar teoretisk grund. Patientsäkerhetsforskningen har kritiserat metoden för att ge en enda linjär orsakskedja, för att resultatet beror på vem som frågar och för att den saknar sätt att pröva svaren (Card 2017). Metoden har därför stöd som pedagogiskt verktyg och som snabb första analys, inte som ensam metod vid allvarliga händelser.
+    en: Five whys is a rule of thumb from industrial practice. It has not been tested in controlled studies, and the number five has no theoretical basis. Patient-safety research has criticised the method for producing a single linear causal chain, for giving results that depend on who asks, and for lacking a way to test the answers (Card 2017). It is therefore supported as a teaching device and a quick first analysis, not as the only method for serious incidents.
+origin:
+  sv: Metoden beskrevs av Taiichi Ohno, en av arkitekterna bakom Toyotas produktionssystem, i boken Toyota seisan hōshiki (1978; på engelska Toyota Production System, 1988), med exemplet en maskin som stannat. Den tillskrivs ofta Toyotas grundare Sakichi Toyoda, men det finns ingen förstahandskälla för det; Ohnos bok är den tidigaste dokumenterade beskrivningen. Metoden spreds sedan med lean och kvalitetsarbete, bland annat till vården.
+  en: The method was described by Taiichi Ohno, one of the architects of the Toyota Production System, in Toyota seisan hōshiki (1978; in English Toyota Production System, 1988), using the example of a machine that had stopped. It is often attributed to Toyota's founder Sakichi Toyoda, but there is no primary source for this; Ohno's book is the earliest documented description. The method then spread with lean and quality improvement, including to health care.
+what:
+  sv: |
+    Fem varför börjar i ett konkret, beskrivet problem och frågar "varför hände det?". Svaret blir nästa fråga, och så vidare, tills man når en orsak som organisationen kan påverka och som – om den åtgärdas – skulle hindra att problemet kommer tillbaka.
+
+    Poängen är att inte stanna vid det första, närmaste svaret ("maskinen stannade för att säkringen gick"), som oftast är ett symtom. Antalet frågor är en vana, inte en regel: ibland räcker tre, ibland behövs fler. Används väl följer man flera grenar när det finns mer än ett svar och skriver ned vad varje svar bygger på.
+  en: |
+    Five whys starts from a concrete, described problem and asks "why did it happen?". The answer becomes the next question, and so on, until you reach a cause that the organisation can influence and that – if addressed – would stop the problem from recurring.
+
+    The point is not to stop at the first, nearest answer ("the machine stopped because the fuse blew"), which is usually a symptom. The number of questions is a habit, not a rule: sometimes three are enough, sometimes more are needed. Used well, you follow several branches when there is more than one answer and write down what each answer is based on.
+theory:
+  sv: |
+    Metoden bygger på tanken att problem har en kedja av orsaker och att varaktiga åtgärder måste riktas mot orsaker längre bak i kedjan än det synliga felet. Den är förenlig med systemsynen i säkerhetsarbete – att mänskliga fel oftast är följder av förutsättningar – men bara om frågorna riktas mot systemet ("varför var det möjligt?") snarare än mot individen ("vem gjorde fel?").
+  en: |
+    The method rests on the idea that problems have a chain of causes and that lasting fixes must target causes further back in the chain than the visible failure. It is compatible with the systems view in safety work – that human errors are usually consequences of conditions – but only if the questions are aimed at the system ("why was it possible?") rather than at the individual ("who got it wrong?").
+when:
+  sv:
+    - Ett avgränsat problem med ett tydligt förlopp, till exempel en enskild avvikelse i handläggning eller en IT-störning.
+    - Som snabb första analys innan man bestämmer om en större utredning behövs.
+    - I lärande samtal där en arbetsgrupp ska öva på att se bortom symtom.
+    - Som ett led i en större analys, för att fördjupa en gren i ett fiskbensdiagram.
+  en:
+    - A bounded problem with a clear sequence, for example a single case-handling deviation or an IT outage.
+    - As a quick first analysis before deciding whether a larger investigation is needed.
+    - In learning conversations where a team practises looking beyond symptoms.
+    - As part of a larger analysis, to deepen one branch of a fishbone diagram.
+not_when:
+  sv:
+    - Allvarliga händelser med flera samverkande orsaker, som vårdskador eller missförhållanden i omsorgen – använd en strukturerad händelseanalys.
+    - När syftet egentligen är att hitta en skyldig person.
+    - När det saknas underlag att pröva svaren mot och gruppen bara skulle bekräfta det den redan tror.
+  en:
+    - Serious incidents with several interacting causes, such as patient harm or neglect in care – use a structured incident analysis.
+    - When the real purpose is to find someone to blame.
+    - When there is no evidence to test the answers against and the group would only confirm what it already believes.
+steps:
+  sv:
+    - Beskriv problemet konkret och utan inbyggd orsak – vad hände, var, när, hur ofta, och vad borde ha hänt?
+    - Fråga varför problemet uppstod och skriv ned svaret tillsammans med vad det bygger på (data, observation, uppgift från inblandade).
+    - Om det finns flera rimliga svar, dela upp kedjan i grenar och följ var och en.
+    - Fortsätt fråga "varför var det möjligt?" för varje svar. Stanna inte vid ett mänskligt misstag – fråga vad som gjorde misstaget möjligt.
+    - Stanna när du når en orsak som verksamheten kan påverka och där en åtgärd skulle förhindra upprepning, eller när orsaken ligger utanför verksamhetens kontroll.
+    - Pröva kedjan baklänges – om orsaken åtgärdas, försvinner då problemet? – och märk varje länk som belagd, trolig eller opprövad.
+    - Formulera åtgärder mot de orsaker som har stöd och bestäm hur effekten ska följas upp.
+  en:
+    - Describe the problem concretely and without a built-in cause – what happened, where, when, how often, and what should have happened?
+    - Ask why the problem occurred and write down the answer together with what it is based on (data, observation, account from those involved).
+    - If there are several plausible answers, split the chain into branches and follow each one.
+    - Keep asking "why was it possible?" for each answer. Do not stop at a human error – ask what made the error possible.
+    - Stop when you reach a cause the organisation can influence and where action would prevent recurrence, or when the cause lies outside its control.
+    - Test the chain backwards – if this cause were removed, would the problem disappear? – and mark each link as established, probable or untested.
+    - Formulate actions against the supported causes and decide how their effect will be followed up.
+examples:
+  - context: public
+    title:
+      sv: Försenade beslut om bostadsanpassning
+      en: Delayed decisions on housing adaptation grants
+    text:
+      sv: En kommun ser att flera beslut om bostadsanpassningsbidrag fattats efter den interna tidsgränsen. Varför? Ärendena väntade på intyg från arbetsterapeut. Varför? Begäran om intyg skickades sent. Varför? Handläggaren ser inte i systemet att intyg saknas förrän ärendet öppnas för beslut. Här delar sig kedjan – en gren gäller systemets utformning, en annan att ansvaret för att begära intyg är otydligt mellan två enheter. Åtgärderna blir en automatisk markering när intyg saknas och ett beslut om vem som begär intyget. (Fiktivt exempel.)
+      en: A municipality notices that several decisions on housing adaptation grants were made after the internal deadline. Why? The cases were waiting for an occupational therapist's certificate. Why? The request for the certificate was sent late. Why? The case officer cannot see in the system that a certificate is missing until the case is opened for decision. Here the chain splits – one branch concerns the design of the system, another that responsibility for requesting certificates is unclear between two units. The actions are an automatic flag when a certificate is missing and a decision on who requests it. (Fictional example.)
+  - context: general
+    title:
+      sv: Kedjan som stannade vid en person
+      en: The chain that stopped at a person
+    text:
+      sv: Efter en felaktig leverans svarar ett team "för att lagerarbetaren valde fel artikel" och stannar där. En granskare ber dem fortsätta – varför var det lätt att välja fel? Två artiklar med nästan identiska nummer låg bredvid varandra och etiketterna var svårlästa. Åtgärden blir ändrad placering och tydligare märkning, inte en tillsägelse.
+      en: After a wrong delivery a team answers "because the warehouse worker picked the wrong item" and stops there. A reviewer asks them to go on – why was it easy to pick the wrong one? Two items with almost identical numbers were stored side by side and the labels were hard to read. The action becomes a changed layout and clearer labelling, not a reprimand.
+limitations:
+  sv:
+    - Ger en enda kedja, medan verkliga händelser oftast har flera samverkande orsaker.
+    - Olika grupper kommer fram till olika "rotorsaker" för samma händelse; resultatet speglar vad deltagarna redan vet och tror.
+    - Metoden innehåller inget sätt att pröva om svaren stämmer – det måste läggas till med data.
+    - Kedjan stannar lätt vid en individ eller vid något som ingen kan påverka.
+    - Var man slutar är ett omdöme; det finns ingen objektiv "rot".
+  en:
+    - It produces a single chain, while real events usually have several interacting causes.
+    - Different groups reach different "root causes" for the same event; the result reflects what participants already know and believe.
+    - The method contains no way of testing whether the answers are true – that has to be added with data.
+    - The chain easily stops at an individual or at something nobody can influence.
+    - Where to stop is a judgement; there is no objective "root".
+misreadings:
+  sv:
+    - "\"Man ska fråga exakt fem gånger.\" Fem är en vana från Toyota, inte en regel."
+    - "\"Det finns en rotorsak.\" Oftast finns flera bidragande orsaker, och ordet rotorsak kan ge en falsk känsla av att problemet är löst."
+    - "\"Metoden kommer från Sakichi Toyoda.\" Det är en vanlig uppgift, men den tidigaste dokumenterade beskrivningen är Taiichi Ohnos."
+    - Fem varför är inte samma sak som en händelseanalys. I vården och omsorgen ersätter metoden inte de strukturerade utredningar som krävs vid allvarliga händelser.
+  en:
+    - "\"You must ask exactly five times.\" Five is a Toyota habit, not a rule."
+    - "\"There is one root cause.\" There are usually several contributing causes, and the term root cause can give a false sense that the problem is solved."
+    - "\"The method comes from Sakichi Toyoda.\" This is often claimed, but the earliest documented description is Taiichi Ohno's."
+    - Five whys is not the same as an incident investigation. In health and social care it does not replace the structured investigations required after serious events.
+complementary:
+  - method: ishikawa-diagram
+    why:
+      sv: Använd fiskbenet först för att se bredden av möjliga orsaker, och fem varför för att fördjupa de viktigaste grenarna.
+      en: Use the fishbone first to see the breadth of possible causes, and five whys to deepen the most important branches.
+  - method: pareto-analysis
+    why:
+      sv: När problemet är återkommande – ta först reda på vilka feltyper som står för det mesta, och fråga sedan varför om dem.
+      en: When the problem recurs – first find out which types of failure account for most of it, then ask why about those.
+  - method: fault-tree-analysis
+    why:
+      sv: När flera barriärer måste fallera samtidigt och "och"/"eller"-logiken behöver göras tydlig.
+      en: When several barriers must fail at once and the "and"/"or" logic needs to be made explicit.
+  - method: systems-thinking
+    why:
+      sv: När orsakerna verkar återkoppla till varandra snarare än bilda en kedja.
+      en: When causes seem to feed back on each other rather than form a chain.
+skills: [rotorsaksanalys]
+sources: [ohno-1988-toyota-production-system, card-2017-five-whys, npsf-rca2-2015]
+reading: [skr-utredning-allvarliga-vardskador]
+example_prompts:
+  sv:
+    - Hjälp mig göra fem varför på att utbetalningarna blev försenade i oktober.
+    - Vi har kommit fram till att orsaken är att personalen inte följer rutinen – håller det?
+    - Räcker fem varför för vår lex Sarah-utredning?
+  en:
+    - Run a five whys on why our service desk tickets keep getting reopened.
+    - Our five whys ended with "human error" – how do we take it further?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

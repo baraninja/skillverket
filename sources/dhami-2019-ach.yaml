@@ -1,0 +1,17 @@
+id: dhami-2019-ach
+title: The "analysis of competing hypotheses" in intelligence analysis
+author_org: Mandeep K. Dhami, Ian K. Belton & David R. Mandel, Applied Cognitive Psychology 33(6):1080–1090
+url: https://doi.org/10.1002/acp.3550
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2019'
+version: null
+license_or_reuse: Journal article – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [competing-hypotheses-analyst]
+supports_claims:
+- Fifty intelligence analysts were randomly assigned to use ACH or not on a hypothesis-testing task with probabilistic ground truth
+- ACH-trained analysts did not follow all of the steps; evidence that ACH reduced confirmation bias was mixed, and ACH may increase judgement inconsistency and error
+limitations: One experiment with one task; abstract verified via Crossref.
+verification_status: verified

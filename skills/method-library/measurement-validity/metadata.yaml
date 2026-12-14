@@ -1,0 +1,47 @@
+id: measurement-validity
+version: 0.1.0
+name:
+  sv: Mätningens validitet och reliabilitet
+  en: Measurement Validity
+summary:
+  sv: Pröva om ett mått, nyckeltal eller index stöder den tolkning och användning det är tänkt för – innehåll, svarsprocesser, struktur, samband, konsekvenser, reliabilitet och jämförbarhet.
+  en: Test whether a measure, indicator or index supports its intended interpretation and use – content, response processes, structure, relations, consequences, reliability and comparability.
+category: method-library
+tags: [validity, validitet, reliability, reliabilitet, construct validity, begreppsvaliditet, criterion validity, kriterievaliditet, measurement invariance, mätinvarians, indicators, indikatorer, nyckeltal, index, Goodhart, Campbell, Messick, psychometrics]
+audiences: [analytiker, statistiker, utredare, forskare, kvalitetsutvecklare, verksamhetsutvecklare, chefer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Mäter det här nyckeltalet verkligen kvaliteten i äldreomsorgen?
+  - Kan vi jämföra trygghetsindexet mellan stadsdelar och språkgrupper?
+  - Vad händer om vi knyter bonus till det här måttet?
+  - Is this wellbeing index valid for comparing regions?
+inputs:
+  - The measure, indicator, index or instrument with its definition and documentation
+  - The intended interpretation and use
+  - Data or validation reports (optional)
+outputs:
+  - Validity evidence by source, with gaps
+  - Reliability, comparability and consequences assessment
+  - Verdict for the intended use and recommendations; validity argument and validation plan in deep mode
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: medel
+  notes: Measures reviewed with this skill may be used to compare units, allocate resources or set targets. The review does not compute psychometric statistics without a tool, and high-stakes uses need expert human review.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [cronbach-meehl-1955-construct-validity, messick-1989-validity, messick-1995-validity-psychological-assessment, kane-2013-validating-interpretations, aera-apa-ncme-2014-testing-standards, putnick-bornstein-2016-measurement-invariance, cronbach-1951-coefficient-alpha, campbell-1979-planned-social-change, goodhart-1975-monetary-management, strathern-1997-improving-ratings]
+upstream: []
+related: [enkatkonstruktion, nyckeltalsanalys, research-design-review, sensitivity-analysis, incentive-analysis, hypothesis-design, statistisk-analys]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library."}

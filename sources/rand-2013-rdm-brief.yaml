@@ -1,0 +1,18 @@
+id: rand-2013-rdm-brief
+title: 'Making Good Decisions Without Predictions: Robust Decision Making for Planning Under Deep Uncertainty (RB-9701)'
+author_org: RAND Corporation
+url: https://www.rand.org/pubs/research_briefs/RB9701.html
+type: metodhandbok
+normative_status: forskningsbaserad-metodik
+published: '2013'
+version: null
+license_or_reuse: RAND publication, free to read – paraphrase with reference
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- robust-decision-making
+supports_claims:
+- RDM starts from a proposed plan, runs models across many assumptions and identifies clusters of scenarios in which the plan fails; robust strategies perform well over a wide range of futures and better
+  manage surprise
+limitations: Short research brief by the method's developers. Read in this session.
+verification_status: verified

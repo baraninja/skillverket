@@ -1,0 +1,18 @@
+id: shadish-cook-campbell-2002-experimental-designs
+title: Experimental and Quasi-Experimental Designs for Generalized Causal Inference
+author_org: Shadish, W. R., Cook, T. D. & Campbell, D. T. – Houghton Mifflin, Boston
+url: null
+type: metodhandbok
+normative_status: forskningsbaserad-metodik
+published: '2002'
+version: null
+license_or_reuse: Copyrighted book – paraphrase with reference; do not reproduce the threat lists verbatim
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [research-design-review]
+supports_claims:
+- The validity typology of four types – statistical conclusion validity, internal validity, construct validity and external validity – each with lists of threats
+- Validity is a property of inferences, not of designs or methods; design features are used to rule out specific threats
+- Builds on Cook & Campbell (1979) and Campbell & Stanley (1963)
+limitations: Written for causal (experimental and quasi-experimental) inference; the typology fits descriptive and qualitative studies only by analogy. Bibliographic record and table of contents checked in this session; the book was not re-read.
+verification_status: partially-verified

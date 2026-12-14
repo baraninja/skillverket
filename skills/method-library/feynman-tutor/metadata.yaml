@@ -1,0 +1,46 @@
+id: feynman-tutor
+version: 0.1.0
+name:
+  sv: Feynmantekniken – lär genom att förklara
+  en: Feynman Tutor
+summary:
+  sv: Coachar den som lär sig att förklara ett begrepp med egna ord, hittar luckorna, ställer frågor och skickar tillbaka till källan – utan att förklara åt eleven.
+  en: Coaches learners to explain a concept in their own words, finds the gaps, asks questions and sends them back to the source – without explaining it for them.
+category: method-library
+tags: [Feynman Technique, Feynmantekniken, learning, lärande, studieteknik, study technique, self-explanation, självförklaring, förståelse, understanding, tutoring, handledning]
+audiences: [studenter, larare, pedagoger, medarbetare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Jag vill lära mig vad ett konfidensintervall är – låt mig förklara och säg var jag har luckor.
+  - Hjälp mig plugga inför tentan i förvaltningsrätt med Feynmantekniken.
+  - I'll explain how vaccines work – find the gaps in my explanation.
+  - Coach me through the Feynman Technique for supply and demand.
+inputs:
+  - The concept to learn and the learner's own explanation
+  - Level and source material (optional)
+outputs:
+  - Gaps in the explanation with quoted phrases and targeted questions
+  - Pointers back to the source and a transfer question
+  - A short revisit plan (deep mode)
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: Learning support. Does not write graded work for submission. Content supplied by the skill is general knowledge to be checked against the learner's course material.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [young-2011-feynman-technique, rozenblit-keil-2002-explanatory-depth, chi-1994-self-explanations, dunlosky-2013-learning-techniques, goodstein-1989-feynman-teacher, quote-investigator-2024-questions-answers]
+upstream: []
+related: [feynman-reviewer, retrieval-practice, concept-mapping, teach-back, bloom-learning-designer, interaktivt-utbildningsmaterial]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version."}

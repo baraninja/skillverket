@@ -1,0 +1,17 @@
+id: toulmin-1958-uses-of-argument
+title: The Uses of Argument
+author_org: Stephen E. Toulmin, Cambridge University Press
+url: null
+type: bok
+normative_status: forskningsbaserad-metodik
+published: '1958'
+version: Updated edition 2003 (same text, new preface and pagination)
+license_or_reuse: Copyrighted book – describe the model in own words; do not reproduce the diagram
+last_checked: '2026-12-13'
+next_check: '2030-12-13'
+supports_skills: [epistemic-reviewer]
+supports_claims:
+- Practical arguments can be laid out as claim, data (grounds), warrant, backing, modal qualifier and rebuttal (conditions of exception)
+- The qualifier states the force with which the data and warrant support the claim; the rebuttal names circumstances in which the warrant would not apply
+limitations: A philosophical model of argument, not an empirical method; identifying warrants in real texts requires interpretation. Content verified via secondary scholarly summaries (e.g. Verheij's chapters on the Toulmin model), not the book itself.
+verification_status: partially-verified

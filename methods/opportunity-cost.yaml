@@ -1,0 +1,141 @@
+id: opportunity-cost
+area: decision-making
+name:
+  sv: Alternativkostnad
+  en: Opportunity cost
+aka: [Alternativkostnad, Opportunity cost neglect, Offerkostnad]
+summary:
+  sv: Fråga vad du ger upp – det bästa alternativ som pengarna, arbetstiden, lokalerna eller uppmärksamheten annars kunde ha använts till – och räkna det som beslutets verkliga kostnad.
+  en: Ask what you give up – the best alternative use of the money, staff time, premises or attention – and count that as the decision's real cost.
+evidence:
+  type: theoretical
+  note:
+    sv: Alternativkostnad är ett grundbegrepp i nationalekonomin, inte en empiriskt prövad metod. Det finns däremot experimentell forskning som visar att människor ofta inte tänker på vad de avstår om de inte påminns om det, och att enkla påminnelser ändrar valen (Frederick m.fl. 2009). Studierna gäller konsumentval; att samma sak gäller budget- och prioriteringsbeslut i organisationer är rimligt men inte belagt.
+    en: Opportunity cost is a basic concept in economics, not an empirically tested method. There is, however, experimental research showing that people often do not think about what they forgo unless reminded, and that simple reminders change choices (Frederick et al. 2009). The studies concern consumer choices; that the same holds for budget and priority decisions in organisations is plausible but not established.
+origin:
+  sv: Tanken att kostnaden för att använda en resurs är värdet av den bästa alternativa användningen utvecklades av den österrikiska skolan, särskilt Friedrich von Wieser (Der natürliche Werth, 1889). Det engelska uttrycket "opportunity cost" brukar enligt ekonomihistoriker först förekomma hos David I. Green (1894). James M. Buchanan (Cost and Choice, 1969) betonade att kostnaden är den som väljer egen värdering av det man avstår, i valögonblicket. Frédéric Bastiats essä om "det som syns och det som inte syns" (1850) är en tidig populär framställning av samma tanke.
+  en: The idea that the cost of using a resource is the value of its best alternative use was developed by the Austrian school, notably Friedrich von Wieser (Der natürliche Werth, 1889). According to historians of economics, the English phrase "opportunity cost" first appears with David I. Green (1894). James M. Buchanan (Cost and Choice, 1969) stressed that the cost is the chooser's own valuation of what is given up, at the moment of choice. Frédéric Bastiat's essay on "what is seen and what is not seen" (1850) is an early popular statement of the same idea.
+what:
+  sv: |
+    Varje beslut att använda en resurs till något är också ett beslut att inte använda den till något annat. Alternativkostnaden är värdet av det bästa av de alternativ som väljs bort. Den syns sällan i en budget eller kalkyl, eftersom det man avstår aldrig blir av.
+
+    I offentlig verksamhet gäller det särskilt resurser som inte kostar något extra i bokföringen: befintlig personals arbetstid, chefers och nämnders uppmärksamhet, lokaler som redan finns, och tid i ett projekt. Ett projekt som "inte kostar något eftersom personalen redan är anställd" kostar det som personalen annars hade gjort.
+  en: |
+    Every decision to use a resource for something is also a decision not to use it for something else. The opportunity cost is the value of the best of the alternatives given up. It rarely appears in a budget or calculation, because what is forgone never happens.
+
+    In the public sector this applies especially to resources that cost nothing extra in the accounts: existing staff time, managers' and committees' attention, premises already owned, and time in a project. A project that "costs nothing because the staff are already employed" costs what those staff would otherwise have done.
+theory:
+  sv: |
+    I ekonomisk teori är alternativkostnaden den relevanta kostnaden för ett val: det som avgör om något lönar sig är inte vad det kostar i pengar i sig, utan om det ger mer än det bästa alternativet. Därför är redan gjorda utgifter (sänkta kostnader) irrelevanta för framtida val, medan oanvända resurser kan ha låg alternativkostnad och knappa resurser hög. Samhällsekonomisk kostnadsnyttoanalys bygger på samma tanke när resurser värderas efter vad de är värda i bästa alternativa användning.
+  en: |
+    In economic theory, opportunity cost is the relevant cost of a choice: what decides whether something is worthwhile is not its money cost in itself, but whether it yields more than the best alternative. Costs already incurred (sunk costs) are therefore irrelevant to future choices, while idle resources may have a low opportunity cost and scarce ones a high one. Socio-economic cost-benefit analysis rests on the same idea when resources are valued at what they are worth in their best alternative use.
+when:
+  sv:
+    - När ett förslag sägs vara gratis eftersom resurserna redan finns (personal, lokaler, system).
+    - Vid prioritering mellan satsningar inom en given budgetram.
+    - När ett projekt eller en utredning drar ut på tiden och tar uppmärksamhet från annat.
+    - När man överväger att fortsätta något på grund av vad som redan investerats.
+  en:
+    - When a proposal is said to be free because the resources already exist (staff, premises, systems).
+    - When prioritising between initiatives within a fixed budget.
+    - When a project or investigation drags on and takes attention from other things.
+    - When considering continuing something because of what has already been invested.
+not_when:
+  sv:
+    - När en fullständig samhällsekonomisk kalkyl behövs – använd kostnadsnyttoanalys, där alternativkostnaden ingår.
+    - När uppgiften är lagstadgad och inte kan väljas bort; då gäller frågan hur, inte om.
+    - När alternativen inte går att jämföra och värderingen är en politisk fråga – metoden synliggör avvägningen men avgör den inte.
+  en:
+    - When a full socio-economic appraisal is needed – use cost-benefit analysis, which includes opportunity cost.
+    - When the task is statutory and cannot be dropped; then the question is how, not whether.
+    - When the alternatives cannot be compared and the valuation is political – the method makes the trade-off visible but does not settle it.
+steps:
+  sv:
+    - Identifiera vilka resurser beslutet binder – pengar, arbetstid, lokaler, uppmärksamhet, tid i kalendern, förtroendekapital.
+    - Fråga för varje resurs – vad skulle den annars användas till, konkret?
+    - Välj det bästa realistiska alternativet, inte ett påhittat eller orimligt.
+    - Beskriv värdet av det alternativet, i pengar om det går, annars i ord eller i fysiska enheter.
+    - Jämför förslaget med det bästa alternativet, inte med att inget görs.
+    - Bortse från sänkta kostnader och räkna bara det som ännu kan väljas.
+    - Redovisa alternativkostnaden i underlaget så att beslutsfattaren ser vad som väljs bort.
+  en:
+    - Identify which resources the decision ties up – money, staff time, premises, attention, calendar time, goodwill.
+    - Ask for each resource – what would it otherwise be used for, concretely?
+    - Choose the best realistic alternative, not an invented or implausible one.
+    - Describe the value of that alternative, in money if possible, otherwise in words or physical units.
+    - Compare the proposal with the best alternative, not with doing nothing.
+    - Ignore sunk costs and count only what can still be chosen.
+    - Report the opportunity cost in the decision paper so that the decision-maker sees what is given up.
+examples:
+  - context: public
+    title:
+      sv: Projekt som "inte kostar något"
+      en: A project that "costs nothing"
+    text:
+      sv: En förvaltning föreslår ett digitaliseringsprojekt som ska bemannas med befintliga handläggare under ett år och därför sägs sakna kostnad. Analysen visar att handläggarna motsvarar ungefär två årsarbetskrafter och att det bästa alternativet är att korta handläggningstiderna för bygglov, som i dag överskrider den lagstadgade tidsfristen. Underlaget till nämnden redovisar nu både projektets nytta och vad som väljs bort. (Fiktivt exempel.)
+      en: A department proposes a digitalisation project to be staffed by existing caseworkers for a year, and says it therefore has no cost. The analysis shows that the caseworkers amount to about two full-time equivalents and that the best alternative is to shorten processing times for building permits, which currently exceed the statutory time limit. The paper to the committee now reports both the project's benefit and what is given up. (Fictional example.)
+  - context: general
+    title:
+      sv: Ett kontor som redan är betalt
+      en: An office that is already paid for
+    text:
+      sv: Ett företag har en lokal med fem år kvar på hyresavtalet och vill använda den som lager eftersom den "ändå är betald". Hyran är en sänkt kostnad; den relevanta frågan är om lokalen ger mer som lager än genom att hyras ut i andra hand.
+      en: A firm has premises with five years left on the lease and wants to use them as storage because they are "paid for anyway". The rent is a sunk cost; the relevant question is whether the space yields more as storage than by being sublet.
+limitations:
+  sv:
+    - Det bästa alternativet är ofta en bedömning; olika personer ser olika alternativ.
+    - Alternativ som inte går att värdera i pengar blir lätt underskattade eller överskattade.
+    - Alla resurser är inte utbytbara – personal kan inte alltid flyttas mellan uppgifter, och öronmärkta medel kan inte användas fritt.
+    - Begreppet kan användas för att avfärda allt med hänvisning till att pengarna kunde göra mer nytta någon annanstans.
+    - Den subjektiva synen (Buchanan) innebär att alternativkostnaden inte alltid kan observeras i efterhand.
+  en:
+    - The best alternative is often a judgment; different people see different alternatives.
+    - Alternatives that cannot be valued in money are easily under- or overvalued.
+    - Not all resources are interchangeable – staff cannot always move between tasks, and earmarked funds cannot be used freely.
+    - The concept can be used to dismiss anything by pointing out that the money could do more good elsewhere.
+    - The subjectivist view (Buchanan) means that opportunity cost cannot always be observed after the fact.
+misreadings:
+  sv:
+    - "\"Befintlig personal är gratis.\" Deras tid har en alternativkostnad – det de annars hade gjort."
+    - "\"Alternativkostnaden är summan av alla alternativ.\" Det är värdet av det bästa alternativet som väljs bort, inte alla."
+    - "\"Vi har redan lagt så mycket, vi måste fortsätta.\" Det som redan lagts är en sänkt kostnad och påverkar inte vad som lönar sig framåt."
+    - "\"Wieser myntade det engelska uttrycket.\" Wieser utvecklade begreppet; det engelska uttrycket tillskrivs David Green (1894)."
+  en:
+    - "\"Existing staff are free.\" Their time has an opportunity cost – what they would otherwise have done."
+    - "\"Opportunity cost is the sum of all alternatives.\" It is the value of the best alternative given up, not all of them."
+    - "\"We've already spent so much, we must continue.\" What has been spent is a sunk cost and does not affect what pays off from now on."
+    - "\"Wieser coined the English phrase.\" Wieser developed the concept; the English phrase is attributed to David Green (1894)."
+complementary:
+  - method: weighted-decision-matrix
+    why:
+      sv: När flera alternativ ska jämföras mot gemensamma kriterier och alternativkostnaden behöver synas i prioriteringen.
+      en: When several options must be compared against common criteria and the opportunity cost needs to show in the ranking.
+  - method: second-order-thinking
+    why:
+      sv: För att se följdeffekterna av det som väljs bort, "det som inte syns".
+      en: To see the knock-on effects of what is given up, "what is not seen".
+  - method: value-of-information
+    why:
+      sv: När den resurs som binds är utredningstid och frågan är om mer analys är värd det.
+      en: When the resource tied up is investigation time and the question is whether more analysis is worth it.
+  - method: reversibility-analysis
+    why:
+      sv: När resurserna binds länge och det är svårt att flytta dem till alternativet senare.
+      en: When resources are tied up for a long time and hard to move to the alternative later.
+skills: [opportunity-cost-analyst]
+sources: [wieser-1889-natural-value, green-1894-pain-cost-opportunity-cost, barbieri-2024-nature-of-costs, buchanan-1969-cost-and-choice, frederick-2009-opportunity-cost-neglect, bastiat-1850-seen-unseen]
+reading: [hm-treasury-green-book-2026]
+example_prompts:
+  sv:
+    - Projektet bemannas med befintlig personal – har det verkligen ingen kostnad?
+    - Vad väljer vi bort om vi lägger utvecklingspengarna på det här?
+    - Vi har redan investerat tre miljoner. Måste vi fortsätta?
+  en:
+    - What is the opportunity cost of me spending a month on this report?
+    - Help me show the board what we give up if we fund this initiative.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

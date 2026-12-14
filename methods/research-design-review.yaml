@@ -1,0 +1,160 @@
+id: research-design-review
+area: scientific-methods
+name:
+  sv: Granskning av forskningsdesign
+  en: Research design review
+aka: [Validity review, Validity typology, Design appraisal, Trustworthiness review]
+summary:
+  sv: Granska om en studies upplägg kan bära dess slutsatser – passar designen frågan, och hur står den sig mot hoten mot statistisk, intern, begrepps- och extern validitet, eller mot kvalitativa kriterier för tillförlitlighet?
+  en: Review whether a study's design can carry its conclusions – does the design fit the question, and how does it stand up to threats to statistical conclusion, internal, construct and external validity, or to qualitative trustworthiness criteria?
+evidence:
+  type: theoretical
+  note:
+    sv: Granskningen bygger på etablerade begreppsramar snarare än på en metod som prövats empiriskt. Validitetstypologin hos Shadish, Cook och Campbell (2002) är den mest använda ramen för slutsatser om orsak och verkan och har utvecklats sedan 1960-talet. Lincoln och Gubas (1985) kriterier är en av flera ramar för kvalitativ forskning. Metodforskning visar att vissa designbrister, som avsaknad av jämförelsegrupp, systematiskt kan ge vilseledande resultat, men typologin i sig är ett verktyg för att ställa rätt frågor – den ger ingen poäng eller dom.
+    en: The review rests on established conceptual frameworks rather than on an empirically tested procedure. The validity typology of Shadish, Cook and Campbell (2002) is the most widely used framework for causal conclusions and has been developed since the 1960s. Lincoln and Guba's (1985) criteria are one of several frameworks for qualitative research. Methodological research shows that some design weaknesses, such as the lack of a comparison group, can systematically produce misleading results, but the typology itself is a tool for asking the right questions – it does not produce a score or a verdict.
+origin:
+  sv: Donald T. Campbell och Julian Stanley skilde 1963 mellan intern och extern validitet och listade hot mot dem. Thomas D. Cook och Campbell (1979) lade till statistisk slutsatsvaliditet och begreppsvaliditet, och William R. Shadish, Cook och Campbell gav typologin dess nuvarande form i Experimental and Quasi-Experimental Designs for Generalized Causal Inference (2002). För kvalitativ forskning formulerade Yvonna Lincoln och Egon Guba i Naturalistic Inquiry (1985) kriterier för tillförlitlighet (trustworthiness). Norman Denzin beskrev fyra typer av triangulering i The Research Act (1970).
+  en: Donald T. Campbell and Julian Stanley distinguished internal from external validity in 1963 and listed threats to each. Thomas D. Cook and Campbell (1979) added statistical conclusion validity and construct validity, and William R. Shadish, Cook and Campbell gave the typology its current form in Experimental and Quasi-Experimental Designs for Generalized Causal Inference (2002). For qualitative research, Yvonna Lincoln and Egon Guba set out trustworthiness criteria in Naturalistic Inquiry (1985). Norman Denzin described four types of triangulation in The Research Act (1970).
+what:
+  sv: |
+    En granskning av forskningsdesign prövar om det sätt en studie är upplagd på räcker för de slutsatser den drar. Den börjar med frågan: vad påstår studien – en beskrivning, ett samband, en effekt, en förklaring eller en tolkning? – och kontrollerar sedan om designen passar den typen av påstående.
+
+    För kvantitativa och kausala slutsatser används fyra validitetstyper: *statistisk slutsatsvaliditet* (finns sambandet och hur stort är det?), *intern validitet* (beror det på insatsen eller på något annat?), *begreppsvaliditet* (är det de avsedda begreppen som undersökts?) och *extern validitet* (gäller det för andra personer, platser och tider?). För kvalitativa studier används kriterier som trovärdighet, överförbarhet, pålitlighet och bekräftbarhet. Triangulering – att jämföra data, forskare, teorier eller metoder – används som ett av kriterierna.
+  en: |
+    A research design review tests whether the way a study is set up is enough for the conclusions it draws. It starts with the question: what does the study claim – a description, an association, an effect, an explanation or an interpretation? – and then checks whether the design fits that type of claim.
+
+    For quantitative and causal conclusions it uses four validity types: *statistical conclusion validity* (is there an association, and how large?), *internal validity* (is it due to the intervention or to something else?), *construct validity* (were the intended concepts studied?) and *external validity* (does it hold for other people, places and times?). For qualitative studies it uses criteria such as credibility, transferability, dependability and confirmability. Triangulation – comparing data, investigators, theories or methods – is used as one of the criteria.
+theory:
+  sv: |
+    Kärnan i Shadish, Cook och Campbells synsätt är att validitet är en egenskap hos slutsatser, inte hos metoder. Ingen design är "valid" i sig; varje design utesluter vissa alternativa förklaringar och lämnar andra öppna. Granskaren listar därför de rimliga hoten för just den slutsatsen och frågar om designen, analysen eller kompletterande data hanterar dem. Typerna står ibland i konflikt – en strikt kontrollerad studie kan vinna intern validitet och förlora extern.
+
+    Lincoln och Guba menade att kvalitativ forskning behöver egna kriterier eftersom den bygger på andra antaganden om kunskap. Deras kriterier motsvarar ungefär de kvantitativa (trovärdighet mot intern validitet, överförbarhet mot extern, pålitlighet mot reliabilitet, bekräftbarhet mot objektivitet) men prövas med andra tekniker, som långvarig närvaro, respondentvalidering, avvikande fall och granskningsspår.
+  en: |
+    The core of Shadish, Cook and Campbell's approach is that validity is a property of conclusions, not of methods. No design is "valid" in itself; each design rules out some alternative explanations and leaves others open. The reviewer therefore lists the plausible threats to that particular conclusion and asks whether the design, the analysis or additional data deal with them. The types sometimes conflict – a tightly controlled study may gain internal validity and lose external validity.
+
+    Lincoln and Guba argued that qualitative research needs its own criteria because it rests on different assumptions about knowledge. Their criteria roughly parallel the quantitative ones (credibility for internal validity, transferability for external, dependability for reliability, confirmability for objectivity) but are assessed with different techniques, such as prolonged engagement, member checking, negative cases and an audit trail.
+when:
+  sv:
+    - Du ska granska en utvärdering, utredning, forskningsrapport eller konsultstudie innan den används som beslutsunderlag.
+    - Du planerar en studie och vill veta om designen kan besvara frågan.
+    - En rapport drar slutsatser om effekt eller generaliserar till hela verksamheten och du vill veta om det håller.
+    - En kvalitativ studie (intervjuer, fallstudie) ska bedömas på sina egna villkor.
+  en:
+    - You need to review an evaluation, inquiry, research report or consultancy study before it is used as a basis for decisions.
+    - You are planning a study and want to know whether the design can answer the question.
+    - A report draws conclusions about effects or generalises to the whole organisation and you want to know whether that holds.
+    - A qualitative study (interviews, case study) needs to be judged on its own terms.
+not_when:
+  sv:
+    - Du vill gradera styrkan i ett helt forskningsläge över många studier – använd evidensgradering.
+    - Du vill kontrollera att siffror och citat stämmer – använd faktagranskning.
+    - Du behöver planera hela utvärderingen från förändringsteori till rapport – använd effektutvärdering.
+  en:
+    - You want to grade the strength of a whole body of evidence across many studies – use evidence grading.
+    - You want to check whether figures and quotations are correct – use fact-checking.
+    - You need to plan the whole evaluation from theory of change to report – use impact evaluation.
+steps:
+  sv:
+    - Skriv ut studiens huvudslutsats och vilken typ av påstående den är (beskrivning, samband, effekt, förklaring, tolkning).
+    - Pröva om designen passar frågan – kan den här designen över huvud taget ge den här typen av slutsats?
+    - "Statistisk slutsatsvaliditet: storlek, osäkerhet, styrka, många jämförelser, mätfel och avvikande värden."
+    - "Intern validitet: jämförelse, selektion, samtidiga händelser, mognad, regression mot medelvärdet, bortfall och förändrad mätning."
+    - "Begreppsvaliditet: mäter måtten och beskriver insatsen det som slutsatsen säger?"
+    - "Extern validitet: för vilka personer, platser, tider och varianter av insatsen gäller resultatet?"
+    - "För kvalitativa delar: trovärdighet, överförbarhet, pålitlighet och bekräftbarhet; för alla delar: har triangulering använts och vad visade den?"
+    - Väg samman – vilka hot är rimliga och ohanterade, hur mycket försvagar de slutsatsen, och vad skulle stärka den?
+  en:
+    - Write down the study's main conclusion and which type of claim it is (description, association, effect, explanation, interpretation).
+    - Test whether the design fits the question – can this design give this type of conclusion at all?
+    - "Statistical conclusion validity: size, uncertainty, power, multiple comparisons, measurement error and outliers."
+    - "Internal validity: comparison, selection, concurrent events, maturation, regression to the mean, attrition and changed measurement."
+    - "Construct validity: do the measures and the description of the intervention match what the conclusion says?"
+    - "External validity: for which people, places, times and versions of the intervention does the result hold?"
+    - "For qualitative parts: credibility, transferability, dependability and confirmability; for all parts: was triangulation used, and what did it show?"
+    - Weigh up – which threats are plausible and unaddressed, how much do they weaken the conclusion, and what would strengthen it?
+examples:
+  - context: public
+    title:
+      sv: Utvärdering av ett språkstöd i förskolan
+      en: Evaluation of language support in preschool
+    text:
+      sv: En utvärdering konstaterar att barnens ordförråd ökade under året med ett nytt språkstöd och drar slutsatsen att metoden bör införas i hela kommunen. Granskningen visar att jämförelsegrupp saknas, så att barnens normala utveckling under ett år (mognad) inte kan skiljas från metodens effekt, att mätningen gjordes av samma pedagoger som genomförde metoden, och att de tre förskolorna valdes för att de var intresserade. Slutsatsen formuleras om till ett samband, och granskaren föreslår en jämförelse med förskolor som ännu inte infört metoden. (Fiktivt exempel.)
+      en: An evaluation finds that children's vocabulary grew during the year with a new language support method and concludes that the method should be introduced across the municipality. The review shows that there is no comparison group, so children's normal development over a year (maturation) cannot be separated from the method's effect, that the measurement was done by the same staff who delivered the method, and that the three preschools were chosen because they were interested. The conclusion is reworded as an association, and the reviewer suggests a comparison with preschools that have not yet introduced the method. (Fictional example.)
+  - context: public
+    title:
+      sv: Intervjustudie om hemtjänstens arbetsmiljö
+      en: Interview study on home care working conditions
+    text:
+      sv: En region låter genomföra 18 intervjuer med personal i hemtjänsten. Granskningen bedömer att urvalet är väl beskrivet, att citat redovisas för varje tema, att avvikande röster lyfts fram och att resultaten har jämförts med sjukfrånvarostatistik (datatriangulering). Det som saknas är en beskrivning av hur teman togs fram, vilket försvagar pålitligheten. Studien bedöms i övrigt hålla för sitt syfte. (Fiktivt exempel.)
+      en: A region commissions 18 interviews with home care staff. The review finds that the sample is well described, quotations are given for each theme, dissenting voices are reported, and the findings have been compared with sickness absence statistics (data triangulation). What is missing is an account of how the themes were developed, which weakens dependability. Otherwise the study is judged to hold for its purpose. (Fictional example.)
+  - context: general
+    title:
+      sv: Företagsstudie om fyradagarsvecka
+      en: Company study on a four-day week
+    text:
+      sv: En studie visar högre produktivitet efter införd fyradagarsvecka i företag som själva anmält sig. Granskningen pekar på självselektion och på att produktivitet mättes med självskattning, och frågar om resultatet går att överföra till verksamheter med skiftarbete.
+      en: A study reports higher productivity after a four-day week in companies that volunteered. The review points to self-selection and to productivity being self-reported, and asks whether the result transfers to organisations with shift work.
+limitations:
+  sv:
+    - Typologin ger frågor, inte svar. Att ett hot är möjligt betyder inte att det är troligt – granskaren måste motivera varför det är rimligt i fallet.
+    - Granskningen bygger på det som redovisas; en studie kan vara bättre eller sämre genomförd än rapporten visar.
+    - Validitetstyperna står ibland mot varandra, och ingen design maximerar alla.
+    - Lincoln och Gubas kriterier är en av flera ramar för kvalitativ kvalitet och är omdiskuterade.
+    - Granskningen säger inte hur stark evidensen är totalt sett när flera studier finns.
+  en:
+    - The typology gives questions, not answers. That a threat is possible does not make it plausible – the reviewer must explain why it is plausible in this case.
+    - The review relies on what is reported; a study may have been carried out better or worse than the report shows.
+    - The validity types sometimes trade off against each other, and no design maximises them all.
+    - Lincoln and Guba's criteria are one of several frameworks for qualitative quality and are debated.
+    - The review does not say how strong the evidence is overall when several studies exist.
+misreadings:
+  sv:
+    - "\"Designen är valid.\" Validitet gäller slutsatser, inte metoder. Samma design kan ge en giltig slutsats om samband och en ogiltig slutsats om effekt."
+    - "\"Randomiserade studier har alltid hög validitet.\" De hanterar selektion väl men kan ha problem med bortfall, mätning, begrepp och generalisering."
+    - Att lista alla tänkbara hot är inte en granskning. Poängen är att skilja rimliga hot från teoretiska.
+    - Triangulering bevisar inte att en slutsats är rätt – olika metoder kan ha samma fel, och olikheter kan vara ett fynd i sig.
+    - Kvalitativa studier ska inte bedömas efter om de är statistiskt representativa; de bedöms efter sina egna kriterier.
+  en:
+    - "\"The design is valid.\" Validity applies to conclusions, not methods. The same design can support a valid conclusion about association and an invalid conclusion about effect."
+    - "\"Randomised trials always have high validity.\" They handle selection well but can still suffer from attrition, measurement, construct and generalisation problems."
+    - Listing every conceivable threat is not a review. The point is to separate plausible threats from theoretical ones.
+    - Triangulation does not prove a conclusion right – different methods can share the same error, and divergence can be a finding in itself.
+    - Qualitative studies should not be judged on statistical representativeness; they are judged by their own criteria.
+complementary:
+  - method: triangulation
+    why:
+      sv: När slutsatsen bör stärkas genom att jämföra flera källor, forskare, teorier eller metoder.
+      en: When the conclusion should be strengthened by comparing several sources, investigators, theories or methods.
+  - method: causal-inference-review
+    why:
+      sv: För en fördjupad prövning av ett orsakspåstående och dess alternativa förklaringar.
+      en: For a deeper test of a causal claim and its alternative explanations.
+  - method: measurement-validity
+    why:
+      sv: När begreppsvaliditeten hänger på om ett enskilt mått eller index mäter rätt sak.
+      en: When construct validity depends on whether a specific measure or index captures the right thing.
+  - method: hypothesis-design
+    why:
+      sv: Innan designen väljs – är frågan och hypoteserna formulerade så att de går att pröva?
+      en: Before the design is chosen – are the question and hypotheses formulated so they can be tested?
+  - method: replication-and-reproducibility
+    why:
+      sv: När frågan är om resultatet håller i nya data eller kan återskapas från samma data.
+      en: When the question is whether the result holds in new data or can be reproduced from the same data.
+skills: [research-design-review]
+sources: [shadish-cook-campbell-2002-experimental-designs, lincoln-guba-1985-naturalistic-inquiry, denzin-1970-research-act]
+reading: [hm-treasury-magenta-book-2020]
+example_prompts:
+  sv:
+    - Granska designen i den här utvärderingen – håller slutsatsen om effekt?
+    - Vilka validitetshot finns i vår planerade studie av ett nytt arbetssätt?
+    - Hur ska jag bedöma kvaliteten i en kvalitativ intervjustudie?
+  en:
+    - Review this study's design using the four validity types.
+    - Does this evaluation's design fit its research question?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

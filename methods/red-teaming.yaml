@@ -1,0 +1,160 @@
+id: red-teaming
+area: perspectives-critical-thinking
+also_areas: [decision-making]
+name:
+  sv: Red teaming
+  en: Red teaming
+aka: [Red team review, Motprövning, Red team, Alternative analysis, Structured challenge]
+summary:
+  sv: Utsätt en plan eller ett beslutsförslag för strukturerad motprövning – pröva antagandena, argumentera mot planen, bygg en motplan och se den med motpartens ögon – så att de som beslutar får ett bättre underlag.
+  en: Subject a plan or decision proposal to structured challenge – test its assumptions, argue against it, build a counter-plan and see it through an opponent's eyes – so that decision-makers get a better basis.
+evidence:
+  type: practice
+  note:
+    sv: Red teaming av planer är beprövad praxis inom försvar, underrättelseverksamhet och delar av offentlig förvaltning och näringsliv, beskriven i officiella handböcker. Laboratoriestudier stöder delmetoderna – djävulens advokat och dialektisk prövning gav bättre antaganden och rekommendationer än grupper som sökte konsensus (Schweiger med flera 1986) – men visar också att äkta oliktänkande ger mer än rollspelad kritik (Nemeth med flera 2001). Effekten av red teaming som helhet på verkliga beslut har inte prövats i kontrollerade studier.
+    en: Red teaming of plans is established practice in defence, intelligence and parts of government and business, described in official handbooks. Laboratory studies support the component techniques – devil's advocacy and dialectical inquiry produced better assumptions and recommendations than groups seeking consensus (Schweiger et al. 1986) – but also show that authentic dissent does more than role-played criticism (Nemeth et al. 2001). The effect of red teaming as a whole on real decisions has not been tested in controlled studies.
+origin:
+  sv: Namnet kommer från militära krigsspel, där motståndarsidan traditionellt markerades med rött. Som strukturerad granskningsfunktion har red teaming utvecklats inom försvar och underrättelsetjänst, bland annat i Storbritanniens försvarsdepartements Red Teaming Handbook (DCDC, först utgiven som vägledning 2010, tredje upplagan 2021). Teknikerna har rötter i beslutsforskningen – Richard Masons dialektiska prövning av strategiska planer (1969) och experiment med djävulens advokat. Rollen djävulens advokat (advocatus diaboli) kommer från den katolska kyrkans helgonförklaringsprocesser.
+  en: The name comes from military war-gaming, where the opposing side was traditionally marked red. As a structured review function, red teaming was developed in defence and intelligence, including the UK Ministry of Defence's Red Teaming Handbook (DCDC, first published as a guide in 2010, third edition 2021). The techniques have roots in decision research – Richard Mason's dialectical inquiry for strategic plans (1969) and experiments with devil's advocacy. The role of devil's advocate (advocatus diaboli) comes from the Catholic Church's canonisation procedures.
+what:
+  sv: |
+    Red teaming är ett sätt att ge en plan den granskning den skulle få av en oberoende och påläst kritiker – innan verkligheten ger den. En red team-granskning gör de antaganden som planen vilar på synliga och prövar dem, argumenterar så starkt som möjligt för att planen kommer att misslyckas, ser planen ur andra aktörers perspektiv och spårar hur genomförandet kan fallera.
+
+    Resultatet är en rangordnad lista över svagheter med förslag till åtgärder och tidiga tester, och lika viktigt: besked om vad i planen som håller. Red teaming är en granskningsfunktion. Den informerar dem som beslutar; den fattar inte beslutet.
+
+    Begreppet används också för att testa AI-system och för säkerhetstester av it-system. Det är andra aktiviteter med egna metoder.
+  en: |
+    Red teaming is a way of giving a plan the scrutiny it would get from an independent, well-informed critic – before reality does. A red-team review makes the assumptions the plan rests on visible and tests them, argues as strongly as possible that the plan will fail, looks at the plan from other actors' positions and traces how implementation could break down.
+
+    The result is a ranked list of weaknesses with proposed fixes and early tests and, just as important, a statement of what in the plan holds up. Red teaming is a challenge function. It informs those who decide; it does not take the decision.
+
+    The term is also used for testing AI systems and for security testing of IT systems. Those are different activities with their own methods.
+theory:
+  sv: |
+    Grupper som planerar tillsammans tenderar att bli överoptimistiska, att söka belägg som stöder planen och att tona ned avvikande meningar – det som Irving Janis kallade grupptänkande. Red teaming bygger in oliktänkande i processen. Dialektisk prövning bygger på idén att en plans svagheter syns bäst när den ställs mot den bästa alternativa planen byggd på motsatta antaganden. Forskningen tyder på att strukturerad kritik höjer kvaliteten på antaganden och rekommendationer, men också att kritik som bara spelas har svagare effekt än äkta oliktänkande och kan ge falsk trygghet om den inte tas på allvar.
+  en: |
+    Groups planning together tend to become over-optimistic, to seek evidence that supports the plan and to play down dissent – what Irving Janis called groupthink. Red teaming builds dissent into the process. Dialectical inquiry rests on the idea that a plan's weaknesses show most clearly when it is set against the best alternative plan built on opposite assumptions. Research suggests that structured criticism raises the quality of assumptions and recommendations, but also that criticism that is merely performed has weaker effects than genuine dissent and can create false confidence if it is not taken seriously.
+when:
+  sv:
+    - En plan, strategi, omorganisation eller ett större projektförslag ska beslutas.
+    - En grupp är mycket säker eller enig och det har förekommit lite invändningar.
+    - Planen förutsätter att andra aktörer – brukare, personal, leverantörer, andra myndigheter – beter sig på ett visst sätt.
+    - Du vill veta det starkaste argumentet mot ditt eget förslag.
+  en:
+    - A plan, strategy, reorganisation or major project proposal is about to be decided.
+    - A group is very confident or unanimous and there have been few objections.
+    - The plan assumes that other actors – service users, staff, suppliers, other authorities – will behave in a certain way.
+    - You want to know the strongest argument against your own proposal.
+not_when:
+  sv:
+    - Du ska testa ett AI-system eller en it-tjänst mot angrepp – det kräver AI-riskbedömning eller säkerhetstester av specialister.
+    - Beslutet är litet och lätt att ändra; en kort antagandekontroll räcker.
+    - Det saknas någon som är beredd att agera på resultatet – då blir granskningen en ritual.
+  en:
+    - You need to test an AI system or IT service against attack – that requires AI risk assessment or security testing by specialists.
+    - The decision is small and easy to reverse; a short assumptions check is enough.
+    - No one is prepared to act on the findings – then the review becomes a ritual.
+steps:
+  sv:
+    - Formulera granskningsfrågan – vad ska planen uppnå, när, inom vilka ramar – och vem som har beställt granskningen.
+    - Lista de antaganden som planen är beroende av, uttalade och outtalade, och bedöm hur väl underbyggda de är.
+    - Argumentera så starkt som möjligt för att planen kommer att misslyckas (djävulens advokat).
+    - Se planen ur varje viktig aktörs perspektiv – intressen, sannolika reaktioner och var planen förutsätter ett beteende som aktören inte har skäl att visa.
+    - Spåra hur genomförandet kan fallera – beroenden, kapacitet, tidplan, incitament – och ovanliga händelser med stora följder.
+    - Vid stora beslut, bygg den bästa motplanen på motsatta antaganden och se vilka antaganden valet egentligen hänger på.
+    - Redovisa vad som håller, och rangordna svagheterna efter konsekvens och rimlighet med åtgärder eller tidiga tester.
+  en:
+    - State the review question – what the plan must achieve, by when, within which constraints – and who commissioned the review.
+    - List the assumptions the plan depends on, stated and unstated, and judge how well supported they are.
+    - Argue as strongly as possible that the plan will fail (devil's advocacy).
+    - Look at the plan from each key actor's position – interests, likely responses and where the plan assumes behaviour the actor has no reason to show.
+    - Trace how implementation could fail – dependencies, capacity, timeline, incentives – and rare events with large consequences.
+    - For major decisions, build the best counter-plan on opposite assumptions and see which assumptions the choice really hinges on.
+    - Report what holds up, and rank the weaknesses by consequence and plausibility with fixes or early tests.
+examples:
+  - context: public
+    title:
+      sv: Gemensam nattpatrull för tre kommuner
+      en: A joint night patrol for three municipalities
+    text:
+      sv: Tre kommuner planerar en gemensam nattpatrull i hemtjänsten med start om tre månader. Antagandekontrollen visar att tidplanen kräver att avtal, verksamhetsövergång och ett nyupphandlat planeringssystem blir klara samtidigt, och att en körtid på upp till 50 minuter går emot målet om kortare insatstider. Planens riskbedömning bygger på att cheferna är positiva. Granskningen föreslår en stegvis start, ett reservalternativ för planeringssystemet och en uppföljning av insatstiden i den mest avlägsna kommunen. (Fiktivt exempel.)
+      en: Three municipalities plan a joint home-care night patrol starting in three months. The assumptions check shows that the timeline requires agreements, staff transfer and a newly procured planning system to be ready at the same time, and that driving times of up to 50 minutes work against the goal of shorter response times. The plan's risk assessment rests on the managers being positive. The review proposes a phased start, a fallback for the planning system and monitoring of response times in the most remote municipality. (Fictional example.)
+  - context: public
+    title:
+      sv: En genomarbetad pilot klarar granskningen
+      en: A well-prepared pilot passes the review
+    text:
+      sv: En plan för digital ansökan om färdtjänst behåller pappersvägen, har en tydlig exit, prövar sina antaganden månadsvis och låter brukare testa tillgängligheten. Red team-granskningen hittar bara mindre förbättringar och redovisar tydligt att planen håller. (Fiktivt exempel.)
+      en: A plan for digital applications for transport services keeps the paper route, has a clear exit, tests its assumptions monthly and lets users test accessibility. The red-team review finds only minor improvements and states clearly that the plan holds up. (Fictional example.)
+  - context: general
+    title:
+      sv: Etablering på en ny marknad
+      en: Entering a new market
+    text:
+      sv: Ett företag vill etablera sig i ett grannland. Röda cellen analyserar hur den största konkurrenten troligen reagerar – priskrig i de första regionerna – och motplanen, byggd på antagandet att efterfrågan är lägre än väntat, visar att valet egentligen hänger på ett enda antagande om kundernas vilja att byta leverantör. Det antagandet testas i en mindre region först.
+      en: A company wants to enter a neighbouring country. The red cell analyses how the largest competitor is likely to respond – a price war in the first regions – and the counter-plan, built on the assumption that demand is lower than expected, shows that the choice really hinges on a single assumption about customers' willingness to switch supplier. That assumption is tested in a smaller region first.
+limitations:
+  sv:
+    - Red teaming förbättrar beslutsunderlaget men förutsäger inte om planen lyckas.
+    - Granskningen är beroende av underlaget. Lokal kunskap, informella maktförhållanden och tidigare erfarenheter saknas ofta.
+    - En AI-granskning utgår från användarens material och inramning och är inte oberoende. Den ersätter inte invändningar från personer som berörs eller kan verksamheten.
+    - Kritik som spelas fram utan att tas på allvar kan öka den falska tryggheten – "planen är ju prövad".
+    - Utan data blir rangordningen en kvalitativ bedömning, inte en sannolikhetsberäkning.
+  en:
+    - Red teaming improves the decision basis but does not predict whether the plan will succeed.
+    - The review depends on the material. Local knowledge, informal power and past experience are often missing.
+    - An AI review starts from the user's material and framing and is not independent. It does not replace objections from people who are affected or know the operation.
+    - Criticism that is performed but not taken seriously can increase false confidence – "the plan has been tested".
+    - Without data the ranking is a qualitative judgement, not a probability calculation.
+misreadings:
+  sv:
+    - Red teaming betyder att hitta så många fel som möjligt. Målet är ett bättre beslut; en granskning som visar att planen håller är ett giltigt resultat.
+    - En plan som har red teamats är robust. Det beror på om fynden har åtgärdats.
+    - Red teaming av planer är samma sak som att red teama AI-system eller göra penetrationstester. Det är olika verksamheter med olika metoder.
+    - Djävulens advokat är en person som är emot allt. Rollen är en avgränsad uppgift i en strukturerad process och fungerar bäst om den roterar och tas på allvar.
+  en:
+    - Red teaming means finding as many faults as possible. The goal is a better decision; a review that shows the plan holds up is a valid result.
+    - A plan that has been red-teamed is robust. That depends on whether the findings were acted on.
+    - Red teaming plans is the same as red teaming AI systems or penetration testing. They are different activities with different methods.
+    - The devil's advocate is someone who opposes everything. The role is a defined task in a structured process and works best when it rotates and is taken seriously.
+complementary:
+  - method: pre-mortem
+    why:
+      sv: För en fördjupad övning där gruppen föreställer sig att planen redan har misslyckats och förklarar varför.
+      en: For a deeper exercise in which the group imagines the plan has already failed and explains why.
+  - method: steelmanning
+    why:
+      sv: När motståndarnas argument – inte planen – ska förstås i sin starkaste form.
+      en: When opponents' argument – rather than the plan – must be understood at its strongest.
+  - method: analysis-of-competing-hypotheses
+    why:
+      sv: När planen bygger på en tolkning av underlaget som har konkurrerande förklaringar.
+      en: When the plan rests on an interpretation of evidence that has competing explanations.
+  - method: cognitive-bias-review
+    why:
+      sv: När frågan är om beslutsprocessen präglas av överoptimism, förankring eller grupptänkande.
+      en: When the question is whether the decision process shows over-optimism, anchoring or groupthink.
+  - method: strategic-assumption-testing
+    why:
+      sv: För systematisk prövning av de strategiska antagandena över tid.
+      en: For systematic testing of strategic assumptions over time.
+skills: [red-team-reviewer]
+sources: [uk-mod-2021-red-teaming-handbook, schweiger-1986-dialectical-inquiry, schwenk-1990-devils-advocacy-meta-analysis, nemeth-2001-authentic-dissent, mason-1969-dialectical-strategic-planning]
+reading: [zenko-2015-red-team, janis-1982-groupthink]
+trademark:
+  sv: Storbritanniens försvarsdepartements Red Teaming Handbook är skyddad av Crown copyright och får enligt villkoren bara återges för brittisk statlig användning. Den är inte publicerad under Open Government Licence. Metodbiblioteket beskriver tillvägagångssättet med egna ord och återger inte handbokens text eller mallar.
+  en: The UK Ministry of Defence's Red Teaming Handbook is Crown copyright, and its conditions of release restrict reproduction to UK government use. It is not published under the Open Government Licence. The Method Library describes the approach in its own words and does not reproduce the handbook's text or templates.
+example_prompts:
+  sv:
+    - Red teama vår plan för att samordna hemtjänsten i tre kommuner innan styrgruppen beslutar.
+    - Var djävulens advokat – varför kommer den här digitaliseringsstrategin att misslyckas?
+    - Snabb koll – vilka är de tre svagaste antagandena i projektförslaget?
+  en:
+    - Stress-test our market-entry plan from a competitor's point of view.
+    - Build the best counter-plan to our strategy and tell me which assumptions the choice hinges on.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

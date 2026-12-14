@@ -1,0 +1,139 @@
+id: horizon-scanning
+area: strategic-foresight
+name:
+  sv: Horisontspaning
+  en: Horizon scanning
+aka: [Environmental scanning, Omvärldsbevakning, Omvärldsspaning]
+summary:
+  sv: Sök systematiskt och brett efter tidiga tecken på förändringar, risker och möjligheter som kan påverka verksamheten på sikt – och för in dem i planering och framtidsarbete i stället för att låta dem stanna i en lista.
+  en: Search systematically and broadly for early signs of changes, risks and opportunities that may affect the organisation in the longer term – and feed them into planning and futures work instead of leaving them in a list.
+evidence:
+  type: practice
+  note:
+    sv: Horisontspaning är etablerad praxis i offentlig framsynsverksamhet och beskrivs i vägledningar från bland annat brittiska Government Office for Science och OECD. Det finns fallstudier och utvärderingar av enskilda program, men få jämförande studier av om horisontspaning leder till bättre beslut. Svårigheten är inbyggd – värdet ligger i att upptäcka sådant som annars hade missats, vilket är svårt att mäta.
+    en: Horizon scanning is established practice in public-sector foresight and is described in guidance from, among others, the UK Government Office for Science and the OECD. There are case studies and evaluations of individual programmes, but few comparative studies of whether horizon scanning leads to better decisions. The difficulty is built in – the value lies in spotting what would otherwise have been missed, which is hard to measure.
+origin:
+  sv: Francis J. Aguilars studie Scanning the Business Environment (1967) brukar räknas som grundverket om omvärldsbevakning; den delade in omvärlden i ekonomiska, tekniska, politiska och sociala sektorer, en föregångare till PEST- och PESTEL-listor. Igor Ansoff knöt bevakningen till begreppet svaga signaler (1975). Under 2000-talet byggde flera regeringar upp program för horisontspaning, bland annat Storbritannien, där Government Office for Science beskriver metoden i sin Futures Toolkit (från 2014). OECD och EU:s gemensamma forskningscentrum (JRC) har motsvarande stöd.
+  en: Francis J. Aguilar's study Scanning the Business Environment (1967) is usually regarded as the founding work on environmental scanning; it divided the environment into economic, technical, political and social sectors, a forerunner of PEST and PESTEL lists. Igor Ansoff linked scanning to the concept of weak signals (1975). In the 2000s several governments set up horizon-scanning programmes, among them the United Kingdom, where the Government Office for Science describes the method in its Futures Toolkit (from 2014). The OECD and the EU Joint Research Centre (JRC) offer similar support.
+what:
+  sv: |
+    Horisontspaning är ett systematiskt sökande efter förändringar som ännu inte är etablerade – nya tekniker, försök i andra länder, ändrade beteenden, förslag till lagstiftning, ovanliga händelser – och som kan få betydelse om fem, tio eller tjugo år. Den skiljer sig från vanlig omvärldsbevakning genom att leta i utkanten och utanför den egna sektorn, inte bara följa det som redan står på dagordningen.
+
+    Fynden samlas i en logg med källa och datum, sorteras (trend, drivkraft, osäkerhet, svag signal) och bedöms efter möjlig påverkan och osäkerhet. Det som har stor påverkan och stor osäkerhet blir underlag för scenarier, det som är mer säkert förs in i planeringen. Spaningen ska vara en återkommande rutin med tydligt ansvar.
+  en: |
+    Horizon scanning is a systematic search for changes that are not yet established – new technologies, trials in other countries, shifting behaviour, legislative proposals, unusual events – and that may matter in five, ten or twenty years. It differs from ordinary environmental monitoring by looking at the margins and outside one's own sector, not only following what is already on the agenda.
+
+    Findings are collected in a log with source and date, sorted (trend, driver, uncertainty, weak signal) and assessed for possible impact and uncertainty. What has high impact and high uncertainty becomes input to scenarios; what is more certain goes into planning. Scanning should be a recurring routine with clear responsibility.
+theory:
+  sv: |
+    Bakom metoden ligger tanken att stora förändringar ofta syns tidigt som svaga, spridda tecken, och att organisationer som upptäcker dem i tid har fler handlingsalternativ. Den bygger också på insikten att organisationer har blinda fläckar – de bevakar det som de redan anser viktigt – och att bredd i källor och perspektiv är ett skydd mot det.
+  en: |
+    Behind the method is the idea that major changes often show up early as weak, scattered signs, and that organisations that spot them in time have more options. It also rests on the insight that organisations have blind spots – they monitor what they already consider important – and that breadth of sources and perspectives guards against this.
+when:
+  sv:
+    - Inför strategi, översiktsplan eller långsiktig investering där horisonten är fem år eller mer.
+    - Som underlag för scenarioarbete, för att hitta drivkrafter och osäkerheter.
+    - När organisationen vill bygga upp en återkommande framsynsrutin.
+    - När det finns risk att verksamheten överraskas av förändringar utanför den egna sektorn.
+  en:
+    - Before a strategy, comprehensive plan or long-term investment with a horizon of five years or more.
+    - As input to scenario work, to find drivers and uncertainties.
+    - When the organisation wants to establish a recurring foresight routine.
+    - When there is a risk of being surprised by changes outside the organisation's own sector.
+not_when:
+  sv:
+    - När du behöver en prognos av en känd storhet, till exempel elevantal – det är framskrivning.
+    - När frågan är kortsiktig och gäller redan beslutade förändringar; då räcker vanlig omvärldsbevakning.
+    - När det saknas mottagare – spaning som ingen använder blir en trendlista.
+  en:
+    - When you need a forecast of a known quantity, for example pupil numbers – that is projection.
+    - When the question is short-term and concerns changes already decided; ordinary monitoring is enough.
+    - When there is no recipient – scanning nobody uses becomes a list of trends.
+steps:
+  sv:
+    - Bestäm syfte, tidshorisont och mottagare – vilka beslut eller processer ska spaningen stödja?
+    - Välj bevakningsområden brett, gärna med PESTEL som checklista, och lägg till områden som är specifika för verksamheten.
+    - Välj källor som går utanför den egna sektorn och det egna landet – forskning, andra länders myndigheter, civilsamhälle, nischade medier.
+    - Samla fynd i en logg med vad, källa, datum och varför det kan vara viktigt, och skilj observation från tolkning.
+    - Sortera fynden som trender, drivkrafter, osäkerheter, händelser eller svaga signaler.
+    - Bedöm påverkan och osäkerhet i ord, gärna tillsammans med verksamheten, och för vidare – till planering, scenarier eller fortsatt bevakning.
+    - Gå igenom loggen regelbundet och utvärdera bevakningen – används den, och har något viktigt missats?
+  en:
+    - Decide the purpose, time horizon and recipients – which decisions or processes should the scanning support?
+    - Choose monitoring areas broadly, preferably with PESTEL as a checklist, and add areas specific to the organisation.
+    - Choose sources that go beyond your own sector and country – research, other countries' agencies, civil society, niche media.
+    - Collect findings in a log with what, source, date and why it may matter, and separate observation from interpretation.
+    - Sort the findings as trends, drivers, uncertainties, events or weak signals.
+    - Assess impact and uncertainty in words, preferably together with the service, and pass them on – to planning, scenarios or continued monitoring.
+    - Review the log regularly and evaluate the scanning – is it used, and has anything important been missed?
+examples:
+  - context: public
+    title:
+      sv: Horisontspaning för äldreomsorgen
+      en: Horizon scanning for elderly care
+    text:
+      sv: En kommun inför en äldreomsorgsplan till 2040. Utöver den kända trenden – fler invånare över 80 – hittar spaningen försök med sensorer och fjärrtillsyn i nordiska kommuner, en utredning om nya krav på undersköterskor och forskning om ensamhet bland äldre. Försöken och utredningen bedöms ha stor påverkan men osäker utveckling och blir axlar i ett scenarioarbete, medan befolkningsutvecklingen förs direkt in i planeringen. (Fiktivt exempel.)
+      en: A municipality is preparing an elderly-care plan to 2040. Besides the known trend – more residents over 80 – the scanning finds trials of sensors and remote monitoring in Nordic municipalities, an inquiry into new requirements for nursing assistants, and research on loneliness among older people. The trials and the inquiry are judged to have high impact but uncertain development and become axes in a scenario exercise, while population growth goes directly into planning. (Fictional example.)
+  - context: general
+    title:
+      sv: Att titta utanför den egna branschen
+      en: Looking outside your own industry
+    text:
+      sv: En organisation som bara bevakat sin bransch lägger till källor om ungas medievanor och om lagstiftning om AI. Det mesta visar sig ointressant, men en ny europeisk regel om tillgänglighet upptäcks två år innan den börjar gälla.
+      en: An organisation that had monitored only its own industry adds sources on young people's media habits and on AI legislation. Most of it turns out to be irrelevant, but a new European accessibility rule is spotted two years before it takes effect.
+limitations:
+  sv:
+    - Mängden fynd kan bli överväldigande; utan urval och syntes blir spaningen en lång lista.
+    - Bekräftelsebias – man hittar det man redan letar efter, i de källor man redan läser.
+    - Det är svårt att veta i förväg vilka signaler som blir viktiga; de flesta blir det inte.
+    - Värdet är svårt att mäta och därför lätt att skära ned.
+    - Utan koppling till planeringsprocessen får spaningen ingen effekt.
+  en:
+    - The volume of findings can become overwhelming; without selection and synthesis the scanning becomes a long list.
+    - Confirmation bias – you find what you are already looking for, in the sources you already read.
+    - It is hard to know in advance which signals will matter; most will not.
+    - The value is hard to measure and therefore easy to cut.
+    - Without a link to the planning process the scanning has no effect.
+misreadings:
+  sv:
+    - "\"Horisontspaning förutsäger framtiden.\" Den samlar tecken på möjliga förändringar; den säger inte vilka som blir verklighet."
+    - "\"PESTEL är metoden.\" PESTEL är en checklista för bredd; analysen av påverkan och konsekvenser är själva arbetet."
+    - "\"Megatrender räcker.\" Generella megatrender behöver översättas till vad de betyder lokalt, och de missar det oväntade."
+  en:
+    - "\"Horizon scanning predicts the future.\" It collects signs of possible change; it does not say which will become reality."
+    - "\"PESTEL is the method.\" PESTEL is a checklist for breadth; the analysis of impact and consequences is the real work."
+    - "\"Megatrends are enough.\" General megatrends need translating into what they mean locally, and they miss the unexpected."
+complementary:
+  - method: weak-signal-detection
+    why:
+      sv: För att bedöma och följa de tidigaste och mest osäkra fynden.
+      en: To assess and follow the earliest and most uncertain findings.
+  - method: scenario-planning
+    why:
+      sv: För att göra de viktigaste osäkerheterna till genomtänkta alternativa framtider.
+      en: To turn the most important uncertainties into thought-through alternative futures.
+  - method: three-horizons
+    why:
+      sv: För att placera fynden i förhållande till dagens system och det som kan ersätta det.
+      en: To place the findings in relation to today's system and what may replace it.
+  - method: futures-wheel
+    why:
+      sv: För att resonera om andra och tredje ordningens följder av en viktig förändring.
+      en: To reason about the second- and third-order consequences of an important change.
+skills: [omvarldsanalys, scenarioanalys]
+sources: [aguilar-1967-scanning-business-environment, ansoff-1975-svaga-signaler, go-science-futures-toolkit, oecd-foresight-toolkit-2025]
+reading: [jrc-megatrends-hub]
+example_prompts:
+  sv:
+    - Hjälp mig lägga upp en horisontspaning inför vår strategi till 2035.
+    - Vilka källor utanför vår sektor borde vi bevaka för att upptäcka förändringar i skolan?
+    - Sortera de här fynden i trender, drivkrafter och svaga signaler.
+  en:
+    - Design a horizon-scanning routine for a regional health authority.
+    - Which emerging issues should a city's transport department be scanning for?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

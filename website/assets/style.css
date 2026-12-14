@@ -498,3 +498,25 @@ html:not(.js) .js-only { display: none !important; }
 @media (max-width: 479px) {
   .pill-note { border-radius: var(--r-md); }
 }
+
+/* Metodbiblioteket (ADR-0009) */
+.lang-switch { font-size: var(--fs-xs); font-weight: 600; color: var(--ink-2); text-decoration: none; padding: .35rem .6rem; border: 1px solid var(--line); border-radius: var(--r-pill); margin-right: .25rem; }
+.lang-switch:hover { color: var(--ink); border-color: var(--ink-3); }
+.badge.ev::before { display: none; }
+.badge.ev { background: var(--surface-2); }
+.badge.ev-empirical { background: var(--sage-soft); color: var(--brand); }
+.badge.ev-formal { background: var(--info-soft); color: var(--ink); }
+.badge.ev-theoretical, .badge.ev-practice { background: var(--surface-2); color: var(--ink); }
+.badge.ev-heuristic { background: var(--warn-soft); color: var(--ink); }
+.badge.ev-popular { background: var(--danger-soft); color: var(--ink); }
+.ev-legend { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s-3); }
+.ev-legend li { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: var(--s-3); align-items: start; font-size: .93rem; color: var(--ink-2); }
+.method-columns { columns: 3 18rem; column-gap: var(--s-6); }
+.method-columns > div { break-inside: avoid; margin-bottom: var(--s-5); }
+.method-columns h3 { font-size: var(--fs-lg); margin: 0 0 var(--s-2); }
+.method-index { list-style: none; padding: 0; margin: 0; display: grid; gap: .45rem; }
+.method-index .badge { font-size: .7rem; padding: .2rem .45rem; }
+.method-steps li { margin-bottom: .5rem; }
+.complements li { margin-bottom: .5rem; }
+.card.example .badge { align-self: flex-start; }
+@media (max-width: 640px) { .ev-legend li { grid-template-columns: 1fr; } }

@@ -1,0 +1,17 @@
+id: kahneman-sibony-sunstein-2021-noise
+title: 'Noise: A Flaw in Human Judgment'
+author_org: Daniel Kahneman, Olivier Sibony & Cass R. Sunstein, Little, Brown Spark / William Collins
+url: null
+type: bok
+normative_status: forskningsbaserad-metodik
+published: '2021'
+version: null
+license_or_reuse: Copyrighted book – summarise in own words, quote only short passages with attribution
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- cognitive-bias-reviewer
+supports_claims:
+- 'Distinguishes bias (systematic error) from noise (unwanted variability in judgements that should be identical) and proposes "decision hygiene": independent judgements, structured and sequenced information, breaking judgements into components, aggregating, relative scales'
+limitations: Popular-science book synthesising research; some examples and estimates have been criticised, and decision hygiene measures are recommended rather than systematically evaluated as a package.
+verification_status: partially-verified

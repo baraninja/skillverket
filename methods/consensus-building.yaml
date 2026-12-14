@@ -1,0 +1,144 @@
+id: consensus-building
+area: negotiation-collaboration
+name:
+  sv: Konsensusbyggande
+  en: Consensus building
+aka: [consensus building, samsynsprocess, kollaborativ planering, collaborative rationality, deliberativ dialog]
+summary:
+  sv: Led en strukturerad process där många parter med olika intressen arbetar fram en överenskommelse som alla kan leva med – utan att kräva enhällighet och utan att ta över beslutsfattarnas ansvar.
+  en: Run a structured process in which many parties with different interests work out an agreement they can all live with – without requiring unanimity and without taking over the decision-makers' responsibility.
+evidence:
+  type: practice
+  note:
+    sv: Konsensusbyggande är beprövad praxis med omfattande metodbeskrivningar och många dokumenterade fall, särskilt inom plan-, miljö- och resursfrågor. Forskning om kollaborativ planering (Innes och Booher 2010) och deliberativa processer visar under vilka villkor processerna fungerar, men bygger främst på fallstudier. Jämförande studier av effekten är få, och processerna har kritiserats för att kunna gynna resursstarka parter och dra ut på tiden.
+    en: Consensus building is established practice with extensive method descriptions and many documented cases, especially in planning, environmental and resource issues. Research on collaborative planning (Innes & Booher 2010) and deliberative processes shows under which conditions the processes work, but rests mainly on case studies. Comparative studies of effect are few, and the processes have been criticised for favouring well-resourced parties and taking a long time.
+origin:
+  sv: Lawrence Susskind, Sarah McKearnan och Jennifer Thomas-Larmer samlade praktiken i "The Consensus Building Handbook" (1999). Judith Innes och David Booher utvecklade teorin om kollaborativ rationalitet i "Planning with Complexity" (2010). Metoden bygger på intressebaserad förhandling och på erfarenheter från medling i offentliga konflikter i USA sedan 1970-talet.
+  en: Lawrence Susskind, Sarah McKearnan and Jennifer Thomas-Larmer gathered the practice in "The Consensus Building Handbook" (1999). Judith Innes and David Booher developed the theory of collaborative rationality in "Planning with Complexity" (2010). The method builds on interest-based negotiation and on experience of mediating public disputes in the United States since the 1970s.
+what:
+  sv: |
+    Konsensusbyggande är en process där berörda parter – myndigheter, kommuner, organisationer, företag och medborgare – arbetar fram ett gemensamt förslag. Processen har tydliga steg: förberedande samtal med parterna, överenskommelse om regler och roller, gemensam problemlösning och faktainsamling, ett förslag och åtaganden om genomförande.
+
+    Konsensus betyder här inte enhällighet. Målet är en överenskommelse som alla kan leva med efter att man på allvar försökt tillgodose allas intressen. I offentlig sektor ger processen ett underlag eller en rekommendation – beslutet fattas av de folkvalda eller den ansvariga myndigheten.
+  en: |
+    Consensus building is a process in which affected parties – agencies, municipalities, organisations, businesses and citizens – work out a shared proposal. The process has clear stages: preparatory conversations with the parties, agreement on rules and roles, joint problem solving and fact-finding, a proposal and commitments to implementation.
+
+    Consensus here does not mean unanimity. The aim is an agreement everyone can live with after a genuine effort to meet everyone's interests. In the public sector the process produces input or a recommendation – the decision is taken by elected representatives or the responsible agency.
+theory:
+  sv: |
+    Innes och Booher beskriver villkoren för kollaborativ rationalitet: deltagarna ska representera olika intressen, vara beroende av varandra för att nå sina mål och föra en äkta dialog där påståenden kan prövas. När villkoren är uppfyllda kan processen ge mer genomtänkta och hållbara överenskommelser, och även effekter som nya relationer, gemensam kunskap och förändrade institutioner. När villkoren saknas blir processen lätt ett skådespel.
+  en: |
+    Innes and Booher describe the conditions for collaborative rationality: participants represent diverse interests, depend on each other to reach their goals and engage in authentic dialogue in which claims can be tested. When the conditions are met, the process can produce better-informed and more durable agreements, as well as effects such as new relationships, shared knowledge and changed institutions. When they are missing, the process easily becomes theatre.
+when:
+  sv:
+    - Många parter berörs av en fråga där ingen kan lösa den på egen hand, till exempel vattenvård, regional utveckling eller en gemensam vårdkedja.
+    - Det finns ett verkligt utrymme att påverka beslutet.
+    - Parterna kommer att behöva samarbeta även efteråt.
+  en:
+    - Many parties are affected by an issue none can solve alone, such as water management, regional development or a shared care pathway.
+    - There is genuine room to influence the decision.
+    - The parties will need to cooperate afterwards as well.
+not_when:
+  sv:
+    - När beslutet redan är fattat – då är det information, inte dialog.
+    - När frågan gäller grundläggande rättigheter eller myndighetsutövning mot enskilda.
+    - När en part saknar möjlighet att delta på lika villkor och detta inte kan åtgärdas.
+  en:
+    - When the decision has already been made – then it is information, not dialogue.
+    - When the issue concerns fundamental rights or the exercise of public authority over individuals.
+    - When a party cannot participate on equal terms and this cannot be remedied.
+steps:
+  sv:
+    - Gör en förstudie – samtal med möjliga parter om intressen, konflikter och om en process är meningsfull.
+    - Bestäm vilka som ska delta och se till att grupper som sällan hörs blir representerade.
+    - Kom överens om mandat, regler, beslutsregel, roller och vad processen kan och inte kan påverka.
+    - Ta fram gemensam kunskap – frågor, data och experter som parterna litar på.
+    - Arbeta fram och pröva alternativ utifrån intressen.
+    - Formulera en överenskommelse som alla kan leva med, och redovisa öppet de frågor där parterna inte är överens.
+    - Förankra överenskommelsen hos parternas uppdragsgivare och hos de beslutande.
+    - Följ upp genomförandet och återkoppla till deltagarna.
+  en:
+    - Carry out an assessment – conversations with potential parties about interests, conflicts and whether a process makes sense.
+    - Decide who takes part and ensure that groups that are rarely heard are represented.
+    - Agree on mandate, rules, decision rule, roles and what the process can and cannot influence.
+    - Build shared knowledge – questions, data and experts the parties trust.
+    - Develop and test options based on interests.
+    - Formulate an agreement everyone can live with, and report openly the issues on which the parties disagree.
+    - Anchor the agreement with the parties' constituencies and with the decision-makers.
+    - Follow up implementation and report back to participants.
+examples:
+  - context: public
+    title:
+      sv: Vattenvårdsplan för en sjö
+      en: Water management plan for a lake
+    text:
+      sv: Tre kommuner, lantbrukare, fritidsfiskare och en naturskyddsförening är oense om åtgärder mot övergödning i en sjö. Länsstyrelsen tar initiativ till en process med en extern processledare. Parterna enas om vilka mätningar som ska göras och arbetar fram ett åtgärdspaket som alla kan leva med, med en redovisad oenighet om tidsplanen. Kommunerna fattar sedan beslut var för sig. (Fiktivt exempel.)
+      en: Three municipalities, farmers, recreational anglers and a nature conservation association disagree about measures against eutrophication in a lake. The county administrative board initiates a process with an external facilitator. The parties agree on which measurements to make and develop a package of measures everyone can live with, with a reported disagreement about the timetable. The municipalities then take their decisions separately. (Fictional example.)
+  - context: general
+    title:
+      sv: Gemensamma regler i en bostadsrättsförening
+      en: Shared rules in a housing cooperative
+    text:
+      sv: En förening ska ta fram nya regler för gemensamma ytor. I stället för att rösta direkt samlar styrelsen olika grupper av boende, tar fram behoven och kommer fram till ett förslag som de flesta stöder och som resten kan leva med.
+      en: A housing cooperative needs new rules for shared spaces. Instead of voting straight away, the board gathers different groups of residents, identifies their needs and reaches a proposal most support and the rest can live with.
+limitations:
+  sv:
+    - Processerna tar tid och resurser och kräver skicklig processledning.
+    - Resursstarka parter kan dominera om inte processen aktivt motverkar det.
+    - Konsensus kan bli en urvattnad kompromiss eller ett sätt att skjuta upp svåra beslut.
+    - Det demokratiska ansvaret ligger kvar hos de folkvalda. Processen kan inte binda dem.
+    - Forskningen bygger främst på fallstudier, ofta från USA.
+  en:
+    - The processes take time and resources and require skilled facilitation.
+    - Well-resourced parties can dominate unless the process actively counters it.
+    - Consensus can become a watered-down compromise or a way to postpone hard decisions.
+    - Democratic accountability remains with elected representatives. The process cannot bind them.
+    - The research rests mainly on case studies, often from the United States.
+misreadings:
+  sv:
+    - Konsensus är inte enhällighet, och ingen part har vetorätt om inte reglerna säger det.
+    - Konsensusbyggande är inte en metod för att få acceptans för ett redan fattat beslut.
+    - En överenskommelse i processen är inte ett politiskt beslut.
+    - Oenighet som redovisas öppet är inget misslyckande.
+  en:
+    - Consensus is not unanimity, and no party has a veto unless the rules say so.
+    - Consensus building is not a method for winning acceptance of a decision already made.
+    - An agreement in the process is not a political decision.
+    - Disagreement reported openly is not a failure.
+complementary:
+  - method: mutual-gains-approach
+    why:
+      sv: När en del av processen handlar om att möta arga eller misstrogna parter.
+      en: When part of the process involves meeting angry or distrustful parties.
+  - method: interest-mapping
+    why:
+      sv: För att kartlägga parternas intressen i förstudien.
+      en: To map the parties' interests in the assessment phase.
+  - method: wicked-problems
+    why:
+      sv: När frågan saknar en entydig lösning och behöver ramas in tillsammans.
+      en: When the issue has no clear-cut solution and needs to be framed together.
+  - method: network-governance
+    why:
+      sv: När processen ingår i en bredare styrning mellan många aktörer.
+      en: When the process is part of wider governance across many actors.
+  - method: conflict-dynamics
+    why:
+      sv: När konflikten mellan parterna redan har eskalerat.
+      en: When the conflict between the parties has already escalated.
+skills: [consensus-building]
+sources: [susskind-1999-consensus-building-handbook, innes-booher-2010-planning-with-complexity, susskind-field-1996-angry-public, oecd-citizen-participation-guidelines-2022, iap2-spectrum]
+reading: [deutsch-1973-resolution-of-conflict]
+example_prompts:
+  sv:
+    - Hur lägger vi upp en samsynsprocess med kommunerna, lantbrukarna och föreningarna om sjöns vattenkvalitet?
+    - Vad är skillnaden mellan konsensus och enhällighet, och vilken beslutsregel ska vi välja?
+  en:
+    - Design a consensus-building process for a regional transport plan with ten stakeholder groups.
+    - Is our stakeholder dialogue genuine consensus building or just consultation?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

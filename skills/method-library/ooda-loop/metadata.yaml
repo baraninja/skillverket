@@ -1,0 +1,46 @@
+id: ooda-loop
+version: 0.1.0
+name:
+  sv: OODA-loopen
+  en: OODA Loop
+summary:
+  sv: Använd Boyds OODA-loop med tonvikt på orientering för att pröva lägesbilden i snabbt föränderliga lägen, hitta var tid går förlorad och utvärdera hur en händelse hanterades.
+  en: Use Boyd's OODA loop with the emphasis on orientation to test the situational picture in fast-changing situations, find where time is lost and review how an event was handled.
+category: method-library
+tags: [OODA, Boyd, observe orient decide act, orientering, lägesbild, situational picture, krisledning, crisis management, after-action review, utvärdering, incident response, DOODA, Brehmer, sensemaking, ledning]
+audiences: [chefer, utredare, analytiker, informationssakerhetsspecialister, projektledare, verksamhetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Använd OODA för att utvärdera hur vi hanterade vattenläckan i mars.
+  - Var i vår krisledning tappar vi tid – i lägesbilden eller i besluten?
+  - Explain the OODA loop properly – is it really just about speed?
+  - Use OODA to review our incident response timeline.
+inputs:
+  - A description of an ongoing or past situation, with events and times if available
+  - The team's current picture of the situation (for live checks)
+outputs:
+  - Explicit situational picture, assumptions, non-fitting observations and alternative interpretations
+  - After-action timeline by OODA stage with bottlenecks
+  - Lessons as routines
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: Thinking and review support. Does not replace crisis plans, established frameworks for leadership and coordination, mandates or operational command; reviews are framed against what was known at the time and avoid blaming individuals.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [boyd-1976-destruction-and-creation, boyd-2018-discourse-winning-losing, osinga-2007-science-strategy-war, brehmer-2005-dynamic-ooda, mcf-gemensamma-grunder]
+upstream: []
+related: [cynefin-analyst, organizational-sensemaking, cognitive-bias-reviewer, red-team-reviewer, decision-journal, rotorsaksanalys, risk-och-sarbarhetsanalys, riskanalys, kommunikationsplanering]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version."}

@@ -1,0 +1,158 @@
+id: cognitive-bias-review
+area: perspectives-critical-thinking
+also_areas: [decision-making]
+name:
+  sv: Granskning av kognitiva fällor i beslut
+  en: Cognitive bias review
+aka: [Decision-quality review, Debiasing review, Beslutshygien, Decision hygiene, Bias check]
+summary:
+  sv: Granska hur ett beslut har tagits fram och leta efter signaler som ökar risken för kända tankefel – som förankring, bekräftelsebias, överoptimism och grupptänkande – och ändra processen så att risken minskar.
+  en: Review how a decision was produced, look for signals that raise the risk of known judgement errors – such as anchoring, confirmation bias, over-optimism and groupthink – and change the process to reduce that risk.
+evidence:
+  type: theoretical
+  note:
+    sv: Granskningen bygger på forskningsprogrammet om heuristiker och biaser (Tversky och Kahneman 1974 och senare), där flera kärneffekter som förankring och inramning har upprepats i stora replikationsprojekt, medan andra – särskilt social primning – inte har gått att upprepa. Checklistan för beslutsgranskning (Kahneman, Lovallo och Sibony 2011) och beslutshygienen i Noise (2021) är praktiska ramverk byggda på forskningen och har inte utvärderats som helhet. Träning mot biaser har gett effekter på tränade uppgifter och i en fältstudie, men stödet för bred överföring till nya situationer är begränsat. Metoden hjälper därför till att ställa bättre frågor om en beslutsprocess; den är inte ett validerat diagnosinstrument.
+    en: The review builds on the heuristics-and-biases research programme (Tversky and Kahneman 1974 onwards), in which several core effects such as anchoring and framing have replicated in large replication projects while others – notably social priming – have not. The decision-review checklist (Kahneman, Lovallo and Sibony 2011) and the decision hygiene in Noise (2021) are practical frameworks built on the research and have not been evaluated as packages. Debiasing training has shown effects on trained tasks and in one field study, but support for broad transfer to new situations is limited. The method therefore helps ask better questions about a decision process; it is not a validated diagnostic instrument.
+origin:
+  sv: Amos Tversky och Daniel Kahneman beskrev 1974 i Science hur tre heuristiker – representativitet, tillgänglighet och förankring – leder till systematiska fel. Forskningen utvecklades under flera decennier och sammanfattades av Kahneman i Thinking, Fast and Slow (2011). Samma år föreslog Kahneman, Dan Lovallo och Olivier Sibony i Harvard Business Review att beslutsfattare ska granska den process som lett fram till en rekommendation med tolv frågor, eftersom det är lättare att se fel i andras resonemang än i sina egna. I Noise (2021) lade Kahneman, Sibony och Cass Sunstein till skillnaden mellan bias och brus och begreppet beslutshygien.
+  en: In 1974, writing in Science, Amos Tversky and Daniel Kahneman described how three heuristics – representativeness, availability and anchoring – lead to systematic errors. The research developed over decades and was summarised by Kahneman in Thinking, Fast and Slow (2011). The same year, Kahneman, Dan Lovallo and Olivier Sibony proposed in Harvard Business Review that decision-makers review the process behind a recommendation with twelve questions, because errors are easier to see in others' reasoning than in one's own. In Noise (2021), Kahneman, Sibony and Cass Sunstein added the distinction between bias and noise and the concept of decision hygiene.
+what:
+  sv: |
+    Granskning av kognitiva fällor är ett sätt att pröva ett beslutsunderlag eller en rekommendation innan beslut. Den letar inte efter "biaser" i texten – det går inte att se i ett dokument om någon har tänkt fel. Den letar efter **signaler** som gör kända fel mer sannolika: att bara ett alternativ har utretts, att den första kostnadsuppskattningen aldrig har räknats om, att tidplanen inte har jämförts med liknande projekt, att någon har ett eget intresse av ett visst utfall eller att ingen har framfört invändningar.
+
+    Varje signal kopplas till ett känt riskmönster och till en konkret ändring i processen – ett nollalternativ, en oberoende kalkyl, en jämförelse med liknande projekt, en pre-mortem, oberoende bedömningar före diskussion. Granskningen redovisar också vad i processen som redan skyddar mot fel. När många liknande bedömningar görs, till exempel biståndsbedömningar eller betygssättning, prövas även **brus** – att olika bedömare kommer till olika resultat i likadana fall.
+  en: |
+    Cognitive bias review is a way of testing a decision basis or recommendation before a decision. It does not look for "biases" in the text – a document cannot show that someone thought wrongly. It looks for **signals** that make known errors more likely: only one option examined, the first cost estimate never revisited, a timeline never compared with similar projects, someone with a stake in a particular outcome, or no objections raised.
+
+    Each signal is linked to a known risk pattern and to a concrete change in the process – a do-nothing alternative, an independent estimate, a comparison with similar projects, a pre-mortem, independent judgements before discussion. The review also reports what in the process already protects against error. Where many similar judgements are made, such as needs assessments or grading, it also examines **noise** – different assessors reaching different results in identical cases.
+theory:
+  sv: |
+    Människor använder tumregler (heuristiker) som oftast fungerar men som ger systematiska fel i vissa lägen – till exempel att uppskattningar dras mot ett första tal eller att man söker belägg för det man redan tror. Felen är svåra att se hos sig själv men lättare att upptäcka i en process. Därför riktas granskningen mot processen, inte mot personerna. Kritiker som Gerd Gigerenzer påpekar att heuristiker ofta är väl anpassade och att en del "biaser" krymper när problem presenteras på ett naturligt sätt. Metoden flaggar därför bara mönster där felet är troligt och kostsamt i det aktuella beslutet. Erfarenheten att kunskap om biaser i sig gör liten skillnad är skälet till att åtgärderna gäller hur beslut fattas, inte bara uppmaningar om att vara uppmärksam.
+  en: |
+    People use rules of thumb (heuristics) that usually work but produce systematic errors in some situations – for example estimates pulled towards an initial number, or seeking evidence for what one already believes. Such errors are hard to see in oneself but easier to detect in a process. The review is therefore directed at the process, not at people. Critics such as Gerd Gigerenzer point out that heuristics are often well adapted and that some "biases" shrink when problems are presented naturally. The method therefore flags only patterns where the error is likely and costly in the decision at hand. The finding that knowing about biases makes little difference by itself is why the measures concern how decisions are made, not just reminders to be careful.
+when:
+  sv:
+    - Före ett större beslut om investering, omorganisation, upphandling, rekrytering eller ett stort projekt.
+    - När en rekommendation från en projektgrupp eller konsult ska godkännas av någon som inte gjort analysen.
+    - När en grupp vill pröva sin egen process – har vi lurat oss själva?
+    - När många liknande bedömningar görs och resultaten verkar bero på vem som bedömer.
+  en:
+    - Before a major decision on an investment, reorganisation, procurement, recruitment or large project.
+    - When a recommendation from a project team or consultant is to be approved by someone who did not do the analysis.
+    - When a group wants to test its own process – have we fooled ourselves?
+    - When many similar judgements are made and results seem to depend on who makes them.
+not_when:
+  sv:
+    - Frågan är om ett AI-system är partiskt eller diskriminerar – det kräver AI-riskbedömning eller likabehandlingsanalys.
+    - Du vill veta om en viss person är partisk – granskningen bedömer processer, inte människor.
+    - Beslutet är litet, rutinmässigt och lätt att ändra.
+  en:
+    - The question is whether an AI system is biased or discriminates – that requires AI risk assessment or equality analysis.
+    - You want to know whether a particular person is biased – the review assesses processes, not people.
+    - The decision is small, routine and easy to reverse.
+steps:
+  sv:
+    - Beskriv beslutet – vad ska beslutas, av vem, mellan vilka alternativ, på vilket underlag och genom vilka steg.
+    - Leta efter signaler i varje steg – inramning (ett enda alternativ), information (bara stödjande belägg, en levande enskild händelse), uppskattningar (första talet kvar, ingen jämförelse med liknande projekt, inget sämsta scenario), åtaganden (redan lagda pengar, egenintresse, entusiasm) och grupp (enighet utan invändningar).
+    - Bedöm hur starkt varje signal pekar mot en risk och hur mycket det kan betyda för beslutet; notera oskyldiga förklaringar.
+    - Redovisa vad i processen som redan skyddar mot fel.
+    - Föreslå konkreta processåtgärder – nollalternativ, kriterier före alternativ, oberoende kalkyl, referensklass, pre-mortem, oberoende bedömningar, en extern granskare.
+    - Vid upprepade bedömningar – pröva bruset med en brusgranskning där flera bedömer samma fall var för sig.
+    - Ange vad granskningen inte kunde se och att beslutet ligger hos de ansvariga.
+  en:
+    - Describe the decision – what is to be decided, by whom, between which options, on what information and through which steps.
+    - Look for signals at each stage – framing (a single option), information (only supporting evidence, one vivid incident), estimates (first figure retained, no comparison with similar projects, no worst case), commitment (money already spent, self-interest, enthusiasm) and group (unanimity without objections).
+    - Judge how strongly each signal points to a risk and how much it could matter for the decision; note innocent explanations.
+    - Report what in the process already protects against error.
+    - Propose concrete process measures – a do-nothing option, criteria before options, an independent estimate, a reference class, a pre-mortem, independent judgements, an external reviewer.
+    - For repeated judgements – test the noise with a noise audit in which several people judge the same cases independently.
+    - State what the review could not see and that the decision lies with those accountable.
+examples:
+  - context: public
+    title:
+      sv: Beslutsunderlag om en ny simhall
+      en: Decision basis for a new swimming hall
+    text:
+      sv: Ett underlag föreslår en ny simhall för en kostnad som sattes i projektdirektivet två år tidigare och aldrig räknats om. Renovering av den gamla hallen har inte utretts, sporthallens framgång används som belägg för att simhallen blir lyckad, redan lagda projekteringspengar anförs som skäl och projektgruppen var enig vid alla möten. Granskningen föreslår att renovering utreds, att en oberoende kalkyl och en jämförelse med andra kommuners simhallsbyggen tas fram och att projektgruppen gör en pre-mortem. (Fiktivt exempel.)
+      en: A decision basis proposes a new swimming hall at a cost set in the project brief two years earlier and never re-estimated. Renovating the old hall has not been examined, the success of the sports hall is used as evidence that the swimming hall will succeed, money already spent on design is cited as a reason, and the project group was unanimous at every meeting. The review proposes examining renovation, an independent estimate and comparison with other municipalities' swimming-hall projects, and a pre-mortem by the project group. (Fictional example.)
+  - context: public
+    title:
+      sv: Brus i biståndsbedömningar
+      en: Noise in needs assessments
+    text:
+      sv: Handläggare i en region misstänker att likartade ärenden får olika beslut beroende på vem som bedömer. En brusgranskning där sex handläggare var för sig bedömer samma tio avidentifierade ärenden visar hur stor spridningen är och i vilka delar av bedömningen den uppstår. Åtgärderna blir gemensamma exempelfall, en bedömningsmall som delar upp beslutet i delar och att svåra ärenden bedöms av två handläggare oberoende av varandra. (Fiktivt exempel.)
+      en: Assessors in a region suspect that similar cases receive different decisions depending on who assesses them. A noise audit in which six assessors independently judge the same ten anonymised cases shows how large the spread is and in which parts of the assessment it arises. The measures are shared example cases, an assessment template that breaks the decision into parts, and independent assessment of difficult cases by two assessors. (Fictional example.)
+  - context: general
+    title:
+      sv: Ett företagsförvärv
+      en: A company acquisition
+    text:
+      sv: En förvärvsrekommendation bygger på säljarens första prisbud, inga andra uppköpskandidater har granskats och förhandlingsgruppens bonusar är knutna till att affärer genomförs. Granskningen pekar på förankring och strukturellt egenintresse och föreslår en oberoende värdering och en granskning av alternativ innan styrelsen beslutar.
+      en: An acquisition recommendation rests on the seller's opening price, no other targets have been reviewed and the deal team's bonuses are tied to completing deals. The review points to anchoring and structural self-interest and proposes an independent valuation and a review of alternatives before the board decides.
+limitations:
+  sv:
+    - En signal är inte ett bevis. Samma drag i en process kan ha oskyldiga förklaringar, till exempel tidsbrist eller rättsliga ramar.
+    - Granskningen kan inte säga hur mycket ett tankefel har påverkat en uppskattning.
+    - Det som hänt utanför underlaget – möten, informella samtal – syns inte.
+    - En god process garanterar inte ett gott utfall, och en bristfällig process kan ändå leda rätt.
+    - Forskningen är ojämn; vissa effekter är robusta, andra har inte gått att upprepa.
+  en:
+    - A signal is not proof. The same feature of a process can have innocent explanations, such as time pressure or legal constraints.
+    - The review cannot say how much a judgement error has affected an estimate.
+    - What happened outside the material – meetings, informal conversations – is not visible.
+    - A good process does not guarantee a good outcome, and a flawed process can still get it right.
+    - The research is uneven; some effects are robust, others have failed to replicate.
+misreadings:
+  sv:
+    - Man kan upptäcka biaser i en text. Man kan se signaler som ökar risken, inte konstatera att någon har tänkt fel.
+    - Om alla får lära sig om biaser fattas bättre beslut. Kunskap i sig ger liten effekt; ändrade processer gör mer.
+    - Varje heuristik är ett fel. Tumregler fungerar ofta bra; problemet uppstår i vissa lägen.
+    - Egoutmattning (ego depletion) är en kognitiv bias. Det är en teori om självkontroll, och en stor förregistrerad replikering fann en effekt nära noll.
+    - Fler biaser i listan betyder en grundligare granskning. En lång lista utan signaler är utfyllnad.
+  en:
+    - Biases can be detected in a text. Signals that raise the risk can be seen; it cannot be established that someone thought wrongly.
+    - If everyone learns about biases, decisions will improve. Knowledge alone has little effect; changed processes do more.
+    - Every heuristic is an error. Rules of thumb often work well; the problem arises in certain situations.
+    - Ego depletion is a cognitive bias. It is a theory of self-control, and a large preregistered replication found an effect close to zero.
+    - More biases on the list means a more thorough review. A long list without signals is padding.
+complementary:
+  - method: reference-class-forecasting
+    why:
+      sv: När uppskattningar av tid och kostnad bygger på en inifrånplan och behöver jämföras med utfallet i liknande projekt.
+      en: When time and cost estimates rest on an inside view and need comparison with outcomes of similar projects.
+  - method: pre-mortem
+    why:
+      sv: För att motverka överoptimism i gruppen innan den binder sig vid beslutet.
+      en: To counter over-optimism in the group before it commits to the decision.
+  - method: red-teaming
+    why:
+      sv: När planens innehåll, inte bara processen, behöver utmanas av någon utanför.
+      en: When the plan's content, not only the process, needs challenge from outside.
+  - method: decision-journal
+    why:
+      sv: För att dokumentera skäl och förväntningar så att man senare kan lära utan efterhandsklokhet.
+      en: To record reasons and expectations so that later learning is possible without hindsight bias.
+  - method: causal-inference-review
+    why:
+      sv: När rekommendationen vilar på ett påstått orsakssamband.
+      en: When the recommendation rests on a claimed causal effect.
+skills: [cognitive-bias-reviewer]
+sources: [tversky-kahneman-1974-heuristics-biases, kahneman-lovallo-sibony-2011-big-decision, kahneman-sibony-sunstein-2021-noise, morewedge-2015-debiasing-decisions, sellier-2019-debiasing-field, lilienfeld-2009-giving-debiasing-away, klein-2014-many-labs, hagger-2016-ego-depletion-rrr, gigerenzer-1996-narrow-norms]
+reading: [kahneman-2011-thinking-fast-slow, kahneman-2012-priming-letter, schimmack-2017-train-wreck, pronin-2002-bias-blind-spot]
+trademark:
+  sv: Checklistan i Kahneman, Lovallo och Sibonys artikel i Harvard Business Review är upphovsrättsskyddad. Metodbiblioteket återger dess teman med egna ord, inte frågorna ordagrant.
+  en: The checklist in Kahneman, Lovallo and Sibony's Harvard Business Review article is copyrighted. The Method Library paraphrases its themes and does not reproduce the questions verbatim.
+example_prompts:
+  sv:
+    - Finns det risk för kognitiva fällor i det här beslutsunderlaget om ny skolorganisation?
+    - Snabb koll – har vi förankrat oss i den första kostnadsberäkningen?
+    - Våra handläggare bedömer liknande ärenden olika – hur kan vi minska bruset?
+  en:
+    - Check this investment recommendation for bias before the board approves it.
+    - Design a noise audit for our hiring interviews.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

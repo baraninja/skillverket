@@ -1,0 +1,17 @@
+id: putnick-bornstein-2016-measurement-invariance
+title: 'Measurement invariance conventions and reporting: The state of the art and future directions for psychological research'
+author_org: Putnick, D. L. & Bornstein, M. H. – Developmental Review 41, 71–90
+url: https://doi.org/10.1016/j.dr.2016.06.004
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2016'
+version: null
+license_or_reuse: Open access author manuscript (PMC5145197) – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [measurement-validity]
+supports_claims:
+- Measurement invariance is tested in steps – configural, metric (equal loadings), scalar (equal intercepts) and sometimes residual – before group means or relations are compared
+- Partial invariance is common, and reporting practices vary
+limitations: Review of practice in psychology using factor-analytic methods; other approaches exist (IRT differential item functioning, alignment). Abstract and bibliographic record checked in this session.
+verification_status: verified

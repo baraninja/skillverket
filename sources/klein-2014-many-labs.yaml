@@ -1,0 +1,17 @@
+id: klein-2014-many-labs
+title: 'Investigating Variation in Replicability: A "Many Labs" Replication Project'
+author_org: Richard A. Klein et al., Social Psychology 45(3):142–152
+url: https://doi.org/10.1027/1864-9335/a000178
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2014'
+version: null
+license_or_reuse: Journal article – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- cognitive-bias-reviewer
+supports_claims:
+- 'Thirteen effects tested across 36 samples: anchoring and several framing and judgement effects replicated robustly, whereas flag priming and currency priming did not'
+limitations: Covers a selection of classic effects; replication of one paradigm does not settle all variants.
+verification_status: verified

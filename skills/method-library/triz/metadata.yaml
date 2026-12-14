@@ -1,0 +1,46 @@
+id: triz
+version: 0.1.0
+name:
+  sv: TRIZ
+  en: TRIZ
+summary:
+  sv: Lös problem som fastnat i en avvägning genom att formulera motsättningen, sikta mot ett idealt slutresultat och pröva separationsprinciper och uppfinningsprinciper.
+  en: Solve problems stuck in a trade-off by stating the contradiction, aiming at an ideal final result and trying separation and inventive principles.
+category: method-library
+tags: [TRIZ, Altshuller, contradiction, motsättning, 40 inventive principles, uppfinningsprinciper, ideal final result, idealt slutresultat, separation principles, innovation, problemlösning, trade-off, avvägning]
+audiences: [verksamhetsutvecklare, projektledare, analytiker, utredare, kvalitetsutvecklare, digitaliseringsstrateger]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vi vill korta handläggningstiden utan att rättssäkerheten blir sämre. Använd TRIZ.
+  - Vilket är det ideala slutresultatet för vår återvinningscentral?
+  - The casing must be rigid and lightweight – apply TRIZ.
+  - Which inventive principles could help with this trade-off?
+inputs:
+  - Description of the system, its function and the trade-off
+  - Constraints and available resources (optional)
+outputs:
+  - Ideal final result and stated contradictions
+  - Separation options and principle-based ideas
+  - Separate evaluation with side effects, tests and flags
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: Idea generation for trade-offs. Outside technical systems the principles are used by analogy and the skill says so. Conflicts of values or interests are flagged as decisions for people, not inventive problems.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [altshuller-1984-creativity-exact-science, altshuller-1997-40-principles, ilevbare-probert-phaal-2013-triz-review, mann-2007-systematic-innovation-business]
+upstream: []
+related: [problem-framing, first-principles-analyst, morphological-analysis, theory-of-constraints, scamper, analogical-reasoning]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version. Implements the method entry triz."}

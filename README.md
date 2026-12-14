@@ -17,6 +17,8 @@ Funktionella tester i plattformarna redovisas i [docs/plattformar.md](docs/platt
 
 Skillverket är byggt för svenska kommuner, regioner och myndigheter, och innehållet är på svenska. Strukturen, kvalitetssystemet och många metoder kan ändå inspirera och återanvändas i andra länder.
 
+**Metodbiblioteket** ([skillverket.se/metodbibliotek](https://skillverket.se/metodbibliotek/)) samlar etablerade metoder, teorier och tankeverktyg i nio områden – perspektiv och kritiskt tänkande, beslutsfattande, kreativitet, strategisk framsyn, problemdiagnos, lärande, förhandling och samarbete, organisationstänkande och vetenskapliga metoder. Varje metod beskrivs på svenska och engelska med teori, användning, exempel, kunskapsgrund, begränsningar och källor, och kan laddas ned som AI-skill. Metodskillsens instruktioner är på engelska och svarar på användarens språk. Se [docs/metodbibliotek.md](docs/metodbibliotek.md) och [ADR-0009](docs/adr/0009-metodbibliotek.md).
+
 ## Bra att veta innan du använder en skill
 
 - **Skills är exempel och stöd för arbete, inte garantier för korrekta resultat.** Testa, granska och anpassa dem till din verksamhet.
@@ -53,6 +55,7 @@ Fullständiga instruktioner finns i [docs/installation.md](docs/installation.md)
 
 ## Innehåll
 
+- **Metodbiblioteket** med drygt 95 metoder och ett sjuttiotal metodskills, en verktygslåda per metodområde ([docs/metodbibliotek.md](docs/metodbibliotek.md)).
 - **Verksamhetsskills** i elva kategorier. Fullständig lista finns i [docs/katalog.md](docs/katalog.md).
 - **Verktygslådor** för yrkesroller: utredare, analytiker, chefer, HR, kommunikatörer, digitaliseringsstrateger, ekonomer och upphandlare, informationsförvaltare och verksamhetsutvecklare.
 - **Förvaltningsskills** som hjälper AI-agenter att utveckla, granska, testa och publicera Skillverket.
@@ -64,7 +67,8 @@ Fullständiga instruktioner finns i [docs/installation.md](docs/installation.md)
 
 ```text
 skills/<kategori>/<skill-id>/   Källan för varje skill (SKILL.md, metadata.yaml, references/, tests/)
-shared/policies/                Gemensamma principer som följer med varje paket
+methods/                        Metodbiblioteket – en fil per metod (svenska och engelska), gemensam källa för webb, register och verktygslådor
+shared/policies/                Gemensamma principer som följer med varje paket (svenska och engelska)
 sources/                        Källregister – en fil per metodkälla
 registry/                       Taxonomi, verktygslådor, roadmap, upstream-register, projektinställningar
 schemas/                        JSON-scheman för metadata, källor, testfall och upstream

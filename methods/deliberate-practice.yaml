@@ -1,0 +1,140 @@
+id: deliberate-practice
+area: learning-knowledge
+name:
+  sv: Avsiktlig övning
+  en: Deliberate practice
+aka: [målinriktad övning, medveten övning, purposeful practice]
+summary:
+  sv: Förbättra en färdighet genom fokuserad övning på det du ännu inte klarar – med tydliga delmål, omedelbar återkoppling och upprepning, helst med en handledare – i stället för att bara göra mer av samma.
+  en: Improve a skill through focused practice on what you cannot yet do – with clear sub-goals, immediate feedback and repetition, ideally with a coach – instead of simply doing more of the same.
+evidence:
+  type: empirical
+  note:
+    sv: Avsiktlig övning har empiriskt stöd, men stödet är mer begränsat än populärlitteraturen påstår. Ericsson, Krampe och Tesch-Römer (1993) fann att de skickligaste violinisterna uppskattade att de hade övat mer på egen hand än mindre framstående kollegor – ett samband i en liten studie. En metaanalys av Macnamara med flera (2014) fann att avsiktlig övning förklarade 26 procent av variationen i prestation för spel, 21 procent för musik, 18 procent för idrott, 4 procent för utbildning och under 1 procent för yrken. Övning spelar alltså roll men förklarar en mindre del av skillnaderna än man trott, särskilt i arbetslivet. Ericsson och kollegor invänder att metaanalysen använde en bredare definition av övning än den ursprungliga. Det är belagt att återkoppling och målinriktad övning förbättrar färdigheter; det är inte belagt att övning ensam förklarar expertis.
+    en: Deliberate practice has empirical support, but the support is more limited than popular books claim. Ericsson, Krampe and Tesch-Römer (1993) found that the best violinists estimated they had accumulated more solitary practice than less accomplished peers – an association in a small study. A meta-analysis by Macnamara et al. (2014) found that deliberate practice explained 26 per cent of the variance in performance for games, 21 per cent for music, 18 per cent for sports, 4 per cent for education and less than 1 per cent for professions. Practice therefore matters but explains a smaller share of differences than was thought, especially at work. Ericsson and colleagues object that the meta-analysis used a broader definition of practice than the original. It is well established that feedback and goal-directed practice improve skills; it is not established that practice alone explains expertise.
+origin:
+  sv: Psykologen K. Anders Ericsson (1947–2020) införde begreppet tillsammans med Ralf Krampe och Clemens Tesch-Römer i Psychological Review 1993. Malcolm Gladwell populariserade 2008 i boken Outliers en "10 000-timmarsregel" med hänvisning till studien. Ericsson tog själv avstånd från regeln – det fanns inget magiskt antal timmar, och Gladwell nämnde aldrig avsiktlig övning, bara övning i allmänhet (Ericsson och Harwell 2019). Ericsson och Robert Pool beskrev metoden för en bred publik i Peak (2016).
+  en: The psychologist K. Anders Ericsson (1947–2020) introduced the concept with Ralf Krampe and Clemens Tesch-Römer in Psychological Review in 1993. In 2008 Malcolm Gladwell popularised a "10,000-hour rule" in his book Outliers, citing the study. Ericsson himself rejected the rule – there was no magic number of hours, and Gladwell never mentioned deliberate practice, only practice in general (Ericsson & Harwell 2019). Ericsson and Robert Pool described the method for a general audience in Peak (2016).
+what:
+  sv: |
+    Avsiktlig övning är övning som är utformad för att förbättra en bestämd del av en färdighet. Den skiljer sig från att bara arbeta eller spela: du väljer något du precis inte klarar, övar på just det med full koncentration, får återkoppling direkt och justerar. När delen sitter går du vidare till nästa.
+
+    Ofta behövs en lärare, handledare eller tränare som kan bryta ner färdigheten, visa hur bra ser ut och se felen som du själv missar. I arbetslivet kan det vara en erfaren kollega, en simulering eller inspelningar som man går igenom tillsammans.
+  en: |
+    Deliberate practice is practice designed to improve a specific part of a skill. It differs from simply working or playing: you choose something you cannot quite do yet, practise exactly that with full concentration, get immediate feedback and adjust. Once that part is secure you move on to the next.
+
+    A teacher, supervisor or coach is often needed to break the skill down, show what good looks like and spot errors you miss yourself. At work this might be an experienced colleague, a simulation or recordings reviewed together.
+theory:
+  sv: |
+    Teorin är att expertprestation byggs upp av allt mer förfinade mentala representationer – inre bilder av hur en uppgift ska utföras – som utvecklas genom övning på gränsen av den egna förmågan, med återkoppling. Erfarenhet i sig räcker inte: när man kan göra något tillräckligt bra blir det automatiskt och slutar förbättras. Kritiker betonar att anlag, startålder, arbetsminne, motivation och möjligheter också påverkar hur långt övningen räcker.
+  en: |
+    The theory is that expert performance is built from increasingly refined mental representations – internal models of how a task should be done – developed through practice at the edge of one's ability, with feedback. Experience alone is not enough: once you can do something well enough it becomes automatic and stops improving. Critics stress that aptitude, starting age, working memory, motivation and opportunity also affect how far practice can take you.
+when:
+  sv:
+    - Du vill bli bättre på en färdighet som går att dela upp och få återkoppling på – att skriva, presentera, samtala, spela ett instrument, programmera.
+    - Du har nått en platå trots mycket erfarenhet.
+    - En verksamhet vill utveckla en yrkesfärdighet, till exempel motiverande samtal eller telefonrådgivning, med handledning.
+  en:
+    - You want to improve a skill that can be broken down and given feedback – writing, presenting, conversations, playing an instrument, programming.
+    - You have reached a plateau despite much experience.
+    - An organisation wants to develop a professional skill, such as motivational interviewing or telephone advice, with supervision.
+not_when:
+  sv:
+    - Det saknas sätt att få återkoppling eller att veta hur bra prestation ser ut – då blir övningen gissning.
+    - Målet är att förstå eller minnas ett innehåll – då passar förklarande, återhämtningsövning och repetition bättre.
+    - Prestationen beror främst på faktorer utanför individen, som arbetsorganisation, resurser eller system.
+  en:
+    - There is no way to get feedback or to know what good performance looks like – practice becomes guesswork.
+    - The goal is to understand or remember content – explaining, retrieval practice and spacing fit better.
+    - Performance depends mainly on factors outside the individual, such as work organisation, resources or systems.
+steps:
+  sv:
+    - Beskriv färdigheten och hur bra prestation ser ut, gärna med exempel eller kriterier från en erfaren utövare.
+    - Bryt ner färdigheten i delar och välj en del strax över din nuvarande nivå.
+    - Sätt ett konkret delmål för passet ("öppna samtalet med en öppen fråga i stället för att informera").
+    - Öva i korta, koncentrerade pass med upprepning.
+    - Skaffa omedelbar återkoppling – från en handledare, en inspelning, ett facit eller utfallet.
+    - Justera och upprepa tills delen sitter, och gå sedan vidare till nästa del.
+    - Följ upp utvecklingen över tid och byt övning när förbättringen planar ut.
+  en:
+    - Describe the skill and what good performance looks like, ideally with examples or criteria from an experienced practitioner.
+    - Break the skill into parts and choose one just beyond your current level.
+    - Set a concrete goal for the session ("open the conversation with an open question instead of giving information").
+    - Practise in short, focused sessions with repetition.
+    - Get immediate feedback – from a supervisor, a recording, an answer key or the outcome.
+    - Adjust and repeat until the part is secure, then move on to the next.
+    - Track progress over time and change the exercise when improvement levels off.
+examples:
+  - context: public
+    title:
+      sv: Motiverande samtal i socialtjänsten
+      en: Motivational interviewing in social services
+    text:
+      sv: En grupp socialsekreterare vill bli bättre på motiverande samtal. I stället för en heldagskurs övar de en gång i veckan i 30 minuter i par med rollspel på fiktiva fall. Varje vecka har ett delmål, till exempel att göra reflektioner i stället för att ge råd, och handledaren lyssnar på en inspelning och ger återkoppling på just det. (Fiktivt exempel.)
+      en: A group of social workers want to improve their motivational interviewing. Instead of a full-day course, they practise once a week for 30 minutes in pairs with role-plays on fictional cases. Each week has a goal, such as using reflections instead of giving advice, and the supervisor listens to a recording and gives feedback on just that. (Fictional example.)
+  - context: public
+    title:
+      sv: Lärare tränar på att ge återkoppling
+      en: Teachers practise giving feedback
+    text:
+      sv: Ett arbetslag på en grundskola övar på att ge skriftlig återkoppling på elevtexter. De väljer en del – att peka framåt med en konkret nästa åtgärd – och jämför sina kommentarer med en gemensam kriterielista varje vecka. (Fiktivt exempel.)
+      en: A team of teachers at a compulsory school practise giving written feedback on student texts. They choose one part – pointing forward with a concrete next step – and compare their comments against a shared list of criteria each week. (Fictional example.)
+  - context: general
+    title:
+      sv: Amatörpianist på platå
+      en: An amateur pianist on a plateau
+    text:
+      sv: En pianist som spelat i tio år spelar mest igenom hela stycken. Hon börjar i stället öva fyra takter som hon inte klarar, långsamt med metronom, och spelar in sig själv för att höra var det brister.
+      en: A pianist who has played for ten years mostly plays through whole pieces. She starts instead to practise four bars she cannot manage, slowly with a metronome, and records herself to hear where it fails.
+limitations:
+  sv:
+    - Övning förklarar bara en del av skillnaderna i prestation, och en liten del i många yrken.
+    - Kräver att det finns tydliga kriterier och återkoppling, vilket saknas för många arbetsuppgifter.
+    - Krävande och tröttande; långa pass ger sämre kvalitet.
+    - Forskningen bygger till stor del på retrospektiva uppskattningar av övningstid och på samband, inte experiment.
+    - Kan läggas på individen när problemet egentligen finns i organisationen.
+  en:
+    - Practice explains only part of the differences in performance, and a small part in many professions.
+    - Requires clear criteria and feedback, which are missing for many work tasks.
+    - Demanding and tiring; long sessions reduce quality.
+    - The research relies largely on retrospective estimates of practice time and on associations, not experiments.
+    - Can place the burden on the individual when the problem lies in the organisation.
+misreadings:
+  sv:
+    - "\"10 000 timmar gör vem som helst till expert.\" Regeln kommer från Gladwell, inte från Ericsson, som själv tog avstånd från den."
+    - "\"All erfarenhet är övning.\" Att göra samma sak många gånger utan återkoppling leder ofta till platå."
+    - "\"Talang spelar ingen roll.\" Metaanalyserna visar att övning förklarar en del, inte allt."
+    - "\"Mer tid är alltid bättre.\" Kvalitet och fokus spelar större roll än antalet timmar."
+  en:
+    - "\"10,000 hours makes anyone an expert.\" The rule comes from Gladwell, not from Ericsson, who rejected it."
+    - "\"All experience is practice.\" Doing the same thing many times without feedback often leads to a plateau."
+    - "\"Talent does not matter.\" The meta-analyses show that practice explains part, not all."
+    - "\"More time is always better.\" Quality and focus matter more than the number of hours."
+complementary:
+  - method: reflective-practice
+    why:
+      sv: För att efter övningen förstå varför något fungerade eller inte, särskilt i komplexa yrkessituationer.
+      en: To understand after practice why something worked or not, especially in complex professional situations.
+  - method: transfer-of-learning
+    why:
+      sv: När det som övats ska användas i verkliga situationer på arbetet.
+      en: When what has been practised must be used in real situations at work.
+  - method: cognitive-load-theory
+    why:
+      sv: För att dela upp en komplex färdighet så att nybörjare inte överbelastas.
+      en: To break down a complex skill so that novices are not overloaded.
+skills: [deliberate-practice]
+sources: [ericsson-1993-deliberate-practice, macnamara-2014-deliberate-practice-meta, macnamara-2016-deliberate-practice-sports, ericsson-harwell-2019-deliberate-practice-limits]
+example_prompts:
+  sv:
+    - Hjälp mig lägga upp övning för att bli bättre på att presentera för nämnden.
+    - Jag har varit handläggare i tio år men känner att jag står still i svåra samtal. Hur övar jag?
+  en:
+    - Design a practice plan to improve my technical writing over two months.
+    - Is the 10,000-hour rule true?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

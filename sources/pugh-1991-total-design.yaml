@@ -1,0 +1,17 @@
+id: pugh-1991-total-design
+title: 'Total Design: Integrated Methods for Successful Product Engineering'
+author_org: Stuart Pugh, Addison-Wesley
+url: null
+type: bok
+normative_status: etablerad-praxis
+published: '1991'
+version: 1991; method first presented in Pugh, "Concept selection – a method that works", ICED Rome 1981, pp. 497–506
+license_or_reuse: Copyrighted book – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [prioriteringsmatris]
+supports_claims:
+- Pugh's concept selection compares alternatives against a reference concept (datum) criterion by criterion with better/same/worse (+/S/−), without weights, and repeats the comparison with a stronger concept as new datum
+- The purpose of the Pugh matrix is to improve and converge on concepts, not to compute a final score
+limitations: Book not read in this session; method description confirmed via the 1981 ICED citation and design-methodology sources (Delft Design Guide, Cambridge IfM).
+verification_status: partially-verified

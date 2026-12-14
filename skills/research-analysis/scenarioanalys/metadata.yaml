@@ -1,5 +1,5 @@
 id: scenarioanalys
-version: 0.1.0
+version: 0.2.0
 name:
   sv: Scenario- och framtidsanalys
   en: Scenario and foresight analysis
@@ -35,14 +35,15 @@ platforms:
   codex: paketerad
   gemini-cli: paketerad
   m365-copilot: paketerad
-sources: [borjeson-2006-scenariotyper, oecd-foresight-toolkit-2025, jrc-megatrends-hub, ansoff-1975-svaga-signaler, regeringsformen-1974-152]
+sources: [borjeson-2006-scenariotyper, oecd-foresight-toolkit-2025, jrc-megatrends-hub, ansoff-1975-svaga-signaler, regeringsformen-1974-152, wack-1985-scenarios-uncharted-waters, robinson-1990-futures-under-glass, van-der-heijden-1996-scenarios]
 upstream: []
-related: [omvarldsanalys, prognosmetodik, demografisk-analys, trendanalys, riskanalys, risk-och-sarbarhetsanalys, strategisk-planering, kanslighetsanalys, workshopdesign, kallkritik]
+related: [omvarldsanalys, prognosmetodik, demografisk-analys, trendanalys, riskanalys, risk-och-sarbarhetsanalys, strategisk-planering, sensitivity-analysis, workshopdesign, kallkritik]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.2.0, date: 2026-12-13, change: "Backcasting och vindtunneltest stämda av mot metodbiblioteket: steg för omvärldsantaganden och ägarskap i backcasting, förtydligat att backcasting inte är en prognos baklänges, luckor och tidiga tecken i vindtunneltestet samt skillnaden mot känslighetsanalys. Wacks poäng att scenarier ska ändra föreställningar, utan påstående om att Shell förutsåg oljekrisen. Nya källor wack-1985-scenarios-uncharted-waters, robinson-1990-futures-under-glass och van-der-heijden-1996-scenarios. Hänvisningen till den planerade kanslighetsanalys ersatt med metodskillen sensitivity-analysis."}
   - {version: 0.1.0, date: 2026-12-11, change: "Status funktionellt testad: 12 av 13 testfall godkända (92 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:sonnet. Kontrollbedömning av ett urval med claude-cli:opus gav samma resultat. Se tests/results/2026-12-11-skill.json, docs/testresultat/2026-12-11-sonnet-alla-skills.md och docs/testresultat/2026-12-11-kontrollbedomning-opus.md."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

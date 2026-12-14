@@ -1,0 +1,17 @@
+{
+  "name": "method-library",
+  "version": "0.1.0",
+  "displayName": "Skillverket: Method Library",
+  "description": "Established methods, theories and thinking tools for reasoning, analysis, decisions, learning and collaboration – operationalised as AI skills with sources, limitations and complementary methods. Skill instructions are in English and respond in the user's language.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "critical-thinking",
+    "public-sector"
+  ]
+}

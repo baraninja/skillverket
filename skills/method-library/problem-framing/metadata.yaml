@@ -1,0 +1,47 @@
+id: problem-framing
+version: 0.1.0
+name:
+  sv: Problemformulering
+  en: Problem Framing
+summary:
+  sv: Formulera och pröva vad problemet egentligen är innan lösningen väljs – med problemformulering, alternativa ramar, problemträd och målträd, granskning av problembilder och diagnos av svårlösta (wicked) problem.
+  en: Frame and test what the problem actually is before a solution is chosen – with problem statements, alternative frames, problem and objectives trees, analysis of problem representations and diagnosis of wicked problems.
+category: method-library
+tags: [problem framing, problemformulering, problem definition, reframing, omformulering, frame creation, problem tree, problemträd, målträd, objectives tree, WPR, Bacchi, problembild, wicked problems, Rittel, Webber, logical framework approach, ZOPP]
+audiences: [utredare, analytiker, chefer, verksamhetsutvecklare, projektledare, politiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vårt uppdrag är att "utreda behovet av ett nytt IT-system". Hjälp mig formulera det egentliga problemet.
+  - Bygg ett problemträd kring "för många unga varken arbetar eller studerar" och vänd det till ett målträd.
+  - Vilken problembild bygger det här förslaget på, och vad lämnas utanför?
+  - Is this a wicked problem, or are we using the label as an excuse?
+inputs:
+  - The problem as formulated (assignment, brief, motion, proposal or description)
+  - Known facts, stakeholders and constraints (optional)
+outputs:
+  - Problem statement separated from interpretation and disguised solutions
+  - Assumptions, alternative frames and a recommended working formulation
+  - Problem tree and objectives tree with evidence tags
+  - Wicked-problem diagnosis or reading of a problem representation
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: General thinking support for scoping problems. Framing choices can carry value judgements; the skill presents frames even-handedly and leaves the choice to those responsible. It does not establish causes.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [dery-1984-problem-definition, bacchi-2009-analysing-policy, dorst-2011-core-of-design-thinking, dorst-2015-frame-innovation, rittel-webber-1973-dilemmas, apsc-2007-tackling-wicked-problems, peters-2017-wicked-problems, gtz-1997-zopp, ec-2004-project-cycle-management, gasper-2000-logframe, quote-investigator-2014-55-minutes]
+upstream: []
+related: [utredningsmetodik, rotorsaksanalys, problem-specification, cynefin-analyst, intressentanalys, systems-thinker, design-thinking, theory-of-constraints]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version. Implements the method entries problem-framing, problem-tree-analysis and wicked-problems."}

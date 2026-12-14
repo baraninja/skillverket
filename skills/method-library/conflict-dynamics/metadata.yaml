@@ -1,0 +1,47 @@
+id: conflict-dynamics
+version: 0.1.1
+name:
+  sv: Konfliktdynamik
+  en: Conflict Dynamics
+summary:
+  sv: Förstå hur långt en konflikt har eskalerat, vilka hanteringssätt parterna använder och om den är konstruktiv eller destruktiv – och välj rätt nästa steg och rätt stöd, från eget samtal till HR, företagshälsovård och medling.
+  en: Understand how far a conflict has escalated, which handling styles the parties use and whether it is constructive or destructive – and choose the right next step and support, from one's own conversation to HR, occupational health and mediation.
+category: method-library
+tags: [conflict, konflikt, Glasl, konflikttrappan, escalation, eskalering, conflict styles, konflikthanteringsstilar, dual concern, Deutsch, mediation, medling, arbetsgrupp, workplace conflict, HR, företagshälsovård]
+audiences: [chefer, hr-specialister, medarbetare, projektledare, verksamhetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Två grupper i min arbetsgrupp pratar inte längre med varandra. Hur långt har konflikten gått, och behöver jag ta in HR?
+  - Hjälp mig förstå konflikten mellan förvaltningarna om ansvaret för hemsjukvården.
+  - Which conflict-handling style am I using here, and does it fit?
+  - Assess how escalated this conflict between two partner organisations is.
+inputs:
+  - Description of the conflict by role, without names or identifying details
+  - The user's role and what has been tried (optional)
+outputs:
+  - Provisional escalation stage with observable signs
+  - Handling styles, drivers and dampeners
+  - Fitting intervention, who to involve, next steps and follow-up signs
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: medel
+  notes: Concerns personnel matters and may involve sensitive personal data. The skill reminds users not to paste identifiable personal data, works with roles, treats one account as provisional, does not assess individuals or apportion blame, and refers bullying, harassment, threats and formal personnel matters to the employer's procedures, HR, safety representatives and occupational health. Does not reproduce the commercial TKI.
+status: strukturellt-verifierad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [glasl-1980-konfliktmanagement, fisher-ury-1981-getting-to-yes, glasl-1999-confronting-conflict, thomas-1976-conflict-management, blake-mouton-1964-managerial-grid, deutsch-1973-resolution-of-conflict, de-dreu-2000-social-motives-negotiation, kilmann-diagnostics-tki, afs-2023-1-sam, afs-2023-2-osa, diskrimineringslagen-2008-567, gdpr-2016-679]
+upstream: []
+related: [difficult-conversation-planning, principled-negotiation, perspective-taking, consensus-building, psychological-safety, systems-thinker, arbetsmiljoanalys, forandringsledning]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.1, date: '2026-12-14', change: "Deepened testing (5 repeats, Opus re-judging, held-out cases): relationship work separated from the substantive issue from the win–lose phase (Fisher & Ury 1981); handling styles named; reason for the intervention level stated; sound plans get a short confirmation; early substantive disputes routed to principled-negotiation."}
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Implements conflict dynamics (Glasl, Thomas, Deutsch)."}

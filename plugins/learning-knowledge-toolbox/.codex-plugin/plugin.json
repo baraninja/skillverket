@@ -1,0 +1,16 @@
+{
+  "name": "learning-knowledge-toolbox",
+  "version": "0.1.0",
+  "description": "Learn and teach with methods supported by cognitive and educational research – retrieval practice, spacing, cognitive load, reflection and transfer.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket Method Library: Learning & Knowledge Development",
+    "shortDescription": "Learn and teach with methods supported by cognitive and educational research – retrieval practice, spacing, cognitive load, reflection and transfer.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

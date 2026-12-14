@@ -1,0 +1,46 @@
+id: bloom-learning-designer
+version: 0.1.0
+name:
+  sv: Lärandemål med Blooms taxonomi
+  en: Bloom Learning Designer
+summary:
+  sv: Formulerar och granskar lärandemål, aktiviteter och examination med den reviderade Blooms taxonomi och konstruktiv länkning.
+  en: Writes and reviews learning objectives, activities and assessment using the revised Bloom's taxonomy and constructive alignment.
+category: method-library
+tags: [Bloom, Blooms taxonomi, learning objectives, lärandemål, kursmål, constructive alignment, konstruktiv länkning, assessment, examination, kursdesign, course design, personalutbildning]
+audiences: [larare, pedagoger, hr-specialister, studenter]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig skriva om lärandemålen för vår introduktionsutbildning så att de går att examinera.
+  - Prövar mitt prov det som kursmålen säger?
+  - Align these learning outcomes with the assessment for my first-year course.
+  - Classify my quiz questions using the revised Bloom's taxonomy.
+inputs:
+  - Learning objectives, activities and assessment tasks
+  - Learner level, time and fixed requirements (optional)
+outputs:
+  - Rewritten objectives and classification by process and knowledge type
+  - Alignment table with gaps and suggested changes
+  - Questions at chosen levels (on request)
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: Design support for teachers and trainers. Does not grade learners or interpret national grading criteria authoritatively.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [bloom-1956-taxonomy, anderson-krathwohl-2001-taxonomy, krathwohl-2002-revision-bloom, biggs-1996-constructive-alignment, pashler-2008-learning-styles]
+upstream: []
+related: [cognitive-load-reviewer, retrieval-practice, transfer-of-learning, feynman-tutor, interaktivt-utbildningsmaterial, workshopdesign, kompetensforsorjningsanalys]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version."}

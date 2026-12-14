@@ -1,0 +1,135 @@
+id: triz
+area: creativity-innovation
+name:
+  sv: TRIZ – teorin för uppfinningsrik problemlösning
+  en: TRIZ – theory of inventive problem solving
+aka: [TRIZ, ТРИЗ, TIPS, theory of inventive problem solving]
+summary:
+  sv: Lös problem genom att formulera den motsättning som gör dem svåra, pröva uppfinningsprinciper som ofta har löst liknande motsättningar och sikta mot ett idealt slutresultat.
+  en: Solve problems by stating the contradiction that makes them hard, trying inventive principles that have often resolved similar contradictions, and aiming at an ideal final result.
+evidence:
+  type: practice
+  note:
+    sv: TRIZ har lång dokumenterad användning inom teknikutveckling och ingenjörsutbildning, med utförliga metodbeskrivningar. Påståendet att principerna destillerats ur ett mycket stort antal patent är upphovsmannens egen beskrivning. Jämförande studier av effekten är få. Ilevbare, Probert och Phaal (2013) fann i en enkät att användare upplever nyttan som tydlig men metoden som svår och tidskrävande att lära sig. Användningen inom tjänster, förvaltning och offentlig sektor bygger främst på anpassningar av förespråkare (till exempel Mann) och fallbeskrivningar; den är omstridd och oprövad i jämförande studier.
+    en: TRIZ has long documented use in engineering development and education, with detailed method descriptions. The claim that its principles were distilled from a very large number of patents is the originator's own account. Comparative studies of its effect are few. In a survey, Ilevbare, Probert and Phaal (2013) found that users experience clear benefits but find the method hard and time-consuming to learn. Use in services, administration and the public sector rests mainly on proponents' adaptations (for example Mann) and case descriptions; it is contested and untested in comparative studies.
+origin:
+  sv: Genrich Altshuller (1926–1998), patentgranskare och ingenjör i Sovjetunionen, började utveckla TRIZ på 1940-talet och publicerade den första artikeln tillsammans med Rafael Shapiro 1956. Centrala verk på engelska är Creativity as an Exact Science (1984) och 40 Principles (1997). Metoden spreds till västerländsk industri efter Sovjetunionens upplösning.
+  en: Genrich Altshuller (1926–1998), a patent examiner and engineer in the Soviet Union, began developing TRIZ in the 1940s and published the first article with Rafael Shapiro in 1956. Key works in English are Creativity as an Exact Science (1984) and 40 Principles (1997). The method spread to Western industry after the dissolution of the Soviet Union.
+what:
+  sv: |
+    TRIZ utgår från att svåra problem ofta innehåller en **motsättning**: när man förbättrar en egenskap blir en annan sämre (en *teknisk motsättning*), eller samma sak måste ha två motsatta egenskaper (en *fysisk motsättning*, till exempel att något ska vara både stort och litet). En vanlig kompromiss gör båda egenskaperna lite sämre. TRIZ söker i stället en lösning som tar bort motsättningen.
+
+    Verktygen är bland annat **40 uppfinningsprinciper** (till exempel segmentering, att göra något i förväg, att vända på det, lokal kvalitet, återkoppling), en **motsättningsmatris** som pekar på principer som ofta har löst ett visst par av motstridiga egenskaper, principer för att **separera** motsatta krav i tid, rum eller villkor, och det **ideala slutresultatet**: hur skulle det se ut om funktionen utfördes utan kostnad, skada eller extra delar?
+  en: |
+    TRIZ starts from the observation that hard problems often contain a **contradiction**: improving one property makes another worse (a *technical contradiction*), or the same thing must have two opposite properties (a *physical contradiction*, such as being both large and small). An ordinary compromise makes both properties somewhat worse. TRIZ instead looks for a solution that removes the contradiction.
+
+    Its tools include **40 inventive principles** (for example segmentation, prior action, the other way round, local quality, feedback), a **contradiction matrix** that points to principles that have often resolved a given pair of conflicting properties, principles for **separating** opposite requirements in time, space or condition, and the **ideal final result**: what would it look like if the function were performed with no cost, harm or extra parts?
+theory:
+  sv: |
+    Altshullers teori är att uppfinningar följer mönster som går att lära sig: samma typer av motsättningar återkommer i olika branscher, och samma lösningsprinciper löser dem. Tekniska system utvecklas dessutom enligt återkommande trender mot ökad idealitet. Teorin är byggd för tekniska system där egenskaper kan definieras och mätas. När den används för organisationer och tjänster blir "parametrar" och "motsättningar" mer tolkningsbara, och principerna fungerar då snarare som analogier och tankestöd än som beprövade regler.
+  en: |
+    Altshuller's theory is that inventions follow learnable patterns: the same types of contradiction recur across industries, and the same solution principles resolve them. Technical systems also evolve along recurring trends towards greater ideality. The theory is built for technical systems where properties can be defined and measured. When applied to organisations and services, "parameters" and "contradictions" become more open to interpretation, and the principles then work more as analogies and thinking aids than as tested rules.
+when:
+  sv:
+    - Ett problem har fastnat i en kompromiss där en förbättring alltid ger en försämring någon annanstans.
+    - Ni vill hitta en lösning som tar bort en motsättning i stället för att balansera den.
+    - Ett tekniskt eller praktiskt system ska göra mer med mindre resurser.
+  en:
+    - A problem is stuck in a trade-off where every improvement causes a deterioration elsewhere.
+    - You want a solution that removes a contradiction instead of balancing it.
+    - A technical or practical system must do more with fewer resources.
+not_when:
+  sv:
+    - Motsättningen är en värdekonflikt eller en intressekonflikt mellan människor – den löses genom politiska beslut eller förhandling, inte uppfinningsprinciper.
+    - Problemet inte är formulerat; då finns ingen motsättning att arbeta med.
+    - Det räcker med en enkel förbättring av en befintlig process.
+  en:
+    - The contradiction is a conflict of values or interests between people – that is resolved through political decisions or negotiation, not inventive principles.
+    - The problem has not been framed; there is then no contradiction to work with.
+    - A simple improvement of an existing process is enough.
+steps:
+  sv:
+    - Beskriv systemet och dess huvudfunktion – vad ska det åstadkomma, för vem?
+    - Formulera det ideala slutresultatet – funktionen utförs utan kostnad, skada eller extra delar. Det visar riktningen även om det inte kan nås.
+    - Formulera motsättningen i formen "om vi förbättrar A, blir B sämre", eller "X måste vara både P och inte P".
+    - Pröva om de motsatta kraven kan separeras i tid (olika vid olika tillfällen), rum (olika på olika ställen) eller villkor (olika för olika fall).
+    - Välj några relevanta uppfinningsprinciper och använd var och en som en fråga – hur skulle segmentering, förhandsåtgärd eller omvändning se ut här?
+    - Utveckla förslag, kontrollera att de verkligen löser motsättningen och inte bara flyttar den, och bedöm dem separat.
+  en:
+    - Describe the system and its main function – what should it achieve, for whom?
+    - State the ideal final result – the function is performed with no cost, harm or extra parts. It shows the direction even if it cannot be reached.
+    - State the contradiction in the form "if we improve A, B gets worse", or "X must be both P and not P".
+    - Test whether the opposite requirements can be separated in time (different at different moments), space (different in different places) or condition (different for different cases).
+    - Pick a few relevant inventive principles and use each as a question – what would segmentation, prior action or the other way round look like here?
+    - Develop proposals, check that they truly remove the contradiction rather than moving it, and evaluate them separately.
+examples:
+  - context: public
+    title:
+      sv: Snabbare handläggning utan sämre rättssäkerhet
+      en: Faster case handling without weaker legal safeguards
+    text:
+      sv: En myndighet vill korta handläggningstiden, men varje förkortning tycks minska noggrannheten. Motsättningen formuleras som "ärenden måste granskas grundligt och samtidigt avgöras snabbt". Separation efter villkor ger förslaget att enkla ärenden med fullständigt underlag går en kortare väg medan osäkra ärenden får full granskning. Principen förhandsåtgärd ger förslaget att kontrollera underlagets fullständighet redan när ansökan lämnas in. Förslagen bedöms sedan rättsligt och prövas i liten skala. TRIZ ger här idéer genom analogi, inte beprövade lösningar. (Fiktivt exempel.)
+      en: An agency wants to shorten case-handling times, but every shortening seems to reduce accuracy. The contradiction is stated as "cases must be examined thoroughly and at the same time decided quickly". Separation by condition yields the idea that simple cases with complete documentation take a shorter route while uncertain cases get full examination. The prior-action principle yields the idea of checking completeness when the application is submitted. The proposals are then assessed legally and tested on a small scale. Here TRIZ provides ideas by analogy, not proven solutions. (Fictional example.)
+  - context: general
+    title:
+      sv: En förpackning som ska vara stark och lätt att öppna
+      en: Packaging that must be strong and easy to open
+    text:
+      sv: En förpackning ska tåla transport men vara lätt att öppna. Separation i tid och principen lokal kvalitet leder till en perforering som är stark tills den aktiveras vid öppning. Det är ett typiskt tekniskt användningsfall för TRIZ.
+      en: Packaging must survive transport yet be easy to open. Separation in time and the local-quality principle lead to a perforation that is strong until it is activated on opening. This is a typical technical use case for TRIZ.
+limitations:
+  sv:
+    - Metoden är omfattande och tar tid att lära sig; en förenklad version ger lätt ytliga resultat.
+    - Motsättningsmatrisen är byggd för tekniska parametrar och passar dåligt för tjänster och organisationer.
+    - Användningen utanför tekniken är omstridd och bygger mest på fallbeskrivningar från förespråkare.
+    - Värde- och intressekonflikter kan inte "lösas" med uppfinningsprinciper utan att man döljer en politisk avvägning.
+    - Påståendet att principerna gäller generellt för alla problem är inte prövat.
+  en:
+    - The method is extensive and takes time to learn; a simplified version easily gives shallow results.
+    - The contradiction matrix is built for technical parameters and fits services and organisations poorly.
+    - Use outside engineering is contested and rests mostly on case reports by proponents.
+    - Conflicts of values or interests cannot be "solved" with inventive principles without hiding a political trade-off.
+    - The claim that the principles apply generally to all problems is untested.
+misreadings:
+  sv:
+    - TRIZ är inte en vetenskapligt bevisad algoritm som garanterar uppfinningar; det är en systematisk praxis.
+    - Det ideala slutresultatet är en riktning, inte ett krav på att lösningen ska kosta noll.
+    - En kompromiss är inte en TRIZ-lösning – målet är att ta bort motsättningen.
+    - Att de 40 principerna kan användas på allt betyder inte att de är prövade på allt.
+  en:
+    - TRIZ is not a scientifically proven algorithm that guarantees inventions; it is a systematic practice.
+    - The ideal final result is a direction, not a requirement that the solution cost nothing.
+    - A compromise is not a TRIZ solution – the aim is to remove the contradiction.
+    - That the 40 principles can be applied to anything does not mean they have been tested on everything.
+complementary:
+  - method: problem-framing
+    why:
+      sv: Formulera problemet först; en felformulerad motsättning ger fel lösningar.
+      en: Frame the problem first; a mis-stated contradiction gives wrong solutions.
+  - method: first-principles-reasoning
+    why:
+      sv: För att pröva om motsättningen är verklig eller bygger på ett antagande som kan ifrågasättas.
+      en: To test whether the contradiction is real or rests on an assumption that can be questioned.
+  - method: morphological-analysis
+    why:
+      sv: När lösningsrummet har många dimensioner och ni vill se alla konsistenta kombinationer.
+      en: When the solution space has many dimensions and you want to see all consistent combinations.
+  - method: theory-of-constraints
+    why:
+      sv: När problemet är en flaskhals i ett flöde snarare än en motsättning mellan egenskaper.
+      en: When the problem is a bottleneck in a flow rather than a contradiction between properties.
+skills: [triz]
+sources: [altshuller-1984-creativity-exact-science, altshuller-1997-40-principles, ilevbare-probert-phaal-2013-triz-review, mann-2007-systematic-innovation-business]
+example_prompts:
+  sv:
+    - Vi vill ha kortare väntetider men inte fler handläggare. Använd TRIZ för att formulera motsättningen.
+    - Vilka TRIZ-principer kan hjälpa oss att göra skolskjutsen både flexibel och förutsägbar?
+  en:
+    - Use TRIZ on this design problem – the casing must be both rigid and lightweight.
+    - What is the ideal final result for our returns process, and what contradiction is blocking it?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

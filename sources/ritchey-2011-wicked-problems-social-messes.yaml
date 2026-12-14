@@ -1,0 +1,19 @@
+id: ritchey-2011-wicked-problems-social-messes
+title: 'Wicked Problems – Social Messes: Decision Support Modelling with Morphological Analysis'
+author_org: Tom Ritchey – Springer (Berlin), Risk, Governance and Society 17, 2011
+url: https://doi.org/10.1007/978-3-642-19653-9
+type: bok
+normative_status: forskningsbaserad-metodik
+published: '2011'
+version: null
+license_or_reuse: Copyright – cite and summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- morphological-analysis
+supports_claims:
+- General morphological analysis (GMA) was developed at the Swedish Defence Research Agency (FOI) during the 1990s for structuring wicked problems and social messes
+- Cross-consistency assessment (CCA) compares every pair of parameter values and removes contradictory combinations, so that a large morphological field shrinks to an internally consistent solution space
+- GMA is run as facilitated workshops with subject experts, typically with computer support
+limitations: Written by the method's main developer; evaluations are mainly case reports from his own applications. Table of contents and chapter abstracts on Springer checked; the full text was not read.
+verification_status: partially-verified

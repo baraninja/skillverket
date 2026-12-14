@@ -1,0 +1,139 @@
+id: backcasting
+area: strategic-foresight
+name:
+  sv: Backcasting
+  en: Backcasting
+aka: [Baklängesplanering, Normativa scenarier]
+summary:
+  sv: Beskriv en önskad framtid konkret och arbeta baklänges till i dag för att se vilka förändringar, beslut och milstolpar som krävs för att nå den – när målet är givet och trenderna är en del av problemet.
+  en: Describe a desired future concretely and work backwards to today to see which changes, decisions and milestones are needed to reach it – when the goal is given and current trends are part of the problem.
+evidence:
+  type: practice
+  note:
+    sv: Backcasting är en etablerad metod inom framtidsstudier och hållbarhetsforskning, med metodbeskrivningar sedan 1980-talet och många tillämpningar inom energi, transporter och stadsplanering. Det finns gott om fallstudier men få jämförande utvärderingar av om backcasting leder till bättre beslut eller måluppfyllelse än andra planeringssätt. Metodens värde beskrivs främst som att den vidgar vilka handlingsalternativ som övervägs.
+    en: Backcasting is an established method in futures studies and sustainability research, with method descriptions since the 1980s and many applications in energy, transport and urban planning. There are many case studies but few comparative evaluations of whether backcasting leads to better decisions or goal attainment than other ways of planning. Its value is described mainly as widening the range of options considered.
+origin:
+  sv: Tanken kom från 1970-talets energidebatt, där Amory Lovins frågade hur en önskvärd energiframtid kunde nås i stället för vilken som var trolig ("mjuka energivägar", 1976). Den kanadensiske forskaren John B. Robinson myntade termen backcasting i "Energy backcasting – a proposed method of policy analysis" (Energy Policy, 1982) och beskrev en stegvis metod i "Futures under glass" (Futures, 1990). Den svenske forskaren Karl-Henrik Dreborg preciserade i "Essence of backcasting" (Futures, 1996) när metoden passar. I Börjeson m.fl. (2006) räknas backcasting till de normativa, transformerande scenarierna.
+  en: The idea came from the energy debate of the 1970s, where Amory Lovins asked how a desirable energy future could be reached rather than which one was likely ("soft energy paths", 1976). The Canadian researcher John B. Robinson coined the term backcasting in "Energy backcasting – a proposed method of policy analysis" (Energy Policy, 1982) and described a stepwise method in "Futures under glass" (Futures, 1990). The Swedish researcher Karl-Henrik Dreborg specified in "Essence of backcasting" (Futures, 1996) when the method fits. In Börjeson et al. (2006) backcasting belongs to the normative, transforming scenarios.
+what:
+  sv: |
+    Backcasting börjar i målet, inte i nuläget. Man beskriver konkret hur det ser ut när målet är nått – till exempel en klimatneutral kommun 2045 – och frågar sedan: vilka tillstånd måste råda tio, tjugo år innan? Vilka beslut, investeringar och regeländringar krävs för att komma dit, och i vilken ordning? Vad står i vägen?
+
+    Resultatet är en eller flera vägar från målet tillbaka till i dag, med milstolpar och nödvändiga beslut, och en jämförelse med vad nuvarande planer räcker till. Metoden är uttryckligen normativ: den säger inte att framtiden blir så, utan visar vad som krävs om man vill att den ska bli så.
+  en: |
+    Backcasting starts from the goal, not from the present. You describe concretely what things look like when the goal has been reached – for example a climate-neutral municipality in 2045 – and then ask: what conditions must hold ten or twenty years before? Which decisions, investments and rule changes are needed to get there, and in what order? What stands in the way?
+
+    The result is one or more paths from the goal back to today, with milestones and necessary decisions, and a comparison with what current plans can deliver. The method is explicitly normative: it does not say the future will be like this, but shows what is required if you want it to be.
+theory:
+  sv: |
+    Prognoser utgår från trender och tenderar därför att förlänga nuläget. När trenderna själva är en del av problemet – till exempel stigande utsläpp – leder framskrivningar fel. Dreborg menar att backcasting passar särskilt för långsiktiga och komplexa problem där en stor förändring behövs, där externa effekter spelar roll och där trenderna är en del av problemet. Genom att börja i målet blir det lättare att se lösningar som kräver strukturförändring.
+  en: |
+    Forecasts start from trends and therefore tend to extend the present. When the trends themselves are part of the problem – for example rising emissions – projections lead astray. Dreborg argues that backcasting is particularly suited to long-term, complex problems where a major change is needed, where externalities matter and where trends are part of the problem. Starting from the goal makes it easier to see solutions that require structural change.
+when:
+  sv:
+    - Ett politiskt mål är givet och långsiktigt, till exempel klimatmål, nollvision i trafiken eller ett mål för bostadsförsörjningen.
+    - Nuvarande trender leder inte mot målet, och en strukturförändring kan behövas.
+    - Du vill se vilka beslut som måste fattas tidigt för att målet ska vara nåbart.
+    - Flera aktörer behöver en gemensam bild av vad målet faktiskt innebär.
+  en:
+    - A political goal is given and long-term, for example climate targets, Vision Zero in road safety or a housing target.
+    - Current trends do not lead towards the goal, and structural change may be needed.
+    - You want to see which decisions must be taken early for the goal to be reachable.
+    - Several actors need a shared picture of what the goal actually means.
+not_when:
+  sv:
+    - När målet är oklart eller omstritt – då behöver målet först diskuteras, eller explorativa scenarier användas.
+    - När frågan är vad som kan hända i omvärlden, inte hur ett mål nås.
+    - När tidshorisonten är kort och vägen redan är känd; vanlig planering räcker.
+  en:
+    - When the goal is unclear or contested – the goal must first be discussed, or explorative scenarios used.
+    - When the question is what could happen in the outside world, not how a goal is reached.
+    - When the time horizon is short and the path is already known; ordinary planning is enough.
+steps:
+  sv:
+    - Formulera målet och beskriv målbilden konkret – vad är uppnått, för vem och hur märks det?
+    - Ange ramar och antaganden om omvärlden som målbilden förutsätter.
+    - Arbeta baklänges – vilka tillstånd måste råda om till exempel 15, 10 och 5 år?
+    - Identifiera nödvändiga förändringar, beslut och investeringar för varje steg, och vem som äger dem.
+    - Identifiera hinder och beroenden, till exempel lagstiftning, finansiering och andra aktörer.
+    - Jämför med nuvarande planer och visa vad som saknas.
+    - Pröva vägen mot flera explorativa scenarier – håller den i olika omvärldar?
+  en:
+    - Formulate the goal and describe the target image concretely – what has been achieved, for whom and how is it noticed?
+    - State the limits and assumptions about the outside world that the target image presupposes.
+    - Work backwards – what conditions must hold in, say, 15, 10 and 5 years?
+    - Identify the necessary changes, decisions and investments for each step, and who owns them.
+    - Identify obstacles and dependencies, such as legislation, funding and other actors.
+    - Compare with current plans and show what is missing.
+    - Test the path against several explorative scenarios – does it hold in different outside worlds?
+examples:
+  - context: public
+    title:
+      sv: Fossilfria transporter i en region 2040
+      en: Fossil-free transport in a region by 2040
+    text:
+      sv: En region har beslutat att transporterna ska vara fossilfria 2040. Målbilden beskrivs konkret – laddinfrastruktur, kollektivtrafikens andel, godstransporter på järnväg. Baklänges framgår att vissa beslut om depåer och upphandling av busstrafik måste fattas före 2028 eftersom avtalen löper i tio år. Jämförelsen med regionens transportplan visar att den saknar åtgärder för godstrafiken. (Fiktivt exempel.)
+      en: A region has decided that transport shall be fossil-free by 2040. The target image is described concretely – charging infrastructure, public transport share, freight by rail. Working backwards shows that certain decisions on depots and the procurement of bus services must be made before 2028, because the contracts run for ten years. The comparison with the region's transport plan shows that it lacks measures for freight. (Fictional example.)
+  - context: general
+    title:
+      sv: Ett företags mål om cirkulära produkter
+      en: A company's target for circular products
+    text:
+      sv: Ett företag vill att alla produkter ska kunna återvinnas om femton år. Backcastingen visar att materialvalen avgörs i produktutvecklingen fem till sju år innan lansering, så de första besluten måste fattas inom två år – något den ordinarie planeringen med treårshorisont inte hade fångat.
+      en: A company wants all its products to be recyclable in fifteen years. Backcasting shows that material choices are made in product development five to seven years before launch, so the first decisions must be taken within two years – something ordinary planning with a three-year horizon had not caught.
+limitations:
+  sv:
+    - Vägen bakåt bygger på antaganden om omvärlden som kan visa sig fel.
+    - Målbilden kan bli för vag eller för detaljerad; båda gör vägen svår att pröva.
+    - Metoden säger inte om målet är rimligt eller önskvärt – det är en politisk fråga.
+    - Risk att vägen uppfattas som en plan som garanterat leder till målet.
+    - Kräver deltagande från dem som äger besluten, annars blir vägen en skrivbordsprodukt.
+  en:
+    - The path backwards rests on assumptions about the outside world that may prove wrong.
+    - The target image can be too vague or too detailed; both make the path hard to test.
+    - The method does not say whether the goal is reasonable or desirable – that is a political question.
+    - Risk that the path is taken as a plan guaranteed to reach the goal.
+    - It needs participation from those who own the decisions, otherwise the path becomes a desk exercise.
+misreadings:
+  sv:
+    - "\"Backcasting är en prognos baklänges.\" Den beskriver vad som krävs för att nå ett mål, inte vad som kommer att hända."
+    - "\"Det finns en väg.\" Ofta finns flera, och det är värdefullt att jämföra dem."
+    - "Backcasting är inte detsamma som vanlig tidsplanering bakåt från ett slutdatum. Metoden är till för långa horisonter och mål som kräver strukturförändring."
+  en:
+    - "\"Backcasting is a forecast in reverse.\" It describes what is required to reach a goal, not what will happen."
+    - "\"There is one path.\" There are often several, and comparing them is valuable."
+    - "Backcasting is not the same as ordinary scheduling backwards from a deadline. The method is for long horizons and goals that require structural change."
+complementary:
+  - method: scenario-planning
+    why:
+      sv: För att pröva om vägen till målet håller i flera olika omvärldar.
+      en: To test whether the path to the goal holds in several different outside worlds.
+  - method: wind-tunneling
+    why:
+      sv: För att stresstesta de åtgärder backcastingen leder fram till.
+      en: To stress-test the actions the backcasting leads to.
+  - method: theory-of-change
+    why:
+      sv: För att beskriva hur och varför de valda åtgärderna förväntas leda till målet, och följa upp det.
+      en: To describe how and why the chosen actions are expected to lead to the goal, and to follow it up.
+  - method: three-horizons
+    why:
+      sv: För att beskriva övergången från dagens system till det som målbilden förutsätter.
+      en: To describe the transition from today's system to the one the target image presupposes.
+skills: [scenarioanalys]
+sources: [robinson-1982-energy-backcasting, robinson-1990-futures-under-glass, dreborg-1996-essence-of-backcasting, borjeson-2006-scenariotyper]
+reading: [oecd-foresight-toolkit-2025]
+example_prompts:
+  sv:
+    - Gör en backcasting från målet att kommunen ska vara klimatneutral 2045.
+    - Vilka beslut måste fattas före 2030 för att nollvisionen ska vara nåbar hos oss?
+    - Hur skiljer sig backcasting från vanliga scenarier?
+  en:
+    - Use backcasting to plan how our city reaches net-zero buildings by 2040.
+    - Work backwards from this policy target and show what our current plan is missing.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

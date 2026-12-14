@@ -20,11 +20,11 @@
 |---|---|---|---|---|
 | | | | | |
 
-| Länk | Antagande som måste hålla | Yttre faktorer | Hur det följs upp |
-|---|---|---|---|
-| Aktiviteter → prestationer | | | |
-| Prestationer → resultat | | | |
-| Resultat → effekter | | | |
+| Länk | Mekanism – varför leder steget till nästa? | Antagande och förutsättningar som måste hålla | Sammanhang och yttre faktorer | Hur det följs upp |
+|---|---|---|---|---|
+| Aktiviteter → prestationer | | | | |
+| Prestationer → resultat | | | | |
+| Resultat → effekter | | | | |
 
 ## 3. Utvärderingsfrågor
 | Nr | Fråga | Typ (process/resultat/effekt/ekonomisk) | DAC-kriterium | Används till |

@@ -1,0 +1,3 @@
+# Min förklaring: varför vi har årstider (fiktiv elevtext)
+
+Jorden lutar ungefär 23 grader mot sitt omloppsplan runt solen, och axeln pekar åt samma håll i rymden hela året. Därför är det under en del av året norra halvklotet som lutar mot solen. Då når solljuset marken mer rakt uppifrån, så samma mängd ljus fördelas på en mindre yta och värmer mer, och dagarna är längre. Ett halvår senare har jorden kommit till andra sidan solen, och då är det södra halvklotet som lutar mot solen. Därför har södra halvklotet sommar när vi har vinter. Årstiderna beror alltså inte på avståndet till solen – jorden är faktiskt lite närmare solen i januari, när det är vinter hos oss.

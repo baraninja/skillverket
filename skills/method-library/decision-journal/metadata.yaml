@@ -1,0 +1,46 @@
+id: decision-journal
+version: 0.1.0
+name:
+  sv: Beslutsdagbok
+  en: Decision Journal
+summary:
+  sv: Dokumentera beslut, förväntningar och säkerhet innan utfallet är känt, och utvärdera besluten i efterhand efter vad som var känt – inte efter hur det gick.
+  en: Record decisions, expectations and confidence before outcomes are known, and review decisions afterwards by what was known – not by how they turned out.
+category: method-library
+tags: [decision journal, beslutsdagbok, beslutslogg, decision log, hindsight bias, efterhandskunskap, outcome bias, utfallsbias, resulting, calibration, kalibrering, learning, lärande, uppföljning]
+audiences: [chefer, utredare, analytiker, projektledare, verksamhetsutvecklare, medarbetare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig sätta upp en enkel beslutslogg för ledningsgruppen.
+  - Vi fattade ett beslut för ett år sedan som gick dåligt. Var beslutet dåligt?
+  - Create a decision journal template I can fill in in ten minutes.
+  - Help me review last year's decisions without hindsight bias.
+inputs:
+  - A decision being taken now, or a past decision and its outcome
+  - Earlier journal entries (optional)
+outputs:
+  - A pre-decision entry with checkable expectations and confidence levels
+  - A journal template and routine
+  - A review separating decision quality from outcome quality, with process lessons and calibration patterns
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: Learning support. Complements and never replaces formal decision records, minutes and registration; gives no legal advice on official documents; advises against personal data in learning logs.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [fischhoff-1975-hindsight, guilbault-2004-hindsight-meta-analysis, arkes-1988-eliminating-hindsight, baron-hershey-1988-outcome-bias, mauboussin-2012-decision-journal, duke-2018-thinking-in-bets, kahneman-2011-thinking-fast-slow, tf-1949-105]
+upstream: []
+related: [pre-mortem-analyst, decision-tree-analyst, cognitive-bias-reviewer, reflective-practice, beslutsunderlag, tjansteskrivelse, offentlighet-sekretess, rotorsaksanalys]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version."}

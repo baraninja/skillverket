@@ -1,0 +1,146 @@
+id: feynman-technique
+area: learning-knowledge
+name:
+  sv: Feynmantekniken
+  en: Feynman Technique
+aka: [Feynman learning technique, explain-to-learn]
+summary:
+  sv: Lär dig ett ämne genom att förklara det med egna, enkla ord, hitta var förklaringen brister, gå tillbaka till källan och förklara igen – en populär studieteknik som bygger på att förklarandet avslöjar luckor.
+  en: Learn a subject by explaining it in your own plain words, finding where the explanation breaks down, going back to the source and explaining again – a popular study technique built on the idea that explaining exposes gaps.
+evidence:
+  type: popular
+  note:
+    sv: Feynmantekniken är en populärmodell. Den spreds från 2011 av Scott H. Young och har fått Richard Feynmans namn, men det finns inget belägg för att Feynman själv beskrev eller använde den som metod. Tekniken som helhet har inte prövats i kontrollerade studier. Dess kärna har däremot indirekt stöd. Forskning om illusionen av förklaringsdjup visar att människor tror att de förstår mer än de gör tills de försöker förklara steg för steg (Rozenblit och Keil 2002). Studier av självförklaring visar att elever som uppmanas att förklara för sig själva medan de läser förstår bättre (Chi med flera 1994). Dunlosky med flera (2013) bedömer självförklaring som en teknik med måttlig nytta. Att förklara är alltså rimligt stöd för lärande, men det ersätter inte att öva på att plocka fram kunskapen ur minnet.
+    en: The Feynman Technique is a popular model. Scott H. Young popularised it from 2011 and it carries Richard Feynman's name, but there is no evidence that Feynman himself described or used it as a method. The technique as a whole has not been tested in controlled studies. Its core has indirect support. Research on the illusion of explanatory depth shows that people believe they understand more than they do until they try to explain step by step (Rozenblit & Keil 2002). Studies of self-explanation show that students prompted to explain to themselves while reading understand better (Chi et al. 1994). Dunlosky et al. (2013) rate self-explanation as a technique of moderate utility. Explaining is therefore a reasonable aid to learning, but it does not replace practice in retrieving knowledge from memory.
+origin:
+  sv: Namnet anspelar på fysikern Richard P. Feynman (1918–1988), som var känd för sina klara förklaringar. Kollegan David Goodstein har återgett hur Feynman en gång inte lyckades förbereda en nybörjarföreläsning om ett ämne och drog slutsatsen att "vi förstår det inte riktigt" (Physics Today, 1989). Själva studietekniken i fyra steg spreds av bloggaren och författaren Scott H. Young från 2011 och har sedan återgetts i otaliga varianter.
+  en: The name refers to the physicist Richard P. Feynman (1918–1988), known for his clear explanations. His colleague David Goodstein recounted how Feynman once failed to prepare a freshman lecture on a topic and concluded that "we really don't understand it" (Physics Today, 1989). The four-step study technique itself was popularised by the blogger and author Scott H. Young from 2011 and has since been retold in countless variants.
+what:
+  sv: |
+    Feynmantekniken är ett sätt att studera där du förklarar ett begrepp med egna ord, som om du lärde ut det till någon som inte kan ämnet. Där förklaringen hackar – du tar till fackord du inte kan förklara, hoppar över ett steg eller inte kan ge ett exempel – har du hittat en lucka i din förståelse.
+
+    Du går då tillbaka till läroboken, föreläsningen eller källan, fyller luckan och förklarar igen, enklare och med ett eget exempel. Tekniken är ett verktyg för den som lär sig, inte en mall för att skriva texter åt andra.
+  en: |
+    The Feynman Technique is a way of studying in which you explain a concept in your own words, as if teaching someone new to the subject. Where the explanation stalls – you reach for jargon you cannot explain, skip a step or cannot give an example – you have found a gap in your understanding.
+
+    You then go back to the textbook, lecture or source, fill the gap and explain again, more simply and with an example of your own. The technique is a tool for the learner, not a template for writing texts for others.
+theory:
+  sv: |
+    Grunden är att förklarandet gör förståelsen synlig, för en själv. Människor överskattar regelmässigt hur väl de förstår hur saker fungerar; försöket att förklara steg för steg sänker den självskattade förståelsen och visar var den brister (illusionen av förklaringsdjup). Självförklaring – att förklara för sig själv varför ett steg följer av ett annat – hjälper eleven att koppla ny information till det hen redan kan och att upptäcka motsägelser.
+  en: |
+    The basis is that explaining makes understanding visible, to yourself. People routinely overestimate how well they understand how things work; trying to explain step by step lowers self-rated understanding and shows where it fails (the illusion of explanatory depth). Self-explanation – explaining to yourself why one step follows from another – helps learners connect new information to what they already know and notice contradictions.
+when:
+  sv:
+    - Du ska lära dig ett begrepp, en process eller ett samband och vill veta om du verkligen förstått det.
+    - Du förbereder dig för en tentamen, ett prov eller en muntlig redovisning.
+    - En ny medarbetare ska sätta sig in i regler, rutiner eller ett fackområde.
+    - Du ska förklara något för andra och vill först pröva din egen förståelse.
+  en:
+    - You are learning a concept, process or relationship and want to know whether you have really understood it.
+    - You are preparing for an exam, a test or an oral presentation.
+    - A new employee needs to get to grips with rules, routines or a specialist field.
+    - You are going to explain something to others and want to test your own understanding first.
+not_when:
+  sv:
+    - Du behöver komma ihåg många fakta, glosor eller detaljer – då är återhämtningsövning och utspridd repetition effektivare.
+    - Målet är en färdighet som måste övas i praktiken, som att köra bil eller samtala med en patient.
+    - Du vill att någon annan ska skriva en examinerande uppgift åt dig – tekniken handlar om ditt eget lärande.
+  en:
+    - You need to remember many facts, vocabulary items or details – retrieval practice and spaced repetition are more effective.
+    - The goal is a skill that must be practised for real, such as driving or talking with a patient.
+    - You want someone else to write a graded assignment for you – the technique is about your own learning.
+steps:
+  sv:
+    - Välj ett avgränsat begrepp och skriv vad du vill kunna förklara.
+    - Förklara det med egna ord, skriftligt eller högt, för en tänkt nybörjare – utan att titta i källan.
+    - Markera var förklaringen hackar – oförklarade fackord, hoppade steg, saknade exempel eller ett "det bara är så".
+    - Gå tillbaka till källan för just de luckorna och ta reda på vad som saknades.
+    - Förklara igen, enklare, med ett eget exempel eller en jämförelse – och säg var jämförelsen inte håller.
+    - Pröva förklaringen på en ny fråga eller ett nytt fall, och upprepa efter några dagar utan att titta.
+  en:
+    - Choose a well-defined concept and write down what you want to be able to explain.
+    - Explain it in your own words, in writing or aloud, to an imagined newcomer – without looking at the source.
+    - Mark where the explanation stalls – unexplained jargon, skipped steps, missing examples or an "it just is".
+    - Go back to the source for those gaps only and find out what was missing.
+    - Explain again, more simply, with an example or analogy of your own – and say where the analogy breaks.
+    - Test the explanation on a new question or case, and repeat after a few days without looking.
+examples:
+  - context: public
+    title:
+      sv: Ny handläggare lär sig skillnaden mellan allmän handling och sekretess
+      en: A new caseworker learns the difference between public documents and secrecy
+    text:
+      sv: En nyanställd handläggare på en förvaltning förklarar med egna ord vad en allmän handling är. Förklaringen hackar när hen ska säga när ett utkast blir en allmän handling. Hen går tillbaka till myndighetens rutin för just den frågan, förklarar igen med ett eget exempel och testar förklaringen på ett nytt fall som kollegan hittar på. Den juridiska bedömningen i verkliga ärenden görs fortfarande enligt rutinen och med stöd av jurist. (Fiktivt exempel.)
+      en: A newly hired caseworker in a local authority explains in their own words what a public document is. The explanation stalls at the question of when a draft becomes a public document. They go back to the authority's routine for that point only, explain again with an example of their own and test the explanation on a new case invented by a colleague. The legal assessment in real cases is still made according to the routine and with a lawyer's support. (Fictional example.)
+  - context: public
+    title:
+      sv: Gymnasieelev förbereder ett prov i biologi
+      en: An upper-secondary student prepares for a biology test
+    text:
+      sv: En elev förklarar fotosyntesen för en tänkt yngre kompis. Hon märker att hon kan säga "ljusreaktion" men inte vad som händer i den. Hon slår upp just det, förklarar igen med en jämförelse och övar sedan med några frågor som hon besvarar utan att titta i boken. (Fiktivt exempel.)
+      en: A student explains photosynthesis to an imagined younger friend. She notices she can say "light reaction" but not what happens in it. She looks up just that, explains again with an analogy and then practises with a few questions she answers without looking at the book. (Fictional example.)
+  - context: general
+    title:
+      sv: Ingenjör sätter sig in i ett nytt statistiskt begrepp
+      en: An engineer gets to grips with a new statistical concept
+    text:
+      sv: En ingenjör som ska läsa en utvärdering förklarar för sig själv vad ett konfidensintervall är. När hen inte kan säga vad 95 procent avser går hen tillbaka till källan och upptäcker att hen blandat ihop intervallet med sannolikheten att ett visst värde är sant.
+      en: An engineer about to read an evaluation explains to themselves what a confidence interval is. Unable to say what the 95 per cent refers to, they go back to the source and discover they had confused the interval with the probability that a particular value is true.
+limitations:
+  sv:
+    - Tekniken som helhet saknar egen effektforskning; stödet är indirekt.
+    - En flytande förklaring kan ändå vara fel. Den som lär sig behöver kontrollera mot en källa, inte bara mot sin egen känsla.
+    - Förenkling och jämförelser kan förvränga – en förklaring för nybörjare måste fortfarande vara korrekt.
+    - Förklarande ger förståelse men inte automatiskt långsiktigt minne; kombinera med återhämtningsövning och utspridd repetition.
+    - Fungerar sämre för rena fakta och för praktiska färdigheter.
+  en:
+    - The technique as a whole has no effect research of its own; the support is indirect.
+    - A fluent explanation can still be wrong. Learners need to check against a source, not just against their own feeling.
+    - Simplification and analogies can distort – an explanation for newcomers must still be correct.
+    - Explaining builds understanding but not automatically long-term memory; combine with retrieval practice and spaced repetition.
+    - Works less well for pure facts and for practical skills.
+misreadings:
+  sv:
+    - "\"Feynman uppfann tekniken.\" Den är en modern studieteknik (från 2011) som fått hans namn. Det mest belagda är Goodsteins återgivning av hur Feynman ville kunna förklara på nybörjarnivå."
+    - "\"If you can't explain it simply, you don't understand it well enough\" är inte ett belagt citat från Feynman (eller Einstein)."
+    - "\"Förklara för ett barn\" betyder inte att allt fackinnehåll ska bort. Målet är en begriplig och korrekt förklaring för en nybörjare."
+    - Tekniken är inte att någon annan – en lärare eller en AI – förklarar åt dig. Det är du som förklarar.
+  en:
+    - "\"Feynman invented the technique.\" It is a modern study technique (from 2011) named after him. The best-documented link is Goodstein's account of Feynman wanting to explain at freshman level."
+    - "\"If you can't explain it simply, you don't understand it well enough\" is not a sourced quotation from Feynman (or Einstein)."
+    - "\"Explain it to a child\" does not mean removing all technical content. The aim is an understandable and correct explanation for a newcomer."
+    - The technique is not someone else – a teacher or an AI – explaining to you. You do the explaining.
+complementary:
+  - method: retrieval-practice
+    why:
+      sv: Förklarandet ger förståelse; återhämtningsövning gör att kunskapen sitter kvar.
+      en: Explaining builds understanding; retrieval practice makes the knowledge stick.
+  - method: spaced-repetition
+    why:
+      sv: Upprepa förklaringen efter några dagar för att se om förståelsen håller över tid.
+      en: Repeat the explanation after a few days to see whether the understanding holds over time.
+  - method: concept-mapping
+    why:
+      sv: När luckorna gäller hur begreppen hänger ihop snarare än vad de betyder.
+      en: When the gaps concern how concepts relate rather than what they mean.
+  - method: feynman-review
+    why:
+      sv: När målet är att granska någon annans text för klarhet, inte att själv lära sig.
+      en: When the goal is to review someone else's text for clarity, not to learn yourself.
+skills: [feynman-tutor]
+sources: [young-2011-feynman-technique, rozenblit-keil-2002-explanatory-depth, chi-1994-self-explanations, dunlosky-2013-learning-techniques, goodstein-1989-feynman-teacher]
+reading: [quote-investigator-2024-questions-answers]
+example_prompts:
+  sv:
+    - Jag vill lära mig vad ett konfidensintervall är – låt mig förklara och säg var jag har luckor.
+    - Hjälp mig att plugga inför tentan i förvaltningsrätt med Feynmantekniken.
+    - Jag ska introducera nya kollegor i vår rutin för avvikelser. Kan du pröva om jag själv förstår den?
+  en:
+    - I'll explain how vaccines work – find the gaps in my explanation.
+    - Coach me through the Feynman Technique for supply and demand.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

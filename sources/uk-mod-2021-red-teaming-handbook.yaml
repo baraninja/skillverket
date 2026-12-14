@@ -1,0 +1,22 @@
+id: uk-mod-2021-red-teaming-handbook
+title: Red Teaming Handbook (3rd edition)
+author_org: UK Ministry of Defence, Development, Concepts and Doctrine Centre (DCDC)
+url: https://www.gov.uk/government/publications/a-guide-to-red-teaming
+type: metodhandbok
+normative_status: officiell-rekommendation
+published: '2021'
+version: 3rd edition, dated 25 June 2021
+license_or_reuse: 'Crown copyright. Not under the Open Government Licence: the conditions of release restrict reproduction to UK government and MOD use unless authorised. Summarise in own words; do not reproduce text, tables or templates.'
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- red-team-reviewer
+- cognitive-bias-reviewer
+supports_claims:
+- Defines red teaming as the independent application of structured, creative and critical thinking techniques to help the end user make a better-informed decision or produce a more robust product
+- Distinguishes a red team (challenges an organisation's plans, ideas and assumptions), a red cell (adopts the viewpoint of an adversary or stakeholder) and a "red team mindset" (fast techniques used routinely)
+- Red teams need a sponsor who sets the question and is prepared to act on findings; external red teams can be resented, used for "hatchet jobs", and are resource-hungry
+- Techniques include assumptions checks, devil's advocacy, analysis of competing hypotheses, argument mapping, alternative futures, pre-mortem analysis and red cells; findings should be fair, non-personal and constructive
+- Warns that a devil's advocate role paid only lip service can increase confidence in a flawed plan because it appears to have been tested
+limitations: Doctrine-style guidance for defence and government, based on practice and selected literature, not an evaluation of effectiveness. The foreword opens with a quotation attributed to Einstein that has no documented source.
+verification_status: verified

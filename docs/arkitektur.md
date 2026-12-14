@@ -7,7 +7,7 @@
   KÄLLA          │ skills/<kategori>/<id>/  SKILL.md · metadata.yaml ·        │
   (redigeras)    │                          references/ · templates/ ·        │
                  │                          examples/ · scripts/ · tests/     │
-                 │ shared/policies/   sources/   registry/*.yaml   schemas/   │
+                 │ methods/  shared/policies/  sources/  registry/  schemas/  │
                  └───────────────┬──────────────────────────────────────────┘
                                  │  python -m tooling.skillverket validate
                                  ▼
@@ -41,11 +41,13 @@ Arkitekturbesluten finns som korta ADR:er i `docs/adr/`. Här är de viktigaste:
 6. **Statisk webbplats utan ramverk** ([ADR-0006](adr/0006-statisk-webbplats.md)). Webbplatsen är ren HTML och CSS plus en liten JavaScript-fil för sökning, genererad från registret. Den har inga byggberoenden, kräver minimalt underhåll och driftsätts som statiska filer på Cloudflare Workers Static Assets ([drift](drift-cloudflare.md)). Den fungerar utan JavaScript och är tillgänglig.
 7. **Status kräver belägg** ([ADR-0007](adr/0007-status-kraver-belagg.md)). Statusnivåer kontrolleras maskinellt mot testresultat, granskningsprotokoll och plattformsprotokoll.
 8. **Kanaler.** Den stabila kanalen innehåller skills med minst status `strukturellt-verifierad` och utan valideringsfel. Den experimentella kanalen (`--channel experimental`) innehåller även skills under utveckling och byggs bara till `dist/`.
+9. **Metodbiblioteket: metodpost och skill är skilda saker** ([ADR-0009](adr/0009-metodbibliotek.md)). En metod beskrivs en gång i `methods/<id>.yaml` (svenska och engelska) och genomförs av en eller flera skills, nya engelska skills i kategorin `method-library` eller befintliga svenska skills. Metodsidor, `methods.json`, `docs/metodbibliotek.md` och en genererad verktygslåda per metodområde byggs från metodposterna. Engelska skills får `references/skillverket-principles.md` och `references/sources.md` injicerade.
 
 ## Plugin-indelning
 
 - **En plugin per kategori**, till exempel `research-analysis` och `public-administration`.
 - **En plugin per verktygslåda** (`registry/collections.yaml`), till exempel `utredarens-verktygslada`.
+- **En plugin per metodområde** (`<område>-toolbox`), genererad från metodposterna i `methods/` (ADR-0009).
 - **`skillverket-forvaltning`** innehåller interna förvaltningsskills. Den ingår inte i den publika katalogen.
 
 En skill kan ingå i flera plugins. Innehållet kopieras vid bygget och dupliceras aldrig i källan. I Claude Code får skills namnrymd per plugin (`plugin:skill`), så dubbletter krockar inte.
@@ -84,6 +86,7 @@ Demonstrationer (`tests/demo.yaml`) körs i det byggda CLI-paketet av `skillverk
 | `tooling/skillverket/platforms.py` | Plattformsadaptrar och marketplace-manifest |
 | `tooling/skillverket/docsgen.py` | Genererade dokument (upstream, notices, katalog, kompatibilitet) |
 | `tooling/skillverket/website.py` | Statisk webbplats |
+| `tooling/skillverket/methodsite.py` | Metodbibliotekets sidor på svenska och engelska (ADR-0009) |
 | `tooling/skillverket/evaluate.py` | Funktionella och jämförande modelltester |
 | `tooling/skillverket/watch.py` | Bevakning av upstream, länkar och källor |
 | `tooling/skillverket/profiles.py` | Exportprofiler per plattformsgrupp: filurval, filtyper och gränser (ADR-0008) |

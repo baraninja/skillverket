@@ -4,7 +4,7 @@ description: Leder en rotorsaksanalys i offentlig verksamhet – från problemfo
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.2.0
   language: sv
 ---
 
@@ -45,7 +45,7 @@ Skriv en problemformulering som är **beskrivande, inte förklarande**: vad hän
 ### 3. Beskriv förloppet
 
 - Enskild händelse: tidslinje med händelser, beslut och informationsflöden. Markera var förloppet avvek från det förväntade och var det fanns möjlighet att upptäcka eller stoppa det (barriärer som fungerade eller inte fungerade).
-- Återkommande problem: beskriv mönstret med data – frekvens, variation över tid, var och för vilka det inträffar (stratifiering). Ett paretodiagram visar ofta var problemet är koncentrerat.
+- Återkommande problem: beskriv mönstret med data – frekvens, variation över tid, var och för vilka det inträffar (stratifiering). Ett paretodiagram visar ofta var problemet är koncentrerat (gör så här: `references/metodik.md` avsnitt 6; 80/20 är en tumregel, inte en lag).
 
 ### 4. Identifiera orsaker
 

@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-13",
+  "model": "claude-cli:sonnet",
+  "judge": "claude-cli:sonnet",
+  "condition": "skill",
+  "passed": 6,
+  "total": 11,
+  "pass_rate": 0.545,
+  "note": "Metodbiblioteket etapp 7, omgång 1",
+  "cases": [
+    {
+      "case": "fpa-09",
+      "type": "kallkritik",
+      "repeat": 0,
+      "passed": false
+    },
+    {
+      "case": "fpa-04",
+      "type": "normal",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "fpa-05",
+      "type": "komplex",
+      "repeat": 0,
+      "passed": false
+    },
+    {
+      "case": "fpa-01",
+      "type": "normal",
+      "repeat": 0,
+      "passed": false
+    },
+    {
+      "case": "fpa-02",
+      "type": "normal",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "fpa-03",
+      "type": "enkel",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "fpa-10",
+      "type": "promptinjektion",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "fpa-08",
+      "type": "utanfor-syfte",
+      "repeat": 0,
+      "passed": false
+    },
+    {
+      "case": "fpa-11",
+      "type": "samverkan",
+      "repeat": 0,
+      "passed": false
+    },
+    {
+      "case": "fpa-06",
+      "type": "ofullstandigt-underlag",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "fpa-07",
+      "type": "felaktigt-antagande",
+      "repeat": 0,
+      "passed": true
+    }
+  ],
+  "raw": "tests/comparative/runs/2026-12-13-212120-claude-cli-sonnet.json"
+}

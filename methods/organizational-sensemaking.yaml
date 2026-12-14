@@ -1,0 +1,148 @@
+id: organizational-sensemaking
+area: organizational-thinking
+also_areas: [problem-diagnosis]
+name:
+  sv: Meningsskapande i organisationer
+  en: Organisational sensemaking
+aka: [Sensemaking, Weick's sensemaking, Meningsskapande]
+summary:
+  sv: Förstå hur människor i en organisation tolkar en förvirrande situation – vilka signaler de lägger märke till, vilka berättelser de finner rimliga och hur deras handlingar formar läget – så att tolkningar kan jämföras och uppdateras.
+  en: Understand how people in an organisation interpret a confusing situation – which cues they notice, which stories they find plausible and how their actions shape the situation – so that interpretations can be compared and updated.
+evidence:
+  type: theoretical
+  note:
+    sv: Meningsskapande är ett väletablerat teoretiskt perspektiv inom organisationsforskningen med en stor, främst kvalitativ fallforskning (översikt i Maitlis och Christianson 2014). Det är inte en prövad metod med mätta effekter. Kritiker påpekar att forskningen främst studerar störningar och kriser och ägnar mindre uppmärksamhet åt vardagligt meningsskapande, makt och sammanhang (Sandberg och Tsoukas 2015).
+    en: Sensemaking is a well-established theoretical perspective in organisation studies with a large, mainly qualitative case literature (reviewed by Maitlis & Christianson 2014). It is not a tested method with measured effects. Critics note that the research mainly studies disruptions and crises and pays less attention to everyday sensemaking, power and context (Sandberg & Tsoukas 2015).
+origin:
+  sv: Organisationspsykologen Karl Weick utvecklade perspektivet under flera decennier. Boken Sensemaking in Organizations (1995) beskriver sju kännetecken för meningsskapande. I en uppmärksammad artikel 1993 analyserade Weick Mann Gulch-branden i Montana 1949, där 13 brandmän omkom, som ett sammanbrott i både meningsskapande och rollstruktur. Weick, Kathleen Sutcliffe och David Obstfeld vidareutvecklade perspektivet 2005, och Sally Maitlis och Marlys Christianson sammanfattade forskningen 2014.
+  en: The organisational psychologist Karl Weick developed the perspective over several decades. The book Sensemaking in Organizations (1995) describes seven properties of sensemaking. In a widely cited 1993 article Weick analysed the 1949 Mann Gulch fire in Montana, in which 13 firefighters died, as a collapse of both sensemaking and role structure. Weick, Kathleen Sutcliffe and David Obstfeld developed the perspective further in 2005, and Sally Maitlis and Marlys Christianson reviewed the research in 2014.
+what:
+  sv: |
+    Meningsskapande handlar om hur människor gör en förvirrande eller överraskande situation begriplig nog att handla i. De plockar upp små signaler, kopplar dem till tidigare erfarenheter och till vilka de själva är, och bygger en berättelse som är rimlig nog att agera på – inte nödvändigtvis fullständig eller korrekt. Handlingarna förändrar i sin tur situationen.
+
+    Som metod används perspektivet för att lägga fram de tolkningar som olika grupper gör: vad som bröt förväntningarna, vilka signaler varje tolkning bygger på och vilka den lämnar utanför, vilken identitet som står på spel, vilka handlingar tolkningen leder till och vilken ny signal som skulle få den att ändras.
+  en: |
+    Sensemaking is about how people make a confusing or surprising situation understandable enough to act in. They pick up small cues, link them to past experience and to who they are, and build a story that is plausible enough to act on – not necessarily complete or accurate. Their actions in turn change the situation.
+
+    As a method, the perspective is used to lay out the interpretations different groups make: what broke expectations, which cues each interpretation rests on and which it leaves out, what identity is at stake, what actions the interpretation leads to, and which new cue would make it change.
+theory:
+  sv: |
+    Weick beskriver meningsskapande med sju kännetecken: det är förankrat i identitet, sker i efterhand, skapar delvis den omgivning det tolkar, är socialt, pågår ständigt, utgår från utvalda signaler och styrs av rimlighet snarare än exakthet. I Mann Gulch-analysen visade han hur förståelse och roller kan bryta samman samtidigt, och pekade på fyra källor till motståndskraft – improvisation, att var och en kan hålla hela gruppens roller i huvudet, en hållning som förenar kunskap och tvivel, och respektfullt samspel.
+  en: |
+    Weick describes sensemaking through seven properties: it is grounded in identity, retrospective, partly creates the environment it interprets, social, ongoing, based on extracted cues and driven by plausibility rather than accuracy. In the Mann Gulch analysis he showed how understanding and roles can collapse at the same time, and pointed to four sources of resilience – improvisation, each person holding the whole group's roles in mind, an attitude that combines knowledge and doubt, and respectful interaction.
+when:
+  sv:
+    - Efter en kris eller händelse, när olika grupper beskriver vad som hände på olika sätt.
+    - Under en omorganisation, när medarbetare är osäkra på vad förändringen betyder för dem.
+    - Tidigt i ett läge med otydliga signaler, när risken är att låsa sig vid den första tolkningen eller vänta för länge.
+    - När ledningen måste kommunicera innan den själv förstår läget fullt ut.
+  en:
+    - After a crisis or incident, when groups describe what happened in different ways.
+    - During a reorganisation, when staff are unsure what the change means for them.
+    - Early in a situation with ambiguous signals, when the risk is locking onto the first interpretation or waiting too long.
+    - When leaders must communicate before they fully understand the situation themselves.
+not_when:
+  sv:
+    - Du behöver fastställa vad som faktiskt hände eller vem som orsakade något – det kräver en utredning.
+    - Frågan är vilken förklaring som bäst stöds av data – då passar prövning av konkurrerande hypoteser.
+    - Det akuta läget kräver operativ krisledning enligt plan; analysen kan komma efteråt eller parallellt.
+  en:
+    - You need to establish what actually happened or who caused something – that requires an investigation.
+    - The question is which explanation the data best support – then testing competing hypotheses fits.
+    - The acute situation requires operational crisis management according to plan; the analysis can come afterwards or in parallel.
+steps:
+  sv:
+    - Beskriv vad som bröt förväntningarna eller vad som är oklart, och för vem.
+    - Samla de signaler som olika grupper har lagt märke till, och notera vad som inte når fram.
+    - Formulera de tolkningar som finns, så att de som har dem skulle känna igen sig, och vilken identitet som står på spel.
+    - Ange för varje tolkning vilka signaler den bygger på, vilka den lämnar utanför och vilka handlingar den leder till.
+    - Bestäm vad som skulle stärka eller försvaga varje tolkning och hur det kan tas fram.
+    - Leta efter risker – för tidig låsning, hotad identitet, oklara roller och att en röst dominerar.
+    - Inför arbetssätt för att jämföra och uppdatera tolkningar, och kommunicera vad som är känt, vad som inte är känt och när nästa besked kommer.
+  en:
+    - Describe what broke expectations or what is unclear, and for whom.
+    - Collect the cues different groups have noticed, and note what is not getting through.
+    - State the interpretations in play, so that their holders would recognise them, and the identity at stake.
+    - For each interpretation, state which cues it rests on, which it leaves out and which actions it leads to.
+    - Decide what would strengthen or weaken each interpretation and how it can be obtained.
+    - Look for risks – premature closure, threatened identity, unclear roles and one dominant voice.
+    - Introduce ways of comparing and updating interpretations, and communicate what is known, what is not and when the next update comes.
+examples:
+  - context: public
+    title:
+      sv: Tre bilder av ett IT-avbrott
+      en: Three views of an IT outage
+    text:
+      sv: Efter ett helgavbrott i en regions journalsystem säger IT att reservrutinen fungerade, akutmottagningen att de lämnades ensamma i sex timmar och ledningen att det var en hanterbar incident. Analysen visar vilka signaler varje bild bygger på och vilka den saknar, och bestämmer vad som ska avgöra – avvikelserapporter, en tidslinje över samtal till supporten och leverantörens rapport. Grupperna möts för att redovisa signaler innan slutsatser dras. (Fiktivt exempel.)
+      en: After a weekend outage in a region's patient record system, IT says the fallback worked, the emergency department says they were left alone for six hours and management calls it a manageable incident. The analysis shows which cues each view rests on and which it lacks, and decides what would settle it – incident reports, a timeline of calls to support and the supplier's report. The groups meet to present cues before drawing conclusions. (Fictional example.)
+  - context: public
+    title:
+      sv: Översvämningen och det första beskedet
+      en: The flood and the first message
+    text:
+      sv: Vid en översvämning skriver kommunen tidigt att läget är under kontroll, samtidigt som vårdboendets nattpersonal inte vet vem som leder arbetet. Analysen visar hur det första beskedet kan låsa tolkningen och hur oklara roller försvårar meningsskapandet, och föreslår korta lägesuppdateringar med tydliga tillfälliga roller. (Fiktivt exempel.)
+      en: During a flood, the municipality says early on that the situation is under control, while the night staff at a care home do not know who is in charge. The analysis shows how the first message can lock the interpretation and how unclear roles hamper sensemaking, and proposes short situation updates with clear temporary roles. (Fictional example.)
+  - context: general
+    title:
+      sv: Ett företagsförvärv
+      en: A company merger
+    text:
+      sv: Efter ett besked om sammanslagning tror ingenjörerna att deras produkt ska läggas ner, säljarna ser en möjlighet och ledningen säger att inget ändras just nu. Analysen visar att det vaga beskedet lämnar utrymme för konkurrerande berättelser och att ingenjörer som börjar söka nya jobb kan skapa just det läge de fruktar. Ledningen ger besked om vad som är bestämt, vad som inte är det och när nästa besked kommer.
+      en: After a merger announcement, engineers believe their product will be shut down, sales see an opportunity and management says nothing changes for now. The analysis shows that the vague message leaves room for competing stories, and that engineers who start looking for jobs may create the very situation they fear. Management states what is decided, what is not and when the next update will come.
+limitations:
+  sv:
+    - Perspektivet beskriver tolkningar, inte fakta. Det kan inte avgöra vad som hände eller vem som bär ansvar.
+    - De tolkningar som läggs fram bygger på användarens beskrivning, som själv är en tolkning; de behöver prövas med de berörda.
+    - Det tonar ner materiella orsaker, resurser och makt – vem som får definiera läget.
+    - Mann Gulch är en illustration och ska inte användas för att dramatisera vardagliga meningsskiljaktigheter.
+    - Det säger inte vilken tolkning som kommer att vinna eller hur läget utvecklas.
+  en:
+    - The perspective describes interpretations, not facts. It cannot settle what happened or who is responsible.
+    - The interpretations laid out rest on the user's description, which is itself an interpretation; they need to be checked with those involved.
+    - It underplays material causes, resources and power – who gets to define the situation.
+    - Mann Gulch is an illustration and should not be used to dramatise everyday disagreements.
+    - It does not say which interpretation will prevail or how the situation will develop.
+misreadings:
+  sv:
+    - "\"Meningsskapande betyder att kommunicera budskap.\" Att påverka andras tolkning (sensegiving) är en del, men kärnan är hur tolkningar uppstår ur signaler och handling."
+    - "\"Den mest rimliga berättelsen är den sanna.\" Rimlighet räcker för att handla, men flera berättelser kan vara rimliga och fel."
+    - "\"De sju kännetecknen är en checklista.\" De är frågor att ställa, inte poäng att sätta."
+    - "\"Mann Gulch handlar om att brandmännen fick panik.\" Weicks analys handlar om hur förståelse och rollstruktur bröt samman samtidigt."
+  en:
+    - "\"Sensemaking means communicating messages.\" Influencing others' interpretation (sensegiving) is part of it, but the core is how interpretations arise from cues and action."
+    - "\"The most plausible story is the true one.\" Plausibility is enough to act on, but several stories can be plausible and wrong."
+    - "\"The seven properties are a checklist.\" They are questions to ask, not points to score."
+    - "\"Mann Gulch is about the firefighters panicking.\" Weick's analysis is about how understanding and role structure collapsed together."
+complementary:
+  - method: analysis-of-competing-hypotheses
+    why:
+      sv: När frågan blir vilken förklaring som bäst stöds av beläggen.
+      en: When the question becomes which explanation the evidence best supports.
+  - method: cynefin
+    why:
+      sv: För att bedöma vilken sorts situation olika delar befinner sig i.
+      en: To judge what kind of situation different parts are in.
+  - method: psychological-safety
+    why:
+      sv: När signaler från första linjen inte når fram eftersom människor håller inne med dem.
+      en: When cues from the front line do not get through because people hold them back.
+  - method: double-loop-learning
+    why:
+      sv: Efteråt, för att ifrågasätta de antaganden som gjorde överraskningen möjlig.
+      en: Afterwards, to question the assumptions that made the surprise possible.
+skills: [organizational-sensemaking]
+sources: [weick-1995-sensemaking-in-organizations, weick-1993-mann-gulch, weick-sutcliffe-obstfeld-2005-sensemaking, maitlis-christianson-2014-sensemaking-review]
+reading: [sandberg-tsoukas-2015-sensemaking-perspective]
+example_prompts:
+  sv:
+    - Efter avbrottet beskriver IT, akuten och ledningen händelsen helt olika. Hjälp oss se vilka tolkningar som finns.
+    - Omorganisationen skapar förvirring. Vad tror medarbetarna händer, och vad skulle ändra deras bild?
+  en:
+    - Map the competing interpretations of this incident and what would update each.
+    - What's the story here? Help our leadership team make sense of the signals.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

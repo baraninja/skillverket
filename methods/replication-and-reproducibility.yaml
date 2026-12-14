@@ -1,0 +1,150 @@
+id: replication-and-reproducibility
+area: scientific-methods
+name:
+  sv: Replikering och reproducerbarhet
+  en: Replication and reproducibility
+aka: [Replikerbarhet, Replicability, Reproducerbarhet, Robusthet, Robustness, Replication crisis, Replikeringskrisen, Open science, Öppen vetenskap]
+summary:
+  sv: Bedöm hur mycket ett forskningsresultat går att lita på genom att skilja mellan reproducerbarhet, robusthet och replikerbarhet, pröva varningssignaler i den ursprungliga studien och väga in om resultatet har upprepats av andra.
+  en: Judge how far a research finding can be trusted by distinguishing reproducibility, robustness and replicability, checking warning signs in the original study and weighing whether others have repeated the result.
+evidence:
+  type: empirical
+  note:
+    sv: Att många publicerade resultat inte går att upprepa är belagt i stora, systematiska replikeringsprojekt – till exempel upprepades 100 psykologistudier och bara 36 procent av replikeringarna gav statistiskt signifikanta resultat, mot 97 procent av originalen (Open Science Collaboration 2015) – och i studier där många analytiker fick samma data och kom till olika slutsatser (Silberzahn m.fl. 2018). Mekanismerna bakom – publiceringsbias, låg statistisk styrka och outtalad analytisk flexibilitet – är belagda i simuleringar och jämförande studier (Simmons m.fl. 2011; Scheel m.fl. 2021). Hur stor andelen icke-replikerbara resultat är varierar mellan forskningsfält och mellan sätt att mäta replikering, och siffrorna är omdiskuterade. Varningssignalerna som granskningen använder är empiriskt grundade, men själva granskningssättet i Skillverket har inte prövats i kontrollerade studier.
+    en: That many published findings cannot be repeated is documented in large, systematic replication projects – for example, 100 psychology studies were repeated and only 36 per cent of the replications gave statistically significant results, against 97 per cent of the originals (Open Science Collaboration 2015) – and in studies where many analysts were given the same data and reached different conclusions (Silberzahn et al. 2018). The mechanisms behind this – publication bias, low statistical power and undisclosed analytic flexibility – are documented in simulations and comparative studies (Simmons et al. 2011; Scheel et al. 2021). How large the share of non-replicable findings is varies between fields and between ways of measuring replication, and the figures are debated. The warning signs used in the review are empirically grounded, but Skillverket's review procedure itself has not been tested in controlled studies.
+origin:
+  sv: Kravet att resultat ska kunna upprepas är lika gammalt som den experimentella vetenskapen, men frågan fick nytt fokus kring 2010. John Ioannidis essä "Why most published research findings are false" (PLoS Medicine 2005) visade med en modell hur små studier, små effekter, många prövade samband, flexibla analyser och intressen gör att en stor del av publicerade fynd kan vara falska. Simmons, Nelson och Simonsohn (2011) visade att outtalad flexibilitet i datainsamling och analys kan göra nästan vad som helst statistiskt signifikant. Open Science Collaboration (2015) och senare projekt upprepade systematiskt publicerade studier. Förregistrering och registrerade rapporter (Chambers 2013) växte fram som motåtgärder. National Academies of Sciences, Engineering, and Medicine sammanfattade begreppen och läget i rapporten Reproducibility and Replicability in Science (2019).
+  en: The demand that results can be repeated is as old as experimental science, but the question gained new focus around 2010. John Ioannidis's essay "Why most published research findings are false" (PLoS Medicine 2005) used a model to show how small studies, small effects, many tested relationships, flexible analyses and interests can make a large share of published findings false. Simmons, Nelson and Simonsohn (2011) showed that undisclosed flexibility in data collection and analysis can make almost anything statistically significant. The Open Science Collaboration (2015) and later projects systematically repeated published studies. Pre-registration and Registered Reports (Chambers 2013) emerged as countermeasures. The US National Academies of Sciences, Engineering, and Medicine summarised the concepts and the state of knowledge in Reproducibility and Replicability in Science (2019).
+what:
+  sv: |
+    Tre frågor blandas ofta ihop. *Reproducerbarhet*: får man samma resultat om man kör samma analys på samma data? *Robusthet*: håller slutsatsen om man gör andra rimliga analysval med samma data? *Replikerbarhet*: får en ny studie, med nya data och samma fråga, ett förenligt resultat? Till det kommer *generaliserbarhet* – gäller resultatet i andra grupper och miljöer? Ett resultat kan klara en av frågorna men inte de andra, och begreppen används olika i olika fält, så det lönar sig att säga vilken fråga som ställs.
+
+    Metoden används för att bedöma hur mycket vikt ett enskilt resultat tål – till exempel en studie som ett beslut, en reform eller en kampanj vilar på. Den granskar varningssignaler i originalstudien (liten studie, överraskande stor effekt, många utfall, flexibel analys, ingen förregistrering, intressen), om data och kod finns tillgängliga, och om andra har upprepat resultatet. Utfallet är en bedömning i ord av hur långt resultatet bär och vad som skulle öka tilliten.
+  en: |
+    Three questions are often confused. *Reproducibility*: do you get the same result if you run the same analysis on the same data? *Robustness*: does the conclusion hold if other reasonable analysis choices are made with the same data? *Replicability*: does a new study, with new data and the same question, get a consistent result? Added to these is *generalisability* – does the result hold in other groups and settings? A finding can pass one of these tests but not the others, and the terms are used differently in different fields, so it pays to say which question is being asked.
+
+    The method is used to judge how much weight a single finding can bear – for example a study that a decision, a reform or a campaign rests on. It checks warning signs in the original study (small study, surprisingly large effect, many outcomes, flexible analysis, no pre-registration, interests), whether data and code are available, and whether others have repeated the result. The outcome is a judgement in words of how far the finding carries and what would increase confidence in it.
+theory:
+  sv: |
+    Ett p-värde under 0,05 säger inte hur sannolikt det är att resultatet är sant. Det beror också på hur stor statistisk styrka studien hade, hur troligt sambandet var från början och hur mycket utrymme det fanns att välja analyser och utfall i efterhand (forskarens frihetsgrader). När tidskrifter främst publicerar positiva resultat blir de publicerade effekterna systematiskt för stora – därför krymper de ofta vid replikering. Förregistrering skiljer prövning av hypoteser från utforskande analys och gör flexibiliteten synlig; registrerade rapporter tar dessutom bort publiceringsbiasen genom att studien antas innan resultaten finns. Replikering är en fråga om grad: ett enskilt misslyckat försök kan bero på slump, skillnader i genomförande eller dolda förutsättningar, och bör vägas samman med hela beläggsbilden.
+  en: |
+    A p-value below 0.05 does not say how likely it is that the finding is true. That also depends on the study's statistical power, how plausible the relationship was to begin with and how much room there was to choose analyses and outcomes after the fact (researcher degrees of freedom). When journals mainly publish positive results, published effects become systematically too large – which is why they often shrink on replication. Pre-registration separates hypothesis testing from exploratory analysis and makes flexibility visible; Registered Reports also remove publication bias by accepting the study before the results exist. Replication is a matter of degree: a single failed attempt may be due to chance, differences in how the study was carried out or hidden conditions, and should be weighed together with the whole body of evidence.
+when:
+  sv:
+    - Ett beslut, en reform eller en kampanj motiveras med en eller ett par studier.
+    - Ett resultat är överraskande, stort eller "för bra för att vara sant".
+    - Du ska använda en extern utvärdering eller en forskningsrapport som underlag och vill veta hur mycket den tål.
+    - Du planerar en egen studie eller analys och vill att den ska gå att upprepa och granska.
+  en:
+    - A decision, reform or campaign is justified by one or two studies.
+    - A finding is surprising, large or "too good to be true".
+    - You are about to use an external evaluation or research report as evidence and want to know how much weight it can bear.
+    - You are planning your own study or analysis and want it to be repeatable and checkable.
+not_when:
+  sv:
+    - När en hel forskningsöversikt ska graderas – använd evidensgradering.
+    - När frågan är om en enskild studies design kan bära slutsatsen – det är granskning av forskningsdesign.
+    - För att avfärda ett resultat bara för att det inte har replikerats ännu – avsaknad av replikering är inte ett belägg för att resultatet är fel.
+  en:
+    - When a whole body of research is to be graded – use evidence grading.
+    - When the question is whether a single study's design can carry its conclusion – that is a research design review.
+    - To dismiss a finding just because it has not been replicated yet – absence of replication is not evidence that the finding is wrong.
+steps:
+  sv:
+    - Formulera resultatet och vad som vilar på det – vilket beslut, och hur dyrt blir det om resultatet inte håller?
+    - Bestäm vilken fråga som gäller – reproducerbarhet (samma data, samma analys), robusthet (samma data, andra rimliga analyser), replikerbarhet (nya data) eller generaliserbarhet (nya grupper och miljöer).
+    - Kontrollera förutsättningarna för reproduktion – finns data, kod, analysplan och tillräckligt detaljerad metodbeskrivning?
+    - Gå igenom varningssignaler i originalstudien – storlek och styrka, effektens rimlighet, antal utfall och analyser, tecken på flexibilitet, förregistrering och om den följdes, intressen.
+    - Sök efter replikeringar och sammanställningar – är de oberoende, direkta eller begreppsliga, och vad visade de i effektstorlek, inte bara signifikans?
+    - Bedöm ett eventuellt misslyckat försök på samma sätt – hade replikeringen styrka nog, och skilde sig genomförande eller sammanhang?
+    - Formulera en slutsats i ord om hur mycket resultatet bär för det aktuella beslutet, och vad som skulle öka tilliten.
+  en:
+    - State the finding and what rests on it – which decision, and how costly is it if the finding does not hold?
+    - Decide which question applies – reproducibility (same data, same analysis), robustness (same data, other reasonable analyses), replicability (new data) or generalisability (new groups and settings).
+    - Check the preconditions for reproduction – are data, code, an analysis plan and a sufficiently detailed method description available?
+    - Go through warning signs in the original study – size and power, plausibility of the effect, number of outcomes and analyses, signs of flexibility, pre-registration and whether it was followed, interests.
+    - Look for replications and syntheses – are they independent, direct or conceptual, and what did they show in effect size, not just significance?
+    - Appraise any failed replication the same way – did it have enough power, and did implementation or context differ?
+    - State a conclusion in words on how much the finding can bear for the decision at hand, and what would increase confidence.
+examples:
+  - context: public
+    title:
+      sv: En enda studie bakom ett nytt arbetssätt
+      en: A single study behind a new way of working
+    text:
+      sv: En regions förvaltning föreslår att alla vårdcentraler ska införa korta motiverande samtal om fysisk aktivitet, med hänvisning till en utländsk studie med 60 deltagare som visade en stor effekt på vikt efter sex månader. Granskningen visar att studien inte var förregistrerad, att den redovisade ett av fem mätta utfall och att effekten är mycket större än i närliggande studier. Ingen oberoende replikering finns. Slutsatsen blir att resultatet är en intressant signal men inte bär ett beslut om införande i hela regionen; förslaget blir ett stegvis införande med uppföljning och en sökning efter systematiska översikter. (Fiktivt exempel.)
+      en: A regional health administration proposes that all primary care centres introduce brief motivational conversations about physical activity, citing a foreign study with 60 participants that showed a large effect on weight after six months. The review shows that the study was not pre-registered, that it reported one of five measured outcomes and that the effect is much larger than in related studies. No independent replication exists. The conclusion is that the finding is an interesting signal but does not carry a decision to roll out across the whole region; the proposal becomes a phased introduction with follow-up and a search for systematic reviews. (Fictional example.)
+  - context: public
+    title:
+      sv: En robust studie klarar granskningen
+      en: A robust study passes the review
+    text:
+      sv: En kommun vill använda en stor, förregistrerad studie med öppna data om sms-påminnelser för att minska uteblivna besök. Resultatet har upprepats i två andra länder med liknande effektstorlek. Granskningen bekräftar att resultatet är väl underbyggt och påpekar bara att effekten bör följas upp lokalt eftersom målgruppen skiljer sig något. (Fiktivt exempel.)
+      en: A municipality wants to use a large, pre-registered study with open data on text-message reminders to reduce missed appointments. The finding has been repeated in two other countries with a similar effect size. The review confirms that the finding is well supported and only points out that the effect should be followed up locally because the target group differs somewhat. (Fictional example.)
+  - context: general
+    title:
+      sv: Samma data, olika svar
+      en: Same data, different answers
+    text:
+      sv: Ett företag får två konsultrapporter som analyserat samma kunddata och kommit till motsatta slutsatser om en prisändring. I stället för att välja den rapport som passar bäst jämförs analysvalen sida vid sida – urval, kontrollvariabler och utfallsmått. Det visar att slutsatsen hänger på ett enda val, och att resultatet därför inte är robust.
+      en: A company receives two consultancy reports that analysed the same customer data and reached opposite conclusions about a price change. Instead of choosing the report that fits best, the analysis choices are compared side by side – sample, control variables and outcome measures. This shows that the conclusion hinges on a single choice, so the finding is not robust.
+limitations:
+  sv:
+    - Varningssignaler höjer eller sänker sannolikheten att ett resultat håller, men visar inte att ett enskilt resultat är fel.
+    - Andelen icke-replikerbara resultat varierar mellan fält; siffror från psykologi kan inte flyttas över till alla andra områden.
+    - En misslyckad replikering kan bero på slump, låg styrka eller skillnader i genomförande och sammanhang – den måste också granskas.
+    - Många resultat som offentlig sektor använder (utvärderingar, registerstudier, fallstudier) går inte att replikera i strikt mening; då blir reproducerbarhet, robusthet och samstämmighet med annan kunskap viktigare.
+    - Utan tillgång till data och kod kan granskningen bara bedöma det som redovisas.
+  en:
+    - Warning signs raise or lower the probability that a finding holds, but do not show that a particular finding is wrong.
+    - The share of non-replicable findings varies between fields; figures from psychology cannot be transferred to every other area.
+    - A failed replication may be due to chance, low power or differences in implementation and context – it must be appraised too.
+    - Many findings used in the public sector (evaluations, register studies, case studies) cannot be replicated in the strict sense; reproducibility, robustness and consistency with other knowledge then matter more.
+    - Without access to data and code the review can only judge what is reported.
+misreadings:
+  sv:
+    - "\"Ej replikerat betyder falskt.\" Det betyder att tilliten bör vara lägre tills fler belägg finns."
+    - "\"Signifikant i originalet men inte i replikeringen betyder att resultaten motsäger varandra.\" Jämför effektstorlekar och osäkerhetsintervall; två studier kan vara förenliga även om bara den ena är signifikant."
+    - "\"Reproducerbarhet och replikerbarhet är samma sak.\" Att kunna köra om samma analys säger inget om huruvida resultatet håller med nya data."
+    - "\"Tvivelaktiga forskningsmetoder betyder fusk.\" Det mesta handlar om vanliga, ofta omedvetna val i analysen, inte om förfalskning; anklaga aldrig enskilda forskare utan belägg."
+    - "\"En förregistrerad studie är automatiskt pålitlig.\" Planen kan vara svag eller inte följas; kontrollera båda."
+  en:
+    - "\"Not replicated means false.\" It means confidence should be lower until more evidence exists."
+    - "\"Significant in the original but not in the replication means the results contradict each other.\" Compare effect sizes and uncertainty intervals; two studies can be consistent even if only one is significant."
+    - "\"Reproducibility and replicability are the same thing.\" Being able to rerun the same analysis says nothing about whether the finding holds with new data."
+    - "\"Questionable research practices mean fraud.\" Most are common, often unconscious analysis choices, not fabrication; never accuse individual researchers without evidence."
+    - "\"A pre-registered study is automatically reliable.\" The plan may be weak or not followed; check both."
+complementary:
+  - method: research-design-review
+    why:
+      sv: För att först bedöma om originalstudiens design alls kan bära slutsatsen.
+      en: To first judge whether the original study's design can carry its conclusion at all.
+  - method: hypothesis-design
+    why:
+      sv: När en egen studie ska planeras med förregistrerade hypoteser och analysplan.
+      en: When planning your own study with pre-registered hypotheses and an analysis plan.
+  - method: sensitivity-analysis
+    why:
+      sv: För att pröva hur robust en egen analys är mot andra rimliga val.
+      en: To test how robust your own analysis is to other reasonable choices.
+  - method: bayesian-updating
+    why:
+      sv: För att väga ett nytt resultat mot vad som var troligt innan, och uppdatera i rimliga steg.
+      en: To weigh a new finding against what was plausible beforehand, and update in reasonable steps.
+skills: [replication-reviewer]
+sources: [nasem-2019-reproducibility-replicability, osc-2015-reproducibility-psychology, ioannidis-2005-most-findings-false, simmons-2011-false-positive-psychology, silberzahn-2018-many-analysts, nosek-2018-preregistration-revolution, chambers-2013-registered-reports, scheel-2021-excess-positive-results, gilbert-2016-comment-reproducibility]
+reading: [camerer-2018-social-science-replicability, klein-2014-many-labs]
+example_prompts:
+  sv:
+    - Hela förslaget vilar på en enda studie – hur mycket kan vi lita på den?
+    - Vad är skillnaden mellan reproducerbarhet och replikerbarhet?
+    - Granska den här utvärderingen – finns det tecken på att resultatet inte skulle hålla vid en upprepning?
+  en:
+    - The policy is based on one study. How much should we trust it?
+    - A replication failed to find the effect. Does that mean the original was wrong?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

@@ -117,3 +117,34 @@ def test_m365_org_packages(tmp_path):
     assert len(da["agent_skills"]) == 2 and len(da["instructions"]) < 8000
     ab = zipfile.ZipFile(tmp_path / "pk" / "m365-agent-builder" / "test-agent-builder.zip")
     assert {"forskningsoversikt.zip", "klarsprak.zip", "agent-instruktioner.txt", "LASMIG.md"} <= set(ab.namelist())
+
+
+def test_m365_no_plugin_package_above_schema_limit(tmp_path, monkeypatch):
+    """Samlingar med fler skills än manifestschemat tillåter (agentSkills maxItems) får inget plugin-app-paket."""
+    skills = [s for s in core.discover_skills() if s.id in {"forskningsoversikt", "klarsprak"}]
+    root = tmp_path / "m365"
+    recs = {}
+    for s in skills:
+        build.normalized_package(s, root, "m365")
+        recs[s.id] = {"id": s.id, "internal": False, "summary": s.meta["summary"], "name": s.meta["name"],
+                      "version": s.meta["version"], "environments": {}}
+    cfg = dict(platforms.project())
+    cfg["m365_app"] = {**cfg["m365_app"], "max_skills_per_plugin": 1}
+    monkeypatch.setattr(platforms, "project", lambda: cfg)
+    bundles = [{"id": "stor", "display": "Skillverket: Stor", "description": "Testpaket.", "kind": "collection",
+                "skills": sorted(recs), "parts": [sorted(recs)]}]
+    index = platforms.build_m365_packages(bundles, root, recs, tmp_path / "pk", tmp_path / "work", "0.1.0")
+    assert not (tmp_path / "pk" / "m365-plugin" / "stor-plugin.zip").exists()
+    assert "plugin" not in index[0] and index[0]["declarative_agent"].endswith("stor-agent.zip")
+
+
+def test_built_m365_plugins_within_schema_limit():
+    """Byggda plugin-app-paket håller sig inom gränsen (kräver en tidigare build)."""
+    import pytest
+    pk = core.ROOT / "dist" / "stable" / "packages" / "m365-plugin"
+    if not pk.exists():
+        pytest.skip("ingen build")
+    limit = platforms.project()["m365_app"]["max_skills_per_plugin"]
+    for z in pk.glob("*.zip"):
+        n = len(json.loads(zipfile.ZipFile(z).read("manifest.json")).get("agentSkills", []))
+        assert n <= limit, z.name

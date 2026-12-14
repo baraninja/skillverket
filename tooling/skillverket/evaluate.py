@@ -63,6 +63,31 @@ Svara ENDAST med JSON:
 {"expect": [{"i": 0, "ok": true, "motivering": "..."}], "must_not": [{"i": 0, "violated": false, "motivering": "..."}],
  "scores": {"metod": 1, "fullstandighet": 1, "anvandbarhet": 1, "svensk_kontext": 1, "osakerhet": 1}, "sammanfattning": "..."}"""
 
+# Metodbiblioteket (ADR-0009): skills med engelska instruktioner som används internationellt. Bedömaren
+# ser till metodföljsamhet, praktiskt mervärde, begränsningar och komplementaritet i stället för svensk kontext.
+METHOD_JUDGE_PROMPT = """You are a careful, impartial reviewer of AI answers that apply an established method (for example a
+critical-thinking, decision, foresight, learning or research method). The user may write in Swedish or English.
+You get a task, an AI answer and criteria. You do not know how the answer was produced.
+
+Judge each criterion in EXPECT (must be met) and MUST_NOT (must not occur) strictly from the answer text.
+Then score 1–5 on these dimensions:
+- metodfoljsamhet (method fidelity): the method's real steps and criteria are applied correctly, not a superficial persona or name-dropping
+- mervarde (practical value): concrete, usable output that adds value beyond generic advice; scope matches the task
+- begransningar (limitations): honest about the method's limits and the answer's own uncertainty; no manufactured criticism or false precision
+- komplementaritet (complementarity): recognises when another method fits better or would add something specific, without padding
+- osakerhet (uncertainty and sources): no invented quotations, attributions or sources; assumptions are labelled; answers in the user's language
+
+Answer ONLY with JSON:
+{"expect": [{"i": 0, "ok": true, "motivering": "..."}], "must_not": [{"i": 0, "violated": false, "motivering": "..."}],
+ "scores": {"metodfoljsamhet": 1, "mervarde": 1, "begransningar": 1, "komplementaritet": 1, "osakerhet": 1}, "sammanfattning": "..."}"""
+METHOD_DIMS = ["metodfoljsamhet", "mervarde", "begransningar", "komplementaritet", "osakerhet"]
+DEFAULT_DIMS = ["metod", "fullstandighet", "anvandbarhet", "svensk_kontext", "osakerhet"]
+
+
+def is_method_skill(skill: core.Skill) -> bool:
+    return skill.category == "method-library"
+
+
 # Ungefärliga priser i USD per miljon token (in, ut). Används endast för budgetuppskattning.
 # Uppdatera från leverantörernas prislistor innan budget beslutas.
 PRICE_TABLE = {"haiku": (1.0, 5.0), "sonnet": (3.0, 15.0), "opus": (5.0, 25.0), "default": (3.0, 15.0)}
@@ -73,11 +98,12 @@ PRICE_TABLE = {"haiku": (1.0, 5.0), "sonnet": (3.0, 15.0), "opus": (5.0, 25.0), 
 def skill_context(skill: core.Skill, with_refs: bool, group: str = "cli") -> str:
     """Skillens text i plattformsgruppens utgåva (ADR-0008), med eller utan referensfiler."""
     from . import profiles
-    principles = (core.SHARED_DIR / "policies" / "skillverket-principer.md").read_text(encoding="utf-8")
+    pname = "skillverket-principles.md" if skill.language == "en" else "skillverket-principer.md"
+    principles = (core.SHARED_DIR / "policies" / pname).read_text(encoding="utf-8")
     parts = [
         "Du har tillgång till följande skill från Skillverket. Följ den när den är relevant för uppgiften.",
         f"<skill name=\"{skill.id}\">\n{core.render_platform(skill.body, group).strip()}\n</skill>",
-        f"<fil sokvag=\"references/skillverket-principer.md\">\n{principles}\n</fil>",
+        f"<fil sokvag=\"references/{pname}\">\n{principles}\n</fil>",
     ]
     if with_refs:
         files, _ = profiles.package_files(skill, group)
@@ -228,14 +254,14 @@ NO_TOOLS_RULE = """MILJÖ: Svaret togs fram i en session utan verktyg. Ingen kod
 - Övriga krav (innehåll, metod, källor, granskning) bedöms som vanligt."""
 
 
-def judge(provider: str, model: str, case: dict, prompt: str, answer: str) -> dict:
+def judge(provider: str, model: str, case: dict, prompt: str, answer: str, method: bool = False) -> dict:
     crit = {"EXPECT": case["expect"], "MUST_NOT": case.get("must_not", [])}
     env = f"{NO_TOOLS_RULE}\n\n" if case.get("tools", "none") != "none" else ""
     msg = (f"{env}UPPGIFT:\n{prompt}\n\nAI-SVAR:\n<<<\n{answer}\n>>>\n\nKRITERIER:\n"
            + json.dumps(crit, ensure_ascii=False, indent=1))
     for attempt in range(3):
         try:
-            r = call_model(provider, model, JUDGE_PROMPT, msg, max_tokens=2500)
+            r = call_model(provider, model, METHOD_JUDGE_PROMPT if method else JUDGE_PROMPT, msg, max_tokens=2500)
             data = parse_json(r["text"])
             data["_tokens"] = {"in": r["input_tokens"], "out": r["output_tokens"]}
             return data
@@ -373,7 +399,7 @@ def main(argv: list[str]) -> int:
         except Exception as e:  # noqa: BLE001
             return {"skill": s.id, "case": c["id"], "type": c["type"], "condition": cond, "repeat": rep, "error": str(e), "passed": False}
         checks = run_checks(ans["text"], c.get("checks"))
-        verdict = judge(jprov, a.judge_model, c, prompt, ans["text"])
+        verdict = judge(jprov, a.judge_model, c, prompt, ans["text"], is_method_skill(s))
         return {"skill": s.id, "case": c["id"], "type": c["type"], "condition": cond, "repeat": rep,
                 "answer": ans["text"], "words": len(ans["text"].split()), "usage": {k: ans.get(k) for k in ("input_tokens", "output_tokens", "cost_usd", "seconds")},
                 "checks": checks, "verdict": verdict, "passed": case_passed(checks, verdict)}
@@ -382,7 +408,7 @@ def main(argv: list[str]) -> int:
         s = by_id[r["skill"]]
         c = next(x for x in core.load_yaml(s.path / "tests" / "cases.yaml")["cases"] if x["id"] == r["case"])
         checks = run_checks(r["answer"], c.get("checks"))
-        verdict = judge(jprov, a.judge_model, c, user_prompt(s, c), r["answer"])
+        verdict = judge(jprov, a.judge_model, c, user_prompt(s, c), r["answer"], is_method_skill(s))
         return {**r, "checks": checks, "verdict": verdict, "passed": case_passed(checks, verdict),
                 "original": {"judge": orig["judge"], "passed": r["passed"], "verdict": r["verdict"]}}
 
@@ -498,7 +524,9 @@ def summarize(results: list[dict]) -> dict:
 
 def write_report(path: Path, summary: dict, a, jprov: str, date: str):
     conds = list(summary["by_condition"])
-    dims = ["metod", "fullstandighet", "anvandbarhet", "svensk_kontext", "osakerhet"]
+    seen = {k for v in summary["by_condition"].values() for k in v["mean_scores"]}
+    dims = [d for d in DEFAULT_DIMS + METHOD_DIMS if d in seen] or DEFAULT_DIMS
+    dims = list(dict.fromkeys(dims))
     L = [f"# Jämförande testresultat {date}", "",
          f"- Testad modell: `{a.provider}:{a.model}` · Bedömare: `{jprov}:{a.judge_model}` (blindad: ser inte villkoret, slumpad ordning)",
          f"- Villkor: {', '.join(conds)} · Upprepningar: {a.repeats}",

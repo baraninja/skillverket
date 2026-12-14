@@ -1,0 +1,151 @@
+id: reversibility-analysis
+area: decision-making
+name:
+  sv: Reversibilitetsanalys
+  en: Reversibility analysis
+aka: [One-way and two-way doors, Envägs- och tvåvägsdörrar, Irreversibility, Option value]
+summary:
+  sv: Bedöm hur svårt, dyrt och långsamt det är att ändra ett beslut i efterhand, och låt svaret styra hur mycket utredning, förankring och försiktighet beslutet behöver.
+  en: Judge how hard, costly and slow it would be to undo a decision, and let the answer set how much analysis, consultation and caution the decision needs.
+evidence:
+  type: theoretical
+  note:
+    sv: Den teoretiska grunden är nationalekonomisk – när ett beslut inte kan göras om och man kan lära sig mer över tid har det ett värde att behålla handlingsfriheten (Arrow och Fisher 1974, Henry 1974, Dixit och Pindyck 1994). Det är formella resultat under bestämda antaganden. Den praktiska tumregeln om "envägs- och tvåvägsdörrar" kommer från Jeff Bezos aktieägarbrev och är en ledarskapsheuristik utan egen forskning. Försiktighetsprincipen i miljö- och hälsopolitiken (Riodeklarationen 1992) ger stöd för att väga in allvarliga och oåterkalleliga skador särskilt. Att organisationer som skiljer på beslutstyperna fattar bättre beslut är inte prövat.
+    en: The theoretical basis comes from economics – when a decision cannot be undone and more can be learned over time, keeping options open has value (Arrow & Fisher 1974, Henry 1974, Dixit & Pindyck 1994). These are formal results under specific assumptions. The practical rule of thumb about "one-way and two-way doors" comes from Jeff Bezos's shareholder letter and is a management heuristic without research of its own. The precautionary principle in environmental and health policy (Rio Declaration 1992) supports giving serious and irreversible harm special weight. That organisations distinguishing the decision types make better decisions has not been tested.
+origin:
+  sv: Kenneth Arrow och Anthony Fisher (1974) och Claude Henry (1974) visade oberoende av varandra att osäkerhet om framtida värden gör att man bör vara mer återhållsam med oåterkalleliga beslut, till exempel att exploatera naturområden ("irreversibilitetseffekten" och kvasioptionsvärde). Avinash Dixit och Robert Pindyck (1994) utvecklade idén för investeringar med hjälp av realoptioner. Jeff Bezos beskrev i Amazons aktieägarbrev för 2015 (publicerat 2016) skillnaden mellan oåterkalleliga beslut, "one-way doors", som ska fattas metodiskt och noggrant, och reversibla, "two-way doors", som kan fattas snabbt av små grupper.
+  en: Kenneth Arrow and Anthony Fisher (1974) and Claude Henry (1974) showed independently that uncertainty about future values means one should be more restrained with irreversible decisions, such as developing natural areas (the "irreversibility effect" and quasi-option value). Avinash Dixit and Robert Pindyck (1994) developed the idea for investment using real options. In Amazon's shareholder letter for 2015 (published 2016), Jeff Bezos described the difference between irreversible decisions, "one-way doors", to be made methodically and carefully, and reversible ones, "two-way doors", which can be made quickly by small groups.
+what:
+  sv: |
+    Reversibilitetsanalys ställer en enkel fråga före ett beslut: om det här visar sig vara fel, hur lätt är det att backa? Svaret är sällan ja eller nej. Det beror på kostnaden för att backa, hur lång tid det tar, vilka skador som hinner uppstå under tiden och om något går förlorat för gott – en byggnad som rivs, ett förtroende som skadas, en kompetens som försvinner.
+
+    Svaret används för att anpassa beslutsprocessen. Lätt reversibla beslut kan fattas snabbt, nära verksamheten, och rättas när man lär sig mer. Svårt reversibla beslut motiverar mer utredning, bredare förankring, stegvis genomförande och att man bygger in möjligheter att ändra sig. Ofta går det att göra ett oåterkalleligt beslut mer reversibelt genom hur det utformas.
+  en: |
+    Reversibility analysis asks a simple question before a decision: if this turns out to be wrong, how easy is it to back out? The answer is rarely yes or no. It depends on the cost of reversing, how long it takes, what harm occurs meanwhile and whether something is lost for good – a building demolished, trust damaged, expertise gone.
+
+    The answer is used to fit the decision process to the decision. Easily reversible decisions can be made quickly, close to the work, and corrected as one learns. Hard-to-reverse decisions justify more analysis, wider consultation, staged implementation and built-in ways to change course. Often an irreversible decision can be made more reversible by how it is designed.
+theory:
+  sv: |
+    När ett beslut kan göras om är kostnaden för ett misstag begränsad till tiden innan det upptäcks och rättas. När det inte kan göras om bär man misstaget för alltid. Om man dessutom kommer att veta mer i framtiden har det ett värde att vänta eller att välja det alternativ som håller fler vägar öppna – ett optionsvärde. Teorin säger också att värdet av att vänta måste vägas mot kostnaden för att vänta; att skjuta upp är också ett beslut, och ibland ett oåterkalleligt sådant.
+  en: |
+    When a decision can be undone, the cost of a mistake is limited to the time before it is detected and corrected. When it cannot, the mistake is borne for ever. If, in addition, more will be known in the future, there is value in waiting or in choosing the option that keeps more paths open – an option value. The theory also says that the value of waiting must be weighed against the cost of waiting; postponing is also a decision, and sometimes an irreversible one.
+when:
+  sv:
+    - Innan man bestämmer hur mycket utredning och förankring ett beslut behöver.
+    - När en organisation är långsam med små beslut eller snabb med stora.
+    - Vid investeringar, avvecklingar, nedläggningar, avtal och organisationsförändringar.
+    - När man vill utforma ett beslut så att det blir lättare att ändra, till exempel stegvis eller med uppföljningspunkter.
+  en:
+    - Before deciding how much analysis and consultation a decision needs.
+    - When an organisation is slow with small decisions or fast with large ones.
+    - For investments, closures, divestments, contracts and reorganisations.
+    - When you want to design a decision so that it is easier to change, for example in stages or with review points.
+not_when:
+  sv:
+    - Som ursäkt för att undvika beslut som behöver fattas – att vänta kan vara det mest oåterkalleliga alternativet.
+    - För att kringgå beslutsordning och delegation; reversibilitet ändrar inte vem som har mandat.
+    - Som ersättning för en riskanalys eller konsekvensanalys när sådana krävs.
+  en:
+    - As an excuse to avoid decisions that need to be made – waiting can be the most irreversible option.
+    - To bypass decision-making rules and delegation; reversibility does not change who holds the mandate.
+    - As a substitute for a risk or impact assessment when one is required.
+steps:
+  sv:
+    - Beskriv beslutet och alternativen, inklusive att vänta.
+    - För varje alternativ – vad krävs för att backa, vad kostar det, hur lång tid tar det och vem drabbas under tiden?
+    - Peka ut det som går förlorat för gott (fysiska, juridiska, ekonomiska, relationella och kunskapsmässiga låsningar).
+    - Bedöm hur mycket ni kommer att lära er över tid och hur dyrt det är att vänta.
+    - Placera beslutet på en skala från lätt reversibelt till oåterkalleligt, och motivera.
+    - Anpassa processen – snabbt och delegerat för reversibla beslut, grundligt, förankrat och stegvis för oåterkalleliga.
+    - Leta efter sätt att göra beslutet mer reversibelt – pilot, etapper, avtalsklausuler, att behålla en reserv.
+  en:
+    - Describe the decision and the options, including waiting.
+    - For each option – what would it take to back out, what would it cost, how long would it take and who is affected meanwhile?
+    - Identify what is lost for good (physical, legal, financial, relational and knowledge lock-ins).
+    - Judge how much you will learn over time and how costly it is to wait.
+    - Place the decision on a scale from easily reversible to irreversible, with reasons.
+    - Fit the process – fast and delegated for reversible decisions, thorough, consulted and staged for irreversible ones.
+    - Look for ways to make the decision more reversible – a pilot, stages, contract clauses, keeping a reserve.
+examples:
+  - context: public
+    title:
+      sv: Försäljning av en skolfastighet
+      en: Selling a school building
+    text:
+      sv: En kommun överväger att sälja en tom skolbyggnad för att minska lokalkostnaderna. Analysen visar att försäljningen är svår att backa – att köpa tillbaka eller bygga nytt i samma område kostar mångdubbelt och tar år – medan befolkningsprognosen för området är osäker. Alternativet att hyra ut byggnaden i fem år med uppsägningsklausul ger lägre intäkt men behåller handlingsfriheten. Förvaltningen redovisar båda alternativen för nämnden med en tydlig beskrivning av vad som går förlorat vid försäljning. (Fiktivt exempel.)
+      en: A municipality considers selling an empty school building to cut premises costs. The analysis shows that the sale is hard to reverse – buying back or building new in the same area would cost many times more and take years – while the population forecast for the area is uncertain. The alternative of leasing the building for five years with a termination clause yields less income but keeps options open. The administration presents both options to the committee, with a clear description of what is lost by selling. (Fictional example.)
+  - context: public
+    title:
+      sv: Ett nytt mötesformat som inte behöver utredas
+      en: A new meeting format that needs no study
+    text:
+      sv: En enhetschef vill pröva ett nytt format för arbetsplatsträffar. Beslutet är lätt att ändra och kostar lite att pröva. Analysen leder till att chefen beslutar själv efter samråd med skyddsombudet, provar i tre månader och utvärderar, i stället för att ta frågan till ledningsgruppen. (Fiktivt exempel.)
+      en: A unit manager wants to try a new format for staff meetings. The decision is easy to change and cheap to try. The analysis leads the manager to decide alone after consulting the safety representative, try it for three months and evaluate, instead of taking the matter to the management team. (Fictional example.)
+  - context: general
+    title:
+      sv: Byte av affärssystem
+      en: Replacing an ERP system
+    text:
+      sv: Ett företag ser att bytet av affärssystem är svårt att backa när data väl migrerats. Det delar därför upp införandet i etapper, behåller det gamla systemet parallellt i ett kvartal och skriver in en utstegsmöjlighet i avtalet.
+      en: A company sees that replacing its ERP system is hard to reverse once data has been migrated. It therefore splits the roll-out into stages, keeps the old system running in parallel for a quarter and writes an exit option into the contract.
+limitations:
+  sv:
+    - Reversibilitet är en skala, inte två lådor; de flesta beslut är delvis reversibla till en viss kostnad.
+    - Att vänta har också kostnader och kan vara oåterkalleligt för dem som drabbas under tiden.
+    - Det som är reversibelt för organisationen kan vara oåterkalleligt för enskilda – en flytt, en förlorad plats, ett avbrutet stöd.
+    - Bedömningen bygger på antaganden om framtida kostnader och lärande som ofta är osäkra.
+    - Tumregeln kan användas för att motivera snabba beslut som i själva verket låser fast organisationen.
+  en:
+    - Reversibility is a scale, not two boxes; most decisions are partly reversible at some cost.
+    - Waiting also has costs and can be irreversible for those affected meanwhile.
+    - What is reversible for the organisation can be irreversible for individuals – a move, a lost place, an interrupted service.
+    - The judgment rests on assumptions about future costs and learning that are often uncertain.
+    - The rule of thumb can be used to justify quick decisions that in fact lock the organisation in.
+misreadings:
+  sv:
+    - "\"Reversibla beslut behöver ingen eftertanke.\" De behöver mindre, men fortfarande mandat, samråd och uppföljning."
+    - "\"Oåterkalleligt betyder att man ska vänta.\" Det betyder att man ska vara grundlig; att vänta kan vara värre."
+    - "\"Envägsdörrar är en vetenskaplig modell.\" Det är en ledarskapsmetafor; den teoretiska grunden finns i ekonomisk teori om optionsvärde."
+    - "\"Försiktighetsprincipen betyder nollrisk.\" Den kräver att allvarliga och oåterkalleliga skador vägs in proportionerligt, inte att allt förbjuds."
+  en:
+    - "\"Reversible decisions need no thought.\" They need less, but still a mandate, consultation and follow-up."
+    - "\"Irreversible means wait.\" It means be thorough; waiting may be worse."
+    - "\"One-way doors are a scientific model.\" It is a management metaphor; the theoretical basis is economic theory on option value."
+    - "\"The precautionary principle means zero risk.\" It requires serious and irreversible harm to be weighed proportionately, not that everything is banned."
+complementary:
+  - method: value-of-information
+    why:
+      sv: När beslutet är svårt att backa – för att bedöma om det lönar sig att ta reda på mer först.
+      en: When the decision is hard to reverse – to judge whether it is worth finding out more first.
+  - method: pre-mortem
+    why:
+      sv: För att hitta vad som kan gå fel i ett oåterkalleligt beslut innan det fattas.
+      en: To find what could go wrong with an irreversible decision before it is made.
+  - method: second-order-thinking
+    why:
+      sv: För att se låsningar som uppstår först genom följdeffekter.
+      en: To see lock-ins that arise only through knock-on effects.
+  - method: robust-decision-making
+    why:
+      sv: När man vill utforma stegvisa, anpassningsbara strategier med tydliga omprövningspunkter.
+      en: When you want to design staged, adaptive strategies with clear review points.
+skills: [reversibility-analyst]
+sources: [bezos-2016-amazon-shareholder-letter, arrow-fisher-1974-irreversibility, henry-1974-irreversibility-effect, dixit-pindyck-1994-investment-under-uncertainty, un-1992-rio-declaration, ec-2000-precautionary-principle]
+reading: [marchau-2019-dmdu]
+trademark:
+  sv: "\"One-way door\" och \"two-way door\" är metaforer från Amazons aktieägarbrev; de är inte varumärkesskyddade metoder men används här bara som beskrivande begrepp med källa."
+  en: "\"One-way door\" and \"two-way door\" are metaphors from Amazon's shareholder letter; they are not trademarked methods but are used here only as descriptive terms with a source."
+example_prompts:
+  sv:
+    - Hur reversibelt är beslutet att lägga ner fritidsgården?
+    - Behöver det här beslutet gå till nämnden, eller kan vi pröva oss fram?
+    - Hur kan vi göra avtalet lättare att ta sig ur?
+  en:
+    - Is this a one-way or a two-way door decision?
+    - We're too slow with small decisions. How do we sort which ones need the full process?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

@@ -1,0 +1,17 @@
+{
+  "name": "organizational-thinking-toolbox",
+  "version": "0.1.0",
+  "displayName": "Skillverket Method Library: Organizational Thinking",
+  "description": "Understand how organizations work – learning, culture, incentives, institutions, network governance and how policy is made where it meets citizens.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "toolbox",
+    "organizational-thinking"
+  ]
+}

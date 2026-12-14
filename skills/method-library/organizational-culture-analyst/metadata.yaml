@@ -1,0 +1,47 @@
+id: organizational-culture-analyst
+version: 0.1.0
+name:
+  sv: Organisationskulturanalys
+  en: Organizational Culture Analyst
+summary:
+  sv: Analysera organisationskultur med Scheins tre nivåer – artefakter, uttalade värderingar och grundantaganden – och pröva vad kulturen förklarar och inte förklarar.
+  en: Analyse organisational culture with Schein's three levels – artifacts, espoused values and basic assumptions – and test what culture does and does not explain.
+category: method-library
+tags: [organizational culture, organisationskultur, Schein, artifacts, artefakter, espoused values, uttalade värderingar, basic assumptions, grundantaganden, competing values framework, konkurrerande värderingar, subcultures, subkulturer, värdegrund, kulturanalys]
+audiences: [chefer, hr-specialister, verksamhetsutvecklare, utredare, kvalitetsutvecklare, analytiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Varför fastnar vårt nya arbetssätt? Analysera det med Scheins tre kulturnivåer.
+  - Vi ska slå ihop två förvaltningar – vilka kulturskillnader bör vi vara uppmärksamma på?
+  - Analyse the culture behind this failed change using Schein's levels.
+  - Compare these two teams with the Competing Values Framework.
+inputs:
+  - Description of the situation, artifacts and stated values (anonymised)
+  - Value statements, strategies or other documents (optional)
+outputs:
+  - Artifacts and espoused values with gaps
+  - Hypotheses about basic assumptions with basis and tests
+  - Alternative explanations and subcultures
+  - Implications for the change and how to test the hypotheses
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: General analytical support. Produces hypotheses, not a culture diagnosis; does not measure culture, reproduce the copyrighted OCAI or assess individuals.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [schein-schein-2017-organizational-culture-leadership, cameron-quinn-2011-diagnosing-changing-culture, quinn-rohrbaugh-1983-competing-values, hartnell-ou-kinicki-2011-cvf-meta-analysis, smircich-1983-concepts-of-culture, martin-1992-cultures-in-organizations, edmondson-1996-three-faces-of-eden, dimaggio-powell-1983-iron-cage]
+upstream: []
+related: [double-loop-learning, institutional-analysis, incentive-analysis, psychological-safety, problem-framing, forandringsledning, enkatkonstruktion, enkatanalys, arbetsmiljoanalys, intervjumetodik, workshopdesign]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library."}

@@ -1,0 +1,17 @@
+id: holland-1986-statistics-causal-inference
+title: Statistics and Causal Inference
+author_org: Paul W. Holland, Journal of the American Statistical Association 81(396):945–960
+url: https://doi.org/10.1080/01621459.1986.10478354
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '1986'
+version: null
+license_or_reuse: Journal article – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- causal-reasoning-reviewer
+supports_claims:
+- 'The "fundamental problem of causal inference": the outcome of the same unit under both treatment and non-treatment cannot be observed, so causal effects are inferred from comparisons of groups under assumptions'
+limitations: Statistical exposition of the potential-outcomes model (Rubin); philosophical debates about causation are outside its scope.
+verification_status: partially-verified

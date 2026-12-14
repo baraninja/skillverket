@@ -1,0 +1,18 @@
+id: kahneman-tversky-1979-intuitive-prediction
+title: 'Intuitive Prediction: Biases and Corrective Procedures'
+author_org: Daniel Kahneman & Amos Tversky – in S. Makridakis & S. C. Wheelwright (eds.), Forecasting, TIMS Studies in the Management Sciences 12, North-Holland, pp. 313–327; reprinted in Kahneman, Slovic & Tversky (eds.), Judgment under Uncertainty (Cambridge University Press 1982), ch. 30, pp. 414–421
+url: https://doi.org/10.1017/CBO9780511809477.031
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '1979'
+version: Also issued earlier as a technical report (DTIC accession ADA047747)
+license_or_reuse: Copyrighted book chapter – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2029-12-13'
+supports_skills:
+- outside-view-analyst
+supports_claims:
+- Distinguishes singular information (about the case at hand) from distributional information (base rates of outcomes in similar cases) and argues that neglect of distributional information is a major source of forecasting error
+- Proposes a five-step corrective procedure – select a reference class, assess the distribution for that class, make an intuitive estimate for the case, assess the predictability of the case, and correct the intuitive estimate toward the class mean in proportion to the lack of predictability
+limitations: Bibliographic record of the 1982 reprint verified on the publisher's page; the original venue and step headings confirmed through Flyvbjerg (2006) and the 1977 technical report's table of contents as shown in a search result. Full text not read.
+verification_status: partially-verified

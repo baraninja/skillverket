@@ -1,0 +1,144 @@
+id: second-order-thinking
+area: perspectives-critical-thinking
+name:
+  sv: Andra ordningens tänkande
+  en: Second-order thinking
+aka: [Second-order effects, Consequences of consequences, "And then what?", Andrahandseffekter, Oavsedda konsekvenser]
+summary:
+  sv: Fråga "och sedan då?" – följ ett besluts följder i flera led, över tid och hos olika aktörer, så att oavsedda och fördröjda effekter syns innan beslutet fattas.
+  en: Ask "and then what?" – follow a decision's consequences through several steps, over time and across different actors, so that unintended and delayed effects become visible before the decision is taken.
+evidence:
+  type: heuristic
+  note:
+    sv: Andra ordningens tänkande är en praktisk heuristik. Den teoretiska grunden är väl etablerad – Mertons analys av oförutsedda konsekvenser (1936) och forskningen om hur mått och styrsignaler förvrängs (Goodharts och Campbells lagar) – men själva arbetssättet att fråga "och sedan då?" har inte prövats i kontrollerade studier. Många populära exempel, som kobraeffekten i Delhi, saknar historiskt belägg.
+    en: Second-order thinking is a practical heuristic. Its theoretical basis is well established – Merton's analysis of unanticipated consequences (1936) and research on how measures and steering signals become distorted (Goodhart's and Campbell's laws) – but the practice of asking "and then what?" has not been tested in controlled studies. Many popular examples, such as the Delhi cobra effect, lack historical evidence.
+origin:
+  sv: Idén är gammal. Frédéric Bastiat skrev 1850 om "det man ser och det man inte ser" – en handling får en rad följder, men bara den första syns direkt. Robert K. Merton analyserade 1936 i "The Unanticipated Consequences of Purposive Social Action" varför avsiktliga handlingar får oförutsedda följder – bland annat okunskap, misstag, att det omedelbara intresset tränger undan senare följder, värderingar som hindrar att följderna övervägs, och förutsägelser som förändrar det de förutsäger. Uttrycket "second-level thinking" populariserades av investeraren Howard Marks (2011), då främst om att tänka bortom det alla andra redan ser.
+  en: The idea is old. Frédéric Bastiat wrote in 1850 about "what is seen and what is not seen" – an act has a series of consequences, but only the first is immediately visible. In "The Unanticipated Consequences of Purposive Social Action" (1936), Robert K. Merton analysed why purposive actions have unforeseen effects – among them ignorance, error, immediate interest crowding out later consequences, values that prevent consequences from being considered, and predictions that change what they predict. The phrase "second-level thinking" was popularised by the investor Howard Marks (2011), mainly about thinking beyond what everyone else already sees.
+what:
+  sv: |
+    Första ordningens tänkande frågar vad ett beslut leder till direkt. Andra ordningens tänkande frågar vad det i sin tur leder till – hur människor, organisationer och marknader anpassar sig, vilka nya drivkrafter som uppstår och vad som händer när effekten har fått verka ett tag. Det gäller särskilt mål, mått och ersättningar: när ett mått blir ett mål förändras beteendet för att träffa måttet.
+
+    Metoden används före beslut, i konsekvensanalyser och vid utformning av styrning och uppföljning. Den ska inte leta efter alla tänkbara följder, utan efter de som är rimliga, betydelsefulla och möjliga att påverka.
+  en: |
+    First-order thinking asks what a decision leads to directly. Second-order thinking asks what that in turn leads to – how people, organisations and markets adapt, which new incentives emerge and what happens once the effect has worked for a while. This applies especially to targets, measures and payments: when a measure becomes a target, behaviour changes to hit the measure.
+
+    The method is used before decisions, in impact assessments and when designing steering and monitoring. It should not search for every conceivable consequence, but for those that are plausible, significant and possible to influence.
+theory:
+  sv: |
+    Grunden är att människor anpassar sig till beslut och styrsignaler. Merton visade att oförutsedda följder har systematiska orsaker, inte bara otur. Campbells lag säger att ju mer ett kvantitativt samhällsmått används för beslut, desto mer utsätts det för påtryckningar som förvränger både måttet och det det ska mäta. Marilyn Strathern sammanfattade Goodharts iakttagelse om penningpolitiska mål som "When a measure becomes a target, it ceases to be a good measure." Andra ordningens följder uppstår ofta genom återkoppling och fördröjning, vilket kopplar metoden till systemtänkande.
+  en: |
+    The basis is that people adapt to decisions and steering signals. Merton showed that unforeseen consequences have systematic causes, not just bad luck. Campbell's law states that the more a quantitative social indicator is used for decisions, the more it is exposed to pressures that distort both the indicator and what it is meant to measure. Marilyn Strathern summarised Goodhart's observation about monetary targets as "When a measure becomes a target, it ceases to be a good measure." Second-order effects often arise through feedback and delay, which links the method to systems thinking.
+when:
+  sv:
+    - Ett beslut om mål, mått, ersättning, avgifter eller regler ska fattas.
+    - Ett förslag verkar uppenbart bra, och ingen har frågat hur de berörda kommer att reagera.
+    - Ni gör en konsekvensanalys och vill gå längre än de direkta effekterna.
+    - En tidigare åtgärd fick oväntade följder och ni vill förstå varför.
+  en:
+    - A decision about targets, measures, payments, fees or rules is about to be made.
+    - A proposal looks obviously good, and nobody has asked how those affected will respond.
+    - You are doing an impact assessment and want to go beyond the direct effects.
+    - An earlier intervention had unexpected effects and you want to understand why.
+not_when:
+  sv:
+    - Beslutet är litet, lätt att ändra och får snabb återkoppling – pröva hellre och lär.
+    - Ni behöver en strukturerad framtidsbild för en trend eller händelse i en workshop – använd framtidshjulet.
+    - Ni behöver en formell konsekvensutredning enligt regelverk – metoden kan bidra men ersätter den inte.
+  en:
+    - The decision is small, easy to reverse and gives quick feedback – try it and learn instead.
+    - You need a structured picture of a trend or event in a workshop – use the futures wheel.
+    - You need a formal regulatory impact assessment – the method can contribute but does not replace it.
+steps:
+  sv:
+    - Formulera beslutet och den avsedda effekten i en mening.
+    - Lista de direkta följderna (första ordningen) – både avsedda och oavsedda.
+    - Fråga för varje viktig följd "och sedan då?" – hur reagerar de berörda, vilka nya drivkrafter uppstår? Gå två till tre led, inte längre än resonemanget bär.
+    - Pröva tidsdimensionen – vad händer om en månad, ett år och fem år? Vilka följder kommer med fördröjning?
+    - Pröva måtten – om beslutet styr mot ett mått, hur kan beteendet anpassas för att träffa måttet utan att målet nås?
+    - Bedöm varje följd efter rimlighet, betydelse och möjlighet att påverka; skilj det som är belagt från det som är spekulation.
+    - Föreslå justeringar, motvikter eller uppföljning som fångar de viktigaste andra ordningens följderna tidigt.
+  en:
+    - State the decision and its intended effect in one sentence.
+    - List the direct consequences (first order) – both intended and unintended.
+    - For each important consequence ask "and then what?" – how do those affected respond, what new incentives emerge? Go two or three steps, no further than the reasoning holds.
+    - Test the time dimension – what happens in a month, a year, five years? Which consequences arrive with a delay?
+    - Test the measures – if the decision steers towards a measure, how could behaviour adapt to hit the measure without reaching the goal?
+    - Assess each consequence for plausibility, significance and whether it can be influenced; separate what is evidenced from what is speculation.
+    - Propose adjustments, counterweights or monitoring that catch the most important second-order effects early.
+examples:
+  - context: public
+    title:
+      sv: Mål om kortare väntetid till första besök
+      en: Target for shorter waiting time to first visit
+    text:
+      sv: En region inför ett mål om att alla ska få ett första besök inom 30 dagar. Första ordningen – fler får tidiga besök. Andra ordningen – verksamheten kan prioritera första besök framför uppföljande besök, som inte mäts, så att väntan flyttar inom vårdkedjan. Tredje ordningen – patienter med kroniska behov får längre mellan besöken, och belastningen på akuten kan öka. Analysen föreslår att mäta även väntan till behandling och uppföljning och att följa akutbesök för målgruppen. (Fiktivt exempel.)
+      en: A region introduces a target that everyone should have a first visit within 30 days. First order – more people get early visits. Second order – the service may prioritise first visits over follow-up visits, which are not measured, so the wait moves within the care pathway. Third order – patients with chronic needs wait longer between visits, and pressure on the emergency department may increase. The analysis proposes also measuring the wait to treatment and follow-up and tracking emergency visits for the group. (Fictional example.)
+  - context: general
+    title:
+      sv: Bonus för stängda supportärenden
+      en: Bonus for closed support tickets
+    text:
+      sv: Ett företag belönar supportpersonal per stängt ärende. Ärendena stängs snabbare, men kunder öppnar nya ärenden för samma problem, och svåra ärenden skjuts upp. Måttet förbättras medan kundnöjdheten sjunker – ett typfall av Campbells lag.
+      en: A company rewards support staff per closed ticket. Tickets close faster, but customers open new tickets for the same problem, and difficult tickets are postponed. The measure improves while customer satisfaction falls – a textbook case of Campbell's law.
+limitations:
+  sv:
+    - Varje led i kedjan är osäkrare än det förra. Långa kedjor blir lätt spekulation som ser ut som analys.
+    - Metoden kan leda till handlingsförlamning – alla beslut har tänkbara negativa följder, och att avstå har också följder.
+    - Den säger inte hur sannolika eller stora följderna är; det kräver data, erfarenhet eller modeller.
+    - Resultatet beror på vilka perspektiv som finns i rummet. Berörda grupper som inte är representerade får sina reaktioner gissade.
+    - Den är en heuristik och har inte utvärderats i jämförande studier.
+  en:
+    - Each step in the chain is less certain than the last. Long chains easily become speculation that looks like analysis.
+    - The method can lead to paralysis – every decision has conceivable negative consequences, and not acting has consequences too.
+    - It does not say how likely or large the consequences are; that needs data, experience or models.
+    - The result depends on the perspectives in the room. Affected groups that are not represented have their reactions guessed.
+    - It is a heuristic and has not been evaluated in comparative studies.
+misreadings:
+  sv:
+    - "\"Andra ordningens följder är alltid negativa.\" De kan lika gärna vara positiva – spridningseffekter, lärande, nya möjligheter."
+    - Kobraeffekten – att en belöning för döda kobror i Delhi ledde till kobrauppfödning – är en anekdot utan känt historiskt belägg. Ett dokumenterat fall är belöningen för råttsvansar i Hanoi 1902 (Vann 2003).
+    - "\"When a measure becomes a target, it ceases to be a good measure\" är Marilyn Stratherns formulering (1997), inte Goodharts egen. Goodhart skrev om statistiska samband i penningpolitiken."
+    - Howard Marks "second-level thinking" handlar främst om att tänka annorlunda än konsensus i investeringar, inte om kedjor av följder.
+  en:
+    - "\"Second-order effects are always negative.\" They may just as well be positive – spillovers, learning, new opportunities."
+    - The cobra effect – that a bounty for dead cobras in Delhi led to cobra breeding – is an anecdote with no known historical record. A documented case is the rat-tail bounty in Hanoi in 1902 (Vann 2003).
+    - "\"When a measure becomes a target, it ceases to be a good measure\" is Marilyn Strathern's wording (1997), not Goodhart's own. Goodhart wrote about statistical regularities in monetary policy."
+    - Howard Marks's "second-level thinking" is mainly about thinking differently from consensus in investing, not about chains of consequences.
+complementary:
+  - method: futures-wheel
+    why:
+      sv: När följderna ska kartläggas gemensamt i en grupp och visualiseras i ringar.
+      en: When the consequences are to be mapped together in a group and visualised in rings.
+  - method: systems-thinking
+    why:
+      sv: När följderna återkopplar till ursprunget och bildar slingor över tid.
+      en: When consequences feed back to the origin and form loops over time.
+  - method: incentive-analysis
+    why:
+      sv: När de viktigaste följderna går via aktörers drivkrafter.
+      en: When the most important consequences run through actors' incentives.
+  - method: measurement-validity
+    why:
+      sv: När beslutet styr mot ett mått och ni behöver pröva om måttet fångar det som avses.
+      en: When the decision steers towards a measure and you need to test whether the measure captures what is intended.
+  - method: pre-mortem
+    why:
+      sv: För att pröva hur beslutet kan misslyckas, inte bara vilka följder det får.
+      en: To test how the decision could fail, not only what consequences it has.
+skills: [second-order-thinker]
+sources: [merton-1936-unanticipated-consequences, bastiat-1850-seen-unseen, campbell-1979-planned-social-change, goodhart-1975-monetary-management, strathern-1997-improving-ratings, siebert-2001-kobra-effekt, vann-2003-hanoi-rat-massacre, marks-2011-most-important-thing]
+example_prompts:
+  sv:
+    - Vilka andra ordningens effekter kan avgiftsfri kollektivtrafik för pensionärer få?
+    - Vi ska införa ett mål om antal genomförda hembesök. Vad kan gå snett?
+    - Och sedan då? Följ konsekvenserna av att stänga en filial i tre led.
+  en:
+    - What are the second-order effects of paying teachers by exam results?
+    - Trace the knock-on effects of this policy two or three steps out.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

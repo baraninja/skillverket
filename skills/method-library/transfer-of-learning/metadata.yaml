@@ -1,0 +1,46 @@
+id: transfer-of-learning
+version: 0.1.0
+name:
+  sv: Transfer av lärande
+  en: Transfer of Learning
+summary:
+  sv: Planerar och felsöker om utbildning och undervisning faktiskt används i nya situationer – genom utformning, deltagarnas förutsättningar och arbetsmiljön.
+  en: Plans and diagnoses whether training and teaching are actually used in new situations – through design, learner conditions and the work environment.
+category: method-library
+tags: [transfer of learning, transfer, överföring, transfer of training, personalutbildning, staff training, kompetensutveckling, near transfer, far transfer, Baldwin Ford, uppföljning, evaluation, implementering]
+audiences: [hr-specialister, chefer, pedagoger, larare, verksamhetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vi har utbildat alla chefer i arbetsmiljö men inget har hänt. Varför, och vad gör vi?
+  - Planera vår utbildning i det nya ärendesystemet så att den faktiskt används.
+  - Design a follow-up plan so our data-protection training changes behaviour.
+  - Why don't my students apply statistics outside the statistics course?
+inputs:
+  - The training or teaching, target group and intended change
+  - Known conditions at work or school (optional)
+outputs:
+  - Target behaviours and type of transfer
+  - Barriers and enablers by lever, marked known or to verify
+  - Before–during–after transfer plan with follow-up and evaluation
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: Planning support for training. Does not evaluate individual staff or establish causal impact of programmes.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [thorndike-woodworth-1901-transfer, perkins-salomon-1992-transfer, barnett-ceci-2002-far-transfer, baldwin-ford-1988-transfer-of-training, blume-2010-transfer-meta, biggs-1996-constructive-alignment]
+upstream: []
+related: [bloom-learning-designer, deliberate-practice, retrieval-practice, reflective-practice, effektutvardering, kompetensforsorjningsanalys, forandringsledning, arbetsmiljoanalys]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version."}

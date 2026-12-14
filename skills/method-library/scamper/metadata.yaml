@@ -1,0 +1,46 @@
+id: scamper
+version: 0.1.0
+name:
+  sv: SCAMPER
+  en: SCAMPER
+summary:
+  sv: Ta fram förbättringsidéer för en befintlig tjänst, process eller produkt med SCAMPER-frågorna och välj de bästa i ett separat steg.
+  en: Generate improvement ideas for an existing service, process or product with the SCAMPER questions and select the best in a separate step.
+category: method-library
+tags: [SCAMPER, Osborn, Eberle, ideation, idégenerering, checklist, checklista, service improvement, tjänsteutveckling, förbättring, brainstorming, innovation]
+audiences: [verksamhetsutvecklare, projektledare, chefer, handlaggare, medarbetare, kvalitetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Använd SCAMPER på vår process för ansökan om bostadsanpassning.
+  - Gör SCAMPER-kort för workshopen om skolans föräldramöten.
+  - Run SCAMPER on our volunteer onboarding.
+  - Which SCAMPER moves are missing from this idea list?
+inputs:
+  - Description of the service, process, form or product to change
+  - The problem the change should solve and fixed constraints (optional)
+outputs:
+  - Ideas per SCAMPER letter tied to parts of the object
+  - Separate shortlist with criteria, flags and small tests
+  - Workshop prompt cards and timing
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: Idea generation only. Proposals that touch legal requirements, rights or equal treatment are flagged for human review; the skill does not decide.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [osborn-1953-applied-imagination, eberle-1971-scamper, diehl-stroebe-1987, paulus-yang-2000-idea-generation]
+upstream: []
+related: [problem-framing, triz, lateral-thinking, analogical-reasoning, design-thinking, prioriteringsmatris, processkartlaggning, workshopdesign]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version. Implements the method entry scamper."}

@@ -1,0 +1,145 @@
+id: weighted-decision-matrix
+area: decision-making
+name:
+  sv: Viktad beslutsmatris
+  en: Weighted decision matrix
+aka: [Multikriterieanalys, MCA, MCDA, Multi-criteria decision analysis, Weighted scoring, Kriteriebaserad poängsättning, Pugh matrix]
+summary:
+  sv: Jämför alternativ mot uttalade kriterier med definierade skalor och vikter, så att avvägningarna blir synliga och går att pröva – och testa med känslighetsanalys hur mycket rangordningen beror på vikterna.
+  en: Compare options against explicit criteria with defined scales and weights, so that the trade-offs become visible and can be challenged – and test with sensitivity analysis how much the ranking depends on the weights.
+evidence:
+  type: formal
+  note:
+    sv: Den viktade summan i en beslutsmatris är en förenklad form av multiattributiv värdeteori (Keeney och Raiffa 1976), som anger under vilka villkor en sammanvägning är logiskt försvarbar – bland annat att kriterierna är preferensoberoende och att vikterna speglar skalornas spännvidd. Metoden är korrekt givet de antagandena; i praktiken bryts de ofta, till exempel när ordinala poäng summeras eller vikter sätts efter hur viktigt ett kriterium "låter". Brittisk statlig vägledning (DCLG 2009, HM Treasury 2024) beskriver metoden och dess fallgropar. Vägledningen betonar att resultatet kan vara känsligt för hur kriterierna formuleras och viktas, och därför ingår känslighetsanalys som ett eget steg.
+    en: The weighted sum in a decision matrix is a simplified form of multi-attribute value theory (Keeney & Raiffa 1976), which sets out the conditions under which an aggregation is logically defensible – among them that criteria are preference-independent and that weights reflect the ranges of the scales. The method is correct given those assumptions; in practice they are often broken, for example when ordinal scores are summed or weights are set by how important a criterion "sounds". UK government guidance (DCLG 2009, HM Treasury 2024) describes the method and its pitfalls. The guidance stresses that results can be sensitive to how criteria are worded and weighted, which is why sensitivity analysis is a step of its own.
+origin:
+  sv: Den teoretiska grunden lades i beslutsteorin under 1960- och 1970-talen, särskilt i Ralph Keeney och Howard Raiffas Decisions with Multiple Objectives (1976). Inom produktutveckling införde Stuart Pugh en enklare variant utan vikter – jämförelse mot ett referensalternativ med bättre, lika eller sämre – i konferensuppsatsen "Concept selection – a method that works" (1981) och boken Total Design (1991). För offentlig sektor är den brittiska manualen Multi-criteria analysis (DCLG, 2000, uppdaterad 2009) och HM Treasurys kompletterande vägledning till Green Book (2024) etablerade referenser.
+  en: The theoretical basis was laid in decision theory in the 1960s and 1970s, especially in Ralph Keeney and Howard Raiffa's Decisions with Multiple Objectives (1976). In product development, Stuart Pugh introduced a simpler variant without weights – comparison against a reference option as better, same or worse – in the conference paper "Concept selection – a method that works" (1981) and the book Total Design (1991). For the public sector, the UK manual Multi-criteria analysis (DCLG, 2000, updated 2009) and HM Treasury's supplementary Green Book guidance (2024) are established references.
+what:
+  sv: |
+    En viktad beslutsmatris ställer alternativen i rader och kriterierna i kolumner. Varje alternativ får en poäng per kriterium på en skala med konkret definierade steg, varje kriterium får en vikt, och poängen vägs samman – oftast som en viktad summa. Resultatet är ett underlag som visar hur alternativen står sig mot varandra och varför.
+
+    Det viktigaste är inte totalsumman utan att avvägningarna blir öppna: vilka kriterier som används, vad poängen bygger på och hur mycket vikterna betyder. Därför hör känslighetsanalys alltid till – vad händer med rangordningen om vikterna ändras? Enklare varianter, som Pughs matris utan vikter eller en profil per alternativ utan sammanvägning, räcker ofta.
+  en: |
+    A weighted decision matrix puts the options in rows and the criteria in columns. Each option gets a score per criterion on a scale with concretely defined steps, each criterion gets a weight, and the scores are combined – usually as a weighted sum. The result is a basis for decision that shows how the options compare and why.
+
+    What matters most is not the total but that the trade-offs become open: which criteria are used, what the scores are based on and how much the weights matter. That is why sensitivity analysis always belongs – what happens to the ranking if the weights change? Simpler variants, such as Pugh's matrix without weights or a profile per option without aggregation, are often enough.
+theory:
+  sv: |
+    Multiattributiv värdeteori visar att en viktad summa är en giltig sammanvägning om kriterierna är oberoende i den meningen att hur mycket man värderar en förbättring på ett kriterium inte beror på nivån på de andra, och om poängen ligger på intervallskalor. Vikterna är då avvägningar mellan skalornas spännvidder: hur mycket det betyder att gå från sämsta till bästa nivån på ett kriterium jämfört med ett annat (swing-viktning). Det är därför vikten för "kostnad" ska vara låg om alla alternativ kostar nästan lika mycket.
+  en: |
+    Multi-attribute value theory shows that a weighted sum is a valid aggregation if the criteria are independent in the sense that how much you value an improvement on one criterion does not depend on the level of the others, and if the scores are on interval scales. The weights are then trade-offs between the ranges of the scales: how much it matters to go from the worst to the best level on one criterion compared with another (swing weighting). That is why the weight for "cost" should be low if all options cost almost the same.
+when:
+  sv:
+    - Ett tiotal alternativ ska jämföras mot flera mål, till exempel utvecklingsinitiativ, investeringar eller lokaliseringar.
+    - Beslutet ska kunna granskas i efterhand och motiveras öppet.
+    - Flera intressenter värderar kriterierna olika och det behöver synas.
+    - Monetär kostnads-nyttoanalys är inte möjlig eftersom viktiga värden inte kan prissättas.
+  en:
+    - Around ten options are to be compared against several objectives, for example development initiatives, investments or locations.
+    - The decision must be reviewable afterwards and openly justified.
+    - Several stakeholders value the criteria differently and this needs to be visible.
+    - Monetary cost-benefit analysis is not possible because important values cannot be priced.
+not_when:
+  sv:
+    - Få alternativ och ett dominerande mål – en välskriven jämförelse räcker.
+    - Lagkrav och skyldigheter – de ska sorteras ut först, inte konkurrera i poängmodellen.
+    - Upphandling, där utvärderingsmodellen styrs av lagen om offentlig upphandling och förfrågningsunderlaget.
+    - Prioritering av enskilda patienter eller brukare.
+  en:
+    - Few options and one dominant objective – a well-written comparison is enough.
+    - Legal requirements and duties – they should be sorted out first, not compete in the scoring model.
+    - Public procurement, where the evaluation model is governed by procurement law and the tender documents.
+    - Prioritising individual patients or service users.
+steps:
+  sv:
+    - Klargör beslutet – vad ska väljas, av vem, med vilket mandat och vilka bindande ramar – och sortera ut det som måste göras oavsett.
+    - Formulera 4–7 kriterier som är kopplade till målen, begripliga, oberoende av varandra och tillsammans tillräckliga.
+    - Definiera varje skalsteg konkret och ange åt vilket håll som är bättre.
+    - Poängsätt alternativen med motivering och källa, helst av flera bedömare oberoende av varandra.
+    - Kontrollera dominans – är något alternativ minst lika bra som ett annat på alla kriterier? – innan vikterna diskuteras.
+    - Sätt vikter med swing-viktning och märk dem som förslag tills den som har mandat fastställt dem.
+    - Gör känslighetsanalys – lika vikter, varje vikt ±50 procent, den osäkraste poängen ett steg – och redovisa vilka alternativ som är robusta.
+    - Redovisa resultatet i grupper (tydlig topp, mittfält, låg prioritet) med de värderingsfrågor som återstår för beslutsfattaren.
+  en:
+    - Clarify the decision – what is to be chosen, by whom, with what mandate and within which binding limits – and sort out what must be done regardless.
+    - Formulate 4–7 criteria that are linked to the objectives, understandable, independent of each other and together sufficient.
+    - Define each scale step concretely and state which direction is better.
+    - Score the options with a reason and a source, preferably by several assessors independently.
+    - Check for dominance – is any option at least as good as another on every criterion? – before discussing weights.
+    - Set weights with swing weighting and mark them as proposals until whoever has the mandate has adopted them.
+    - Run a sensitivity analysis – equal weights, each weight ±50 per cent, the most uncertain score one step – and report which options are robust.
+    - Present the result in groups (clear top, middle, low priority) with the value questions that remain for the decision-maker.
+examples:
+  - context: public
+    title:
+      sv: Prioritering av digitaliseringsinitiativ i en region
+      en: Prioritising digitalisation initiatives in a region
+    text:
+      sv: En region har tolv förslag till digitaliseringsinitiativ och budget för fyra. Två förslag krävs för att uppfylla nya lagkrav och läggs utanför matrisen. De övriga bedöms på nytta för invånare, avlastning för personalen, kostnad, genomförbarhet och risk vid att avstå, med skalsteg som "3 = berör fler än 10 000 invånare per år". Känslighetsanalysen visar att tre förslag ligger i topp med alla rimliga vikter, medan ordningen i mittfältet beror på hur kostnad viktas – en fråga som lämnas till regionstyrelsen. (Fiktivt exempel.)
+      en: A region has twelve proposals for digitalisation initiatives and a budget for four. Two proposals are required to meet new legal requirements and are placed outside the matrix. The rest are scored on benefit to residents, relief for staff, cost, feasibility and risk of not acting, with scale steps such as "3 = affects more than 10,000 residents a year". The sensitivity analysis shows that three proposals stay at the top under all reasonable weights, while the order in the middle depends on how cost is weighted – a question left to the regional executive board. (Fictional example.)
+  - context: general
+    title:
+      sv: Val av lokal för ett kontor
+      en: Choosing office premises
+    text:
+      sv: Ett företag jämför fem lokaler. Innan vikterna diskuteras visar det sig att en lokal är sämre än en annan på alla kriterier och kan strykas. Av de återstående byter de två bästa plats när vikten för pendlingstid ändras, så ledningen får ta ställning till just den avvägningen i stället för att lita på en totalpoäng.
+      en: A company compares five premises. Before weights are discussed, it turns out that one is worse than another on every criterion and can be dropped. Of the rest, the top two swap places when the weight for commuting time changes, so management has to decide on that specific trade-off instead of trusting a total score.
+limitations:
+  sv:
+    - Att summera ordinala poäng (1–5 utan definierade avstånd) förutsätter lika avstånd mellan stegen – ett antagande som sällan prövas.
+    - Kriterier som överlappar dubbelräknar samma sak och ger den för stor vikt.
+    - Vikter och poäng är bedömningar; en exakt totalpoäng kan ge en falsk känsla av objektivitet.
+    - Resultatet kan styras genom hur kriterier formuleras, vilka alternativ som tas med och vem som poängsätter.
+    - Kompensationen i en viktad summa gör att mycket dåligt på ett kriterium kan vägas upp av bra på andra, vilket inte alltid är acceptabelt.
+  en:
+    - Summing ordinal scores (1–5 without defined distances) assumes equal distances between steps – an assumption rarely tested.
+    - Overlapping criteria double-count the same thing and give it too much weight.
+    - Weights and scores are judgements; a precise total can give a false sense of objectivity.
+    - The result can be steered by how criteria are worded, which options are included and who does the scoring.
+    - Compensation in a weighted sum means very poor performance on one criterion can be offset by good performance on others, which is not always acceptable.
+misreadings:
+  sv:
+    - "\"Matrisen fattar beslutet.\" Den strukturerar ett underlag; värderingarna och beslutet ligger hos den som har mandat."
+    - "\"3,47 är bättre än 3,41.\" Små skillnader i totalpoäng är inom osäkerheten och ska redovisas som likvärdiga."
+    - "\"Vikten speglar hur viktigt kriteriet är i allmänhet.\" Vikten ska spegla hur mycket skillnaden mellan alternativen på kriteriet betyder."
+    - En Pughmatris är inte en viktad matris. Den jämför mot ett referensalternativ för att förbättra och sålla koncept, inte för att räkna fram en vinnare.
+  en:
+    - "\"The matrix makes the decision.\" It structures a basis for decision; the values and the decision belong to whoever has the mandate."
+    - "\"3.47 beats 3.41.\" Small differences in total score are within the uncertainty and should be reported as equivalent."
+    - "\"The weight reflects how important the criterion is in general.\" The weight should reflect how much the difference between the options on that criterion matters."
+    - A Pugh matrix is not a weighted matrix. It compares against a reference option to improve and screen concepts, not to calculate a winner.
+complementary:
+  - method: sensitivity-analysis
+    why:
+      sv: För en mer systematisk prövning av hur osäkra vikter och poäng påverkar rangordningen.
+      en: For a more systematic test of how uncertain weights and scores affect the ranking.
+  - method: decision-tree-analysis
+    why:
+      sv: När valet främst handlar om osäkra utfall och sannolikheter snarare än om flera mål.
+      en: When the choice is mainly about uncertain outcomes and probabilities rather than several objectives.
+  - method: cognitive-bias-review
+    why:
+      sv: För att granska förankring och bekräftelsebias i hur poäng och vikter sattes.
+      en: To review anchoring and confirmation bias in how scores and weights were set.
+  - method: opportunity-cost
+    why:
+      sv: För att påminna om vad som väljs bort när resurserna läggs på de högst rankade alternativen.
+      en: To keep in view what is given up when resources go to the top-ranked options.
+skills: [prioriteringsmatris]
+sources: [dclg-mca-manual-2009, hm-treasury-mcda-2024, pugh-1991-total-design]
+reading: [hm-treasury-green-book-2026]
+example_prompts:
+  sv:
+    - Hjälp mig ta fram kriterier och vikter för att prioritera våra utvecklingsförslag.
+    - Granska vår poängmodell – får vi summera betygen 1–5 så här?
+    - Hur robust är rangordningen om nämnden viktar kostnad högre?
+  en:
+    - Build a weighted decision matrix for choosing between these four software vendors.
+    - Run a sensitivity analysis on our scoring model and tell me which options are robust.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

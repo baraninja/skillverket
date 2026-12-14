@@ -1,0 +1,18 @@
+id: brehmer-2005-dynamic-ooda
+title: 'The Dynamic OODA Loop: Amalgamating Boyd''s OODA Loop and the Cybernetic Approach to Command and Control'
+author_org: Berndt Brehmer – Swedish National Defence College; paper for the 10th International Command and Control Research and Technology Symposium
+url: null
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2005'
+version: null
+license_or_reuse: Conference paper – cite and paraphrase
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- ooda-loop
+supports_claims:
+- Proposes the Dynamic OODA (DOODA) loop, a generic model of command and control that combines Boyd's loop with cybernetic models and makes the sources of delay in the C2 process explicit
+- Argues that the OODA loop as usually drawn is better seen as a set of stages with several feedback loops than as a single loop
+limitations: Conceptual model; venue details from secondary copies. Abstract checked in this session.
+verification_status: partially-verified

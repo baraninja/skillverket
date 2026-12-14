@@ -1,0 +1,47 @@
+id: causal-reasoning-reviewer
+version: 0.1.0
+name:
+  sv: Granskning av orsakssamband
+  en: Causal Reasoning Reviewer
+summary:
+  sv: Pröva om ett påstått orsakssamband håller – kontrafaktisk jämförelse, störfaktorer, omvänd kausalitet, selektion och regression mot medelvärdet – och få en formulering som beläggen bär.
+  en: Test whether a claimed causal effect holds up – counterfactual comparison, confounding, reverse causation, selection and regression to the mean – and get wording the evidence supports.
+category: method-library
+tags: [causal inference, kausalitet, orsakssamband, confounding, störfaktor, confounder, collider, mediator, DAG, Bradford Hill, regression to the mean, regression mot medelvärdet, korrelation, correlation, effekt, granskning]
+audiences: [utredare, analytiker, statistiker, forskare, kvalitetsutvecklare, chefer, politiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Rapporten säger att heltidsreformen minskade personalomsättningen. Håller det?
+  - Ska vi kontrollera för sjukskrivningar när vi analyserar effekten av arbetstid på personalomsättning?
+  - Is this before-after comparison enough to say the programme worked?
+  - Which variables in this regression are confounders, mediators or colliders?
+inputs:
+  - Text, report section, evaluation summary or model description containing a causal claim
+  - Description of data, design and covariates (optional)
+outputs:
+  - Causal claim and counterfactual made explicit
+  - Alternative explanations by type with plausibility and likely direction of bias
+  - Covariate roles and adjustment problems
+  - Calibrated wording and what data or design would settle the question
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: medel
+  notes: Causal conclusions often drive decisions about resources and services. The review assesses reasoning, not data; it does not estimate effects and must not present assumed causal structures as facts. Subject-matter experts should confirm the causal assumptions before major decisions.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [hill-1965-association-causation, wakeford-2015-hill-half-century, hernan-robins-2020-what-if, pearl-2009-causality, greenland-pearl-robins-1999-causal-diagrams, hernan-2004-structural-selection-bias, elwert-winship-2014-endogenous-selection, barnett-2005-regression-to-the-mean, fewell-2007-residual-confounding, vanderweele-ding-2017-e-value, westreich-greenland-2013-table-2-fallacy, hernan-2018-c-word, holland-1986-statistics-causal-inference]
+upstream: []
+related: [effektutvardering, statistisk-analys, evidensgradering, faktagranskning, competing-hypotheses-analyst, epistemic-reviewer, feynman-reviewer, cognitive-bias-reviewer, research-design-review]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Implements causal-inference-review and confounding-analysis."}

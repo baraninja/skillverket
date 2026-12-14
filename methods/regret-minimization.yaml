@@ -1,0 +1,136 @@
+id: regret-minimization
+area: decision-making
+name:
+  sv: Minimering av ånger
+  en: Regret minimisation
+aka: [Minimax regret, Savage criterion, Minimax ånger, Regret theory, Regret minimization framework]
+summary:
+  sv: Jämför alternativ efter hur mycket sämre vart och ett kan bli än det bästa valet i varje möjlig framtid, och välj det vars största ånger är minst – ett sätt att välja när sannolikheter saknas.
+  en: Compare options by how much worse each could turn out than the best choice in each possible future, and pick the one whose largest regret is smallest – a way to choose when probabilities are lacking.
+evidence:
+  type: formal
+  note:
+    sv: Minimax ånger är ett formellt beslutskriterium från statistisk beslutsteori (Savage 1951). Det är väldefinierat men har kända egenskaper som kan vara oönskade, till exempel att rangordningen kan ändras om ett irrelevant alternativ läggs till. Ångerteori (Loomes och Sugden 1982) är något annat – en beskrivande teori om hur människor väljer när de föregriper ånger, med visst empiriskt stöd. Jeff Bezos "regret minimization framework" är en personlig tumregel för livsval och är inte samma sak som Savages kriterium.
+    en: Minimax regret is a formal decision criterion from statistical decision theory (Savage 1951). It is well defined but has known properties that can be undesirable, for example that the ranking can change if an irrelevant option is added. Regret theory (Loomes & Sugden 1982) is something else – a descriptive theory of how people choose when they anticipate regret, with some empirical support. Jeff Bezos's "regret minimization framework" is a personal rule of thumb for life choices and is not the same as Savage's criterion.
+origin:
+  sv: Leonard J. Savage införde kriteriet i "The Theory of Statistical Decision" (1951); han kallade måttet "loss", medan namnet ånger (regret) kom senare. Graham Loomes och Robert Sugden (1982), samtidigt med David Bell och Peter Fishburn, formulerade ångerteorin som förklaring av hur människor faktiskt väljer. Jeff Bezos beskrev 2001 i en intervju hur han beslutade att starta Amazon genom att föreställa sig sig själv som 80-åring och fråga vilket val han minst skulle ångra.
+  en: Leonard J. Savage introduced the criterion in "The Theory of Statistical Decision" (1951); he called the measure "loss", and the name regret came later. Graham Loomes and Robert Sugden (1982), alongside David Bell and Peter Fishburn, formulated regret theory as an explanation of how people actually choose. In a 2001 interview, Jeff Bezos described how he decided to start Amazon by imagining himself at 80 and asking which choice he would regret least.
+what:
+  sv: |
+    För varje möjlig framtid jämför man varje alternativ med det alternativ som hade varit bäst i just den framtiden. Skillnaden är ångern – hur mycket man förlorade på att inte välja det bästa. Sedan tar man för varje alternativ den största ångern över alla framtider och väljer det alternativ där den är minst.
+
+    Kriteriet passar när man inte kan eller vill sätta sannolikheter på framtiderna men kan beskriva dem och bedöma utfallen. Det är mindre pessimistiskt än att bara se till det sämsta utfallet, eftersom det mäter förlusten i förhållande till vad som var möjligt. Inom robust beslutsfattande är det ett av flera sätt att jämföra strategier.
+  en: |
+    For each possible future, you compare each option with the option that would have been best in that particular future. The difference is the regret – how much you lost by not choosing the best. Then, for each option, you take its largest regret across all futures and choose the option for which it is smallest.
+
+    The criterion suits situations where you cannot or will not assign probabilities to the futures but can describe them and judge the outcomes. It is less pessimistic than looking only at the worst outcome, because it measures the loss relative to what was possible. In robust decision making it is one of several ways to compare strategies.
+theory:
+  sv: |
+    Savages kriterium hör till de beslutsregler som inte kräver sannolikheter, tillsammans med maximin (välj det bästa av de sämsta utfallen) och Hurwicz-kriteriet. Det har kritiserats för att bryta mot oberoende av irrelevanta alternativ: att lägga till ett alternativ som ingen väljer kan ändra vilket av de andra som vinner, eftersom ångern räknas mot det bästa i varje framtid. Ångerteorin är en annan sak: den beskriver att människor väger in förväntad ånger och glädje när de väljer, vilket kan förklara avvikelser från förväntad nytta.
+  en: |
+    Savage's criterion belongs to the decision rules that do not require probabilities, alongside maximin (choose the best of the worst outcomes) and the Hurwicz criterion. It has been criticised for violating independence of irrelevant alternatives: adding an option that nobody chooses can change which of the others wins, because regret is measured against the best in each future. Regret theory is a different matter: it describes how people weigh anticipated regret and rejoicing when choosing, which can explain departures from expected utility.
+when:
+  sv:
+    - Man kan beskriva några tydligt olika framtider och bedöma utfallen, men inte enas om sannolikheter.
+    - Beslutsfattare vill undvika att i efterhand stå med ett val som visade sig mycket sämre än alternativet.
+    - Som robusthetskriterium när strategier jämförs i robust beslutsfattande.
+  en:
+    - You can describe a few clearly different futures and judge the outcomes, but cannot agree on probabilities.
+    - Decision-makers want to avoid ending up with a choice that turned out much worse than the alternative.
+    - As a robustness criterion when comparing strategies in robust decision making.
+not_when:
+  sv:
+    - Det finns rimliga sannolikheter – då ger väntevärde eller förväntad nytta mer information.
+    - Ett utfall är oacceptabelt i sig (till exempel allvarlig skada); pröva då först om alternativen klarar en tröskel.
+    - Utfallen inte kan uttryckas på en gemensam skala.
+  en:
+    - Reasonable probabilities exist – expected value or expected utility then give more information.
+    - An outcome is unacceptable in itself (for example serious harm); first test whether the options meet a threshold.
+    - Outcomes cannot be expressed on a common scale.
+steps:
+  sv:
+    - Beskriv alternativen och tre till fem tydligt olika framtider.
+    - Bedöm utfallet för varje alternativ i varje framtid, grovt och på samma skala.
+    - För varje framtid – hitta det bästa alternativet och räkna ångern för de andra som skillnaden mot det.
+    - För varje alternativ – ta den största ångern över alla framtider.
+    - Välj eller föreslå alternativet med minst största ånger, och jämför med vad andra kriterier (väntevärde, sämsta utfall) säger.
+    - Pröva om slutsatsen ändras om ett alternativ eller en framtid läggs till eller tas bort.
+  en:
+    - Describe the options and three to five clearly different futures.
+    - Judge the outcome for each option in each future, roughly and on the same scale.
+    - For each future – find the best option and compute the regret of the others as the difference from it.
+    - For each option – take its largest regret across all futures.
+    - Choose or propose the option with the smallest maximum regret, and compare with what other criteria (expected value, worst case) say.
+    - Test whether the conclusion changes if an option or a future is added or removed.
+examples:
+  - context: public
+    title:
+      sv: Kapacitet i en ny vårdcentral
+      en: Capacity of a new health centre
+    text:
+      sv: En region ska bestämma storleken på en ny vårdcentral i ett område där bostadsbyggandet är osäkert. Tre storlekar jämförs i tre framtider – långsam, måttlig och snabb utbyggnad. Den minsta är bäst om utbyggnaden går långsamt men ger stor ånger om den går snabbt; den största ger stor ånger vid långsam utbyggnad. Mellanstorleken med möjlighet att bygga till har minst största ånger och väljs som förslag, med en redovisning av att väntevärdet inte kunde beräknas eftersom sannolikheterna är omstridda. (Fiktivt exempel.)
+      en: A region must decide the size of a new health centre in an area where housebuilding is uncertain. Three sizes are compared in three futures – slow, moderate and fast development. The smallest is best if development is slow but gives large regret if it is fast; the largest gives large regret if development is slow. The medium size with an option to extend has the smallest maximum regret and is proposed, with a note that expected value could not be computed because the probabilities are disputed. (Fictional example.)
+  - context: general
+    title:
+      sv: Ett karriärval – och vad det inte är
+      en: A career choice – and what it is not
+    text:
+      sv: En person funderar på att lämna en trygg anställning för att starta eget och använder Bezos fråga om vad hon skulle ångra mest vid 80. Det är en tankeövning om egna värderingar, inte Savages kriterium – den räknar inte ånger över framtider och passar inte för organisationers beslut.
+      en: A person thinks about leaving a secure job to start a business and uses Bezos's question about what she would regret most at 80. That is a thinking exercise about her own values, not Savage's criterion – it does not compute regret across futures and is not suited to organisational decisions.
+limitations:
+  sv:
+    - Resultatet beror på vilka framtider och alternativ som tas med; ett tillagt alternativ kan ändra rangordningen.
+    - Kriteriet bortser helt från hur sannolika framtiderna är, även när det finns viss kunskap.
+    - Utfallen måste bedömas på en gemensam skala, vilket ofta är svårt.
+    - Ånger som känsla (ångerteori) och ånger som beslutskriterium (Savage) blandas lätt ihop.
+    - Den populära "regret minimization framework" är en personlig heuristik och inget belägg för något.
+  en:
+    - The result depends on which futures and options are included; an added option can change the ranking.
+    - The criterion ignores how likely the futures are, even when some knowledge exists.
+    - Outcomes must be judged on a common scale, which is often difficult.
+    - Regret as a feeling (regret theory) and regret as a decision criterion (Savage) are easily confused.
+    - The popular "regret minimization framework" is a personal heuristic and evidence for nothing.
+misreadings:
+  sv:
+    - "\"Minimax ånger är samma sak som att välja det säkraste.\" Det mäter förlust mot det bästa möjliga, inte det sämsta utfallet."
+    - "\"Bezos regret minimization framework är Savages metod.\" De delar namn men är olika saker."
+    - "\"Ångerteori säger att man bör minimera ånger.\" Den beskriver hur människor väljer, inte hur man bör välja."
+    - "\"Kriteriet ger alltid samma svar.\" Det kan ändras när alternativ läggs till eller tas bort."
+  en:
+    - "\"Minimax regret is the same as choosing the safest option.\" It measures loss against the best possible, not the worst outcome."
+    - "\"Bezos's regret minimization framework is Savage's method.\" They share a name but are different things."
+    - "\"Regret theory says you should minimise regret.\" It describes how people choose, not how they should."
+    - "\"The criterion always gives the same answer.\" It can change when options are added or removed."
+complementary:
+  - method: robust-decision-making
+    why:
+      sv: Den större ramen där ånger är ett av flera robusthetskriterier.
+      en: The broader framework in which regret is one of several robustness criteria.
+  - method: decision-tree-analysis
+    why:
+      sv: När sannolikheter faktiskt går att sätta och väntevärde ger mer information.
+      en: When probabilities can in fact be assigned and expected value gives more information.
+  - method: scenario-planning
+    why:
+      sv: Ger de olika framtider som ångern räknas över.
+      en: Provides the distinct futures across which regret is computed.
+  - method: decision-journal
+    why:
+      sv: För att skilja förväntad ånger vid beslutet från efterhandsånger när utfallet är känt.
+      en: To separate anticipated regret at the time of deciding from hindsight regret once the outcome is known.
+skills: [robust-decision-making]
+sources: [savage-1951-statistical-decision, loomes-sugden-1982-regret-theory, bezos-2001-academy-of-achievement, marchau-2019-dmdu]
+reading: [lempert-popper-bankes-2003-shaping]
+example_prompts:
+  sv:
+    - Vilket alternativ ger minst ånger om vi inte vet hur många invånare det blir?
+    - Gör en ångertabell för våra tre lokalalternativ.
+  en:
+    - Build a minimax-regret table for these three options and four futures.
+    - Is Bezos's regret minimization framework a real decision method?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

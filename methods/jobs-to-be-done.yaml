@@ -1,0 +1,134 @@
+id: jobs-to-be-done
+area: creativity-innovation
+name:
+  sv: Jobs to be done
+  en: Jobs to be done
+aka: [JTBD, jobs theory, jobbteori, uppdrag att utföra, switch interview]
+summary:
+  sv: Förstå varför människor väljer, byter eller avstår från en tjänst genom att fråga vilket framsteg de försöker göra i en viss situation – vilket "jobb" tjänsten anlitas för.
+  en: Understand why people choose, switch or abandon a service by asking what progress they are trying to make in a particular situation – what "job" the service is hired for.
+evidence:
+  type: popular
+  note:
+    sv: Jobs to be done har spridits främst genom managementlitteratur, konsulter och produktutvecklare (Christensen, Ulwick, Moesta). Det finns flera konkurrerande versioner med olika metoder. Belägget består huvudsakligen av fallbeskrivningar från förespråkarna; det finns få oberoende eller jämförande studier av om metoden ger bättre innovationer. Kärnidén – att utgå från behov och situation snarare än från produktens egenskaper eller kunders demografi – är rimlig och har släktskap med etablerad forskning om användarbehov och marknadsföring, men metodens specifika påståenden bör granskas.
+    en: Jobs to be done has spread mainly through management books, consultants and product developers (Christensen, Ulwick, Moesta). There are several competing versions with different methods. The evidence consists mainly of case reports by proponents; there are few independent or comparative studies of whether the method yields better innovations. The core idea – starting from needs and circumstances rather than product features or customer demographics – is reasonable and related to established research on user needs and marketing, but the method's specific claims should be scrutinised.
+origin:
+  sv: Idén att kunder köper resultat snarare än produkter är gammal i marknadsföringen. Anthony Ulwick utvecklade från 1990-talet Outcome-Driven Innovation, som behandlar ett jobb som en process med önskade utfall, och beskrev den i What Customers Want (2005). Clayton Christensen gjorde begreppet känt, bland annat i artikeln Know Your Customers' "Jobs to Be Done" (Harvard Business Review, 2016, med Hall, Dillon och Duncan) och boken Competing Against Luck (2016). Bob Moesta, som arbetade med Christensen, utvecklade intervjumetoden som följer ett verkligt byte av lösning.
+  en: The idea that customers buy outcomes rather than products is old in marketing. From the 1990s, Anthony Ulwick developed Outcome-Driven Innovation, which treats a job as a process with desired outcomes, and described it in What Customers Want (2005). Clayton Christensen made the concept well known, among other places in the article Know Your Customers' "Jobs to Be Done" (Harvard Business Review, 2016, with Hall, Dillon and Duncan) and the book Competing Against Luck (2016). Bob Moesta, who worked with Christensen, developed the interview method that follows a real switch of solution.
+trademark:
+  sv: "\"Outcome-Driven Innovation\" är ett registrerat varumärke (USA) som Strategyn, Ulwicks företag, anger att de innehar. Den metoden nämns här bara vid namn; dess egna verktyg återges inte. \"Jobs to be done\" är ett allmänt uttryck."
+  en: "\"Outcome-Driven Innovation\" is a registered trademark (United States) that Strategyn, Ulwick's company, states it holds. That method is only mentioned here by name; its proprietary tools are not reproduced. \"Jobs to be done\" is a general expression."
+what:
+  sv: |
+    Ett **jobb** är det framsteg en person försöker göra i en viss situation. Jobbet har en *funktionell* sida (få bygglov innan sommaren), en *social* sida (inte verka oseriös inför grannarna) och en *känslomässig* sida (slippa oron för att göra fel). Människor "anlitar" en tjänst för jobbet och "säger upp" den när något annat gör jobbet bättre – och konkurrenterna kan vara helt andra saker, inklusive att inte göra något alls eller en egen nödlösning.
+
+    I offentlig sektor blir frågan: vad försöker invånaren få gjort när hen kontaktar oss? Den som ringer om en skolplacering vill kanske egentligen få vardagen att gå ihop efter en flytt. Att se jobbet hjälper att utforma tjänsten efter situationen i stället för efter förvaltningens indelning.
+  en: |
+    A **job** is the progress a person is trying to make in a particular situation. The job has a *functional* side (get planning permission before the summer), a *social* side (not look careless to the neighbours) and an *emotional* side (escape the worry of getting it wrong). People "hire" a service for the job and "fire" it when something else does the job better – and the competitors can be entirely different things, including doing nothing or a homemade workaround.
+
+    In the public sector the question becomes: what is the resident trying to get done when they contact us? Someone calling about a school place may really be trying to make everyday life work after a move. Seeing the job helps shape the service around the situation rather than around the administration's structure.
+theory:
+  sv: |
+    Christensens version beskriver jobbet som en förklaring till varför människor väljer – orsaken ligger i situationen, inte i personens egenskaper. Moesta beskriver de krafter som påverkar ett byte: trycket från den nuvarande situationen och dragningen mot det nya, mot oron för det nya och vanan vid det gamla. Ulwicks version behandlar jobbet som en process i steg och mäter vilka utfall som är viktiga men dåligt uppfyllda. Versionerna överlappar men skiljer sig i metod, och de är inte prövade mot varandra.
+  en: |
+    Christensen's version presents the job as an explanation of why people choose – the cause lies in the situation, not in the person's characteristics. Moesta describes the forces acting on a switch: the push of the current situation and the pull of the new, against anxiety about the new and habit of the old. Ulwick's version treats the job as a step-by-step process and measures which outcomes are important but poorly met. The versions overlap but differ in method, and they have not been tested against one another.
+when:
+  sv:
+    - Ni vill förstå varför invånare inte använder en tjänst, eller använder något annat.
+    - En ny tjänst ska utformas och ni vill utgå från behovet snarare än från en färdig lösning.
+    - Olika grupper verkar använda samma tjänst av helt olika skäl.
+  en:
+    - You want to understand why residents do not use a service, or use something else.
+    - A new service is to be designed and you want to start from the need rather than a ready-made solution.
+    - Different groups seem to use the same service for entirely different reasons.
+not_when:
+  sv:
+    - Tjänsten är ett myndighetsbeslut där den enskildes önskemål inte avgör utfallet – då kan jobbanalysen gälla bemötandet och vägen dit, inte beslutet.
+    - Ni behöver mäta effekter eller jämlikhet i utfall – använd metoder för det.
+    - Ni bara vill ge en befintlig produkt ett nytt språk.
+  en:
+    - The service is a decision by an authority where the individual's wishes do not determine the outcome – the job analysis can then concern how people are met and the route there, not the decision.
+    - You need to measure effects or equity of outcomes – use methods for that.
+    - You only want to give an existing product new wording.
+steps:
+  sv:
+    - Välj en situation att undersöka, helst ett nyligen gjort val eller byte (någon som började, slutade eller aldrig kom).
+    - Intervjua om vad som faktiskt hände – när började personen leta, vad hade hänt, vad prövade hen, vad avgjorde? Fråga om händelser, inte åsikter.
+    - Formulera jobbet som framsteg i en situation – "när jag …, vill jag …, så att jag …" – med funktionella, sociala och känslomässiga delar.
+    - Kartlägg vad mer som "anlitas" för samma jobb, inklusive nödlösningar och att avstå.
+    - Beskriv krafterna – vad driver mot förändring och vad håller kvar (oro, vana)?
+    - Använd jobben för att ta fram och pröva idéer om hur tjänsten kan göra jobbet bättre, och bedöm idéerna separat.
+  en:
+    - Choose a situation to investigate, preferably a recent choice or switch (someone who started, stopped or never came).
+    - Interview about what actually happened – when did the person start looking, what had happened, what did they try, what decided it? Ask about events, not opinions.
+    - State the job as progress in a situation – "when I …, I want to …, so that I …" – with functional, social and emotional parts.
+    - Map what else is "hired" for the same job, including workarounds and doing nothing.
+    - Describe the forces – what pushes towards change and what holds back (anxiety, habit)?
+    - Use the jobs to generate and test ideas for how the service can do the job better, and evaluate the ideas separately.
+examples:
+  - context: public
+    title:
+      sv: Varför väljer äldre bort dagverksamheten?
+      en: Why do older people opt out of day care?
+    text:
+      sv: En kommun ser att få äldre som beviljats dagverksamhet faktiskt går dit. Intervjuer med några som slutat och några som aldrig började visar att jobbet de försöker få gjort ofta är "känna mig som mig själv och träffa folk jag har något gemensamt med", inte "få aktivering". De anlitar i stället kyrkans kaffe, en granne eller ingenting. Idéerna som prövas gäller att låta besökare påverka innehållet och att samarbeta med föreningar. Tjänstens rättsliga ram ändras inte. (Fiktivt exempel.)
+      en: A municipality sees that few older people granted day care actually attend. Interviews with some who stopped and some who never started show that the job they are trying to get done is often "feel like myself and meet people I have something in common with", not "get activation". Instead they hire the church coffee morning, a neighbour or nothing. The ideas tested concern letting visitors shape the content and working with associations. The service's legal framework is unchanged. (Fictional example.)
+  - context: general
+    title:
+      sv: Morgonens milkshake
+      en: The morning milkshake
+    text:
+      sv: Christensen m.fl. beskriver ett snabbmatsföretag som förstod att många köpte milkshake på morgonen för att ha något som räckte under en lång bilresa till jobbet. Konkurrenterna var bananer och bagels, inte andra milkshakes. Exemplet återges här som förespråkarnas egen illustration, inte som ett belägg.
+      en: Christensen and colleagues describe a fast-food company that realised many people bought milkshakes in the morning to have something that lasted through a long drive to work. The competitors were bananas and bagels, not other milkshakes. The example is given here as the proponents' own illustration, not as evidence.
+limitations:
+  sv:
+    - Belägget är främst fallbeskrivningar från förespråkare; oberoende studier är få.
+    - Det finns flera versioner med olika begrepp och metoder, så "JTBD" kan betyda olika saker.
+    - Jobbformuleringar kan bli så allmänna att de inte säger något ("leva ett gott liv").
+    - Intervjuer om tidigare val påverkas av efterhandskonstruktioner och minnesfel.
+    - I offentlig sektor styrs tjänster också av rättigheter, likabehandling och prioriteringar som inte följer av vad användaren vill.
+  en:
+    - The evidence is mainly proponents' case reports; independent studies are few.
+    - There are several versions with different concepts and methods, so "JTBD" can mean different things.
+    - Job statements can become so general that they say nothing ("live a good life").
+    - Interviews about past choices are affected by after-the-fact rationalisation and memory errors.
+    - In the public sector, services are also governed by rights, equal treatment and priorities that do not follow from what users want.
+misreadings:
+  sv:
+    - "Citatet om att kunder inte vill ha en kvartstumsborr utan ett kvartstumshål tillskrivs ofta Theodore Levitt, men Levitt tillskrev det själv Leo McGivena, och det är äldre än så."
+    - Ett jobb är inte en uppgift i tjänsten ("fylla i blanketten") utan det framsteg personen vill göra.
+    - Jobs to be done ersätter inte kunskap om målgrupper; det kompletterar den med situationen.
+    - Det är inte en enda metod – Christensens, Moestas och Ulwicks versioner skiljer sig.
+  en:
+    - "The saying that customers do not want a quarter-inch drill but a quarter-inch hole is often attributed to Theodore Levitt, but Levitt himself credited Leo McGivena, and it is older still."
+    - A job is not a task in the service ("fill in the form") but the progress the person wants to make.
+    - Jobs to be done does not replace knowledge of target groups; it complements it with the situation.
+    - It is not a single method – Christensen's, Moesta's and Ulwick's versions differ.
+complementary:
+  - method: design-thinking
+    why:
+      sv: För att gå från insikt om jobbet till prototyper och tester av en ny tjänst.
+      en: To move from insight about the job to prototypes and tests of a new service.
+  - method: problem-framing
+    why:
+      sv: När jobbanalysen visar att organisationen har formulerat fel problem.
+      en: When the job analysis shows the organisation has framed the wrong problem.
+  - method: perspective-taking
+    why:
+      sv: När flera parter har olika jobb i samma situation och behöver förstå varandra.
+      en: When several parties have different jobs in the same situation and need to understand each other.
+skills: [jobs-to-be-done]
+sources: [christensen-2016-know-your-customers-jobs, christensen-2016-competing-against-luck, ulwick-2005-what-customers-want, moesta-engle-2020-demand-side-sales, quote-investigator-2019-drill-hole]
+example_prompts:
+  sv:
+    - Vilket jobb försöker föräldrar få gjort när de ansöker om förskoleplats?
+    - Hjälp oss planera intervjuer med invånare som slutade använda vår e-tjänst.
+  en:
+    - What job are our members hiring the gym membership for, and what else competes for that job?
+    - Turn these interview notes into job statements with functional, social and emotional dimensions.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

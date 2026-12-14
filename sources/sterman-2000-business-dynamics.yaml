@@ -1,0 +1,17 @@
+id: sterman-2000-business-dynamics
+title: "Business Dynamics: Systems Thinking and Modeling for a Complex World"
+author_org: John D. Sterman – Irwin/McGraw-Hill
+url: null
+type: bok
+normative_status: forskningsbaserad-metodik
+published: '2000'
+version: null
+license_or_reuse: Copyrighted textbook – paraphrase with reference
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [systems-thinker]
+supports_claims:
+- Standard textbook of system dynamics – causal loop diagrams, stock-and-flow mapping, delays, and formal simulation modelling, with guidance on the limits of causal loop diagrams (they do not distinguish stocks from flows)
+- People systematically misjudge feedback, accumulation and delays, which is why mental models of dynamic systems need testing
+limitations: Bibliographic details from general knowledge; not read in this session.
+verification_status: partially-verified

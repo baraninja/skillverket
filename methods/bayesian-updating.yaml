@@ -1,0 +1,154 @@
+id: bayesian-updating
+area: perspectives-critical-thinking
+name:
+  sv: Bayesiansk uppdatering
+  en: Bayesian updating
+aka: [Bayes' theorem, base-rate reasoning, likelihood ratio, natural frequencies]
+summary:
+  sv: Bedöm hur mycket ett nytt belägg bör ändra en bedömning genom att utgå från basnivån, fråga hur mycket vanligare belägget är om hypotesen stämmer än om den inte gör det, och räkna i naturliga frekvenser.
+  en: Judge how much new evidence should change an assessment by starting from the base rate, asking how much more common the evidence is if the hypothesis is true than if it is not, and working in natural frequencies.
+evidence:
+  type: formal
+  note:
+    sv: Bayes sats är en matematisk följd av sannolikhetsläran och är korrekt givet sina antaganden; frågan i praktiken är om basnivå och sannolikheter är rimligt uppskattade. Psykologisk forskning visar att människor ofta väger in basnivån för lite (Kahneman och Tversky 1973), även om omfattningen är omdiskuterad (Koehler 1996). Att räkna i naturliga frekvenser i stället för betingade sannolikheter förbättrar träffsäkerheten (Gigerenzer och Hoffrage 1995), vilket en metaanalys bekräftar – men även med frekvenser misslyckas de flesta försökspersoner (McDowell och Jacobs 2017).
+    en: Bayes' theorem follows mathematically from probability theory and is correct given its assumptions; the practical question is whether the base rate and probabilities are reasonably estimated. Psychological research shows that people often give the base rate too little weight (Kahneman & Tversky 1973), although the extent is debated (Koehler 1996). Working in natural frequencies rather than conditional probabilities improves accuracy (Gigerenzer & Hoffrage 1995), which a meta-analysis confirms – but even with frequencies most participants still fail (McDowell & Jacobs 2017).
+origin:
+  sv: Thomas Bayes (cirka 1701–1761) arbete om omvänd sannolikhet publicerades postumt av Richard Price 1763 i Philosophical Transactions. Den allmänna formen av satsen utvecklades främst av Pierre-Simon Laplace. Under 1900-talet blev bayesiansk statistik en egen skola. Daniel Kahneman och Amos Tversky (1973) visade att människor bortser från basnivåer, och Gerd Gigerenzer och Ulrich Hoffrage (1995) visade att naturliga frekvenser – "av 1 000 personer …" – gör bayesianska slutsatser lättare. Philip Tetlock och Dan Gardner (2015) beskrev hur skickliga prognosmakare börjar med basnivån och uppdaterar i små steg.
+  en: Thomas Bayes's (c. 1701–1761) work on inverse probability was published posthumously by Richard Price in 1763 in the Philosophical Transactions. The general form of the theorem was developed mainly by Pierre-Simon Laplace. In the twentieth century Bayesian statistics became a school of its own. Daniel Kahneman and Amos Tversky (1973) showed that people neglect base rates, and Gerd Gigerenzer and Ulrich Hoffrage (1995) showed that natural frequencies – "out of 1,000 people …" – make Bayesian inference easier. Philip Tetlock and Dan Gardner (2015) described how skilled forecasters start from the base rate and update in small steps.
+what:
+  sv: |
+    Bayesiansk uppdatering är ett sätt att tänka om belägg i tre steg. Först: hur vanligt är det man bedömer innan man ser det nya belägget (basnivån)? Sedan: hur mycket vanligare är belägget om hypotesen stämmer än om den inte gör det (sannolikhetskvoten)? Sist: väg samman dem – ett starkt belägg flyttar bedömningen mycket, ett svagt lite, och en låg basnivå kräver starka belägg.
+
+    Det enklaste sättet att göra det rätt är att räkna med naturliga frekvenser: "Av 1 000 ärenden är 20 felaktiga. Av dem flaggar kontrollen 18. Av de 980 korrekta flaggar den 98. Alltså är 18 av 116 flaggade ärenden felaktiga – ungefär 1 av 6." Metoden kräver inga exakta siffror; när data saknas räcker storleksordningar och intervall, så länge de redovisas som uppskattningar.
+  en: |
+    Bayesian updating is a three-step way of thinking about evidence. First: how common is the thing being assessed before seeing the new evidence (the base rate)? Then: how much more common is the evidence if the hypothesis is true than if it is not (the likelihood ratio)? Finally: combine them – strong evidence moves the assessment a lot, weak evidence a little, and a low base rate requires strong evidence.
+
+    The easiest way to get it right is to count in natural frequencies: "Out of 1,000 cases, 20 are erroneous. The check flags 18 of them. Of the 980 correct cases it flags 98. So 18 of 116 flagged cases are erroneous – about 1 in 6." The method does not require exact figures; when data are missing, orders of magnitude and ranges suffice, as long as they are reported as estimates.
+theory:
+  sv: |
+    Bayes sats säger att oddset efter ett belägg är oddset före belägget gånger sannolikhetskvoten – hur sannolikt belägget är om hypotesen stämmer delat med hur sannolikt det är om den inte stämmer. En kvot nära 1 betyder att belägget inte skiljer hypoteserna åt, oavsett hur "typiskt" det verkar. Basnivåförbiseende uppstår när man bedömer hur väl belägget passar hypotesen och glömmer hur ovanlig hypotesen var från början. Flera belägg kan vägas samman i tur och ordning, men bara om de är någorlunda oberoende; annars räknas samma information flera gånger.
+  en: |
+    Bayes' theorem says that the odds after a piece of evidence equal the odds before it times the likelihood ratio – how probable the evidence is if the hypothesis is true divided by how probable it is if it is not. A ratio close to 1 means the evidence does not distinguish the hypotheses, however "typical" it seems. Base-rate neglect arises when one judges how well the evidence fits the hypothesis and forgets how rare the hypothesis was to begin with. Several pieces of evidence can be combined in turn, but only if they are roughly independent; otherwise the same information is counted several times.
+when:
+  sv:
+    - Ett test, en kontroll, en riskmodell eller en indikator flaggar ett ärende och du behöver veta hur troligt det är att flaggningen stämmer.
+    - En ovanlig händelse (fusk, allvarlig sjukdom, systemfel) ska bedömas utifrån ett tecken som också förekommer i vanliga fall.
+    - En bedömning behöver revideras när ny information kommer, utan att man överreagerar eller ignorerar den.
+    - Sannolikheter ska förklaras för beslutsfattare eller invånare på ett sätt som går att förstå.
+  en:
+    - A test, check, risk model or indicator flags a case and you need to know how likely the flag is to be right.
+    - A rare event (fraud, serious illness, system failure) must be judged from a sign that also occurs in ordinary cases.
+    - An assessment needs revising when new information arrives, without overreacting or ignoring it.
+    - Probabilities must be explained to decision-makers or the public in an understandable way.
+not_when:
+  sv:
+    - Frågan gäller värderingar eller vad som är rätt att göra, inte hur troligt något är.
+    - Det handlar om ett beslut om en enskild individ där resultatet skulle användas som enda grund – sannolikheter för en grupp säger inte vad som gäller för en person.
+    - Det finns en färdig statistisk analys med korrekt modell; då ska den tolkas, inte ersättas med en grov uppskattning.
+  en:
+    - The question concerns values or what is right to do, not how likely something is.
+    - It concerns a decision about an individual where the result would be the only basis – probabilities for a group do not settle what holds for one person.
+    - A finished statistical analysis with an appropriate model exists; it should be interpreted, not replaced with a rough estimate.
+steps:
+  sv:
+    - Formulera hypotesen och belägget tydligt – vad bedöms, och vad har observerats?
+    - Bestäm basnivån – hur vanligt är det i en relevant jämförelsegrupp? Ange källa, eller ett intervall märkt som uppskattning.
+    - Uppskatta hur ofta belägget förekommer om hypotesen stämmer och om den inte stämmer.
+    - Räkna om till naturliga frekvenser för en tänkt grupp (till exempel 1 000) och läs av hur stor andel av dem med belägget som har det man letar efter.
+    - Pröva känsligheten – vad blir resultatet med lägre och högre basnivå och träffsäkerhet?
+    - Kontrollera att beläggen är oberoende och att jämförelsegruppen är rätt vald.
+    - Redovisa slutsatsen med den precision underlaget tål, och vilket nytt belägg som skulle flytta bedömningen mest.
+  en:
+    - State the hypothesis and the evidence clearly – what is being judged, and what has been observed?
+    - Set the base rate – how common is it in a relevant reference group? Give the source, or a range labelled as an estimate.
+    - Estimate how often the evidence occurs if the hypothesis is true and if it is false.
+    - Convert to natural frequencies for an imagined group (for example 1,000) and read off what share of those with the evidence have the condition sought.
+    - Test sensitivity – what is the result with lower and higher base rates and accuracy?
+    - Check that pieces of evidence are independent and that the reference group is well chosen.
+    - Report the conclusion with the precision the inputs allow, and which new evidence would move the assessment most.
+examples:
+  - context: public
+    title:
+      sv: En riskmodell som flaggar ansökningar
+      en: A risk model that flags applications
+    text:
+      sv: En myndighet överväger en modell som flaggar ansökningar för manuell kontroll. Leverantören uppger att modellen hittar 90 procent av de felaktiga ansökningarna och felaktigt flaggar 10 procent av de korrekta. Om 2 av 100 ansökningar är felaktiga blir räkningen per 1 000 ansökningar att 18 av 20 felaktiga flaggas och 98 av 980 korrekta – alltså är bara cirka 1 av 6 flaggade ansökningar felaktig. Slutsatsen blir att en flaggning är ett skäl till kontroll, inte ett belägg för fel, och att den sökande inte får behandlas som misstänkt. (Fiktiva siffror.)
+      en: An agency is considering a model that flags applications for manual review. The supplier says the model catches 90 per cent of erroneous applications and wrongly flags 10 per cent of correct ones. If 2 in 100 applications are erroneous, the count per 1,000 applications is that 18 of 20 erroneous ones are flagged and 98 of 980 correct ones – so only about 1 in 6 flagged applications is erroneous. The conclusion is that a flag is a reason to check, not evidence of error, and the applicant must not be treated as a suspect. (Fictional figures.)
+  - context: public
+    title:
+      sv: Ny information i ett lägesunderlag
+      en: New information in a situation report
+    text:
+      sv: En krisledningsgrupp i en region har bedömt att ett utbrott sannolikt är lokalt. Ett nytt fall upptäcks i en annan kommun. Gruppen frågar hur mycket vanligare ett sådant fall är om spridningen är bred än om den är lokal, och flyttar bedömningen måttligt i stället för att antingen ignorera fallet eller slå larm. (Fiktivt exempel.)
+      en: A regional crisis management group has judged that an outbreak is probably local. A new case is detected in another municipality. The group asks how much more common such a case is if spread is wide than if it is local, and moves its assessment moderately instead of either ignoring the case or raising the alarm. (Fictional example.)
+  - context: general
+    title:
+      sv: En leverantörs referenser
+      en: A supplier's references
+    text:
+      sv: Ett företag får tre glödande referenser från en leverantör. Frågan blir hur sannolikt det är att få tre goda referenser även från en medioker leverantör, som ju själv väljer vilka referenser den lämnar. Svaret är "ganska sannolikt", så referenserna flyttar bedömningen lite.
+      en: A company receives three glowing references for a supplier. The question becomes how likely it is to get three good references even from a mediocre supplier, which chooses its own referees. The answer is "fairly likely", so the references move the assessment only a little.
+limitations:
+  sv:
+    - Resultatet är aldrig bättre än basnivån och sannolikheterna. Med osäkra indata måste resultatet redovisas som ett intervall.
+    - Valet av jämförelsegrupp för basnivån är en bedömning, och olika rimliga val kan ge olika svar.
+    - Beroende belägg som räknas som oberoende ger för säkra slutsatser.
+    - Sannolikheter för en grupp avgör inte vad som gäller för en enskild person och får inte ensamma ligga till grund för beslut om individer.
+    - Siffror kan ge ett sken av precision som underlaget inte bär; storleksordning är ofta det ärliga svaret.
+  en:
+    - The result is never better than the base rate and the probabilities. With uncertain inputs the result must be reported as a range.
+    - Choosing the reference group for the base rate is a judgement, and different reasonable choices can give different answers.
+    - Dependent evidence counted as independent produces overconfident conclusions.
+    - Probabilities for a group do not settle what holds for an individual and must not alone be the basis for decisions about individuals.
+    - Numbers can give an appearance of precision the inputs do not support; an order of magnitude is often the honest answer.
+misreadings:
+  sv:
+    - "Att en träffsäkerhet på 90 procent betyder att 90 procent av de flaggade är rätt. Det beror på basnivån."
+    - Att bayesianskt tänkande kräver exakta siffror. Grova intervall och storleksordningar räcker ofta för att se åt vilket håll och hur mycket.
+    - Att ett belägg som "passar" hypotesen är starkt. Det är starkt bara om det är ovanligt när hypotesen inte stämmer.
+    - Att basnivåförbiseende alltid förekommer. Forskningen visar att det beror på hur uppgiften presenteras.
+    - "\"Extraordinary claims require extraordinary evidence\" är inte Bayes ord; uttrycket förknippas med Carl Sagan och äldre förebilder, även om tanken går att uttrycka bayesianskt."
+  en:
+    - "That 90 per cent accuracy means 90 per cent of those flagged are correct. It depends on the base rate."
+    - That Bayesian thinking requires exact figures. Rough ranges and orders of magnitude often suffice to see the direction and size of the update.
+    - That evidence which "fits" the hypothesis is strong. It is strong only if it is rare when the hypothesis is false.
+    - That base-rate neglect always occurs. Research shows it depends on how the task is presented.
+    - "\"Extraordinary claims require extraordinary evidence\" is not Bayes's phrase; it is associated with Carl Sagan and earlier writers, although the idea can be expressed in Bayesian terms."
+complementary:
+  - method: reference-class-forecasting
+    why:
+      sv: När basnivån ska hämtas från en jämförelsegrupp av liknande fall.
+      en: When the base rate should come from a reference class of similar cases.
+  - method: analysis-of-competing-hypotheses
+    why:
+      sv: När flera hypoteser ska jämföras och beläggens diagnostiska värde bedömas i en matris.
+      en: When several hypotheses are to be compared and the diagnostic value of evidence assessed in a matrix.
+  - method: falsification-test
+    why:
+      sv: När frågan är om ett påstående alls går att pröva, snarare än hur mycket ett belägg ska väga.
+      en: When the question is whether a claim can be tested at all, rather than how much evidence should weigh.
+  - method: sensitivity-analysis
+    why:
+      sv: När resultatet beror på osäkra indata som behöver varieras systematiskt.
+      en: When the result depends on uncertain inputs that need to be varied systematically.
+  - method: epistemic-review
+    why:
+      sv: När slutsatsen ska formuleras med rätt avvägd säkerhet i en text.
+      en: When the conclusion must be worded with calibrated certainty in a text.
+skills: [bayesian-reviewer]
+sources: [bayes-1763-doctrine-of-chances, kahneman-tversky-1973-psychology-of-prediction, koehler-1996-base-rate-fallacy, gigerenzer-hoffrage-1995-frequency-formats, mcdowell-jacobs-2017-natural-frequencies, tetlock-gardner-2015-superforecasting]
+reading: [gigerenzer-hoffrage-1995-frequency-formats, tetlock-gardner-2015-superforecasting]
+example_prompts:
+  sv:
+    - Modellen hittar 90 procent av felen – hur många av de flaggade ärendena är då egentligen fel?
+    - Hur mycket bör det här nya beskedet ändra vår bedömning? Räkna med naturliga frekvenser.
+    - Vi har inga bra data – kan du göra en grov uppskattning i storleksordning?
+  en:
+    - A screening test is 95 % accurate. If someone tests positive, how likely is it they have the condition?
+    - How much should this new evidence update our estimate?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

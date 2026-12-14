@@ -1,0 +1,47 @@
+id: principled-negotiation
+version: 0.1.0
+name:
+  sv: Principfast förhandling
+  en: Principled Negotiation
+summary:
+  sv: Förbered och granska förhandlingar med principfast förhandling – intressen bakom positionerna, BATNA, förhandlingsutrymme (ZOPA), alternativ för ömsesidig vinst och objektiva kriterier – ärligt och inom mandat och lag.
+  en: Prepare and review negotiations with principled negotiation – interests behind positions, BATNA, the zone of possible agreement (ZOPA), options for mutual gain and objective criteria – honestly and within mandate and law.
+category: method-library
+tags: [negotiation, förhandling, principled negotiation, principfast förhandling, Getting to Yes, BATNA, ZOPA, reservation point, reservationspunkt, interests, intressen, mutual gains, ömsesidiga vinster, samverkan, avtal, fackliga förhandlingar]
+audiences: [chefer, utredare, projektledare, hr-specialister, ekonomer, jurister, politiker, medarbetare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig förbereda förhandlingen med grannkommunen om kostnaderna för den gemensamma IT-driften.
+  - Vad är vårt BATNA om regionen säger nej till samfinansieringen?
+  - Prepare a principled negotiation for renewing our office lease.
+  - Is there a ZOPA here, and how could we widen it?
+inputs:
+  - Description of the negotiation – parties, issues, mandate, deadlines
+  - What is known about the other side's positions and interests (optional)
+  - Draft agreement or plan to review (optional)
+outputs:
+  - Negotiation preparation sheet – interests, BATNA, reservation points, ZOPA, options, criteria, value-claiming plan
+  - Assumptions about the other side marked as such, with ranges
+  - Points that need legal, HR or political review
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: Preparation support, not legal advice. Must not plan negotiation where procurement law prohibits it, must not help deceive or manipulate a counterpart, and must keep assumptions about the other side visible. Agreements in the public sector need approval by those with the mandate.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [fisher-ury-1981-getting-to-yes, white-1984-pros-cons-getting-to-yes, raiffa-1982-art-science-negotiation, lax-sebenius-1986-manager-as-negotiator, susskind-field-1996-angry-public, de-dreu-2000-social-motives-negotiation, eyal-steffel-epley-2018-perspective-mistaking, lou-2016-1145, mbl-1976-580]
+upstream: []
+related: [consensus-building, conflict-dynamics, perspective-taking, difficult-conversation-planning, steelman-reviewer, decision-tree-analyst, upphandlingsforberedelse, intressentanalys]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Implements principled negotiation, BATNA, ZOPA, interest mapping and the mutual gains approach (negotiation side)."}

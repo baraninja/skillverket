@@ -167,6 +167,17 @@
       ]
     },
     {
+      "name": "method-library",
+      "source": "./plugins/method-library",
+      "description": "Established methods, theories and thinking tools for reasoning, analysis, decisions, learning and collaboration – operationalised as AI skills with sources, limitations and complementary methods. Skill instructions are in English and respond in the user's language.",
+      "category": "public-sector",
+      "tags": [
+        "method-library",
+        "critical-thinking",
+        "public-sector"
+      ]
+    },
+    {
       "name": "skillverket-forvaltning",
       "source": "./plugins/skillverket-forvaltning",
       "description": "Interna skills för att utveckla, granska, testa och publicera Skillverket. Visas inte i den publika katalogen som verksamhetsskills.",
@@ -311,6 +322,105 @@
         "analytiker",
         "statistiker",
         "verksamhetsutvecklare"
+      ]
+    },
+    {
+      "name": "perspectives-critical-thinking-toolbox",
+      "source": "./plugins/perspectives-critical-thinking-toolbox",
+      "description": "Review reasoning, arguments and evidence from several perspectives – clarity, evidence, causality, falsifiability, counter-arguments, system effects and ethics.",
+      "category": "collection",
+      "tags": [
+        "method-library",
+        "toolbox",
+        "perspectives-critical-thinking"
+      ]
+    },
+    {
+      "name": "decision-making-toolbox",
+      "source": "./plugins/decision-making-toolbox",
+      "description": "Structure decisions under uncertainty – options, values, probabilities, reversibility, opportunity cost, robustness and learning from past decisions.",
+      "category": "collection",
+      "tags": [
+        "method-library",
+        "toolbox",
+        "decision-making"
+      ]
+    },
+    {
+      "name": "creativity-innovation-toolbox",
+      "source": "./plugins/creativity-innovation-toolbox",
+      "description": "Generate and develop ideas systematically – from ideation techniques such as SCAMPER and TRIZ to design thinking and Jobs to Be Done.",
+      "category": "collection",
+      "tags": [
+        "method-library",
+        "toolbox",
+        "creativity-innovation"
+      ]
+    },
+    {
+      "name": "strategic-foresight-toolbox",
+      "source": "./plugins/strategic-foresight-toolbox",
+      "description": "Explore possible futures and test strategies against them – horizon scanning, scenarios, three horizons, cross-impact analysis and assumption testing.",
+      "category": "collection",
+      "tags": [
+        "method-library",
+        "toolbox",
+        "strategic-foresight"
+      ]
+    },
+    {
+      "name": "problem-diagnosis-toolbox",
+      "source": "./plugins/problem-diagnosis-toolbox",
+      "description": "Understand the problem before solving it – problem framing, problem trees, root causes, constraints and what kind of situation you are in.",
+      "category": "collection",
+      "tags": [
+        "method-library",
+        "toolbox",
+        "problem-diagnosis"
+      ]
+    },
+    {
+      "name": "learning-knowledge-toolbox",
+      "source": "./plugins/learning-knowledge-toolbox",
+      "description": "Learn and teach with methods supported by cognitive and educational research – retrieval practice, spacing, cognitive load, reflection and transfer.",
+      "category": "collection",
+      "tags": [
+        "method-library",
+        "toolbox",
+        "learning-knowledge"
+      ]
+    },
+    {
+      "name": "negotiation-collaboration-toolbox",
+      "source": "./plugins/negotiation-collaboration-toolbox",
+      "description": "Prepare negotiations, understand conflicts and build agreement – interests, alternatives, mutual gains, perspective taking and difficult conversations.",
+      "category": "collection",
+      "tags": [
+        "method-library",
+        "toolbox",
+        "negotiation-collaboration"
+      ]
+    },
+    {
+      "name": "organizational-thinking-toolbox",
+      "source": "./plugins/organizational-thinking-toolbox",
+      "description": "Understand how organizations work – learning, culture, incentives, institutions, network governance and how policy is made where it meets citizens.",
+      "category": "collection",
+      "tags": [
+        "method-library",
+        "toolbox",
+        "organizational-thinking"
+      ]
+    },
+    {
+      "name": "scientific-methods-toolbox",
+      "source": "./plugins/scientific-methods-toolbox",
+      "description": "Plan and review studies – hypotheses, design, measurement, triangulation, sensitivity analysis, reproducibility and theory-based evaluation.",
+      "category": "collection",
+      "tags": [
+        "method-library",
+        "toolbox",
+        "scientific-methods"
       ]
     }
   ]

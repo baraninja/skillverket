@@ -1,0 +1,20 @@
+id: pashler-2008-learning-styles
+title: 'Learning Styles: Concepts and Evidence'
+author_org: Harold Pashler, Mark McDaniel, Doug Rohrer & Robert Bjork, Psychological Science in the Public Interest 9(3):105–119
+url: https://doi.org/10.1111/j.1539-6053.2009.01038.x
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2008'
+version: null
+license_or_reuse: Journal article – summarise in own words; quote only short passages with attribution
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- cognitive-load-reviewer
+- reflective-practice
+- bloom-learning-designer
+- retrieval-practice
+supports_claims:
+- Finds virtually no adequately designed evidence that matching instruction to a learner's preferred learning style (the meshing hypothesis) improves learning
+limitations: Addresses the matching hypothesis, not whether people have preferences.
+verification_status: partially-verified

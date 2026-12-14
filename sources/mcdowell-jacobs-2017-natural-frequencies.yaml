@@ -1,0 +1,17 @@
+id: mcdowell-jacobs-2017-natural-frequencies
+title: Meta-analysis of the effect of natural frequencies on Bayesian reasoning
+author_org: Michelle McDowell & Perke Jacobs, Psychological Bulletin 143(12):1273–1312
+url: https://doi.org/10.1037/bul0000126
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2017'
+version: null
+license_or_reuse: Journal article – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2030-12-13'
+supports_skills: [bayesian-reviewer]
+supports_claims:
+- Natural frequency formats improve performance on Bayesian inference tasks compared with conditional probability formats
+- Even with natural frequencies, most participants still do not reach the correct answer (later papers citing the meta-analysis report about 24 % correct with natural frequencies versus about 4 % with probabilities)
+limitations: Bibliographic record verified via Crossref; the percentages come from later papers citing the meta-analysis, not from the article itself – do not quote them as exact.
+verification_status: partially-verified

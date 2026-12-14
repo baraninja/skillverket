@@ -1,0 +1,141 @@
+id: value-of-information
+area: decision-making
+name:
+  sv: Informationsvärde
+  en: Value of information
+aka: [VOI, EVPI, EVSI, Expected value of perfect information, Expected value of sample information]
+summary:
+  sv: Bedöm om mer utredning, data eller analys är värd sin kostnad och fördröjning genom att fråga hur sannolikt det är att den nya informationen ändrar beslutet – och hur mycket det i så fall är värt.
+  en: Judge whether more investigation, data or analysis is worth its cost and delay by asking how likely the new information is to change the decision – and how much that change would be worth.
+evidence:
+  type: formal
+  note:
+    sv: Informationsvärde är en del av beslutsteorin och matematiskt väldefinierat givet en beslutsmodell med sannolikheter och värden. Inom hälsoekonomi finns etablerad vägledning för hur det beräknas (ISPOR:s arbetsgrupp 2020) och det används för att prioritera forskning. Formella beräkningar kräver en probabilistisk modell; den förenklade, kvalitativa versionen som används i vardagen ("skulle svaret ändra beslutet?") är en tillämpning av samma logik men inte prövad som metod.
+    en: Value of information is part of decision theory and mathematically well defined given a decision model with probabilities and values. In health economics there is established guidance on how to compute it (the ISPOR task force, 2020) and it is used to prioritise research. Formal calculations need a probabilistic model; the simplified, qualitative version used day to day ("would the answer change the decision?") applies the same logic but has not been tested as a method.
+origin:
+  sv: Ronald A. Howard formulerade informationsvärdeteorin i artikeln "Information Value Theory" (1966), och Howard Raiffa och Robert Schlaifer utvecklade den inom bayesiansk beslutsteori (Applied Statistical Decision Theory, 1961; Raiffa 1968). I hälsoekonomi har bland andra Karl Claxton och ISPOR-arbetsgruppen (Fenwick m.fl. 2020) gjort metoden till ett verktyg för forskningsprioritering.
+  en: Ronald A. Howard set out information value theory in the article "Information Value Theory" (1966), and Howard Raiffa and Robert Schlaifer developed it within Bayesian decision theory (Applied Statistical Decision Theory, 1961; Raiffa 1968). In health economics, Karl Claxton, the ISPOR task force (Fenwick et al. 2020) and others have made it a tool for prioritising research.
+what:
+  sv: |
+    Information har bara värde om den kan ändra vad man gör. Informationsvärde är skillnaden mellan hur bra beslutet förväntas bli *med* informationen och hur bra det blir *utan* den. Om du väljer samma alternativ oavsett vad utredningen visar är informationen värd noll för just det beslutet – hur intressant den än är.
+
+    Två mått är vanliga. **EVPI** (förväntat värde av perfekt information) är det mesta som det någonsin kan vara värt att lösa en osäkerhet helt; det är ett tak. **EVSI** (förväntat värde av urvalsinformation) gäller verklig, ofullständig information, som en enkät, en pilot eller en förstudie, och är alltid lägre. I offentlig verksamhet är frågan ofta praktisk – är den extra utredningen värd sin kostnad, tid och den fördröjning som drabbar dem som väntar på beslutet?
+  en: |
+    Information only has value if it can change what you do. Value of information is the difference between how good the decision is expected to be *with* the information and how good it is *without* it. If you would choose the same option whatever the investigation shows, the information is worth nothing for that decision – however interesting it is.
+
+    Two measures are common. **EVPI** (expected value of perfect information) is the most it could ever be worth to resolve an uncertainty completely; it is a ceiling. **EVSI** (expected value of sample information) concerns real, imperfect information such as a survey, a pilot or a feasibility study, and is always lower. In the public sector the question is often practical – is the extra investigation worth its cost, time and the delay suffered by those waiting for the decision?
+theory:
+  sv: |
+    Informationsvärde följer av bayesiansk beslutsteori: ny information uppdaterar sannolikheterna, och värdet är den förväntade förbättringen av det bästa valet efter uppdateringen. Tre saker avgör storleken – hur osäker man är, hur mycket som står på spel och hur nära alternativen ligger varandra. Information är mest värd när osäkerheten är stor, insatserna höga och valet på gränsen; den är nästan värdelös när ett alternativ är klart bäst i alla rimliga fall.
+  en: |
+    Value of information follows from Bayesian decision theory: new information updates the probabilities, and its value is the expected improvement in the best choice after updating. Three things determine its size – how uncertain you are, how much is at stake and how close the options are. Information is worth most when uncertainty is large, stakes are high and the choice is on a knife-edge; it is almost worthless when one option is clearly best in every plausible case.
+when:
+  sv:
+    - Någon föreslår en ytterligare utredning, kartläggning eller pilot innan beslut.
+    - Ett beslut har skjutits upp flera gånger "i väntan på bättre underlag".
+    - Man ska prioritera mellan flera möjliga studier eller datainsamlingar.
+    - Fördröjningen i sig har en kostnad för invånare, brukare eller verksamheten.
+  en:
+    - Someone proposes a further investigation, survey or pilot before deciding.
+    - A decision has been postponed several times "pending better evidence".
+    - You must prioritise between several possible studies or data collections.
+    - Delay itself has a cost for residents, service users or the organisation.
+not_when:
+  sv:
+    - Utredningen krävs enligt lag eller utredningsskyldighet, oavsett om den ändrar beslutet.
+    - Informationen behövs för ansvarsutkrävande, lärande eller insyn snarare än för just det här beslutet.
+    - Ingen beslutsmodell alls går att formulera; börja då med att strukturera beslutet.
+  en:
+    - The investigation is required by law or a duty to investigate, whether or not it changes the decision.
+    - The information is needed for accountability, learning or transparency rather than for this decision.
+    - No decision model at all can be formulated; start by structuring the decision.
+steps:
+  sv:
+    - Beskriv beslutet och alternativen, och vilket alternativ ni skulle välja i dag med nuvarande kunskap.
+    - Peka ut den osäkerhet som informationen skulle minska.
+    - Fråga – finns det ett rimligt utfall av utredningen som skulle få er att välja annorlunda? Om inte är värdet noll för beslutet.
+    - Om ja – hur sannolikt är det utfallet, och hur mycket bättre blir beslutet då (grovt)?
+    - Jämför med kostnaden – pengar, arbetstid och vad fördröjningen kostar dem som väntar.
+    - Tänk på att verklig information är ofullständig; en pilot eller enkät minskar osäkerheten men tar inte bort den.
+    - Överväg alternativ som är billigare än utredning, som att besluta nu med uppföljning och en tydlig punkt för omprövning.
+  en:
+    - Describe the decision and the options, and which option you would choose today with current knowledge.
+    - Identify the uncertainty the information would reduce.
+    - Ask – is there a plausible result of the investigation that would make you choose differently? If not, its value for the decision is zero.
+    - If yes – how likely is that result, and how much better would the decision then be (roughly)?
+    - Compare with the cost – money, staff time and what the delay costs those who are waiting.
+    - Remember that real information is imperfect; a pilot or survey reduces uncertainty but does not remove it.
+    - Consider options cheaper than investigation, such as deciding now with follow-up and a clear point for review.
+examples:
+  - context: public
+    title:
+      sv: Behövs ännu en behovsinventering?
+      en: Is another needs assessment needed?
+    text:
+      sv: En region har två gånger skjutit upp beslutet om att utöka en mottagning för unga med psykisk ohälsa och föreslår nu en tredje behovsinventering. Analysen visar att alla tidigare underlag pekar åt samma håll och att inget rimligt resultat av en ny inventering skulle göra att man avstår – bara storleken på utökningen kan påverkas. Förslaget blir att besluta nu om en första etapp, följa upp efter ett år och skala därefter, i stället för att låta väntetiderna fortsätta medan underlaget tas fram. (Fiktivt exempel.)
+      en: A region has twice postponed the decision to expand a clinic for young people with mental health problems and now proposes a third needs assessment. The analysis shows that all previous evidence points the same way and that no plausible result of a new assessment would lead the region not to expand – only the size of the expansion could change. The proposal becomes to decide now on a first stage, follow up after a year and scale accordingly, instead of letting waiting times continue while the evidence is gathered. (Fictional example.)
+  - context: general
+    title:
+      sv: Marknadsundersökning före lansering
+      en: Market research before a launch
+    text:
+      sv: Ett företag överväger en kundundersökning före en produktlansering. Ett grovt tak (EVPI) visar att även perfekt kunskap om efterfrågan är värd mindre än undersökningen skulle kosta, eftersom lanseringen är lönsam i nästan alla rimliga fall. Undersökningen stryks.
+      en: A company considers a customer survey before a product launch. A rough ceiling (EVPI) shows that even perfect knowledge of demand is worth less than the survey would cost, because the launch is profitable in almost every plausible case. The survey is dropped.
+limitations:
+  sv:
+    - Beräkningen är bara så bra som beslutsmodellen; fel struktur ger fel informationsvärde.
+    - Formella mått (EVPI, EVSI) kräver sannolikhetsfördelningar som ofta är bedömningar.
+    - Information kan ha värden utanför beslutet – lärande, legitimitet, insyn och rättssäkerhet – som metoden inte fångar.
+    - Lagkrav och utredningsskyldighet går före; metoden kan inte motivera att något som krävs hoppas över.
+    - Människor tenderar att överskatta värdet av mer information och samla data som inte används.
+  en:
+    - The calculation is only as good as the decision model; a wrong structure gives a wrong value.
+    - Formal measures (EVPI, EVSI) need probability distributions that are often judgments.
+    - Information can have value beyond the decision – learning, legitimacy, transparency and legal certainty – which the method does not capture.
+    - Legal requirements and duties to investigate come first; the method cannot justify skipping something that is required.
+    - People tend to overvalue more information and collect data that is never used.
+misreadings:
+  sv:
+    - "\"Mer information är alltid bättre.\" Bara om den kan ändra beslutet och är värd sin kostnad och fördröjning."
+    - "\"EVPI är vad utredningen är värd.\" EVPI är ett tak; verklig information är värd mindre."
+    - "\"Låg informationsvärde betyder att frågan är oviktig.\" Det betyder att svaret inte ändrar just det här beslutet."
+    - "\"Att vänta är gratis.\" Fördröjning har en kostnad, ofta för andra än dem som beslutar."
+  en:
+    - "\"More information is always better.\" Only if it can change the decision and is worth its cost and delay."
+    - "\"EVPI is what the investigation is worth.\" EVPI is a ceiling; real information is worth less."
+    - "\"Low value of information means the question is unimportant.\" It means the answer does not change this particular decision."
+    - "\"Waiting is free.\" Delay has a cost, often for people other than the decision-makers."
+complementary:
+  - method: decision-tree-analysis
+    why:
+      sv: Informationsvärde räknas i ett beslutsträd; börja där när beslutet inte är strukturerat.
+      en: Value of information is computed in a decision tree; start there when the decision is not yet structured.
+  - method: reversibility-analysis
+    why:
+      sv: Om beslutet är lätt att ändra är det ofta billigare att besluta och lära sig än att utreda först.
+      en: If the decision is easy to reverse, deciding and learning is often cheaper than investigating first.
+  - method: sensitivity-analysis
+    why:
+      sv: Visar vilka osäkerheter som alls kan ändra valet och därmed var information kan ha värde.
+      en: Shows which uncertainties could change the choice at all, and so where information can have value.
+  - method: opportunity-cost
+    why:
+      sv: Utredningstid och personal har alternativ användning som ska räknas som kostnad.
+      en: Investigation time and staff have alternative uses that count as a cost.
+skills: [decision-tree-analyst]
+sources: [howard-1966-information-value-theory, raiffa-1968-decision-analysis, fenwick-2020-voi-ispor, clemen-reilly-2014-making-hard-decisions]
+reading: [forvaltningslagen-2017-900]
+example_prompts:
+  sv:
+    - Är det värt att göra en förstudie till innan vi beslutar?
+    - Nämnden vill ha en kartläggning till. Skulle den ändra något?
+    - Vad är EVPI och hur använder jag det utan avancerad statistik?
+  en:
+    - Is it worth running a pilot before we decide, or should we just decide?
+    - Which of these three studies would be most worth funding?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

@@ -50,13 +50,15 @@ Värderande frågor kräver en **bedömningsgrund**. Ange den uttryckligen (lagk
 | Hearing, rundabordssamtal | Förankring, snabb kunskap | Starka aktörer dominerar | Dokumentera vem som deltog |
 
 ### Triangulering
-Att belysa samma fråga på flera sätt ökar trovärdigheten:
-- **Datatriangulering** – olika källor (register, intervjuer, dokument).
-- **Metodtriangulering** – olika metoder för samma fråga.
-- **Utredartriangulering** – fler än en person tolkar underlaget.
-- **Perspektivtriangulering** – olika aktörers syn (verksamhet, brukare, ledning, profession).
+Att belysa samma fråga från flera håll ger en bredare och mer prövad bild. Denzin (1970) beskriver fyra typer:
+- **Datatriangulering** – data från olika källor, tidpunkter, platser eller personer (register, intervjuer, dokument; verksamhet, brukare, ledning, profession).
+- **Utredartriangulering** – fler än en person samlar in eller tolkar underlaget.
+- **Teoritriangulering** – underlaget tolkas utifrån mer än ett teoretiskt perspektiv.
+- **Metodtriangulering** – olika metoder för samma fråga, eller olika varianter inom samma metod.
 
-När källorna går isär: redovisa det. Spretighet är ett resultat, inte ett problem att dölja.
+Att fråga flera aktörer om deras syn är datatriangulering över personer, inte teoritriangulering. Välj källor och metoder med olika svagheter, och analysera varje underlag för sig innan de jämförs.
+
+När underlagen pekar åt samma håll ökar tilltron till slutsatsen, men samstämmighet är inget bevis – källor kan dela samma fel, och olika metoder besvarar ofta lite olika frågor (Flick 1992). När källorna går isär: redovisa och försök förklara skillnaden – mäter metoderna olika saker, gäller resultatet olika grupper, finns ett fel i något underlag? Spretighet är ett resultat, ofta det viktigaste, inte ett problem att dölja eller räkna bort till ett medelvärde.
 
 ## 4. Analys: från iakttagelse till slutsats
 

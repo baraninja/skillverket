@@ -1,0 +1,18 @@
+id: kepner-tregoe-1965-rational-manager
+title: "The Rational Manager: A Systematic Approach to Problem Solving and Decision Making"
+author_org: Charles H. Kepner and Benjamin B. Tregoe; McGraw-Hill, New York
+url: null
+type: bok
+normative_status: etablerad-praxis
+published: '1965'
+version: null
+license_or_reuse: Copyrighted book. Kepner-Tregoe and KT are trademarks of Kepner-Tregoe, Inc.; worksheets and training material are proprietary – describe the logic in own words, do not reproduce forms
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [problem-specification]
+supports_claims:
+- Treats a problem as a deviation between expected and actual performance whose cause is unknown
+- Problem analysis specifies the deviation by contrasting what IS affected with what could be but IS NOT, across identity, location, timing and extent; identifies distinctions and changes; and tests possible causes against the specification before verifying the most probable cause
+- Developed from studies of decision-making by Kepner and Tregoe in the late 1950s
+limitations: Book not read in this session; bibliographic details confirmed via library records; method structure confirmed via the firm's own excerpts and consistent secondary descriptions.
+verification_status: partially-verified

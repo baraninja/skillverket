@@ -1,0 +1,158 @@
+id: double-loop-learning
+area: organizational-thinking
+name:
+  sv: Dubbelloopslärande
+  en: Double-loop learning
+aka: [Single- and double-loop learning, Theory of action, Espoused theory and theory-in-use, Deutero-learning]
+summary:
+  sv: Pröva om en organisation bara rättar fel inom sina givna mål och normer (enkelloop) eller också ifrågasätter de styrande variabler som gör att felen uppstår igen (dubbelloop).
+  en: Test whether an organisation only corrects errors within its given goals and norms (single loop) or also questions the governing variables that make the errors recur (double loop).
+evidence:
+  type: theoretical
+  note:
+    sv: Ett teoretiskt ramverk, utvecklat av Argyris och Schön utifrån fallstudier och aktionsforskning. Begreppen är mycket använda i organisations- och ledarskapslitteraturen, men det finns få kontrollerade studier av att interventioner som bygger på dem leder till varaktigt dubbelloopslärande. En studie av en sådan process i ett företag fann att den nådde sina kortsiktiga mål men inte tycktes öka organisationens förmåga att lära (Beer och Eisenstat 1996). Skillnaden mellan uttalad teori och teori-i-bruk är svår att mäta och bygger på tolkning av beteende.
+    en: A theoretical framework, developed by Argyris and Schön from case studies and action research. The concepts are widely used in the organisation and leadership literature, but there are few controlled studies showing that interventions built on them produce lasting double-loop learning. A study of such a process in one company found that it met its short-term objectives but did not appear to increase the organisation's capability to learn (Beer & Eisenstat 1996). The gap between espoused theory and theory-in-use is hard to measure and rests on interpretation of behaviour.
+origin:
+  sv: Chris Argyris (1923–2013) och Donald A. Schön (1930–1997) skilde i "Theory in Practice" (1974) mellan uttalad teori och teori-i-bruk och utvecklade i "Organizational Learning" (1978) begreppen enkel- och dubbelloopslärande. Argyris presenterade idén för chefer i Harvard Business Review 1977 ("Double loop learning in organizations") och 1991 ("Teaching smart people how to learn"). Begreppet deuterolärande – att lära sig att lära – hämtade de från antropologen Gregory Bateson.
+  en: Chris Argyris (1923–2013) and Donald A. Schön (1930–1997) distinguished espoused theory from theory-in-use in "Theory in Practice" (1974) and developed single-loop and double-loop learning in "Organizational Learning" (1978). Argyris presented the idea to managers in Harvard Business Review in 1977 ("Double loop learning in organizations") and 1991 ("Teaching smart people how to learn"). The concept of deutero-learning – learning how to learn – they took from the anthropologist Gregory Bateson.
+what:
+  sv: |
+    Enkelloopslärande är att upptäcka och rätta ett fel utan att ändra de mål, normer och antaganden som styr handlandet: en kö växer och man sätter in extra personal. Dubbelloopslärande är att också fråga varför målen, normerna eller arbetssättet ser ut som de gör – och ändra dem om de är en del av problemet.
+
+    Metoden används som en lins på en konkret situation. Den letar efter skillnaden mellan det organisationen säger att den gör (uttalad teori) och det man kan sluta sig till av hur den faktiskt agerar (teori-i-bruk), efter de styrande variabler som håller fast vid ett mönster, och efter försvarsrutiner som gör vissa ämnen omöjliga att diskutera. Linsen visar varför samma problem kommer tillbaka; den döljer till exempel resursbrist, maktförhållanden och yttre krav som inte handlar om lärande.
+  en: |
+    Single-loop learning is detecting and correcting an error without changing the goals, norms and assumptions that govern action: a queue grows and extra staff are brought in. Double-loop learning also asks why the goals, norms or ways of working are as they are – and changes them if they are part of the problem.
+
+    The method is used as a lens on a concrete situation. It looks for the gap between what the organisation says it does (espoused theory) and what can be inferred from how it actually acts (theory-in-use), for the governing variables that keep a pattern in place, and for defensive routines that make some topics undiscussable. The lens shows why the same problems return; it hides, for example, resource shortages, power relations and external demands that are not about learning.
+theory:
+  sv: |
+    Argyris och Schön ser handling som styrd av handlingsteorier: föreställningar om vad som leder till vad i en viss situation. Teori-i-bruk följer ofta det de kallar Modell I, med styrande värden som att uppnå sitt eget syfte, vinna och inte förlora, undertrycka negativa känslor och framstå som rationell. Modell I ger försvarsrutiner – handlingar som skyddar mot förlägenhet eller hot men samtidigt hindrar att orsakerna utreds. Modell II bygger på giltig information, fritt och informerat val och inre engagemang, och gör det möjligt att pröva de styrande variablerna öppet.
+
+    Deuterolärande (efter Bateson) är nästa nivå: att undersöka hur organisationen brukar lära sig – vilka erfarenheter som tas tillvara, vilka som tystas ned och varför.
+  en: |
+    Argyris and Schön see action as guided by theories of action: beliefs about what leads to what in a given situation. Theory-in-use often follows what they call Model I, with governing values such as achieving one's own purpose, winning rather than losing, suppressing negative feelings and appearing rational. Model I produces defensive routines – actions that protect against embarrassment or threat but at the same time prevent the causes from being examined. Model II rests on valid information, free and informed choice and internal commitment, and makes it possible to test governing variables openly.
+
+    Deutero-learning (after Bateson) is the next level: examining how the organisation usually learns – which experiences are used, which are silenced, and why.
+when:
+  sv:
+    - Samma problem återkommer trots upprepade åtgärder, utvärderingar eller handlingsplaner.
+    - Det finns en tydlig skillnad mellan vad styrdokument eller ledning säger och hur verksamheten faktiskt fungerar.
+    - Avvikelser, klagomål eller lärdomar från utvärderingar rapporteras men leder inte till förändring.
+    - En verksamhet vill förstå sitt eget sätt att lära, till exempel efter en kris eller en granskning.
+  en:
+    - The same problems recur despite repeated actions, evaluations or action plans.
+    - There is a clear gap between what policy documents or management say and how the organisation actually works.
+    - Incidents, complaints or lessons from evaluations are reported but do not lead to change.
+    - An organisation wants to understand its own way of learning, for example after a crisis or an audit.
+not_when:
+  sv:
+    - Felet är avgränsat och har en tydlig teknisk orsak – då räcker enkelloopslärande eller rotorsaksanalys.
+    - Frågan gäller enskilda medarbetares beteende eller prestation – linsen analyserar mönster i organisationen, inte personer.
+    - Det som behövs är ett beslut om resurser eller prioriteringar snarare än en förståelse av lärandet.
+  en:
+    - The error is bounded and has a clear technical cause – single-loop learning or root cause analysis is enough.
+    - The question concerns individual employees' behaviour or performance – the lens analyses organisational patterns, not people.
+    - What is needed is a decision about resources or priorities rather than an understanding of learning.
+steps:
+  sv:
+    - Beskriv det återkommande problemet och vad som hittills gjorts åt det.
+    - Skriv ned den uttalade teorin – vad mål, riktlinjer och ledning säger ska gälla.
+    - Sluta dig till teori-i-bruk ur det som faktiskt händer – beslut, prioriteringar, vad som belönas och vad som aldrig tas upp – och märk det som tolkning.
+    - Klassa de hittillsvarande åtgärderna som enkelloop (justerar handlingar) eller dubbelloop (ändrar mål, normer eller antaganden).
+    - Identifiera de styrande variabler som håller kvar mönstret och eventuella försvarsrutiner eller ämnen som inte går att diskutera.
+    - Formulera dubbelloopsfrågor – vilka antaganden behöver prövas, av vem och med vilken information?
+    - Pröva deuterolärandet – hur lär sig verksamheten av avvikelser, utvärderingar och klagomål?
+    - Redovisa vad linsen visar och vad den döljer, och vilka iakttagelser som skulle ändra slutsatsen.
+  en:
+    - Describe the recurring problem and what has been done about it so far.
+    - Write down the espoused theory – what goals, guidelines and management say should apply.
+    - Infer the theory-in-use from what actually happens – decisions, priorities, what is rewarded and what is never raised – and mark it as interpretation.
+    - Classify the actions taken so far as single-loop (adjusting actions) or double-loop (changing goals, norms or assumptions).
+    - Identify the governing variables that keep the pattern in place and any defensive routines or undiscussable topics.
+    - Formulate double-loop questions – which assumptions need testing, by whom and with what information?
+    - Examine deutero-learning – how does the organisation learn from incidents, evaluations and complaints?
+    - Report what the lens shows and what it hides, and which observations would change the conclusion.
+examples:
+  - context: public
+    title:
+      sv: Avvikelser i hemtjänsten som inte leder någonstans
+      en: Incident reports in home care that lead nowhere
+    text:
+      sv: En kommuns hemtjänst rapporterar många avvikelser om missade besök. Varje gång tas en ny rutin fram och personalen påminns. Analysen visar att den uttalade teorin är "vi lär av avvikelser", medan teori-i-bruk snarare är "avvikelser hanteras så att ingen behöver ta ansvar". Schemaläggningens antagande om fasta restider ifrågasätts aldrig, eftersom planeringssystemet upplevs som givet. En dubbelloopsfråga blir att pröva planeringsantagandena tillsammans med dem som planerar och utför besöken. (Fiktivt exempel.)
+      en: A municipality's home care service reports many incidents of missed visits. Each time a new routine is written and staff are reminded. The analysis shows that the espoused theory is "we learn from incidents", while the theory-in-use is closer to "incidents are handled so that nobody has to take responsibility". The scheduling assumption of fixed travel times is never questioned because the planning system is treated as given. A double-loop question is to test the planning assumptions together with those who plan and carry out the visits. (Fictional example.)
+  - context: public
+    title:
+      sv: En skola som redan prövar sina antaganden
+      en: A school that already tests its assumptions
+    text:
+      sv: En gymnasieskola har efter två år med låg måluppfyllelse i matematik både ändrat schemat och låtit lärarlaget pröva antagandet att fler lektioner är lösningen. Analysen konstaterar att detta redan är dubbelloopslärande och föreslår bara att lärdomarna dokumenteras så att de inte försvinner vid personalbyte. (Fiktivt exempel.)
+      en: After two years of low attainment in mathematics, an upper secondary school both changed its timetable and had the teaching team test the assumption that more lessons are the solution. The analysis finds that this already is double-loop learning and only suggests documenting the lessons so they are not lost when staff change. (Fictional example.)
+  - context: general
+    title:
+      sv: Projekt som alltid blir sena
+      en: Projects that are always late
+    text:
+      sv: Ett företag gör efteranalyser av försenade projekt och skärper varje gång tidsplaneringen. Antagandet att säljavdelningen ska lova kunderna korta leveranstider tas aldrig upp, eftersom det är kopplat till säljarnas bonus. Dubbelloopsfrågan gäller hur löften till kunder ges, inte hur projektledarna planerar.
+      en: A company runs post-mortems on late projects and tightens scheduling each time. The assumption that sales should promise customers short delivery times is never raised, because it is tied to sales bonuses. The double-loop question concerns how promises to customers are made, not how project managers plan.
+limitations:
+  sv:
+    - Teori-i-bruk går inte att observera direkt. Den slutsatsen bygger på tolkning och kan vara fel.
+    - Linsen kan få strukturella problem – resursbrist, lagkrav, politiska beslut – att se ut som lärandeproblem.
+    - Empiriskt stöd för att dubbelloopsinterventioner ger varaktig förändring är begränsat.
+    - Analys utifrån ett skrivet underlag ersätter inte samtal med dem som berörs; Argyris metod bygger på att antaganden prövas gemensamt.
+    - Begreppen kan användas för att skuldbelägga ("de lär sig inte") i stället för att förstå.
+  en:
+    - Theory-in-use cannot be observed directly. The inference rests on interpretation and can be wrong.
+    - The lens can make structural problems – resource shortages, legal requirements, political decisions – look like learning problems.
+    - Empirical support that double-loop interventions produce lasting change is limited.
+    - Analysis of written material does not replace dialogue with those concerned; Argyris's method relies on assumptions being tested together.
+    - The concepts can be used to blame ("they don't learn") instead of to understand.
+misreadings:
+  sv:
+    - "\"Dubbelloop är alltid bättre.\" Det mesta lärande är och bör vara enkelloop. Dubbelloop behövs när de styrande variablerna är en del av problemet."
+    - "\"Dubbelloop betyder att lära två gånger\" eller \"att följa upp uppföljningen\". Det handlar om att ifrågasätta mål, normer och antaganden, inte om fler uppföljningsvarv."
+    - "\"Glappet mellan uttalad teori och teori-i-bruk är hyckleri.\" Argyris och Schön beskriver det som vanligt och ofta omedvetet."
+    - Termostatexemplet återges med olika temperaturer i olika texter av Argyris. Använd det som en omskrivning, inte som ett ordagrant citat.
+  en:
+    - "\"Double loop is always better.\" Most learning is, and should be, single loop. Double loop is needed when the governing variables are part of the problem."
+    - "\"Double loop means learning twice\" or \"following up the follow-up\". It is about questioning goals, norms and assumptions, not adding rounds of review."
+    - "\"The gap between espoused theory and theory-in-use is hypocrisy.\" Argyris and Schön describe it as common and often unconscious."
+    - The thermostat example appears with different temperatures in different texts by Argyris. Use it as a paraphrase, not as a verbatim quotation.
+complementary:
+  - method: systems-thinking
+    why:
+      sv: För att kartlägga återkopplingen som gör att problemet kommer tillbaka – dubbelloopslärande förklarar varför ingen ifrågasätter den.
+      en: To map the feedback that makes the problem return – double-loop learning explains why nobody questions it.
+  - method: organizational-culture
+    why:
+      sv: När de styrande variablerna verkar vara djupt delade grundantaganden snarare än regler och mål.
+      en: When the governing variables seem to be deeply shared basic assumptions rather than rules and goals.
+  - method: psychological-safety
+    why:
+      sv: När försvarsrutiner och ämnen som inte går att diskutera tyder på att människor inte vågar ta upp fel.
+      en: When defensive routines and undiscussable topics suggest that people do not dare raise errors.
+  - method: incentive-analysis
+    why:
+      sv: När teori-i-bruk verkar styras av vad som belönas och mäts.
+      en: When the theory-in-use seems to be driven by what is rewarded and measured.
+  - method: five-whys
+    why:
+      sv: För avgränsade fel där en orsakskedja räcker och de styrande variablerna inte behöver ifrågasättas.
+      en: For bounded errors where a causal chain is enough and governing variables need not be questioned.
+skills: [double-loop-learning]
+sources: [argyris-schon-1974-theory-in-practice, argyris-schon-1978-organizational-learning, argyris-1977-double-loop-learning-hbr, argyris-1976-single-double-loop-asq, argyris-1991-teaching-smart-people, argyris-1990-overcoming-organizational-defenses, bateson-1972-steps-ecology-of-mind, beer-eisenstat-1996-strategy-and-learning, edmondson-1996-three-faces-of-eden]
+reading: [schon-1983-reflective-practitioner]
+example_prompts:
+  sv:
+    - Vi gör nya handlingsplaner efter varje tillsyn men samma brister kommer tillbaka. Gör en analys med dubbelloopslärande.
+    - Vad är skillnaden mellan vår uttalade teori och vår teori-i-bruk när det gäller avvikelsehantering?
+    - Är våra åtgärder enkelloop eller dubbelloop?
+  en:
+    - Our lessons-learned reports never change anything. Analyse this with double-loop learning.
+    - Which governing variables keep this pattern in place?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

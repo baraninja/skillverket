@@ -49,5 +49,27 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Metoden passar särskilt komplexa händelser och händelser där flera enheter eller vårdgivare är inblandade
   - Begränsning: Kopior hittades hos regioner och kommuner men inte SKR:s egen publikationssida; aktuell utgåva och URL kunde inte bekräftas 2026-12-08.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
+- **Toyota Production System: Beyond Large-Scale Production**, English edition 1988; Japanese original 1978. Taiichi Ohno, Productivity Press (English translation of Toyota seisan hōshiki, Diamond, 1978) (1988)
+  - Stöder: Taiichi Ohno described the practice of asking "why" five times to reach the real cause of a problem as part of the Toyota Production System, with the example of a machine that stopped working
+  - Stöder: The number five is a working habit at Toyota, not a fixed rule
+  - Begränsning: Book not read in this session; content confirmed via bibliographic records and consistent secondary citations (e.g. Ohno 1988, p. 17). Attribution of the technique to Sakichi Toyoda is common but not traceable to a primary source; one Toyota-related account credits Isao Kato.
+  - Verifieringsstatus: partially-verified – kontrollera uppgiften.
+- **Guide to Quality Control**, English edition Asian Productivity Organization 1976 (revised 1982); Japanese original 1968. Kaoru Ishikawa, Asian Productivity Organization (Japanese edition JUSE 1968) (1976)
+  - Stöder: Ishikawa describes the cause-and-effect (fishbone) diagram as a tool for sorting the factors that may affect a quality characteristic, and dates his first use of it to 1943
+  - Stöder: The cause-and-effect diagram is one of the basic quality-control tools taught to work groups, alongside Pareto diagrams, check sheets and histograms
+  - Begränsning: Book not read in this session; confirmed via bibliographic records and secondary sources that cite pp. 18–29. Secondary sources give conflicting origin dates (1943, 1945); 1943 is the most often cited.
+  - Verifieringsstatus: partially-verified – kontrollera uppgiften.
+- **Fault Tree Handbook (NUREG-0492)**, NUREG-0492, January 1981 (manuscript completed March 1980). W.E. Vesely, F.F. Goldberg, N.H. Roberts, D.F. Haasl; U.S. Nuclear Regulatory Commission (1981-01) – https://www.nrc.gov/reading-rm/doc-collections/nuregs/staff/sr0492/index.html
+  - Stöder: Fault tree analysis is a deductive method that decomposes an undesired top event through logic gates (AND/OR) into basic events
+  - Stöder: Minimal cut sets show the smallest combinations of basic events that produce the top event; quantitative evaluation requires failure data for the basic events
+  - Stöder: Fault tree analysis originated at Bell Telephone Laboratories in the early 1960s in a safety study of the Minuteman launch control system (H.A. Watson), and was extended by Boeing
+  - Begränsning: The NRC page blocked automatic retrieval (403) on 2026-12-13; bibliographic data confirmed via NRC, OSTI and DTIC records. The Bell Labs 1962 origin is confirmed by DTIC records of the 1962 Launch Control Safety Study and secondary histories, not read in the handbook itself. Written for nuclear and technical systems.
+  - Verifieringsstatus: partially-verified – kontrollera uppgiften.
+- **The Non-Pareto Principle; Mea Culpa**, Short essay, Quality Progress 1975; Juran Institute archive labels it 1974; reprinted in Juran on Quality by Design (1992), pp. 68–71. Joseph M. Juran (Quality Progress; archived by the Juran Institute) (1975) – https://www.juran.com/wp-content/uploads/2021/03/The-Non-Pareto-Principle-1974.pdf
+  - Stöder: Juran gave the name "Pareto principle" to the "vital few and trivial many" pattern in quality losses, using Pareto's name as shorthand; Pareto himself studied the distribution of income and wealth, not quality
+  - Stöder: Juran acknowledged that the cumulative curve should have been credited to Max Lorenz and that the universal principle was his own generalisation
+  - Stöder: Juran later preferred "the vital few and the useful many" so that the remaining causes would not be dismissed
+  - Begränsning: The archived PDF is a scanned image that could not be read as text in this session; content confirmed via consistent secondary accounts. Sources disagree on 1974 versus 1975.
+  - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Gäller version 0.1.0 (2026-12-11).
+Gäller version 0.2.0 (2026-12-13).

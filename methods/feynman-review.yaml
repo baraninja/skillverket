@@ -1,0 +1,150 @@
+id: feynman-review
+area: perspectives-critical-thinking
+name:
+  sv: Feynmangranskning
+  en: Feynman review
+aka: [Feynman Reviewer]
+summary:
+  sv: Granska en text för klarhet och intellektuell ärlighet genom att pröva om den förklarar i stället för att bara benämna, om siffrorna informerar och om författaren redovisar det som kan göra slutsatsen fel.
+  en: Review a text for clarity and intellectual honesty by testing whether it explains rather than merely names, whether its numbers inform, and whether the author reports what could make the conclusion wrong.
+evidence:
+  type: heuristic
+  note:
+    sv: Granskningssättet är en praktisk heuristik som bygger på principer som Richard Feynman formulerade i föreläsningar och essäer. Det har inte prövats i kontrollerade studier. Ett indirekt empiriskt stöd finns i forskningen om illusionen av förklaringsdjup – människor tror att de förstår mer än de gör tills de försöker förklara steg för steg (Rozenblit och Keil 2002) – och i forskning och vägledning om klarspråk.
+    en: The review approach is a practical heuristic built on principles Richard Feynman set out in lectures and essays. It has not been tested in controlled studies. Indirect empirical support comes from research on the illusion of explanatory depth – people believe they understand more than they do until they try to explain step by step (Rozenblit & Keil 2002) – and from plain-language research and guidance.
+origin:
+  sv: Fysikern Richard P. Feynman (1918–1988) återkom ofta till skillnaden mellan att kunna namnet på något och att förstå det ("What Do You Care What Other People Think?", 1988), till kravet att inte lura sig själv och att redovisa allt som kan göra ett resultat ogiltigt ("Cargo Cult Science", 1974) och till att verkligheten måste gå före pr (Challengerutredningen, 1986). Granskningssättet i Skillverket bygger på Anders Baranes Feynman Reviewer (2025) och är bearbetat och källkontrollerat för Metodbiblioteket.
+  en: The physicist Richard P. Feynman (1918–1988) returned often to the difference between knowing the name of something and understanding it ("What Do You Care What Other People Think?", 1988), to the duty not to fool yourself and to report everything that might make a result invalid ("Cargo Cult Science", 1974), and to reality taking precedence over public relations (the Challenger inquiry, 1986). Skillverket's review approach builds on Anders Barane's Feynman Reviewer (2025), revised and source-checked for the Method Library.
+what:
+  sv: |
+    Feynmangranskning är ett sätt att granska rapporter, PM, presentationer, diagram och argument så att en kunnig läsare utanför området kan förstå dem – och så att texten inte påstår mer än författaren vet.
+
+    Granskningen letar efter tre felmoder: *falsk förståelse* (fackord och etiketter i stället för förklaring), *falsk precision* (siffror som imponerar men inte informerar) och *falsk komplexitet* (enkla saker som görs svåra). Den gör det i fyra nivåer – klarhet, substans, pedagogisk struktur och visualiseringar – och ger konkreta omskrivningar.
+  en: |
+    The Feynman review is a way of reviewing reports, memos, presentations, charts and arguments so that a capable reader outside the field can understand them – and so that the text claims no more than its author knows.
+
+    The review looks for three failure modes: *fake understanding* (jargon and labels instead of explanation), *fake precision* (numbers that impress rather than inform) and *fake complexity* (simple things made to sound hard). It works in four levels – clarity, substance, pedagogical structure and visualisations – and gives concrete rewrites.
+theory:
+  sv: |
+    Grunden är en syn på förståelse som förmågan att förklara och rekonstruera: om kärnan inte kan förklaras på introduktionsnivå är förståelsen, eller argumentet, ofta svagare än det verkar. Till det kommer ett krav på redovisning av det som talar emot – att "luta sig bakåt" och visa läsaren det som kan göra slutsatsen fel. Forskningen om illusionen av förklaringsdjup ger stöd för att just försöket att förklara avslöjar luckor.
+  en: |
+    The basis is a view of understanding as the ability to explain and reconstruct: if the core cannot be explained at an introductory level, the understanding – or the argument – is often weaker than it seems. Added to this is a duty to report what speaks against the conclusion: to "lean over backwards" and show the reader what could make it wrong. Research on the illusion of explanatory depth supports the idea that the attempt to explain is what reveals the gaps.
+when:
+  sv:
+    - Ett utkast till rapport, tjänsteskrivelse, remissvar eller presentation ska läsas av personer utanför området.
+    - En dataanalys eller ett diagram ska presenteras för beslutsfattare eller allmänheten.
+    - Texten upplevs som lång, abstrakt eller full av fackord.
+    - Du vill ha en snabb, rak kontroll innan något skickas.
+  en:
+    - A draft report, memo, consultation response or presentation will be read by people outside the field.
+    - A data analysis or chart is going to decision-makers or the public.
+    - A text feels long, abstract or full of jargon.
+    - You want a quick, blunt check before sending something.
+not_when:
+  sv:
+    - Du behöver veta om siffror och citat stämmer – det kräver faktagranskning mot källor.
+    - Texten riktar sig till experter som behöver fackspråket; granska då logik och belägg snarare än ordval.
+    - Formuleringen är bestämd av lag eller föreskrift och inte får ändras.
+  en:
+    - You need to know whether figures and quotations are correct – that requires fact-checking against sources.
+    - The text is for experts who need the technical language; review logic and evidence rather than wording.
+    - The wording is set by law or regulation and must not change.
+steps:
+  sv:
+    - Bestäm målgrupp och djup – snabb koll, konstruktiv granskning eller rak (brutal) granskning.
+    - "Klarhet: leta efter etiketter i stället för förklaringar, oförklarade fackord, abstraktioner utan exempel och formuleringar som döljer vem som gör vad."
+    - "Substans: para ihop varje central slutsats med det belägg som anges, och kontrollera att siffror har jämförelse, period och bas."
+    - Pröva ärligheten – redovisar texten begränsningar, alternativa förklaringar och data som talar emot?
+    - "Struktur: kontrollera att huvudbudskapet kommer först och att det grundläggande förklaras före det som bygger på det."
+    - Granska diagram – syns poängen utan text, är skalorna ärliga och anger rubriken slutsatsen?
+    - Skriv konkreta omskrivningar och kontrollera att de inte ändrar vad som påstås.
+    - Sammanfatta de tre viktigaste förbättringarna och vad granskningen inte täckte.
+  en:
+    - Decide the audience and depth – quick check, constructive review or blunt (brutal) review.
+    - "Clarity: look for labels instead of explanations, unexplained jargon, abstractions without examples and wording that hides who does what."
+    - "Substance: match each central conclusion to the evidence given, and check that numbers have a comparison, a period and a base."
+    - Test the honesty – does the text report limitations, alternative explanations and contrary data?
+    - "Structure: check that the main message comes first and that basics are explained before what depends on them."
+    - Review charts – is the point visible without the text, are scales honest, does the title state the finding?
+    - Write concrete rewrites and check that they do not change what is claimed.
+    - Summarise the three most important improvements and what the review did not cover.
+examples:
+  - context: public
+    title:
+      sv: Nämndrapport om personalomsättning
+      en: Committee report on staff turnover
+    text:
+      sv: En analytiker i en kommun ska lämna en lägesbild om kompetensförsörjning till socialnämnden. Granskningen visar att sammanfattningen beskriver "strukturella åtgärder" utan att säga vilka, att en ökning anges som "4 procent" utan att det framgår om det är procent eller procentenheter, och att ett samband mellan heltidstjänster och lägre omsättning presenteras som en effekt. Omskrivningen namnger åtgärderna, anger siffrorna med bas och redovisar sambandet som ett samband med andra möjliga förklaringar. (Fiktivt exempel.)
+      en: An analyst in a municipality is preparing a situation report on workforce supply for the social services committee. The review shows that the summary mentions "structural measures" without saying which, that an increase is given as "4 per cent" without saying whether it is per cent or percentage points, and that a link between full-time posts and lower turnover is presented as an effect. The rewrite names the measures, gives figures with their base and reports the link as an association with other possible explanations. (Fictional example.)
+  - context: public
+    title:
+      sv: Ett välskrivet PM klarar granskningen
+      en: A well-written memo passes the review
+    text:
+      sv: Ett PM om förlängda öppettider på ett bibliotek anger slutsatsen först, redovisar hur besöken räknades, vad som inte går att veta och hur det ska tas reda på. Granskningen bekräftar att texten håller och föreslår bara en mindre förbättring. En granskning som hittar lite är ett giltigt resultat. (Fiktivt exempel.)
+      en: A memo on extended library opening hours states its conclusion first, reports how visits were counted, what cannot be known and how that will be found out. The review confirms that the text holds up and suggests only a minor improvement. A review that finds little is a valid result. (Fictional example.)
+  - context: general
+    title:
+      sv: Projektrapport till en styrelse
+      en: Project report to a board
+    text:
+      sv: En sammanfattning på 300 ord beskriver rapporten i stället för att säga vad den kommit fram till. Granskaren ber om tre längder – en mening, trettio sekunder, två minuter – och visar att rapporten saknar en tydlig slutsats om finansieringen.
+      en: A 300-word summary describes the report instead of saying what it found. The reviewer asks for three lengths – one sentence, thirty seconds, two minutes – and shows that the report lacks a clear conclusion on funding.
+limitations:
+  sv:
+    - Granskningen prövar inte om fakta stämmer, bara om de har sammanhang och källa.
+    - En tydlig text kan vara fel, och en otydlig text kan vara rätt. Klarhet är en förutsättning för granskning, inte ett bevis på kvalitet.
+    - Nödvändiga fackord kan se ut som jargong. Målgruppen avgör.
+    - Meningslängd och läsbarhetsmått är grova signaler, inte regler.
+    - Förenkling kan ändra innebörden, till exempel procent och procentenheter eller "ska" och "bör".
+  en:
+    - The review does not test whether facts are true, only whether they have context and a source.
+    - A clear text can be wrong and an unclear one right. Clarity is a precondition for scrutiny, not proof of quality.
+    - Necessary technical terms can look like jargon. The audience decides.
+    - Sentence length and readability scores are rough signals, not rules.
+    - Simplification can change the meaning, for example per cent versus percentage points or "shall" versus "should".
+misreadings:
+  sv:
+    - "\"Allt ska kunna förklaras för ett barn.\" Målet är en kunnig läsare utanför området, inte att ta bort all fackkunskap."
+    - "\"If you can't explain it simply, you don't understand it\" är inte ett belagt Feynmancitat. Det närmaste belagda är David Goodsteins återgivning av Feynman: om något inte kan förklaras på nybörjarnivå förstår vi det inte riktigt."
+    - Den så kallade Feynmantekniken för studier är en senare populärmodell (från 2011), inspirerad av Feynman men inte hans metod.
+    - Rak (brutal) granskning betyder rak om texten, aldrig nedsättande om författaren.
+  en:
+    - "\"Everything must be explainable to a child.\" The target is a capable reader outside the field, not the removal of all expertise."
+    - "\"If you can't explain it simply, you don't understand it\" is not a sourced Feynman quotation. The closest sourced idea is David Goodstein's account of Feynman: if something cannot be explained at freshman level, we don't really understand it."
+    - The so-called Feynman Technique for studying is a later popular model (from 2011), inspired by Feynman but not his method.
+    - A blunt (brutal) review means blunt about the text, never disparaging about the author.
+complementary:
+  - method: epistemic-review
+    why:
+      sv: När frågan är hur väl slutsatserna bärs av beläggen, inte bara hur de är formulerade.
+      en: When the question is how well the conclusions are supported by the evidence, not only how they are worded.
+  - method: causal-inference-review
+    why:
+      sv: När texten bygger sin slutsats på ett orsakssamband.
+      en: When the text rests its conclusion on a causal claim.
+  - method: steelmanning
+    why:
+      sv: När texten avfärdar motargument för lätt.
+      en: When the text dismisses counter-arguments too easily.
+  - method: feynman-technique
+    why:
+      sv: När målet är att själv lära sig ett ämne snarare än att granska någon annans text.
+      en: When the goal is to learn a subject yourself rather than to review someone else's text.
+skills: [feynman-reviewer]
+sources: [feynman-1974-cargo-cult-science, feynman-1988-what-do-you-care, feynman-1986-rogers-appendix-f, feynman-1965-character-of-physical-law, goodstein-1989-feynman-teacher, rozenblit-keil-2002-explanatory-depth, quote-investigator-2024-questions-answers]
+reading: [myndigheternas-skrivregler, uk-af-communicating-uncertainty]
+example_prompts:
+  sv:
+    - Granska det här utkastet till nämndrapport – är det begripligt för politikerna?
+    - Ge mig brutal feedback på sammanfattningen.
+    - Snabb koll – kan jag skicka det här PM:et?
+  en:
+    - Review this policy brief for jargon and fake precision.
+    - Is this chart honest? Give me a quick check.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

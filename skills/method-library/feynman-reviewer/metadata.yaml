@@ -1,0 +1,52 @@
+id: feynman-reviewer
+version: 0.1.0
+name:
+  sv: Feynmangranskning
+  en: Feynman Reviewer
+summary:
+  sv: Granska texter, analyser och diagram för klarhet, verklig förståelse och intellektuell ärlighet – med konkreta omskrivningar i tre lägen.
+  en: Review texts, analyses and charts for clarity, real understanding and intellectual honesty – with concrete rewrites in three modes.
+category: method-library
+tags: [Feynman, clarity, klarhet, intellectual honesty, intellektuell ärlighet, jargon, fake precision, review, granskning, feedback, rapportgranskning, remissvar]
+audiences: [utredare, analytiker, kommunikatorer, chefer, forskare, medarbetare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Granska det här utkastet till nämndrapport – är det begripligt för politikerna?
+  - Ge mig brutal feedback på den här sammanfattningen.
+  - Snabb koll – kan jag skicka det här PM:et?
+  - Review this policy brief for jargon and fake precision.
+inputs:
+  - Text, presentation, chart description or analysis to review
+  - Intended audience (optional)
+outputs:
+  - Findings by level (clarity, substance, structure, visualisations) with quoted passages
+  - Concrete rewrites and the three most important improvements
+  - Status for quick checks
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: General review support. The review does not verify facts; it flags where fact-checking is needed. Rewrites must not change the meaning of claims.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [feynman-1974-cargo-cult-science, feynman-1986-rogers-appendix-f, feynman-1988-what-do-you-care, feynman-1965-character-of-physical-law, goodstein-1989-feynman-teacher, rozenblit-keil-2002-explanatory-depth, quote-investigator-2024-questions-answers, young-2011-feynman-technique, myndigheternas-skrivregler, uk-af-communicating-uncertainty]
+upstream:
+  - repo: baraninja/deladev-marketplace
+    path: plugins/feynman-reviewer/skills/feynman-reviewer
+    commit: 1ae1cf5f9c1cdc7041584fffb25057b6c8f581d5
+    relation: adapted
+    license: MIT
+    notes: "Review modes, failure modes, four-level framework and output formats retained. Quotations verified against sources (three removed as misattributed or unsourced, one attribution corrected), SKR-specific patterns generalised, mandatory MCP and skill dependencies removed, fictional examples replace figures presented as real, precision guard added."
+related: [feynman-tutor, epistemic-reviewer, causal-reasoning-reviewer, steelman-reviewer, faktagranskning, klarsprak, visuell-granskning, statistikvisualisering]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library, adapted from the author's Feynman Reviewer (MIT). Reference implementation for perspective skills."}

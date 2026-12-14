@@ -1,0 +1,18 @@
+id: phia-2025-probability-yardstick
+title: Explaining uncertainty in UK intelligence assessment (PHIA Probability Yardstick)
+author_org: Professional Head of Intelligence Analysis (PHIA), Intelligence Analysis Profession, UK Government
+url: https://www.gov.uk/government/publications/explaining-uncertainty-in-uk-intelligence-assessment/explaining-uncertainty-in-uk-intelligence-assessment
+type: officiell-vagledning
+normative_status: officiell-rekommendation
+published: '2025-03-24'
+version: null
+license_or_reuse: Open Government Licence v3.0 – free reuse with attribution
+last_checked: '2026-12-13'
+next_check: '2027-12-13'
+supports_skills: [epistemic-reviewer, competing-hypotheses-analyst]
+supports_claims:
+- 'Probability Yardstick: remote chance (>0 to about 5 %), highly unlikely (about 10–20 %), unlikely (about 25–35 %), realistic possibility (about 40 to under 50 %), likely or probable (about 55–75 %), highly likely (about 80–90 %), almost certain (about 95 to under 100 %)'
+- Probability expresses how likely a statement is to be true; analytical confidence (high, moderate, low) expresses how sound and stable the basis for that judgement is
+- Verbal ranges are used to avoid judgements being read as overly precise, since most judgements are not based on quantitative data
+limitations: UK intelligence context. The bands leave deliberate gaps; other scales (ICD 203, IPCC) use different terms and ranges, so terms are not interchangeable across scales.
+verification_status: verified

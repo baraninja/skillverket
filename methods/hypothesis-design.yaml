@@ -1,0 +1,155 @@
+id: hypothesis-design
+area: scientific-methods
+name:
+  sv: Hypotesutformning
+  en: Hypothesis design
+aka: [Hypothesis formulation, Testable hypotheses, Preregistration of hypotheses]
+summary:
+  sv: Formulera förväntningar som går att pröva och få fel på – med operationaliserade begrepp, angiven riktning, ett utfall som skulle tala emot och en plan som skiljer prövande från utforskande analyser.
+  en: Turn expectations into hypotheses that can be tested and can fail – with operationalised concepts, a stated direction, an outcome that would count against them and a plan that separates confirmatory from exploratory analyses.
+evidence:
+  type: practice
+  note:
+    sv: Hypotesutformning är beprövad forskningspraxis med en filosofisk grund i Poppers falsifierbarhetskrav. Att den inte har prövats som en "metod" i kontrollerade studier är naturligt, men metaforskningen ger indirekt stöd för delar av den. Simuleringar visar att odeklarerad flexibilitet i analysen kraftigt ökar andelen falskt positiva resultat (Simmons m.fl. 2011), och förregistrering har utvecklats som motmedel (Wagenmakers m.fl. 2012, Nosek m.fl. 2018). Hur mycket förregistrering förbättrar forskningens tillförlitlighet i olika fält är fortfarande under utredning.
+    en: Hypothesis design is established research practice with a philosophical basis in Popper's falsifiability requirement. It has naturally not been tested as a "method" in controlled studies, but meta-research gives indirect support to parts of it. Simulations show that undisclosed analytic flexibility sharply increases the share of false-positive findings (Simmons et al. 2011), and preregistration has been developed as a remedy (Wagenmakers et al. 2012; Nosek et al. 2018). How much preregistration improves reliability in different fields is still being studied.
+origin:
+  sv: Kravet att en vetenskaplig hypotes ska kunna motsägas av möjliga observationer formulerades av Karl Popper i Logik der Forschung (1934) och The Logic of Scientific Discovery (1959). John Platt beskrev 1964 "strong inference" – att ställa upp flera hypoteser och utforma prövningar som utesluter några av dem. Skillnaden mellan hypoteser formulerade före och efter data fick namnet HARKing av Norbert Kerr (1998), och förregistrering som praxis växte fram i klinisk forskning och spreds till samhällsvetenskap och psykologi efter replikationsdebatten på 2010-talet.
+  en: The requirement that a scientific hypothesis must be capable of being contradicted by possible observations was set out by Karl Popper in Logik der Forschung (1934) and The Logic of Scientific Discovery (1959). In 1964 John Platt described "strong inference" – setting up several hypotheses and designing tests that exclude some of them. The difference between hypotheses formed before and after seeing data was named HARKing by Norbert Kerr (1998), and preregistration grew out of clinical research and spread to the social and behavioural sciences after the replication debate of the 2010s.
+what:
+  sv: |
+    En hypotes är ett påstående om hur något förhåller sig, formulerat så att data kan tala emot det. Hypotesutformning är arbetet med att gå från en lös förväntning ("insatsen borde hjälpa") till ett prövbart påstående: vilka begrepp, hur de mäts, i vilken population, åt vilket håll, hur stor skillnad som är intressant och vilket utfall som skulle få dig att överge påståendet.
+
+    Metoden handlar också om att vara ärlig om när hypotesen formulerades. En hypotes som läggs fast innan data analyseras kan prövas; ett mönster som hittas i data är en ny hypotes som behöver prövas i andra data. Båda är värdefulla, men de ska inte blandas ihop.
+  en: |
+    A hypothesis is a claim about how something is, worded so that data can speak against it. Hypothesis design is the work of moving from a loose expectation ("the programme should help") to a testable claim: which concepts, how they are measured, in which population, in which direction, how large a difference matters and which outcome would make you give up the claim.
+
+    The method is also about being honest about when the hypothesis was formed. A hypothesis fixed before the data are analysed can be tested; a pattern found in the data is a new hypothesis that needs testing in other data. Both are valuable, but they must not be confused.
+theory:
+  sv: |
+    Popper hävdade att allmänna påståenden aldrig kan bevisas av enskilda observationer men kan motsägas av dem. En hypotes som förbjuder fler utfall säger mer om världen och är lättare att pröva. I praktiken prövas hypoteser alltid tillsammans med hjälpantaganden (mätningen, urvalet, modellen), så ett negativt resultat kan bero på dem – därför ska hjälpantagandena skrivas ut. Statistisk hypotesprövning lägger till nollhypotes och alternativhypotes, signifikansnivå och styrka; här gäller att en icke-signifikant skillnad inte visar att skillnaden är noll.
+  en: |
+    Popper argued that universal claims can never be proved by individual observations but can be contradicted by them. A hypothesis that rules out more outcomes says more about the world and is easier to test. In practice hypotheses are always tested together with auxiliary assumptions (the measurement, the sample, the model), so a negative result may be due to them – which is why the auxiliary assumptions must be written down. Statistical hypothesis testing adds the null and alternative hypotheses, significance level and power; a non-significant difference does not show that the difference is zero.
+when:
+  sv:
+    - En utvärdering, utredning eller studie ska planeras och frågorna behöver bli prövbara.
+    - En projektplan eller förändringsteori innehåller förväntade effekter som ingen har formulerat så att de kan visa sig fel.
+    - Du ska förregistrera en studie eller skriva en analysplan innan data tas fram.
+    - Du vill granska om en rapports "hypoteser" verkligen prövades eller formulerades i efterhand.
+  en:
+    - An evaluation, inquiry or study is being planned and its questions need to become testable.
+    - A project plan or theory of change contains expected effects that nobody has worded so they could turn out wrong.
+    - You are preregistering a study or writing an analysis plan before data are collected.
+    - You want to check whether a report's "hypotheses" were really tested or written after the fact.
+not_when:
+  sv:
+    - Frågan är rent beskrivande ("hur många väntar?") – då behövs en tydlig frågeställning och mätning, inte en hypotes.
+    - Studien är öppet utforskande eller tolkande, till exempel en kvalitativ intervjustudie – tvinga inte fram hypoteser som studien inte bygger på.
+    - Du vill pröva ett färdigt argument eller en teori kritiskt – använd falsifieringsprövning.
+  en:
+    - The question is purely descriptive ("how many are waiting?") – it needs a clear question and measurement, not a hypothesis.
+    - The study is openly exploratory or interpretive, such as a qualitative interview study – do not force hypotheses the study is not built on.
+    - You want to test an existing argument or theory critically – use the falsification test.
+steps:
+  sv:
+    - Skriv förväntningen i en mening och ange vilken fråga den svarar på och varför den är rimlig (teori, tidigare studier, erfarenhet).
+    - "Operationalisera: bestäm hur varje begrepp mäts, i vilken population, under vilken period och jämfört med vad."
+    - Ange riktning och storlek – ökar eller minskar något, och hur stor skillnad är praktiskt viktig?
+    - Formulera vad som skulle tala emot hypotesen – det utfall som skulle få dig att överge eller ändra den – och skriv ut hjälpantagandena.
+    - "För statistisk prövning: formulera nollhypotes och alternativhypotes, välj test, signifikansnivå och ungefärlig styrka, eller ett skattningsmål med osäkerhetsintervall."
+    - Ställ upp konkurrerande hypoteser – vad skulle annars kunna förklara samma utfall – och vad som skiljer dem åt.
+    - Lägg fast hypoteser och analysplan innan data analyseras (förregistrering eller daterad analysplan) och märk allt annat som utforskande.
+    - Rapportera alla prövade hypoteser, även de som inte fick stöd, och avvikelser från planen.
+  en:
+    - Write the expectation in one sentence and state which question it answers and why it is plausible (theory, earlier studies, experience).
+    - "Operationalise: decide how each concept is measured, in which population, over which period and compared with what."
+    - State direction and size – does something increase or decrease, and how large a difference matters in practice?
+    - State what would count against the hypothesis – the outcome that would make you abandon or revise it – and write down the auxiliary assumptions.
+    - "For statistical testing: state the null and alternative hypotheses, choose the test, significance level and approximate power, or an estimation target with an uncertainty interval."
+    - Set up competing hypotheses – what else could explain the same outcome – and what distinguishes them.
+    - Fix hypotheses and analysis plan before the data are analysed (preregistration or a dated analysis plan) and label everything else exploratory.
+    - Report every hypothesis tested, including those that were not supported, and any deviations from the plan.
+examples:
+  - context: public
+    title:
+      sv: Från "bättre stöd" till prövbar hypotes i socialtjänsten
+      en: From "better support" to a testable hypothesis in social services
+    text:
+      sv: En kommun inför en ny samordnarfunktion för familjer med flera insatser. Projektplanen säger att familjerna ska "få ett bättre och mer samordnat stöd". Omformulerad blir hypotesen att andelen familjer som har en gemensam plan inom 30 dagar efter första kontakt ska öka jämfört med motsvarande period före införandet, och att antalet handläggare familjen möter ska minska. Planen anger i förväg att en oförändrad andel – med hänsyn till slumpvariation i ett litet antal ärenden – talar emot hypotesen, att ärendemängden kan ha förändrats samtidigt, och att familjernas egen upplevelse följs upp som en utforskande fråga. (Fiktivt exempel.)
+      en: A municipality introduces a new coordinator role for families receiving several services. The project plan says families should "get better and more coordinated support". Reworded, the hypothesis is that the share of families with a joint plan within 30 days of first contact will rise compared with the same period before the change, and that the number of caseworkers a family meets will fall. The plan states in advance that an unchanged share – allowing for chance variation in a small number of cases – counts against the hypothesis, that caseload may have changed at the same time, and that families' own experience is followed up as an exploratory question. (Fictional example.)
+  - context: public
+    title:
+      sv: Analysplan före registeruttaget
+      en: Analysis plan before the register extract
+    text:
+      sv: En myndighet ska undersöka om digitala besök minskar fysiska återbesök. Innan data beställs skriver analytikern ner huvudhypotesen, utfallsmåttet, jämförelsegruppen, vilka justeringar som görs och vad som räknas som stöd. Sex ytterligare frågor som uppstod under arbetet redovisas i rapporten under rubriken "utforskande analyser". (Fiktivt exempel.)
+      en: An agency is examining whether digital consultations reduce in-person follow-up visits. Before ordering data the analyst writes down the main hypothesis, the outcome measure, the comparison group, the adjustments to be made and what counts as support. Six further questions that came up during the work are reported under the heading "exploratory analyses". (Fictional example.)
+  - context: general
+    title:
+      sv: A/B-test av ett nyhetsbrev
+      en: A/B test of a newsletter
+    text:
+      sv: En organisation vill veta om en kortare ämnesrad ger fler öppningar. I stället för att jämföra tio mått efteråt och lyfta fram det som "slog ut" bestäms i förväg att öppningsfrekvens är huvudmått, att skillnaden måste vara minst två procentenheter för att vara intressant och hur många utskick som behövs.
+      en: An organisation wants to know whether a shorter subject line yields more opens. Instead of comparing ten measures afterwards and highlighting whichever "won", it decides in advance that open rate is the main measure, that the difference must be at least two percentage points to matter, and how many sends are needed.
+limitations:
+  sv:
+    - En hypotes kan bara prövas tillsammans med hjälpantaganden om mätning, urval och modell. Ett negativt resultat falsifierar inte automatiskt huvudhypotesen.
+    - Förregistrering skyddar mot efterhandsval men inte mot en dålig design, ett dåligt mått eller fel hypotes.
+    - Många viktiga frågor i offentlig verksamhet är beskrivande eller tolkande och passar inte i en hypotesmall.
+    - Statistisk signifikans säger inget om praktisk betydelse, och en icke-signifikant skillnad betyder inte att effekten är noll.
+    - Små populationer, som i en enskild kommun, ger ofta för låg styrka för att pröva rimliga effekter – det bör framgå redan i planen.
+  en:
+    - A hypothesis can only be tested together with auxiliary assumptions about measurement, sample and model. A negative result does not automatically falsify the main hypothesis.
+    - Preregistration protects against after-the-fact choices, but not against a poor design, a poor measure or the wrong hypothesis.
+    - Many important public-sector questions are descriptive or interpretive and do not fit a hypothesis template.
+    - Statistical significance says nothing about practical importance, and a non-significant difference does not mean the effect is zero.
+    - Small populations, as in a single municipality, often give too little power to test plausible effects – the plan should say so up front.
+misreadings:
+  sv:
+    - "\"En hypotes ska bekräftas.\" Poängen är att den ska kunna visa sig fel. En hypotes som inget utfall kan motsäga är ingen hypotes."
+    - "\"Nollhypotesen är det vi tror på.\" Nollhypotesen är ett statistiskt referensläge, oftast \"ingen skillnad\", inte forskarens förväntan."
+    - Att formulera hypoteser efter att ha sett data är inte förbjudet – det är problematiskt först när de presenteras som om de formulerats i förväg (HARKing).
+    - Förregistrering betyder inte att man inte får avvika från planen; avvikelser är tillåtna om de redovisas och motiveras.
+    - "\"Riktad hypotes\" är inte detsamma som ensidigt test. Riktningen är ett innehållsligt påstående; testvalet är ett separat beslut som ska motiveras i förväg."
+  en:
+    - "\"A hypothesis should be confirmed.\" The point is that it could turn out wrong. A hypothesis no outcome could contradict is not a hypothesis."
+    - "\"The null hypothesis is what we believe.\" The null is a statistical reference point, usually \"no difference\", not the researcher's expectation."
+    - Forming hypotheses after seeing the data is not forbidden – it becomes a problem when they are presented as if formed in advance (HARKing).
+    - Preregistration does not mean you may never deviate from the plan; deviations are allowed if they are reported and justified.
+    - "\"Directional hypothesis\" is not the same as a one-sided test. The direction is a substantive claim; the choice of test is a separate decision to justify in advance."
+complementary:
+  - method: falsification-test
+    why:
+      sv: För att kritiskt pröva en färdig teori eller ett argument – vad skulle visa att det är fel?
+      en: To test an existing theory or argument critically – what would show it to be wrong?
+  - method: research-design-review
+    why:
+      sv: När hypotesen är formulerad – passar designen för att pröva den, och vilka validitetshot finns?
+      en: Once the hypothesis is formulated – does the design fit for testing it, and what are the validity threats?
+  - method: measurement-validity
+    why:
+      sv: När operationaliseringen är osäker – mäter måttet verkligen begreppet i hypotesen?
+      en: When the operationalisation is uncertain – does the measure really capture the concept in the hypothesis?
+  - method: analysis-of-competing-hypotheses
+    why:
+      sv: När flera förklaringar konkurrerar och belägg ska vägas mot alla samtidigt.
+      en: When several explanations compete and evidence must be weighed against all of them at once.
+  - method: bayesian-updating
+    why:
+      sv: När du vill uttrycka hur mycket ett resultat bör ändra tilltron till hypotesen, snarare än bara förkasta eller behålla en nollhypotes.
+      en: When you want to express how much a result should change belief in the hypothesis, rather than only reject or retain a null.
+skills: [hypothesis-design]
+sources: [popper-1959-logic-scientific-discovery, platt-1964-strong-inference, kerr-1998-harking, simmons-2011-false-positive-psychology, wagenmakers-2012-confirmatory-research, nosek-2018-preregistration-revolution]
+example_prompts:
+  sv:
+    - Gör om målen i vår projektplan till hypoteser som faktiskt går att pröva.
+    - Hjälp mig skriva en analysplan med hypoteser innan vi beställer registerdata.
+    - Är det här en hypotes eller bara en förhoppning?
+  en:
+    - Turn this research question into testable, falsifiable hypotheses with null and alternative.
+    - Which of these analyses are confirmatory and which are exploratory?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

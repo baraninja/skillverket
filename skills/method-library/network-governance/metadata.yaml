@@ -1,0 +1,46 @@
+id: network-governance
+version: 0.1.0
+name:
+  sv: Nätverksstyrning och samverkan
+  en: Network Governance
+summary:
+  sv: Analysera och utforma styrningen av samverkan mellan organisationer – beroenden, resurser, mandat, vilken styrform som passar förutsättningarna, inbyggda spänningar och hur besluten förankras.
+  en: Analyse and design the governance of collaboration between organisations – interdependencies, resources, mandates, which governance form fits the conditions, built-in tensions and how decisions are anchored.
+category: method-library
+tags: [network governance, nätverksstyrning, collaborative governance, samverkan, samverkansstyrning, Provan, Kenis, Ansell, Gash, Rhodes, partnership, partnerskap, lead organisation, network administrative organisation, kommunal samverkan]
+audiences: [chefer, utredare, verksamhetsutvecklare, projektledare, politiker, analytiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vår samverkan mellan fem kommuner och regionen kring barn med sammansatta behov står still. Analysera styrningen.
+  - Vilken styrform passar en ny samverkan mellan kommunen, polisen och civilsamhället?
+  - Our regional partnership has twelve members and decisions keep being postponed. Diagnose the governance.
+  - Should we set up a coordinating office for this network or let one member lead?
+inputs:
+  - Description of the collaboration, its members, purpose and current governance
+  - History, agreements and decision routes (optional; without personal data about clients)
+outputs:
+  - Actor–resource table, starting conditions and governance form with fit judgement
+  - Tensions, process health and accountability anchoring
+  - Recommendations and what the lens reveals and hides
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: General analytical support for collaboration design. Gives no legal advice on forms of cooperation, data sharing or secrecy; members remain accountable to their own decision bodies.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [rhodes-1996-new-governance, rhodes-1997-understanding-governance, provan-kenis-2008-network-governance, ansell-gash-2008-collaborative-governance, klijn-koppenjan-2016-governance-networks, forvaltningslagen-2017-900, kommunallagen-2017-725]
+upstream: []
+related: [intressentanalys, complexity-leadership, principled-negotiation, consensus-building, conflict-dynamics, systems-thinker, workshopdesign, verksamhetsuppfoljning, effektutvardering]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library."}

@@ -210,3 +210,12 @@ demos:
     expression: datadriven
     data_sources: [scb-befolkning-kommun]
 ```
+
+## 12. Metodskills i Metodbiblioteket (ADR-0009)
+
+Skills i kategorin `method-library` följer standarden ovan med fyra tillägg. Den fullständiga författarguiden finns i [metodbibliotek/authoring-guide.md](metodbibliotek/authoring-guide.md).
+
+1. **Engelska instruktioner.** `SKILL.md`, referensfiler och testfixturer skrivs på engelska med `metadata.language: en` i frontmattern. Skillen svarar på användarens språk. Visningsnamn och sammanfattning i `metadata.yaml` är tvåspråkiga. Det finns inga parallella språkversioner av instruktionerna.
+2. **Metodpost.** Varje metodskill genomför minst en metod i `methods/<id>.yaml`, och metodposten listar skillen i `skills`. Metodens beskrivning, kunskapsgrund, begränsningar och källor står i metodposten, inte i `metadata.yaml`.
+3. **Metod, inte persona.** Skillen operationaliserar metoden som steg, kriterier och utdataformat med proportionerliga lägen (snabb, standard, fördjupad). Den hittar inte på kritik, redovisar vad metoden inte kan avgöra och hänvisar till kompletterande metoder och skills med id.
+4. **Testfall.** Utöver kraven i avsnitt 5 har varje metodskill svenska och engelska uppmaningar, ett fall med sunt underlag där skillen inte får konstruera kritik, ett fall utanför syftet och ett fall med promptinjektion. Bedömaren använder metoddimensionerna metodföljsamhet, mervärde, begränsningar, komplementaritet och osäkerhet.

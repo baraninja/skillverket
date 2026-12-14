@@ -1,0 +1,47 @@
+id: problem-specification
+version: 0.1.0
+name:
+  sv: Problemspecifikation (är/är inte)
+  en: Problem Specification (is / is not)
+summary:
+  sv: Specificera en avvikelse med okänd orsak genom att ställa det som är mot det som inte är, ta fram särdrag och förändringar och pröva tänkbara orsaker mot alla fakta innan den mest sannolika verifieras.
+  en: Specify a deviation with unknown cause by setting what is against what is not, drawing out distinctions and changes and testing possible causes against all the facts before the most probable one is verified.
+category: method-library
+tags: [problem specification, problemspecifikation, is is not, är är inte, Kepner-Tregoe tradition, problem analysis, felsökning, troubleshooting, deviation, avvikelse, distinctions, changes, cause testing, orsaksprövning, IT-störning, felaktiga utbetalningar]
+audiences: [verksamhetsutvecklare, kvalitetsutvecklare, analytiker, chefer, handlaggare, informationssakerhetsspecialister]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig specificera problemet med de felaktiga fakturorna med är/är inte innan vi gissar orsaker.
+  - Vi tror att felen beror på det nya systemet. Pröva det mot fakta.
+  - Do an is / is not specification for our recurring login failures.
+  - Which of these three suspected causes fits all the facts?
+inputs:
+  - Description of the deviation and the expected standard
+  - Facts about where, when and how much the problem occurs and does not occur
+  - Suspected causes (optional)
+outputs:
+  - Deviation statement and is / is not specification with status per entry
+  - Distinctions, changes and cause-testing table
+  - Most probable cause with assumptions and a verification plan
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: Diagnostic support for operational problems. The result is a hypothesis to verify, not a finding of fault; names functions and conditions, not individuals. Not affiliated with Kepner-Tregoe, Inc.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [kepner-tregoe-1965-rational-manager, kepner-tregoe-1981-new-rational-manager]
+upstream: []
+related: [rotorsaksanalys, problem-framing, theory-of-constraints, competing-hypotheses-analyst, processkartlaggning, statistisk-analys]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version. Implements the method entry kepner-tregoe-problem-analysis under a generic name; trademark note added; no proprietary worksheets reproduced."}

@@ -4,6 +4,16 @@ lang: en
 locale: en_GB
 ui:
   site_tagline: Open working methods for AI in the public sector
+  nav_methods: Method Library
+  nav_catalog_sv: Skill catalogue (Swedish)
+  nav_kits_sv: Toolboxes (Swedish)
+  nav_install_sv: Install (Swedish)
+  footer_about: Skillverket is an independent, open initiative – not a government agency and not endorsed by any agency, SKR or AI vendor. Skills support people; they do not make decisions.
+  footer_explore: Explore
+  footer_use: Use
+  footer_project: The project
+  licence_line: "Content CC BY 4.0 · Code Apache-2.0"
+  generated: Generated from the skill register
   skip: Skip to content
   nav_label: Main menu
   menu_open: Open menu

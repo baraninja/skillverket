@@ -19,6 +19,8 @@ Börjeson m.fl. (2006) delar in scenariostudier efter tre frågor:
 
 Välj typ efter fokusfrågan. Blanda inte ihop dem: ett explorativt scenario är inte ett mål, och ett normativt scenario är inte en förutsägelse.
 
+Scenarier gör nytta först när de ändrar beslutsfattarnas föreställningar om omvärlden, inte när de bara presenteras som alternativa prognoser (Wack 1985). Wacks berättelse om Shells scenarier i början av 1970-talet används ofta som exempel: de förutsade inte oljekrisen 1973, men gjorde ledningen bättre förberedd när den kom. Berättelsen är en efterhandsbeskrivning av en insider, inte en utvärdering.
+
 ## 2. Drivkrafter och kritiska osäkerheter
 
 1. **Samla drivkrafter** brett – 20–40 stycken i en standardprocess. Använd PESTEL som checklista, omvärldsanalys, intervjuer, horisontspaning.
@@ -49,17 +51,20 @@ Förutbestämda element ingår i *alla* scenarier.
 
 ## 4. Backcasting
 
-För normativa frågor när ett mål är givet (t.ex. klimatmål, nollvision):
-1. Beskriv målbilden vid horisonten konkret (vad är uppnått, för vem).
-2. Arbeta baklänges: vilka tillstånd måste råda om 15, 10, 5 år?
-3. Identifiera nödvändiga förändringar, beslut och investeringar per steg.
-4. Identifiera hinder och beroenden (lagstiftning, finansiering, andra aktörer).
-5. Jämför med nuvarande planer: vad saknas?
-6. Kombinera gärna med explorativa scenarier: håller vägen till målet i olika omvärldar?
+För normativa frågor när ett mål är givet (t.ex. klimatmål, nollvision). Backcasting frågar hur en önskvärd framtid kan nås, inte vilken framtid som är trolig (Robinson 1990):
+1. Beskriv målbilden vid horisonten konkret (vad är uppnått, för vem och hur märks det).
+2. Ange ramar och antaganden om omvärlden som målbilden förutsätter.
+3. Arbeta baklänges: vilka tillstånd måste råda om 15, 10, 5 år?
+4. Identifiera nödvändiga förändringar, beslut och investeringar per steg, och vem som äger dem.
+5. Identifiera hinder och beroenden (lagstiftning, finansiering, andra aktörer).
+6. Jämför med nuvarande planer: vad saknas?
+7. Kombinera gärna med explorativa scenarier: håller vägen till målet i olika omvärldar?
+
+Backcasting är ingen prognos baklänges och inte vanlig tidsplanering bakåt från ett slutdatum; den passar långa horisonter och mål som kräver strukturförändring. Det finns ofta mer än en väg till målet – jämför dem.
 
 ## 5. Vindtunneltest
 
-Pröva strategier, planer eller alternativ mot varje scenario:
+Scenarierna används som testmiljöer där en befintlig strategi, plan eller ett alternativ prövas, som en modell i en vindtunnel (van der Heijden 1996). Utgå från en uppsättning rimliga, tydligt olika scenarier och konkreta åtgärder. Bedöm varje åtgärd i varje scenario – fungerar den, blir den onödig eller skadlig? – med en kort motivering:
 
 | Åtgärd | Scenario A | Scenario B | Scenario C | Scenario D | Bedömning |
 |---|---|---|---|---|---|
@@ -68,7 +73,11 @@ Pröva strategier, planer eller alternativ mot varje scenario:
 Kategorisera:
 - **Robusta åtgärder** – fungerar i alla eller de flesta scenarier: genomför.
 - **Förberedda åtgärder (optioner)** – behövs i vissa scenarier: förbered och aktivera när signaler visar sig.
-- **Sårbara åtgärder** – fungerar bara i ett scenario: ompröva eller gör reversibla.
+- **Sårbara åtgärder** – fungerar bara i ett scenario: ompröva eller gör reversibla eller etappvisa (de behöver inte strykas).
+
+Leta också efter **luckor**: vad skulle behövas i något scenario men saknas helt i planen? Koppla förberedda åtgärder till tidiga tecken som visar när de ska aktiveras.
+
+Välj inte den strategi som fungerar bäst i det "troligaste" scenariot – då har man slutat använda scenarier. Vindtunneltest är heller inte en känslighetsanalys av en kalkyl: det prövar mot olika logiker i omvärlden, inte mot olika värden på en parameter (för det senare, se `sensitivity-analysis`).
 
 OECD:s verktygslåda för framsyn (2025) beskriver stresstest av strategier mot flera framtider som ett centralt steg i framsynsarbete.
 

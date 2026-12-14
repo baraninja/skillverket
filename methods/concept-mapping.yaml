@@ -1,0 +1,146 @@
+id: concept-mapping
+area: learning-knowledge
+name:
+  sv: Begreppskartor
+  en: Concept mapping
+aka: [concept maps, begreppskarta, Novak concept map, knowledge maps]
+summary:
+  sv: Rita hur begrepp hänger ihop som noder förbundna med märkta pilar, så att varje länk blir ett påstående som går att pröva – ett sätt att lära, visa och granska förståelse.
+  en: Draw how concepts relate as nodes joined by labelled links, so that every link becomes a claim that can be tested – a way to learn, show and check understanding.
+evidence:
+  type: empirical
+  note:
+    sv: Begreppskartor har stöd i metaanalyser. Nesbit och Adesope (2006) gick igenom 55 studier med drygt 5 800 deltagare från årskurs 4 till högskola och fann att användning av begreppskartor hängde ihop med bättre kunskap, med effekter från små till stora beroende på hur kartorna användes och vad de jämfördes med. En senare metaanalys (Schroeder med flera 2018) fann fördelar både av att studera och att konstruera kartor. Karpicke och Blunt (2011) visade däremot att återhämtningsövning gav bättre minne än att göra kartor med texten framme – kartor ersätter alltså inte övning ur minnet, men en karta som ritas ur minnet är i sig en återhämtning. Stödet är starkast för skolämnen och högre utbildning.
+    en: Concept maps have meta-analytic support. Nesbit and Adesope (2006) reviewed 55 studies with over 5,800 participants from grade 4 to postsecondary and found that using concept maps was associated with increased knowledge, with effects from small to large depending on how maps were used and what they were compared with. A later meta-analysis (Schroeder et al. 2018) found benefits of both studying and constructing maps. Karpicke and Blunt (2011), however, showed that retrieval practice produced better memory than making maps with the text available – maps do not replace practice from memory, but a map drawn from memory is itself retrieval. Support is strongest for school subjects and higher education.
+origin:
+  sv: Joseph D. Novak och hans forskargrupp vid Cornell University utvecklade begreppskartor på 1970-talet för att följa hur barns förståelse av naturvetenskapliga begrepp förändrades. Metoden bygger på David Ausubels teori om meningsfullt lärande och beskrevs i Novak och Gowins bok Learning How to Learn (1984). Novak och Alberto Cañas har senare beskrivit hur kartor konstrueras, bland annat i en fritt tillgänglig rapport från IHMC (2008).
+  en: Joseph D. Novak and his research group at Cornell University developed concept maps in the 1970s to follow how children's understanding of science concepts changed. The method builds on David Ausubel's theory of meaningful learning and was described in Novak and Gowin's book Learning How to Learn (1984). Novak and Alberto Cañas later described how to construct maps, including in a freely available report from IHMC (2008).
+what:
+  sv: |
+    En begreppskarta består av begrepp i rutor (noder) som förbinds med pilar. Varje pil har en etikett, så att två begrepp och pilen bildar ett påstående: "fotosyntes – kräver – ljus". Kartan utgår ofta från en fokusfråga och är ordnad från allmänna till mer specifika begrepp, med tvärlänkar mellan olika delar.
+
+    En begreppskarta är inte samma sak som en tankekarta (mind map). En tankekarta strålar ut från ett centralt ord med associationer utan märkta samband. I en begreppskarta är det sambanden som är poängen – och det är där missuppfattningar syns.
+  en: |
+    A concept map consists of concepts in boxes (nodes) joined by arrows. Each arrow has a label, so that two concepts and the arrow form a proposition: "photosynthesis – requires – light". The map often starts from a focus question and is arranged from general to more specific concepts, with cross-links between different parts.
+
+    A concept map is not the same as a mind map. A mind map radiates from a central word with associations but without labelled relationships. In a concept map the relationships are the point – and that is where misconceptions show.
+theory:
+  sv: |
+    Enligt Ausubels teori lär vi oss meningsfullt när ny kunskap kopplas till begrepp vi redan har. Att formulera sambanden tvingar fram precision: det räcker inte att två begrepp "hör ihop", man måste säga hur. Kartan gör också förståelsen synlig för en lärare eller kollega, som kan se felaktiga eller saknade länkar.
+  en: |
+    According to Ausubel's theory we learn meaningfully when new knowledge is connected to concepts we already have. Stating the relationships forces precision: it is not enough that two concepts "belong together", you have to say how. The map also makes understanding visible to a teacher or colleague, who can spot wrong or missing links.
+when:
+  sv:
+    - Ett ämne har många begrepp som hänger ihop, och eleverna blandar ihop dem.
+    - Du vill se vad en elev eller en grupp förstår innan eller efter ett avsnitt.
+    - Du vill sammanfatta ett kapitel, en utredning eller ett regelverk som ett nätverk av samband.
+    - En arbetsgrupp behöver en gemensam bild av hur begrepp i ett verksamhetsområde förhåller sig till varandra.
+  en:
+    - A subject has many related concepts and learners confuse them.
+    - You want to see what a learner or group understands before or after a unit.
+    - You want to summarise a chapter, report or set of rules as a network of relationships.
+    - A working group needs a shared picture of how concepts in a field relate.
+not_when:
+  sv:
+    - Innehållet är en tidsordnad process – ett flödesschema passar bättre.
+    - Målet är att minnas fakta – återhämtningsövning är effektivare.
+    - Du vill brainstorma fritt – en tankekarta eller lista räcker.
+  en:
+    - The content is a sequential process – a flowchart fits better.
+    - The goal is to remember facts – retrieval practice is more effective.
+    - You want to brainstorm freely – a mind map or list is enough.
+steps:
+  sv:
+    - Formulera en fokusfråga som kartan ska besvara.
+    - Lista de 10–20 viktigaste begreppen och ordna dem från allmänna till specifika.
+    - Placera de mest allmänna överst och bygg nedåt.
+    - Förbind begreppen med pilar och skriv ett verb eller en fras på varje pil, så att varje länk blir ett påstående.
+    - Leta efter tvärlänkar mellan olika delar av kartan.
+    - Läs varje påstående högt och pröva om det stämmer – rätta och komplettera mot källan.
+    - Gör om kartan ur minnet efter några dagar och jämför.
+  en:
+    - Write a focus question the map should answer.
+    - List the 10–20 most important concepts and order them from general to specific.
+    - Place the most general at the top and build downwards.
+    - Join concepts with arrows and write a verb or phrase on each arrow, so that every link becomes a proposition.
+    - Look for cross-links between different parts of the map.
+    - Read each proposition aloud and test whether it is true – correct and add against the source.
+    - Redraw the map from memory after a few days and compare.
+examples:
+  - context: public
+    title:
+      sv: Begreppskarta över ansvar i krisberedskap
+      en: Concept map of responsibilities in emergency preparedness
+    text:
+      sv: En grupp nyanställda på en länsstyrelse gör en begreppskarta med fokusfrågan "Vem ansvarar för vad vid en samhällsstörning?". De märker att de ritat en pil "kommunen – leder – räddningstjänsten i hela länet", vilket inte stämmer. När de kontrollerar mot källan rättar de länken. Kartan används sedan som underlag för en diskussion med en beredskapshandläggare. (Fiktivt exempel.)
+      en: A group of new employees at a county administrative board make a concept map with the focus question "Who is responsible for what in a societal disruption?". They notice they have drawn a link "the municipality – leads – rescue services across the whole county", which is wrong. When they check against the source they correct the link. The map is then used for a discussion with a preparedness officer. (Fictional example.)
+  - context: public
+    title:
+      sv: Förkunskapstest i biologi på högstadiet
+      en: Prior-knowledge check in lower-secondary biology
+    text:
+      sv: En lärare ber eleverna rita en karta över begreppen cell, organ, vävnad och organism innan ett nytt avsnitt. Kartorna visar att flera tror att vävnad är större än organ. Läraren börjar avsnittet med just det. (Fiktivt exempel.)
+      en: A teacher asks students to draw a map of the concepts cell, organ, tissue and organism before a new unit. The maps show that several think tissue is larger than organ. The teacher starts the unit with exactly that. (Fictional example.)
+  - context: general
+    title:
+      sv: Student sammanfattar en kurs i nationalekonomi
+      en: A student summarises an economics course
+    text:
+      sv: En student gör en karta över utbud, efterfrågan, pris och elasticitet ur minnet, jämför med kursboken och upptäcker att hon saknar länken mellan elasticitet och skatteincidens.
+      en: A student makes a map of supply, demand, price and elasticity from memory, compares with the textbook and discovers she is missing the link between elasticity and tax incidence.
+limitations:
+  sv:
+    - Att göra kartor tar tid, och nybörjare behöver öva på tekniken innan den ger något.
+    - En snygg karta kan dölja felaktiga påståenden – varje länk måste prövas.
+    - Kartor med texten framme ersätter inte övning ur minnet.
+    - Det finns inget enkelt, allmänt accepterat sätt att poängsätta kartor; bedömning kräver omdöme.
+    - Fungerar sämre för processer i tidsordning och för färdigheter.
+  en:
+    - Making maps takes time, and beginners need to practise the technique before it pays off.
+    - A neat map can hide wrong propositions – every link must be tested.
+    - Mapping with the text open does not replace practice from memory.
+    - There is no simple, generally accepted way to score maps; assessment requires judgement.
+    - Works less well for sequential processes and for skills.
+misreadings:
+  sv:
+    - "\"En begreppskarta är samma sak som en tankekarta.\" Utan märkta samband är det en tankekarta."
+    - "\"Ju fler begrepp desto bättre.\" En överfull karta blir svår att läsa och pröva."
+    - "\"Kartan visar sanningen.\" Den visar ritarens förståelse, som kan vara fel."
+    - "\"Färdiga kartor från läraren räcker.\" Att själv konstruera eller rätta en karta ger ofta mer än att bara titta på en."
+  en:
+    - "\"A concept map is the same as a mind map.\" Without labelled relationships it is a mind map."
+    - "\"The more concepts the better.\" An overcrowded map is hard to read and test."
+    - "\"The map shows the truth.\" It shows the mapper's understanding, which may be wrong."
+    - "\"Ready-made maps from the teacher are enough.\" Constructing or correcting a map yourself often yields more than just looking at one."
+complementary:
+  - method: retrieval-practice
+    why:
+      sv: Rita kartan ur minnet, så blir den samtidigt en återhämtningsövning.
+      en: Draw the map from memory so it doubles as retrieval practice.
+  - method: feynman-technique
+    why:
+      sv: När ett enskilt begrepp i kartan behöver förklaras djupare.
+      en: When a single concept in the map needs deeper explanation.
+  - method: systems-thinking
+    why:
+      sv: När sambanden är återkopplingar och orsakskedjor snarare än begreppsliga relationer.
+      en: When the relationships are feedback loops and causal chains rather than conceptual relations.
+  - method: cognitive-load-theory
+    why:
+      sv: När en färdig karta ska användas i undervisning och inte får överbelasta nybörjare.
+      en: When a finished map is used in teaching and must not overload novices.
+skills: [concept-mapping]
+sources: [novak-gowin-1984-learning-how-to-learn, novak-canas-2008-concept-maps-theory, nesbit-adesope-2006-concept-maps-meta, schroeder-2018-concept-maps-meta, karpicke-blunt-2011-concept-mapping]
+example_prompts:
+  sv:
+    - Gör en begreppskarta över offentlighet och sekretess som jag kan använda i en introduktion.
+    - Här är min begreppskarta över cellen – vilka länkar är fel?
+  en:
+    - Turn this chapter on climate policy into a concept map in Mermaid.
+    - Check my concept map of the immune system for missing or wrong links.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

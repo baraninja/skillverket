@@ -1,0 +1,47 @@
+id: sensitivity-analysis
+version: 0.1.0
+name:
+  sv: Känslighetsanalys
+  en: Sensitivity Analysis
+summary:
+  sv: Pröva hur robust en kalkyl, rangordning eller prognos är – tornadodiagram, brytpunkter och switching values, scenarier och global känslighetsanalys.
+  en: Test how robust an appraisal, ranking or forecast is – tornado diagrams, switching values, scenarios and global sensitivity analysis.
+category: method-library
+tags: [sensitivity analysis, känslighetsanalys, switching value, brytpunkt, break-even, tornado diagram, tornadodiagram, scenario analysis, scenarioanalys, Monte Carlo, global sensitivity analysis, Sobol, Morris, Green Book, CBA, kostnadsnyttoanalys, MCDA, prioritering, prognos, robusthet]
+audiences: [analytiker, ekonomer, utredare, statistiker, projektledare, chefer, verksamhetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör en känslighetsanalys av den här kostnadsnyttokalkylen och visa var slutsatsen slår om.
+  - Hur känslig är rangordningen i vår prioriteringsmatris för vikterna?
+  - Calculate switching values for the key assumptions in this business case.
+  - Is a one-at-a-time sensitivity analysis enough for this model?
+inputs:
+  - The appraisal, ranking model or forecast with its assumptions (table, spreadsheet description or report)
+  - Ranges or evidence on uncertainty (optional)
+  - The decision the result feeds into
+outputs:
+  - Assumption table with ranges and bases
+  - One-way results in tornado order, switching values and scenarios
+  - Robustness verdict and what would reduce uncertainty; global analysis with a tool in deep mode
+capability:
+  base: 1
+  enhanced: 3
+risk:
+  class: medel
+  notes: Outputs feed decisions on investments, service levels and priorities. Calculations are shown step by step or computed with a tool; ranges and results must be checked by a responsible analyst before use. Value judgements (weights, discount rate) are shown as choices for decision-makers.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [saltelli-2008-global-sensitivity-primer, saltelli-2019-sensitivity-analyses-false, hm-treasury-green-book-2026, hm-treasury-mcda-2024, trafikverket-asek]
+upstream: []
+related: [kostnadsnyttoanalys, investeringsbedomning, prioriteringsmatris, outside-view-analyst, decision-tree-analyst, robust-decision-making, scenarioanalys, measurement-validity]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library."}

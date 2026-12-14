@@ -51,6 +51,13 @@ categories:
     sv: Visuell kommunikation och design
     en: Visual Communication & Design
     description_sv: Presentationer, infografik, kartor, avancerade diagram, dashboards, dokumentdesign, grafisk profil och visuell kvalitetsgranskning – med redigerbara filer och plattformsanpassad produktion.
+  - id: method-library
+    sv: Metodbiblioteket
+    icon: library
+    accent: forest
+    en: Method Library
+    description_sv: Etablerade metoder, teorier och tankemodeller för att tänka, analysera, besluta, lära och samarbeta – operationaliserade som AI-skills med källor, begränsningar och kompletterande metoder. Skillinstruktionerna är på engelska och svarar på användarens språk.
+    description_en: Established methods, theories and thinking tools for reasoning, analysis, decisions, learning and collaboration – operationalised as AI skills with sources, limitations and complementary methods. Skill instructions are in English and respond in the user's language.
   - id: maintainers
     sv: Förvaltning av Skillverket (intern)
     en: Maintaining Skillverket (internal)
@@ -81,6 +88,8 @@ audiences:
   formgivare: Formgivare och grafiska designer
   pedagoger: Pedagoger och utbildare
   medarbetare: Alla medarbetare
+  larare: Lärare och lärarutbildare
+  studenter: Studenter och elever
 
 sectors:
   kommun: Kommun
@@ -209,3 +218,106 @@ environments:
   m365-excel: {sv: Copilot i Excel, group: m365}
   m365-word: {sv: Copilot i Word, group: m365}
   begransad: {sv: Chatt utan kodkörning eller filer, group: null}
+
+# ---------------------------------------------------------------- Metodbiblioteket (ADR-0009)
+# Metodområden: en egen axel vid sidan av kategorierna. En metod (methods/<id>.yaml) tillhör ett
+# huvudområde och kan genomföras av nya skills i kategorin method-library eller av befintliga skills
+# i andra kategorier. Varje område blir en verktygslåda (genereras, se core.collections()).
+method_areas:
+  - id: perspectives-critical-thinking
+    sv: Perspektiv och kritiskt tänkande
+    en: Perspectives & Critical Thinking
+    icon: lens
+    accent: forest
+    description_sv: Granska resonemang, argument och underlag ur flera perspektiv – klarhet, belägg, kausalitet, falsifierbarhet, motargument, systemeffekter och etik.
+    description_en: Review reasoning, arguments and evidence from several perspectives – clarity, evidence, causality, falsifiability, counter-arguments, system effects and ethics.
+  - id: decision-making
+    sv: Beslutsfattande
+    en: Decision Making
+    icon: target
+    accent: petrol
+    description_sv: Strukturera beslut under osäkerhet – alternativ, värden, sannolikheter, reversibilitet, alternativkostnad, robusthet och lärande av fattade beslut.
+    description_en: Structure decisions under uncertainty – options, values, probabilities, reversibility, opportunity cost, robustness and learning from past decisions.
+  - id: creativity-innovation
+    sv: Kreativitet och innovation
+    en: Creativity & Innovation
+    icon: spark
+    accent: ochre
+    description_sv: Ta fram och utveckla idéer systematiskt – från idéteknikerna SCAMPER och TRIZ till tjänstedesign och Jobs to Be Done.
+    description_en: Generate and develop ideas systematically – from ideation techniques such as SCAMPER and TRIZ to design thinking and Jobs to Be Done.
+  - id: strategic-foresight
+    sv: Framtidsanalys
+    en: Strategic Foresight
+    icon: horizon
+    accent: slate
+    description_sv: Utforska möjliga framtider och pröva strategier mot dem – omvärldsbevakning, scenarier, tre horisonter, korsverkansanalys och antagandeprövning.
+    description_en: Explore possible futures and test strategies against them – horizon scanning, scenarios, three horizons, cross-impact analysis and assumption testing.
+  - id: problem-diagnosis
+    sv: Problemdiagnostik
+    en: Problem Diagnosis
+    icon: search
+    accent: plum
+    description_sv: Förstå vad problemet är innan det löses – problemformulering, problemträd, rotorsaker, flaskhalsar och vilken typ av situation man befinner sig i.
+    description_en: Understand the problem before solving it – problem framing, problem trees, root causes, constraints and what kind of situation you are in.
+  - id: learning-knowledge
+    sv: Lärande och kunskapsutveckling
+    en: Learning & Knowledge Development
+    icon: book
+    accent: forest
+    description_sv: Lär dig och lär ut med metoder som har stöd i kognitions- och utbildningsforskning – återhämtningsövning, utspridd repetition, kognitiv belastning, reflektion och transfer.
+    description_en: Learn and teach with methods supported by cognitive and educational research – retrieval practice, spacing, cognitive load, reflection and transfer.
+  - id: negotiation-collaboration
+    sv: Förhandling och samverkan
+    en: Negotiation & Collaboration
+    icon: speech
+    accent: petrol
+    description_sv: Förbered förhandlingar, förstå konflikter och bygg samsyn – intressen, alternativ, ömsesidiga vinster, perspektivtagande och svåra samtal.
+    description_en: Prepare negotiations, understand conflicts and build agreement – interests, alternatives, mutual gains, perspective taking and difficult conversations.
+  - id: organizational-thinking
+    sv: Organisationsförståelse
+    en: Organizational Thinking
+    icon: people
+    accent: ochre
+    description_sv: Förstå hur organisationer fungerar – lärande, kultur, incitament, institutioner, nätverksstyrning och hur politik blir till i mötet med medborgaren.
+    description_en: Understand how organizations work – learning, culture, incentives, institutions, network governance and how policy is made where it meets citizens.
+  - id: scientific-methods
+    sv: Vetenskaplig metod
+    en: Scientific Methods
+    icon: research
+    accent: slate
+    description_sv: Planera och granska undersökningar – hypoteser, design, mätning, triangulering, känslighetsanalys, reproducerbarhet och teoribaserad utvärdering.
+    description_en: Plan and review studies – hypotheses, design, measurement, triangulation, sensitivity analysis, reproducibility and theory-based evaluation.
+
+# Kunskapsgrund: skiljer vetenskapligt underbyggda metoder från teoretiska ramverk, praktiska
+# heuristiker och populärvetenskapliga modeller (ADR-0009). Visas på varje metodsida.
+method_evidence_types:
+  empirical:
+    sv: Empiriskt underbyggd
+    en: Empirically supported
+    description_sv: Metodens centrala påståenden har prövats i upprepade empiriska studier, gärna sammanställda i systematiska översikter eller metaanalyser. Stödet kan ändå vara begränsat till vissa sammanhang.
+    description_en: The method's central claims have been tested in repeated empirical studies, preferably synthesised in systematic reviews or meta-analyses. Support may still be limited to certain contexts.
+  formal:
+    sv: Formell metod
+    en: Formal method
+    description_sv: Bygger på en matematisk eller logisk teori (till exempel sannolikhetslära eller beslutsteori). Metoden är korrekt givet sina antaganden; frågan är om antagandena håller i det enskilda fallet.
+    description_en: Rests on a mathematical or logical theory (for example probability or decision theory). The method is correct given its assumptions; the question is whether they hold in the case at hand.
+  theoretical:
+    sv: Teoretiskt ramverk
+    en: Theoretical framework
+    description_sv: En etablerad teori eller begreppsapparat från forskningen som hjälper till att beskriva och förklara. Används för att ställa bättre frågor snarare än för att ge säkra svar.
+    description_en: An established theory or conceptual framework from research that helps describe and explain. Used to ask better questions rather than to deliver certain answers.
+  practice:
+    sv: Beprövad praxis
+    en: Established practice
+    description_sv: En metod med lång dokumenterad användning i professionell praktik och etablerade metodbeskrivningar, men med begränsade jämförande studier av effekten.
+    description_en: A method with long documented use in professional practice and established method descriptions, but with limited comparative studies of its effect.
+  heuristic:
+    sv: Praktisk heuristik
+    en: Practical heuristic
+    description_sv: En tumregel eller tankefigur som kan vara användbar men som inte har prövats systematiskt. Används som stöd för tanken, inte som belägg.
+    description_en: A rule of thumb or thinking device that can be useful but has not been systematically tested. Use it as an aid to thinking, not as evidence.
+  popular:
+    sv: Populärmodell
+    en: Popular model
+    description_sv: En modell som spridits främst genom populärlitteratur, konsulter eller sociala medier. Kärnan kan vara rimlig, men ursprung och påståenden behöver granskas särskilt.
+    description_en: A model spread mainly through popular books, consultancies or social media. The core may be sound, but its origin and claims need particular scrutiny.

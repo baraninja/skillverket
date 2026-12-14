@@ -1,0 +1,46 @@
+id: a3-problem-solving
+version: 0.1.0
+name:
+  sv: A3-problemlösning
+  en: A3 Problem Solving
+summary:
+  sv: Skriv, granska eller handled en A3 som på ett ark berättar hela förloppet från nuläge och orsaker till motåtgärder och uppföljning, och använd den i dialog enligt PDCA.
+  en: Draft, review or coach a one-page A3 that tells the whole story from current condition and causes to countermeasures and follow-up, and use it in dialogue following PDCA.
+category: method-library
+tags: [A3, A3 thinking, A3-tänkande, A3-rapport, PDCA, PDSA, lean, Toyota, problem solving, problemlösning, förbättringsarbete, countermeasures, motåtgärder, coaching, handledning, kvalitetsutveckling]
+audiences: [verksamhetsutvecklare, kvalitetsutvecklare, chefer, projektledare, medarbetare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig skriva en A3 om att handläggningstiden för färdtjänst har ökat.
+  - Granska min A3 – hänger motåtgärderna ihop med orsakerna?
+  - Vilka frågor ska jag ställa som handledare till en medarbetare som skrivit en A3?
+  - Draft an A3 for reducing missed hand-offs between night and day shifts.
+inputs:
+  - Problem description, or a draft A3 to review
+  - Facts and data about the current condition (optional but important)
+outputs:
+  - A3 draft in text with placeholders and a list of facts to collect
+  - Box-by-box review with logical-flow check, top three improvements and status
+  - Coaching questions per box
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: Improvement support for bounded operational problems. Does not replace going to see, dialogue with those affected or formal incident analysis; countermeasures are tests to be followed up.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [shook-2008-managing-to-learn, sobek-smalley-2008-understanding-a3, ghosh-sobek-2015-problem-solving-routine, taylor-2014-pdsa-review, radnor-osborne-2013-lean, ohno-1988-toyota-production-system]
+upstream: []
+related: [rotorsaksanalys, processkartlaggning, problem-framing, problem-specification, theory-of-constraints, verksamhetsuppfoljning, effektutvardering, forandringsledning]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version. Implements the method entry a3-problem-solving."}

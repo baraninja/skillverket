@@ -1,0 +1,141 @@
+id: triangulation
+area: scientific-methods
+name:
+  sv: Triangulering
+  en: Triangulation
+aka: [Data triangulation, Methodological triangulation, Investigator triangulation, Theory triangulation, Datatriangulering, Metodtriangulering]
+summary:
+  sv: Belys samma fråga med flera datakällor, metoder, undersökare eller teorier, så att viktiga slutsatser inte vilar på ett enda underlag – och behandla det som inte stämmer överens som ett fynd, inte som brus.
+  en: Examine the same question with several data sources, methods, investigators or theories, so that important conclusions do not rest on a single basis – and treat what does not agree as a finding, not as noise.
+evidence:
+  type: practice
+  note:
+    sv: Triangulering är en etablerad princip i samhällsvetenskaplig metod, utvärdering och kvalitativ forskning och ingår i flera kvalitetskriterier för forskning (till exempel Lincoln och Guba 1985). Den bygger på ett rimligt argument – olika metoder har olika felkällor – men det finns få empiriska studier av hur mycket triangulering faktiskt förbättrar slutsatser. Den ursprungliga idén att samstämmighet mellan metoder bekräftar ett resultat har kritiserats; i dag ses triangulering oftare som ett sätt att få en fylligare och mer prövad bild än som ett bevis.
+    en: Triangulation is an established principle in social-science method, evaluation and qualitative research and is part of several sets of quality criteria for research (for example Lincoln & Guba 1985). It rests on a reasonable argument – different methods have different sources of error – but there are few empirical studies of how much triangulation actually improves conclusions. The original idea that agreement between methods confirms a result has been criticised; today triangulation is more often seen as a way to gain a fuller and better-tested picture than as proof.
+origin:
+  sv: Tanken att flera oberoende mätningar stärker en slutsats finns i Campbell och Fiskes arbete om flera metoder och egenskaper (1959), och Webb m.fl. använde ordet triangulering i Unobtrusive Measures (1966). Sociologen Norman K. Denzin systematiserade begreppet i The Research Act (1970) med fyra typer – datatriangulering (över tid, plats och personer), undersökartriangulering, teoritriangulering och metodtriangulering. Uwe Flick ifrågasatte i "Triangulation revisited" (1992) att triangulering skulle vara en valideringsstrategi och beskrev den i stället som ett alternativ till validering som ger bredd och djup.
+  en: The idea that several independent measurements strengthen a conclusion is found in Campbell and Fiske's work on multiple traits and methods (1959), and Webb et al. used the word triangulation in Unobtrusive Measures (1966). The sociologist Norman K. Denzin systematised the concept in The Research Act (1970) with four types – data triangulation (across time, place and persons), investigator triangulation, theory triangulation and methodological triangulation. Uwe Flick questioned in "Triangulation revisited" (1992) whether triangulation is a validation strategy, describing it instead as an alternative to validation that adds breadth and depth.
+what:
+  sv: |
+    Triangulering betyder att en fråga belyses från mer än ett håll. Denzin beskrev fyra typer: **datatriangulering** – samma fråga med data från olika tidpunkter, platser eller personer (till exempel både register, intervjuer och dokument); **undersökartriangulering** – fler än en person samlar in eller tolkar underlaget; **teoritriangulering** – underlaget tolkas utifrån mer än ett teoretiskt perspektiv; och **metodtriangulering** – olika metoder används för samma fråga, eller olika varianter inom samma metod.
+
+    När resultaten pekar åt samma håll ökar tilltron till slutsatsen. När de spretar är det information: kanske mäter metoderna olika saker, kanske gäller slutsatsen bara för vissa grupper, kanske finns ett fel i något av underlagen. Det viktiga är att förklara skillnaderna, inte att räkna ihop resultaten till ett medelvärde.
+  en: |
+    Triangulation means examining a question from more than one direction. Denzin described four types: **data triangulation** – the same question with data from different times, places or persons (for example registers, interviews and documents); **investigator triangulation** – more than one person collects or interprets the material; **theory triangulation** – the material is interpreted from more than one theoretical perspective; and **methodological triangulation** – different methods are used for the same question, or different variants within one method.
+
+    When the results point the same way, confidence in the conclusion increases. When they diverge, that is information: perhaps the methods measure different things, perhaps the conclusion holds only for some groups, perhaps one source contains an error. What matters is to explain the differences, not to add the results up into an average.
+theory:
+  sv: |
+    Argumentet är att varje metod och datakälla har sina egna systematiska fel, och att en slutsats som håller trots olika felkällor därför är mer trovärdig. Kritiker som Flick påpekar att olika metoder konstruerar sitt studieobjekt på olika sätt – en enkät och en intervju svarar inte på exakt samma fråga – så samstämmighet är inget bevis, och oenighet behöver inte betyda att något är fel. Därför ses triangulering i dag främst som ett sätt att få en bredare, djupare och mer kritiskt prövad förståelse.
+  en: |
+    The argument is that each method and data source has its own systematic errors, so a conclusion that holds despite different sources of error is more credible. Critics such as Flick point out that different methods construct their object of study differently – a survey and an interview do not answer exactly the same question – so agreement is not proof, and disagreement need not mean something is wrong. Triangulation is therefore now seen mainly as a way to gain a broader, deeper and more critically tested understanding.
+when:
+  sv:
+    - En utredning eller utvärdering ska dra slutsatser som har betydelse för beslut.
+    - Underlaget från en enda källa är osäkert, till exempel självrapporterade uppgifter eller uppgifter från en part med eget intresse.
+    - Frågan har flera sidor – omfattning, upplevelse och mekanism – som olika metoder fångar.
+    - Tolkningen av kvalitativt material riskerar att präglas av en enda persons förförståelse.
+  en:
+    - An inquiry or evaluation is to draw conclusions that matter for decisions.
+    - Evidence from a single source is uncertain, for example self-reported data or information from a party with its own interest.
+    - The question has several sides – extent, experience and mechanism – that different methods capture.
+    - The interpretation of qualitative material risks being shaped by one person's preconceptions.
+not_when:
+  sv:
+    - Som ersättning för en stark design när frågan gäller en effekt – flera svaga underlag blir inte ett starkt.
+    - När resurserna bara räcker till en metod som görs väl; en ordentlig metod är bättre än tre halvdana.
+    - Som etikett i efterhand på ett underlag som aldrig ställts mot varandra.
+  en:
+    - As a substitute for a strong design when the question concerns an effect – several weak sources do not make a strong one.
+    - When resources allow only one method done well; one sound method beats three half-done ones.
+    - As a label applied afterwards to material that was never compared.
+steps:
+  sv:
+    - Identifiera de slutsatser som är viktigast för beslutet – det är dem som behöver trianguleras.
+    - Välj vilka typer av triangulering som passar – olika datakällor, metoder, undersökare eller teoretiska perspektiv.
+    - Välj källor och metoder med olika svagheter, så att de inte delar samma felkällor.
+    - Analysera varje underlag för sig innan de jämförs, så att det ena inte styr tolkningen av det andra.
+    - Ställ resultaten mot varandra – var stämmer de överens, var skiljer de sig, och vad saknas?
+    - Förklara skillnaderna – mäter metoderna olika saker, gäller resultatet olika grupper, finns fel i något underlag?
+    - Redovisa hur slutsatsens styrka påverkas, inklusive de motsägelser som kvarstår.
+  en:
+    - Identify the conclusions that matter most for the decision – those are the ones that need triangulating.
+    - Choose which types of triangulation fit – different data sources, methods, investigators or theoretical perspectives.
+    - Choose sources and methods with different weaknesses, so that they do not share the same sources of error.
+    - Analyse each body of evidence separately before comparing them, so that one does not steer the interpretation of the other.
+    - Set the results against each other – where do they agree, where do they differ, and what is missing?
+    - Explain the differences – do the methods measure different things, does the result apply to different groups, is there an error in one source?
+    - Report how this affects the strength of the conclusion, including the contradictions that remain.
+examples:
+  - context: public
+    title:
+      sv: Utredning av hemtjänstens kontinuitet
+      en: Inquiry into continuity in home care
+    text:
+      sv: En kommun utreder om brukarna i hemtjänsten möter för många olika medarbetare. Registerdata visar ett genomsnittligt antal personal per brukare och månad, intervjuer med brukare beskriver hur det upplevs och schemadokument visar hur planeringen görs. Registret och intervjuerna stämmer för de flesta grupper, men intervjuerna visar att problemet upplevs störst kvällar och helger, vilket månadssnittet döljer. Två utredare tolkar intervjuerna oberoende av varandra innan de jämför. (Fiktivt exempel.)
+      en: A municipality investigates whether home-care users meet too many different staff. Register data show an average number of staff per user and month, interviews with users describe how it is experienced and scheduling documents show how planning is done. Register and interviews agree for most groups, but the interviews show that the problem is felt most in evenings and at weekends, which the monthly average hides. Two investigators interpret the interviews independently before comparing. (Fictional example.)
+  - context: general
+    title:
+      sv: När metoderna inte stämmer överens
+      en: When the methods disagree
+    text:
+      sv: En enkät visar att de flesta anställda är nöjda med ett nytt system, medan observationer visar många omvägar och manuella lösningar. I stället för att välja ett av resultaten undersöker teamet skillnaden och finner att de anställda vant sig vid omvägarna och inte längre ser dem som problem – en insikt ingen av metoderna gav ensam.
+      en: A survey shows that most employees are satisfied with a new system, while observations show many workarounds and manual fixes. Instead of choosing one result, the team investigates the difference and finds that employees have got used to the workarounds and no longer see them as problems – an insight neither method gave alone.
+limitations:
+  sv:
+    - Samstämmighet bevisar inte att slutsatsen stämmer; flera källor kan dela samma fel eller samma förförståelse.
+    - Olika metoder besvarar ofta lite olika frågor, vilket gör jämförelsen svårare än det låter.
+    - Triangulering kostar tid och resurser och kan leda till att varje metod görs sämre.
+    - Det finns inga fasta regler för hur oenighet ska vägas.
+    - Ordet används ibland som en kvalitetsstämpel utan att underlagen faktiskt jämförts.
+  en:
+    - Agreement does not prove the conclusion is true; several sources can share the same error or the same preconceptions.
+    - Different methods often answer slightly different questions, which makes comparison harder than it sounds.
+    - Triangulation costs time and resources and may lead to each method being done less well.
+    - There are no fixed rules for how disagreement should be weighed.
+    - The word is sometimes used as a seal of quality without the evidence actually having been compared.
+misreadings:
+  sv:
+    - "\"Triangulering bevisar att resultatet är rätt.\" Den ökar tilltron när oberoende underlag stämmer, men samstämmighet är inget bevis."
+    - "\"Om underlagen spretar har vi misslyckats.\" Skillnader är ofta det viktigaste fyndet."
+    - "\"Fler källor är alltid bättre.\" Det avgörande är att källorna har olika svagheter, inte hur många de är."
+    - "Att fråga flera aktörer om deras syn är datatriangulering över personer, inte teoritriangulering. Teoritriangulering betyder att tolka underlaget utifrån olika teoretiska perspektiv."
+  en:
+    - "\"Triangulation proves the result is right.\" It increases confidence when independent evidence agrees, but agreement is not proof."
+    - "\"If the evidence diverges, we have failed.\" Differences are often the most important finding."
+    - "\"More sources are always better.\" What matters is that the sources have different weaknesses, not how many there are."
+    - "Asking several stakeholders for their views is data triangulation across persons, not theory triangulation. Theory triangulation means interpreting the material from different theoretical perspectives."
+complementary:
+  - method: research-design-review
+    why:
+      sv: För att granska om designen som helhet kan bära slutsatserna, inte bara om underlagen stämmer överens.
+      en: To review whether the design as a whole can support the conclusions, not only whether the evidence agrees.
+  - method: measurement-validity
+    why:
+      sv: För att pröva om de olika metoderna verkligen mäter det de påstås mäta.
+      en: To test whether the different methods really measure what they claim to measure.
+  - method: analysis-of-competing-hypotheses
+    why:
+      sv: För att väga motstridiga underlag mot flera förklaringar i stället för att välja det som passar.
+      en: To weigh contradictory evidence against several explanations instead of picking what fits.
+  - method: epistemic-review
+    why:
+      sv: För att bedöma hur väl de sammantagna beläggen bär slutsatserna.
+      en: To assess how well the combined evidence supports the conclusions.
+skills: [research-design-review, utredningsmetodik]
+sources: [denzin-1970-research-act, flick-1992-triangulation-revisited, lincoln-guba-1985-naturalistic-inquiry]
+reading: [hm-treasury-magenta-book-2020]
+example_prompts:
+  sv:
+    - Hur kan vi triangulera slutsatserna i vår utredning om ekonomiskt bistånd?
+    - Intervjuerna och registerdata säger olika saker – hur hanterar vi det?
+    - Vilka typer av triangulering passar en utvärdering av skolans elevhälsa?
+  en:
+    - Plan triangulation for an evaluation of a hospital discharge programme.
+    - Our survey and our interviews disagree – what does that tell us?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

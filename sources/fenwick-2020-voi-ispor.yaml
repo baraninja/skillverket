@@ -1,0 +1,18 @@
+id: fenwick-2020-voi-ispor
+title: 'Value of Information Analysis for Research Decisions – An Introduction: Report 1 of the ISPOR Value of Information Analysis Emerging Good Practices Task Force'
+author_org: Elisabeth Fenwick et al. – Value in Health 23(2):139–150
+url: https://pubmed.ncbi.nlm.nih.gov/32197720/
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2020'
+version: null
+license_or_reuse: Open access article (PMC7373630) – cite and paraphrase
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- decision-tree-analyst
+supports_claims:
+- Defines core value-of-information concepts (EVPI, EVPPI, EVSI, expected net benefit of sampling) and the steps for undertaking and interpreting VOI analyses
+- VOI supports decisions about adopting health technologies and about whether to fund further research before deciding
+limitations: Health technology assessment context; formal VOI requires a probabilistic model. Abstract and bibliographic record checked in this session.
+verification_status: partially-verified

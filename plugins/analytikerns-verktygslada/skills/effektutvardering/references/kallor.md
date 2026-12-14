@@ -84,5 +84,15 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
 - **IFAU – Institutet för arbetsmarknads- och utbildningspolitisk utvärdering**, Löpande (rapporter och working papers). IFAU (2026) – https://www.ifau.se/
   - Stöder: IFAU utvärderar effekter av arbetsmarknads-, utbildnings- och socialförsäkringspolitik med kvasiexperimentella och experimentella metoder
   - Begränsning: Enskilda rapporter är källan; rotadressen är ingång.
+- **Nothing as practical as good theory: Exploring theory-based evaluation for comprehensive community initiatives for children and families**, Aspen Institute Roundtable on Comprehensive Community Initiatives, 1995. Carol H. Weiss, in J.P. Connell, A.C. Kubisch, L.B. Schorr, C.H. Weiss (eds.), New Approaches to Evaluating Community Initiatives, Aspen Institute, pp. 65–92 (1995)
+  - Stöder: Weiss argued that complex community initiatives often lack an explicit account of how change is expected to happen, and that evaluation should surface the theories of change behind a programme, including all assumptions and sub-assumptions
+  - Stöder: Theory-based evaluation tracks the expected sequence of early, intermediate and long-term changes, so that it can show where a chain of change breaks down
+  - Begränsning: Chapter not read in this session; bibliographic data and core argument confirmed via the Aspen Institute and secondary sources citing pp. 66–67.
+  - Verifieringsstatus: partially-verified – kontrollera uppgiften.
+- **Purposeful Program Theory: Effective Use of Theories of Change and Logic Models**, 1st edition 2011, ISBN 978-0-470-47857-8. Sue C. Funnell, Patricia J. Rogers; Jossey-Bass (2011) – https://www.wiley.com/en-us/Purposeful+Program+Theory-p-9780470478578
+  - Stöder: Programme theory consists of a theory of change (how the intended changes come about) and a theory of action (how the programme's activities are meant to trigger them)
+  - Stöder: Logic models are one way of representing programme theory; the representation should fit the situation, and simple linear chains can hide complicated or complex causal patterns
+  - Begränsning: Book not read in full in this session; structure confirmed via publisher description and table of contents.
+  - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Gäller version 0.1.0 (2026-12-11).
+Gäller version 0.2.0 (2026-12-13).

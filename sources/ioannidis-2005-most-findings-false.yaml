@@ -1,0 +1,17 @@
+id: ioannidis-2005-most-findings-false
+title: Why most published research findings are false
+author_org: John P. A. Ioannidis – PLoS Medicine 2(8), e124
+url: https://doi.org/10.1371/journal.pmed.0020124
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2005'
+version: Correction published 2022, PLoS Medicine 19(8), e1004085
+license_or_reuse: Open access, Creative Commons Attribution licence – reuse with attribution
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [replication-reviewer]
+supports_claims:
+- A modelling essay arguing that the probability that a claimed research finding is true depends on statistical power, bias and the prior odds of the relationships tested in a field, not only on the p-value
+- Corollaries - findings are less likely to be true when studies are smaller, effect sizes smaller, the number of tested relationships greater and less preselected, designs, definitions, outcomes and analyses more flexible, financial and other interests and prejudices greater, and the field hotter with more competing teams
+limitations: A theoretical model with assumed parameter values, not an empirical estimate of the share of false findings in any field; later commentators disputed some of the modelling assumptions. Article page read in this session.
+verification_status: verified

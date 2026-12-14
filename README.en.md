@@ -14,6 +14,8 @@ Skillverket is built for Swedish municipalities, regions and government agencies
 - **Public-sector specific:** decision memos, risk and impact assessments, service evaluation, procurement preparation.
 - **Sweden specific:** skills that apply Swedish legislation (e.g. the Public Access to Information and Secrecy Act, the Local Government Act, the Administrative Procedure Act) or Swedish statistics sources.
 
+**The Method Library** is the exception: its skills are written in English and answer in the user's language. It covers established methods, theories and thinking tools in nine areas – perspectives and critical thinking, decision making, creativity, strategic foresight, problem diagnosis, learning, negotiation and collaboration, organisational thinking and scientific methods – each with theory, use, examples, evidence base, limitations and sources in English and Swedish: [skillverket.se/en/method-library](https://skillverket.se/en/method-library/). One toolbox per area can be installed as a plugin.
+
 International users are welcome to reuse and adapt skills. Localised versions for other countries can be contributed as separate skills when there is a concrete need; existing skills are not being translated wholesale.
 
 ## Before you use a skill
@@ -86,7 +88,7 @@ At build time, shared principles (`shared/policies/`), a generated source list a
 
 ## Architecture in brief
 
-- **Single source of truth** in `skills/`; everything in `plugins/`, `.claude-plugin/`, `.agents/` and `dist/` is generated.
+- **Single source of truth** in `skills/` (and `methods/` for the Method Library's method descriptions, see ADR-0009); everything in `plugins/`, `.claude-plugin/`, `.agents/` and `dist/` is generated.
 - **Registries** as static JSON (catalogue, per platform, per category, collections, compatibility, sources, licences, roadmap). No server needed.
 - **Quality gates**: structural validation, security scan, evidence-backed statuses, reproducible builds verified in CI.
 - **Evaluation**: comparative tests (baseline vs skill) with deterministic checks and a blinded LLM judge.

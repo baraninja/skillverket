@@ -1,0 +1,139 @@
+id: ishikawa-diagram
+area: problem-diagnosis
+name:
+  sv: Fiskbensdiagram (Ishikawadiagram)
+  en: Ishikawa diagram (fishbone)
+aka: [Fishbone diagram, Cause-and-effect diagram, Orsak–verkan-diagram, Fiskben]
+summary:
+  sv: Samla möjliga orsaker till ett problem i ett diagram där huvudbenen är orsakskategorier, så att gruppen ser bredden innan den bestämmer sig – ett verktyg för att generera hypoteser, inte för att bevisa dem.
+  en: Collect the possible causes of a problem in a diagram whose main bones are cause categories, so the group sees the breadth before deciding – a tool for generating hypotheses, not for proving them.
+evidence:
+  type: practice
+  note:
+    sv: Fiskbensdiagrammet är ett av de klassiska kvalitetsverktygen och har använts i industri, vård och offentlig verksamhet i flera decennier. Det finns gott om metodbeskrivningar men få jämförande studier av om det leder till bättre orsaksanalyser eller åtgärder än andra arbetssätt. Klassningen beprövad praxis speglar lång dokumenterad användning, inte belagd effekt.
+    en: The fishbone diagram is one of the classic quality tools and has been used in industry, health care and the public sector for decades. There are many method descriptions but few comparative studies of whether it leads to better causal analyses or actions than other approaches. The classification as established practice reflects long documented use, not demonstrated effect.
+origin:
+  sv: Kemiteknikern och kvalitetsforskaren Kaoru Ishikawa (1915–1989) vid Tokyos universitet uppger att han först använde orsak–verkan-diagrammet 1943, när han förklarade för ingenjörer vid Kawasaki Steel hur faktorer som påverkar en process hänger ihop. Han beskrev det i Guide to Quality Control (japanska 1968, engelska Asian Productivity Organization 1976) som ett av de grundläggande verktygen för kvalitetscirklar. Kategorier som människa, maskin, metod och material (de så kallade M:en) kom från tillverkningsindustrin.
+  en: The chemical engineer and quality scholar Kaoru Ishikawa (1915–1989) of the University of Tokyo states that he first used the cause-and-effect diagram in 1943, when explaining to engineers at Kawasaki Steel how the factors affecting a process relate to each other. He described it in Guide to Quality Control (Japanese 1968, English Asian Productivity Organization 1976) as one of the basic tools for quality circles. Categories such as man, machine, method and material (the so-called Ms) came from manufacturing.
+what:
+  sv: |
+    Problemet skrivs vid fiskens "huvud". Från ryggraden går huvudben som är orsakskategorier, och på dem sätts mindre ben med konkreta faktorer. Diagrammet gör det lätt för en grupp att se om alla har tänkt på samma typ av orsak, och att fylla i det som saknas.
+
+    Kategorierna ska passa verksamheten. I offentlig verksamhet fungerar till exempel rutiner och regelverk, kompetens och introduktion, bemanning och arbetsbelastning, IT-stöd, kommunikation och överlämningar, organisation och styrning, miljö och lokaler samt brukaren eller den sökande och omvärlden. Diagrammet kan lika gärna skrivas som en indragen lista eller tabell.
+  en: |
+    The problem is written at the fish's "head". From the spine run main bones that are cause categories, and on them smaller bones with concrete factors. The diagram makes it easy for a group to see whether everyone has thought of the same type of cause, and to fill in what is missing.
+
+    The categories should fit the organisation. In public services, for example, routines and regulations, skills and induction, staffing and workload, IT support, communication and handovers, organisation and management, environment and premises, and the service user or applicant and the outside world all work. The diagram can just as well be written as an indented list or table.
+theory:
+  sv: |
+    Diagrammet bygger på antagandet att ett utfall påverkas av många faktorer samtidigt och att en strukturerad indelning i kategorier motverkar att gruppen låser sig vid den första förklaringen. Det är ett verktyg för divergent tänkande: det breddar sökandet efter hypoteser. Själva prövningen av vilka faktorer som faktiskt spelade roll måste göras med data.
+  en: |
+    The diagram rests on the assumption that an outcome is affected by many factors at once and that a structured division into categories stops the group from locking onto the first explanation. It is a tool for divergent thinking: it widens the search for hypotheses. Testing which factors actually mattered must be done with data.
+when:
+  sv:
+    - Ett problem har sannolikt flera samverkande orsaker, till exempel återkommande fel i en process eller långa väntetider.
+    - En arbetsgrupp eller ett analysteam ska samla sina olika bilder av ett problem.
+    - Inför en rotorsaksanalys, för att se till att inga orsakskategorier glöms bort.
+    - När diskussionen fastnat i en enda förklaring.
+  en:
+    - A problem probably has several interacting causes, for example recurring errors in a process or long waiting times.
+    - A team or analysis group needs to pool its different views of a problem.
+    - Before a root cause analysis, to make sure no cause category is forgotten.
+    - When the discussion has got stuck on a single explanation.
+not_when:
+  sv:
+    - När du behöver veta vilka orsaker som faktiskt spelade roll – diagrammet visar möjligheter, inte belägg.
+    - När orsakerna påverkar varandra i återkopplingar som en trädstruktur inte kan visa.
+    - När problemet är enkelt och linjärt; då räcker ofta fem varför.
+  en:
+    - When you need to know which causes actually mattered – the diagram shows possibilities, not evidence.
+    - When causes affect each other in feedback loops that a tree structure cannot show.
+    - When the problem is simple and linear; five whys is often enough then.
+steps:
+  sv:
+    - Formulera problemet konkret och utan orsak eller lösning, och skriv det vid huvudet.
+    - Välj 4–8 orsakskategorier som passar verksamheten.
+    - Samla möjliga orsaker under varje kategori, gärna först var för sig och sedan tillsammans, så att alla perspektiv kommer fram.
+    - Fråga "varför?" om de viktigaste faktorerna för att få fram underliggande orsaker som mindre ben.
+    - Markera vad varje faktor bygger på – data, observation eller antagande – och vilka som verkar viktigast.
+    - Pröva de mest sannolika orsakerna mot data, till exempel stickprov, loggar eller avvikelsestatistik.
+    - Gå vidare med åtgärder bara för de orsaker som har stöd.
+  en:
+    - State the problem concretely and without a cause or solution, and write it at the head.
+    - Choose 4–8 cause categories that fit the organisation.
+    - Collect possible causes under each category, preferably first individually and then together, so that all perspectives come out.
+    - Ask "why?" about the most important factors to bring out underlying causes as smaller bones.
+    - Mark what each factor is based on – data, observation or assumption – and which seem most important.
+    - Test the most likely causes against data, for example samples, logs or incident statistics.
+    - Move on to actions only for the causes that have support.
+examples:
+  - context: public
+    title:
+      sv: Återkommande fel i läkemedelslistor i hemtjänsten
+      en: Recurring errors in medication lists in home care
+    text:
+      sv: En kommuns hemtjänst får flera avvikelser om inaktuella läkemedelslistor. Analysteamet ställer upp ett fiskben med kategorierna rutiner, IT-stöd, överlämningar, bemanning, kompetens och samverkan med regionen. Under överlämningar och samverkan samlas flest faktorer, bland annat att ändringar vid utskrivning från sjukhus inte når hemtjänsten samma dag. Teamet granskar sedan ett urval utskrivningar för att pröva just den hypotesen innan åtgärder föreslås. (Fiktivt exempel.)
+      en: A municipality's home-care service receives several incident reports about out-of-date medication lists. The analysis team draws a fishbone with the categories routines, IT support, handovers, staffing, skills and cooperation with the region. Most factors gather under handovers and cooperation, including that changes made at hospital discharge do not reach home care the same day. The team then reviews a sample of discharges to test that particular hypothesis before proposing actions. (Fictional example.)
+  - context: general
+    title:
+      sv: Kundklagomål på en webbutik
+      en: Customer complaints at an online shop
+    text:
+      sv: Ett företag har många klagomål på sena leveranser. Fiskbenet visar att gruppen först bara tänkt på transportören. När kategorierna lager, beställningssystem, information till kunden och leverantörer fylls i framkommer att en stor del av förseningarna börjar redan när varor saknas i lager utan att det syns på webbplatsen.
+      en: A company has many complaints about late deliveries. The fishbone shows that the group had first thought only of the carrier. When the categories warehouse, ordering system, customer information and suppliers are filled in, it emerges that many delays start when items are out of stock without this showing on the website.
+limitations:
+  sv:
+    - Diagrammet visar vad gruppen tror kan vara orsaker, inte vad som är det. Det är lätt att läsa ett fullt diagram som en analys.
+    - Kategorierna styr vad man ser; fel kategorier kan dölja viktiga orsaker.
+    - Trädstrukturen visar inte samspel och återkopplingar mellan orsaker.
+    - Diagrammet säger inget om hur stor betydelse varje orsak har.
+    - Kvaliteten beror på vilka som deltar; saknas vissa perspektiv saknas deras orsaker.
+  en:
+    - The diagram shows what the group thinks might be causes, not what they are. A full diagram is easily mistaken for an analysis.
+    - The categories steer what you see; the wrong categories can hide important causes.
+    - The tree structure does not show interactions and feedback between causes.
+    - The diagram says nothing about how much each cause matters.
+    - Quality depends on who takes part; missing perspectives mean missing causes.
+misreadings:
+  sv:
+    - "\"Ju fler ben, desto bättre analys.\" Ett diagram med många faktorer utan prövning är en lista med hypoteser."
+    - "\"Kategorierna måste vara de sex M:en.\" De kommer från tillverkningsindustrin; välj kategorier som passar verksamheten."
+    - Att placera mänskliga faktorer i en egen kategori betyder inte att individen är orsaken. Fråga vad i förutsättningarna som påverkade handlandet.
+  en:
+    - "\"The more bones, the better the analysis.\" A diagram with many factors and no testing is a list of hypotheses."
+    - "\"The categories must be the six Ms.\" They come from manufacturing; choose categories that fit the organisation."
+    - Putting human factors in a category of their own does not mean the individual is the cause. Ask what in the conditions shaped the action.
+complementary:
+  - method: five-whys
+    why:
+      sv: För att fördjupa de viktigaste grenarna ned till påverkbara orsaker.
+      en: To deepen the most important branches down to causes that can be acted on.
+  - method: pareto-analysis
+    why:
+      sv: För att med data se vilka orsakskategorier som står för flest fel innan åtgärderna prioriteras.
+      en: To see with data which cause categories account for most failures before actions are prioritised.
+  - method: analysis-of-competing-hypotheses
+    why:
+      sv: När flera förklaringar konkurrerar och beläggen behöver ställas mot varandra systematiskt.
+      en: When several explanations compete and the evidence needs to be weighed against each of them systematically.
+  - method: systems-thinking
+    why:
+      sv: När orsakerna förstärker varandra i återkopplingar som fiskbenet inte kan visa.
+      en: When causes reinforce each other in feedback loops the fishbone cannot show.
+skills: [rotorsaksanalys]
+sources: [ishikawa-1976-guide-to-quality-control, npsf-rca2-2015]
+reading: [skr-utredning-allvarliga-vardskador]
+example_prompts:
+  sv:
+    - Gör ett fiskbensdiagram över varför ärendebalanserna växer på försörjningsstöd.
+    - Vilka orsakskategorier passar för ett fiskben i skolans elevhälsa?
+    - Vi har fyllt i ett fiskben – hur går vi vidare?
+  en:
+    - Build a fishbone diagram for our recurring late payments to suppliers.
+    - Turn this list of possible causes into an Ishikawa diagram and tell me which to test first.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

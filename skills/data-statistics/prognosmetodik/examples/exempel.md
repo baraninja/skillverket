@@ -27,4 +27,4 @@ Utan tillgång till modellen redovisar skillen inga värden; hakparenteserna fyl
 
 **5. Rekommendation om redovisning.** Beslutsunderlaget visar intervallet mellan scenarierna, historisk träffsäkerhet och om ett flexibelt alternativ (t.ex. moduler eller lokaler som kan byggas om) minskar risken.
 
-**6. Mänsklig granskning.** Kommunens demograf granskar antagandena, samhällsbyggnadsförvaltningen bekräftar byggtakten och ekonomiavdelningen granskar investeringskalkylen (se `kanslighetsanalys`).
+**6. Mänsklig granskning.** Kommunens demograf granskar antagandena, samhällsbyggnadsförvaltningen bekräftar byggtakten och ekonomiavdelningen granskar investeringskalkylen (se `sensitivity-analysis`).

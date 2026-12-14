@@ -1,0 +1,16 @@
+id: kahneman-tversky-1973-psychology-of-prediction
+title: On the psychology of prediction
+author_org: Daniel Kahneman & Amos Tversky, Psychological Review 80(4):237–251
+url: https://doi.org/10.1037/h0034747
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '1973'
+version: null
+license_or_reuse: Journal article – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2030-12-13'
+supports_skills: [bayesian-reviewer]
+supports_claims:
+- When given a description of a person, participants judged the probability that the person was an engineer or a lawyer mainly by how representative the description was, largely ignoring the stated base rates (70/30 vs 30/70) – base-rate neglect
+limitations: Laboratory word problems; the extent of base-rate neglect in real settings is debated (see koehler-1996-base-rate-fallacy). Bibliographic record verified via Crossref; findings from standard secondary accounts.
+verification_status: partially-verified

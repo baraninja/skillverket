@@ -13,6 +13,7 @@ Steg-för-steg-guider finns i [docs/bidra/](docs/bidra/): första bidraget, bidr
 | Förbättra en skill | Pull request. Höj versionen och lägg till en rad i `changelog`. |
 | Bidra med testfall | Lägg till fall i `tests/cases.yaml`. Använd syntetiska eller offentliga data. |
 | Granska metodik | Mallen **Metodgranskning** (`docs/mallar/metodgranskning.md`). Mänsklig granskning är det som saknas mest. |
+| Föreslå eller förbättra en metod i Metodbiblioteket | Ändra eller lägg till `methods/<id>.yaml` (svenska och engelska) och, vid behov, en metodskill i `skills/method-library/`. Följ [författarguiden](docs/metodbibliotek/authoring-guide.md) (engelska). Rättelser av citat, attributioner och kunskapsgrund är särskilt välkomna. |
 | Föreslå en källa | Lägg till `sources/<id>.yaml` eller öppna ett ärende med mallen **Ny källa**. |
 | Rapportera ett plattformstest | Mallen **Plattformstest**. Ange plattform, version och vad som fungerade. |
 | Rapportera en säkerhetsbrist | Se [SECURITY.md](SECURITY.md). Inte i öppna ärenden. |

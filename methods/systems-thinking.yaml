@@ -1,0 +1,145 @@
+id: systems-thinking
+area: perspectives-critical-thinking
+also_areas: [organizational-thinking]
+name:
+  sv: Systemtänkande
+  en: Systems thinking
+aka: [System dynamics, Causal loop diagrams, Stocks and flows, Systemdynamik, Orsakssambandsdiagram]
+summary:
+  sv: Förstå varför ett problem återkommer genom att kartlägga lager, flöden, återkopplingsslingor och fördröjningar – och leta efter de ställen där en åtgärd verkligen ändrar systemets beteende.
+  en: Understand why a problem keeps coming back by mapping stocks, flows, feedback loops and delays – and look for the places where an intervention really changes how the system behaves.
+evidence:
+  type: theoretical
+  note:
+    sv: Systemtänkande vilar på ett etablerat teoretiskt fält, systemdynamik, som Jay Forrester grundade vid MIT på 1950- och 60-talen och som har formella simuleringsmodeller och en egen forskningslitteratur. Den kvalitativa formen – orsakssambandsdiagram och systemarketyper – är däremot ett tankeverktyg och har inte prövats som metod i jämförande studier. En systematisk översikt av systemansatser inom folkhälsa (Carey m.fl. 2015) fann stort intresse men ofta ytlig tillämpning. Forskningen visar också att människor systematiskt missbedömer ackumulation, återkoppling och fördröjningar (Sterman), vilket är ett skäl att rita och pröva sina mentala modeller.
+    en: Systems thinking rests on an established theoretical field, system dynamics, founded by Jay Forrester at MIT in the 1950s and 60s, with formal simulation models and its own research literature. The qualitative form – causal loop diagrams and system archetypes – is a thinking tool, however, and has not been tested as a method in comparative studies. A systematic review of systems approaches in public health (Carey et al. 2015) found strong interest but often shallow application. Research also shows that people systematically misjudge accumulation, feedback and delays (Sterman), which is a reason to draw and test one's mental models.
+origin:
+  sv: Jay W. Forrester utvecklade systemdynamik vid MIT och beskrev den i "Industrial Dynamics" (1961). Donella Meadows var medförfattare till "Limits to Growth" (1972) och skrev uppsatsen "Leverage Points – Places to Intervene in a System" (1999, utvecklad från en text i Whole Earth 1997) och boken "Thinking in Systems" (publicerad postumt 2008). Peter Senge förde ut systemtänkandet i ledarskapslitteraturen med "The Fifth Discipline" (1990) och dess systemarketyper. John Sterman sammanfattade fältet i läroboken "Business Dynamics" (2000).
+  en: Jay W. Forrester developed system dynamics at MIT and described it in "Industrial Dynamics" (1961). Donella Meadows co-authored "Limits to Growth" (1972) and wrote the essay "Leverage Points – Places to Intervene in a System" (1999, developed from a piece in Whole Earth, 1997) and the book "Thinking in Systems" (published posthumously in 2008). Peter Senge brought systems thinking into management writing with "The Fifth Discipline" (1990) and its system archetypes. John Sterman summarised the field in the textbook "Business Dynamics" (2000).
+what:
+  sv: |
+    Systemtänkande flyttar blicken från enskilda händelser ("kön växte i mars") till de strukturer som skapar mönster över tid ("kön växer varje gång personalen minskar, och personalen minskar när kön växer"). Grundbegreppen är *lager* (något som ackumuleras, till exempel ärenden i kö eller personal), *flöden* (det som fyller på eller tömmer lagret), *återkopplingsslingor* – förstärkande (som driver tillväxt eller kollaps) och balanserande (som söker ett mål) – och *fördröjningar* mellan orsak och verkan.
+
+    Med ett orsakssambandsdiagram ritar man hur faktorerna påverkar varandra och vilka slingor som finns. Systemarketyper – som "lösningar som slår tillbaka" eller "flytta bördan" – är vanliga mönster att jämföra med. Meadows lista över påverkanspunkter hjälper till att skilja ytliga åtgärder (justera ett belopp) från djupare (ändra informationsflöden, regler eller mål).
+  en: |
+    Systems thinking shifts attention from single events ("the queue grew in March") to the structures that create patterns over time ("the queue grows whenever staffing falls, and staffing falls when the queue grows"). Its basic concepts are *stocks* (something that accumulates, such as cases in a queue or staff), *flows* (what fills or drains the stock), *feedback loops* – reinforcing (driving growth or collapse) and balancing (seeking a goal) – and *delays* between cause and effect.
+
+    A causal loop diagram shows how factors influence each other and which loops exist. System archetypes – such as "fixes that fail" or "shifting the burden" – are common patterns to compare against. Meadows's list of leverage points helps distinguish shallow interventions (adjusting an amount) from deeper ones (changing information flows, rules or goals).
+theory:
+  sv: |
+    Teorin är att ett systems beteende över tid i huvudsak bestäms av dess struktur – lager, flöden, återkoppling och fördröjningar – snarare än av enskilda aktörers avsikter. Därför ger samma struktur liknande mönster i helt olika verksamheter, och därför kan välmenande åtgärder ge motsatt effekt: åtgärden aktiverar en slinga som motverkar den. Systemdynamiken formaliserar detta i differentialekvationer och simuleringar; den kvalitativa formen använder samma begrepp utan beräkning.
+  en: |
+    The theory is that a system's behaviour over time is determined mainly by its structure – stocks, flows, feedback and delays – rather than by the intentions of individual actors. That is why the same structure produces similar patterns in very different organisations, and why well-meant interventions can have the opposite effect: the intervention triggers a loop that counteracts it. System dynamics formalises this in differential equations and simulations; the qualitative form uses the same concepts without calculation.
+when:
+  sv:
+    - Ett problem återkommer trots upprepade åtgärder.
+    - En åtgärd fungerade först men effekten avtog eller vändes.
+    - Flera verksamheter skyller på varandra och ingen ser helheten.
+    - Effekterna av ett beslut kommer med lång fördröjning.
+  en:
+    - A problem keeps returning despite repeated interventions.
+    - An intervention worked at first but the effect faded or reversed.
+    - Several units blame each other and nobody sees the whole.
+    - The effects of a decision arrive with a long delay.
+not_when:
+  sv:
+    - Problemet har en tydlig, enskild orsak som går att åtgärda direkt – använd rotorsaksanalys.
+    - Ni behöver kvantitativa prognoser men saknar data och modelleringskompetens; ett kvalitativt diagram kan inte ersätta en simulering.
+    - Frågan gäller ett enstaka beslut utan återkoppling över tid.
+  en:
+    - The problem has a clear, single cause that can be fixed directly – use root cause analysis.
+    - You need quantitative forecasts but lack data and modelling skills; a qualitative diagram cannot replace a simulation.
+    - The question concerns a one-off decision with no feedback over time.
+steps:
+  sv:
+    - Beskriv beteendet över tid – vad har ökat, minskat eller svängt, och under vilken period? Rita gärna en enkel kurva.
+    - Avgränsa systemet – vilka delar och aktörer behövs för att förklara mönstret, och vad lämnas utanför?
+    - Identifiera lager och flöden – vad ackumuleras, och vad fyller på och tömmer det?
+    - Rita orsakssamband och märk varje koppling med samma (+) eller motsatt (–) riktning; hitta slingorna och avgör om de är förstärkande eller balanserande.
+    - Markera fördröjningar och jämför med kända systemarketyper.
+    - Leta efter påverkanspunkter och bedöm vad olika åtgärder skulle göra med slingorna, inklusive vad som kan slå tillbaka.
+    - Redovisa vad diagrammet bygger på – data, intervjuer eller antaganden – och vad som behöver prövas, gärna med verksamhetens egna siffror eller en simulering.
+  en:
+    - Describe the behaviour over time – what has risen, fallen or oscillated, over which period? A simple sketch of the curve helps.
+    - Set the boundary – which parts and actors are needed to explain the pattern, and what is left out?
+    - Identify stocks and flows – what accumulates, and what fills and drains it?
+    - Draw the causal links and mark each one as same (+) or opposite (–) direction; find the loops and decide whether they are reinforcing or balancing.
+    - Mark the delays and compare with known system archetypes.
+    - Look for leverage points and assess what different interventions would do to the loops, including what might backfire.
+    - Report what the diagram rests on – data, interviews or assumptions – and what needs testing, preferably with the organisation's own figures or a simulation.
+examples:
+  - context: public
+    title:
+      sv: Bemanning och sjukfrånvaro i hemtjänsten
+      en: Staffing and sick leave in home care
+    text:
+      sv: En hemtjänstgrupp har hög sjukfrånvaro. Varje gång den ökar tas fler timvikarier in, vilket löser dagen men ökar introduktionsbördan för den fasta personalen, som då blir mer belastad och sjukskriver sig oftare – en förstärkande slinga. Arketypen är "flytta bördan" – den snabba lösningen (vikarier) tränger undan den grundläggande (fler fasta tjänster, kontinuitet). Analysen föreslår att följa upp både sjukfrånvaro och antal olika personal per brukare och att pröva en åtgärd på informationsflödet, som att schemaläggaren ser introduktionsbördan. Diagrammet bygger på intervjuer och behöver prövas mot data. (Fiktivt exempel.)
+      en: A home-care team has high sick leave. Each time it rises, more temporary staff are brought in, which solves the day but increases the induction load on permanent staff, who then become more strained and take sick leave more often – a reinforcing loop. The archetype is "shifting the burden" – the quick fix (temporary staff) crowds out the fundamental one (more permanent posts, continuity). The analysis proposes tracking both sick leave and the number of different staff per client, and testing an intervention on the information flow, such as letting the scheduler see the induction load. The diagram rests on interviews and needs testing against data. (Fictional example.)
+  - context: general
+    title:
+      sv: Lagret i en webbutik
+      en: Inventory in an online shop
+    text:
+      sv: Ett företag beställer mer varje gång lagret ser lågt ut, men leveranserna tar sex veckor. Beställningarna överskjuter, lagret blir för stort, beställningarna stoppas och lagret tar slut igen. Mönstret – en svängning – beror på fördröjningen i en balanserande slinga, inte på dåliga inköpare. Att räkna in det som redan är beställt minskar svängningarna.
+      en: A company orders more each time stock looks low, but deliveries take six weeks. Orders overshoot, stock becomes too large, orders stop and stock runs out again. The pattern – an oscillation – comes from the delay in a balancing loop, not from bad buyers. Counting what is already on order reduces the oscillation.
+limitations:
+  sv:
+    - Orsakssambandsdiagram visar riktning men inte storlek. De kan inte säga vilken slinga som dominerar eller hur stor en effekt blir – det kräver data eller simulering.
+    - Diagrammen skiljer inte lager från flöden, vilket kan göra tecknen på kopplingarna missvisande (Richardson 1986).
+    - Gränsdragningen styr slutsatserna. Det som lämnas utanför systemet syns inte i analysen.
+    - Ett övertygande diagram kan ge en falsk känsla av förståelse. Det är en hypotes om strukturen, inte ett belägg.
+    - Meadows lista över påverkanspunkter är erfarenhetsbaserad och enligt henne själv preliminär, inte en prövad rangordning.
+  en:
+    - Causal loop diagrams show direction but not magnitude. They cannot tell which loop dominates or how large an effect will be – that needs data or simulation.
+    - The diagrams do not distinguish stocks from flows, which can make the link polarities misleading (Richardson 1986).
+    - The boundary drives the conclusions. What is left outside the system is invisible in the analysis.
+    - A convincing diagram can give a false sense of understanding. It is a hypothesis about structure, not evidence.
+    - Meadows's list of leverage points is experience-based and, in her own words, tentative – not a tested ranking.
+misreadings:
+  sv:
+    - "\"Allt hänger ihop med allt.\" Ett användbart systemdiagram är avgränsat och innehåller bara det som behövs för att förklara mönstret."
+    - "\"Systemtänkande betyder att ingen är ansvarig.\" Struktur förklarar beteende, men människor och organisationer kan ändra strukturen och har ansvar för att göra det."
+    - "\"Ett orsakssambandsdiagram är en modell.\" Det är en skiss av hypoteser. En systemdynamisk modell kräver lager, flöden, ekvationer och data."
+    - "\"Högst upp på Meadows lista är alltid bäst.\" Djupare påverkanspunkter är svårare och långsammare att ändra; ofta behövs flera nivåer samtidigt."
+  en:
+    - "\"Everything is connected to everything.\" A useful systems diagram is bounded and contains only what is needed to explain the pattern."
+    - "\"Systems thinking means nobody is responsible.\" Structure explains behaviour, but people and organisations can change the structure and are accountable for doing so."
+    - "\"A causal loop diagram is a model.\" It is a sketch of hypotheses. A system dynamics model needs stocks, flows, equations and data."
+    - "\"The top of Meadows's list is always best.\" Deeper leverage points are harder and slower to change; often several levels are needed at once."
+complementary:
+  - method: second-order-thinking
+    why:
+      sv: När frågan gäller följderna av ett enskilt beslut snarare än ett återkommande mönster.
+      en: When the question concerns the consequences of a single decision rather than a recurring pattern.
+  - method: five-whys
+    why:
+      sv: När problemet troligen har en avgränsad orsak – rotorsaksanalys är då snabbare.
+      en: When the problem probably has a bounded cause – root cause analysis is then faster.
+  - method: incentive-analysis
+    why:
+      sv: När slingorna drivs av aktörers drivkrafter och belöningar.
+      en: When the loops are driven by actors' incentives and rewards.
+  - method: cynefin
+    why:
+      sv: Först, för att avgöra om situationen är komplicerad (kan analyseras) eller komplex (kräver försök och lärande).
+      en: First, to decide whether the situation is complicated (can be analysed) or complex (needs probing and learning).
+  - method: causal-layered-analysis
+    why:
+      sv: När de djupaste påverkanspunkterna – mål och tankesätt – behöver utforskas.
+      en: When the deepest leverage points – goals and mindsets – need exploring.
+skills: [systems-thinker]
+sources: [forrester-1961-industrial-dynamics, meadows-1999-leverage-points, meadows-2008-thinking-in-systems, senge-1990-fifth-discipline, sterman-2000-business-dynamics, richardson-1986-causal-loop-problems, carey-2015-systems-thinking-public-health]
+example_prompts:
+  sv:
+    - Varför kommer köerna till barn- och ungdomspsykiatrin tillbaka varje gång vi tillför resurser? Gör en systemanalys.
+    - Rita ett orsakssambandsdiagram över personalomsättningen i äldreomsorgen.
+    - Vilken systemarketyp liknar det här mönstret?
+  en:
+    - Map the feedback loops behind our recurring backlog.
+    - Where are the leverage points in this system, and what could backfire?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

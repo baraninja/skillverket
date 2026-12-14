@@ -1,0 +1,47 @@
+id: street-level-bureaucracy
+version: 0.1.0
+name:
+  sv: Gräsrotsbyråkrati
+  en: Street-Level Bureaucracy
+summary:
+  sv: Analysera hur politik och regler blir till i mötet mellan frontlinjepersonal och medborgare – handlingsutrymme, hanteringsstrategier, ransonering och likabehandling.
+  en: Analyse how policy and rules are made where frontline staff meet citizens – discretion, coping strategies, rationing and equal treatment.
+category: method-library
+tags: [street-level bureaucracy, gräsrotsbyråkrati, Lipsky, discretion, handlingsutrymme, coping, hanteringsstrategier, rationing, ransonering, implementation, implementering, frontline, frontlinje, likabehandling, equal treatment]
+audiences: [utredare, analytiker, chefer, verksamhetsutvecklare, handlaggare, politiker, forskare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hur kommer den nya riktlinjen för ekonomiskt bistånd att tillämpas i praktiken? Analysera med Lipskys gräsrotsbyråkrati.
+  - Varför bedömer våra biståndshandläggare så olika?
+  - Analyse how frontline staff are likely to cope with this new policy.
+  - Where is rationing happening in this service, and who loses out?
+inputs:
+  - Description of the service, rule or reform and the frontline roles (anonymised)
+  - Information on resources, caseloads and follow-up (optional)
+outputs:
+  - Discretion map and conflicting goals
+  - Coping and rationing hypotheses with signs to look for
+  - Consequences for citizens and equal treatment
+  - Policy as decided vs delivered, accountability directions and measures
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: General analytical support about services and conditions. Does not review individual cases or decisions and does not assess staff; asks for anonymised or aggregated material.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [lipsky-2010-street-level-bureaucracy, hupe-hill-2007-accountability, tummers-2015-coping-systematic-review, maynard-moody-musheno-2003-cops-teachers-counselors, pressman-wildavsky-1973-implementation, socialstyrelsen-implementering]
+upstream: []
+related: [dokumentanalys, projektplanering, forandringsledning, incentive-analysis, institutional-analysis, systems-thinker, verksamhetsuppfoljning, arbetsmiljoanalys, intervjumetodik, statistisk-analys]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library."}

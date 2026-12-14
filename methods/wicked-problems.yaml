@@ -1,0 +1,138 @@
+id: wicked-problems
+area: problem-diagnosis
+name:
+  sv: Wicked problems (svårlösta samhällsproblem)
+  en: Wicked problems
+aka: [Wicked problems, Elaka problem, Lömska problem, Ill-structured problems]
+summary:
+  sv: Bedöm om ett problem är avgränsat och lösbart med analys, eller har drag av ett wicked problem – utan slutgiltig formulering, stoppregel eller rätt svar – och anpassa arbetssättet därefter.
+  en: Judge whether a problem is bounded and solvable by analysis, or has features of a wicked problem – with no definitive formulation, stopping rule or right answer – and adapt the way of working accordingly.
+evidence:
+  type: theoretical
+  note:
+    sv: Begreppet är ett inflytelserikt teoretiskt ramverk från planeringsteorin (Rittel och Webber 1973) som tagits upp i offentlig förvaltning, bland annat av Australian Public Service Commission (2007). Det beskriver egenskaper hos problem, inte en metod med prövad effekt. Senare forskning (Peters 2017) visar att begreppet ofta används för brett – få problem har alla egenskaperna – och att det fått en normativ laddning.
+    en: The concept is an influential theoretical framework from planning theory (Rittel & Webber 1973) that has been taken up in public administration, for example by the Australian Public Service Commission (2007). It describes properties of problems, not a method with tested effects. Later research (Peters 2017) shows that the concept is often used too broadly – few problems have all the properties – and that it has acquired a normative charge.
+origin:
+  sv: Designteoretikern Horst Rittel och stadsplaneraren Melvin Webber, båda vid University of California, Berkeley, skilde i artikeln "Dilemmas in a General Theory of Planning" (Policy Sciences, 1973) mellan "tama" problem, som i matematik eller schack, och "wicked" problem i samhällsplanering. De listade tio egenskaper. Australian Public Service Commission gav 2007 ut "Tackling Wicked Problems – A Public Policy Perspective", som översatte begreppet till offentlig förvaltning.
+  en: The design theorist Horst Rittel and the urban planner Melvin Webber, both at the University of California, Berkeley, distinguished in "Dilemmas in a General Theory of Planning" (Policy Sciences, 1973) between "tame" problems, as in mathematics or chess, and "wicked" problems in social planning. They listed ten properties. In 2007 the Australian Public Service Commission published "Tackling Wicked Problems – A Public Policy Perspective", which translated the concept to public administration.
+what:
+  sv: |
+    "Wicked" betyder här svårlöst, inte ondskefullt. Rittel och Webber menade att samhällsproblem saknar en slutgiltig formulering (att formulera problemet är att redan välja en lösningsriktning), saknar en punkt där man vet att man är klar, och har lösningar som är bättre eller sämre snarare än rätt eller fel. Varje försök får verkliga följder, varje problem är i någon mening unikt och kan ses som symtom på ett annat, och den som planerar bär ansvar för följderna.
+
+    Metoden är att använda egenskaperna som en diagnos: vilka av dem stämmer i det här fallet, och vad betyder det för arbetssättet? Ett problem med få av dragen kan hanteras med vanlig analys; ett med många kräver samverkan, stegvis prövning och beredskap att formulera om.
+  en: |
+    "Wicked" here means resistant to resolution, not evil. Rittel and Webber argued that social problems lack a definitive formulation (formulating the problem already chooses a direction for the solution), lack a point at which you know you are done, and have solutions that are better or worse rather than right or wrong. Every attempt has real consequences, each problem is in some sense unique and can be seen as a symptom of another, and the planner is responsible for the consequences.
+
+    The method is to use the properties as a diagnosis: which of them apply in this case, and what does that mean for the way of working? A problem with few of the features can be handled with ordinary analysis; one with many calls for collaboration, step-by-step testing and readiness to reframe.
+theory:
+  sv: |
+    Rittel och Webber vände sig mot idén att planering kan bli en vetenskaplig optimering, eftersom samhällsproblem bygger på värderingar som skiljer sig mellan grupper. APSC:s rapport lyfter att sådana problem korsar organisationsgränser, ofta kräver att människor ändrar beteende och involverar avvägningar mellan mål, och diskuterar auktoritativa, konkurrensbaserade och samverkansbaserade strategier (efter Nancy Roberts). Kritiker som Peters menar att begreppet bör användas som en skala med flera dimensioner snarare än som en etikett.
+  en: |
+    Rittel and Webber rejected the idea that planning can become scientific optimisation, because social problems rest on values that differ between groups. The APSC report highlights that such problems cross organisational boundaries, often require people to change behaviour and involve trade-offs between goals, and discusses authoritative, competitive and collaborative strategies (after Nancy Roberts). Critics such as Peters argue that the concept should be used as a multi-dimensional scale rather than a label.
+when:
+  sv:
+    - Ett problem har "lösts" flera gånger utan att försvinna, eller aktörerna är oense om vad det är.
+    - Ansvaret är delat mellan kommun, region, stat och civilsamhälle.
+    - Innan man väljer mellan utredning, samverkansprocess eller försöksverksamhet.
+  en:
+    - A problem has been "solved" several times without going away, or actors disagree about what it is.
+    - Responsibility is shared between municipality, region, state and civil society.
+    - Before choosing between an inquiry, a collaborative process or a pilot programme.
+not_when:
+  sv:
+    - Problemet är tekniskt och avgränsat, med känd lösning eller tydlig orsak.
+    - Begreppet används för att slippa analysera – "det är ju wicked" är ingen slutsats.
+  en:
+    - The problem is technical and bounded, with a known solution or a clear cause.
+    - The concept is used to avoid analysis – "it's wicked" is not a conclusion.
+steps:
+  sv:
+    - Beskriv problemet och vilka aktörer som berörs eller har mandat.
+    - Gå igenom egenskaperna en i taget och bedöm för var och en om den stämmer, delvis stämmer eller inte stämmer – med motivering.
+    - Skilj värdekonflikter (vad vill vi uppnå?) från kunskapsbrister (vad vet vi inte?).
+    - Avgör vilka delar som är tama och kan lösas med vanlig analys, och vilka som är svårlösta.
+    - Välj strategi – auktoritativ, konkurrensbaserad eller samverkansbaserad – och motivera valet.
+    - Planera för stegvis prövning med uppföljning och beredskap att formulera om problemet.
+  en:
+    - Describe the problem and which actors are affected or hold a mandate.
+    - Go through the properties one at a time and judge for each whether it applies, partly applies or does not apply – with reasons.
+    - Separate value conflicts (what do we want to achieve?) from knowledge gaps (what do we not know?).
+    - Decide which parts are tame and can be solved by ordinary analysis, and which are wicked.
+    - Choose a strategy – authoritative, competitive or collaborative – and give reasons.
+    - Plan for step-by-step testing with follow-up and readiness to reframe the problem.
+examples:
+  - context: public
+    title:
+      sv: Psykisk ohälsa bland unga
+      en: Mental ill-health among young people
+    text:
+      sv: En region och tre kommuner ska ta fram en gemensam handlingsplan. Diagnosen visar att problemet saknar en gemensam formulering (vård, skola och socialtjänst ser olika problem), att det inte finns en punkt där det är löst, och att ansvaret är delat. Samtidigt är delar tama – till exempel väntetiden till första bedömning, som har en tydlig orsak och kan förbättras med flödesanalys. Planen delas därför i en samverkansdel och en avgränsad förbättringsdel. (Fiktivt exempel.)
+      en: A region and three municipalities are developing a joint action plan. The diagnosis shows that the problem lacks a shared formulation (health care, schools and social services see different problems), has no point at which it is solved, and that responsibility is shared. At the same time parts are tame – for example the waiting time for a first assessment, which has a clear cause and can be improved with flow analysis. The plan is therefore split into a collaborative part and a bounded improvement part. (Fictional example.)
+  - context: general
+    title:
+      sv: Klimatanpassning i en hamnstad
+      en: Climate adaptation in a port city
+    text:
+      sv: Ett hamnbolag, staden och fastighetsägare ska hantera stigande havsnivåer. Varje skyddsåtgärd är en engångshandling med stora följder och olika grupper värderar riskerna olika. Diagnosen leder till att man väljer stegvisa, reversibla åtgärder och en gemensam process för att väga värden, i stället för att leta efter den optimala lösningen.
+      en: A port company, the city and property owners must deal with rising sea levels. Each protective measure is a one-shot operation with large consequences, and groups value the risks differently. The diagnosis leads to step-by-step, reversible measures and a joint process for weighing values, instead of a search for the optimal solution.
+limitations:
+  sv:
+    - Begreppet beskriver problem; det ger ingen färdig metod för att lösa dem.
+    - Det används ofta för brett. Få problem har alla tio egenskaperna, och "wicked" blir lätt en ursäkt för att inte analysera.
+    - Egenskaperna är inte mätbara; bedömningen är en motiverad tolkning.
+    - Samverkan, som ofta rekommenderas, är tidskrävande och fungerar dåligt när värdekonflikter är absoluta.
+    - Begreppet har fått en normativ laddning som kan dölja att vissa aktörer har mer makt att definiera problemet än andra.
+  en:
+    - The concept describes problems; it provides no ready method for solving them.
+    - It is often used too broadly. Few problems have all ten properties, and "wicked" easily becomes an excuse for not analysing.
+    - The properties are not measurable; the judgement is a reasoned interpretation.
+    - Collaboration, often recommended, is time-consuming and works poorly when value conflicts are absolute.
+    - The concept has acquired a normative charge that can hide the fact that some actors have more power to define the problem than others.
+misreadings:
+  sv:
+    - "\"Wicked betyder ondskefullt eller omoraliskt.\" Det betyder svårlöst."
+    - "\"Wicked problems kan inte hanteras.\" De kan inte lösas en gång för alla, men de kan hanteras bättre eller sämre."
+    - "\"Ett problem är antingen wicked eller tame.\" Det är en fråga om grad och om vilka delar av problemet man ser på."
+    - "\"Wicked problems kräver alltid samverkan.\" Samverkan är en av flera strategier; ibland är ett tydligt beslut av den som har mandatet rätt väg."
+  en:
+    - "\"Wicked means evil or immoral.\" It means resistant to resolution."
+    - "\"Wicked problems cannot be dealt with.\" They cannot be solved once and for all, but they can be handled better or worse."
+    - "\"A problem is either wicked or tame.\" It is a matter of degree and of which parts of the problem you look at."
+    - "\"Wicked problems always call for collaboration.\" Collaboration is one of several strategies; sometimes a clear decision by whoever holds the mandate is the right way."
+complementary:
+  - method: problem-framing
+    why:
+      sv: För att arbeta med de konkurrerande problemformuleringarna som ett wicked problem har.
+      en: To work with the competing problem formulations that a wicked problem has.
+  - method: cynefin
+    why:
+      sv: För att skilja komplexa delar, som kräver experiment, från komplicerade, som kan analyseras.
+      en: To separate complex parts, which need experiments, from complicated ones, which can be analysed.
+  - method: systems-thinking
+    why:
+      sv: För att kartlägga de samband och återkopplingar som gör problemet svårlöst.
+      en: To map the interdependencies and feedback that make the problem hard to resolve.
+  - method: consensus-building
+    why:
+      sv: När den samverkansbaserade strategin väljs och parterna behöver komma överens.
+      en: When the collaborative strategy is chosen and the parties need to reach agreement.
+  - method: network-governance
+    why:
+      sv: När problemet bara kan hanteras genom samverkan mellan flera organisationer.
+      en: When the problem can only be handled through cooperation between several organisations.
+skills: [problem-framing]
+sources: [rittel-webber-1973-dilemmas, apsc-2007-tackling-wicked-problems, peters-2017-wicked-problems]
+reading: [dorst-2015-frame-innovation]
+example_prompts:
+  sv:
+    - Är segregationen i vår kommun ett wicked problem? Gör en diagnos.
+    - Vilka delar av problemet med långa vårdköer är tama och vilka är svårlösta?
+  en:
+    - Use Rittel and Webber's properties to diagnose this homelessness problem.
+    - Is it right to call this a wicked problem, or is that an excuse?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

@@ -1,0 +1,139 @@
+id: fault-tree-analysis
+area: problem-diagnosis
+name:
+  sv: Felträdsanalys
+  en: Fault tree analysis
+aka: [FTA, Felträd]
+summary:
+  sv: Bryt ned en oönskad topphändelse med logiska OCH- och ELLER-grindar till de grundhändelser som kan orsaka den, så att det syns vilka kombinationer av fel som räcker och var en extra barriär gör mest nytta.
+  en: Break an undesired top event down through logical AND and OR gates into the basic events that can cause it, so that you can see which combinations of failures are enough and where an extra barrier helps most.
+evidence:
+  type: formal
+  note:
+    sv: Felträdsanalys bygger på boolesk logik och, i sin kvantitativa form, på sannolikhetslära. Givet att trädet är fullständigt och att felfrekvenserna stämmer är beräkningarna korrekta. Metoden är standard inom kärnkraft, flyg, försvar och processindustri och beskrivs i officiella handböcker. Svagheterna ligger i antagandena – att alla viktiga felvägar finns med, att händelser är oberoende och att data finns – och i att mänskliga och organisatoriska faktorer är svåra att modellera. Kvalitativt använd i offentlig verksamhet är metoden snarare beprövad praxis.
+    en: Fault tree analysis rests on Boolean logic and, in its quantitative form, on probability theory. Given that the tree is complete and the failure rates are right, the calculations are correct. The method is standard in nuclear power, aviation, defence and the process industry and is described in official handbooks. Its weaknesses lie in the assumptions – that all important failure paths are included, that events are independent and that data exist – and in the difficulty of modelling human and organisational factors. Used qualitatively in public services, it is closer to established practice.
+origin:
+  sv: Felträdsanalys utvecklades vid Bell Telephone Laboratories 1961–1962, med H. A. Watson som ledande gestalt, i en säkerhetsstudie av avfyrningssystemet för den amerikanska Minuteman-roboten på uppdrag av flygvapnet. Boeing vidareutvecklade metoden för hela Minuteman-systemet. Den amerikanska kärnkraftsmyndigheten NRC:s Fault Tree Handbook (NUREG-0492, Vesely m.fl. 1981) blev standardverket och är fritt tillgänglig.
+  en: Fault tree analysis was developed at Bell Telephone Laboratories in 1961–1962, with H. A. Watson as the leading figure, in a safety study of the launch control system for the US Minuteman missile under an Air Force contract. Boeing extended the method to the whole Minuteman system. The US Nuclear Regulatory Commission's Fault Tree Handbook (NUREG-0492, Vesely et al. 1981) became the standard work and is freely available.
+what:
+  sv: |
+    Felträdet börjar uppifrån med en tydligt definierad oönskad händelse – topphändelsen, till exempel "utbetalning sker utan att inkomsten kontrollerats". Analysen frågar sedan: vad måste hända för att topphändelsen ska inträffa? Om flera saker måste inträffa samtidigt kopplas de med en OCH-grind; om var och en räcker kopplas de med en ELLER-grind. Nedbrytningen fortsätter tills man når grundhändelser som inte behöver brytas ned mer.
+
+    Resultatet visar de minsta kombinationer av grundhändelser som räcker för att topphändelsen ska ske (minimala snittmängder). En ELLER-grind direkt under topphändelsen betyder att ett enda fel räcker – en svag punkt. En OCH-grind visar var flera barriärer måste fallera samtidigt. Med tillförlitliga felfrekvenser kan sannolikheten för topphändelsen beräknas; utan sådana används trädet kvalitativt.
+  en: |
+    The fault tree starts at the top with a clearly defined undesired event – the top event, for example "payment is made without the income being checked". The analysis then asks: what must happen for the top event to occur? If several things must happen together they are joined by an AND gate; if each one is enough they are joined by an OR gate. The decomposition continues until you reach basic events that need no further breakdown.
+
+    The result shows the smallest combinations of basic events that are enough for the top event to occur (minimal cut sets). An OR gate directly under the top event means a single failure is enough – a weak point. An AND gate shows where several barriers must fail at once. With reliable failure rates the probability of the top event can be calculated; without them the tree is used qualitatively.
+theory:
+  sv: |
+    Metoden är deduktiv: den går från effekt till möjliga orsaker och beskriver sambanden med boolesk algebra. Snittmängderna följer matematiskt av trädets struktur, och sannolikheten för topphändelsen kan beräknas ur grundhändelsernas sannolikheter om de är oberoende. Den bygger på barriärtänkande – säkerhet uppstår genom flera oberoende skydd – och synliggör därför felkällor med gemensam orsak, som slår ut flera barriärer på en gång, som ett särskilt problem.
+  en: |
+    The method is deductive: it goes from effect to possible causes and describes the relations with Boolean algebra. The cut sets follow mathematically from the structure of the tree, and the probability of the top event can be calculated from the probabilities of the basic events if they are independent. It builds on barrier thinking – safety arises from several independent protections – and so highlights common-cause failures, which knock out several barriers at once, as a particular problem.
+when:
+  sv:
+    - En allvarlig oönskad händelse kan beskrivas exakt och flera skydd ska hindra den, till exempel felaktiga utbetalningar, dataläckor eller avbrott i kritiska IT-system.
+    - Du vill se var verksamheten är beroende av ett enda skydd och var ytterligare en barriär gör mest nytta.
+    - Efter en händelse, för att reda ut vilka kombinationer av fel som krävdes.
+    - I säkerhetskritiska tekniska system där felfrekvenser finns.
+  en:
+    - A serious undesired event can be described precisely and several protections are meant to prevent it, for example incorrect payments, data leaks or outages of critical IT systems.
+    - You want to see where the organisation depends on a single safeguard and where one more barrier would help most.
+    - After an incident, to sort out which combinations of failures were needed.
+    - In safety-critical technical systems where failure rates are available.
+not_when:
+  sv:
+    - När problemet är diffust och topphändelsen inte kan definieras skarpt.
+    - När orsakerna främst är organisatoriska och samverkar i återkopplingar – ett träd fångar dem dåligt.
+    - När någon vill ha en exakt sannolikhet men det saknas data; då blir siffran falsk precision.
+  en:
+    - When the problem is diffuse and the top event cannot be defined sharply.
+    - When the causes are mainly organisational and interact in feedback loops – a tree captures them poorly.
+    - When someone wants an exact probability but data are lacking; the number then becomes false precision.
+steps:
+  sv:
+    - Definiera topphändelsen exakt, och avgränsa systemet och de förutsättningar som gäller.
+    - Fråga vilka omedelbara händelser som kan leda till topphändelsen och avgör om de kopplas med OCH (alla krävs) eller ELLER (en räcker).
+    - Bryt ned varje mellanhändelse på samma sätt tills du når grundhändelser – tekniska fel, mänskliga handlingar eller yttre händelser.
+    - Leta efter gemensamma orsaker som kan slå ut flera grenar samtidigt, till exempel samma IT-system eller samma person i två kontroller.
+    - Ta fram de minimala snittmängderna – de minsta kombinationerna som räcker – och markera enkla felpunkter.
+    - Kvantifiera bara om tillförlitliga felfrekvenser finns; redovisa annars resultatet kvalitativt.
+    - Föreslå åtgärder som tar bort enkla felpunkter eller lägger till oberoende barriärer, och kontrollera trädet med personer som känner systemet.
+  en:
+    - Define the top event precisely, and set the boundaries of the system and the conditions that apply.
+    - Ask which immediate events can lead to the top event and decide whether they are joined by AND (all required) or OR (one is enough).
+    - Break each intermediate event down in the same way until you reach basic events – technical failures, human actions or external events.
+    - Look for common causes that can knock out several branches at once, for example the same IT system or the same person in two checks.
+    - Derive the minimal cut sets – the smallest combinations that are enough – and mark single points of failure.
+    - Quantify only if reliable failure rates exist; otherwise report the result qualitatively.
+    - Propose actions that remove single points of failure or add independent barriers, and check the tree with people who know the system.
+examples:
+  - context: public
+    title:
+      sv: Utbetalning av försörjningsstöd utan inkomstkontroll
+      en: Income support paid without an income check
+    text:
+      sv: En kommun bygger ett felträd med topphändelsen "försörjningsstöd betalas ut med för högt belopp". Under en ELLER-grind finns två vägar – felaktig inkomstuppgift och beräkningsfel. Den första kräver att den sökande lämnar fel uppgift OCH att avstämningen mot externa uppgifter inte görs OCH att attestanten inte upptäcker felet. Trädet visar att attesten och avstämningen görs av samma handläggare i samma vy – en gemensam orsak som gör de två barriärerna mindre oberoende än de ser ut. (Fiktivt exempel.)
+      en: A municipality builds a fault tree with the top event "income support is paid at too high an amount". Under an OR gate there are two paths – incorrect income information and calculation error. The first requires that the applicant gives wrong information AND that the check against external data is not done AND that the approver does not spot the error. The tree shows that the approval and the check are done by the same case officer in the same screen – a common cause that makes the two barriers less independent than they look. (Fictional example.)
+  - context: general
+    title:
+      sv: Driftstopp i en webbtjänst
+      en: Outage of a web service
+    text:
+      sv: Ett IT-team analyserar topphändelsen "tjänsten otillgänglig mer än en timme". Trädet visar att de två redundanta servrarna båda hämtar konfiguration från samma källa – ett fel där räcker för att slå ut båda. Åtgärden blir en oberoende reservkonfiguration, inte fler servrar.
+      en: An IT team analyses the top event "service unavailable for more than an hour". The tree shows that the two redundant servers both fetch configuration from the same source – one failure there is enough to take both down. The action is an independent fallback configuration, not more servers.
+limitations:
+  sv:
+    - Trädet är aldrig bättre än analytikernas fantasi; felvägar som ingen tänkt på finns inte med.
+    - Kvantitativa resultat förutsätter tillförlitliga felfrekvenser och oberoende mellan händelser – sällan uppfyllt för mänskliga och organisatoriska faktorer.
+    - Statiskt och binärt – händelser antas antingen inträffa eller inte, och tidsordning och gradvisa försämringar fångas dåligt.
+    - Stora träd blir svåröverskådliga och kräver programvara.
+    - Fokuserar på en topphändelse i taget; andra oönskade utfall kräver egna träd.
+  en:
+    - The tree is never better than the analysts' imagination; failure paths nobody thought of are not included.
+    - Quantitative results require reliable failure rates and independence between events – rarely met for human and organisational factors.
+    - Static and binary – events are assumed either to happen or not, and timing and gradual degradation are captured poorly.
+    - Large trees become hard to follow and need software.
+    - It focuses on one top event at a time; other undesired outcomes need trees of their own.
+misreadings:
+  sv:
+    - "\"Felträdet ger sannolikheten för olyckan.\" Bara om felfrekvenserna finns och stämmer; annars är siffran en gissning i matematisk form."
+    - "\"Två kontroller betyder dubbelt skydd.\" Inte om de har en gemensam orsak, till exempel samma person eller samma system."
+    - "Felträd och orsaksträd är inte samma sak. Ett orsaksträd i en händelseanalys beskriver vad som hände; ett felträd beskriver logiskt vad som kan leda till en händelse."
+  en:
+    - "\"The fault tree gives the probability of the accident.\" Only if failure rates exist and are right; otherwise the number is a guess in mathematical form."
+    - "\"Two checks means double protection.\" Not if they share a common cause, such as the same person or the same system."
+    - "A fault tree is not the same as a causal tree. A causal tree in an incident analysis describes what happened; a fault tree describes logically what could lead to an event."
+complementary:
+  - method: ishikawa-diagram
+    why:
+      sv: För att samla möjliga orsaker brett innan de ordnas i ett logiskt träd.
+      en: To gather possible causes broadly before arranging them in a logical tree.
+  - method: pre-mortem
+    why:
+      sv: För att hitta felvägar som ingen tänkt på genom att föreställa sig att händelsen redan inträffat.
+      en: To find failure paths nobody had thought of by imagining that the event has already happened.
+  - method: sensitivity-analysis
+    why:
+      sv: När felträdet kvantifieras – för att se hur mycket resultatet beror på osäkra felfrekvenser.
+      en: When the fault tree is quantified – to see how much the result depends on uncertain failure rates.
+  - method: five-whys
+    why:
+      sv: För att fördjupa varför en viss grundhändelse kunde inträffa.
+      en: To dig into why a particular basic event could happen.
+skills: [rotorsaksanalys]
+sources: [vesely-1981-fault-tree-handbook, npsf-rca2-2015]
+reading: [iso-31000-2018]
+example_prompts:
+  sv:
+    - Gör ett felträd för att en personuppgiftsincident uppstår i vårt e-tjänstflöde.
+    - Var finns enkla felpunkter i vår kontroll av utbetalningar?
+    - Kan vi räkna ut sannolikheten för att larmet inte går fram?
+  en:
+    - Build a fault tree for the top event "patient receives the wrong dose".
+    - Which combinations of failures could take our payroll run down?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

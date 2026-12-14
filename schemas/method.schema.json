@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://skillverket.se/schemas/method.schema.json",
+  "title": "Skillverket Method Library entry (methods/<id>.yaml)",
+  "description": "En metod i Metodbiblioteket (ADR-0009). Gemensam källa för metodsidan på webbplatsen (svenska och engelska), registret methods.json, den genererade katalogen och verktygslådorna per metodområde. Själva AI-stödet finns i skills/ och pekas ut i fältet skills.",
+  "type": "object",
+  "required": ["id", "area", "name", "summary", "evidence", "origin", "what", "when", "steps", "examples", "limitations", "skills", "sources", "last_checked", "changelog"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 64},
+    "area": {"type": "string", "description": "Huvudområde, id i taxonomy.method_areas."},
+    "also_areas": {"type": "array", "items": {"type": "string"}, "description": "Ytterligare metodområden där metoden visas."},
+    "name": {"$ref": "#/$defs/text"},
+    "aka": {"type": "array", "items": {"type": "string"}, "description": "Andra namn, på originalspråk."},
+    "summary": {"$ref": "#/$defs/text"},
+    "evidence": {
+      "type": "object", "required": ["type", "note"], "additionalProperties": false,
+      "properties": {
+        "type": {"enum": ["empirical", "formal", "theoretical", "practice", "heuristic", "popular"]},
+        "note": {"$ref": "#/$defs/text"}
+      }
+    },
+    "origin": {"$ref": "#/$defs/text"},
+    "what": {"$ref": "#/$defs/text"},
+    "theory": {"$ref": "#/$defs/text"},
+    "when": {"$ref": "#/$defs/list"},
+    "not_when": {"$ref": "#/$defs/list"},
+    "steps": {"$ref": "#/$defs/list"},
+    "examples": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "required": ["context", "title", "text"], "additionalProperties": false,
+        "properties": {
+          "context": {"enum": ["public", "general"]},
+          "title": {"$ref": "#/$defs/text"},
+          "text": {"$ref": "#/$defs/text"}
+        }
+      }
+    },
+    "limitations": {"$ref": "#/$defs/list"},
+    "misreadings": {"$ref": "#/$defs/list"},
+    "complementary": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["method", "why"], "additionalProperties": false,
+        "properties": {"method": {"type": "string"}, "why": {"$ref": "#/$defs/text"}}
+      }
+    },
+    "skills": {"type": "array", "minItems": 1, "items": {"type": "string"}, "description": "Skills som genomför metoden. Den första är huvudskill."},
+    "sources": {"type": "array", "minItems": 1, "items": {"type": "string"}, "description": "Källor som bär metodsidans centrala påståenden (id i sources/)."},
+    "reading": {"type": "array", "items": {"type": "string"}, "description": "Vidare läsning (id i sources/)."},
+    "trademark": {"$ref": "#/$defs/text"},
+    "example_prompts": {"$ref": "#/$defs/list"},
+    "review": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "ai_method_review": {"type": ["null", "object"]},
+        "human_review": {"type": ["null", "object"]}
+      }
+    },
+    "last_checked": {"type": "string"},
+    "changelog": {
+      "type": "array", "minItems": 1,
+      "items": {"type": "object", "required": ["date", "change"], "additionalProperties": false,
+                "properties": {"date": {"type": "string"}, "change": {"type": "string"}}}
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "object", "required": ["sv", "en"], "additionalProperties": false,
+      "properties": {"sv": {"type": "string", "minLength": 1}, "en": {"type": "string", "minLength": 1}}
+    },
+    "list": {
+      "type": "object", "required": ["sv", "en"], "additionalProperties": false,
+      "properties": {
+        "sv": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "en": {"type": "array", "minItems": 1, "items": {"type": "string"}}
+      }
+    }
+  }
+}

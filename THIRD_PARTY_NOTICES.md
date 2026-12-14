@@ -8,6 +8,7 @@ Skillverkets eget innehåll är självständigt utvecklat. Den här filen förte
 
 | Skill | Källa | Sökväg | Commit | Licens |
 |---|---|---|---|---|
+| feynman-reviewer | baraninja/deladev-marketplace | plugins/feynman-reviewer/skills/feynman-reviewer | `1ae1cf5f9c1c` | MIT |
 | affisch-och-trycksaksdesign | nayuki/QR-Code-generator | python/qrcodegen.py | `9a217d443937` | MIT |
 
 ## Externa skills som använts som inspiration eller metodreferens (inget kopierat innehåll)

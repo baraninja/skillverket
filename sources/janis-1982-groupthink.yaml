@@ -1,0 +1,18 @@
+id: janis-1982-groupthink
+title: 'Groupthink: Psychological Studies of Policy Decisions and Fiascoes (2nd ed.)'
+author_org: Irving L. Janis, Houghton Mifflin
+url: null
+type: bok
+normative_status: etablerad-praxis
+published: '1982'
+version: null
+license_or_reuse: Copyrighted book – summarise in own words, quote only short passages with attribution
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- red-team-reviewer
+- cognitive-bias-reviewer
+supports_claims:
+- Cohesive decision groups under pressure can suppress dissent and fail to examine alternatives ("groupthink"); recommended remedies include assigning critical evaluators and inviting outside experts
+limitations: Based on historical case studies; later empirical tests have given mixed support to the full groupthink model.
+verification_status: partially-verified

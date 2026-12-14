@@ -1,0 +1,154 @@
+id: analysis-of-competing-hypotheses
+area: perspectives-critical-thinking
+name:
+  sv: Analys av konkurrerande hypoteser (ACH)
+  en: Analysis of competing hypotheses (ACH)
+aka: [ACH, Heuer's ACH, competing hypotheses matrix]
+summary:
+  sv: Jämför flera möjliga förklaringar samtidigt i en matris, bedöm vilka belägg som verkligen skiljer dem åt och försök vederlägga hypoteser i stället för att bekräfta en favorit.
+  en: Compare several possible explanations at once in a matrix, judge which evidence actually distinguishes them, and try to refute hypotheses rather than confirm a favourite.
+evidence:
+  type: practice
+  note:
+    sv: ACH är etablerad praxis i underrättelseanalys och lärs ut brett som en strukturerad analysteknik. Richards Heuer beskrev den 1999 som "a surprisingly effective, proven process", men det fanns då inga kontrollerade studier. De experiment som gjorts sedan ger blandade till negativa resultat. ACH minskade bekräftelsebias bara för deltagare utan analyserfarenhet (Lehner m.fl. 2008), gav blandat stöd och tecken på mer inkonsekventa bedömningar (Dhami m.fl. 2019) och förbättrade inte sannolikhetsbedömningarna (Karvetski och Mandel 2020). En översikt av sex experiment fann liten eller ingen samlad nytta och möjlig skada (Wilcox och Mandel 2024). Värdet ligger troligen mer i att alternativ tas fram och att resonemanget blir granskningsbart än i att tankefel minskar.
+    en: ACH is established practice in intelligence analysis and widely taught as a structured analytic technique. Richards Heuer described it in 1999 as "a surprisingly effective, proven process", but there were no controlled studies at the time. Experiments since then give mixed to negative results. ACH reduced confirmation bias only for participants without analytic experience (Lehner et al. 2008), gave mixed support and signs of more inconsistent judgements (Dhami et al. 2019), and did not improve probability judgements (Karvetski & Mandel 2020). A review of six experiments found little or no overall benefit and possible harm (Wilcox & Mandel 2024). Its value probably lies more in generating alternatives and making the reasoning auditable than in reducing bias.
+origin:
+  sv: Metoden utvecklades av Richards J. Heuer, Jr. (1927–2018), som under lång tid arbetade inom CIA, och beskrivs i kapitel 8 i Psychology of Intelligence Analysis (CIA:s Center for the Study of Intelligence, 1999). Boken finns fritt tillgänglig som PDF och får kopieras för utbildningsändamål men inte kommersiellt. Heuer byggde på kognitiv psykologi, beslutsanalys och den vetenskapliga metodens princip att försöka vederlägga hypoteser. Metoden utvecklades vidare i Heuer och Randolph Phersons Structured Analytic Techniques for Intelligence Analysis (2011).
+  en: The method was developed by Richards J. Heuer, Jr. (1927–2018), a long-serving CIA officer, and described in chapter 8 of Psychology of Intelligence Analysis (CIA Center for the Study of Intelligence, 1999). The book is freely available as a PDF and may be copied for educational purposes but not commercially. Heuer drew on cognitive psychology, decision analysis and the scientific principle of trying to refute hypotheses. The method was developed further in Heuer and Randolph Pherson's Structured Analytic Techniques for Intelligence Analysis (2011).
+what:
+  sv: |
+    ACH är ett sätt att undvika att man bestämmer sig för den mest troliga förklaringen först och sedan letar belägg för den. I stället listar man alla rimliga hypoteser och alla viktiga belägg och ställer upp dem i en matris. För varje belägg bedömer man om det stämmer med, talar emot eller är ovidkommande för varje hypotes.
+
+    Det avgörande begreppet är diagnosticitet: ett belägg som stämmer med alla hypoteser hjälper inte till att skilja dem åt, hur övertygande det än känns. Den hypotes som har minst belägg emot sig är preliminärt den mest troliga – inte den med flest belägg för sig. Analysen avslutas med en känslighetsprövning, en redovisning av alla hypoteser och indikatorer att bevaka.
+  en: |
+    ACH is a way of avoiding the habit of settling on the most likely explanation first and then looking for evidence that supports it. Instead, you list all reasonable hypotheses and all significant evidence and set them out in a matrix. For each item of evidence you judge whether it is consistent with, inconsistent with or irrelevant to each hypothesis.
+
+    The key concept is diagnosticity: evidence consistent with every hypothesis does not help distinguish them, however convincing it feels. The hypothesis with the least evidence against it is tentatively the most likely – not the one with the most evidence for it. The analysis ends with a sensitivity check, a report on all hypotheses and indicators to watch.
+theory:
+  sv: |
+    ACH bygger på tre idéer. Människor är dåliga på att komma på alla möjliga förklaringar och tenderar att söka bekräftelse för den första. Belägg som stämmer med en hypotes bevisar den inte, eftersom samma belägg ofta stämmer med andra, medan ett enda tydligt motsägande belägg kan räcka för att förkasta en hypotes – samma asymmetri som i Poppers falsifieringstanke. Och belägg har olika diagnostiskt värde, vilket motsvarar sannolikhetskvoten i bayesiansk analys. Kritiker har påpekat att Heuers ursprungliga matris räknar motsägelser men inte väger in basnivåer (hur troliga hypoteserna är från början) eller beläggens styrka, vilket kan leda fel.
+  en: |
+    ACH rests on three ideas. People are poor at thinking of all possible explanations and tend to seek confirmation of the first one. Evidence consistent with a hypothesis does not prove it, because the same evidence is often consistent with others, whereas a single clearly inconsistent item can be enough to reject a hypothesis – the same asymmetry as in Popper's falsification. And evidence differs in diagnostic value, which corresponds to the likelihood ratio in Bayesian analysis. Critics have pointed out that Heuer's original matrix counts inconsistencies but does not take account of base rates (how probable the hypotheses are to begin with) or evidence strength, which can mislead.
+when:
+  sv:
+    - Flera förklaringar till en händelse eller ett problem är rimliga och det står något på spel om man väljer fel.
+    - En grupp har tidigt enats om en förklaring och du vill pröva den mot alternativen.
+    - Underlaget är omfattande och delvis motsägelsefullt, och du behöver se vilka belägg som verkligen avgör.
+    - Bedömningen kan bli ifrågasatt och resonemanget behöver kunna granskas i efterhand.
+  en:
+    - Several explanations for an event or problem are plausible and something is at stake if you choose wrongly.
+    - A group agreed early on one explanation and you want to test it against the alternatives.
+    - The material is extensive and partly contradictory, and you need to see which evidence really decides.
+    - The judgement may be challenged and the reasoning must be auditable afterwards.
+not_when:
+  sv:
+    - Det finns bara en rimlig förklaring, eller frågan kan avgöras direkt med data.
+    - Hypoteserna inte är ömsesidigt uteslutande och flera orsaker samverkar – då behövs orsaksanalys.
+    - Det är bråttom och beslutet är lätt att ändra.
+  en:
+    - There is only one plausible explanation, or the question can be settled directly with data.
+    - The hypotheses are not mutually exclusive and several causes interact – causal analysis is then needed.
+    - Time is short and the decision is easy to reverse.
+steps:
+  sv:
+    - Ta fram alla rimliga hypoteser, gärna tillsammans med personer med olika perspektiv. Formulera dem så att de utesluter varandra.
+    - Lista viktiga belägg och argument – också antaganden och frånvaro av något man borde ha sett.
+    - Ställ upp en matris med hypoteserna som kolumner och beläggen som rader, och bedöm för varje belägg om det stämmer med, talar emot eller är ovidkommande för varje hypotes.
+    - Bedöm diagnosticiteten och förfina matrisen – stryk belägg som inte skiljer hypoteserna åt, slå ihop eller dela hypoteser vid behov.
+    - Dra preliminära slutsatser genom att försöka förkasta hypoteser. Den med minst och svagast belägg emot sig är preliminärt mest trolig; väg också in hur troliga hypoteserna var från början.
+    - Pröva känsligheten – vilka få belägg avgör, och vad händer om de är felaktiga, vilseledande eller kan tolkas annorlunda?
+    - Redovisa hur troliga alla hypoteser är, inte bara den mest troliga, med kalibrerade sannolikhetsord.
+    - Ange indikatorer att bevaka som skulle tyda på att bedömningen behöver ändras.
+  en:
+    - Generate all reasonable hypotheses, preferably with people who have different perspectives. Word them so that they are mutually exclusive.
+    - List significant evidence and arguments – including assumptions and the absence of something you would expect to see.
+    - Set up a matrix with hypotheses as columns and evidence as rows, and judge for each item whether it is consistent with, inconsistent with or irrelevant to each hypothesis.
+    - Assess diagnosticity and refine the matrix – remove evidence that does not distinguish the hypotheses; merge or split hypotheses as needed.
+    - Draw tentative conclusions by trying to reject hypotheses. The one with the least and weakest evidence against it is tentatively the most likely; also consider how probable each hypothesis was to begin with.
+    - Test sensitivity – which few items decide the outcome, and what if they are wrong, misleading or open to another reading?
+    - Report how likely all the hypotheses are, not just the most likely one, using calibrated likelihood terms.
+    - Name indicators to watch that would suggest the judgement needs to change.
+examples:
+  - context: public
+    title:
+      sv: Varför ökade avvikelserapporterna?
+      en: Why did incident reports increase?
+    text:
+      sv: En region ser att antalet rapporterade vårdavvikelser på en avdelning har ökat. Hypoteserna är verklig försämring, bättre rapporteringskultur, ett nytt och enklare rapportsystem, ändrad patientsammansättning och fel i statistiken. Matrisen visar att ökningen i sig stämmer med alla hypoteser och därför inte är diagnostisk. Det som skiljer dem åt är att allvarliga avvikelser inte har ökat och att ökningen började samma vecka som det nya systemet infördes. Slutsatsen blir att ett enklare system och bättre rapporteringskultur är de troligaste förklaringarna, med en indikator att bevaka – andelen allvarliga händelser. (Fiktivt exempel.)
+      en: A region sees that the number of reported patient-safety incidents on a ward has risen. The hypotheses are real deterioration, a better reporting culture, a new and simpler reporting system, a changed patient mix and a statistical error. The matrix shows that the rise itself is consistent with all hypotheses and therefore not diagnostic. What distinguishes them is that serious incidents have not increased and that the rise began the week the new system was introduced. The conclusion is that the simpler system and a better reporting culture are the most likely explanations, with an indicator to watch – the share of serious incidents. (Fictional example.)
+  - context: public
+    title:
+      sv: En förklaring som håller mot alternativen
+      en: An explanation that holds against the alternatives
+    text:
+      sv: En kommun tror att ett vattenläckage beror på en viss ledning. ACH med fyra hypoteser visar att flera oberoende belägg talar emot alternativen och inget emot huvudhypotesen. Analysen bekräftar den ursprungliga bedömningen, och värdet ligger i att resonemanget nu är dokumenterat. (Fiktivt exempel.)
+      en: A municipality believes a water leak is caused by a particular pipe. ACH with four hypotheses shows that several independent items of evidence speak against the alternatives and none against the main hypothesis. The analysis confirms the original judgement, and its value lies in the reasoning now being documented. (Fictional example.)
+  - context: general
+    title:
+      sv: Försäljningsfall i ett företag
+      en: A drop in a company's sales
+    text:
+      sv: Ett företag förklarar ett försäljningsfall med en konkurrents lansering. Matrisen visar att det enda belägget som verkligen skiljer hypoteserna åt – att fallet bara skedde i en kanal – talar emot konkurrensförklaringen och för ett tekniskt fel i webbutiken.
+      en: A company explains a drop in sales by a competitor's launch. The matrix shows that the only evidence that really distinguishes the hypotheses – that the drop occurred in one channel only – speaks against the competitor explanation and for a technical fault in the web shop.
+limitations:
+  sv:
+    - Experimenten ger blandade till negativa resultat; metoden kan inte förväntas minska tankefel av sig själv och kan göra bedömningar mer inkonsekventa.
+    - Den ursprungliga matrisen räknar motsägelser men väger inte in basnivåer eller beläggens styrka och trovärdighet; det måste läggas till.
+    - Resultatet beror på vilka hypoteser som tas med. En förklaring som aldrig formuleras kan inte vinna.
+    - Metoden förutsätter att hypoteserna utesluter varandra; när flera orsaker samverkar passar den sämre.
+    - Matrisens tecken (stämmer, emot) ger ett sken av objektivitet; bakom varje tecken finns en bedömning.
+  en:
+    - Experiments give mixed to negative results; the method cannot be expected to reduce bias on its own and may make judgements more inconsistent.
+    - The original matrix counts inconsistencies but does not weigh base rates or the strength and credibility of evidence; these must be added.
+    - The result depends on which hypotheses are included. An explanation never formulated cannot win.
+    - The method assumes mutually exclusive hypotheses; it fits less well when several causes interact.
+    - The matrix symbols (consistent, inconsistent) give an appearance of objectivity; each symbol hides a judgement.
+misreadings:
+  sv:
+    - Att den hypotes som har flest belägg för sig vinner. Det är belägg emot som skiljer – och bara de som är diagnostiska.
+    - Att matrisen räknar fram svaret. Den ordnar resonemanget; bedömningen görs av analytikern.
+    - Att ACH är vetenskapligt bevisad som metod mot tankefel. Heuers påstående om att metoden var "proven" gjordes innan den prövats experimentellt.
+    - Att alla belägg väger lika. Ett trovärdigt, starkt motsägande belägg väger mer än flera svaga.
+  en:
+    - That the hypothesis with the most supporting evidence wins. Inconsistent evidence is what distinguishes – and only diagnostic evidence.
+    - That the matrix calculates the answer. It organises the reasoning; the analyst makes the judgement.
+    - That ACH is scientifically proven to reduce bias. Heuer's description of it as "proven" was made before it had been tested experimentally.
+    - That all evidence weighs the same. One credible, strongly inconsistent item weighs more than several weak ones.
+complementary:
+  - method: bayesian-updating
+    why:
+      sv: För att väga in basnivåer och beläggens styrka, som den ursprungliga matrisen saknar.
+      en: To add base rates and evidence strength, which the original matrix lacks.
+  - method: falsification-test
+    why:
+      sv: För att formulera hypoteserna så att det går att säga vad som talar emot dem.
+      en: To word the hypotheses so that it is possible to say what counts against them.
+  - method: red-teaming
+    why:
+      sv: När den preliminära slutsatsen behöver utmanas av någon som aktivt söker fel i den.
+      en: When the tentative conclusion needs challenging by someone actively looking for flaws.
+  - method: causal-inference-review
+    why:
+      sv: När förklaringarna inte utesluter varandra och orsakssambanden behöver redas ut.
+      en: When the explanations are not mutually exclusive and causal links need untangling.
+  - method: cognitive-bias-review
+    why:
+      sv: När analysen ser ut att styras av ett känt tankefel, till exempel förankring vid den första förklaringen.
+      en: When the analysis seems steered by a known bias, such as anchoring on the first explanation.
+skills: [competing-hypotheses-analyst]
+sources: [heuer-1999-psychology-intelligence-analysis, heuer-pherson-2011-structured-analytic-techniques, lehner-2008-confirmation-bias-ach, dhami-2019-ach, karvetski-mandel-2020-ach-coherence, whitesmith-2020-cognitive-bias-ach, wilcox-mandel-2024-ach-review]
+reading: [heuer-1999-psychology-intelligence-analysis, wilcox-mandel-2024-ach-review]
+example_prompts:
+  sv:
+    - Vi har fyra möjliga förklaringar till att kostnaderna ökat. Gör en ACH-matris.
+    - Vilka belägg skiljer egentligen våra hypoteser åt?
+    - Pröva vår förklaring mot alternativen innan vi går till nämnden.
+  en:
+    - Run an analysis of competing hypotheses on why our project failed.
+    - Which of these explanations does the evidence actually rule out?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

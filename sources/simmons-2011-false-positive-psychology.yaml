@@ -1,0 +1,17 @@
+id: simmons-2011-false-positive-psychology
+title: 'False-positive psychology: Undisclosed flexibility in data collection and analysis allows presenting anything as significant'
+author_org: Simmons, J. P., Nelson, L. D. & Simonsohn, U. – Psychological Science 22(11), 1359–1366
+url: https://doi.org/10.1177/0956797611417632
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2011'
+version: null
+license_or_reuse: Publisher article – copyrighted; summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [hypothesis-design]
+supports_claims:
+- Undisclosed flexibility in data collection, analysis and reporting (researcher degrees of freedom) can raise the actual false-positive rate far above the nominal 5 per cent
+- Proposes disclosure requirements for authors and guidelines for reviewers
+limitations: Demonstrated with simulations and an illustrative experiment in psychology; the size of the inflation depends on how many choices are exploited. Bibliographic record and abstract checked in this session.
+verification_status: partially-verified

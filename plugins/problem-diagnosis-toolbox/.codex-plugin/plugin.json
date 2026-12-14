@@ -1,0 +1,16 @@
+{
+  "name": "problem-diagnosis-toolbox",
+  "version": "0.1.0",
+  "description": "Understand the problem before solving it – problem framing, problem trees, root causes, constraints and what kind of situation you are in.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket Method Library: Problem Diagnosis",
+    "shortDescription": "Understand the problem before solving it – problem framing, problem trees, root causes, constraints and what kind of situation you are in.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

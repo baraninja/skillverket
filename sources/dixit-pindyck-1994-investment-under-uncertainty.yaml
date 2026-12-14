@@ -1,0 +1,20 @@
+id: dixit-pindyck-1994-investment-under-uncertainty
+title: Investment under Uncertainty
+author_org: Avinash K. Dixit & Robert S. Pindyck – Princeton University Press
+url: https://ideas.repec.org/b/pup/pbooks/5474.html
+type: bok
+normative_status: forskningsbaserad-metodik
+published: '1994'
+version: null
+license_or_reuse: Copyrighted book – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- reversibility-analyst
+- robust-decision-making
+supports_claims:
+- Most investment decisions are at least partly irreversible and made under ongoing uncertainty; an irreversible outlay gives up the option of waiting for better (never complete) information, and this option
+  value should be counted
+- Uses an analogy with financial options (real options) to analyse investment timing, entry and exit
+limitations: Mathematical treatment for firms' capital investment; the option value of waiting can be outweighed by the cost of delay. Publisher's description checked in this session.
+verification_status: partially-verified

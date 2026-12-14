@@ -1,0 +1,16 @@
+id: cronbach-1951-coefficient-alpha
+title: Coefficient alpha and the internal structure of tests
+author_org: Cronbach, L. J. – Psychometrika 16(3), 297–334
+url: https://doi.org/10.1007/BF02310555
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '1951'
+version: null
+license_or_reuse: Publisher article – copyrighted; summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [measurement-validity]
+supports_claims:
+- Coefficient alpha as an estimate of internal-consistency reliability of a composite score
+limitations: Alpha assumes (essentially) tau-equivalent items and is not a measure of unidimensionality; alternatives such as omega are often recommended. Bibliographic record not re-checked online in this session.
+verification_status: partially-verified

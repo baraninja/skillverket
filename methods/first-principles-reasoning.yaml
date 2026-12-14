@@ -1,0 +1,144 @@
+id: first-principles-reasoning
+area: perspectives-critical-thinking
+name:
+  sv: Resonemang från grundprinciper
+  en: First-principles reasoning
+aka: [First principles thinking, Reasoning from first principles, Grundprincipstänkande]
+summary:
+  sv: Bryt ned ett problem i det som verkligen måste gälla – fysiska, rättsliga, ekonomiska och tekniska förutsättningar – skilj det från vanor, konventioner och antaganden, och bygg sedan upp lösningen på nytt utifrån det som håller.
+  en: Break a problem down into what really must hold – physical, legal, economic and technical constraints – separate it from habits, conventions and assumptions, and then rebuild the solution from what survives.
+evidence:
+  type: popular
+  note:
+    sv: Begreppet har filosofiska rötter hos Aristoteles, men dagens "first principles thinking" har spridits främst genom entreprenörsintervjuer, bloggar och managementlitteratur. Det finns ingen empirisk forskning som visar att metoden i den formen ger bättre beslut. Delarna – att pröva antaganden, skilja fakta från vana och räkna på kostnadsdelar – är rimliga och känns igen från annan analys, men berättelserna om framgångsrika företagare är inte belägg för metoden. Använd den som tankestöd, inte som garanti.
+    en: The concept has philosophical roots in Aristotle, but today's "first principles thinking" has spread mainly through entrepreneur interviews, blogs and management writing. There is no empirical research showing that the method in this form leads to better decisions. Its components – testing assumptions, separating facts from habit and costing the parts – are sensible and familiar from other kinds of analysis, but success stories about entrepreneurs are not evidence for the method. Use it as an aid to thinking, not a guarantee.
+origin:
+  sv: Aristoteles (300-talet f.Kr.) använde begreppet archai – principer eller utgångspunkter – för det som kunskap inom ett område bygger på och inte i sin tur kan härledas ur något annat. Fysiken bok I inleds med att vetenskaplig kunskap nås genom bekantskap med ett områdes principer, villkor eller element. Den moderna, praktiska användningen – att resonera från grundprinciper i stället för i analogi med hur andra gjort – populariserades på 2010-talet, bland annat genom intervjuer med entreprenören Elon Musk (till exempel APS News 2013), där han själv beskriver analogi som det normala i vardagen och grundprinciper som ett verktyg för nybyggande.
+  en: Aristotle (4th century BCE) used the term archai – principles or starting points – for what knowledge in a field rests on and which cannot itself be derived from something else. Physics Book I opens by saying that scientific knowledge is reached through acquaintance with a field's principles, conditions or elements. The modern, practical usage – reasoning from first principles rather than by analogy with what others have done – was popularised in the 2010s, among others through interviews with the entrepreneur Elon Musk (for example APS News 2013), in which he himself describes analogy as the normal mode in everyday life and first principles as a tool for breaking new ground.
+what:
+  sv: |
+    Metoden används när ett problem verkar låst av "så här har vi alltid gjort" eller "så här gör alla". I stället för att börja i befintliga lösningar listar man vad lösningen måste åstadkomma och vilka förutsättningar som faktiskt gäller. Varje förutsättning prövas: är den en verifierad begränsning (naturlag, lagkrav, budgetram, teknisk gräns), en konvention (en vana eller ett val som någon har gjort) eller ett antagande (något man tror men inte vet)?
+
+    Därefter byggs lösningen upp igen från de verifierade begränsningarna. Konventioner får finnas kvar om de har ett skäl – i offentlig verksamhet bär många rutiner rättssäkerhet, likabehandling eller ansvarsutkrävande. Poängen är att veta vilket som är vilket.
+  en: |
+    The method is used when a problem seems locked by "this is how we have always done it" or "this is how everyone does it". Instead of starting from existing solutions, you list what the solution must achieve and which conditions actually hold. Each condition is tested: is it a verified constraint (physical law, legal requirement, budget limit, technical limit), a convention (a habit or a choice someone made) or an assumption (something believed but not known)?
+
+    The solution is then rebuilt from the verified constraints. Conventions may stay if they have a reason – in public administration many routines carry legal certainty, equal treatment or accountability. The point is to know which is which.
+theory:
+  sv: |
+    Grundtanken är att ett resonemang är som starkast när det vilar på premisser som kan prövas oberoende av tradition och auktoritet. Aristoteles skilde mellan det som är mest känt för oss (det vanliga, det vi ser) och det som är mest grundläggande i sig; analysen går från det första mot det andra. Den moderna versionen ställer resonemang från grunden mot resonemang i analogi. Analogi är effektivt och oftast rätt, men det för också vidare gamla begränsningar som ingen längre har prövat.
+  en: |
+    The underlying idea is that reasoning is strongest when it rests on premises that can be tested independently of tradition and authority. Aristotle distinguished what is most knowable to us (the familiar, what we observe) from what is most fundamental in itself; analysis moves from the first towards the second. The modern version contrasts reasoning from the ground up with reasoning by analogy. Analogy is efficient and usually right, but it also carries forward old constraints that nobody has tested for a long time.
+when:
+  sv:
+    - En kostnad, tidsåtgång eller process verkar orimlig men motiveras med "så har det alltid varit".
+    - Ni ska utforma en ny tjänst eller verksamhet och vill inte bara kopiera andra.
+    - Ett förslag avfärdas som omöjligt och ni vill veta om det är omöjligt eller bara ovanligt.
+    - Ett resonemang bygger på antaganden som ingen har prövat.
+  en:
+    - A cost, lead time or process seems unreasonable but is justified with "it has always been like this".
+    - You are designing a new service or operation and do not want simply to copy others.
+    - A proposal is dismissed as impossible and you want to know whether it is impossible or just unusual.
+    - An argument rests on assumptions nobody has tested.
+not_when:
+  sv:
+    - Det finns en väl beprövad lösning och tiden eller insatsen är liten – analogi är då ofta bättre.
+    - Frågan är främst värderingar eller politiska prioriteringar; grundprinciper avgör inte vad som är önskvärt.
+    - Ingen har tillgång till de fakta som krävs för att pröva begränsningarna.
+  en:
+    - A well-tested solution exists and the time or stakes are small – analogy is then often better.
+    - The question is mainly about values or political priorities; first principles do not settle what is desirable.
+    - Nobody has access to the facts needed to test the constraints.
+steps:
+  sv:
+    - Formulera vad lösningen måste åstadkomma, utan att beskriva hur det görs i dag.
+    - Lista alla förutsättningar, krav och "måsten" som nämns eller tas för givna.
+    - Klassa varje förutsättning som verifierad begränsning, konvention eller antagande – och ange belägg eller källa för varje begränsning.
+    - Pröva konventionerna – vilket skäl har de, och vad skulle hända om de ändrades? Behåll dem som bär rättssäkerhet, säkerhet eller ansvar.
+    - Pröva antagandena – vad skulle visa att de är fel, och hur tar ni reda på det?
+    - Bygg upp en eller flera lösningar från de verifierade begränsningarna och de konventioner ni valt att behålla.
+    - Jämför med den befintliga lösningen och redovisa vad som återstår att kontrollera innan något ändras.
+  en:
+    - State what the solution must achieve, without describing how it is done today.
+    - List all conditions, requirements and "musts" that are mentioned or taken for granted.
+    - Classify each condition as a verified constraint, a convention or an assumption – and give the evidence or source for each constraint.
+    - Test the conventions – what reason do they have, and what would happen if they changed? Keep those that carry legal certainty, safety or accountability.
+    - Test the assumptions – what would show them to be wrong, and how would you find out?
+    - Rebuild one or more solutions from the verified constraints and the conventions you chose to keep.
+    - Compare with the existing solution and report what still needs checking before anything changes.
+examples:
+  - context: public
+    title:
+      sv: Ledtid för bygglov
+      en: Lead time for building permits
+    text:
+      sv: En kommuns byggnadsnämnd vill korta handläggningstiden. Analysen skiljer de lagstadgade momenten (till exempel tidsfrister, krav på grannehörande i vissa fall och delgivning) från lokala rutiner, som att alla ärenden går via samma handläggare för en andra läsning och att kompletteringar begärs i flera omgångar. Den andra läsningen visar sig vara en konvention utan rättsligt krav men med ett kvalitetsskäl; den behålls för komplexa ärenden och tas bort för enkla. Att "sökande alltid lämnar ofullständiga ansökningar" visar sig vara ett antagande som stämmer för en typ av ärenden. Förslaget går vidare till juridisk granskning innan något ändras. (Fiktivt exempel.)
+      en: A municipal building committee wants to shorten processing times. The analysis separates the statutory steps (for example time limits, neighbour consultation in certain cases and formal notification) from local routines, such as every case going to the same officer for a second reading and supplementary information being requested in several rounds. The second reading turns out to be a convention with no legal requirement but with a quality reason; it is kept for complex cases and dropped for simple ones. That "applicants always submit incomplete applications" turns out to be an assumption that holds for one type of case. The proposal goes to legal review before anything changes. (Fictional example.)
+  - context: general
+    title:
+      sv: Vad kostar en utbildningsdag egentligen?
+      en: What does a training day really cost?
+    text:
+      sv: En organisation antar att en extern utbildningsdag måste kosta som marknadspriset. Genom att bryta ned kostnaden i lokal, lärartid, material, förberedelse och deltagarnas arbetstid visar det sig att deltagarnas tid är den största posten och att formatet – inte leverantören – är det som går att ändra. Det fanns ingen begränsning som krävde heldag.
+      en: An organisation assumes that an external training day must cost what the market charges. Breaking the cost into venue, trainer time, materials, preparation and participants' working time shows that participants' time is the largest item and that the format – not the supplier – is what can change. No constraint required a full day.
+limitations:
+  sv:
+    - Analysen blir aldrig bättre än faktaunderlaget. En "verifierad begränsning" som i själva verket är ett antagande ger en falsk grund.
+    - Metoden säger inget om värderingar, rättvisa eller vad som är önskvärt – bara om vad som är möjligt.
+    - Det är kostsamt att resonera från grunden; för de flesta vardagsbeslut är analogi effektivare och lika bra.
+    - Konventioner kan bära kunskap som ingen har skrivit ned. Att ta bort dem för att de inte har ett synligt skäl kan skapa nya problem.
+    - Det finns inga empiriska studier av metoden som sådan.
+  en:
+    - The analysis is never better than its facts. A "verified constraint" that is really an assumption gives a false foundation.
+    - The method says nothing about values, fairness or what is desirable – only about what is possible.
+    - Reasoning from the ground up is costly; for most everyday decisions analogy is more efficient and just as good.
+    - Conventions can carry knowledge that nobody wrote down. Removing them because they lack a visible reason can create new problems.
+    - There are no empirical studies of the method as such.
+misreadings:
+  sv:
+    - "\"Grundprinciper betyder att ifrågasätta allt.\" Målet är att pröva de förutsättningar som spelar roll för frågan, inte att börja om från noll med allt."
+    - "\"Konventioner är slöseri.\" Många rutiner i offentlig verksamhet finns för rättssäkerhet, likabehandling och spårbarhet. De ska prövas, inte avskaffas per automatik."
+    - "\"Framgångsrika entreprenörer visar att metoden fungerar.\" Enskilda framgångshistorier är inte belägg; de visar inte hur många som misslyckades med samma resonemang."
+    - Aristoteles archai handlar om grunderna för bevisande kunskap, inte om kostnadsnedbrytning eller innovation. Den moderna metoden är inspirerad av honom, inte hans metod.
+  en:
+    - "\"First principles means questioning everything.\" The aim is to test the conditions that matter for the question, not to start from zero on everything."
+    - "\"Conventions are waste.\" Many public-sector routines exist for legal certainty, equal treatment and traceability. They should be tested, not abolished automatically."
+    - "\"Successful entrepreneurs prove that the method works.\" Individual success stories are not evidence; they do not show how many failed with the same reasoning."
+    - Aristotle's archai concern the foundations of demonstrative knowledge, not cost breakdown or innovation. The modern method is inspired by him; it is not his method.
+complementary:
+  - method: socratic-questioning
+    why:
+      sv: För att systematiskt fråga ut varje antagande när det är oklart vad som är begränsning och vad som är vana.
+      en: To question each assumption systematically when it is unclear what is a constraint and what is habit.
+  - method: strategic-assumption-testing
+    why:
+      sv: När antagandena bakom en strategi ska prioriteras och prövas mer formellt.
+      en: When the assumptions behind a strategy need to be prioritised and tested more formally.
+  - method: second-order-thinking
+    why:
+      sv: Innan en konvention tas bort – för att se vad den skyddar mot och vad förändringen leder till på sikt.
+      en: Before removing a convention – to see what it protects against and what the change leads to over time.
+  - method: problem-framing
+    why:
+      sv: Först, när det är oklart vilket problem som egentligen ska lösas.
+      en: First, when it is unclear which problem is actually being solved.
+  - method: analogical-reasoning
+    why:
+      sv: Som motvikt – när det finns beprövade lösningar i andra sammanhang som kan återanvändas.
+      en: As a counterweight – when tested solutions from other contexts can be reused.
+skills: [first-principles-analyst]
+sources: [aristotle-physics-hardie-gaye, levine-2013-musk-aps-interview]
+example_prompts:
+  sv:
+    - Vilka av kraven i den här processen är verkliga begränsningar och vilka är bara vana?
+    - Gör en grundprincipsanalys av varför vår upphandling av skolskjutsar tar ett halvår.
+    - Snabbt – är det här ett lagkrav eller en rutin?
+  en:
+    - Break this cost estimate down to first principles – what must it really cost?
+    - Which of our assumptions about this service are constraints and which are conventions?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

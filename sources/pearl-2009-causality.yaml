@@ -1,0 +1,17 @@
+id: pearl-2009-causality
+title: 'Causality: Models, Reasoning, and Inference (2nd ed.)'
+author_org: Judea Pearl, Cambridge University Press
+url: https://doi.org/10.1017/CBO9780511803161
+type: bok
+normative_status: forskningsbaserad-metodik
+published: '2009'
+version: null
+license_or_reuse: Copyrighted book – summarise in own words, quote only short passages with attribution
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- causal-reasoning-reviewer
+supports_claims:
+- Formal framework of structural causal models and causal diagrams; d-separation and the back-door criterion for deciding which variables to adjust for
+limitations: Formal and mathematical; the conclusions hold given the assumed causal graph, which must itself be justified by subject-matter knowledge.
+verification_status: partially-verified

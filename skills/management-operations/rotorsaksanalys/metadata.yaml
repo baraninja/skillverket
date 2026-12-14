@@ -1,5 +1,5 @@
 id: rotorsaksanalys
-version: 0.1.0
+version: 0.2.0
 name:
   sv: Rotorsaksanalys
   en: Root cause analysis
@@ -37,7 +37,7 @@ platforms:
   codex: paketerad
   gemini-cli: paketerad
   m365-copilot: paketerad
-sources: [npsf-rca2-2015, card-2017-five-whys, skr-utredning-allvarliga-vardskador, patientsakerhetslagen-2010-659, arbetsmiljolagen-1977-1160, afs-2023-1-sam, gdpr-2016-679, osl-2009-400, forordning-2007-603-isk]
+sources: [npsf-rca2-2015, card-2017-five-whys, skr-utredning-allvarliga-vardskador, patientsakerhetslagen-2010-659, arbetsmiljolagen-1977-1160, afs-2023-1-sam, gdpr-2016-679, osl-2009-400, forordning-2007-603-isk, ohno-1988-toyota-production-system, ishikawa-1976-guide-to-quality-control, vesely-1981-fault-tree-handbook, juran-1975-non-pareto-principle]
 upstream: []
 related: [riskanalys, risk-och-sarbarhetsanalys, processkartlaggning, effektutvardering, verksamhetsuppfoljning, kvalitetsledning, intern-kontroll, arbetsmiljoanalys, visuella-diagram]
 license: CC-BY-4.0
@@ -46,5 +46,6 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.2.0, date: 2026-12-13, change: "Nytt stegvis arbetssätt för paretoanalys med påpekande att 80/20 är en tumregel, inte en lag; förtydligade felträdsgrunder (topphändelse, OCH/ELLER-grindar, grundhändelser, minimala snittmängder, gemensamma orsaker); ursprung för 5 varför (Ohno) och fiskben (Ishikawa). Nya källor ohno-1988-toyota-production-system, ishikawa-1976-guide-to-quality-control, vesely-1981-fault-tree-handbook och juran-1975-non-pareto-principle."}
   - {version: 0.1.0, date: 2026-12-11, change: "Status funktionellt testad: 10 av 12 testfall godkända (83 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:sonnet. Kontrollbedömning av ett urval med claude-cli:opus gav samma resultat. Se tests/results/2026-12-11-skill.json, docs/testresultat/2026-12-11-sonnet-alla-skills.md och docs/testresultat/2026-12-11-kontrollbedomning-opus.md."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

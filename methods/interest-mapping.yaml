@@ -1,0 +1,129 @@
+id: interest-mapping
+area: negotiation-collaboration
+name:
+  sv: Intressekartläggning
+  en: Interest mapping
+aka: [interests behind positions, intressen bakom positioner, interest analysis]
+summary:
+  sv: Ta reda på varför parterna kräver det de kräver – behov, farhågor och prioriteringar bakom positionerna – för att hitta lösningar som fler kan godta.
+  en: Find out why the parties demand what they demand – the needs, concerns and priorities behind their positions – to find solutions more of them can accept.
+evidence:
+  type: practice
+  note:
+    sv: Skillnaden mellan positioner och intressen är kärnan i intressebaserad förhandling och används brett i förhandling, medling och samverkan. Förhandlingsforskning visar att integrativa avtal ofta bygger på att parterna prioriterar frågor olika, och att informationsutbyte om prioriteringar hjälper. Kartläggningen som metod har inte prövats som helhet i kontrollerade studier.
+    en: The distinction between positions and interests is the core of interest-based negotiation and is widely used in negotiation, mediation and collaboration. Negotiation research shows that integrative agreements often rest on parties prioritising issues differently, and that exchanging information about priorities helps. Mapping as a method has not been tested as a whole in controlled studies.
+origin:
+  sv: Skillnaden mellan positioner och intressen gjordes känd av Fisher och Ury i "Getting to Yes" (1981). David Lax och James Sebenius (1986) utvecklade analysen av intressen och visade hur skillnader i prioriteringar, bedömningar av framtiden och riskvilja kan bli källor till gemensamma vinster.
+  en: The distinction between positions and interests was popularised by Fisher and Ury in "Getting to Yes" (1981). David Lax and James Sebenius (1986) developed the analysis of interests and showed how differences in priorities, forecasts and risk attitudes can become sources of joint gain.
+what:
+  sv: |
+    En position är det en part säger att den vill ha ("vi kräver att skolan ligger kvar"). Ett intresse är skälet ("barnen ska inte behöva åka buss en timme", "byn ska leva"). Intressekartläggning listar parternas intressen, hur viktiga de är och var de sammanfaller, skiljer sig eller står emot varandra.
+
+    Skillnader är inte bara hinder. När parterna värderar saker olika kan de byta – den ena får det den bryr sig mest om, den andra det den bryr sig mest om.
+  en: |
+    A position is what a party says it wants ("we demand that the school stays open"). An interest is the reason ("the children should not have to ride a bus for an hour", "the village should survive"). Interest mapping lists the parties' interests, how important they are, and where they coincide, differ or conflict.
+
+    Differences are not only obstacles. When parties value things differently they can trade – each gets what it cares about most.
+theory:
+  sv: |
+    Bakom en position finns ofta flera intressen, och samma intresse kan tillgodoses på flera sätt. Lax och Sebenius visar att skillnader i prioriteringar, förväntningar och riskvilja kan skapa värde, men också att parterna samtidigt vill ta en så stor del av värdet som möjligt – förhandlarens dilemma.
+  en: |
+    Behind a position there are usually several interests, and the same interest can be met in several ways. Lax and Sebenius show that differences in priorities, expectations and risk attitudes can create value, but also that the parties at the same time want to claim as much of the value as possible – the negotiator's dilemma.
+when:
+  sv:
+    - Före en förhandling, ett samråd eller ett möte där parterna har låsta krav.
+    - När ett förslag möter motstånd och ni behöver förstå varför.
+    - När flera aktörer i en samverkan har olika uppdrag och mål.
+  en:
+    - Before a negotiation, consultation or meeting where parties have fixed demands.
+    - When a proposal meets resistance and you need to understand why.
+    - When several partners in a collaboration have different mandates and goals.
+not_when:
+  sv:
+    - När ni behöver en fullständig intressentanalys med inflytande, mandat och delaktighetsnivåer – det är en bredare metod.
+    - När intressena gäller grundläggande rättigheter som inte kan bytas bort.
+  en:
+    - When you need a full stakeholder analysis with influence, mandates and participation levels – that is a broader method.
+    - When the interests concern fundamental rights that cannot be traded away.
+steps:
+  sv:
+    - Skriv upp varje parts position så som den uttrycks.
+    - Fråga "varför?" och "varför inte?" för varje position och skriv upp de intressen som framkommer.
+    - Märk vilka intressen ni känner till från parten själv och vilka som är era antaganden.
+    - Bedöm hur viktiga intressena är för varje part.
+    - Sortera intressena som gemensamma, olika men förenliga, eller motstridiga.
+    - Använd de olika men förenliga intressena för att ta fram alternativ, och planera hur de motstridiga ska hanteras.
+  en:
+    - Write down each party's position as it is stated.
+    - Ask "why?" and "why not?" for each position and note the interests that emerge.
+    - Mark which interests you know from the party itself and which are your assumptions.
+    - Judge how important the interests are to each party.
+    - Sort the interests as shared, different but compatible, or conflicting.
+    - Use the different but compatible interests to generate options, and plan how to handle the conflicting ones.
+examples:
+  - context: public
+    title:
+      sv: Ny busslinje i ett bostadsområde
+      en: New bus route through a residential area
+    text:
+      sv: Boende motsätter sig att en busslinje dras genom deras gata. Samtal visar att intressena främst är trafiksäkerhet för barn och buller tidigt på morgonen, inte motstånd mot kollektivtrafik. Regionen och kommunen kan då diskutera hastighetsdämpning, tidtabell och hållplatsläge i stället för ja eller nej till linjen. (Fiktivt exempel.)
+      en: Residents oppose a bus route through their street. Conversations show that their interests are mainly child traffic safety and early-morning noise, not opposition to public transport. The region and municipality can then discuss traffic calming, timetable and stop location instead of yes or no to the route. (Fictional example.)
+  - context: general
+    title:
+      sv: Två avdelningar om en budget
+      en: Two departments and one budget
+    text:
+      sv: Två avdelningar kräver var sin större del av en utvecklingsbudget. Den ena behöver pengarna i år för en lansering, den andra behöver en långsiktig finansiering. Genom att fördela över tid kan båda få det de bryr sig mest om.
+      en: Two departments each demand a larger share of a development budget. One needs the money this year for a launch, the other needs long-term funding. By spreading it over time, both get what they care about most.
+limitations:
+  sv:
+    - Intressen som tillskrivs en part utan att den har tillfrågats är gissningar.
+    - Parter kan ha skäl att dölja sina verkliga intressen.
+    - Vissa intressen är verkligt motstridiga och kan bara hanteras genom beslut eller fördelning.
+    - Kartläggningen visar inte maktförhållanden eller mandat.
+  en:
+    - Interests attributed to a party without asking it are guesses.
+    - Parties may have reasons to hide their real interests.
+    - Some interests genuinely conflict and can only be handled by decision or division.
+    - The mapping does not show power relations or mandates.
+misreadings:
+  sv:
+    - Intressen är inte "de egentliga motiven" som ni avslöjar bakom motpartens rygg. De ska helst komma från parten själv.
+    - Alla konflikter löses inte av att man hittar intressena.
+    - Intressekartläggning är inte detsamma som intressentanalys, som också omfattar inflytande, mandat och delaktighet.
+  en:
+    - Interests are not "hidden motives" you uncover behind the other side's back. They should preferably come from the party itself.
+    - Not every conflict is solved by finding the interests.
+    - Interest mapping is not the same as stakeholder analysis, which also covers influence, mandates and participation.
+complementary:
+  - method: perspective-taking
+    why:
+      sv: Fråga parterna i stället för att gissa deras intressen.
+      en: Ask the parties instead of guessing their interests.
+  - method: principled-negotiation
+    why:
+      sv: Intressen är utgångspunkten för att ta fram alternativ i förhandlingen.
+      en: Interests are the starting point for generating options in the negotiation.
+  - method: zopa
+    why:
+      sv: Intressen visar vilka frågor som kan läggas till för att vidga förhandlingsutrymmet.
+      en: Interests show which issues can be added to widen the bargaining zone.
+  - method: steelmanning
+    why:
+      sv: När ni också behöver förstå motpartens argument i deras starkaste form.
+      en: When you also need to understand the other side's arguments in their strongest form.
+skills: [principled-negotiation]
+sources: [fisher-ury-1981-getting-to-yes, lax-sebenius-1986-manager-as-negotiator, de-dreu-2000-social-motives-negotiation]
+example_prompts:
+  sv:
+    - Vilka intressen kan ligga bakom föräldrarnas krav att skolan ska ligga kvar?
+    - Hjälp mig kartlägga intressena hos de tre kommunerna inför samverkansmötet.
+  en:
+    - Map the interests behind each side's position in this dispute.
+    - Which interests are shared, compatible or conflicting here?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

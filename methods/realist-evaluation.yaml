@@ -1,0 +1,143 @@
+id: realist-evaluation
+area: scientific-methods
+name:
+  sv: Realistisk utvärdering
+  en: Realist evaluation
+aka: [Realistic evaluation, Realistisk utvärdering, Realist synthesis, Realist review, Realistisk syntes, CMO, Context-mechanism-outcome]
+summary:
+  sv: Utvärdera vad som fungerar, för vem, under vilka omständigheter och hur, genom att formulera och pröva antaganden om hur sammanhang utlöser mekanismer som ger utfall (kontext–mekanism–utfall).
+  en: Evaluate what works, for whom, in what circumstances and how, by formulating and testing propositions about how contexts trigger mechanisms that produce outcomes (context–mechanism–outcome).
+evidence:
+  type: theoretical
+  note:
+    sv: Realistisk utvärdering är ett teoretiskt ramverk för utvärdering som bygger på en realistisk vetenskapsfilosofi och en generativ syn på orsaker. Det är väl etablerat, särskilt inom hälso- och sjukvård, socialt arbete och kriminalpolitik, och har publicerings- och kvalitetsstandarder (RAMESES, Wong m.fl. 2013 och 2016). Det finns däremot få studier som jämför om realistiska utvärderingar ger bättre beslut än andra ansatser. Metodlitteraturen själv pekar på att centrala begrepp – särskilt mekanism och kontext – tolkas och tillämpas olika (Dalkin m.fl. 2015; Shaw m.fl. 2018), och RAMESES II noterar oklarhet om vad som räknas som en realistisk utvärdering av hög kvalitet.
+    en: Realist evaluation is a theoretical framework for evaluation based on a realist philosophy of science and a generative view of causation. It is well established, particularly in health care, social work and crime policy, and has publication and quality standards (RAMESES, Wong et al. 2013 and 2016). There are, however, few studies comparing whether realist evaluations lead to better decisions than other approaches. The methodological literature itself points out that core concepts – especially mechanism and context – are interpreted and applied in different ways (Dalkin et al. 2015; Shaw et al. 2018), and RAMESES II notes confusion about what counts as a high-quality realist evaluation.
+origin:
+  sv: Sociologerna Ray Pawson och Nick Tilley lade fram ansatsen i boken Realistic Evaluation (1997), med exempel från brottsförebyggande arbete. De kritiserade experimentella utvärderingar för att fråga om en insats fungerar i genomsnitt i stället för hur den fungerar och för vem. Pawson utvecklade tillsammans med Trisha Greenhalgh och andra den realistiska syntesen, en metod för forskningsöversikter (Pawson m.fl. 2005). RAMESES-projektet, lett av Geoff Wong och Trisha Greenhalgh, tog fram publiceringsstandarder för realistiska synteser (2013) och för realistiska utvärderingar (RAMESES II, 2016) samt kvalitetsstandarder och utbildningsmaterial.
+  en: The sociologists Ray Pawson and Nick Tilley set out the approach in the book Realistic Evaluation (1997), with examples from crime prevention. They criticised experimental evaluations for asking whether an intervention works on average rather than how it works and for whom. With Trisha Greenhalgh and others, Pawson developed realist synthesis, a method for research reviews (Pawson et al. 2005). The RAMESES project, led by Geoff Wong and Trisha Greenhalgh, produced publication standards for realist syntheses (2013) and for realist evaluations (RAMESES II, 2016), along with quality standards and training materials.
+what:
+  sv: |
+    En realistisk utvärdering utgår från att insatser inte fungerar av sig själva. De erbjuder resurser – information, stöd, pengar, möjligheter – och det är hur människor resonerar och agerar utifrån dem som ger utfall. Det resonemanget kallas *mekanism*. Om mekanismen utlöses beror på *kontexten*: deltagarnas förutsättningar, relationer, organisation, regler och resurser. Samma insats kan därför fungera för några och inte för andra.
+
+    Utvärderingen formulerar en inledande programteori i form av konfigurationer – "i den här kontexten utlöser insatsen den här mekanismen, vilket ger det här utfallet" – och prövar dem mot data, ofta med flera metoder. Resultatet är en förfinad teori om vad som fungerar för vem, under vilka omständigheter och varför, snarare än ett genomsnittligt effektmått. Den realistiska syntesen tillämpar samma logik på befintlig forskning.
+  en: |
+    A realist evaluation starts from the idea that interventions do not work by themselves. They offer resources – information, support, money, opportunities – and it is how people reason and act in response that produces outcomes. That reasoning is called the *mechanism*. Whether the mechanism is triggered depends on the *context*: participants' circumstances, relationships, organisation, rules and resources. The same intervention can therefore work for some and not for others.
+
+    The evaluation formulates an initial programme theory in the form of configurations – "in this context the intervention triggers this mechanism, which produces this outcome" – and tests them against data, often with several methods. The result is a refined theory of what works for whom, in what circumstances and why, rather than an average effect estimate. Realist synthesis applies the same logic to existing research.
+theory:
+  sv: |
+    Grunden är kritisk realism: verkligheten har orsaksmekanismer som inte alltid syns direkt, och om de verkar beror på förhållandena. En orsak förklaras därför genom att visa hur något åstadkommer ett utfall (generativ kausalitet), inte bara att två saker samvarierar. Pawson och Tilley sammanfattade logiken som att kontext plus mekanism ger utfall. Insatser ses som "förkroppsligade teorier" – de bygger alltid på antaganden om hur människor kommer att reagera, och utvärderingens uppgift är att pröva och förfina dem. Analysen arbetar med retroduktion: utifrån mönster i utfallen sluter man sig till vilka mekanismer och kontexter som bäst förklarar dem, och söker sedan belägg som kan stödja eller fälla förklaringen.
+  en: |
+    The basis is critical realism: reality has causal mechanisms that are not always directly visible, and whether they operate depends on conditions. A cause is therefore explained by showing how something brings about an outcome (generative causation), not just that two things co-vary. Pawson and Tilley summarised the logic as context plus mechanism gives outcome. Interventions are seen as "theories incarnate" – they always rest on assumptions about how people will respond, and the evaluation's task is to test and refine them. The analysis works by retroduction: from patterns in the outcomes one infers which mechanisms and contexts best explain them, and then seeks evidence that can support or overturn that explanation.
+when:
+  sv:
+    - En insats har gett olika resultat på olika platser eller för olika grupper och ni vill förstå varför.
+    - Ni ska skala upp eller flytta en insats och behöver veta vilka förutsättningar som krävs.
+    - Insatsen är komplex och verkar genom människors beslut och beteenden, till exempel inom vård, socialtjänst, skola eller brottsförebyggande arbete.
+    - Ni ska sammanställa forskning om en komplex insats där studierna är olika till design och sammanhang (realistisk syntes).
+  en:
+    - An intervention has produced different results in different places or for different groups and you want to understand why.
+    - You are about to scale up or transfer an intervention and need to know which conditions it requires.
+    - The intervention is complex and works through people's decisions and behaviour, for example in health care, social services, schools or crime prevention.
+    - You are synthesising research on a complex intervention where the studies differ in design and setting (realist synthesis).
+not_when:
+  sv:
+    - Huvudfrågan är hur stor den genomsnittliga effekten är – då behövs en effektutvärdering med en jämförelse.
+    - Tid, kompetens eller data räcker inte för att pröva teorin ordentligt; en "lätt" realistisk utvärdering riskerar att bli en berättelse i efterhand.
+    - Insatsen är enkel och verkar på samma sätt för alla, så att frågan om för vem och under vilka omständigheter inte tillför något.
+  en:
+    - The main question is how large the average effect is – that calls for an impact evaluation with a comparison.
+    - There is not enough time, expertise or data to test the theory properly; a "light" realist evaluation risks becoming a story told after the fact.
+    - The intervention is simple and works the same way for everyone, so the question of for whom and in what circumstances adds nothing.
+steps:
+  sv:
+    - Pröva om frågan passar – handlar den om hur, för vem och under vilka omständigheter?
+    - Ta fram en inledande programteori ur insatsens dokument, intervjuer med dem som utformat och genomför den, och tidigare forskning.
+    - Formulera konfigurationer av kontext, mekanism och utfall – och kontrollera att mekanismen är ett resonemang eller en reaktion hos människor, inte en aktivitet i insatsen.
+    - Planera data som kan pröva varje konfiguration, ofta både kvantitativa utfallsmönster och kvalitativa data om resonemang och sammanhang, till exempel teoriprövande intervjuer.
+    - Analysera genom att leta efter mönster i utfallen, förklara dem med mekanismer och kontexter, och söka efter fall som talar emot.
+    - Förfina programteorin och redovisa vilka konfigurationer som fått stöd, vilka som fallit och hur starkt beläggen är.
+    - Rapportera enligt RAMESES II och formulera slutsatser om för vem och under vilka förutsättningar insatsen fungerar.
+  en:
+    - Check that the question fits – is it about how, for whom and in what circumstances?
+    - Develop an initial programme theory from the intervention's documents, interviews with those who designed and deliver it, and previous research.
+    - Formulate context–mechanism–outcome configurations – and check that the mechanism is reasoning or a response in people, not an activity of the intervention.
+    - Plan data that can test each configuration, often both quantitative outcome patterns and qualitative data on reasoning and context, for example theory-testing interviews.
+    - Analyse by looking for patterns in the outcomes, explaining them with mechanisms and contexts, and searching for cases that contradict them.
+    - Refine the programme theory and report which configurations were supported, which failed and how strong the evidence is.
+    - Report in line with RAMESES II and state conclusions about for whom and under what conditions the intervention works.
+examples:
+  - context: public
+    title:
+      sv: Hembesök för föräldrar till nyfödda
+      en: Home visits for parents of newborns
+    text:
+      sv: Fem kommuner har infört utökade hembesök från barnhälsovården och socialtjänsten. Utfallen skiljer sig mycket. Den inledande programteorin säger att besöken ger förtroende (mekanism) som gör att föräldrar söker stöd tidigare (utfall). Datan visar att mekanismen utlöses där samma person gör alla besök och där tolk finns tillgänglig (kontext), men inte där personalen byts ofta. Rekommendationen till nämnderna gäller därför personalkontinuitet, inte bara antalet besök. (Fiktivt exempel.)
+      en: Five municipalities have introduced extended home visits by child health services and social services. Outcomes vary widely. The initial programme theory says that the visits build trust (mechanism) that makes parents seek support earlier (outcome). The data show that the mechanism is triggered where the same person makes all the visits and an interpreter is available (context), but not where staff change often. The recommendation to the committees therefore concerns staff continuity, not just the number of visits. (Fictional example.)
+  - context: general
+    title:
+      sv: Mentorprogram på en arbetsplats
+      en: A workplace mentoring programme
+    text:
+      sv: Ett företag ser att ett mentorprogram minskar personalomsättningen bland nyanställda på vissa kontor men inte på andra. En realistisk analys visar att programmet fungerar när mentorn har tid avsatt och när den nyanställde upplever att mentorn kan påverka arbetsuppgifterna – annars uppfattas samtalen som en formalitet.
+      en: A company sees that a mentoring programme reduces turnover among new hires in some offices but not in others. A realist analysis shows that the programme works when the mentor has time set aside and the new hire feels that the mentor can influence their tasks – otherwise the meetings are seen as a formality.
+limitations:
+  sv:
+    - Begreppen mekanism och kontext tolkas olika, och gränsen mellan dem kan bero på var i kedjan analysen fokuserar.
+    - Metoden är resurs- och kompetenskrävande; den kräver iterativ teoriutveckling och ofta flera datainsamlingar.
+    - Den ger inget mått på hur stor den genomsnittliga effekten är.
+    - Utan systematisk prövning mot data, inklusive fall som talar emot, kan konfigurationerna bli rimliga berättelser i efterhand.
+    - Mekanismer är inte direkt observerbara; belägg för dem är ofta indirekta och kräver tolkning.
+  en:
+    - The concepts of mechanism and context are interpreted differently, and the boundary between them may depend on where in the chain the analysis focuses.
+    - The method demands resources and expertise; it requires iterative theory development and often several rounds of data collection.
+    - It does not provide an estimate of the size of the average effect.
+    - Without systematic testing against data, including contrary cases, the configurations can become plausible stories after the fact.
+    - Mechanisms are not directly observable; evidence for them is often indirect and requires interpretation.
+misreadings:
+  sv:
+    - "\"Mekanismen är det insatsen gör.\" Aktiviteter och resurser är insatsen; mekanismen är hur människor resonerar och reagerar på dem."
+    - "\"Kontext är bakgrundsbeskrivning.\" Kontext är de förhållanden som avgör om en viss mekanism utlöses, och ska kopplas till konfigurationerna."
+    - "\"Realistisk utvärdering är detsamma som kvalitativ utvärdering.\" Ansatsen är metodneutral och använder ofta kvantitativa data om utfallsmönster."
+    - "\"Realistisk betyder pragmatisk eller rimlig.\" Ordet syftar på vetenskapsfilosofin realism, inte på att vara realistisk i vardaglig mening."
+    - "\"Realistiska utvärderingar och randomiserade försök utesluter varandra.\" Det är omdiskuterat; vissa forskare har förespråkat realistiska försök, andra menar att det är en motsägelse."
+  en:
+    - "\"The mechanism is what the intervention does.\" Activities and resources are the intervention; the mechanism is how people reason about and respond to them."
+    - "\"Context is background description.\" Context is the conditions that determine whether a particular mechanism is triggered, and must be tied to the configurations."
+    - "\"Realist evaluation is the same as qualitative evaluation.\" The approach is method-neutral and often uses quantitative data on outcome patterns."
+    - "\"Realist means pragmatic or reasonable.\" The word refers to the philosophy of science called realism, not to being realistic in the everyday sense."
+    - "\"Realist evaluations and randomised trials are mutually exclusive.\" This is debated; some researchers have advocated realist trials, others consider them a contradiction."
+complementary:
+  - method: theory-of-change
+    why:
+      sv: För att först beskriva insatsens kedja och antaganden, som sedan preciseras i konfigurationer.
+      en: To first describe the intervention's chain and assumptions, which are then specified as configurations.
+  - method: contribution-analysis
+    why:
+      sv: När frågan främst är om insatsen bidrog till ett utfall, snarare än för vem och varför.
+      en: When the main question is whether the intervention contributed to an outcome, rather than for whom and why.
+  - method: systems-thinking
+    why:
+      sv: När insatsen verkar i ett system med återkopplingar som en kedja av konfigurationer inte fångar.
+      en: When the intervention operates in a system with feedback loops that a chain of configurations does not capture.
+  - method: causal-inference-review
+    why:
+      sv: När ett orsakspåstående om insatsens effekt också behöver prövas med jämförelser.
+      en: When a causal claim about the intervention's effect also needs to be tested with comparisons.
+skills: [realist-evaluation]
+sources: [pawson-tilley-1997-realistic-evaluation, wong-2016-rameses-ii-realist-evaluations, wong-2013-rameses-realist-syntheses, pawson-2005-realist-review, dalkin-2015-whats-in-a-mechanism, shaw-2018-mechanisms-contexts-contention]
+reading: [weiss-1995-theory-based-evaluation, hm-treasury-magenta-book-2020]
+example_prompts:
+  sv:
+    - Varför fungerade insatsen i två stadsdelar men inte i den tredje? Hjälp mig ta fram kontext–mekanism–utfall-konfigurationer.
+    - Granska om den här rapporten verkligen är en realistisk utvärdering.
+    - Hur lägger vi upp en realistisk syntes om förebyggande hembesök?
+  en:
+    - Help me draft an initial programme theory for a realist evaluation of a youth mentoring scheme.
+    - Is this a mechanism or just an activity?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

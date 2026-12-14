@@ -4,7 +4,7 @@ description: Leder scenario- och framtidsanalys för offentlig sektor – välje
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.2.0
   language: sv
 ---
 
@@ -19,7 +19,7 @@ Hjälper organisationen att tänka systematiskt om flera möjliga framtider, så
 - Backcasting: vägen från ett politiskt mål (t.ex. klimatneutralitet) tillbaka till i dag.
 - Planering och facilitering av scenarioworkshoppar.
 
-**Inte för:** kvantitativa prognoser och framskrivningar (använd `prognosmetodik` eller `demografisk-analys`), löpande omvärldsbevakning och trendanalys (`omvarldsanalys`, `trendanalys`), riskanalys av specifika händelser (`riskanalys`, `risk-och-sarbarhetsanalys`), strategin i sig (`strategisk-planering`) eller känslighetsanalys av en kalkyl (`kanslighetsanalys`).
+**Inte för:** kvantitativa prognoser och framskrivningar (använd `prognosmetodik` eller `demografisk-analys`), löpande omvärldsbevakning och trendanalys (`omvarldsanalys`, `trendanalys`), riskanalys av specifika händelser (`riskanalys`, `risk-och-sarbarhetsanalys`), strategin i sig (`strategisk-planering`) eller känslighetsanalys av en kalkyl (`sensitivity-analysis`).
 
 ## Grundregler
 
@@ -59,8 +59,8 @@ För varje scenario: hur ser världen ut vid horisonten, vilken väg ledde dit (
 
 ### 6. Använd scenarierna
 
-- **Vindtunneltest:** pröva strategin, planen eller alternativen mot varje scenario. Vad fungerar i alla (robust)? Vad fungerar bara i ett (sårbart)? Vad behöver justeras? Mall: `templates/vindtunnel.md`.
-- **Backcasting** (normativa scenarier): beskriv målbilden, arbeta baklänges till i dag med milstolpar, identifiera nödvändiga beslut och hinder. Se `references/metodik.md` avsnitt 4.
+- **Vindtunneltest:** pröva strategin, planen eller alternativen mot varje scenario. Vad fungerar i alla (robust)? Vad fungerar bara i ett (sårbart)? Vad behöver justeras, och vad saknas helt i planen (luckor)? Välj inte strategin efter det "troligaste" scenariot. Mall: `templates/vindtunnel.md`.
+- **Backcasting** (normativa scenarier): beskriv målbilden och de antaganden om omvärlden den förutsätter, arbeta baklänges till i dag med milstolpar, identifiera nödvändiga beslut, vem som äger dem och hinder. Det är ingen prognos baklänges. Se `references/metodik.md` avsnitt 4.
 - **Signaler att bevaka:** formulera indikatorer per scenario och för in dem i omvärldsbevakningen.
 - **Beslut:** robusta åtgärder nu, förberedda åtgärder som kan aktiveras, och sådant som kan vänta.
 

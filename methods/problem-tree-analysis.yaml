@@ -1,0 +1,137 @@
+id: problem-tree-analysis
+area: problem-diagnosis
+name:
+  sv: Problemträd
+  en: Problem tree analysis
+aka: [Problem tree, Cause–effect tree, Problemträdsanalys, ZOPP problem analysis, Logical Framework Approach problem analysis]
+summary:
+  sv: Ordna ett kärnproblem, dess orsaker och dess konsekvenser i ett träd så att symtom skiljs från orsaker, och vänd sedan trädet till ett målträd som visar vilka åtgärder som kan påverka vad.
+  en: Arrange a core problem, its causes and its effects in a tree so that symptoms are separated from causes, then turn the tree into an objectives tree showing which actions could affect what.
+evidence:
+  type: practice
+  note:
+    sv: Problemträdet är beprövad praxis i biståndsplanering sedan 1980-talet (GTZ:s ZOPP, Europeiska kommissionens riktlinjer för projektcykelhantering) och används brett i utredningar och projektplanering. Det finns gott om metodbeskrivningar men få jämförande studier av om trädet förbättrar planering eller resultat. Forskning om Logical Framework Approach (till exempel Gasper 2000) pekar på att verktyget ofta används mekaniskt och förutsätter enighet om målen.
+    en: The problem tree has been established practice in development planning since the 1980s (GTZ's ZOPP, the European Commission's Project Cycle Management guidelines) and is widely used in inquiries and project planning. There are many method descriptions but few comparative studies of whether the tree improves planning or results. Research on the Logical Framework Approach (for example Gasper 2000) indicates that the tool is often used mechanically and assumes agreement on goals.
+origin:
+  sv: Problemträdet utvecklades inom biståndsplaneringen som en del av Logical Framework Approach. Tyska GTZ införde ZOPP (Zielorientierte Projektplanung) 1983 och gjorde den obligatorisk 1986; problemanalysen gjordes i workshoppar där deltagarna skrev problem som negativa tillstånd på kort och ordnade dem i orsak–verkan-led. Europeiska kommissionens riktlinjer för projektcykelhantering (2004) och många biståndsorgan har sedan använt samma steg – intressentanalys, problemträd, målträd och strategival.
+  en: The problem tree was developed in development planning as part of the Logical Framework Approach. The German agency GTZ introduced ZOPP (Zielorientierte Projektplanung) in 1983 and made it mandatory in 1986; problem analysis was done in workshops where participants wrote problems as negative states on cards and arranged them in cause–effect chains. The European Commission's Project Cycle Management guidelines (2004) and many aid agencies have since used the same sequence – stakeholder analysis, problem tree, objectives tree and choice of strategy.
+what:
+  sv: |
+    Ett problemträd har kärnproblemet som stam, orsakerna som rötter och konsekvenserna som grenar. Varje ruta är ett negativt tillstånd ("många elever saknar behörighet"), inte en saknad lösning ("det saknas läxhjälp"). Trädet byggs genom att fråga "varför?" nedåt och "vad leder det till?" uppåt.
+
+    När trädet stämmer vänds det till ett målträd: varje negativt tillstånd skrivs om till ett önskat tillstånd, och orsak–verkan blir medel–mål. Då syns vilka grenar en insats kan påverka och vilka som ligger utanför ens mandat.
+  en: |
+    A problem tree has the core problem as the trunk, causes as roots and effects as branches. Each box is a negative state ("many pupils do not qualify for upper secondary school"), not a missing solution ("there is no homework support"). The tree is built by asking "why?" downwards and "what does this lead to?" upwards.
+
+    When the tree holds, it is turned into an objectives tree: each negative state is rewritten as a desired state, and cause–effect becomes means–ends. This shows which branches an intervention can influence and which lie outside one's mandate.
+theory:
+  sv: |
+    Trädet bygger på ett enkelt orsaksresonemang i led, och på idén att en gemensam bild av problemet hos intressenterna är en förutsättning för en sammanhållen insats. Det är en förenkling: verkliga orsaker samverkar, återkopplar och skiljer sig mellan grupper. Trädet är därför en karta över antagna samband som ska prövas mot data, inte ett bevis för dem.
+  en: |
+    The tree rests on simple chained causal reasoning and on the idea that a shared picture of the problem among stakeholders is a precondition for a coherent intervention. It is a simplification: real causes interact, feed back and differ between groups. The tree is therefore a map of assumed relationships to be tested against data, not proof of them.
+when:
+  sv:
+    - I början av en utredning eller ett projekt, för att skilja symtom från orsaker och hitta utredningsfrågorna.
+    - När flera aktörer behöver en gemensam bild av ett problem.
+    - Innan en förändringsteori eller ett logiskt ramverk ska tas fram.
+  en:
+    - At the start of an inquiry or project, to separate symptoms from causes and find the questions to investigate.
+    - When several actors need a shared picture of a problem.
+    - Before a theory of change or logical framework is developed.
+not_when:
+  sv:
+    - En enskild händelse ska utredas – använd rotorsaksanalys med tidslinje.
+    - Samband och återkopplingar är det centrala – använd systemtänkande med orsaksloopar.
+  en:
+    - A single incident is to be investigated – use root cause analysis with a timeline.
+    - Interactions and feedback loops are the core issue – use systems thinking with causal loop diagrams.
+steps:
+  sv:
+    - Gör en intressentanalys – vems problem är det, och vilka bör vara med och bygga trädet?
+    - Formulera ett kärnproblem som ett negativt tillstånd, utan inbyggd lösning.
+    - Bygg orsaksledet nedåt med frågan "varför?" och konsekvensledet uppåt med "vad leder det till?".
+    - Kontrollera logiken – är varje orsak tillräcklig och nödvändig för nivån ovanför, och är rutorna tillstånd och inte saknade åtgärder?
+    - Markera vad som är belagt, vad som är antaget och vad som behöver data.
+    - Vänd trädet till ett målträd och kontrollera att medel–mål-leden håller.
+    - Välj vilka grenar insatsen ska ta sig an, utifrån mandat, resurser och vad andra gör.
+  en:
+    - Do a stakeholder analysis – whose problem is it, and who should help build the tree?
+    - State a core problem as a negative state, with no built-in solution.
+    - Build the cause chain downwards by asking "why?" and the effect chain upwards by asking "what does this lead to?".
+    - Check the logic – is each cause sufficient and necessary for the level above, and are the boxes states rather than missing actions?
+    - Mark what is evidenced, what is assumed and what needs data.
+    - Turn the tree into an objectives tree and check that the means–ends links hold.
+    - Choose which branches the intervention will address, based on mandate, resources and what others are doing.
+examples:
+  - context: public
+    title:
+      sv: Ungdomar som varken arbetar eller studerar
+      en: Young people not in employment, education or training
+    text:
+      sv: En kommuns arbetsmarknadsenhet bygger ett problemträd kring kärnproblemet "många unga 16–24 år varken arbetar eller studerar". Orsaksledet visar ofullständiga gymnasiestudier, psykisk ohälsa och brist på kontakter med arbetsgivare; konsekvensledet visar försörjningsstöd och utanförskap. Rutan "det saknas en jobbcoach" skrivs om till ett tillstånd. Målträdet visar att kommunen kan påverka två grenar själv men behöver regionen för psykisk hälsa. (Fiktivt exempel.)
+      en: A municipal labour-market unit builds a problem tree around the core problem "many young people aged 16–24 neither work nor study". The cause chain shows incomplete upper secondary education, mental ill-health and few contacts with employers; the effect chain shows social assistance and exclusion. The box "there is no job coach" is rewritten as a state. The objectives tree shows that the municipality can influence two branches itself but needs the region for mental health. (Fictional example.)
+  - context: general
+    title:
+      sv: Låg användning av en ny tjänst
+      en: Low uptake of a new service
+    text:
+      sv: Ett företag bygger ett problemträd kring "få kunder använder självbetjäningsportalen". Teamet upptäcker att hälften av rutorna är lösningar ("ingen app", "ingen kampanj") och skriver om dem till tillstånd ("kunderna vet inte att portalen finns", "inloggningen tar lång tid"). Det ändrar vilka åtgärder som prioriteras.
+      en: A company builds a problem tree around "few customers use the self-service portal". The team finds that half the boxes are solutions ("no app", "no campaign") and rewrites them as states ("customers do not know the portal exists", "logging in takes a long time"). This changes which actions are prioritised.
+limitations:
+  sv:
+    - Trädet visar orsaker som raka led och döljer återkopplingar och samverkan mellan orsaker.
+    - Det förutsätter ett kärnproblem som parterna är ense om; vid oenighet behövs problemformulering först.
+    - Ett träd byggt i en workshop speglar deltagarnas föreställningar, inte nödvändigtvis data.
+    - Trädet säger inget om hur stor betydelse varje orsak har.
+    - Vid wicked problems kan trädet ge en falsk känsla av att problemet är avgränsat.
+  en:
+    - The tree shows causes as straight chains and hides feedback and interaction between causes.
+    - It assumes a core problem the parties agree on; if they disagree, problem framing is needed first.
+    - A tree built in a workshop reflects the participants' beliefs, not necessarily the data.
+    - The tree says nothing about how much each cause matters.
+    - For wicked problems the tree can give a false sense that the problem is bounded.
+misreadings:
+  sv:
+    - "\"Varje ruta ska vara något som saknas.\" Rutor som \"brist på X\" bygger in lösningen X; skriv vad som är fel i dag."
+    - "\"Ett färdigt träd visar orsakerna.\" Det visar antagna orsaker som ska prövas."
+    - "\"Problemträd och fiskbensdiagram är samma sak.\" Fiskbenet sorterar möjliga orsaker till ett utfall i kategorier; problemträdet ordnar orsaker och konsekvenser i nivåer och vänds till ett målträd."
+    - "\"Man ska angripa alla rötter.\" Målträdet används för att välja de grenar man har mandat och resurser för."
+  en:
+    - "\"Each box should be something missing.\" Boxes like \"lack of X\" build in the solution X; write what is wrong today."
+    - "\"A finished tree shows the causes.\" It shows assumed causes to be tested."
+    - "\"Problem trees and fishbone diagrams are the same.\" A fishbone sorts possible causes of an outcome into categories; a problem tree arranges causes and effects in levels and is turned into an objectives tree."
+    - "\"You must tackle every root.\" The objectives tree is used to choose the branches you have the mandate and resources for."
+complementary:
+  - method: problem-framing
+    why:
+      sv: Först, för att få ett kärnproblem som inte är en lösning i förklädnad.
+      en: First, to get a core problem that is not a solution in disguise.
+  - method: five-whys
+    why:
+      sv: För att fördjupa en enskild orsaksgren när en konkret händelse ska förklaras.
+      en: To deepen a single cause branch when a specific incident needs explaining.
+  - method: systems-thinking
+    why:
+      sv: När orsakerna påverkar varandra i återkopplingar som trädet inte kan visa.
+      en: When causes influence each other in feedback loops the tree cannot show.
+  - method: theory-of-change
+    why:
+      sv: Efteråt, för att göra målträdet till en prövbar förändringsteori med antaganden och indikatorer.
+      en: Afterwards, to turn the objectives tree into a testable theory of change with assumptions and indicators.
+skills: [problem-framing, utredningsmetodik]
+sources: [gtz-1997-zopp, ec-2004-project-cycle-management, gasper-2000-logframe]
+reading: [dery-1984-problem-definition]
+example_prompts:
+  sv:
+    - Bygg ett problemträd kring "för många elever lämnar grundskolan utan behörighet".
+    - Granska vårt problemträd – är rutorna tillstånd eller lösningar?
+    - Vänd det här problemträdet till ett målträd.
+  en:
+    - Build a problem tree for high staff turnover in our contact centre.
+    - Check the logic of this problem tree and mark what is assumed.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

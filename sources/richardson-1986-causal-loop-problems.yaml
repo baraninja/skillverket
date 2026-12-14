@@ -1,0 +1,16 @@
+id: richardson-1986-causal-loop-problems
+title: Problems with causal-loop diagrams
+author_org: George P. Richardson – System Dynamics Review 2(2), 158–170
+url: https://doi.org/10.1002/sdr.4260020207
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '1986'
+version: null
+license_or_reuse: Copyrighted article – paraphrase with reference
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [systems-thinker]
+supports_claims:
+- The usual definitions of positive and negative links in causal loop diagrams are inconsistent once stocks (accumulations) are involved; causal loop diagrams hide the stock-and-flow structure that drives behaviour
+limitations: Abstract and bibliographic record checked in this session; full text not read.
+verification_status: partially-verified

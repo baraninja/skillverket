@@ -4,6 +4,7 @@
 - UPSTREAM_SOURCES.md   – inventerade externa repositories och deras klassificering
 - THIRD_PARTY_NOTICES.md – attribution för externt material som faktiskt ingår i paketen
 - docs/katalog.md       – skills per kategori och status
+- docs/metodbibliotek.md – metoder per metodområde (ADR-0009)
 - docs/kompatibilitet.md – kompatibilitetsmatris per plattform
 """
 from __future__ import annotations
@@ -91,6 +92,30 @@ def katalog_md(records: list[dict]) -> str:
     return "\n".join(L)
 
 
+def method_library_md(records: list[dict]) -> str:
+    """docs/metodbibliotek.md: metoderna per område med kunskapsgrund och genomförande skills (ADR-0009)."""
+    tax = core.taxonomy()
+    ev = tax.get("method_evidence_types", {})
+    by_id = {r["id"]: r for r in records}
+    ms = core.methods()
+    L = [HEADER + "# Metodbiblioteket – Method Library", "",
+         f"{len(ms)} metoder i {len(tax.get('method_areas', []))} metodområden. Varje metod har en källa i `methods/<id>.yaml` "
+         "som webbplatsen, registret (`methods.json`) och verktygslådorna genereras från. Kolumnen Skill visar vilken skill som "
+         "genomför metoden; samma skill kan genomföra flera metoder. Se ADR-0009 och `docs/metodbibliotek/`.", ""]
+    for a in tax.get("method_areas", []):
+        am = core.area_methods(a["id"])
+        if not am:
+            continue
+        L += [f"## {a['sv']} – {a['en']}", "", f"Verktygslåda: `{a['id']}-toolbox`", "",
+              "| Metod | Method | Kunskapsgrund | Skill | Id |", "|---|---|---|---|---|"]
+        for m in am:
+            skills = ", ".join(f"`{x}`" + ("" if x in by_id else " (saknas i kanalen)") for x in m.get("skills") or [])
+            sec = "" if m.get("area") == a["id"] else " (även i området)"
+            L.append(f"| {m['name']['sv']}{sec} | {m['name']['en']} | {ev.get(m['evidence']['type'], {}).get('sv', m['evidence']['type'])} | {skills} | `{m['id']}` |")
+        L.append("")
+    return "\n".join(L)
+
+
 def compat_md(records: list[dict]) -> str:
     tax = core.taxonomy()
     plats = list(tax["platforms"])
@@ -120,4 +145,5 @@ def generate(skills: list[core.Skill], records: list[dict]):
     (core.ROOT / "UPSTREAM_SOURCES.md").write_text(upstream_md(), encoding="utf-8")
     (core.ROOT / "THIRD_PARTY_NOTICES.md").write_text(notices_md(skills), encoding="utf-8")
     (core.ROOT / "docs" / "katalog.md").write_text(katalog_md(records), encoding="utf-8")
+    (core.ROOT / "docs" / "metodbibliotek.md").write_text(method_library_md(records), encoding="utf-8")
     (core.ROOT / "docs" / "kompatibilitet.md").write_text(compat_md(records), encoding="utf-8")

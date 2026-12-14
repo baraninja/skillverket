@@ -1,0 +1,48 @@
+id: causal-layered-analysis
+version: 0.1.0
+name:
+  sv: Kausal skiktanalys och framtidstriangeln
+  en: Causal Layered Analysis
+summary:
+  sv: Analysera en fråga i fyra skikt – litania, systemorsaker, världsbild och myt – och kartlägg framtidens dragningskraft, nuets tryck och historiens tyngd, för att öppna för andra framtider och skiktade åtgärder.
+  en: Analyse an issue in four layers – litany, systemic causes, worldview and myth – and map the pull of the future, the push of the present and the weight of history, to open up other futures and layered actions.
+category: method-library
+tags: [causal layered analysis, CLA, kausal skiktanalys, futures triangle, framtidstriangeln, litany, litania, worldview, världsbild, metaphor, metafor, Inayatullah, foresight, framtidsanalys, critical futures]
+audiences: [utredare, analytiker, chefer, politiker, verksamhetsutvecklare, projektledare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör en kausal skiktanalys av den långa väntetiden till bygglov.
+  - Gör en framtidstriangel för kommunens vision om en fossilfri kollektivtrafik.
+  - Vilka metaforer ligger bakom hur vi talar om äldreomsorgen?
+  - Run a causal layered analysis on the debate about remote work.
+inputs:
+  - The issue or vision, and whose perspective
+  - Material on how the issue is described (documents, debate, quotes) (optional)
+  - Trends and data for the push of the present (optional)
+outputs:
+  - CLA table across layers and actor perspectives, alternative metaphor and back-up path
+  - Layered actions (short, medium and long term)
+  - Futures triangle with pull, push, weight, interplay and room to act
+  - Workshop facilitation plan
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: General foresight support. Worldview and metaphor readings are interpretations to test with those concerned, not findings; the skill does not attribute views to named people or organisations without support in the material.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [inayatullah-1998-causal-layered-analysis, inayatullah-2004-cla-reader, inayatullah-2008-six-pillars, inayatullah-2023-futures-triangle-origins]
+upstream: []
+related: [scenarioanalys, omvarldsanalys, three-horizons, systems-thinker, problem-framing, rotorsaksanalys, causal-reasoning-reviewer, workshopdesign]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Implements causal layered analysis and the futures triangle."}

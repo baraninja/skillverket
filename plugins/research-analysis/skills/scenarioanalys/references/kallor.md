@@ -32,5 +32,22 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Begreppet svaga signaler introducerades av Ansoff som ett sätt att förbereda organisationer för strategiska överraskningar
   - Begränsning: Bekräftat via tidskriftens sida och citeringar; fulltexten lästes inte. Ursprungligen skrivet för företag.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
+- **Futures under glass: a recipe for people who hate to predict**, Futures 22(8), 1990. John B. Robinson, Futures 22(8), 820–842 (1990) – https://doi.org/10.1016/0016-3287(90)90018-D
+  - Stöder: Robinson sets out a stepwise backcasting method – objectives, goals and constraints, description of the present system, exogenous variables, scenario construction and analysis of impacts
+  - Stöder: Backcasting is explicitly normative and is concerned with how desirable futures can be attained, not with which futures are likely
+  - Begränsning: Full text not read; step structure confirmed via secondary descriptions.
+  - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Gäller version 0.1.0 (2026-12-11).
+## Etablerad praxis
+
+- **Scenarios: Uncharted Waters Ahead; Scenarios: Shooting the Rapids**, HBR September–October 1985 and November–December 1985. Pierre Wack, Harvard Business Review 63(5) and 63(6) (1985) – https://hbr.org/1985/09/scenarios-uncharted-waters-ahead
+  - Stöder: Pierre Wack, head of business environment in Royal Dutch/Shell's group planning 1971–1981, described how Shell developed scenarios in the early 1970s that helped it prepare for the 1973 oil crisis
+  - Stöder: Wack argued that scenarios are useful only when they change decision-makers' mental models ("microcosms"), not when they merely present alternative forecasts
+  - Begränsning: Practitioner account by an insider; Shell's success story is retrospective and not an evaluation. HBR is a practitioner journal rather than a peer-reviewed research journal.
+- **Scenarios: The Art of Strategic Conversation**, 1st edition 1996; 2nd edition 2005. Kees van der Heijden, John Wiley & Sons (1996)
+  - Stöder: Scenarios can be used as a set of test conditions ("wind tunnels") in which an existing strategy or business idea is assessed for how well it performs in each possible future
+  - Stöder: Scenario work is part of a "strategic conversation" in the organisation; its value lies in shared learning and changed mental models
+  - Begränsning: Book not read in this session; the wind-tunnel use is confirmed via secondary scenario literature (e.g. Rowland & Spaniol 2022 retrospective review). Draws on Shell practice.
+  - Verifieringsstatus: partially-verified – kontrollera uppgiften.
+
+Gäller version 0.2.0 (2026-12-13).

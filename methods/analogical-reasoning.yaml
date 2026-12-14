@@ -1,0 +1,131 @@
+id: analogical-reasoning
+area: creativity-innovation
+name:
+  sv: Analogiskt resonerande
+  en: Analogical reasoning
+aka: [analogical reasoning, analogier, structure-mapping, strukturlikhet, near and far analogies]
+summary:
+  sv: Hitta lösningar genom att leta efter områden där ett problem med samma struktur redan har lösts, och överför lösningsprincipen – inte ytan – till det egna problemet.
+  en: Find solutions by looking for fields where a problem with the same structure has already been solved, and transfer the solution principle – not the surface – to your own problem.
+evidence:
+  type: empirical
+  note:
+    sv: Analogiskt tänkande är ett av de mest studerade områdena inom kognitionspsykologin. Gentners teori om strukturavbildning (1983) har stöd i många experiment som visar att människor bedömer analogier efter likhet i relationer, inte i ytdrag. Gick och Holyoak (1980, 1983) visade att människor sällan använder en relevant analogi spontant, men att en ledtråd eller att jämföra två exempel ökar överföringen kraftigt. Stödet gäller hur analogier fungerar i tänkandet; att använda analogier som en idémetod i organisationer är rimligt grundat men inte prövat i jämförande fältstudier.
+    en: Analogical thinking is one of the most studied areas in cognitive psychology. Gentner's structure-mapping theory (1983) is supported by many experiments showing that people judge analogies by similarity of relations, not surface features. Gick and Holyoak (1980, 1983) showed that people rarely use a relevant analogy spontaneously, but that a hint, or comparing two examples, greatly increases transfer. The support concerns how analogies work in thinking; using analogies as an ideation method in organisations is well grounded but untested in comparative field studies.
+origin:
+  sv: Analogier har använts i vetenskap och filosofi sedan antiken. Den moderna forskningen tog fart med Dedre Gentners teori om strukturavbildning (Structure-mapping, Cognitive Science 1983) och Mary Gick och Keith Holyoaks experiment om analogisk problemlösning (Cognitive Psychology 1980 och 1983), där deltagare skulle lösa Dunckers strålningsproblem med hjälp av en berättelse om en fästning.
+  en: Analogies have been used in science and philosophy since antiquity. Modern research took off with Dedre Gentner's structure-mapping theory (Cognitive Science, 1983) and Mary Gick and Keith Holyoak's experiments on analogical problem solving (Cognitive Psychology, 1980 and 1983), in which participants had to solve Duncker's radiation problem with the help of a story about a fortress.
+what:
+  sv: |
+    En analogi säger att två saker liknar varandra i hur delarna hänger ihop, inte i hur de ser ut. Ett blodomlopp och ett vattenledningsnät har olika material men liknande relationer: en pump, ett tryck, förgreningar, motstånd.
+
+    Som idémetod går den till så här: beskriv problemets struktur abstrakt (till exempel "en begränsad resurs måste nå många utspridda mottagare vid olika tider"), sök områden där samma struktur har lösts, och för över lösningsprincipen. **Nära analogier** kommer från liknande områden (en annan kommun, en annan klinik) och är lätta att överföra men ger sällan nytt. **Avlägsna analogier** kommer från helt andra områden (logistik, biologi, spel) och kan ge mer nya idéer men kräver mer arbete för att se om strukturen verkligen stämmer.
+  en: |
+    An analogy says that two things are alike in how their parts relate, not in how they look. A circulatory system and a water network are made of different materials but have similar relations: a pump, pressure, branching, resistance.
+
+    As an ideation method it works like this: describe the problem's structure abstractly (for example "a limited resource must reach many scattered recipients at different times"), search for fields where the same structure has been solved, and transfer the solution principle. **Near analogies** come from similar fields (another municipality, another clinic) and are easy to transfer but rarely give anything new. **Far analogies** come from entirely different fields (logistics, biology, games) and can give newer ideas but require more work to check whether the structure really matches.
+theory:
+  sv: |
+    Enligt strukturavbildningsteorin består en analogi av en avbildning från en källdomän till en måldomän där relationer, inte egenskaper hos objekten, förs över. Människor föredrar avbildningar där relationerna hänger ihop i ett system (systematicitetsprincipen). Forskningen visar också att det svåra är att *hitta* analogin: vi minns och väljer källor efter ytlikhet, medan användbara analogier ofta bara liknar problemet i strukturen. Att jämföra flera exempel och formulera det gemensamma mönstret hjälper överföringen.
+  en: |
+    According to structure-mapping theory, an analogy is a mapping from a source domain to a target domain in which relations, not properties of objects, are carried over. People prefer mappings in which the relations fit together in a system (the systematicity principle). Research also shows that the hard part is *finding* the analogy: we recall and choose sources by surface similarity, while useful analogies often resemble the problem only in structure. Comparing several examples and stating the shared pattern helps transfer.
+when:
+  sv:
+    - Ett problem har fastnat och ni misstänker att någon annan redan har löst något liknande.
+    - Ni vill lära av andra verksamheter men utan att kopiera lösningar som inte passar.
+    - Ni vill pröva om en lösning från ett annat område verkligen går att överföra.
+  en:
+    - A problem is stuck and you suspect someone else has already solved something similar.
+    - You want to learn from other organisations without copying solutions that do not fit.
+    - You want to test whether a solution from another field can really be transferred.
+not_when:
+  sv:
+    - Analogin används som bevis – en analogi kan ge idéer och förklara, men den visar inte att något stämmer.
+    - Det viktiga i problemet är just det som skiljer det från källan, till exempel rättsliga krav eller rättigheter.
+    - Ni behöver belagd kunskap om vad som fungerar; sök då forskning om effekter.
+  en:
+    - The analogy is used as proof – an analogy can generate ideas and explain, but it does not show that something is true.
+    - What matters in the problem is exactly what distinguishes it from the source, such as legal requirements or rights.
+    - You need established knowledge of what works; then look for research on effects.
+steps:
+  sv:
+    - Beskriv problemet konkret och sedan abstrakt, som en struktur av relationer och mål utan ord från den egna branschen.
+    - Sök källor – först nära (liknande verksamheter), sedan avlägsna (andra branscher, naturen, historien). Ta fram flera.
+    - Kartlägg för varje källa hur relationerna motsvarar varandra – vad svarar mot vad?
+    - Pröva skillnaderna – var bryter analogin samman, och spelar det roll för lösningen?
+    - Formulera den överförda lösningsprincipen och anpassa den till det egna sammanhanget.
+    - Bedöm förslagen separat och pröva dem i liten skala.
+  en:
+    - Describe the problem concretely, then abstractly, as a structure of relations and goals without words from your own field.
+    - Search for sources – first near (similar organisations), then far (other industries, nature, history). Find several.
+    - For each source, map how the relations correspond – what corresponds to what?
+    - Test the differences – where does the analogy break down, and does it matter for the solution?
+    - State the transferred solution principle and adapt it to your own context.
+    - Evaluate the proposals separately and test them on a small scale.
+examples:
+  - context: public
+    title:
+      sv: Hemtjänstens planering och flygbolagens bemanning
+      en: Home-care scheduling and airline crew planning
+    text:
+      sv: En kommun har svårt att planera hemtjänstens besök när sjukfrånvaron varierar. Strukturen – många uppdrag på olika platser, begränsad personal, krav på kontinuitet och oförutsedda bortfall – liknar planering av flygbesättningar. Den överförda principen blir en liten reserv som planeras in i förväg i stället för akut omplanering. Analogin bryter samman i en viktig punkt – brukare har rätt till kontinuitet i vem som kommer, vilket måste vägas in. (Fiktivt exempel.)
+      en: A municipality struggles to schedule home-care visits when sickness absence varies. The structure – many tasks in different places, limited staff, a requirement of continuity and unforeseen dropouts – resembles airline crew planning. The transferred principle is a small reserve planned in advance instead of emergency rescheduling. The analogy breaks down at one important point – clients are entitled to continuity in who visits, which must be weighed in. (Fictional example.)
+  - context: general
+    title:
+      sv: Köer och vattenflöden
+      en: Queues and water flows
+    text:
+      sv: Ett evenemangsföretag behöver hantera folkmassor vid utgångar. Analogin med vätskeflöden – smala passager skapar tryck, flöden kan delas upp – ger idén att sprida utgångarna i tid i stället för att bredda dörrarna.
+      en: An events company needs to manage crowds at exits. The analogy with fluid flows – narrow passages create pressure, flows can be split – gives the idea of spreading departures over time instead of widening the doors.
+limitations:
+  sv:
+    - En analogi kan vara vilseledande om ytlikhet förväxlas med strukturlikhet.
+    - Människor hittar sällan relevanta analogier spontant; metoden kräver aktiv sökning.
+    - Avlägsna analogier ger fler nya idéer men också fler som inte går att överföra.
+    - En analogi bevisar ingenting – den måste följas av prövning.
+  en:
+    - An analogy can mislead if surface similarity is mistaken for structural similarity.
+    - People rarely find relevant analogies spontaneously; the method requires active search.
+    - Far analogies give more novel ideas but also more that cannot be transferred.
+    - An analogy proves nothing – it must be followed by testing.
+misreadings:
+  sv:
+    - "\"Det fungerade i ett annat land, alltså fungerar det här.\" Det är ett analogiargument som kräver att de relevanta förhållandena liknar varandra."
+    - Att något ser likt ut betyder inte att det fungerar likt.
+    - Benchmarking är inte detsamma som analogiskt resonerande; det jämför ofta prestation, inte struktur.
+  en:
+    - "\"It worked in another country, so it will work here.\" That is an argument from analogy which requires the relevant conditions to be similar."
+    - Looking alike does not mean working alike.
+    - Benchmarking is not the same as analogical reasoning; it often compares performance, not structure.
+complementary:
+  - method: concept-blending
+    why:
+      sv: När två områden ska föras samman till något nytt snarare än att en lösning ska överföras.
+      en: When two fields are to be combined into something new rather than a solution transferred.
+  - method: first-principles-reasoning
+    why:
+      sv: För att beskriva problemets struktur abstrakt innan ni letar efter källor.
+      en: To describe the problem's structure abstractly before searching for sources.
+  - method: triz
+    why:
+      sv: TRIZ uppfinningsprinciper är i praktiken en samling lösningsanalogier för motsättningar.
+      en: TRIZ's inventive principles are in effect a collection of solution analogies for contradictions.
+  - method: causal-inference-review
+    why:
+      sv: När ett förslag motiveras med att "det fungerade där" och ni behöver pröva om effekten går att överföra.
+      en: When a proposal is justified by "it worked there" and you need to test whether the effect can transfer.
+skills: [analogical-reasoning]
+sources: [gentner-1983-structure-mapping, gick-holyoak-1980-analogical-problem-solving, gick-holyoak-1983-schema-induction]
+example_prompts:
+  sv:
+    - Vilka andra verksamheter har löst ett problem som liknar vår vårdköstruktur? Pröva analogierna.
+    - Hjälp oss hitta avlägsna analogier för att minska matsvinnet i skolköken.
+  en:
+    - Find near and far analogies for our problem of matching volunteers to tasks, and check where each breaks down.
+    - Is this analogy with airline safety culture actually valid for hospitals?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

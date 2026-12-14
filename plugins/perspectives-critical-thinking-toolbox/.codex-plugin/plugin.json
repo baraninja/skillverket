@@ -1,0 +1,16 @@
+{
+  "name": "perspectives-critical-thinking-toolbox",
+  "version": "0.1.0",
+  "description": "Review reasoning, arguments and evidence from several perspectives – clarity, evidence, causality, falsifiability, counter-arguments, system effects and ethics.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket Method Library: Perspectives & Critical Thinking",
+    "shortDescription": "Review reasoning, arguments and evidence from several perspectives – clarity, evidence, causality, falsifiability, counter-arguments, system effects and ethics.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

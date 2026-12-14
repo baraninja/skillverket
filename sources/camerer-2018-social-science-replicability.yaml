@@ -1,0 +1,18 @@
+id: camerer-2018-social-science-replicability
+title: Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015
+author_org: Camerer, C. F., Dreber, A., Holzmeister, F. et al. – Nature Human Behaviour 2(9), 637–644
+url: https://doi.org/10.1038/s41562-018-0399-z
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2018'
+version: null
+license_or_reuse: Journal article – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [replication-reviewer]
+supports_claims:
+- Replicated 21 systematically selected experimental social-science studies published in Nature and Science 2010–2015, with larger samples than the originals
+- Between 12 and 14 of the 21 replicated, depending on the indicator used
+- Researchers' predictions in prediction markets and surveys were strongly related to which studies replicated
+limitations: Small set of high-profile studies; abstract-level results checked in this session.
+verification_status: partially-verified

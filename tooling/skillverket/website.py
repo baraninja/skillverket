@@ -29,11 +29,16 @@ BASE_URL = "https://skillverket.se"  # produktionsdomän; används för kanonisk
 LANG = "sv"
 E = html.escape
 
-NAV = [("katalog/index.html", "nav_catalog", "Katalog"), ("verktygslador/index.html", "nav_kits", "Verktygslådor"),
+NAV = [("metodbibliotek/index.html", "nav_methods", "Metodbiblioteket"), ("katalog/index.html", "nav_catalog", "Katalog"), ("verktygslador/index.html", "nav_kits", "Verktygslådor"),
        ("galleri/index.html", "nav_gallery", "Galleri"), ("plattformar/index.html", "nav_install", "Installera"),
        ("kvalitet/index.html", "nav_quality", "Kvalitet"), ("administrator/index.html", "nav_it", "För IT"),
        ("roadmap/index.html", "nav_roadmap", "Roadmap"), ("bidra/index.html", "nav_contribute", "Bidra"),
        ("om/index.html", "about_link", "Om Skillverket")]
+
+# Engelska sidor (Metodbiblioteket, ADR-0009). Övriga sidor finns bara på svenska och märks så i menyn.
+NAV_EN = [("en/method-library/index.html", "nav_methods", "Method Library"), ("katalog/index.html", "nav_catalog_sv", "Skill catalogue (Swedish)"),
+          ("verktygslador/index.html", "nav_kits_sv", "Toolboxes (Swedish)"), ("plattformar/index.html", "nav_install_sv", "Install (Swedish)"),
+          ("en/index.html", "about_link", "About Skillverket")]
 
 OFFICE_APPS = {"m365-powerpoint": "PowerPoint", "m365-excel": "Excel", "m365-word": "Word"}
 GALLERY_DIR = core.ROOT / "website" / "gallery"
@@ -156,16 +161,25 @@ def md(text: str, shift: int = 1) -> str:
 
 # ---------------------------------------------------------------- layout
 
-def page(title: str, body: str, depth: int, current: str = "", description: str = "", rel: str = "", full: bool = False) -> str:
+def _url(rel: str) -> str:
+    return f"{BASE_URL}/{rel[:-len('index.html')] if rel.endswith('index.html') else rel}"
+
+
+def page(title: str, body: str, depth: int, current: str = "", description: str = "", rel: str = "", full: bool = False,
+         lang: str = LANG, alt: dict | None = None) -> str:
+    """En sida. ``lang`` styr gränssnittets språk; ``alt`` = {språk: relativ sökväg} för språkversioner (hreflang)."""
     up = "../" * depth
-    url = f"{BASE_URL}/{rel[:-len('index.html')] if rel.endswith('index.html') else rel}"
-    st = strings()
+    url = _url(rel)
+    st = strings(lang)
     nav = "".join(
-        f'<li><a href="{up}{href}"{" aria-current=\"page\"" if href == current else ""}>{E(S(key, label))}</a></li>' for href, key, label in NAV)
+        f'<li><a href="{up}{href}"{" aria-current=\"page\"" if href == current else ""}>{E(S(key, label, lang))}</a></li>' for href, key, label in (NAV_EN if lang == "en" else NAV))
+    alt = alt or {}
+    hreflang = "".join(f'<link rel="alternate" hreflang="{E(l)}" href="{E(_url(r))}">\n' for l, r in sorted({lang: rel, **alt}.items())) if alt else ""
+    switch = "".join(f'<a class="lang-switch" href="{up}{E(r)}" hreflang="{E(l)}" lang="{E(l)}">{"English" if l == "en" else "Svenska"}</a>' for l, r in alt.items() if l != lang)
     desc = E(description or loc(core.project()["description"]))
     js_strings = {k: v for k, v in st["ui"].items() if not k.startswith("footer_")}
     content = body if full else f'<div class="wrap page">{body}</div>'
-    year_note = E(S("generated"))
+    year_note = E(S("generated", "", lang))
     return f"""<!DOCTYPE html>
 <html lang="{E(st['lang'])}" data-assets="{up}assets/" data-sprite="{asset(up, 'icons.svg')}">
 <head>
@@ -174,7 +188,7 @@ def page(title: str, body: str, depth: int, current: str = "", description: str 
 <title>{E(title)} – Skillverket</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{E(url)}">
-<meta property="og:type" content="website">
+{hreflang}<meta property="og:type" content="website">
 <meta property="og:site_name" content="Skillverket">
 <meta property="og:locale" content="{E(st['locale'])}">
 <meta property="og:title" content="{E(title)} – Skillverket">
@@ -193,14 +207,14 @@ def page(title: str, body: str, depth: int, current: str = "", description: str 
 <script src="{asset(up, 'theme.js')}"></script>
 </head>
 <body>
-<a class="skip" href="#innehall">{E(S("skip"))}</a>
+<a class="skip" href="#innehall">{E(S("skip", "", lang))}</a>
 <header class="site"><div class="wrap">
-<a class="brand" href="{up}index.html" aria-label="Skillverket – startsidan">{design.logo_inline(30)}<span>Skillverket</span></a>
-<nav class="main" id="huvudmeny" aria-label="{E(S('nav_label'))}"><ul>{nav}</ul></nav>
-<div class="hdr-actions">
-<a class="icon-btn" href="{up}katalog/index.html" aria-label="{E(S('search_label'))}">{design.icon("search", 20)}</a>
-<button type="button" class="icon-btn theme-toggle" hidden aria-label="{E(S('theme_to_dark'))}">{design.icon("sun", 20, "ico i-sun")}{design.icon("moon", 20, "ico i-moon")}</button>
-<button type="button" class="icon-btn menu-toggle" aria-expanded="false" aria-controls="huvudmeny" aria-label="{E(S('menu_open'))}">{design.icon("menu", 22)}</button>
+<a class="brand" href="{up}{"en/index.html" if lang == "en" else "index.html"}" aria-label="{"Skillverket – home" if lang == "en" else "Skillverket – startsidan"}">{design.logo_inline(30)}<span>Skillverket</span></a>
+<nav class="main" id="huvudmeny" aria-label="{E(S('nav_label', '', lang))}"><ul>{nav}</ul></nav>
+<div class="hdr-actions">{switch}
+<a class="icon-btn" href="{up}{"en/method-library/index.html" if lang == "en" else "katalog/index.html"}" aria-label="{E(S('search_label', '', lang))}">{design.icon("search", 20)}</a>
+<button type="button" class="icon-btn theme-toggle" hidden aria-label="{E(S('theme_to_dark', '', lang))}">{design.icon("sun", 20, "ico i-sun")}{design.icon("moon", 20, "ico i-moon")}</button>
+<button type="button" class="icon-btn menu-toggle" aria-expanded="false" aria-controls="huvudmeny" aria-label="{E(S('menu_open', '', lang))}">{design.icon("menu", 22)}</button>
 </div>
 </div></header>
 <main id="innehall">
@@ -208,18 +222,34 @@ def page(title: str, body: str, depth: int, current: str = "", description: str 
 </main>
 <footer class="site"><div class="wrap">
 <div class="cols">
-<div><a class="brand" href="{up}index.html">{design.logo_inline(28)}<span>Skillverket</span></a><p>{E(S("footer_about"))}</p></div>
-<div><h2>{E(S("footer_explore"))}</h2><ul><li><a href="{up}katalog/index.html">Katalog</a></li><li><a href="{up}verktygslador/index.html">Verktygslådor</a></li><li><a href="{up}galleri/index.html">Galleri</a></li><li><a href="{up}roadmap/index.html">Roadmap</a></li></ul></div>
-<div><h2>{E(S("footer_use"))}</h2><ul><li><a href="{up}plattformar/index.html">Installera</a></li><li><a href="{up}administrator/index.html">För IT-administratörer</a></li><li><a href="{up}api/index.html">Maskinläsbart register (JSON)</a></li><li><a href="{up}designsystem/index.html">Designsystem</a></li></ul></div>
-<div><h2>{E(S("footer_project"))}</h2><ul><li><a href="{up}om/index.html">Om Skillverket</a></li><li><a href="{up}kvalitet/index.html">Kvalitet och transparens</a></li><li><a href="{up}bidra/index.html">Bidra</a></li><li><a href="https://github.com/{E(core.project()['github_repo'])}">Källkod på GitHub</a></li></ul></div>
+<div><a class="brand" href="{up}index.html">{design.logo_inline(28)}<span>Skillverket</span></a><p>{E(S("footer_about", "", lang))}</p></div>
+{footer_cols(up, lang)}
 </div>
-<div class="legal"><span>{E(S("licence_line"))}</span><span>{year_note}</span></div>
+<div class="legal"><span>{E(S("licence_line", "", lang))}</span><span>{year_note}</span></div>
 </div></footer>
 <script type="application/json" id="sv-i18n">{json.dumps(js_strings, ensure_ascii=False).replace("</", "<\\/")}</script>
 <script src="{asset(up, 'site.js')}" defer></script>
 </body>
 </html>
 """
+
+
+FOOTER = {
+    "sv": [("footer_explore", [("metodbibliotek/index.html", "Metodbiblioteket"), ("katalog/index.html", "Katalog"), ("verktygslador/index.html", "Verktygslådor"), ("galleri/index.html", "Galleri"), ("roadmap/index.html", "Roadmap")]),
+           ("footer_use", [("plattformar/index.html", "Installera"), ("administrator/index.html", "För IT-administratörer"), ("api/index.html", "Maskinläsbart register (JSON)"), ("designsystem/index.html", "Designsystem")]),
+           ("footer_project", [("om/index.html", "Om Skillverket"), ("kvalitet/index.html", "Kvalitet och transparens"), ("bidra/index.html", "Bidra"), ("@github", "Källkod på GitHub")])],
+    "en": [("footer_explore", [("en/method-library/index.html", "Method Library"), ("katalog/index.html", "Skill catalogue (Swedish)"), ("verktygslador/index.html", "Toolboxes (Swedish)")]),
+           ("footer_use", [("plattformar/index.html", "Install (Swedish)"), ("api/index.html", "Machine-readable register (JSON)")]),
+           ("footer_project", [("en/index.html", "About Skillverket"), ("kvalitet/index.html", "Quality and transparency (Swedish)"), ("@github", "Source code on GitHub")])],
+}
+
+
+def footer_cols(up: str, lang: str = LANG) -> str:
+    out = []
+    for key, links in FOOTER.get(lang, FOOTER["sv"]):
+        lis = "".join(f'<li><a href="{E("https://github.com/" + core.project()["github_repo"]) if h == "@github" else up + h}">{E(t)}</a></li>' for h, t in links)
+        out.append(f'<div><h2>{E(S(key, "", lang))}</h2><ul>{lis}</ul></div>')
+    return "\n".join(out)
 
 
 def page_head(title: str, lead: str = "", eyebrow: str = "", crumbs: list[tuple[str, str]] | None = None, extra: str = "") -> str:
@@ -383,6 +413,8 @@ def home(records, tax, cols, roadmap, demos, platform_pages: set[str]) -> str:
     tiers_used = [(loc(m), sum(1 for r in public if tier(r["status"], tax).get("id") == m["id"])) for m in tax["maturity_tiers"] if m["id"] != "planerad"]
     passed = sum(x["passed"] for x in runs)
     total_runs = sum(x["total"] for x in runs)
+    from . import methodsite
+    method_html = methodsite.home_section(records)
     gal = [d for d in demos if d["status"] == "ok" and d.get("previews")][:3]
     gal_html = ('<section class="section"><div class="wrap">' + section_head("Exempel på resultat", "Riktiga filer som skillsens skript har producerat – presentationer, kartor, diagram och dokument.", ("galleri/index.html", "Hela galleriet"))
                 + f'<ul class="gallery">{gallery_cards(gal, "")}</ul></div></section>') if gal else ""
@@ -402,7 +434,7 @@ def home(records, tax, cols, roadmap, demos, platform_pages: set[str]) -> str:
 </div></section>
 
 <section class="section" aria-label="Skillverket i siffror"><div class="wrap"><ul class="stats">{stat_html}</ul></div></section>
-
+{method_html}
 <section class="section"><div class="wrap">
 {section_head("Börja med din arbetsuppgift", "Beskriv vad du ska göra – katalogen hittar skills som passar.", ("katalog/index.html", "Öppna katalogen"))}
 <ul class="tasks">{task_html}</ul>
@@ -1098,11 +1130,11 @@ def build_site(records: list[dict], out: Path):
     srcs = core.sources()
     pages: list[str] = []
 
-    def write(rel, title, body, current="", desc="", full=False):
+    def write(rel, title, body, current="", desc="", full=False, lang=LANG, alt=None):
         depth = rel.count("/")
         p = site / rel
         p.parent.mkdir(parents=True, exist_ok=True)
-        p.write_text(page(title, body, depth, current, desc, rel, full), encoding="utf-8")
+        p.write_text(page(title, body, depth, current, desc, rel, full, lang, alt), encoding="utf-8")
         pages.append(rel)
 
     m365_path = out / "registry" / "m365-packages.json"
@@ -1120,6 +1152,8 @@ def build_site(records: list[dict], out: Path):
     write("verktygslador/index.html", "Verktygslådor", collections_page(cols, by_id, tax), "verktygslador/index.html")
     for c in cols:
         write(f"verktygslador/{c['id']}/index.html", loc(c), collection_page(c, by_id, tax, m365_index), "verktygslador/index.html", loc_field(c, "description"))
+    from . import methodsite
+    methodsite.build(write, records)   # Metodbiblioteket, svenska och engelska (ADR-0009)
     write("roadmap/index.html", "Roadmap", roadmap_page(roadmap, tax), "roadmap/index.html")
     if GALLERY_DIR.exists():
         shutil.copytree(GALLERY_DIR, site / "galleri", ignore=shutil.ignore_patterns("logg.txt"))

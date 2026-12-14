@@ -149,6 +149,18 @@
       "category": "Productivity"
     },
     {
+      "name": "method-library",
+      "source": {
+        "source": "local",
+        "path": "./plugins/method-library"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
       "name": "skillverket-forvaltning",
       "source": {
         "source": "local",
@@ -285,6 +297,114 @@
       "source": {
         "source": "local",
         "path": "./plugins/kart-och-visualiseringslada"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "perspectives-critical-thinking-toolbox",
+      "source": {
+        "source": "local",
+        "path": "./plugins/perspectives-critical-thinking-toolbox"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "decision-making-toolbox",
+      "source": {
+        "source": "local",
+        "path": "./plugins/decision-making-toolbox"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "creativity-innovation-toolbox",
+      "source": {
+        "source": "local",
+        "path": "./plugins/creativity-innovation-toolbox"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "strategic-foresight-toolbox",
+      "source": {
+        "source": "local",
+        "path": "./plugins/strategic-foresight-toolbox"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "problem-diagnosis-toolbox",
+      "source": {
+        "source": "local",
+        "path": "./plugins/problem-diagnosis-toolbox"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "learning-knowledge-toolbox",
+      "source": {
+        "source": "local",
+        "path": "./plugins/learning-knowledge-toolbox"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "negotiation-collaboration-toolbox",
+      "source": {
+        "source": "local",
+        "path": "./plugins/negotiation-collaboration-toolbox"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "organizational-thinking-toolbox",
+      "source": {
+        "source": "local",
+        "path": "./plugins/organizational-thinking-toolbox"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "scientific-methods-toolbox",
+      "source": {
+        "source": "local",
+        "path": "./plugins/scientific-methods-toolbox"
       },
       "policy": {
         "installation": "AVAILABLE",

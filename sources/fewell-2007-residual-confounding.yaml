@@ -1,0 +1,17 @@
+id: fewell-2007-residual-confounding
+title: 'The impact of residual and unmeasured confounding in epidemiologic studies: a simulation study'
+author_org: Zoe Fewell, George Davey Smith & Jonathan A. C. Sterne, American Journal of Epidemiology 166(6):646–655
+url: https://doi.org/10.1093/aje/kwm165
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2007'
+version: null
+license_or_reuse: Journal article – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- causal-reasoning-reviewer
+supports_claims:
+- Simulations show that residual confounding (from imperfectly measured confounders) and unmeasured confounding alone can produce associations of the size often reported in observational studies
+limitations: Simulation study; the size of bias in a real study depends on its specific confounders and measurement.
+verification_status: verified

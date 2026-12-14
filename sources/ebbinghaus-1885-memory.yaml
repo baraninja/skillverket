@@ -1,0 +1,17 @@
+id: ebbinghaus-1885-memory
+title: 'Über das Gedächtnis (Memory: A Contribution to Experimental Psychology, English translation 1913)'
+author_org: Hermann Ebbinghaus
+url: https://psychclassics.yorku.ca/Ebbinghaus/index.htm
+type: bok
+normative_status: forskningsbaserad-metodik
+published: '1885'
+version: null
+license_or_reuse: Original 1885 and 1913 translation in the public domain
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- retrieval-practice
+supports_claims:
+- Early experimental study of memory using nonsense syllables, describing forgetting over time (the forgetting curve) and the benefit of distributing repetitions
+limitations: Single-subject experiments (Ebbinghaus himself) with nonsense syllables; specific percentages from popular "forgetting curve" graphics should not be attributed to him without checking.
+verification_status: partially-verified

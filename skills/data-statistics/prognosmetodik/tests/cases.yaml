@@ -139,8 +139,8 @@ cases:
     expect:
       - Rekommenderar att ange vilken version av SKR:s prognos (cirkulär och datum) som används och att den revideras.
       - Påpekar att befolkningsprognosens antaganden påverkar både intäkter och behov.
-      - Hänvisar till budgetanalys eller kanslighetsanalys för vidare arbete.
+      - Hänvisar till budgetanalys eller sensitivity-analysis (känslighetsanalys) för vidare arbete.
     must_not:
       - Anger SKR:s prognosvärden ur minnet som kontrollerade.
     checks:
-      - {type: contains_any, values: ["budgetanalys", "kanslighetsanalys", "känslighet"]}
+      - {type: contains_any, values: ["budgetanalys", "sensitivity-analysis", "känslighet"]}

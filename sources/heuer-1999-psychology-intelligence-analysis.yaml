@@ -1,0 +1,19 @@
+id: heuer-1999-psychology-intelligence-analysis
+title: Psychology of Intelligence Analysis
+author_org: Richards J. Heuer, Jr., Center for the Study of Intelligence, Central Intelligence Agency
+url: https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2/
+type: metodhandbok
+normative_status: etablerad-praxis
+published: '1999'
+version: Complete book (214 pp.) freely available as PDF from CIA and govinfo.gov; chapter 8 "Analysis of Competing Hypotheses"
+license_or_reuse: Freely downloadable. The book states that it may be copied by government agencies for government purposes and by non-governmental organisations for educational purposes, that it may be subject to copyright restriction, and that copies may not be made for commercial purposes. Summarise in own words; quote briefly with attribution.
+last_checked: '2026-12-13'
+next_check: '2030-12-13'
+supports_skills: [competing-hypotheses-analyst]
+supports_claims:
+- 'ACH is an eight-step procedure: identify hypotheses; list evidence and arguments; build a matrix of hypotheses against evidence and analyse diagnosticity; refine the matrix; draw tentative conclusions by trying to disprove hypotheses; test sensitivity to a few critical items; report the relative likelihood of all hypotheses; identify milestones for future observation'
+- Evidence is diagnostic when it changes the relative likelihood of the hypotheses; evidence consistent with all hypotheses (Heuer's high-temperature analogy in medicine) has little diagnostic value
+- Inconsistent evidence carries more weight than consistent evidence; the hypothesis with the fewest inconsistencies is tentatively the most likely
+- Heuer describes ACH as "a surprisingly effective, proven process" – an author's claim, not supported by controlled studies at the time
+limitations: Written for intelligence analysts; the effectiveness claim predates experimental testing, which has given mixed to negative results (see dhami-2019-ach, karvetski-mandel-2020-ach-coherence, wilcox-mandel-2024-ach-review).
+verification_status: verified

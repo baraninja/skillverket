@@ -1,0 +1,141 @@
+id: a3-problem-solving
+area: problem-diagnosis
+name:
+  sv: A3-problemlösning
+  en: A3 problem solving
+aka: [A3, A3 thinking, A3-rapport, A3 report, Toyota A3]
+summary:
+  sv: Lös ett problem genom att på ett enda ark berätta hela förloppet – bakgrund, nuläge, mål, orsaksanalys, motåtgärder, plan och uppföljning – och använd arket som underlag för dialog, handledning och förankring enligt PDCA.
+  en: Solve a problem by telling the whole story on a single sheet – background, current condition, goal, cause analysis, countermeasures, plan and follow-up – and use the sheet as a basis for dialogue, mentoring and agreement following PDCA.
+evidence:
+  type: practice
+  note:
+    sv: A3 är beprövad praxis från Toyota som spridits genom lean, bland annat i vården. Det finns metodlitteratur (Shook 2008; Sobek och Smalley 2008) och enstaka empiriska studier, till exempel aktionsforskning på ett sjukhus där det var förenat med bättre resultat att följa alla steg än att hoppa över några (Ghosh och Sobek 2015). Kontrollerade studier saknas. Forskning om den närliggande PDSA-cykeln i vården visar att metoderna ofta tillämpas ofullständigt (Taylor m.fl. 2014), vilket gör det svårt att avgöra vad metoden i sig åstadkommer.
+    en: A3 is established practice from Toyota that has spread through lean, including in health care. There is method literature (Shook 2008; Sobek & Smalley 2008) and a few empirical studies, for example action research in a hospital where following all steps was associated with better results than skipping some (Ghosh & Sobek 2015). Controlled studies are lacking. Research on the related PDSA cycle in health care shows that such methods are often applied incompletely (Taylor et al. 2014), which makes it hard to say what the method itself achieves.
+origin:
+  sv: A3-rapporten växte fram inom Toyota, där problem, förslag och lägesrapporter skrevs på ett pappersark i formatet A3 (297 × 420 mm). Den bygger på Toyotas kvalitetsarbete och PDCA-cykeln (planera, gör, studera/kontrollera, agera). John Shook, som arbetade på Toyota, beskrev A3 som en ledningsprocess för lärande i Managing to Learn (Lean Enterprise Institute, 2008). Durward Sobek och Art Smalley beskrev samma år i Understanding A3 Thinking sju grunddrag i A3-tänkandet och tre typer av A3 – problemlösning, förslag och lägesrapport.
+  en: The A3 report emerged within Toyota, where problems, proposals and status reports were written on a single A3 sheet (297 × 420 mm). It builds on Toyota's quality work and the PDCA cycle (plan, do, check/study, act). John Shook, who had worked at Toyota, described A3 as a management process for learning in Managing to Learn (Lean Enterprise Institute, 2008). In the same year Durward Sobek and Art Smalley described seven elements of A3 thinking and three types of A3 – problem-solving, proposal and status – in Understanding A3 Thinking.
+what:
+  sv: |
+    En A3 för problemlösning läses som en berättelse från vänster till höger. Vänster sida beskriver problemet: bakgrund (varför det spelar roll), nuläge (vad som faktiskt händer, gärna visat med data och en enkel bild), mål (vad som ska uppnås och hur det mäts) och analys (orsakerna till skillnaden mellan nuläge och mål). Höger sida beskriver lösningen: motåtgärder kopplade till orsakerna, en plan med vem, vad och när, och uppföljning (hur man ser om det fungerade och vad som görs då).
+
+    Arket är inte målet. Begränsningen till en sida tvingar fram prioritering och tydlighet, och arket används i samtal – med chef, handledare och de berörda – där varje ruta prövas med frågor innan beslut. Därför kallas det ofta A3-tänkande snarare än A3-mall.
+  en: |
+    A problem-solving A3 reads as a story from left to right. The left side describes the problem: background (why it matters), current condition (what is actually happening, ideally shown with data and a simple picture), goal (what is to be achieved and how it is measured) and analysis (the causes of the gap between current condition and goal). The right side describes the solution: countermeasures linked to the causes, a plan with who, what and when, and follow-up (how you will see whether it worked and what happens then).
+
+    The sheet is not the goal. The one-page limit forces prioritisation and clarity, and the sheet is used in conversation – with a manager, mentor and those affected – where each box is tested by questioning before a decision. That is why it is often called A3 thinking rather than an A3 template.
+theory:
+  sv: |
+    A3 är ett sätt att göra PDCA synligt: vänster sida och planen motsvarar planera, genomförandet gör, uppföljningen studera och de fortsatta åtgärderna agera. Sobek och Smalley beskriver sju grunddrag – en logisk tankeprocess, objektivitet, både resultat och process, syntes och visualisering, förankring, inre sammanhang och samstämmighet mellan A3:or, samt systemperspektiv. Shook betonar att A3 är ett verktyg för lärande och ledarskap: chefen handleder genom frågor i stället för att ge svaret.
+  en: |
+    A3 is a way of making PDCA visible: the left side and the plan correspond to plan, implementation to do, follow-up to check/study and further action to act. Sobek and Smalley describe seven elements – a logical thinking process, objectivity, both results and process, synthesis and visualisation, alignment, coherence within and consistency across A3s, and a systems viewpoint. Shook stresses that A3 is a tool for learning and leadership: the manager mentors by asking questions instead of giving the answer.
+when:
+  sv:
+    - Ett avgränsat verksamhetsproblem ska lösas och förankras hos flera parter – till exempel väntetider, fel i en rutin eller dubbelarbete.
+    - En chef eller förbättringsledare vill handleda medarbetare i strukturerad problemlösning.
+    - Ett förbättringsarbete behöver dokumenteras kortfattat och följas upp.
+  en:
+    - A bounded operational problem is to be solved and agreed with several parties – for example waiting times, errors in a routine or duplicated work.
+    - A manager or improvement lead wants to mentor staff in structured problem solving.
+    - An improvement effort needs to be documented concisely and followed up.
+not_when:
+  sv:
+    - Problemet är svårlöst, saknar gemensam formulering och berör många organisationer – arbeta med problemformulering först.
+    - Det handlar om en allvarlig händelse som kräver en formell händelseanalys – använd rotorsaksanalys.
+    - Det behövs ett omfattande beslutsunderlag med juridisk och ekonomisk analys.
+  en:
+    - The problem is wicked, lacks a shared formulation and involves many organisations – work on problem framing first.
+    - It concerns a serious incident requiring a formal incident analysis – use root cause analysis.
+    - A comprehensive decision basis with legal and economic analysis is needed.
+steps:
+  sv:
+    - Bakgrund – beskriv kort varför problemet spelar roll och för vem.
+    - Nuläge – gå och se, och beskriv vad som faktiskt händer med data och en enkel bild; skilj fakta från åsikter.
+    - Mål – ange vad som ska uppnås, hur det mäts och till när.
+    - Analys – ta reda på orsakerna till skillnaden mellan nuläge och mål, och pröva dem mot data.
+    - Motåtgärder – föreslå åtgärder som var och en kopplas till en orsak.
+    - Plan – vem gör vad och när, och vilka som behöver vara överens.
+    - Uppföljning – bestäm hur och när resultatet kontrolleras och vad som görs om målet inte nås.
+    - Använd arket i samtal med de berörda och med chef eller handledare, och revidera det innan beslut.
+  en:
+    - Background – briefly describe why the problem matters and to whom.
+    - Current condition – go and see, and describe what is actually happening with data and a simple picture; separate facts from opinions.
+    - Goal – state what is to be achieved, how it is measured and by when.
+    - Analysis – find the causes of the gap between current condition and goal, and test them against data.
+    - Countermeasures – propose actions that are each linked to a cause.
+    - Plan – who does what and when, and who needs to agree.
+    - Follow-up – decide how and when the result is checked and what happens if the goal is not met.
+    - Use the sheet in conversation with those affected and with a manager or mentor, and revise it before a decision.
+examples:
+  - context: public
+    title:
+      sv: Väntetid till provsvar i primärvården
+      en: Waiting time for test results in primary care
+    text:
+      sv: En vårdcentral får klagomål på att patienter inte får provsvar i tid. A3:an visar i nuläget att svaren kommer från labbet i tid men blir liggande i en gemensam inkorg, att målet är att alla svar ska vara hanterade inom två arbetsdagar, och att orsaken är att ingen roll äger inkorgen. Motåtgärden är att fördela ansvaret per dag och följa upp med en enkel räkning varje vecka. Arket diskuteras med läkare, sjuksköterskor och verksamhetschef innan det genomförs. (Fiktivt exempel.)
+      en: A primary care centre receives complaints that patients do not get test results on time. The A3 shows in the current condition that results arrive from the lab on time but sit in a shared inbox, that the goal is for all results to be handled within two working days, and that the cause is that no role owns the inbox. The countermeasure is to assign responsibility by day and follow up with a simple weekly count. The sheet is discussed with doctors, nurses and the unit manager before implementation. (Fictional example.)
+  - context: general
+    title:
+      sv: Returer i en webbutik
+      en: Returns in an online shop
+    text:
+      sv: Ett team använder A3 för att minska returer av en produkt. Nulägesanalysen visar att returerna gäller en storlek; orsaken visar sig vara en felaktig storleksguide. Motåtgärden är en ny guide, och uppföljningen efter fyra veckor visar om andelen returer minskat.
+      en: A team uses A3 to reduce returns of one product. The current-condition analysis shows that the returns concern one size; the cause turns out to be a faulty size guide. The countermeasure is a new guide, and follow-up after four weeks shows whether the share of returns has fallen.
+limitations:
+  sv:
+    - Utan ledarskap som handleder och ställer frågor blir A3 lätt en blankett att fylla i.
+    - Ett ark räcker inte för komplexa frågor med många aktörer och värdekonflikter.
+    - Orsaksanalysen på arket är ofta grund; allvarliga problem kräver en fördjupad rotorsaksanalys.
+    - Belägget för effekt är främst fallbeskrivningar och enskilda studier.
+    - Formatet bygger på att man kan "gå och se"; i verksamheter med sekretess eller utspridda flöden kräver det särskild planering.
+  en:
+    - Without leadership that mentors and asks questions, A3 easily becomes a form to fill in.
+    - One sheet is not enough for complex issues with many actors and value conflicts.
+    - The cause analysis on the sheet is often shallow; serious problems require a deeper root cause analysis.
+    - The evidence of effect is mainly case reports and single studies.
+    - The format relies on being able to "go and see"; in operations with confidentiality or dispersed flows this requires planning.
+misreadings:
+  sv:
+    - "\"A3 är en mall.\" Det är ett sätt att tänka och samtala; mallens rutor varierar mellan organisationer."
+    - "\"Arket ska vara klart innan man pratar med någon.\" Arket utvecklas i dialog med de berörda och med en handledare."
+    - "\"Motåtgärder är samma sak som lösningar.\" Ordet markerar att åtgärden är ett prövbart svar på en viss orsak som ska följas upp."
+    - "\"Man börjar med lösningen och fyller i resten.\" Om motåtgärden inte följer av analysen är arket inte färdigt."
+  en:
+    - "\"A3 is a template.\" It is a way of thinking and talking; the template's boxes vary between organisations."
+    - "\"The sheet should be finished before you talk to anyone.\" The sheet is developed in dialogue with those affected and with a mentor."
+    - "\"Countermeasures are the same as solutions.\" The word signals that the action is a testable response to a specific cause, to be followed up."
+    - "\"You start with the solution and fill in the rest.\" If the countermeasure does not follow from the analysis, the sheet is not finished."
+complementary:
+  - method: five-whys
+    why:
+      sv: För orsaksanalysen i A3:ans analysruta när orsaken behöver fördjupas.
+      en: For the cause analysis in the A3's analysis box when the cause needs to be deepened.
+  - method: problem-framing
+    why:
+      sv: Före A3:an, när det är oklart vilket problemet egentligen är.
+      en: Before the A3, when it is unclear what the problem actually is.
+  - method: theory-of-constraints
+    why:
+      sv: När problemet gäller flöde och kapacitet och det gäller att hitta var förbättringen gör mest nytta.
+      en: When the problem concerns flow and capacity and the task is to find where improvement does most good.
+  - method: pareto-analysis
+    why:
+      sv: För att i nulägesrutan visa var problemet är koncentrerat.
+      en: To show in the current-condition box where the problem is concentrated.
+skills: [a3-problem-solving]
+sources: [shook-2008-managing-to-learn, sobek-smalley-2008-understanding-a3, ghosh-sobek-2015-problem-solving-routine, taylor-2014-pdsa-review]
+reading: [radnor-osborne-2013-lean, ohno-1988-toyota-production-system]
+example_prompts:
+  sv:
+    - Hjälp mig skriva en A3 om att handläggningstiden för färdtjänst har ökat.
+    - Granska min A3 – hänger motåtgärderna ihop med orsakerna?
+    - Vilka frågor ska jag ställa som handledare till en medarbetare som skrivit en A3?
+  en:
+    - Draft an A3 for reducing missed hand-offs between night and day shifts.
+    - Review this A3 for logical flow from current condition to countermeasures.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

@@ -1,0 +1,46 @@
+id: design-thinking
+version: 0.1.0
+name:
+  sv: Designtänkande och tjänstedesign
+  en: Design Thinking
+summary:
+  sv: Utveckla tjänster utifrån hur de som berörs faktiskt upplever dem – upptäck, definiera, utveckla och pröva prototyper – och kontrollera att slutsatserna bygger på det som faktiskt observerats.
+  en: Develop services from how the people affected actually experience them – discover, define, develop and test prototypes – and check that conclusions rest on what was actually observed.
+category: method-library
+tags: [design thinking, designtänkande, service design, tjänstedesign, Double Diamond, dubbeldiamanten, human-centred design, människocentrerad design, prototyping, prototyp, user research, användarinsikt, how might we, design sprint, användarresa]
+audiences: [verksamhetsutvecklare, projektledare, digitaliseringsstrateger, chefer, utredare, kommunikatorer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hur kan vi använda designtänkande för att göra om vår e-tjänst för bygglov?
+  - Gör om de här intervjuanteckningarna till insikter och "hur kan vi"-frågor.
+  - Plan a design thinking process for redesigning our patient discharge information.
+  - Review our design sprint – does the problem statement follow from what we observed?
+inputs:
+  - Description of the service, problem and people affected
+  - Research notes, sprint outputs or prototype results (optional)
+outputs:
+  - Discovery, prototype and test plans
+  - Insights traced to evidence and "how might we" questions
+  - Sprint review with gaps and missing groups
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: Design support. Separates observation from interpretation, never invents user quotes or findings, flags accessibility, equal treatment and legal review. Prototype tests do not settle rights or prioritisation. Double Diamond is CC BY 4.0 (Design Council) – credit when used.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [simon-1969-sciences-of-artificial, rowe-1987-design-thinking, buchanan-1992-wicked-problems-design-thinking, design-council-double-diamond, brown-2008-design-thinking, micheli-2019-doing-design-thinking, iskander-2018-design-thinking-conservative, kimbell-2011-rethinking-design-thinking, mintrom-luetjens-2016-design-thinking-policymaking, dorst-2011-core-of-design-thinking]
+upstream: []
+related: [problem-framing, jobs-to-be-done, workshopdesign, intervjumetodik, tematisk-analys, effektutvardering, konsekvensanalys, processkartlaggning, tillganglighetsgranskning]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version. Implements the method entry design-thinking."}

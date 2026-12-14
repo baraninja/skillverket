@@ -5,6 +5,7 @@ lang: sv
 locale: sv_SE
 ui:
   site_tagline: Öppna arbetsmetoder för AI i offentlig sektor
+  nav_methods: Metodbiblioteket
   skip: Hoppa till innehållet
   nav_label: Huvudmeny
   menu_open: Öppna menyn

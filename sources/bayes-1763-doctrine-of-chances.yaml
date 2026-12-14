@@ -1,0 +1,16 @@
+id: bayes-1763-doctrine-of-chances
+title: An Essay towards Solving a Problem in the Doctrine of Chances
+author_org: Thomas Bayes (communicated by Richard Price), Philosophical Transactions of the Royal Society of London 53:370–418
+url: https://doi.org/10.1098/rstl.1763.0053
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '1763'
+version: Published posthumously; reprinted in Biometrika 45 (1958)
+license_or_reuse: Public domain
+last_checked: '2026-12-13'
+next_check: '2032-12-13'
+supports_skills: [bayesian-reviewer]
+supports_claims:
+- Origin of the inverse-probability reasoning that became Bayes' theorem; the general modern form is due largely to Laplace
+limitations: Historical source; modern Bayesian updating is taught from textbooks, not from this essay. Bibliographic record verified via Crossref; attribution of the general form to Laplace is standard history of statistics.
+verification_status: partially-verified

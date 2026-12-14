@@ -1,0 +1,137 @@
+id: morphological-analysis
+area: creativity-innovation
+also_areas: [strategic-foresight]
+name:
+  sv: Morfologisk analys
+  en: Morphological analysis
+aka: [general morphological analysis, GMA, morfologisk låda, Zwicky box, morphological box, cross-consistency assessment]
+summary:
+  sv: Dela upp ett problem i dess viktigaste dimensioner, lista möjliga värden för varje, ta bort kombinationer som inte går ihop och undersök det lösningsrum som återstår.
+  en: Break a problem into its main dimensions, list the possible values of each, remove combinations that do not fit together and explore the solution space that remains.
+evidence:
+  type: practice
+  note:
+    sv: Morfologisk analys har använts sedan 1940-talet i teknik och sedan 1990-talet i policy- och säkerhetsanalys, med utförliga metodbeskrivningar. Ritcheys allmänna morfologiska analys utvecklades vid Totalförsvarets forskningsinstitut (FOI) och har dokumenterats i många tillämpningar, men utvärderingarna är främst fallbeskrivningar från metodens egna utvecklare. Det finns inga jämförande studier som visar att metoden ger bättre beslut än andra sätt att strukturera problem. Själva logiken – att systematiskt gå igenom kombinationer och utesluta motsägelsefulla – är däremot transparent och går att granska.
+    en: Morphological analysis has been used since the 1940s in engineering and since the 1990s in policy and security analysis, with detailed method descriptions. Ritchey's general morphological analysis was developed at the Swedish Defence Research Agency (FOI) and has been documented in many applications, but the evaluations are mainly case reports by the method's own developers. No comparative studies show that it yields better decisions than other ways of structuring problems. The logic itself – going systematically through combinations and excluding contradictory ones – is, however, transparent and open to scrutiny.
+origin:
+  sv: Astrofysikern Fritz Zwicky (1898–1974) utvecklade morfologisk analys vid Caltech och inom jetmotorforskning från 1940-talet och beskrev den i Discovery, Invention, Research Through the Morphological Approach (1969). Tom Ritchey vid Totalförsvarets forskningsinstitut (FOI) utvecklade under 1990-talet en datorstödd version, allmän morfologisk analys (GMA), med konsistensbedömning av alla par av värden, och beskrev den bland annat i Wicked Problems – Social Messes (2011). Han har senare arbetat med metoden inom Swedish Morphological Society.
+  en: The astrophysicist Fritz Zwicky (1898–1974) developed morphological analysis at Caltech and in jet-propulsion research from the 1940s and described it in Discovery, Invention, Research Through the Morphological Approach (1969). During the 1990s, Tom Ritchey at the Swedish Defence Research Agency (FOI) developed a computer-supported version, general morphological analysis (GMA), with consistency assessment of all pairs of values, and described it in, among other places, Wicked Problems – Social Messes (2011). He later continued the work through the Swedish Morphological Society.
+what:
+  sv: |
+    Morfologisk analys gör ett stort och oöverskådligt problem till en tabell. Varje kolumn är en **parameter** – en dimension som måste ha något värde (till exempel "vem utför tjänsten", "var", "hur ofta", "finansiering"). Under varje parameter listas möjliga **värden**. En lösning eller ett scenario är en kombination med ett värde från varje kolumn.
+
+    Antalet kombinationer växer snabbt. Därför görs en **konsistensbedömning** (cross-consistency assessment): för varje par av värden från olika parametrar bedömer gruppen om de kan förekomma tillsammans. Motsägelsefulla par stryks, och då försvinner alla kombinationer som innehåller dem. Kvar blir ett mindre, inre konsekvent lösningsrum som kan undersökas: vad händer om vi väljer det här värdet, vilka alternativ finns kvar?
+  en: |
+    Morphological analysis turns a large, unwieldy problem into a table. Each column is a **parameter** – a dimension that must take some value (for example "who delivers the service", "where", "how often", "funding"). Under each parameter, possible **values** are listed. A solution or scenario is a combination with one value from each column.
+
+    The number of combinations grows quickly. A **cross-consistency assessment** is therefore carried out: for every pair of values from different parameters, the group judges whether they can occur together. Contradictory pairs are struck out, and every combination that contains them disappears. What remains is a smaller, internally consistent solution space that can be explored: what follows if we choose this value, which alternatives are left?
+theory:
+  sv: |
+    Zwickys tanke var att undvika att man låser sig vid de första lösningarna man tänker på genom att först se hela mängden möjligheter. Ritchey placerar GMA bland metoderna för problemstrukturering inom operationsanalys: den är avsedd för problem med många sammanflätade, ofta icke-kvantifierbara faktorer, där matematiska modeller inte räcker. Metoden bygger på bedömningar av sakkunniga. Resultatet är därför aldrig bättre än parametrarna, värdena och konsistensbedömningarna, och dessa bör redovisas så att andra kan granska dem.
+  en: |
+    Zwicky's idea was to avoid locking onto the first solutions that come to mind by first seeing the whole set of possibilities. Ritchey places GMA among problem structuring methods in operational research: it is meant for problems with many intertwined, often non-quantifiable factors where mathematical models are not enough. The method rests on expert judgement. The result is therefore never better than the parameters, values and consistency judgements, and these should be reported so that others can scrutinise them.
+when:
+  sv:
+    - Ett problem har många dimensioner och ni riskerar att bara se några få lösningar.
+    - Ni vill bygga konsekventa scenarier eller alternativ för en utredning.
+    - Ni vill göra bedömningarna bakom ett lösningsrum öppna och granskningsbara.
+    - Ni vill hitta kombinationer som ingen har tänkt på men som är möjliga.
+  en:
+    - A problem has many dimensions and you risk seeing only a few solutions.
+    - You want to build consistent scenarios or options for an inquiry.
+    - You want to make the judgements behind a solution space open to scrutiny.
+    - You want to find combinations nobody has considered but which are possible.
+not_when:
+  sv:
+    - Problemet har en eller två dimensioner – en enkel lista räcker.
+    - Ni behöver kvantitativa prognoser eller effekter; metoden ger strukturer, inte siffror.
+    - Det saknas sakkunniga som kan göra trovärdiga konsistensbedömningar.
+  en:
+    - The problem has one or two dimensions – a simple list is enough.
+    - You need quantitative forecasts or effects; the method gives structures, not numbers.
+    - There are no experts who can make credible consistency judgements.
+steps:
+  sv:
+    - Formulera fokusfrågan och vad lösningsrummet ska användas till (alternativ, scenarier, krav).
+    - Välj parametrar – helst fem till sju – som tillsammans beskriver problemet och som är oberoende av varandra.
+    - Lista värden för varje parameter, ömsesidigt uteslutande och så heltäckande som möjligt.
+    - Gör konsistensbedömningen – pröva varje par av värden från olika parametrar och markera omöjliga eller orimliga par med en motivering.
+    - Ta fram de kombinationer som återstår och utforska dem – vad följer om ett värde låses?
+    - Redovisa parametrar, värden, bedömningar och resultat så att andra kan granska och ändra dem.
+  en:
+    - State the focus question and what the solution space will be used for (options, scenarios, requirements).
+    - Choose parameters – ideally five to seven – that together describe the problem and are independent of one another.
+    - List values for each parameter, mutually exclusive and as comprehensive as possible.
+    - Carry out the consistency assessment – test every pair of values from different parameters and mark impossible or implausible pairs with a reason.
+    - Generate the remaining combinations and explore them – what follows if one value is fixed?
+    - Report parameters, values, judgements and results so that others can scrutinise and change them.
+examples:
+  - context: public
+    title:
+      sv: Framtida organisering av kollektivtrafik på landsbygden
+      en: Future organisation of rural public transport
+    text:
+      sv: En region utreder hur kollektivtrafik på landsbygden kan organiseras. Parametrarna blir trafikform (linje, anrop, samåkning), utförare (regionen, upphandlad, ideell), bokning (ingen, telefon, app), finansiering och målgrupp. Konsistensbedömningen stryker till exempel kombinationen "linjetrafik" och "bokning krävs" och par som strider mot regler för upphandling. Av många hundra kombinationer återstår ett fåtal sammanhängande modeller som utredningen beskriver närmare. (Fiktivt exempel.)
+      en: A region is investigating how rural public transport could be organised. The parameters are service type (fixed route, on demand, ride-sharing), provider (the region, contracted, voluntary), booking (none, phone, app), funding and target group. The consistency assessment strikes out, for example, the combination "fixed route" and "booking required" and pairs that conflict with procurement rules. Of many hundreds of combinations, a few coherent models remain for the inquiry to describe in more detail. (Fictional example.)
+  - context: general
+    title:
+      sv: Ny produktfamilj
+      en: A new product family
+    text:
+      sv: Ett företag som utvecklar cykelljus listar energikälla, fäste, ljusmönster och styrning. Konsistensbedömningen visar att dynamodrift och vissa blinkmönster inte går ihop, och en kombination ingen hade tänkt på – solcell med magnetfäste för hyrcyklar – visar sig möjlig.
+      en: A company making bicycle lights lists energy source, mount, light pattern and control. The consistency assessment shows that dynamo power and certain flash patterns do not fit together, and a combination nobody had considered – solar cell with magnetic mount for rental bikes – turns out to be possible.
+limitations:
+  sv:
+    - Resultatet beror helt på valet av parametrar och värden; en saknad dimension syns inte.
+    - Antalet par att bedöma växer snabbt; med många parametrar blir arbetet tungt utan datorstöd.
+    - Konsistensbedömningar är expertomdömen och kan vara fel eller präglade av gruppens antaganden.
+    - Metoden säger vad som är möjligt och konsekvent, inte vad som är önskvärt eller troligt.
+    - Utvärderingar är främst fallbeskrivningar från metodens utvecklare.
+  en:
+    - The result depends entirely on the choice of parameters and values; a missing dimension does not show.
+    - The number of pairs to assess grows quickly; with many parameters the work is heavy without computer support.
+    - Consistency judgements are expert opinions and can be wrong or shaped by the group's assumptions.
+    - The method says what is possible and consistent, not what is desirable or likely.
+    - Evaluations are mainly case reports by the method's developers.
+misreadings:
+  sv:
+    - En morfologisk låda utan konsistensbedömning är bara en kombinationstabell; det är bedömningen som gör analysen.
+    - Kvarvarande kombinationer är inte rekommendationer; de är möjligheter att värdera.
+    - Metoden är inte en prognosmetod och ger inga sannolikheter.
+  en:
+    - A morphological box without a consistency assessment is only a combination table; the assessment is what makes the analysis.
+    - Remaining combinations are not recommendations; they are possibilities to evaluate.
+    - The method is not a forecasting method and gives no probabilities.
+complementary:
+  - method: scenario-planning
+    why:
+      sv: För att utveckla de konsekventa kombinationerna till berättande scenarier.
+      en: To develop the consistent combinations into narrative scenarios.
+  - method: problem-framing
+    why:
+      sv: För att formulera fokusfrågan och välja rätt parametrar.
+      en: To frame the focus question and choose the right parameters.
+  - method: weighted-decision-matrix
+    why:
+      sv: För att värdera de kvarvarande alternativen mot kriterier.
+      en: To evaluate the remaining options against criteria.
+  - method: wicked-problems
+    why:
+      sv: GMA är utvecklad för svårlösta problem; diagnosen hjälper att avgöra vad analysen kan ge.
+      en: GMA was developed for wicked problems; the diagnosis helps judge what the analysis can deliver.
+skills: [morphological-analysis]
+sources: [zwicky-1969-morphological-approach, ritchey-2011-wicked-problems-social-messes, ritchey-2006-problem-structuring-morphological]
+reading: [rittel-webber-1973-dilemmas]
+example_prompts:
+  sv:
+    - Bygg en morfologisk analys över hur vi kan organisera skolskjutsen i framtiden.
+    - Vilka kombinationer av boendeformer, stöd och finansiering är konsekventa för äldre med demens?
+  en:
+    - Set up a morphological box for our new product line and run a cross-consistency check.
+    - Help me structure the options for remote-work policy with general morphological analysis.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

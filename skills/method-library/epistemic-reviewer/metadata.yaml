@@ -1,0 +1,46 @@
+id: epistemic-reviewer
+version: 0.1.0
+name:
+  sv: Epistemisk granskning
+  en: Epistemic Reviewer
+summary:
+  sv: Granska om en texts påståenden bärs av sina belägg och om säkerheten i formuleringarna är rätt avvägd – med Toulmins argumentmodell och kalibrerade sannolikhetsord.
+  en: Review whether a text's claims are supported by its evidence and whether the certainty of the wording is calibrated – using Toulmin's argument model and calibrated likelihood terms.
+category: method-library
+tags: [epistemic review, epistemisk granskning, calibration, kalibrering, Toulmin, claim, evidence, belägg, warrant, uncertainty, osäkerhet, likelihood, sannolikhet, confidence, tilltro, overclaiming, beslutsunderlag]
+audiences: [utredare, analytiker, statistiker, forskare, chefer, kommunikatorer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Granska om slutsatserna i utvärderingen är för starkt formulerade i förhållande till underlaget.
+  - Är osäkerhetsorden i rapporten konsekventa? Föreslå en skala.
+  - Is this briefing overclaimed? Quick calibration check please.
+  - Map the key argument in this paper with Toulmin's model.
+inputs:
+  - Text to review (report, evaluation, decision paper, briefing)
+  - Intended audience and stakes (optional)
+outputs:
+  - Claim table with grounds, warrant, strength of support and calibration verdict
+  - Rewording for over- and underclaimed claims
+  - Uncertainty-language audit and, if needed, a proposed likelihood scale
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: Review support for decision papers. Judges support offered in the text, not factual truth; hands over to fact-checking and evidence grading.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [toulmin-1958-uses-of-argument, kent-1964-words-of-estimative-probability, odni-2015-icd-203-analytic-standards, phia-2025-probability-yardstick, mastrandrea-2010-ipcc-uncertainty-guidance, budescu-2009-ipcc-communication, uk-af-communicating-uncertainty]
+upstream: []
+related: [feynman-reviewer, causal-reasoning-reviewer, bayesian-reviewer, competing-hypotheses-analyst, cognitive-bias-reviewer, faktagranskning, evidensgradering, kallkritik]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library."}

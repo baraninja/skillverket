@@ -1,0 +1,46 @@
+id: perspective-taking
+version: 0.1.0
+name:
+  sv: Perspektivtagande
+  en: Perspective Taking
+summary:
+  sv: Förstå hur medborgare, brukare, kollegor eller motparter ser på en situation – gör föreställningarna till uttalade antaganden och pröva dem genom att fråga, eftersom forskning visar att det är säkrare än att gissa.
+  en: Understand how citizens, service users, colleagues or counterparts see a situation – turn imagined views into explicit assumptions and test them by asking, since research shows that is more reliable than guessing.
+category: method-library
+tags: [perspective taking, perspektivtagande, perspective getting, perspektivinhämtning, empathy map, empatikarta, brukarperspektiv, medborgarperspektiv, citizen perspective, user perspective, egocentrism, Epley, Galinsky]
+audiences: [utredare, handlaggare, verksamhetsutvecklare, chefer, kommunikatorer, projektledare, medarbetare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hur ser föräldrarna på beslutet att flytta förskolan? Hjälp oss sätta oss in i deras situation och planera hur vi frågar dem.
+  - Gör en empatikarta för de äldre som ska använda den nya digitala tjänsten.
+  - Help me understand how my counterpart sees this negotiation – and what I should ask them.
+  - We made an empathy map of our users. How do we check if it is right?
+inputs:
+  - The group or person, and the decision, service or situation
+  - Existing material with the group's own voice (optional, aggregated or anonymised)
+outputs:
+  - Explicit assumptions about the group's perspective, with sub-groups and blind spots
+  - A perspective-getting plan – whom to ask, what to ask, how
+  - The assumptions that matter most for the decision
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: Thinking support. Must label imagined perspectives as assumptions, never speak for a group, avoid stereotypes and decline to use perspective taking to manipulate. Users should use aggregated or anonymised material, not case files.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [galinsky-moskowitz-2000-perspective-taking, eyal-steffel-epley-2018-perspective-mistaking, gray-2010-gamestorming, oecd-citizen-participation-guidelines-2022]
+upstream: []
+related: [steelman-reviewer, principled-negotiation, difficult-conversation-planning, cognitive-bias-reviewer, intressentanalys, intervjumetodik, enkatkonstruktion, malgruppsanpassning]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Implements perspective taking, including perspective getting."}

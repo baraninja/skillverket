@@ -52,16 +52,24 @@ def plugin_defs(skills: list[core.Skill]) -> list[dict]:
         members = sorted(s.id for s in skills if s.meta["category"] == cat["id"])
         if not members:
             continue
+        en = cat["id"] == "method-library"   # internationellt bibliotek med engelska instruktioner (ADR-0009)
         defs.append({
             "name": cat["id"] if not cat.get("internal") else "skillverket-forvaltning",
-            "display": f"Skillverket: {cat['sv']}",
-            "description": cat["description_sv"],
+            "display": f"Skillverket: {cat['en'] if en else cat['sv']}",
+            "description": cat["description_en"] if en else cat["description_sv"],
             "skills": members, "kind": "category", "internal": bool(cat.get("internal")),
-            "keywords": ["offentlig-sektor", "kommun", "region", "myndighet", cat["id"]],
+            "keywords": ["method-library", "critical-thinking", "public-sector"] if en else ["offentlig-sektor", "kommun", "region", "myndighet", cat["id"]],
         })
     for col in core.collections()["collections"]:
         members = [s for s in col["skills"] if s in ids]
         if not members:
+            continue
+        if col.get("kind") == "method-area":
+            defs.append({
+                "name": col["id"], "display": f"Skillverket Method Library: {col['en'].split(': ', 1)[-1]}", "description": col["description_en"],
+                "skills": members, "kind": "collection", "internal": False,
+                "keywords": ["method-library", "toolbox", col["area"]],
+            })
             continue
         defs.append({
             "name": col["id"], "display": f"Skillverket: {col['sv']}", "description": col["description_sv"],
@@ -252,7 +260,13 @@ def build_m365_packages(bundles: list[dict], m365_root: Path, records: dict, pk:
             deterministic_zip(da, pk / "m365-app" / f"{pid}-agent.zip", prefix=None)
             index.append({"id": pid, "bundle": b["id"], "kind": b["kind"], "skills": part,
                           "agent_builder": f"packages/m365-agent-builder/{pid}-agent-builder.zip", "declarative_agent": f"packages/m365-app/{pid}-agent.zip"})
-        # 3. Plugin-app-paket (Cowork, Chat-plugins och organisationsdistribution till PowerPoint/Excel) – hela paketet
+        # 3. Plugin-app-paket (Cowork, Chat-plugins och organisationsdistribution till PowerPoint/Excel) – hela paketet.
+        # Manifestschemat tillåter högst max_skills_per_plugin skills; större samlingar (t.ex. hela Metodbiblioteket)
+        # får inget plugin-app-paket – deras områden har egna, mindre paket.
+        if len(b["skills"]) > project()["m365_app"].get("max_skills_per_plugin", 20):
+            if not any(it["bundle"] == b["id"] for it in index):
+                index.append({"id": b["id"], "bundle": b["id"], "kind": b["kind"], "skills": b["skills"]})
+            continue
         pl = work / "plugin" / b["id"]
         (pl / "skills").mkdir(parents=True)
         for sid in b["skills"]:

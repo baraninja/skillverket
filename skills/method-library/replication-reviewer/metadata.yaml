@@ -1,0 +1,48 @@
+id: replication-reviewer
+version: 0.1.0
+name:
+  sv: Granskning av replikerbarhet
+  en: Replication Reviewer
+summary:
+  sv: Bedöm hur mycket ett forskningsresultat bär – skilj reproducerbarhet, robusthet och replikerbarhet, pröva varningssignaler och väg in replikeringar.
+  en: Judge how much weight a research finding can bear – separate reproducibility, robustness and replicability, check warning signs and weigh replications.
+category: method-library
+tags: [replication, replikering, reproducibility, reproducerbarhet, replicability, replikerbarhet, robustness, robusthet, pre-registration, förregistrering, registered reports, questionable research practices, p-hacking, publication bias, publiceringsbias, open science, öppen vetenskap, metascience, enskild studie]
+audiences: [utredare, analytiker, forskare, statistiker, chefer, politiker, verksamhetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hela förslaget vilar på en enda studie – hur mycket kan vi lita på den?
+  - En replikering hittade ingen effekt. Betyder det att originalstudien var fel?
+  - What is the difference between reproducibility and replicability?
+  - The policy is based on one study. How much should we trust it?
+inputs:
+  - The finding, study or report to be judged (text, abstract or reference)
+  - The decision or use the finding is meant to support (optional)
+  - Any known replications or reviews (optional)
+outputs:
+  - Which repeatability question applies
+  - Warning-sign table with basis in the material
+  - Replication record and a verbal verdict for the decision
+  - What would raise confidence and what the review did not cover
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: medel
+  notes: The verdict may influence decisions about programmes and resources. It relies on what the material reports and does not verify data or search the literature without a tool; decisions resting on contested research should be checked by someone with domain and methods expertise.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [nasem-2019-reproducibility-replicability, osc-2015-reproducibility-psychology, ioannidis-2005-most-findings-false, simmons-2011-false-positive-psychology, silberzahn-2018-many-analysts, nosek-2018-preregistration-revolution, chambers-2013-registered-reports, scheel-2021-excess-positive-results, gilbert-2016-comment-reproducibility, camerer-2018-social-science-replicability, klein-2014-many-labs]
+upstream: []
+related: [research-design-review, evidensgradering, forskningsoversikt, causal-reasoning-reviewer, sensitivity-analysis, hypothesis-design, bayesian-reviewer, statistisk-analys, faktagranskning, effektutvardering]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Implements the method replication-and-reproducibility."}

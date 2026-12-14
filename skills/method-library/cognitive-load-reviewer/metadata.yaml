@@ -1,0 +1,46 @@
+id: cognitive-load-reviewer
+version: 0.1.0
+name:
+  sv: Granskning av kognitiv belastning
+  en: Cognitive Load Reviewer
+summary:
+  sv: Granskar läromaterial, instruktioner och presentationer för onödig kognitiv belastning och föreslår konkreta omarbetningar för nybörjare.
+  en: Reviews learning materials, instructions and presentations for unnecessary cognitive load and proposes concrete redesigns for novices.
+category: method-library
+tags: [cognitive load theory, kognitiv belastning, worked examples, lösta exempel, split attention, redundancy, multimedia principles, Mayer, Sweller, instruktionsdesign, instructional design, läromaterial, presentation, e-learning]
+audiences: [larare, pedagoger, kommunikatorer, hr-specialister, verksamhetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Granska den här introduktionspresentationen för nyanställda – är det för mycket på en gång?
+  - Hur gör jag den här instruktionen för vårt nya system lättare att lära sig?
+  - Review this e-learning module for cognitive overload.
+  - My slides have a lot of text and I read them aloud – is that a problem?
+inputs:
+  - Learning material, instructions, slides or a description of them
+  - Target learners and their prior knowledge (optional)
+outputs:
+  - Findings by design effect with locations and redesigns
+  - Top three changes and what already works
+  - Sequencing plan and variants (deep mode)
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: Design advice. Does not measure load, check facts or replace accessibility review.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [sweller-1988-cognitive-load, sweller-1998-cognitive-architecture, sweller-2019-cognitive-architecture-20-years, kalyuga-2003-expertise-reversal, mayer-moreno-2003-multimedia-load, dejong-2010-clt-food-for-thought, kirschner-2006-minimal-guidance, pashler-2008-learning-styles, subramony-2014-mythical-retention-chart]
+upstream: []
+related: [bloom-learning-designer, retrieval-practice, concept-mapping, feynman-reviewer, klarsprak, lattlast, malgruppsanpassning, tillganglighetsgranskning, interaktivt-utbildningsmaterial, visuell-granskning]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version."}

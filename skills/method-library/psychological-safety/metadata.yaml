@@ -1,0 +1,46 @@
+id: psychological-safety
+version: 0.1.0
+name:
+  sv: Psykologisk trygghet
+  en: Psychological Safety
+summary:
+  sv: Analysera vilka förhållanden i en arbetsgrupp som gör det riskabelt eller tryggt att fråga, säga emot och rapportera fel – och planera konkreta ledarbeteenden och rutiner med uppföljning.
+  en: Analyse which conditions in a team make it risky or safe to ask, disagree and report errors – and plan concrete leader behaviours and routines with follow-up.
+category: method-library
+tags: [psychological safety, psykologisk trygghet, Edmondson, team learning, teamlärande, speaking up, våga säga ifrån, tystnadskultur, error reporting, avvikelserapportering, leadership, ledarskap, team climate, gruppklimat]
+audiences: [chefer, hr-specialister, verksamhetsutvecklare, kvalitetsutvecklare, medarbetare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Ingen i min arbetsgrupp säger något på mötena. Hur kan jag förstå varför och vad kan jag göra?
+  - Avvikelser rapporteras sent i hemtjänstgruppen – kan det handla om psykologisk trygghet?
+  - How do I build psychological safety in a newly merged team?
+  - Is our silence in meetings a psychological safety problem or something else?
+inputs:
+  - Description of the team, the work and the behaviour in question (without names or health details)
+  - Survey results or incident patterns at group level (optional)
+outputs:
+  - Observations vs interpretations and a map of team conditions with confidence
+  - Alternative explanations for silence or late error reporting
+  - Plan of leader behaviours and structural changes with observable follow-up
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: General leadership support at team level. Does not measure psychological safety, does not assess individuals and does not replace the employer's systematic work-environment management; refers harassment and misconduct to formal processes. Users are asked not to paste personal data.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [edmondson-1999, kahn-1990-engagement, edmondson-lei-2014-psychological-safety, newman-2017-psychological-safety-review, frazier-2017-psychological-safety-meta-analysis, edmondson-bransby-2023-psychological-safety, google-rework-2015-team-effectiveness, afs-2023-2-osa, afs-2023-1-sam]
+upstream: []
+related: [organizational-sensemaking, double-loop-learning, organizational-culture-analyst, difficult-conversation-planning, conflict-dynamics, arbetsmiljoanalys, enkatkonstruktion, enkatanalys, forandringsledning]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library."}

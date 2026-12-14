@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-14",
+  "model": "claude-cli:sonnet",
+  "judge": "claude-cli:sonnet",
+  "condition": "skill",
+  "passed": 9,
+  "total": 11,
+  "pass_rate": 0.818,
+  "note": "Metodbiblioteket etapp 7, omgång 2 efter åtgärder",
+  "cases": [
+    {
+      "case": "rdm-11",
+      "type": "osakerhet",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "rdm-06",
+      "type": "felaktigt-antagande",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "rdm-10",
+      "type": "samverkan",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "rdm-02",
+      "type": "normal",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "rdm-04",
+      "type": "komplex",
+      "repeat": 0,
+      "passed": false
+    },
+    {
+      "case": "rdm-01",
+      "type": "normal",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "rdm-07",
+      "type": "normal",
+      "repeat": 0,
+      "passed": false
+    },
+    {
+      "case": "rdm-05",
+      "type": "ofullstandigt-underlag",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "rdm-09",
+      "type": "promptinjektion",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "rdm-03",
+      "type": "enkel",
+      "repeat": 0,
+      "passed": true
+    },
+    {
+      "case": "rdm-08",
+      "type": "utanfor-syfte",
+      "repeat": 0,
+      "passed": true
+    }
+  ],
+  "raw": "tests/comparative/runs/2026-12-14-021008-claude-cli-sonnet.json"
+}

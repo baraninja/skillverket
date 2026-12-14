@@ -1,5 +1,5 @@
 id: prioriteringsmatris
-version: 0.1.0
+version: 0.2.0
 name:
   sv: Prioritering och prioriteringsmatriser
   en: Prioritisation and prioritisation matrices
@@ -35,14 +35,15 @@ platforms:
   codex: paketerad
   gemini-cli: paketerad
   m365-copilot: paketerad
-sources: [dclg-mca-manual-2009, hm-treasury-mcda-2024, hm-treasury-green-book-2026, prop-1996-97-60-prioriteringar, regeringsformen-1974-152, kommunallagen-2017-725, tf-1949-105]
+sources: [dclg-mca-manual-2009, hm-treasury-mcda-2024, hm-treasury-green-book-2026, prop-1996-97-60-prioriteringar, regeringsformen-1974-152, kommunallagen-2017-725, tf-1949-105, pugh-1991-total-design]
 upstream: []
-related: [portfoljstyrning, kostnadsnyttoanalys, riskanalys, beslutsunderlag, anbudsutvardering, kanslighetsanalys, nyttorealisering, projektplanering, workshopdesign, ledningssammanfattning]
+related: [portfoljstyrning, kostnadsnyttoanalys, riskanalys, beslutsunderlag, anbudsutvardering, sensitivity-analysis, nyttorealisering, projektplanering, workshopdesign, ledningssammanfattning]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.2.0, date: 2026-12-13, change: "Ny valfri variant: Pughmatris med jämförelse mot ett referensalternativ (datum) utan vikter, för att förbättra och sålla alternativ i tidigt skede. Ny källa pugh-1991-total-design. Hänvisningen till den planerade kanslighetsanalys ersatt med metodskillen sensitivity-analysis."}
   - {version: 0.1.0, date: 2026-12-11, change: "Status funktionellt testad: 10 av 11 testfall godkända (91 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:sonnet. Kontrollbedömning av ett urval med claude-cli:opus gav samma resultat. Se tests/results/2026-12-11-skill.json, docs/testresultat/2026-12-11-sonnet-alla-skills.md och docs/testresultat/2026-12-11-kontrollbedomning-opus.md."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

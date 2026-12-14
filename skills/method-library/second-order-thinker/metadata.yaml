@@ -1,0 +1,47 @@
+id: second-order-thinker
+version: 0.1.0
+name:
+  sv: Andra ordningens tänkande och framtidshjul
+  en: Second-Order Thinker
+summary:
+  sv: Följ ett besluts, måls eller en trends följder bortom den första effekten – med konsekvenskedjor eller framtidshjul – och bygg in justeringar och uppföljning innan beslutet fattas.
+  en: Trace the consequences of a decision, target or trend beyond the first effect – with consequence chains or a futures wheel – and build in adjustments and monitoring before the decision is taken.
+category: method-library
+tags: [second-order thinking, andra ordningens tänkande, unintended consequences, oavsedda konsekvenser, futures wheel, framtidshjul, konsekvenshjul, Goodhart, Campbell, mål och mått, styrning, foresight, framtidsanalys]
+audiences: [utredare, analytiker, chefer, politiker, verksamhetsutvecklare, projektledare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Vilka andra ordningens effekter kan avgiftsfri kollektivtrafik för pensionärer få?
+  - Vi ska införa ett mål om antal genomförda hembesök. Vad kan gå snett?
+  - Gör ett framtidshjul för att kommunen inför AI-stöd i bygglovshandläggningen.
+  - Trace the knock-on effects of this policy two or three steps out.
+inputs:
+  - The decision, target, policy, trend or event
+  - Context – affected groups, existing rules and measures (optional)
+outputs:
+  - Consequence chains by actor and time horizon with plausibility labels
+  - Measure-gaming check for targets and payments
+  - Futures wheel in text, or a facilitation plan
+  - Adjustments and indicators to monitor
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: medel
+  notes: Output may influence decisions on targets, resources and services. Consequences are labelled by plausibility; the skill does not replace formal impact assessments or consultation with affected groups.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [merton-1936-unanticipated-consequences, bastiat-1850-seen-unseen, campbell-1979-planned-social-change, goodhart-1975-monetary-management, strathern-1997-improving-ratings, siebert-2001-kobra-effekt, vann-2003-hanoi-rat-massacre, marks-2011-most-important-thing, glenn-2009-futures-wheel, glenn-1972-futurizing-teaching]
+upstream: []
+related: [systems-thinker, incentive-analysis, measurement-validity, pre-mortem-analyst, cross-impact-analysis, konsekvensanalys, scenarioanalys, omvarldsanalys, workshopdesign, visuella-diagram]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Implements second-order thinking and the futures wheel."}

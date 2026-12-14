@@ -1,0 +1,48 @@
+id: decision-tree-analyst
+version: 0.1.0
+name:
+  sv: Beslutsträd och informationsvärde
+  en: Decision Tree Analyst
+summary:
+  sv: Strukturera beslut under osäkerhet som små beslutsträd med grova sannolikheter och värden, hitta vad som avgör valet och bedöm om mer utredning är värd sin kostnad och fördröjning.
+  en: Structure decisions under uncertainty as small decision trees with rough probabilities and values, find what drives the choice and judge whether more investigation is worth its cost and delay.
+category: method-library
+tags: [decision tree, beslutsträd, decision analysis, beslutsanalys, expected value, väntevärde, value of information, informationsvärde, EVPI, EVSI, sensitivity, känslighet, pilot, förstudie, risk attitude, riskattityd]
+audiences: [utredare, analytiker, chefer, ekonomer, projektledare, verksamhetsutvecklare, politiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp mig rita ett beslutsträd för om vi ska köra en pilot först eller införa direkt.
+  - Nämnden vill ha en förstudie till. Skulle den ändra beslutet?
+  - Build a simple decision tree for whether to launch now or wait a quarter.
+  - Which assumption in this decision actually matters most?
+inputs:
+  - The decision, the options and what counts as a good outcome
+  - Known figures, estimates or judgments about uncertain events (optional)
+  - A proposed investigation, pilot or study (for value-of-information questions)
+outputs:
+  - Decision tree in text form with labelled probabilities and values
+  - Comparison of expected value, spread and worst case per option
+  - Break-even thresholds and the inputs that drive the choice
+  - Value-of-information judgment including cost of delay
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: medel
+  notes: Outputs can influence decisions about budgets and services for people. Probabilities and values are usually judgments and are labelled as such; expected values are reported with spread and worst case; value judgments and decisions about individuals' rights are left to accountable people. A low value of information never overrides a legal duty to investigate.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [raiffa-1968-decision-analysis, howard-1966-decision-analysis-applied, howard-1966-information-value-theory, clemen-reilly-2014-making-hard-decisions, fenwick-2020-voi-ispor, tversky-kahneman-1974-heuristics-biases, forvaltningslagen-2017-900]
+upstream: []
+related: [sensitivity-analysis, outside-view-analyst, reversibility-analyst, robust-decision-making, decision-journal, opportunity-cost-analyst, kostnadsnyttoanalys, investeringsbedomning, prioriteringsmatris, beslutsunderlag, riskanalys]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version."}

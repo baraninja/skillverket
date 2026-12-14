@@ -62,11 +62,6 @@ items:
   category: research-analysis
   wave: 4
   priority: 2
-- id: forskningsdesign
-  sv: Forskningsdesign
-  category: research-analysis
-  wave: 4
-  priority: 2
 - id: enkatanalys
   sv: Analys av enkätsvar
   category: research-analysis
@@ -459,11 +454,6 @@ items:
   priority: 2
 - id: avtalsuppfoljning
   sv: Avtalsuppföljning
-  category: finance-procurement
-  wave: 4
-  priority: 2
-- id: kanslighetsanalys
-  sv: Känslighetsanalys
   category: finance-procurement
   wave: 4
   priority: 2

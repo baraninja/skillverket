@@ -1,0 +1,149 @@
+id: transfer-of-learning
+area: learning-knowledge
+also_areas: [organizational-thinking]
+name:
+  sv: Transfer av lärande
+  en: Transfer of learning
+aka: [lärandeöverföring, överföring av lärande, transfer of training, near and far transfer, nära och fjärran transfer]
+summary:
+  sv: Planera utbildning så att det man lär sig faktiskt används i en ny situation – på jobbet, i ett annat ämne eller i verkliga fall – genom att utforma undervisningen, deltagarnas förutsättningar och arbetsmiljön för överföring.
+  en: Plan training so that what is learned is actually used in a new situation – at work, in another subject or in real cases – by designing the teaching, the participants' conditions and the work environment for transfer.
+evidence:
+  type: empirical
+  note:
+    sv: Transfer är ett av de mest studerade områdena i lärandeforskningen. Redan Thorndike och Woodworth (1901) fann att träning på en uppgift förbättrade andra uppgifter bara i den mån de hade gemensamma delar. Forskningen visar att nära transfer är vanligare än fjärran, och att fjärran transfer är svår att åstadkomma (Barnett och Ceci 2002). För utbildning i arbetslivet visar en metaanalys av 89 studier (Blume med flera 2010) att deltagarnas egenskaper, motivation och en stödjande arbetsmiljö hänger ihop med om utbildningen används i arbetet. Mycket av forskningen bygger på självskattning och mätningar kort efter utbildningen. Modellen av Baldwin och Ford (1988) är ett väl använt ramverk; de konkreta strategierna (variation, koppling till verkliga fall, stöd från chefen) har empiriskt stöd i olika grad.
+    en: Transfer is one of the most studied areas of learning research. As early as 1901, Thorndike and Woodworth found that training on one task improved others only to the extent they shared elements. Research shows that near transfer is more common than far transfer, and that far transfer is hard to achieve (Barnett & Ceci 2002). For workplace training, a meta-analysis of 89 studies (Blume et al. 2010) shows that trainee characteristics, motivation and a supportive work environment are associated with whether training is used at work. Much of the research relies on self-report and measurement shortly after training. Baldwin and Ford's (1988) model is a widely used framework; the concrete strategies (variation, links to real cases, manager support) have empirical support to varying degrees.
+origin:
+  sv: Edward L. Thorndike och Robert S. Woodworth (1901) ifrågasatte tanken att till exempel latin "tränar hjärnan" i allmänhet och formulerade teorin om identiska element. David Perkins och Gavriel Salomon (1989, 1992) skilde mellan nära och fjärran transfer och mellan en automatisk "låg väg" och en medveten "hög väg". Susan Barnett och Stephen Ceci (2002) gjorde en taxonomi för att jämföra transferpåståenden. Inom arbetslivet beskrev Timothy Baldwin och J. Kevin Ford (1988) en modell för transfer av utbildning med deltagare, utbildningens utformning och arbetsmiljö.
+  en: Edward L. Thorndike and Robert S. Woodworth (1901) questioned the idea that, for example, Latin "trains the mind" in general and formulated the theory of identical elements. David Perkins and Gavriel Salomon (1989, 1992) distinguished between near and far transfer and between an automatic "low road" and a deliberate "high road". Susan Barnett and Stephen Ceci (2002) built a taxonomy for comparing transfer claims. For workplace training, Timothy Baldwin and J. Kevin Ford (1988) described a model of training transfer involving trainees, training design and the work environment.
+what:
+  sv: |
+    Transfer betyder att det man lärt sig i ett sammanhang påverkar vad man gör i ett annat. Nära transfer är när situationerna liknar varandra – samma system, liknande ärenden. Fjärran transfer är när de skiljer sig mycket – en princip från en kurs i statistik används i ett politiskt beslut. Transfer kan också vara negativ, när en gammal vana stör en ny.
+
+    En utbildning kan vara uppskattad och ge goda provresultat utan att något ändras i arbetet. Transfer handlar därför om tre saker: hur utbildningen är utformad (liknar övningarna verkligheten, får deltagarna öva på flera varianter), deltagarnas förutsättningar (motivation, förkunskaper, tro på att de kan) och arbetsmiljön (får de använda det, stöttar chefen, finns tid och verktyg).
+  en: |
+    Transfer means that what is learned in one context affects what one does in another. Near transfer is when the situations are similar – the same system, similar cases. Far transfer is when they differ a lot – a principle from a statistics course is used in a policy decision. Transfer can also be negative, when an old habit interferes with a new one.
+
+    A training course can be well liked and produce good test scores without anything changing at work. Transfer is therefore about three things: how the training is designed (do the exercises resemble reality, do participants practise several variants), the participants' conditions (motivation, prior knowledge, belief that they can) and the work environment (are they allowed to use it, does the manager support it, is there time and tools).
+theory:
+  sv: |
+    Teorin om identiska element säger att transfer sker när situationerna har gemensamma delar. Perkins och Salomon lade till att transfer kan ske på två vägar: den låga vägen, där väl inövade rutiner aktiveras automatiskt i en liknande situation, och den höga vägen, där man medvetet tar fram en princip och tillämpar den på något nytt. Lärare kan stödja båda – genom att göra undervisningen lik tillämpningen (hugging) och genom att hjälpa deltagarna att abstrahera och se kopplingar (bridging).
+  en: |
+    The identical elements theory says that transfer happens when situations share elements. Perkins and Salomon added that transfer can take two roads: the low road, where well-practised routines are triggered automatically in a similar situation, and the high road, where a principle is deliberately abstracted and applied to something new. Teachers can support both – by making instruction resemble the application (hugging) and by helping participants abstract and see connections (bridging).
+when:
+  sv:
+    - Du planerar en personalutbildning och vill att den ska leda till förändrat arbetssätt.
+    - En utbildning har fått goda utvärderingar men ingenting har ändrats i verksamheten.
+    - Du undervisar och vill att eleverna ska kunna använda kunskapen utanför provet eller i ett annat ämne.
+    - Ni inför ett nytt system, en ny rutin eller ett nytt arbetssätt och ska utbilda många.
+  en:
+    - You are planning staff training and want it to change how people work.
+    - A training course got good evaluations but nothing changed at work.
+    - You teach and want learners to use their knowledge beyond the test or in another subject.
+    - You are introducing a new system, routine or way of working and must train many people.
+not_when:
+  sv:
+    - Det saknas förutsättningar i arbetet – tid, verktyg, mandat – och problemet är organisatoriskt snarare än en kunskapsbrist.
+    - Målet är enbart att uppfylla ett formellt krav på genomförd utbildning, och ingen förändring förväntas.
+    - Du behöver först ta reda på vad personalen behöver kunna – gör då en behovsanalys.
+  en:
+    - The conditions at work are missing – time, tools, mandate – and the problem is organisational rather than a knowledge gap.
+    - The only goal is to meet a formal requirement for completed training, and no change is expected.
+    - You first need to find out what staff need to know – do a needs analysis.
+steps:
+  sv:
+    - Beskriv vad deltagarna ska göra annorlunda i arbetet efteråt, i konkreta situationer.
+    - Ta reda på förutsättningarna i arbetet – vad hjälper och vad hindrar att de gör det?
+    - Gör övningarna lika de verkliga situationerna, och låt deltagarna öva på flera varianter.
+    - Hjälp deltagarna att formulera de principer som gäller över fallen och att se när de gäller och inte.
+    - Låt deltagarna göra en konkret plan för hur de ska använda det i arbetet, och involvera chefen före och efter.
+    - Följ upp efter några veckor – vad har använts, vad har hindrat – och ge stöd och påminnelser.
+    - Utvärdera på beteende och resultat i arbetet, inte bara på nöjdhet och provresultat.
+  en:
+    - Describe what participants should do differently at work afterwards, in concrete situations.
+    - Find out the conditions at work – what helps and what hinders them from doing it?
+    - Make exercises resemble the real situations, and let participants practise several variants.
+    - Help participants formulate the principles that hold across cases and see when they apply and when not.
+    - Have participants make a concrete plan for using it at work, and involve the manager before and after.
+    - Follow up after a few weeks – what has been used, what has hindered – and provide support and reminders.
+    - Evaluate on behaviour and results at work, not only on satisfaction and test scores.
+examples:
+  - context: public
+    title:
+      sv: Utbildning i motiverande samtal som inte användes
+      en: Motivational interviewing training that was not used
+    text:
+      sv: En kommun utbildade alla biståndshandläggare i motiverande samtal under två dagar. Utvärderingen var positiv, men ett halvår senare använde få metoden. En analys visade att mötena var schemalagda till 20 minuter, att mallen för utredning inte gav utrymme och att cheferna inte frågade efter metoden. Nästa omgång kompletterades med övning på riktiga ärendetyper, uppföljande handledning varje månad, en justerad mall och chefsgenomgång före utbildningen. (Fiktivt exempel.)
+      en: A municipality trained all needs-assessment caseworkers in motivational interviewing over two days. The evaluation was positive, but six months later few used the method. An analysis showed that meetings were scheduled for 20 minutes, the assessment template left no room and managers did not ask about the method. The next round added practice on real case types, monthly follow-up supervision, an adjusted template and a manager briefing before the training. (Fictional example.)
+  - context: public
+    title:
+      sv: Matematik som används i fysik på gymnasiet
+      en: Mathematics used in upper-secondary physics
+    text:
+      sv: En lärare märker att eleverna kan lösa ekvationer i matematiken men inte känner igen samma ekvationer i fysiken. Hon samarbetar med mattekollegan, använder samma beteckningar och ber eleverna jämföra två uppgifter från olika ämnen och säga vad som är lika (bridging). (Fiktivt exempel.)
+      en: A teacher notices that students can solve equations in mathematics but do not recognise the same equations in physics. She works with the maths colleague, uses the same notation and asks students to compare two problems from different subjects and say what is the same (bridging). (Fictional example.)
+  - context: general
+    title:
+      sv: Ledarskapsprogram i ett företag
+      en: A leadership programme in a company
+    text:
+      sv: Ett företag lägger till att varje deltagare väljer ett verkligt problem i sin grupp, provar en metod från programmet och redovisar resultatet för sin chef efter sex veckor.
+      en: A company adds that each participant chooses a real problem in their team, tries a method from the programme and reports the result to their manager after six weeks.
+limitations:
+  sv:
+    - Fjärran transfer är svår att uppnå och sällsynt i forskningen.
+    - Mycket av forskningen bygger på självskattad användning kort efter utbildningen.
+    - Arbetsmiljön ligger ofta utanför utbildarens kontroll.
+    - Det är svårt att skilja effekten av utbildningen från annat som händer samtidigt i verksamheten.
+    - Modellerna anger faktorer att ta hänsyn till, inte exakt hur mycket var och en betyder i ett visst fall.
+  en:
+    - Far transfer is hard to achieve and rare in the research.
+    - Much research relies on self-reported use shortly after training.
+    - The work environment is often outside the trainer's control.
+    - It is hard to separate the effect of training from other things happening in the organisation at the same time.
+    - The models list factors to consider, not exactly how much each matters in a given case.
+misreadings:
+  sv:
+    - "\"En bra utbildning överförs av sig själv.\" Utan stöd i arbetsmiljön används ofta lite av det som lärts."
+    - "\"Hjärngympa och schack tränar allmän intelligens.\" Stödet för bred fjärran transfer från sådan träning är svagt."
+    - "\"Nöjda deltagare betyder att utbildningen fungerade.\" Nöjdhet säger lite om användning i arbetet."
+    - "\"Bara 10 procent av utbildning används i arbetet.\" Den ofta citerade siffran saknar en tydlig empirisk källa och ska inte användas."
+  en:
+    - "\"Good training transfers by itself.\" Without support in the work environment, little of what is learned is often used."
+    - "\"Brain training and chess build general intelligence.\" Support for broad far transfer from such training is weak."
+    - "\"Satisfied participants mean the training worked.\" Satisfaction says little about use at work."
+    - "\"Only 10 per cent of training is used at work.\" This often-cited figure lacks a clear empirical source and should not be used."
+complementary:
+  - method: blooms-taxonomy
+    why:
+      sv: För att formulera mål som beskriver vad deltagarna ska kunna göra i verkliga situationer.
+      en: To write objectives that describe what participants should be able to do in real situations.
+  - method: deliberate-practice
+    why:
+      sv: När färdigheten behöver övas med återkoppling innan den kan användas i arbetet.
+      en: When the skill needs practice with feedback before it can be used at work.
+  - method: reflective-practice
+    why:
+      sv: Reflektion efter att man prövat i arbetet hjälper till att koppla utbildningen till praktiken.
+      en: Reflection after trying it at work helps connect training to practice.
+  - method: theory-of-change
+    why:
+      sv: För att beskriva hur utbildningen förväntas leda till förändrat arbete och resultat, och vad som behöver vara på plats.
+      en: To describe how the training is expected to lead to changed work and results, and what needs to be in place.
+skills: [transfer-of-learning]
+sources: [thorndike-woodworth-1901-transfer, perkins-salomon-1992-transfer, barnett-ceci-2002-far-transfer, baldwin-ford-1988-transfer-of-training, blume-2010-transfer-meta]
+reading: [biggs-1996-constructive-alignment]
+example_prompts:
+  sv:
+    - Vi har utbildat alla chefer i arbetsmiljö men inget har hänt. Varför, och vad gör vi?
+    - Planera vår utbildning i det nya ärendesystemet så att den faktiskt används.
+    - Hur får jag mina elever att använda källkritiken i andra ämnen än svenska?
+  en:
+    - Design a follow-up plan so our data-protection training changes behaviour.
+    - Why don't my students apply statistics outside the statistics course?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

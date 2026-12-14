@@ -156,7 +156,7 @@ def validate_skill(s: core.Skill, rep: Report, all_ids: set[str], planned: set[s
         kept, excluded = profiles.package_files(s, group)
         for ref in sorted(set(REF_RE.findall(body))):
             ref_path = ref.split("#")[0]
-            if ref_path in core.INJECTED_FILES or ref_path in kept:
+            if ref_path in core.injected_files(s.language) or ref_path in kept:
                 continue
             if any(ref_path == e or e.startswith(ref_path.rstrip("/") + "/") for e in excluded):
                 if ref_path.endswith("/"):
@@ -276,6 +276,55 @@ def validate_sources(rep: Report):
             rep.err(where, "id matchar inte filnamnet")
 
 
+def validate_methods(rep: Report, skills: list[core.Skill]):
+    """Metodbiblioteket (ADR-0009): metodposter mot schema, områden, skills, källor och kopplingar."""
+    schema = _schema("method.schema.json")
+    tax = core.taxonomy()
+    areas = {a["id"] for a in tax.get("method_areas", [])}
+    by_id = {s.id: s for s in skills}
+    srcs = core.sources()
+    ms = core.methods()
+    used_skills: set[str] = set()
+    for mid, m in ms.items():
+        where = f"methods/{mid}.yaml"
+        if "_error" in m:
+            rep.err(where, m["_error"])
+            continue
+        try:
+            jsonschema.validate(m, schema)
+        except jsonschema.ValidationError as e:
+            rep.err(where, f"{e.message} (vid {'/'.join(map(str, e.absolute_path))})")
+            continue
+        if m.get("id") != mid:
+            rep.err(where, "id matchar inte filnamnet")
+        for a in [m.get("area"), *(m.get("also_areas") or [])]:
+            if a not in areas:
+                rep.err(where, f"okänt metodområde '{a}'")
+        for sid in m.get("skills") or []:
+            used_skills.add(sid)
+            if sid not in by_id:
+                rep.err(where, f"skillen '{sid}' finns inte")
+            elif by_id[sid].internal:
+                rep.err(where, f"skillen '{sid}' är intern och kan inte genomföra en publik metod")
+        for sid in [*(m.get("sources") or []), *(m.get("reading") or [])]:
+            if sid not in srcs:
+                rep.err(where, f"källan '{sid}' finns inte i sources/")
+        for c in m.get("complementary") or []:
+            if c.get("method") not in ms:
+                rep.err(where, f"kompletterande metod '{c.get('method')}' finns inte i methods/")
+            elif c.get("method") == mid:
+                rep.err(where, "en metod kan inte komplettera sig själv")
+        for lang in ("sv", "en"):
+            if len((m.get("summary") or {}).get(lang, "")) > 300:
+                rep.warn(where, f"summary.{lang} är längre än 300 tecken – skriv en mening")
+    for s in skills:
+        if s.category == "method-library":
+            if s.id not in used_skills:
+                rep.err(s.rel(), "skill i method-library utan metodpost – lägg till den i fältet skills i minst en methods/<id>.yaml")
+            if s.language != "en":
+                rep.err(s.rel(), "skills i Metodbiblioteket skrivs på engelska (frontmatter metadata.language: en)")
+
+
 def validate_collections(rep: Report, all_ids: set[str]):
     planned = planned_ids()
     for c in core.collections().get("collections", []):
@@ -357,6 +406,7 @@ def run(verbose: bool = True) -> Report:
     for s in skills:
         validate_skill(s, rep, set(ids), planned)
     validate_sources(rep)
+    validate_methods(rep, skills)
     validate_collections(rep, set(ids))
     validate_upstream(rep)
     validate_spdx(rep)
@@ -366,5 +416,5 @@ def run(verbose: bool = True) -> Report:
             print(f"VARNING  {w}")
         for e in rep.errors:
             print(f"FEL      {e}")
-        print(f"\n{len(skills)} skills, {len(core.sources())} källor: {len(rep.errors)} fel, {len(rep.warnings)} varningar")
+        print(f"\n{len(skills)} skills, {len(core.methods())} metoder, {len(core.sources())} källor: {len(rep.errors)} fel, {len(rep.warnings)} varningar")
     return rep

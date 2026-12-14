@@ -1,0 +1,47 @@
+id: hypothesis-design
+version: 0.1.0
+name:
+  sv: Hypotesutformning
+  en: Hypothesis Design
+summary:
+  sv: Gör förväntningar och mål till prövbara, falsifierbara hypoteser med mått, riktning, motutfall och en analysplan som skiljer prövande från utforskande analyser.
+  en: Turn expectations and goals into testable, falsifiable hypotheses with measures, direction, a counter-outcome and an analysis plan that separates confirmatory from exploratory analyses.
+category: method-library
+tags: [hypothesis, hypotes, falsifiability, falsifierbarhet, operationalisation, operationalisering, null hypothesis, nollhypotes, preregistration, förregistrering, analysplan, HARKing, Popper, confirmatory, exploratory]
+audiences: [utredare, analytiker, statistiker, forskare, verksamhetsutvecklare, projektledare, studenter]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör om målen i vår projektplan till hypoteser som faktiskt går att pröva.
+  - Hjälp mig skriva en analysplan med hypoteser innan vi beställer registerdata.
+  - Turn this research question into testable hypotheses with null and alternative.
+  - Which of these analyses are confirmatory and which are exploratory?
+inputs:
+  - Research question, project goals, theory of change or draft study plan
+  - Available or planned data (optional)
+  - A report or study whose hypotheses are to be reviewed (optional)
+outputs:
+  - Hypothesis table with measures, direction, smallest important effect, counter-outcome and auxiliary assumptions
+  - Competing hypotheses and a confirmatory/exploratory split
+  - Analysis plan or preregistration draft (deep mode)
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: Planning support for studies and evaluations. Does not compute power or sample sizes without a tool; proposed measures and thresholds are labelled as proposals for the user to decide.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [popper-1959-logic-scientific-discovery, platt-1964-strong-inference, kerr-1998-harking, simmons-2011-false-positive-psychology, wagenmakers-2012-confirmatory-research, nosek-2018-preregistration-revolution]
+upstream: []
+related: [popper-reviewer, research-design-review, measurement-validity, competing-hypotheses-analyst, effektutvardering, statistisk-analys, utredningsmetodik]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library."}

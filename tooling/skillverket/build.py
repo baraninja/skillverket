@@ -65,26 +65,43 @@ def select_skills(channel: str) -> tuple[list[core.Skill], dict[str, list[str]]]
 
 # ---------------------------------------------------------------- normaliserat paket
 
-def render_sources_md(skill: core.Skill) -> str:
-    srcs = core.sources()
-    labels = {
+SOURCE_LABELS = {
+    "sv": {
         "rattsligt-krav": "Rättsliga krav",
         "officiell-rekommendation": "Officiella rekommendationer och vägledningar",
         "forskningsbaserad-metodik": "Forskningsbaserad metodik",
         "etablerad-praxis": "Etablerad praxis",
         "skillverkets-rekommendation": "Skillverkets rekommendationer",
-    }
+    },
+    "en": {
+        "rattsligt-krav": "Legal requirements",
+        "officiell-rekommendation": "Official recommendations and guidance",
+        "forskningsbaserad-metodik": "Research-based methodology",
+        "etablerad-praxis": "Established practice",
+        "skillverkets-rekommendation": "Skillverket's recommendations",
+    },
+}
+SOURCE_TEXT = {
+    "sv": {"title": "Källor för {name}",
+           "intro": ["Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.",
+                     "Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag."],
+           "supports": "Stöder", "limitation": "Begränsning", "verification": "Verifieringsstatus: {v} – kontrollera uppgiften.", "valid": "Gäller version {v}"},
+    "en": {"title": "Sources for {name}",
+           "intro": ["Generated from Skillverket's source register. Sources are grouped by normative status so that research-based methodology can be told apart from established practice and Skillverket's own recommendations.",
+                     "Cite a source only for what it is listed as supporting, and check the original before relying on it."],
+           "supports": "Supports", "limitation": "Limitation", "verification": "Verification status: {v} – check the claim.", "valid": "Applies to version {v}"},
+}
+
+
+def render_sources_md(skill: core.Skill) -> str:
+    srcs = core.sources()
+    lang = "en" if skill.language == "en" else "sv"
+    labels, tx = SOURCE_LABELS[lang], SOURCE_TEXT[lang]
     groups: dict[str, list[dict]] = {k: [] for k in labels}
     for sid in skill.meta.get("sources", []):
         if sid in srcs:
             groups.setdefault(srcs[sid].get("normative_status", "etablerad-praxis"), []).append(srcs[sid])
-    lines = [
-        f"# Källor för {skill.meta['name']['sv']}",
-        "",
-        "Genererad från Skillverkets källregister. Källorna är grupperade efter normativ status så att du kan skilja rättsliga krav från rekommendationer och praxis.",
-        "Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en källa i ett beslutsunderlag.",
-        "",
-    ]
+    lines = [f"# {tx['title'].format(name=skill.meta['name'][lang])}", "", *tx["intro"], ""]
     for key, label in labels.items():
         items = groups.get(key) or []
         if not items:
@@ -97,16 +114,16 @@ def render_sources_md(skill: core.Skill) -> str:
             lines.append(f"- **{src['title']}**{ver}. {src['author_org']}{year}{url}")
             claims = src.get("supports_claims") or []
             for c in claims[:3]:
-                lines.append(f"  - Stöder: {c}")
+                lines.append(f"  - {tx['supports']}: {c}")
             if src.get("limitations"):
-                lines.append(f"  - Begränsning: {src['limitations']}")
+                lines.append(f"  - {tx['limitation']}: {src['limitations']}")
             if src.get("verification_status") != "verified":
-                lines.append(f"  - Verifieringsstatus: {src.get('verification_status')} – kontrollera uppgiften.")
+                lines.append(f"  - {tx['verification'].format(v=src.get('verification_status'))}")
         lines.append("")
     # Versionsdatum i stället för byggdatum: filen checkas in under plugins/ och måste bli identisk
     # oavsett när eller från vilken commit (t.ex. en PR:s merge-commit) bygget körs.
     d = skill_date(skill.meta)
-    lines.append(f"Gäller version {skill.meta.get('version', '')}" + (f" ({d})." if d else "."))
+    lines.append(tx["valid"].format(v=skill.meta.get('version', '')) + (f" ({d})." if d else "."))
     return "\n".join(lines) + "\n"
 
 
@@ -141,12 +158,14 @@ def normalized_package(skill: core.Skill, dest_root: Path, group: str = "cli") -
             shutil.copyfile(src, out)
     refs = dest / "references"
     refs.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(core.SHARED_DIR / "policies" / "skillverket-principer.md", refs / "skillverket-principer.md")
-    (refs / "kallor.md").write_text(render_sources_md(skill), encoding="utf-8")
+    en = skill.language == "en"
+    principles = "skillverket-principles.md" if en else "skillverket-principer.md"
+    shutil.copyfile(core.SHARED_DIR / "policies" / principles, refs / principles)
+    (refs / ("sources.md" if en else "kallor.md")).write_text(render_sources_md(skill), encoding="utf-8")
     lic = skill.meta.get("license", "CC-BY-4.0")
     lic_file = core.ROOT / "LICENSES" / LICENSE_FILES.get(lic, "CC-BY-4.0.txt")
     has_code = any(f.suffix in {".py", ".js", ".mjs"} for f in dest.rglob("*") if f.is_file())
-    notice = (
+    notice = license_notice_en(skill, lic, has_code) if en else (
         f"{skill.meta['name']['sv']} ({skill.id}) version {skill.meta['version']}\n"
         f"Del av Skillverket. Innehåll (instruktioner, referenser, mallar): {lic}.\n"
         + ("Programkod (filer med SPDX-huvud, t.ex. i scripts/): Apache-2.0. Licenstexten följer längst ned.\n" if has_code else "")
@@ -157,7 +176,8 @@ def normalized_package(skill: core.Skill, dest_root: Path, group: str = "cli") -
     )
     for u in skill.meta.get("upstream", []):
         if u.get("relation") == "adapted":
-            notice += f"Innehåller material bearbetat från {u['repo']} ({u['path']} @ {u['commit'][:12]}), licens {u['license']}.\n"
+            notice += (f"Contains material adapted from {u['repo']} ({u['path']} @ {u['commit'][:12]}), licence {u['license']}.\n" if en else
+                       f"Innehåller material bearbetat från {u['repo']} ({u['path']} @ {u['commit'][:12]}), licens {u['license']}.\n")
     notice += "\n" + "=" * 72 + "\n\n"
     body = notice + lic_file.read_text(encoding="utf-8")
     if has_code and lic != "Apache-2.0":
@@ -167,6 +187,19 @@ def normalized_package(skill: core.Skill, dest_root: Path, group: str = "cli") -
             body += "\n\n" + "=" * 72 + f"\n\n{lic_id} (bearbetat material, se ovan och filhuvudena)\n\n" + (core.ROOT / "LICENSES" / LICENSE_FILES[lic_id]).read_text(encoding="utf-8")
     (dest / "LICENSE.txt").write_text(body, encoding="utf-8")
     return dest
+
+
+def license_notice_en(skill: core.Skill, lic: str, has_code: bool) -> str:
+    name = skill.meta["name"]["en"]
+    return (
+        f"{name} ({skill.id}) version {skill.meta['version']}\n"
+        f"Part of Skillverket's Method Library. Content (instructions, references, templates): {lic}.\n"
+        + ("Program code (files with an SPDX header, e.g. in scripts/): Apache-2.0. The licence text follows below.\n" if has_code else "")
+        + "Quoted and cited works remain under their own terms, see references/sources.md.\n"
+        "The name Skillverket is not covered by the licence, see the project's trademark policy.\n"
+        "Source code and change history: https://github.com/baraninja/skillverket\n"
+        f"Suggested attribution: \"{name}\" from Skillverket (https://skillverket.se), {lic}.\n"
+    )
 
 
 def skill_date(meta: dict) -> str | None:
@@ -321,6 +354,30 @@ def write_registries(records: list[dict], out: Path, channel: str):
         items.append({**it, "implemented": it["id"] in ids})
     core.dump_json({"generated": date, "items": items}, out / "roadmap.json")
     core.dump_json({"generated": date, "count": len(public), "skills": [{k: r[k] for k in ("id", "version", "name", "summary", "category", "status", "platforms")} for r in public]}, out / "index.json")
+    write_method_registry(records, out, date)
+
+
+def method_records(records: list[dict]) -> list[dict]:
+    """Metodposter med härledda fält: vilka av metodens skills som finns i kanalen och huvudskill (ADR-0009)."""
+    ids = {r["id"] for r in records}
+    out = []
+    for mid, m in sorted(core.methods().items()):
+        if "_error" in m:
+            continue
+        avail = [s for s in m.get("skills") or [] if s in ids]
+        out.append({**m, "available_skills": avail, "primary_skill": avail[0] if avail else None})
+    return out
+
+
+def write_method_registry(records: list[dict], out: Path, date: str):
+    ms = method_records(records)
+    tax = core.taxonomy()
+    core.dump_json({"schema": "skillverket/methods/v1", "generated": date, "count": len(ms),
+                    "areas": tax.get("method_areas", []), "evidence_types": tax.get("method_evidence_types", {}),
+                    "methods": ms}, out / "methods.json")
+    for a in tax.get("method_areas", []):
+        core.dump_json({"generated": date, "area": a, "methods": [m["id"] for m in core.area_methods(a["id"])],
+                        "toolbox": f"{a['id']}-toolbox"}, out / "method-areas" / f"{a['id']}.json")
 
 
 def write_checksums(root: Path):

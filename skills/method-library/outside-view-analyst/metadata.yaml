@@ -1,0 +1,46 @@
+id: outside-view-analyst
+version: 0.1.0
+name:
+  sv: Referensklassprognos (utifrånperspektivet)
+  en: Outside View Analyst
+summary:
+  sv: Pröva en budget, tidsplan eller prognos mot hur det faktiskt gick för jämförbara projekt – välj och jämför referensklasser, använd verkliga utfall och visa hur mycket svaret beror på valet av jämförelse.
+  en: Test a budget, timeline or forecast against what actually happened in comparable projects – choose and compare reference classes, use real outcomes and show how much the answer depends on the comparison chosen.
+category: method-library
+tags: [reference class forecasting, referensklassprognos, outside view, utifrånperspektiv, base rate, basnivå, planning fallacy, planeringsmisstaget, optimism bias, Flyvbjerg, Kahneman, budget, tidsplan, kostnadsöverskridande, cost overrun]
+audiences: [projektledare, ekonomer, utredare, analytiker, chefer, upphandlare, politiker]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Är 24 månader från beslut till invigning realistiskt för vår nya skola? Gör en referensklassprognos.
+  - Hur ska vi välja jämförbara projekt för att pröva budgeten för det nya verksamhetssystemet?
+  - Our IT team says the migration will take six months. What would the outside view say?
+  - Which reference class should we use for this infrastructure cost estimate?
+inputs:
+  - The estimate to test, its basis and the decision it informs
+  - Outcome data for completed comparable projects (own records or checked sources)
+outputs:
+  - Defined target and baseline, inside view and candidate reference classes
+  - Distribution, positioning and adjusted range when data allow – otherwise a data plan
+  - Sensitivity to class choice, incentive check and update triggers
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: General analytical support for estimates. Never invents base rates; figures come from the user's data or checked sources. The choice of acceptable risk level and the budget decision remain with the accountable body.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [kahneman-tversky-1979-intuitive-prediction, lovallo-kahneman-2003-delusions-of-success, flyvbjerg-2006-getting-risks-right, flyvbjerg-2008-curbing-optimism-bias, flyvbjerg-2014-megaprojects-overview, love-ahiaga-dagbui-2018-cost-underestimation, flyvbjerg-2018-five-things-cost-overrun, hm-treasury-2013-optimism-bias, tetlock-gardner-2015-superforecasting, kahneman-tversky-1973-psychology-of-prediction]
+upstream: []
+related: [bayesian-reviewer, cognitive-bias-reviewer, pre-mortem-analyst, sensitivity-analysis, decision-tree-analyst, prognosmetodik, kostnadsnyttoanalys, investeringsbedomning]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library."}

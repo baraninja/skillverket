@@ -1,0 +1,18 @@
+id: saltelli-2008-global-sensitivity-primer
+title: 'Global Sensitivity Analysis: The Primer'
+author_org: Saltelli, A., Ratto, M., Andres, T., Campolongo, F., Cariboni, J., Gatelli, D., Saisana, M. & Tarantola, S. – John Wiley & Sons, Chichester
+url: https://doi.org/10.1002/9780470725184
+type: metodhandbok
+normative_status: forskningsbaserad-metodik
+published: '2008'
+version: ISBN 978-0-470-05997-5
+license_or_reuse: Copyrighted book – paraphrase with reference
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills: [sensitivity-analysis]
+supports_claims:
+- Distinction between uncertainty analysis (how uncertain is the output?) and sensitivity analysis (which input uncertainties drive the output uncertainty?)
+- Global methods explore the whole input space and capture interactions; one-at-a-time (OAT) variation around a base case does not
+- Methods such as the elementary effects (Morris) screening method and variance-based (Sobol') first-order and total-effect indices; analysis settings such as factor prioritisation and factor fixing
+limitations: Technical handbook for mathematical models; global methods need a computable model and assumed input distributions. Bibliographic record checked in this session; book not re-read.
+verification_status: partially-verified

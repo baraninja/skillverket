@@ -1,0 +1,146 @@
+id: strategic-assumption-testing
+area: strategic-foresight
+also_areas: [decision-making]
+name:
+  sv: Antagandeprövning
+  en: Strategic assumption testing
+aka: [Strategic Assumption Surfacing and Testing (SAST), Assumption-Based Planning (ABP), Key Assumptions Check, Antagandebaserad planering, Prövning av nyckelantaganden]
+summary:
+  sv: Ta fram de antaganden som en strategi eller plan vilar på, bedöm vilka som är viktigast och mest sårbara, och bestäm vilka tecken som ska bevakas och vilka åtgärder som skyddar planen eller förbereder för att ett antagande inte håller.
+  en: Surface the assumptions a strategy or plan rests on, judge which are most important and most vulnerable, and decide which signs to watch and which actions protect the plan or prepare for an assumption failing.
+evidence:
+  type: practice
+  note:
+    sv: Antagandeprövning har lång dokumenterad användning i strategisk planering, försvarsplanering och underrättelseanalys och beskrivs i etablerade metodtexter (Mason och Mitroff 1981; Dewar m.fl. 1993; amerikanska regeringens Tradecraft Primer 2009). Laboratoriestudier av dialektisk prövning, där grupper debatterar motsatta antaganden, visar att metoden kan ge bättre antaganden och rekommendationer än konsensus, men inget säkert försprång framför djävulens advokat (Schweiger m.fl. 1986; Schwenk 1990). Studierna är gjorda med studentgrupper; vi har inte hittat några utvärderingar av metodens effekt på verkliga strategiers utfall.
+    en: Assumption testing has long documented use in strategic planning, defence planning and intelligence analysis and is described in established method texts (Mason & Mitroff 1981; Dewar et al. 1993; the US government's Tradecraft Primer 2009). Laboratory studies of dialectical inquiry, where groups debate opposing assumptions, show that it can produce better assumptions and recommendations than consensus, but no consistent advantage over devil's advocacy (Schweiger et al. 1986; Schwenk 1990). The studies used student groups; we have found no evaluations of the method's effect on the outcomes of real strategies.
+origin:
+  sv: Richard O. Mason och Ian I. Mitroff utvecklade Strategic Assumption Surfacing and Testing (SAST) under 1970-talet, med rötter i Masons dialektiska strategiplanering (1969), och beskrev den i boken Challenging Strategic Planning Assumptions (1981). Vid RAND utvecklade James A. Dewar och kollegor Assumption-Based Planning för arméns långsiktiga planering (rapport 1993, bok 2002) – med begreppen sårbara antaganden, signalposter, påverkande åtgärder och gardering. Den amerikanska regeringens Tradecraft Primer (2009) beskriver en kortare form, Key Assumptions Check, för underrättelseanalys.
+  en: Richard O. Mason and Ian I. Mitroff developed Strategic Assumption Surfacing and Testing (SAST) during the 1970s, rooted in Mason's dialectical approach to strategic planning (1969), and described it in the book Challenging Strategic Planning Assumptions (1981). At RAND, James A. Dewar and colleagues developed Assumption-Based Planning for long-range Army planning (report 1993, book 2002) – with the concepts of vulnerable assumptions, signposts, shaping actions and hedging actions. The US government's Tradecraft Primer (2009) describes a shorter form, the Key Assumptions Check, for intelligence analysis.
+what:
+  sv: |
+    Varje strategi bygger på antaganden om framtiden – om befolkning, ekonomi, teknik, lagstiftning, andra aktörers beteende och den egna förmågan. Många är outtalade. Antagandeprövning gör dem synliga och prövar dem i ordning. Ett antagande är **viktigt** om planen skulle behöva ändras väsentligt om det inte höll. Det är **sårbart** om något rimligt kan hända inom planeringshorisonten som gör att det inte håller.
+
+    För de viktiga och sårbara antagandena bestäms **signalposter** – händelser eller tröskelvärden som visar att antagandet håller på att bli fel – **påverkande åtgärder** som ska förhindra att antagandet slutar gälla (eller, om förändringen vore bra, skynda på den), och **garderingar** som förbereder organisationen om det ändå inte gör det. I SAST-traditionen prövas antagandena dessutom genom att grupper med olika syn ställer sina antaganden mot varandra, ofta utifrån vad strategin förutsätter om olika intressenter.
+  en: |
+    Every strategy rests on assumptions about the future – about population, the economy, technology, legislation, other actors' behaviour and the organisation's own capacity. Many are unstated. Assumption testing makes them visible and tests them in order. An assumption is **important** if the plan would have to change significantly if it did not hold. It is **vulnerable** if something plausible could happen within the planning horizon that would make it fail.
+
+    For the important and vulnerable assumptions, the organisation defines **signposts** – events or thresholds that show the assumption is starting to fail – **shaping actions** meant to prevent the assumption from failing (or, if the change would be welcome, to bring it about), and **hedging actions** that prepare the organisation if it does not. In the SAST tradition, assumptions are also tested by having groups with different views set their assumptions against each other, often starting from what the strategy presupposes about different stakeholders.
+theory:
+  sv: |
+    Metoden utgår från att planer under stor osäkerhet inte ska byggas på en enda mest sannolik framtid, utan på det man kan veta – vilka antaganden planen redan gör – och på att bevaka dem. SAST bygger på dialektisk prövning: en slutsats blir bättre genomtänkt när den möter den starkaste motsatta uppsättningen antaganden. Dewar beskriver Assumption-Based Planning som ett sätt att göra det som behöver göras nu och samtidigt bevaka förändringar som avgör osäkerheterna.
+  en: |
+    The method starts from the view that plans under high uncertainty should not be built on a single most-likely future, but on what can be known – the assumptions the plan already makes – and on monitoring them. SAST rests on dialectical inquiry: a conclusion is better thought through when it meets the strongest opposing set of assumptions. Dewar describes Assumption-Based Planning as a way of doing what needs doing now while watching for changes that will resolve the uncertainties.
+when:
+  sv:
+    - En strategi, verksamhetsplan, investering eller lokalförsörjningsplan ska beslutas eller revideras och bygger på antaganden om framtiden.
+    - Det finns olika uppfattningar i ledningen om vad som är rimligt att anta.
+    - Ni vill veta vad som ska följas upp för att upptäcka i tid att planen behöver ändras.
+    - Efter ett scenarioarbete, för att se vilka av planens antaganden som är sårbara.
+  en:
+    - A strategy, operational plan, investment or premises plan is to be decided or revised and rests on assumptions about the future.
+    - There are different views in the leadership about what is reasonable to assume.
+    - You want to know what to monitor to detect in time that the plan needs changing.
+    - After scenario work, to see which of the plan's assumptions are vulnerable.
+not_when:
+  sv:
+    - Ni vill att någon ska försöka fälla planen som motståndare – använd red teaming.
+    - Ni behöver en riskanalys med sannolikheter och konsekvenser för enskilda händelser – använd riskanalys.
+    - Planen är kortsiktig och osäkerheten liten – en vanlig uppföljning räcker.
+  en:
+    - You want someone to try to defeat the plan as an adversary – use red teaming.
+    - You need a risk analysis with probabilities and consequences for specific events – use risk analysis.
+    - The plan is short-term and uncertainty is low – ordinary follow-up is enough.
+steps:
+  sv:
+    - Skriv ner planens kärna – vad ska uppnås, hur och till när – och bestäm planeringshorisonten.
+    - Lista antagandena, både uttalade och outtalade, till exempel genom att fråga vad planen förutsätter om invånare, personal, finansiering, regler, teknik och andra aktörer.
+    - Bedöm varje antagande – hur viktigt är det (vad händer med planen om det inte håller?) och hur säkert eller underbyggt är det?
+    - För de viktiga och osäkra antagandena – vad rimligt kan hända inom horisonten som gör att de inte håller? Det är inga prognoser, bara möjligheter.
+    - Formulera signalposter – tydliga händelser eller tröskelvärden som visar att ett antagande håller på att bli fel – och vem som bevakar dem.
+    - Bestäm påverkande åtgärder som förhindrar (eller främjar) att antagandet slutar gälla, och garderingar som förbereder för att det inte gör det.
+    - Pröva vid behov antagandena dialektiskt – låt en grupp bygga den bästa planen på motsatta antaganden och jämför – och bestäm när prövningen ska göras om.
+  en:
+    - Write down the core of the plan – what is to be achieved, how and by when – and set the planning horizon.
+    - List the assumptions, stated and unstated, for example by asking what the plan presupposes about residents, staff, funding, rules, technology and other actors.
+    - Rate each assumption – how important is it (what happens to the plan if it fails?) and how certain or well supported is it?
+    - For the important and uncertain assumptions – what could plausibly happen within the horizon to make them fail? These are not forecasts, only possibilities.
+    - Define signposts – clear events or thresholds that show an assumption is starting to fail – and who monitors them.
+    - Decide shaping actions that avert (or encourage) the assumption failing, and hedging actions that prepare for it failing.
+    - Where useful, test the assumptions dialectically – have a group build the best plan on opposite assumptions and compare – and decide when the testing will be repeated.
+examples:
+  - context: public
+    title:
+      sv: En lokalförsörjningsplan för förskolan
+      en: A premises plan for preschools
+    text:
+      sv: "En kommuns plan för förskolelokaler till 2032 bygger bland annat på antagandena att barnantalet följer befolkningsprognosen, att byggkostnaderna ligger kvar på dagens nivå och att två privata förskolor fortsätter. Det sista är viktigt och sårbart. Signalpost: en ägare aviserar försäljning eller nedläggning. Påverkande åtgärd: regelbunden dialog med de fristående huvudmännen. Gardering: projektera en modulär lösning som kan beställas med kort varsel. Antagandet om barnantal bedöms som viktigt men rimligt underbyggt och följs i den årliga prognosen. (Fiktivt exempel.)"
+      en: "A municipality's plan for preschool premises up to 2032 rests among other things on the assumptions that the number of children follows the population forecast, that building costs stay at today's level and that two private preschools continue. The last is important and vulnerable. Signpost: an owner announces a sale or closure. Shaping action: regular dialogue with the independent providers. Hedging action: design a modular solution that can be ordered at short notice. The assumption about the number of children is judged important but reasonably well supported and is followed in the annual forecast. (Fictional example.)"
+  - context: general
+    title:
+      sv: En produktstrategi som vilar på ett pris
+      en: A product strategy resting on a price
+    text:
+      sv: Ett företags strategi förutsätter att en viktig råvara förblir billig. Säljavdelningen och inköpsavdelningen bygger var sin plan på motsatta antaganden om priset och debatterar dem. Debatten visar att strategin håller i båda fallen om leverantörsavtalen görs kortare – en gardering som är billig nu.
+      en: A company's strategy assumes that a key raw material stays cheap. The sales and purchasing departments each build a plan on opposite assumptions about the price and debate them. The debate shows that the strategy holds in both cases if supplier contracts are made shorter – a hedge that is cheap now.
+limitations:
+  sv:
+    - Det svåraste är att hitta de outtalade antagandena; det man tar för givet syns sällan, och en AI som inte känner verksamheten kan bara föreslå kandidater.
+    - Bedömningen av vikt och säkerhet är ett omdöme; en skala med siffror ger lätt sken av precision.
+    - Signalposter kan vara otydliga eller komma för sent för att hinna agera.
+    - Dialektisk debatt kräver ett öppet samtalsklimat; i en hierarkisk grupp kan den bli ett spel för gallerierna.
+    - Metoden prövar planens antaganden, inte om planens mål är rätt.
+  en:
+    - The hardest part is finding the unstated assumptions; what is taken for granted is seldom visible, and an AI that does not know the organisation can only suggest candidates.
+    - Rating importance and certainty is a judgement; a numbered scale easily gives an appearance of precision.
+    - Signposts can be ambiguous or arrive too late to act on.
+    - Dialectical debate needs an open climate; in a hierarchical group it can become a performance.
+    - The method tests the plan's assumptions, not whether the plan's goals are right.
+misreadings:
+  sv:
+    - "\"Målet är att bevisa att antagandena är fel.\" Målet är att göra dem uttryckliga och veta vad som skulle kräva att de omprövas."
+    - "\"Sårbara antaganden ska bytas ut.\" Ofta behålls de, men bevakas och kompletteras med garderingar."
+    - "\"Ett osäkert antagande är alltid ett problem.\" Om planen klarar sig även när det inte håller är det inte viktigt."
+    - "\"Antagandeprövning är samma sak som red teaming.\" Red teaming utmanar planen utifrån som motståndare; antagandeprövning är en planeringsmetod som bygger in bevakning och handlingsberedskap."
+  en:
+    - "\"The goal is to prove the assumptions wrong.\" The goal is to make them explicit and know what would require rethinking them."
+    - "\"Vulnerable assumptions must be replaced.\" They are often kept, but monitored and backed up with hedges."
+    - "\"An uncertain assumption is always a problem.\" If the plan copes even when it fails, it is not important."
+    - "\"Assumption testing is the same as red teaming.\" Red teaming challenges the plan from outside as an adversary; assumption testing is a planning method that builds in monitoring and readiness to act."
+complementary:
+  - method: scenario-planning
+    why:
+      sv: För att få fram de omvärldsförändringar som kan göra antagandena sårbara.
+      en: To bring out the changes in the environment that could make assumptions vulnerable.
+  - method: red-teaming
+    why:
+      sv: När planen behöver utmanas av någon som aktivt försöker hitta dess svagheter.
+      en: When the plan needs challenging by someone actively looking for its weaknesses.
+  - method: pre-mortem
+    why:
+      sv: För att hitta antaganden genom att föreställa sig att planen redan har misslyckats.
+      en: To find assumptions by imagining that the plan has already failed.
+  - method: horizon-scanning
+    why:
+      sv: För att bevaka signalposterna löpande.
+      en: To monitor the signposts continuously.
+  - method: falsification-test
+    why:
+      sv: För att formulera vad som skulle visa att ett antagande är fel.
+      en: To state what would show that an assumption is wrong.
+skills: [strategic-assumption-testing]
+sources: [mason-mitroff-1981-challenging-strategic-planning-assumptions, mitroff-emshoff-1979-strategic-assumption-making, dewar-1993-assumption-based-planning, dewar-2002-assumption-based-planning, us-gov-2009-tradecraft-primer, schweiger-1986-dialectical-inquiry, schwenk-1990-devils-advocacy-meta-analysis]
+reading: [mason-1969-dialectical-strategic-planning, heuer-pherson-2011-structured-analytic-techniques]
+example_prompts:
+  sv:
+    - Vilka antaganden bygger vår nya äldreomsorgsplan på, och vilka är sårbara?
+    - Ta fram signalposter och garderingar för vår lokalförsörjningsplan.
+    - Gör en snabb prövning av nyckelantagandena i den här strategin.
+  en:
+    - Run an assumption-based planning exercise on our five-year strategy.
+    - Which of these assumptions are load-bearing, and what should we monitor?
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

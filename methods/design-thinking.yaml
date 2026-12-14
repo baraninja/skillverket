@@ -1,0 +1,140 @@
+id: design-thinking
+area: creativity-innovation
+name:
+  sv: Designtänkande
+  en: Design thinking
+aka: [design thinking, human-centred design, människocentrerad design, Double Diamond, dubbeldiamanten, tjänstedesign]
+summary:
+  sv: Utveckla tjänster och lösningar genom att förstå de människor som berörs, formulera problemet utifrån det, ta fram många idéer och pröva enkla prototyper tidigt – i växlande öppnande och stängande faser.
+  en: Develop services and solutions by understanding the people affected, framing the problem from that understanding, generating many ideas and testing simple prototypes early – in alternating opening and closing phases.
+evidence:
+  type: practice
+  note:
+    sv: Designtänkande är en etablerad praxis med många metodbeskrivningar, men begreppet är löst definierat. En systematisk översikt (Micheli m.fl. 2019) fann tio återkommande kännetecken men begränsade belägg för effekter. Forskningen om designers sätt att resonera (till exempel Rowe 1987, Dorst 2011) är etablerad, medan den populära affärsmodellen från IDEO och Stanford d.school främst har spridits genom praktiker och fallbeskrivningar. Enskilda delar, som tidig användartestning av prototyper, har stöd i närliggande forskning om användbarhet. Kritiker menar att den populära versionen förenklar designpraktiken och kan bevara rådande maktförhållanden.
+    en: Design thinking is an established practice with many method descriptions, but the concept is loosely defined. A systematic review (Micheli et al. 2019) found ten recurring attributes but limited evidence of effects. Research on how designers reason (for example Rowe 1987, Dorst 2011) is established, whereas the popular business model from IDEO and the Stanford d.school has spread mainly through practitioners and case reports. Individual parts, such as early user testing of prototypes, are supported by related usability research. Critics argue that the popular version simplifies design practice and can preserve existing power relations.
+origin:
+  sv: Herbert Simon beskrev i The Sciences of the Artificial (1969) design som all verksamhet som syftar till att förändra en situation till en önskad. Peter Rowe använde uttrycket design thinking som boktitel 1987 för en studie av arkitekters resonerande, och Richard Buchanan kopplade designtänkande till svårlösta (wicked) problem 1992. Designbyrån IDEO och Stanford d.school gjorde från 2000-talet designtänkande till en spridd innovationsmetod (bland annat Tim Brown i Harvard Business Review 2008). Brittiska Design Council beskrev designprocessen som en dubbel diamant med faserna upptäcka, definiera, utveckla och leverera; arbetet började 2003 och modellen publicerades i mitten av 2000-talet.
+  en: In The Sciences of the Artificial (1969), Herbert Simon described design as any activity aimed at changing a situation into a preferred one. Peter Rowe used "design thinking" as a book title in 1987 for a study of how architects reason, and Richard Buchanan linked design thinking to wicked problems in 1992. The design firm IDEO and the Stanford d.school made design thinking a widespread innovation method from the 2000s (among others Tim Brown in Harvard Business Review, 2008). The UK Design Council described the design process as a double diamond with the phases discover, define, develop and deliver; the work began in 2003 and the model was published in the mid-2000s.
+trademark:
+  sv: Design Council anger att Double Diamond är licensierad under Creative Commons Erkännande 4.0 (CC BY 4.0); ange Design Council som upphov när modellen används. Vi har inte funnit något varumärkesanspråk på namnet. "Design thinking" är ett allmänt uttryck.
+  en: The Design Council states that the Double Diamond is licensed under Creative Commons Attribution 4.0 (CC BY 4.0); credit the Design Council when using the model. We found no trademark claim on the name. "Design thinking" is a general expression.
+what:
+  sv: |
+    Designtänkande är ett arbetssätt för att utveckla något nytt när problemet inte är givet. Det brukar beskrivas i växlande faser. Först **öppnar** man – undersöker hur människor faktiskt upplever en situation, genom observation och samtal. Sedan **stänger** man – formulerar vilket problem som ska lösas. Därefter öppnar man igen – tar fram många idéer – och stänger – väljer, bygger enkla prototyper och testar dem med användarna. Dubbeldiamanten (upptäcka, definiera, utveckla, leverera) är ett vanligt sätt att rita detta.
+
+    I offentlig sektor används arbetssättet ofta som tjänstedesign: att utforma en tjänst utifrån hur invånare, patienter eller elever möter den, inte utifrån organisationens indelning. Kärnan är att förståelse och prövning går före stora beslut, och att den som berörs är med.
+  en: |
+    Design thinking is a way of developing something new when the problem is not given. It is usually described in alternating phases. First you **open** – investigate how people actually experience a situation, through observation and conversation. Then you **close** – frame which problem to solve. Then you open again – generate many ideas – and close – select, build simple prototypes and test them with users. The Double Diamond (discover, define, develop, deliver) is a common way of drawing this.
+
+    In the public sector the approach is often used as service design: shaping a service around how residents, patients or pupils encounter it, not around the organisation's structure. The core is that understanding and testing come before large decisions, and that those affected take part.
+theory:
+  sv: |
+    Teoretiskt bygger designtänkande på forskningen om hur designers resonerar: problem och lösning utvecklas samtidigt, man arbetar med "tänk om"-förslag (abduktion) i stället för att härleda en lösning ur fakta, och problemramen omformuleras under arbetet. Buchanan beskrev designproblem som svårlösta i Rittels och Webbers mening – de saknar en slutgiltig formulering. Den populära modellen lägger till användarcentrering och snabb prototypning. Kritiker som Kimbell (2011) och Iskander (2018) menar att den populära versionen gör designpraktiken till ett generiskt recept och lätt ger designern för stor makt över problemformuleringen.
+  en: |
+    Theoretically, design thinking builds on research into how designers reason: problem and solution develop together, designers work with "what if" proposals (abduction) rather than deriving a solution from facts, and the problem frame is reformulated during the work. Buchanan described design problems as wicked in Rittel and Webber's sense – they have no definitive formulation. The popular model adds user-centredness and rapid prototyping. Critics such as Kimbell (2011) and Iskander (2018) argue that the popular version turns design practice into a generic recipe and easily gives the designer too much power over the framing of the problem.
+when:
+  sv:
+    - En tjänst ska utvecklas eller göras om och ni vet för lite om hur den upplevs av dem som använder den.
+    - Problemet är oklart och olika parter beskriver det olika.
+    - Ni vill pröva idéer billigt innan ni investerar i en fullskalig lösning.
+  en:
+    - A service is to be developed or redesigned and you know too little about how its users experience it.
+    - The problem is unclear and different parties describe it differently.
+    - You want to test ideas cheaply before investing in a full-scale solution.
+not_when:
+  sv:
+    - Lösningen är given av lag eller beslut och det som behövs är genomförande.
+    - Det finns ingen möjlighet att träffa eller lära av dem som berörs – då blir användarcentreringen en fasad.
+    - Frågan gäller en prioritering mellan grupper som måste avgöras politiskt.
+  en:
+    - The solution is set by law or decision and what is needed is implementation.
+    - There is no way to meet or learn from the people affected – user-centredness then becomes a facade.
+    - The question is a prioritisation between groups that must be decided politically.
+steps:
+  sv:
+    - "Upptäck: ta reda på hur situationen ser ut för dem som berörs – observera, intervjua, följ en tjänst från början till slut. Skilj observation från tolkning."
+    - "Definiera: sammanfatta insikterna och formulera problemet utifrån dem, till exempel som en fråga \"hur kan vi …?\"."
+    - "Utveckla: ta fram många idéer, gärna med deltagare från olika håll, och skjut upp bedömningen."
+    - "Prototypa: gör enkla versioner – en skiss, ett manus, ett pappersformulär – som går att testa på några dagar."
+    - "Testa: pröva prototyperna med verkliga användare, lär av det som inte fungerar och gå tillbaka till tidigare faser vid behov."
+    - "Leverera: genomför det som fungerat, följ upp och dokumentera vad som lärts."
+  en:
+    - "Discover: find out what the situation looks like for those affected – observe, interview, follow a service from start to finish. Separate observation from interpretation."
+    - "Define: summarise the insights and frame the problem from them, for example as a \"how might we …?\" question."
+    - "Develop: generate many ideas, preferably with participants from different backgrounds, and defer judgement."
+    - "Prototype: make simple versions – a sketch, a script, a paper form – that can be tested within days."
+    - "Test: try the prototypes with real users, learn from what does not work and return to earlier phases if needed."
+    - "Deliver: implement what worked, follow up and document what was learned."
+examples:
+  - context: public
+    title:
+      sv: Första kontakten med försörjningsstöd
+      en: First contact with income support
+    text:
+      sv: En kommuns socialtjänst vill korta tiden från första kontakt till beslut om försörjningsstöd. Intervjuer med sökande och handläggare visar att många ansökningar kompletteras flera gånger eftersom sökande inte vet vilka underlag som krävs. Problemet formuleras om från "handläggningen är långsam" till "hur kan vi hjälpa sökande att ha rätt underlag från början?". Ett pappersprototyp av en checklista testas med några sökande och förbättras två gånger innan den görs digital. Rättssäkerheten i bedömningen ändras inte; det är vägen fram till ansökan som utformas om. (Fiktivt exempel.)
+      en: A municipal social services department wants to shorten the time from first contact to a decision on income support. Interviews with applicants and case officers show that many applications are supplemented several times because applicants do not know which documents are required. The problem is reframed from "case handling is slow" to "how might we help applicants have the right documents from the start?". A paper prototype of a checklist is tested with a few applicants and improved twice before it is made digital. The legal safeguards in the assessment are unchanged; it is the route to the application that is redesigned. (Fictional example.)
+  - context: general
+    title:
+      sv: Ett företags kundtjänst
+      en: A company's customer service
+    text:
+      sv: Ett företag observerar hur kunder använder en ny app och ser att de flesta fastnar i samma steg. En enkel prototyp med ett annat flöde testas med fem användare samma vecka och visar vilket problem som faktiskt behöver lösas.
+      en: A company observes how customers use a new app and sees that most get stuck at the same step. A simple prototype with a different flow is tested with five users the same week and shows which problem actually needs solving.
+limitations:
+  sv:
+    - Begreppet är löst definierat och kan betyda allt från en workshopform till en hel organisationskultur.
+    - Belägg för effekter är begränsade; mycket av stödet är fallbeskrivningar från praktiker.
+    - Korta workshoppar med post-it-lappar kan ge sken av användarinsikt utan verklig undersökning.
+    - Användarcentrering kan förbise grupper som inte kommer till tals och frågor om makt och fördelning.
+    - Prototyper och tester ersätter inte rättslig prövning, konsekvensanalys eller politiska beslut.
+  en:
+    - The concept is loosely defined and can mean anything from a workshop format to an organisational culture.
+    - Evidence of effects is limited; much of the support is practitioners' case reports.
+    - Short workshops with sticky notes can give an illusion of user insight without real investigation.
+    - User-centredness can overlook groups that do not get a say, and questions of power and distribution.
+    - Prototypes and tests do not replace legal review, impact assessment or political decisions.
+misreadings:
+  sv:
+    - Designtänkande är inte en fast femstegsprocess; faserna går fram och tillbaka.
+    - Det är inte samma sak som grafisk design eller att göra något snyggt.
+    - Empati i designtänkande betyder systematisk undersökning av andras erfarenheter, inte att gissa hur de känner.
+    - Dubbeldiamanten är en beskrivning av en process, inte en garanti för innovation.
+  en:
+    - Design thinking is not a fixed five-step process; the phases go back and forth.
+    - It is not the same as graphic design or making something look good.
+    - Empathy in design thinking means systematic investigation of others' experiences, not guessing how they feel.
+    - The Double Diamond is a description of a process, not a guarantee of innovation.
+complementary:
+  - method: problem-framing
+    why:
+      sv: För en fördjupad prövning av problemformuleringen i definiera-fasen.
+      en: For a deeper test of the problem framing in the define phase.
+  - method: jobs-to-be-done
+    why:
+      sv: För att formulera vad användaren försöker åstadkomma, oberoende av dagens lösning.
+      en: To state what the user is trying to get done, independent of today's solution.
+  - method: wicked-problems
+    why:
+      sv: När problemet saknar en slutgiltig formulering och designarbetet behöver förhålla sig till det.
+      en: When the problem has no definitive formulation and the design work must take that into account.
+  - method: theory-of-change
+    why:
+      sv: När en ny tjänst ska följas upp och man behöver formulera hur den förväntas ge effekt.
+      en: When a new service is to be followed up and you need to state how it is expected to have an effect.
+skills: [design-thinking]
+sources: [simon-1969-sciences-of-artificial, rowe-1987-design-thinking, buchanan-1992-wicked-problems-design-thinking, design-council-double-diamond, brown-2008-design-thinking, micheli-2019-doing-design-thinking, iskander-2018-design-thinking-conservative, kimbell-2011-rethinking-design-thinking]
+reading: [mintrom-luetjens-2016-design-thinking-policymaking, dorst-2011-core-of-design-thinking, rittel-webber-1973-dilemmas]
+example_prompts:
+  sv:
+    - Hur kan vi använda designtänkande för att göra om vår e-tjänst för bygglov?
+    - Planera upptäcka- och definiera-faserna för tjänstedesign av mottagandet av nyanlända.
+    - Vi har gjort en designsprint – är vår problemformulering grundad i det vi faktiskt såg?
+  en:
+    - Plan a design thinking process for redesigning our patient discharge information.
+    - Turn these interview notes into insights and "how might we" questions.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

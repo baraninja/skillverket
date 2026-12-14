@@ -1,0 +1,17 @@
+id: greenland-pearl-robins-1999-causal-diagrams
+title: Causal diagrams for epidemiologic research
+author_org: Sander Greenland, Judea Pearl & James M. Robins, Epidemiology 10(1):37–48
+url: https://pubmed.ncbi.nlm.nih.gov/9888278/
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '1999'
+version: null
+license_or_reuse: Journal article – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- causal-reasoning-reviewer
+supports_claims:
+- Causal diagrams help decide which variables must be measured and controlled to obtain unconfounded effect estimates, and show that adjusting for some variables can introduce bias
+limitations: Methodological paper for epidemiologists; assumes the diagram is correctly specified.
+verification_status: verified

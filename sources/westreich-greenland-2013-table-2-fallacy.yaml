@@ -1,0 +1,17 @@
+id: westreich-greenland-2013-table-2-fallacy
+title: 'The Table 2 Fallacy: Presenting and Interpreting Confounder and Modifier Coefficients'
+author_org: Daniel Westreich & Sander Greenland, American Journal of Epidemiology 177(4):292–298
+url: https://doi.org/10.1093/aje/kws412
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '2013'
+version: null
+license_or_reuse: Journal article – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- causal-reasoning-reviewer
+supports_claims:
+- Coefficients for the covariates in a model adjusted for one exposure usually cannot be read as causal effects of those covariates
+limitations: Methodological commentary; examples from epidemiology.
+verification_status: verified

@@ -1,0 +1,19 @@
+id: lempert-popper-bankes-2003-shaping
+title: 'Shaping the Next One Hundred Years: New Methods for Quantitative, Long-Term Policy Analysis (MR-1626)'
+author_org: Robert J. Lempert, Steven W. Popper & Steven C. Bankes – RAND Corporation
+url: https://www.rand.org/pubs/monograph_reports/MR1626.html
+type: metodhandbok
+normative_status: forskningsbaserad-metodik
+published: '2003'
+version: null
+license_or_reuse: RAND publication, free to download – copyrighted, paraphrase with reference
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- robust-decision-making
+supports_claims:
+- Proposes robust decision methods for long-term policy analysis – testing near-term strategies against a large ensemble of plausible futures generated with computer models, instead of optimising for one
+  predicted future
+- Uses exploratory modelling and visualisation to find the conditions under which a strategy fails, and seeks adaptive strategies that perform reasonably well across futures
+limitations: Quantitative, model-based approach; a qualitative version loses the computational exploration. Catalogue page and summary checked in this session.
+verification_status: partially-verified

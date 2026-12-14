@@ -1,0 +1,139 @@
+id: theory-of-change
+area: scientific-methods
+name:
+  sv: Förändringsteori
+  en: Theory of change
+aka: [Programteori, Program theory, Programlogik, Logic model, Intervention logic, Insatslogik]
+summary:
+  sv: Beskriv steg för steg hur och varför en insats förväntas leda till önskade effekter, med de antaganden som måste hålla i varje led – som grund för att planera, följa upp och utvärdera insatsen.
+  en: Describe step by step how and why an intervention is expected to lead to the desired effects, with the assumptions that must hold at each link – as a basis for planning, monitoring and evaluating it.
+evidence:
+  type: practice
+  note:
+    sv: Förändringsteori och programteori är etablerad praxis inom utvärdering och rekommenderas i officiella vägledningar, till exempel HM Treasurys Magenta Book. Den teoretiska grunden finns i den teoribaserade utvärderingen (bland andra Weiss 1995 och Funnell och Rogers 2011). Det finns få studier av om insatser som planeras med förändringsteori faktiskt blir bättre. Det metoden bevisligen gör är att göra antaganden synliga och prövbara – en förändringsteori visar i sig inte att insatsen fungerar.
+    en: Theory of change and programme theory are established practice in evaluation and are recommended in official guidance, such as HM Treasury's Magenta Book. The theoretical basis lies in theory-based evaluation (among others Weiss 1995 and Funnell & Rogers 2011). There are few studies of whether interventions planned with a theory of change actually turn out better. What the method demonstrably does is make assumptions visible and testable – a theory of change does not in itself show that the intervention works.
+origin:
+  sv: Idén att utvärdera en insats utifrån dess bakomliggande teori utvecklades inom amerikansk utvärderingsforskning från 1970-talet, bland andra av Carol H. Weiss och Huey-Tsyh Chen (Theory-Driven Evaluations, 1990). Begreppet theory of change fick sitt genomslag med Weiss kapitel "Nothing as practical as good theory" (1995) i en antologi från Aspen Institutes rundabordsgrupp om lokala samhällsinitiativ. Sue Funnell och Patricia Rogers gav en samlad framställning i Purposeful Program Theory (2011). I dag är förändringsteori standard i utvärderingsvägledningar och i biståndet.
+  en: The idea of evaluating an intervention through its underlying theory developed in American evaluation research from the 1970s, among others by Carol H. Weiss and Huey-Tsyh Chen (Theory-Driven Evaluations, 1990). The term theory of change gained currency with Weiss's chapter "Nothing as practical as good theory" (1995) in an anthology from the Aspen Institute's roundtable on community initiatives. Sue Funnell and Patricia Rogers gave a comprehensive account in Purposeful Program Theory (2011). Today the theory of change is standard in evaluation guidance and in development cooperation.
+what:
+  sv: |
+    En förändringsteori beskriver kedjan från det insatsen gör till de förändringar den ska bidra till – och, lika viktigt, varför varje steg förväntas leda till nästa. En vanlig förenklad form är programlogiken: resurser → aktiviteter → prestationer → kortsiktiga resultat → långsiktiga effekter. Men en förändringsteori är mer än pilarna: för varje länk anges de antaganden som måste hålla och de yttre faktorer som påverkar.
+
+    Teorin används för att välja vad som ska mätas och när, för att hitta de svaga länkarna som behöver följas upp, för att formulera alternativa förklaringar och för att tolka resultat. Uteblev effekten för att teorin var fel (teorifel) eller för att insatsen inte genomfördes som tänkt (genomförandefel)? Den tas helst fram tidigt och tillsammans med dem som ska genomföra insatsen.
+  en: |
+    A theory of change describes the chain from what the intervention does to the changes it is meant to contribute to – and, just as importantly, why each step is expected to lead to the next. A common simplified form is the logic model: inputs → activities → outputs → short-term outcomes → long-term impacts. But a theory of change is more than the arrows: for each link it states the assumptions that must hold and the external factors that matter.
+
+    The theory is used to choose what to measure and when, to find the weak links that need monitoring, to formulate alternative explanations and to interpret results. Did the effect fail to appear because the theory was wrong (theory failure) or because the intervention was not delivered as intended (implementation failure)? It is best developed early and together with those who will deliver the intervention.
+theory:
+  sv: |
+    Weiss menade att många insatser bygger på outtalade antaganden om hur förändring sker, och att utvärderingen bör göra dem explicita i så stor detalj som möjligt. Om utvärderingen följer kedjan led för led kan den visa var den brister, även när det inte går att skatta en effekt. Funnell och Rogers skiljer mellan teorin om förändring (hur förändringen uppstår) och teorin om handling (hur insatsen ska sätta igång den), och betonar att en linjär kedja kan dölja komplicerade och komplexa orsaksmönster.
+  en: |
+    Weiss argued that many interventions rest on unspoken assumptions about how change happens, and that evaluation should make them explicit in as much detail as possible. If the evaluation follows the chain link by link, it can show where the chain breaks, even when no effect can be estimated. Funnell and Rogers distinguish the theory of change (how the change comes about) from the theory of action (how the intervention is meant to trigger it), and stress that a linear chain can hide complicated and complex causal patterns.
+when:
+  sv:
+    - När en ny insats, ett projekt eller ett statsbidrag planeras och ska kunna följas upp och utvärderas.
+    - Som första steg i en utvärdering, för att välja frågor, mått och design.
+    - När det är oklart vad en insats egentligen ska åstadkomma eller hur.
+    - När ingen jämförelsegrupp finns och teoribaserade ansatser behövs för att bedöma insatsens bidrag.
+  en:
+    - When a new intervention, project or grant is planned and needs to be monitored and evaluated.
+    - As the first step in an evaluation, to choose questions, measures and design.
+    - When it is unclear what an intervention is really meant to achieve or how.
+    - When no comparison group exists and theory-based approaches are needed to assess the intervention's contribution.
+not_when:
+  sv:
+    - Som bevis för att insatsen fungerar – teorin är en hypotes som ska prövas.
+    - Som formalitet i en ansökan som ingen sedan använder.
+    - När frågan är rent beskrivande uppföljning utan orsaksfråga; då räcker en enkel uppföljningsplan.
+  en:
+    - As proof that the intervention works – the theory is a hypothesis to be tested.
+    - As a formality in an application that nobody then uses.
+    - When the question is purely descriptive monitoring with no causal question; a simple monitoring plan is enough.
+steps:
+  sv:
+    - Formulera det långsiktiga målet och för vem det gäller.
+    - Arbeta bakåt – vilka kortsiktiga och mellanliggande förändringar måste ske för att målet ska nås?
+    - Beskriv vilka aktiviteter och prestationer som ska åstadkomma de förändringarna, och vilka resurser som krävs.
+    - Skriv ut antagandena för varje länk – varför skulle det här steget leda till nästa? – och vilka yttre faktorer som påverkar.
+    - Granska antagandena mot forskning och erfarenhet, och markera de svagaste länkarna.
+    - Välj indikatorer och tidpunkter för mätning i varje led, särskilt vid de svaga länkarna.
+    - Använd teorin för att tolka resultaten – och revidera den när det visar sig att verkligheten fungerar annorlunda.
+  en:
+    - Formulate the long-term goal and for whom it applies.
+    - Work backwards – which short-term and intermediate changes must happen for the goal to be reached?
+    - Describe which activities and outputs are to bring those changes about, and which resources are needed.
+    - Spell out the assumptions for each link – why would this step lead to the next? – and which external factors matter.
+    - Check the assumptions against research and experience, and mark the weakest links.
+    - Choose indicators and measurement points at each link, especially at the weak ones.
+    - Use the theory to interpret the results – and revise it when reality turns out to work differently.
+examples:
+  - context: public
+    title:
+      sv: Arbetsmarknadsinsats för unga
+      en: Employment programme for young people
+    text:
+      sv: En kommun startar coachning för unga som uppbär försörjningsstöd. Förändringsteorin visar kedjan coachning → ökad motivation och tydligare mål → fler sökta jobb och utbildningar → anställning → minskat bistånd. Antagandena gör det tydligt att det måste finnas jobb att söka och att de unga faktiskt kommer till coachningen. Uppföljningen planeras därför med mått på deltagande och sökaktivitet, inte bara på bistånd, så att det går att skilja ett genomförandefel från ett teorifel. (Fiktivt exempel.)
+      en: A municipality starts coaching for young people receiving income support. The theory of change shows the chain coaching → increased motivation and clearer goals → more job and course applications → employment → reduced benefit. The assumptions make it clear that there must be jobs to apply for and that the young people actually attend the coaching. Monitoring is therefore planned with measures of attendance and job-search activity, not only of benefit, so that an implementation failure can be told apart from a theory failure. (Fictional example.)
+  - context: general
+    title:
+      sv: Ett hälsoprogram på en arbetsplats
+      en: A workplace wellbeing programme
+    text:
+      sv: En organisation inför friskvårdstimme och väntar sig lägre sjukfrånvaro. När förändringsteorin skrivs ut blir det tydligt att den förutsätter att de anställda med högst risk använder timmen – något ingen hade planerat att mäta. Programmet kompletteras med uppföljning av vilka som deltar.
+      en: An organisation introduces a weekly exercise hour and expects lower sickness absence. When the theory of change is written out, it becomes clear that it assumes the highest-risk employees will use the hour – something nobody had planned to measure. The programme adds monitoring of who takes part.
+limitations:
+  sv:
+    - En förändringsteori är en hypotes; att den är logisk betyder inte att den stämmer.
+    - Linjära kedjor kan förenkla för mycket när insatsen verkar i komplexa system med återkopplingar.
+    - Teorin speglar ofta vad de som driver insatsen tror, och kan bekräfta deras förväntningar snarare än pröva dem.
+    - Utan jämförelse kan teorin inte ensam visa hur stor effekten är.
+    - Det är lätt att skriva teorin en gång och sedan aldrig revidera den.
+  en:
+    - A theory of change is a hypothesis; being logical does not make it true.
+    - Linear chains can oversimplify when the intervention works in complex systems with feedback.
+    - The theory often reflects what those running the intervention believe, and may confirm their expectations rather than test them.
+    - Without a comparison the theory cannot by itself show how large the effect is.
+    - It is easy to write the theory once and never revise it.
+misreadings:
+  sv:
+    - "\"Förändringsteori och programlogik är samma sak.\" Programlogiken är kedjan; förändringsteorin förklarar också varför varje steg leder till nästa och vilka antaganden som krävs."
+    - "\"Med en bra förändringsteori behövs ingen effektutvärdering.\" Teorin visar vad som ska prövas, inte att det fungerar."
+    - "\"Teorin ska vara färdig innan insatsen startar.\" Den bör tas fram tidigt men revideras när erfarenheterna kommer."
+  en:
+    - "\"Theory of change and logic model are the same thing.\" The logic model is the chain; the theory of change also explains why each step leads to the next and which assumptions are needed."
+    - "\"With a good theory of change, no impact evaluation is needed.\" The theory shows what to test, not that it works."
+    - "\"The theory must be final before the intervention starts.\" It should be developed early but revised as experience comes in."
+complementary:
+  - method: contribution-analysis
+    why:
+      sv: För att systematiskt pröva om det är rimligt att insatsen bidrog, länk för länk, när ingen jämförelsegrupp finns.
+      en: To test systematically, link by link, whether it is plausible that the intervention contributed, when no comparison group exists.
+  - method: realist-evaluation
+    why:
+      sv: När frågan är vad som fungerar för vem och under vilka förhållanden.
+      en: When the question is what works for whom and under what circumstances.
+  - method: causal-inference-review
+    why:
+      sv: För att pröva om de orsakssamband teorin bygger på håller.
+      en: To test whether the causal links the theory rests on hold up.
+  - method: problem-tree-analysis
+    why:
+      sv: För att först reda ut vilket problem insatsen ska lösa och vilka orsaker det har.
+      en: To first sort out which problem the intervention is meant to solve and what causes it.
+skills: [effektutvardering, contribution-analysis]
+sources: [weiss-1995-theory-based-evaluation, funnell-rogers-2011-purposeful-program-theory, hm-treasury-magenta-book-2020]
+reading: [oecd-dac-criteria-2019, vedung-utvardering]
+example_prompts:
+  sv:
+    - Hjälp mig ta fram en förändringsteori för vårt projekt mot ensamhet bland äldre.
+    - Vilka antaganden bygger vår programlogik på, och vilka är svagast?
+    - Effekten uteblev – var det teorin eller genomförandet som brast?
+  en:
+    - Draft a theory of change for a school attendance programme.
+    - Review this logic model and tell me which assumptions we should test first.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

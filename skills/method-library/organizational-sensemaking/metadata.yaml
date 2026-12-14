@@ -1,0 +1,46 @@
+id: organizational-sensemaking
+version: 0.1.0
+name:
+  sv: Meningsskapande i organisationer
+  en: Organisational Sensemaking
+summary:
+  sv: Lägg fram de tolkningar som olika grupper gör av en kris eller förändring – vilka signaler de bygger på, vilka berättelser de finner rimliga och vad som skulle få dem att ändra sig.
+  en: Lay out the interpretations different groups make of a crisis or change – which cues they rest on, which stories they find plausible and what would make them change their minds.
+category: method-library
+tags: [sensemaking, meningsskapande, Weick, crisis, kris, change, förändring, Mann Gulch, cues, signaler, interpretations, tolkningar, sensegiving, organisational learning]
+audiences: [chefer, utredare, analytiker, verksamhetsutvecklare, kommunikatorer, kvalitetsutvecklare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Efter IT-avbrottet beskriver IT, akuten och ledningen händelsen helt olika. Hjälp oss se vilka tolkningar som finns.
+  - Omorganisationen skapar förvirring. Vad är det medarbetarna tror händer?
+  - Map the competing interpretations of this incident and what would update each.
+  - What's the story here? Help our leadership team make sense of the signals.
+inputs:
+  - Description of the situation, the groups involved and what each has said or done (without names or sensitive personal details)
+  - Incident reports, timelines or messages at group level (optional)
+outputs:
+  - Trigger and cue inventory
+  - Table of competing plausible stories with cues used and ignored, identity at stake, action implied and update test
+  - Sensemaking risks, practices and what the lens reveals and hides
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: General analytical support. Structures interpretations; does not establish facts or causes and does not lead crisis operations. Users are asked not to paste personal data.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [weick-1995-sensemaking-in-organizations, weick-1993-mann-gulch, weick-sutcliffe-obstfeld-2005-sensemaking, maitlis-christianson-2014-sensemaking-review, sandberg-tsoukas-2015-sensemaking-perspective]
+upstream: []
+related: [competing-hypotheses-analyst, cynefin-analyst, psychological-safety, double-loop-learning, ooda-loop, utredningsmetodik, rotorsaksanalys, risk-och-sarbarhetsanalys, kommunikationsplanering]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library."}

@@ -1,0 +1,46 @@
+id: consensus-building
+version: 0.1.0
+name:
+  sv: Konsensusbyggande
+  en: Consensus Building
+summary:
+  sv: Utforma och granska processer där många parter arbetar fram en överenskommelse som alla kan leva med – med ärlighet om påverkansutrymmet, tydlig beslutsregel, gemensam faktainsamling och det demokratiska ansvaret kvar hos de beslutande.
+  en: Design and review processes in which many parties work out an agreement they can all live with – honest about the room to influence, with a clear decision rule, joint fact-finding and democratic accountability left with the decision-makers.
+category: method-library
+tags: [consensus building, konsensus, samsyn, samsynsprocess, deliberation, deliberativ dialog, collaborative planning, kollaborativ planering, joint fact-finding, gemensam faktainsamling, mutual gains, ömsesidiga vinster, samråd, medborgardialog, multi-stakeholder]
+audiences: [utredare, projektledare, chefer, verksamhetsutvecklare, politiker, kommunikatorer]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hur lägger vi upp en samsynsprocess med kommunerna, lantbrukarna och föreningarna om sjöns vattenkvalitet?
+  - Är vår medborgardialog verkligen ett samarbete, eller bara samråd?
+  - Design a consensus-building process for a regional transport plan with ten stakeholder groups.
+  - What decision rule should we use if not everyone agrees?
+inputs:
+  - Description of the issue, parties, mandate and decision-making
+  - Planned or ongoing process (optional)
+outputs:
+  - Readiness check and process design with stages, roles and decision rule
+  - Joint fact-finding plan and mutual gains commitments where relevant
+  - Risks and how to address them
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: Process design support. Must be honest about the room to influence, keep decisions with elected bodies and responsible authorities, and not attribute positions to parties beyond the material. Legal requirements on consultation and planning must be checked.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [susskind-1999-consensus-building-handbook, innes-booher-2010-planning-with-complexity, susskind-field-1996-angry-public, oecd-citizen-participation-guidelines-2022, iap2-spectrum, deutsch-1973-resolution-of-conflict]
+upstream: []
+related: [principled-negotiation, conflict-dynamics, perspective-taking, intressentanalys, workshopdesign, forandringsledning]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Implements consensus building and the mutual gains approach (process side)."}

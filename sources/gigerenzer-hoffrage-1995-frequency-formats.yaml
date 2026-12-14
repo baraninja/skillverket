@@ -1,0 +1,17 @@
+id: gigerenzer-hoffrage-1995-frequency-formats
+title: 'How to improve Bayesian reasoning without instruction: Frequency formats'
+author_org: Gerd Gigerenzer & Ulrich Hoffrage, Psychological Review 102(4):684–704
+url: https://doi.org/10.1037/0033-295X.102.4.684
+type: forskning-peer-reviewed
+normative_status: forskningsbaserad-metodik
+published: '1995'
+version: null
+license_or_reuse: Journal article – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2030-12-13'
+supports_skills: [bayesian-reviewer]
+supports_claims:
+- Bayesian computations are simpler when information is given as natural frequencies (counts from one reference population) than as conditional probabilities
+- With frequency formats, statistically naive participants reached Bayesian answers in a substantially larger share of problems (up to about half) than with probability formats
+limitations: Laboratory tasks; later work shows that many people still fail with natural frequencies (see mcdowell-jacobs-2017-natural-frequencies). Record verified via Crossref; findings from the abstract.
+verification_status: verified

@@ -1,0 +1,17 @@
+id: wikiquote-einstein-disputed
+title: Albert Einstein – Disputed quotations (Wikiquote)
+author_org: Wikiquote contributors
+url: https://en.wikiquote.org/wiki/Albert_Einstein
+type: etablerad-praxis
+normative_status: etablerad-praxis
+published: '2026'
+version: null
+license_or_reuse: CC BY-SA – summarise in own words
+last_checked: '2026-12-13'
+next_check: '2028-12-13'
+supports_skills:
+- red-team-reviewer
+supports_claims:
+- '"We cannot solve our problems with the same thinking we used when we created them" is listed as disputed: no source in Einstein''s writings; it may derive from his 1946 statement that "a new type of thinking is essential if mankind is to survive"'
+limitations: Collaborative wiki; a negative finding means no source was located.
+verification_status: verified

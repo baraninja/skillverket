@@ -1,0 +1,158 @@
+id: measurement-validity
+area: scientific-methods
+name:
+  sv: Mätningens validitet och reliabilitet
+  en: Measurement validity
+aka: [Validity and reliability, Construct validity, Validation of measures, Indicator validity]
+summary:
+  sv: Pröva om ett mått, index, test eller nyckeltal stöder den tolkning och användning det är tänkt för – med belägg för innehåll, svarsprocesser, struktur, samband och konsekvenser, tillförlitlighet och jämförbarhet mellan grupper.
+  en: Test whether a measure, index, test or indicator supports the interpretation and use it is meant for – with evidence on content, response processes, structure, relations and consequences, reliability and comparability across groups.
+evidence:
+  type: theoretical
+  note:
+    sv: Validitetsteorin är ett etablerat teoretiskt ramverk inom mätteori (psykometri) som har utvecklats sedan 1950-talet och sammanfattas i de amerikanska testningsstandarderna (AERA, APA och NCME 2014). Delar av metoden är formella statistiska verktyg – reliabilitetskoefficienter, faktoranalys och prövning av mätinvarians – som är korrekta givet sina antaganden. Den samlade bedömningen av om ett mått är tillräckligt giltigt för en viss användning är däremot ett omdöme som bygger på flera typer av belägg, inte ett enskilt test. Campbells lag och Goodharts lag bygger på observationer och fallstudier, inte på systematiska studier.
+    en: Validity theory is an established theoretical framework in measurement theory (psychometrics), developed since the 1950s and summarised in the US testing standards (AERA, APA and NCME 2014). Parts of the method are formal statistical tools – reliability coefficients, factor analysis and measurement invariance testing – that are correct given their assumptions. The overall judgement of whether a measure is valid enough for a particular use is, however, a judgement based on several kinds of evidence, not a single test. Campbell's law and Goodhart's law rest on observation and case material, not on systematic studies.
+origin:
+  sv: Lee Cronbach och Paul Meehl introducerade begreppsvaliditet (construct validity) 1955. Samuel Messick (1989, 1995) samlade de tidigare "typerna" av validitet i en enhetlig syn där validitet gäller tolkningar och användningar av resultat, inklusive deras konsekvenser. Michael Kane (2013) utvecklade ett argumentbaserat sätt att validera. Standards for Educational and Psychological Testing (AERA, APA och NCME, 2014) beskriver fem källor till validitetsbelägg. För indikatorer i styrning formulerade Donald T. Campbell (1970-talet) att kvantitativa sociala indikatorer som används för beslut utsätts för tryck som förvränger dem, och ekonomen Charles Goodhart (1975) iakttog att statistiska samband bryts när de används för styrning – i Marilyn Stratherns formulering från 1997 – "When a measure becomes a target, it ceases to be a good measure."
+  en: Lee Cronbach and Paul Meehl introduced construct validity in 1955. Samuel Messick (1989, 1995) unified the earlier "types" of validity into a single view in which validity concerns interpretations and uses of scores, including their consequences. Michael Kane (2013) developed an argument-based approach to validation. The Standards for Educational and Psychological Testing (AERA, APA and NCME, 2014) describe five sources of validity evidence. For indicators used in management, Donald T. Campbell (1970s) argued that quantitative social indicators used for decisions come under pressures that distort them, and the economist Charles Goodhart (1975) observed that statistical regularities break down when used for control – in Marilyn Strathern's 1997 wording – "When a measure becomes a target, it ceases to be a good measure."
+what:
+  sv: |
+    Mätningens validitet handlar om huruvida ett mått kan användas till det man vill använda det till. Ett nyckeltal för "kvalitet i äldreomsorgen", ett index för "trygghet" eller ett prov i läsförståelse är alla mått på något som inte kan observeras direkt. Frågan är inte om måttet är "valitt" i allmänhet, utan om det finns tillräckliga belägg för en viss tolkning och användning – till exempel att jämföra kommuner, följa utveckling över tid eller fördela resurser.
+
+    Metoden går igenom vad begreppet är, om måttet täcker det (innehåll), om de som svarar eller registrerar förstår frågan som avsett (svarsprocesser), om frågorna hänger ihop som förväntat (struktur), om måttet samvarierar med det det borde (samband, inklusive kriterievaliditet), hur stabilt det är (reliabilitet), om det mäter samma sak i olika grupper (mätinvarians) och vad användningen leder till (konsekvenser, inklusive att måttet styrs mot).
+  en: |
+    Measurement validity is about whether a measure can be used for what you want to use it for. An indicator of "quality in elderly care", an index of "feeling safe" or a reading comprehension test are all measures of something that cannot be observed directly. The question is not whether the measure is "valid" in general, but whether there is enough evidence for a particular interpretation and use – for example comparing municipalities, tracking change over time or allocating resources.
+
+    The method goes through what the concept is, whether the measure covers it (content), whether respondents or recorders understand the question as intended (response processes), whether items hang together as expected (structure), whether the measure relates to what it should (relations, including criterion validity), how stable it is (reliability), whether it measures the same thing in different groups (measurement invariance) and what its use leads to (consequences, including gaming).
+theory:
+  sv: |
+    I den klassiska indelningen talade man om innehålls-, kriterie- och begreppsvaliditet som olika sorter. Messick och testningsstandarderna ser dem i stället som olika källor till belägg för en och samma fråga: stöder evidens och teori den tänkta tolkningen och användningen? Reliabilitet är en förutsättning men inte en garanti – ett mått kan vara mycket stabilt och ändå mäta fel sak. Mätinvarians krävs för att skillnader mellan grupper eller över tid ska kunna tolkas som verkliga skillnader i begreppet snarare än skillnader i hur måttet fungerar.
+
+    När ett mått kopplas till belöningar, rankningar eller resurser förändras beteendet kring det. Campbells lag och Goodharts lag beskriver hur indikatorer då kan förvrängas och tappa sitt informationsvärde. Därför hör konsekvenserna av användningen till valideringen.
+  en: |
+    The classic division spoke of content, criterion and construct validity as different kinds. Messick and the testing standards instead see them as different sources of evidence for one question: do evidence and theory support the intended interpretation and use? Reliability is a precondition but not a guarantee – a measure can be very stable and still measure the wrong thing. Measurement invariance is needed before differences between groups or over time can be read as real differences in the construct rather than differences in how the measure works.
+
+    When a measure is tied to rewards, rankings or resources, behaviour around it changes. Campbell's law and Goodhart's law describe how indicators can then be distorted and lose their information value. That is why the consequences of use belong to validation.
+when:
+  sv:
+    - Ett nyckeltal, index eller betyg ska användas för att jämföra enheter, följa upp mål eller fördela resurser.
+    - En enkät eller ett bedömningsinstrument ska användas för en ny grupp, på ett nytt språk eller för ett nytt syfte.
+    - En rapport bygger sin slutsats på ett sammansatt index eller ett enda mått.
+    - Ett mål ska följas upp och du vill förutse hur måttet kan börja styras mot.
+  en:
+    - An indicator, index or rating is going to be used to compare units, follow up targets or allocate resources.
+    - A questionnaire or assessment instrument is to be used for a new group, in a new language or for a new purpose.
+    - A report rests its conclusion on a composite index or a single measure.
+    - A target is to be monitored and you want to anticipate how the measure may start being gamed.
+not_when:
+  sv:
+    - Du ska konstruera enkätfrågor från grunden – använd enkätkonstruktion.
+    - Du ska jämföra kommuner med färdiga nyckeltal och behöver hjälp med definitioner och jämförelsegrupper – använd nyckeltalsanalys.
+    - Frågan gäller hela studiens upplägg och inte ett enskilt mått – använd granskning av forskningsdesign.
+  en:
+    - You are writing questionnaire items from scratch – use questionnaire design.
+    - You are comparing municipalities with existing indicators and need help with definitions and comparison groups – use indicator analysis.
+    - The question concerns the whole study design rather than one measure – use research design review.
+steps:
+  sv:
+    - Skriv ut den tänkta tolkningen och användningen – vad ska måttet säga, om vilka, och vilket beslut ska det stödja?
+    - Definiera begreppet och dess delar, och pröva om måttet täcker dem (innehåll) eller missar viktiga delar eller fångar annat.
+    - Pröva svarsprocesserna – förstår de som svarar, bedömer eller registrerar uppgiften på samma sätt som avsett?
+    - Pröva den inre strukturen – hänger frågorna ihop som begreppet säger, och är indexets viktning motiverad?
+    - Pröva samband med andra mått – samvarierar måttet med det det borde, och inte med det det inte borde?
+    - Bedöm reliabiliteten för användningen – stabilitet över tid, mellan bedömare och inom index, och hur stor mätosäkerhet en skillnad måste överstiga.
+    - Pröva jämförbarheten – fungerar måttet likadant i olika grupper, språk, enheter och år (mätinvarians, ändrade definitioner)?
+    - Bedöm konsekvenserna – vad händer när måttet används för styrning, och hur kan det börja förvrängas?
+  en:
+    - Write out the intended interpretation and use – what should the measure tell, about whom, and which decision should it support?
+    - Define the concept and its parts, and test whether the measure covers them (content) or misses important parts or captures something else.
+    - Test response processes – do respondents, raters or recorders understand the task as intended?
+    - Test internal structure – do the items hang together as the concept implies, and is the index weighting justified?
+    - Test relations to other measures – does the measure relate to what it should, and not to what it should not?
+    - Assess reliability for the use – stability over time, between raters and within the index, and how large a difference must be to exceed measurement error.
+    - Test comparability – does the measure work the same way across groups, languages, units and years (measurement invariance, changed definitions)?
+    - Assess consequences – what happens when the measure is used for management, and how could it start to be distorted?
+examples:
+  - context: public
+    title:
+      sv: Nyckeltal för väntetid i hemtjänsten
+      en: Waiting time indicator in home care
+    text:
+      sv: En kommun vill använda "andel beslut verkställda inom 14 dagar" för att jämföra sina hemtjänstområden och koppla det till en ledningsbonus. Granskningen visar att måttet täcker en del av tillgängligheten men inte tiden från ansökan till beslut, att områdena registrerar verkställighetsdatum olika, att små områden kan pendla kraftigt mellan åren av slumpskäl, och att en bonus skapar tryck att registrera tidigt eller förskjuta beslut. Rekommendationen är att komplettera med tid från ansökan, enhetlig registrering, redovisning med osäkerhet och att inte knyta bonus till ett enskilt mått. (Fiktivt exempel.)
+      en: A municipality wants to use "share of decisions implemented within 14 days" to compare its home care districts and tie it to a management bonus. The review shows that the measure covers part of accessibility but not the time from application to decision, that districts record implementation dates differently, that small districts can swing widely between years by chance, and that a bonus creates pressure to record early or delay decisions. The recommendation is to add time from application, harmonise recording, report with uncertainty and not tie a bonus to a single measure. (Fictional example.)
+  - context: public
+    title:
+      sv: Trygghetsindex i en medborgarundersökning
+      en: Safety index in a residents' survey
+    text:
+      sv: En region vill jämföra upplevd trygghet mellan inrikes och utrikes födda med ett index av fem frågor. Innan grupperna jämförs prövar analytikern om frågorna fungerar likadant i båda grupperna och på båda enkätspråken. En fråga om att "gå ut ensam på kvällen" visar sig tolkas olika, och jämförelsen redovisas därför med och utan den frågan. (Fiktivt exempel.)
+      en: A region wants to compare perceived safety between people born in and outside the country using a five-item index. Before comparing the groups the analyst tests whether the items work the same way in both groups and in both survey languages. An item about "going out alone in the evening" turns out to be interpreted differently, so the comparison is reported with and without that item. (Fictional example.)
+  - context: general
+    title:
+      sv: Kundnöjdhet som bonusmått
+      en: Customer satisfaction as a bonus measure
+    text:
+      sv: Ett företag knyter säljarnas bonus till kundnöjdhet. Efter ett år stiger värdena kraftigt, men granskningen visar att säljarna själva väljer vilka kunder som får enkäten. Måttet har förlorat sitt värde som information om kundernas upplevelse.
+      en: A company ties sales staff bonuses to customer satisfaction. After a year the scores rise sharply, but the review shows that staff choose which customers receive the survey. The measure has lost its value as information about customer experience.
+limitations:
+  sv:
+    - Validering blir aldrig klar. Det finns bara mer eller mindre belägg för en viss tolkning och användning, inte ett slutgiltigt godkännande.
+    - Många administrativa nyckeltal saknar dokumenterade valideringsstudier, och då kan granskningen bara peka på belägg som saknas.
+    - Statistiska prov som reliabilitetskoefficienter och mätinvarians kräver data på individ- eller frågenivå och rätt modellantaganden.
+    - Upphovsrättsskyddade instrument och tester får inte återges; granskningen beskriver dem med egna ord.
+    - Konsekvenser av användningen går ofta bara att förutse delvis och behöver följas upp.
+  en:
+    - Validation is never finished. There is only more or less evidence for a particular interpretation and use, not a final approval.
+    - Many administrative indicators lack documented validation studies, in which case the review can only point to missing evidence.
+    - Statistical checks such as reliability coefficients and invariance tests require item- or person-level data and appropriate model assumptions.
+    - Copyrighted instruments and tests must not be reproduced; the review describes them in its own words.
+    - Consequences of use can often only be partly foreseen and need follow-up.
+misreadings:
+  sv:
+    - "\"Testet är validerat.\" Validitet gäller en tolkning och användning, inte instrumentet. Ett mått kan vara giltigt för uppföljning men inte för att rangordna enheter."
+    - "\"Hög reliabilitet betyder att måttet är bra.\" Ett stabilt mått kan mäta fel sak. Reliabilitet är nödvändig men inte tillräcklig."
+    - "\"Cronbachs alfa visar att frågorna mäter ett begrepp.\" Alfa mäter inre konsistens under vissa antaganden, inte att frågorna är endimensionella."
+    - "\"When a measure becomes a target …\" är inte Goodharts egna ord. Formuleringen är Marilyn Stratherns (1997); Goodharts original handlade om penningpolitik."
+    - Ett mått med "face validity" – som ser rimligt ut – har inte därmed belägg för giltighet.
+  en:
+    - "\"The test is validated.\" Validity concerns an interpretation and use, not the instrument. A measure can be valid for monitoring but not for ranking units."
+    - "\"High reliability means the measure is good.\" A stable measure can measure the wrong thing. Reliability is necessary but not sufficient."
+    - "\"Cronbach's alpha shows the items measure one construct.\" Alpha measures internal consistency under certain assumptions, not unidimensionality."
+    - "\"When a measure becomes a target …\" is not Goodhart's own wording. The phrasing is Marilyn Strathern's (1997); Goodhart's original concerned monetary policy."
+    - A measure with "face validity" – one that looks reasonable – does not thereby have evidence of validity.
+complementary:
+  - method: research-design-review
+    why:
+      sv: När måttet är en del av en större studie och hela designen behöver prövas.
+      en: When the measure is part of a larger study and the whole design needs testing.
+  - method: hypothesis-design
+    why:
+      sv: När begreppen i en hypotes ska operationaliseras.
+      en: When the concepts in a hypothesis need to be operationalised.
+  - method: incentive-analysis
+    why:
+      sv: När måttet kopplas till belöningar eller resurser och styrningseffekterna behöver analyseras närmare.
+      en: When the measure is tied to rewards or resources and the incentive effects need closer analysis.
+  - method: triangulation
+    why:
+      sv: När ett enda mått inte räcker och flera mått eller källor behöver jämföras.
+      en: When one measure is not enough and several measures or sources need to be compared.
+skills: [measurement-validity]
+sources: [cronbach-meehl-1955-construct-validity, messick-1989-validity, messick-1995-validity-psychological-assessment, kane-2013-validating-interpretations, aera-apa-ncme-2014-testing-standards, putnick-bornstein-2016-measurement-invariance, cronbach-1951-coefficient-alpha, campbell-1979-planned-social-change, goodhart-1975-monetary-management, strathern-1997-improving-ratings]
+example_prompts:
+  sv:
+    - Mäter det här nyckeltalet verkligen kvaliteten i äldreomsorgen?
+    - Kan vi jämföra trygghetsindexet mellan stadsdelar och språkgrupper?
+    - Vad händer om vi knyter bonus till det här måttet?
+  en:
+    - Is this wellbeing index valid for comparing regions?
+    - Review the reliability and validity evidence for this assessment tool.
+trademark:
+  sv: Många standardiserade tester och frågeformulär är upphovsrättsskyddade och ibland varumärkesskyddade. Metoden beskriver hur man värderar belägg för dem men återger inte deras frågor eller manualer.
+  en: Many standardised tests and questionnaires are copyrighted and sometimes trademarked. The method describes how to weigh evidence about them but does not reproduce their items or manuals.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

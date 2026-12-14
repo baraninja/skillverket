@@ -1,0 +1,48 @@
+id: three-horizons
+version: 0.1.0
+name:
+  sv: Tre horisonter
+  en: Three Horizons
+summary:
+  sv: Kartlägg en omställning som tre samtidiga mönster – dagens system, det framväxande och innovationerna däremellan – och gör om kartan till vad som ska bevaras, fasas ut, skyddas och skalas upp.
+  en: Map a transformation as three coexisting patterns – today's system, the emerging one and the innovations in between – and turn the map into what to keep, phase out, protect and scale up.
+category: method-library
+tags: [three horizons, tre horisonter, H1 H2 H3, transformation, omställning, foresight, framtidsanalys, strategi, innovation, pockets of the future, International Futures Forum, workshop]
+audiences: [utredare, analytiker, chefer, politiker, verksamhetsutvecklare, projektledare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Hjälp oss göra en tre horisonter-analys av omställningen till nära vård.
+  - Är våra digitaliseringsprojekt H2+ eller H2–?
+  - Planera en workshop med tre horisonter för förvaltningsledningen.
+  - Map our transition to a circular economy with the three horizons framework.
+inputs:
+  - The transformation question or system
+  - Current initiatives, pilots and strategy material (optional)
+  - Participants and setting, for workshop mode (optional)
+outputs:
+  - Three-horizons map with H1, H3 and H2 innovations judged H2+ or H2– with reasons
+  - Tensions and dilemmas between the horizons
+  - Keep / phase out / protect / scale up, with signs to watch
+  - Workshop facilitation plan
+capability:
+  base: 1
+  enhanced: 2
+risk:
+  class: lag
+  notes: General foresight support. The map rests on the participants' judgements and is not a forecast or plan; decisions on what to phase out are taken by accountable people in the normal way.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [sharpe-2016-three-horizons, curry-hodgson-2008-seeing-multiple-horizons, baghai-coley-white-1999-alchemy-of-growth, sharpe-2013-three-horizons-patterning-of-hope, go-science-futures-toolkit]
+upstream: []
+related: [scenarioanalys, omvarldsanalys, causal-layered-analysis, systems-thinker, cross-impact-analysis, strategic-assumption-testing, problem-framing, workshopdesign]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Implements the Three Horizons practice."}

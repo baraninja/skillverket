@@ -4,7 +4,7 @@ description: Planerar och genomför samhällsekonomiska kostnadsnyttoanalyser (C
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -19,7 +19,7 @@ Hjälper dig att jämföra alternativ utifrån vad de kostar och vad de ger samh
 - Granskning av en befintlig kalkyl (konsultrapport, förstudie).
 - Val av metod: kostnadsnyttoanalys, kostnadseffektivitetsanalys eller multikriterieanalys.
 
-**Inte för:** organisationens egen investeringskalkyl och budgetkonsekvenser (`investeringsbedomning`), livscykelkostnad för en upphandling (`livscykelkostnad`), fördjupad känslighetsanalys (`kanslighetsanalys`), konsekvensutredning enligt förordningen (2024:183) i sin helhet (`konsekvensanalys`), effektutvärdering i efterhand (`effektutvardering`) eller budgetuppföljning (`budgetanalys`).
+**Inte för:** organisationens egen investeringskalkyl och budgetkonsekvenser (`investeringsbedomning`), livscykelkostnad för en upphandling (`livscykelkostnad`), fördjupad känslighetsanalys (`sensitivity-analysis`), konsekvensutredning enligt förordningen (2024:183) i sin helhet (`konsekvensanalys`), effektutvärdering i efterhand (`effektutvardering`) eller budgetuppföljning (`budgetanalys`).
 
 ## Grundregler
 

@@ -1,0 +1,156 @@
+id: socratic-questioning
+area: perspectives-critical-thinking
+name:
+  sv: Sokratiskt frågande
+  en: Socratic questioning
+aka: [Socratic method, elenchus, Socratic dialogue, guided discovery]
+summary:
+  sv: Pröva ett påstående, en plan eller ett resonemang genom systematiska frågor om begrepp, antaganden, belägg, perspektiv och följder – så att den som tänker själv ser vad som håller och vad som behöver omprövas.
+  en: Examine a claim, plan or line of reasoning through systematic questions about concepts, assumptions, evidence, viewpoints and consequences – so that the thinker sees for themselves what holds and what needs rethinking.
+evidence:
+  type: practice
+  note:
+    sv: Sokratiskt frågande har en lång dokumenterad användning i undervisning, filosofi, juridisk utbildning och kognitiv beteendeterapi, och det finns etablerade metodbeskrivningar (till exempel Paul och Elders frågetaxonomi). Jämförande studier av effekten är få. Inom kognitiv terapi mot depression har observerat sokratiskt frågande i de första sessionerna samband med symtomförbättring till nästa session (Braun m.fl. 2015), men det är en mindre observationsstudie i klinisk miljö. Att metoden förbättrar resonemang och beslut i arbetslivet är inte prövat i kontrollerade studier.
+    en: Socratic questioning has long documented use in teaching, philosophy, legal education and cognitive behavioural therapy, with established method descriptions (for example Paul and Elder's question taxonomy). Comparative studies of its effect are few. In cognitive therapy for depression, observed Socratic questioning in early sessions was associated with symptom improvement by the next session (Braun et al. 2015), but this is a small observational study in a clinical setting. That the method improves reasoning and decisions at work has not been tested in controlled studies.
+origin:
+  sv: Metoden har fått namn efter Sokrates (469–399 f.Kr.) som han framställs i Platons tidiga dialoger. Där prövar Sokrates en samtalspartners definition av till exempel mod eller fromhet genom frågor tills partnern ser att definitionen strider mot annat hon eller han själv håller för sant – det som kallas elenchos (vederläggning). Gregory Vlastos analys "The Socratic Elenchus" (1983) är en klassisk tolkning. Den moderna, praktiska formen med frågetyper utvecklades bland andra av Richard Paul (1990) och Paul och Linda Elder vid Foundation for Critical Thinking. Inom kognitiv terapi beskrev Christine Padesky (1993) frågandet som vägledd upptäckt snarare än övertalning.
+  en: The method is named after Socrates (469–399 BCE) as portrayed in Plato's early dialogues. There Socrates tests a partner's definition of, say, courage or piety through questions until the partner sees that the definition conflicts with other things they themselves hold true – the elenchus (refutation). Gregory Vlastos's "The Socratic Elenchus" (1983) is a classic interpretation. The modern, practical form with question types was developed by, among others, Richard Paul (1990) and Paul and Linda Elder at the Foundation for Critical Thinking. In cognitive therapy, Christine Padesky (1993) described the questioning as guided discovery rather than persuasion.
+what:
+  sv: |
+    Sokratiskt frågande är ett disciplinerat sätt att ställa frågor som hjälper någon att pröva sitt eget tänkande. I stället för att ge svar eller argumentera emot ställer frågeställaren frågor om vad begreppen betyder, vilka antaganden som bär resonemanget, vilka belägg som finns, hur saken ser ut från andra perspektiv och vad som följer om resonemanget stämmer.
+
+    Målet är inte att vinna eller att leda någon till ett svar som frågeställaren redan bestämt, utan att den som tänker själv ska se var resonemanget håller och var det brister. Det skiljer metoden från förhör: ett förhör syftar till att få fram uppgifter eller medgivanden, ofta under press och med en maktskillnad, medan sokratiskt frågande är en gemensam prövning som den tillfrågade kan avbryta.
+  en: |
+    Socratic questioning is a disciplined way of asking questions that helps someone examine their own thinking. Instead of giving answers or arguing back, the questioner asks what the concepts mean, which assumptions carry the reasoning, what evidence there is, how the matter looks from other viewpoints and what follows if the reasoning is right.
+
+    The aim is not to win, or to lead someone to an answer the questioner has already chosen, but for the thinker to see where the reasoning holds and where it fails. That separates the method from interrogation: interrogation seeks to extract information or admissions, often under pressure and with a power imbalance, whereas Socratic questioning is a shared examination that the person questioned can stop.
+theory:
+  sv: |
+    I Platons dialoger bygger elenchos på konsistens: om någon håller för sant både ett påstående och premisser som tillsammans motsäger det, måste något av dem omprövas. Metoden prövar alltså hur väl en persons uppfattningar hänger ihop, inte direkt om de är sanna. Moderna tillämpningar lägger till kritiskt tänkande-begrepp – syfte, frågeställning, information, slutsatser, begrepp, antaganden, följder och perspektiv – och frågetyper som riktar sig mot vart och ett. Inom kognitiv terapi betonas att personen själv ska upptäcka och värdera informationen, eftersom slutsatser man kommit fram till själv är lättare att ta till sig än sådana man blivit övertalad om.
+  en: |
+    In Plato's dialogues the elenchus rests on consistency: if someone holds both a claim and premises that together contradict it, something must be revised. The method therefore tests how well a person's beliefs hang together, not directly whether they are true. Modern applications add critical-thinking concepts – purpose, question, information, inferences, concepts, assumptions, implications and point of view – and question types aimed at each. Cognitive therapy stresses that people should discover and evaluate the information themselves, since conclusions one reaches oneself are easier to accept than those one is persuaded of.
+when:
+  sv:
+    - Du vill pröva din egen idé, plan eller slutsats innan du lägger fram den.
+    - Ett förslag bygger på begrepp som alla använder men ingen definierat (till exempel "likvärdighet" eller "effektivisering").
+    - En grupp har fastnat i en uppfattning och behöver se sina egna antaganden.
+    - Du handleder, undervisar eller coachar och vill att den andra ska tänka själv i stället för att få svaret.
+  en:
+    - You want to test your own idea, plan or conclusion before presenting it.
+    - A proposal rests on concepts everyone uses but no one has defined (for example "equity" or "efficiency").
+    - A group is stuck in one view and needs to see its own assumptions.
+    - You supervise, teach or coach and want the other person to think for themselves rather than be given the answer.
+not_when:
+  sv:
+    - Någon behöver ett snabbt faktasvar eller ett beslut – frågor i stället för svar blir då ett hinder.
+    - Situationen gäller myndighetsutövning, utredningssamtal eller förhör med en enskild – där gäller andra regler och metoder för samtal.
+    - Personen är i kris eller i underläge och frågandet skulle uppfattas som press.
+  en:
+    - Someone needs a quick factual answer or a decision – questions instead of answers become an obstacle.
+    - The situation involves the exercise of public authority, investigative interviews or questioning of an individual – other rules and interview methods apply.
+    - The person is in crisis or in a weak position and the questioning would be experienced as pressure.
+steps:
+  sv:
+    - Formulera tesen – påståendet, planen eller slutsatsen som ska prövas – med den andras egna ord och kontrollera att den är rätt uppfattad.
+    - "Klargör begreppen: vad betyder nyckelorden här, vad är ett exempel och vad är ett motexempel?"
+    - "Lyft fram antagandena: vad måste vara sant för att resonemanget ska hålla, och vad händer om det inte är det?"
+    - "Pröva skäl och belägg: hur vet vi det, hur säkra är beläggen och skulle de övertyga någon som tvivlar?"
+    - "Byt perspektiv: hur ser de som berörs, de som tycker annorlunda eller en kritisk granskare på saken?"
+    - "Följ konsekvenserna: vad följer om tesen stämmer, och strider något av det mot annat som personen själv håller för sant?"
+    - Fråga om frågan – är det rätt fråga, och vad skulle ändra svaret?
+    - Sammanfatta tillsammans vad som håller, vad som har omprövats och vilka frågor som är öppna.
+  en:
+    - State the thesis – the claim, plan or conclusion to be examined – in the other person's own words, and check that it has been understood correctly.
+    - "Clarify the concepts: what do the key words mean here, what is an example and what is a counterexample?"
+    - "Surface the assumptions: what must be true for the reasoning to hold, and what happens if it is not?"
+    - "Probe reasons and evidence: how do we know, how reliable is the evidence, and would it convince a doubter?"
+    - "Switch viewpoints: how do those affected, those who disagree or a critical reviewer see the matter?"
+    - "Trace the consequences: what follows if the thesis is true, and does any of it conflict with other things the person holds true?"
+    - Question the question – is it the right question, and what would change the answer?
+    - Summarise together what holds, what has been revised and which questions remain open.
+examples:
+  - context: public
+    title:
+      sv: Förslag om att samla skolans elevhälsa på en enhet
+      en: Proposal to centralise a school district's pupil health services
+    text:
+      sv: En utvecklingsledare i en kommun ska föreslå att elevhälsan samlas centralt för att den ska bli "mer likvärdig". Frågorna visar att "likvärdig" i förslaget betyder lika tillgång till kurator, inte lika resultat; att förslaget antar att restiden för personalen inte påverkar tillgängligheten; och att ingen frågat rektorerna hur de ser på saken. Förslaget skrivs om med en definition, ett uttalat antagande som ska följas upp och en plan för att höra rektorerna. (Fiktivt exempel.)
+      en: A development officer in a municipality is about to propose centralising pupil health services to make them "more equitable". The questions show that "equitable" in the proposal means equal access to a school counsellor, not equal outcomes; that the proposal assumes staff travel time will not affect availability; and that no one has asked head teachers for their view. The proposal is rewritten with a definition, a stated assumption to be followed up and a plan to consult head teachers. (Fictional example.)
+  - context: public
+    title:
+      sv: Ett genomtänkt resonemang som håller
+      en: A well-considered argument that holds up
+    text:
+      sv: En handläggare vill pröva sin bedömning att en rutin för digitala möten kan införas i hela förvaltningen. Frågorna om begrepp, antaganden och belägg får tydliga svar, och handläggaren har redan tänkt på de medarbetare som saknar tillgång till utrustning. Resultatet blir en bekräftelse och en enda öppen fråga om uppföljning – inte konstruerade invändningar. (Fiktivt exempel.)
+      en: A case officer wants to test her judgement that a routine for digital meetings can be introduced across the department. The questions about concepts, assumptions and evidence get clear answers, and she has already considered staff without access to equipment. The result is a confirmation and a single open question about follow-up – not manufactured objections. (Fictional example.)
+  - context: general
+    title:
+      sv: En produktidé som bygger på ett outtalat antagande
+      en: A product idea resting on an unstated assumption
+    text:
+      sv: En grundare är säker på att kunderna vill ha en app för att boka cykelreparationer. Frågan "vad skulle du se om det inte stämde?" leder till insikten att alla belägg kommer från vänner som cyklar mycket, och att antagandet att kunderna planerar reparationer i förväg aldrig prövats.
+      en: A founder is sure customers want an app for booking bicycle repairs. The question "what would you see if this were not true?" leads to the realisation that all the evidence comes from friends who cycle a lot, and that the assumption that customers plan repairs in advance has never been tested.
+limitations:
+  sv:
+    - Metoden prövar hur väl ett resonemang hänger ihop. Ett konsekvent resonemang kan ändå bygga på felaktiga fakta.
+    - Frågorna är bara så bra som frågeställarens förståelse av ämnet; ytliga frågor ger ytlig prövning.
+    - Det tar tid, och i en grupp kan det uppfattas som obehagligt om det inte finns förtroende och ett tydligt syfte.
+    - Belägg för effekt finns främst från terapi och undervisning, och de är begränsade.
+    - Metoden ger frågor och insikter, inte ett beslut. Någon måste fortfarande avgöra vad som ska göras.
+  en:
+    - The method tests how well reasoning hangs together. Consistent reasoning can still rest on false facts.
+    - The questions are only as good as the questioner's grasp of the subject; shallow questions give shallow scrutiny.
+    - It takes time, and in a group it can feel uncomfortable unless there is trust and a clear purpose.
+    - Evidence of effect comes mainly from therapy and teaching, and it is limited.
+    - The method yields questions and insights, not a decision. Someone still has to decide what to do.
+misreadings:
+  sv:
+    - "Att ställa ledande frågor tills den andra säger det man själv redan tänkt. Det är övertalning med frågetecken, inte sokratiskt frågande."
+    - "Att förhöra eller sätta dit någon. Syftet är gemensam prövning, inte att få fram medgivanden."
+    - "\"Jag vet att jag ingenting vet\" är inte ett ordagrant citat ur Platon. I Försvarstalet säger Sokrates i stället ungefär att han inte tror sig veta det han inte vet."
+    - Att metoden går ut på att aldrig själv ta ställning. Frågeställaren får redovisa sin bedömning när den som tänker har prövat sin egen.
+    - Att fler frågor alltid är bättre. Några väl valda frågor om det som bär resonemanget är mer värda än en lång lista.
+  en:
+    - "Asking leading questions until the other person says what you already think. That is persuasion with question marks, not Socratic questioning."
+    - "Interrogating or trapping someone. The aim is shared examination, not extracting admissions."
+    - "\"I know that I know nothing\" is not a verbatim line from Plato. In the Apology Socrates says, roughly, that he does not think he knows what he does not know."
+    - That the method means never taking a position. The questioner can give their own assessment once the thinker has examined theirs.
+    - That more questions are always better. A few well-chosen questions about what carries the reasoning are worth more than a long list.
+complementary:
+  - method: steelmanning
+    why:
+      sv: När frågandet visar att motståndarsidans argument behöver återges i sin starkaste form.
+      en: When the questioning shows that the opposing case needs to be stated in its strongest form.
+  - method: first-principles-reasoning
+    why:
+      sv: När antagandena som frågorna lyfter fram behöver brytas ned till det som verkligen är känt.
+      en: When the assumptions surfaced by the questions need to be broken down to what is actually known.
+  - method: epistemic-review
+    why:
+      sv: När frågan är hur väl en skriven text bär sina slutsatser, snarare än att pröva någons tänkande i dialog.
+      en: When the question is how well a written text supports its conclusions, rather than examining someone's thinking in dialogue.
+  - method: problem-framing
+    why:
+      sv: När "frågan om frågan" visar att själva problemet är fel formulerat.
+      en: When "questioning the question" shows that the problem itself is badly framed.
+  - method: cognitive-bias-review
+    why:
+      sv: När svaren tyder på att ett känt tankefel styr resonemanget.
+      en: When the answers suggest a known bias is steering the reasoning.
+skills: [socratic-challenger]
+sources: [vlastos-1983-socratic-elenchus, nails-sep-socrates, paul-1990-critical-thinking, paul-elder-2016-socratic-questioning, padesky-1993-socratic-questioning, braun-2015-socratic-questioning-cbt]
+reading: [paul-elder-2016-socratic-questioning, padesky-1993-socratic-questioning]
+example_prompts:
+  sv:
+    - Utmana min idé med sokratiska frågor – en fråga i taget.
+    - Pröva antagandena i det här förslaget innan jag lägger fram det för ledningsgruppen.
+    - Vilka frågor borde jag ställa till mig själv om den här slutsatsen?
+  en:
+    - Challenge my plan with Socratic questions, one at a time.
+    - What assumptions am I making in this argument? Ask, don't tell.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

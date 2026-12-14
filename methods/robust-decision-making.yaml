@@ -1,0 +1,146 @@
+id: robust-decision-making
+area: decision-making
+also_areas: [strategic-foresight]
+name:
+  sv: Robust beslutsfattande
+  en: Robust decision making
+aka: [RDM, Decision making under deep uncertainty, DMDU, Beslut under djup osäkerhet, Adaptive pathways, Anpassningsbara handlingsvägar]
+summary:
+  sv: Pröva hur en strategi klarar sig i många möjliga framtider i stället för att optimera för en prognos, hitta under vilka förhållanden den misslyckas och gör den mer robust och anpassningsbar.
+  en: Test how a strategy performs across many possible futures instead of optimising for one forecast, find the conditions under which it fails, and make it more robust and adaptable.
+evidence:
+  type: practice
+  note:
+    sv: Robust beslutsfattande är en metodfamilj som utvecklats vid RAND sedan början av 2000-talet och har dokumenterade tillämpningar, framför allt inom vattenförsörjning, klimatanpassning och infrastruktur. Metodbeskrivningarna är etablerade (Lempert m.fl. 2003; Marchau m.fl. 2019), men jämförande studier av om besluten blir bättre än med traditionell analys är få. Den kvantitativa versionen kräver simuleringsmodeller; den kvalitativa versionen som används utan modeller bygger på samma logik men förlorar den systematiska genomsökningen av framtider.
+    en: Robust decision making is a family of methods developed at RAND since the early 2000s, with documented applications mainly in water supply, climate adaptation and infrastructure. The method descriptions are established (Lempert et al. 2003; Marchau et al. 2019), but comparative studies of whether decisions improve on traditional analysis are few. The quantitative version requires simulation models; the qualitative version used without models follows the same logic but loses the systematic search across futures.
+origin:
+  sv: Robert Lempert, Steven Popper och Steven Bankes vid RAND beskrev metoden i Shaping the Next One Hundred Years (2003), med rötter i Bankes utforskande modellering. Närliggande metoder för beslut under djup osäkerhet – anpassningsbar planering och anpassningsbara handlingsvägar (Haasnoot m.fl. 2013) – sammanfattas i den öppet tillgängliga boken Decision Making under Deep Uncertainty (Marchau, Walker, Bloemen och Popper, red., 2019).
+  en: Robert Lempert, Steven Popper and Steven Bankes at RAND described the method in Shaping the Next One Hundred Years (2003), rooted in Bankes's exploratory modelling. Related methods for decisions under deep uncertainty – adaptive planning and dynamic adaptive policy pathways (Haasnoot et al. 2013) – are summarised in the open-access book Decision Making under Deep Uncertainty (Marchau, Walker, Bloemen and Popper, eds, 2019).
+what:
+  sv: |
+    Traditionell planering frågar: vad kommer att hända, och vad är bäst då? Robust beslutsfattande vänder på frågan: här är vår strategi – i vilka framtider fungerar den inte? Man prövar en eller flera strategier mot ett stort antal möjliga utvecklingar och letar efter de förhållanden där de fallerar. Det kallas ibland att stresstesta strategin.
+
+    Målet är inte den strategi som är bäst i den mest sannolika framtiden, utan en som fungerar tillräckligt bra i många framtider och som kan justeras när man ser vart utvecklingen går. Därför kombineras metoden ofta med anpassningsbara handlingsvägar: förutbestämda signaler som visar när det är dags att byta spår.
+  en: |
+    Traditional planning asks: what will happen, and what is best then? Robust decision making turns the question round: here is our strategy – in which futures does it fail? You test one or more strategies against a large number of possible developments and look for the conditions under which they break down. This is sometimes called stress-testing the strategy.
+
+    The aim is not the strategy that is best in the most likely future, but one that performs well enough across many futures and can be adjusted as one sees where things are heading. The method is therefore often combined with adaptive pathways: pre-agreed signals that show when it is time to switch course.
+theory:
+  sv: |
+    Metoden bygger på begreppet djup osäkerhet: situationer där de inblandade inte vet eller inte kan enas om hur systemet fungerar, vilka sannolikheter som gäller eller hur utfallen ska värderas. Då ger optimering mot en prognos en falsk trygghet. I stället används kriterier för robusthet, till exempel att strategin ska nå en acceptabel nivå i så många framtider som möjligt, eller att den största förlusten jämfört med den bästa strategin i varje framtid (ånger) ska vara liten.
+  en: |
+    The method rests on the concept of deep uncertainty: situations where the parties do not know or cannot agree on how the system works, which probabilities apply or how outcomes should be valued. Optimising against a forecast then gives false confidence. Instead, robustness criteria are used, for example that the strategy should reach an acceptable level in as many futures as possible, or that its largest shortfall compared with the best strategy in each future (regret) should be small.
+when:
+  sv:
+    - Långsiktiga beslut där framtiden är osäker och prognoser har slagit fel förut (lokalförsörjning, infrastruktur, klimatanpassning, kompetensförsörjning).
+    - När aktörer är oense om antaganden och man vill hitta en strategi som håller oavsett vem som har rätt.
+    - När en befintlig strategi eller plan ska stresstestas.
+    - När beslutet kan delas upp i steg med möjlighet att justera kursen.
+  en:
+    - Long-term decisions where the future is uncertain and forecasts have been wrong before (premises planning, infrastructure, climate adaptation, workforce planning).
+    - When stakeholders disagree about assumptions and you want a strategy that holds whoever is right.
+    - When an existing strategy or plan needs a stress test.
+    - When the decision can be split into stages with the option to adjust course.
+not_when:
+  sv:
+    - Osäkerheten är liten och en prognos med intervall räcker – använd beslutsträd eller känslighetsanalys.
+    - Beslutet är kortsiktigt och lätt att ändra.
+    - Det saknas tid och underlag för att alls beskriva alternativa framtider; börja då med scenarier.
+  en:
+    - Uncertainty is modest and a forecast with ranges is enough – use a decision tree or sensitivity analysis.
+    - The decision is short-term and easy to change.
+    - There is no time or basis to describe alternative futures at all; start with scenarios.
+steps:
+  sv:
+    - Formulera beslutet, målen och vad som räknas som ett acceptabelt utfall (en tröskel, inte bara "bästa möjliga").
+    - Lista de strategier som ska prövas, inklusive den nuvarande planen.
+    - Identifiera de osäkra faktorer som kan påverka utfallet och vilka spann de kan variera inom.
+    - Pröva strategierna mot många kombinationer av faktorerna – med modell om det finns, annars med strukturerade framtidsbilder.
+    - Hitta de förhållanden där varje strategi misslyckas (sårbarheter) och hur rimliga de är.
+    - Förbättra strategin – lägg till säkringar, steg och signaler som utlöser kursändring.
+    - Jämför strategierna efter robusthet och avvägningar, och redovisa vad beslutsfattaren behöver ta ställning till.
+  en:
+    - State the decision, the goals and what counts as an acceptable outcome (a threshold, not just "the best possible").
+    - List the strategies to be tested, including the current plan.
+    - Identify the uncertain factors that could affect the outcome and the ranges they may vary within.
+    - Test the strategies against many combinations of factors – with a model if available, otherwise with structured future descriptions.
+    - Find the conditions under which each strategy fails (vulnerabilities) and how plausible they are.
+    - Improve the strategy – add hedges, stages and signals that trigger a change of course.
+    - Compare the strategies by robustness and trade-offs, and report what the decision-maker must weigh.
+examples:
+  - context: public
+    title:
+      sv: Skollokaler när elevprognosen är osäker
+      en: School premises when pupil forecasts are uncertain
+    text:
+      sv: En kommun planerar för grundskolelokaler till 2040. I stället för att bygga efter den senaste befolkningsprognosen prövar förvaltningen tre strategier mot olika utvecklingar av inflyttning, födelsetal och bostadsbyggande. Den stora nya skolan fallerar om inflyttningen avtar, medan två mindre skolor i etapper klarar de flesta utvecklingarna. Planen kompletteras med signaler – om antalet förskolebarn i området två år i rad överstiger en viss nivå startas etapp två. (Fiktivt exempel.)
+      en: A municipality is planning compulsory-school premises to 2040. Instead of building to the latest population forecast, the administration tests three strategies against different developments in migration, birth rates and housebuilding. The large new school fails if in-migration slows, while two smaller schools built in stages cope with most developments. The plan is supplemented with signals – if the number of preschool children in the area exceeds a set level two years running, stage two starts. (Fictional example.)
+  - context: general
+    title:
+      sv: Vattenförsörjning i en region
+      en: Regional water supply
+    text:
+      sv: Ett vattenbolag prövar sin investeringsplan mot tusentals kombinationer av klimat, befolkning och efterfrågan i en simuleringsmodell. Analysen visar att planen bara misslyckas när torrperioder blir längre samtidigt som befolkningen växer snabbt. Bolaget lägger till en option att bygga ut en reservtäkt om båda signalerna syns.
+      en: A water utility tests its investment plan against thousands of combinations of climate, population and demand in a simulation model. The analysis shows that the plan fails only when dry spells lengthen at the same time as the population grows quickly. The utility adds an option to develop a reserve source if both signals appear.
+limitations:
+  sv:
+    - Den kvantitativa versionen kräver modeller, data och kompetens som många organisationer saknar.
+    - Utan modell blir genomsökningen av framtider grövre och mer beroende av vilka framtider deltagarna kan föreställa sig.
+    - Robusthet kostar ofta – en strategi som klarar allt är sällan billigast i någon enskild framtid.
+    - Valet av robusthetskriterium och acceptabla trösklar är en värderingsfråga.
+    - Det finns få jämförande studier av om metoden ger bättre beslut än traditionell analys.
+  en:
+    - The quantitative version needs models, data and skills that many organisations lack.
+    - Without a model the search across futures is coarser and depends on which futures participants can imagine.
+    - Robustness usually costs something – a strategy that copes with everything is rarely the cheapest in any single future.
+    - The choice of robustness criterion and acceptable thresholds is a value judgment.
+    - There are few comparative studies of whether the method yields better decisions than traditional analysis.
+misreadings:
+  sv:
+    - "\"Robust betyder säkert i alla lägen.\" Det betyder tillräckligt bra i många rimliga framtider, med kända svagheter."
+    - "\"Robust beslutsfattande är scenarioplanering.\" Scenarier är ofta en del, men metoden utgår från strategin och söker dess sårbarheter."
+    - "\"Man behöver inga sannolikheter, alltså spelar sannolikhet ingen roll.\" Hur rimliga sårbarheterna är ska fortfarande bedömas."
+    - "\"Vänta tills osäkerheten är löst.\" Metoden handlar om att agera nu med inbyggd anpassning."
+  en:
+    - "\"Robust means safe in every case.\" It means good enough across many plausible futures, with known weaknesses."
+    - "\"Robust decision making is scenario planning.\" Scenarios are often part of it, but the method starts from the strategy and searches for its vulnerabilities."
+    - "\"No probabilities are needed, so likelihood does not matter.\" How plausible the vulnerabilities are must still be judged."
+    - "\"Wait until the uncertainty is resolved.\" The method is about acting now with built-in adaptation."
+complementary:
+  - method: scenario-planning
+    why:
+      sv: Ger de framtidsbilder som strategin prövas mot när modell saknas.
+      en: Provides the future descriptions against which the strategy is tested when no model is available.
+  - method: wind-tunneling
+    why:
+      sv: Den kvalitativa motsvarigheten – att pröva en befintlig strategi mot färdiga scenarier.
+      en: The qualitative counterpart – testing an existing strategy against ready-made scenarios.
+  - method: regret-minimization
+    why:
+      sv: Ett av de robusthetskriterier som används för att jämföra strategier.
+      en: One of the robustness criteria used to compare strategies.
+  - method: reversibility-analysis
+    why:
+      sv: För att utforma steg och optioner som gör strategin anpassningsbar.
+      en: To design stages and options that make the strategy adaptable.
+  - method: sensitivity-analysis
+    why:
+      sv: När osäkerheten är måttlig och det räcker att variera några antaganden.
+      en: When uncertainty is moderate and varying a few assumptions is enough.
+skills: [robust-decision-making]
+sources: [lempert-popper-bankes-2003-shaping, rand-2013-rdm-brief, marchau-2019-dmdu, haasnoot-2013-adaptive-pathways]
+reading: [savage-1951-statistical-decision, dixit-pindyck-1994-investment-under-uncertainty]
+example_prompts:
+  sv:
+    - Stresstesta vår lokalförsörjningsplan mot olika befolkningsutvecklingar.
+    - Vilken av strategierna klarar sig bäst om vi inte vet hur framtiden blir?
+    - Hur bygger vi in signaler för när planen behöver ändras?
+  en:
+    - Under what conditions does our ten-year strategy fail?
+    - Help me design an adaptive plan with triggers for changing course.
+review:
+  ai_method_review: null
+  human_review: null
+last_checked: '2026-12-13'
+changelog:
+  - {date: '2026-12-13', change: First version.}

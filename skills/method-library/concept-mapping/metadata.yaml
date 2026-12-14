@@ -1,0 +1,46 @@
+id: concept-mapping
+version: 0.1.0
+name:
+  sv: Begreppskartor
+  en: Concept Mapping
+summary:
+  sv: Bygger, coachar och granskar begreppskartor där varje märkt länk blir ett påstående som går att pröva – som text eller Mermaid.
+  en: Builds, coaches and reviews concept maps in which every labelled link is a testable proposition – as text or Mermaid.
+category: method-library
+tags: [concept map, begreppskarta, Novak, knowledge map, propositions, påståenden, Mermaid, misconceptions, missuppfattningar, lärande, learning, sammanfattning]
+audiences: [larare, studenter, pedagoger, utredare, medarbetare]
+sectors: [kommun, region, stat]
+example_prompts:
+  - Gör en begreppskarta över offentlighet och sekretess som jag kan använda i en introduktion.
+  - Här är min begreppskarta över cellen – vilka länkar är fel?
+  - Turn this chapter on climate policy into a concept map in Mermaid.
+  - Check my concept map of the immune system for missing or wrong links.
+inputs:
+  - Topic, source text or a learner's map (as propositions, text or Mermaid)
+  - Focus question (optional)
+outputs:
+  - Focus question, concept list and proposition list
+  - Mermaid concept map
+  - Review of wrong, vague and missing links
+capability:
+  base: 1
+  enhanced: 1
+risk:
+  class: lag
+  notes: Learning support. Propositions not verifiable against the user's source are marked.
+status: funktionellt-testad
+platforms:
+  claude-code: paketerad
+  codex: paketerad
+  gemini-cli: paketerad
+  m365-copilot: paketerad
+sources: [novak-gowin-1984-learning-how-to-learn, novak-canas-2008-concept-maps-theory, nesbit-adesope-2006-concept-maps-meta, schroeder-2018-concept-maps-meta, karpicke-blunt-2011-concept-mapping]
+upstream: []
+related: [visuella-diagram, systems-thinker, retrieval-practice, feynman-tutor, cognitive-load-reviewer, processkartlaggning]
+license: CC-BY-4.0
+languages: [en, sv]
+review:
+  ai_method_review: null
+  human_review: null
+changelog:
+  - {version: 0.1.0, date: '2026-12-13', change: "First version."}
