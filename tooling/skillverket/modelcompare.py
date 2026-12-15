@@ -206,7 +206,12 @@ def render(res: dict, title: str) -> str:
     L += ["", "## Modeller och miljö", ""]
     for lab, m in res["models"].items():
         env = m.get("environment") or {}
-        extra = f"; {env.get('parameter_size')}, {env.get('quantization')}, num_ctx {env.get('num_ctx')}, tänkande {'på' if env.get('think') else 'av'}, Ollama {env.get('ollama_version')}, digest {str(env.get('digest'))[:12]}" if env else ""
+        if env.get("engine") == "omlx":
+            extra = f"; oMLX {env.get('omlx_version')}, revision `{env.get('model_revision')}`, tänkande {'på' if env.get('think') else 'av'}"
+        elif env:
+            extra = f"; {env.get('parameter_size')}, {env.get('quantization')}, num_ctx {env.get('num_ctx')}, tänkande {'på' if env.get('think') else 'av'}, Ollama {env.get('ollama_version')}, digest {str(env.get('digest'))[:12]}"
+        else:
+            extra = ""
         L.append(f"- **{lab}:** `{m['provider']}:{m['model']}`, bedömare `{m['judge']}`, upprepningar {m['repeats']}{extra}")
     return "\n".join(L) + "\n"
 

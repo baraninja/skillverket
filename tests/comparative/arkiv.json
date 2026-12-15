@@ -531,6 +531,186 @@
       "byte_gz": 97527,
       "sha256": "1aac6cd25f9c07f4ba7444263e8e981250fbe5c3c1b07dff6e74830a23ddad34",
       "sha256_gz": "c96bf384a7769f4c6041470052ef2e4fcf92ad4401e912d408a07be1062a86bb"
+    },
+    {
+      "namn": "2026-12-14-125013-claude-cli-sonnet.json",
+      "release": "testdata-2026-12-15",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-15/2026-12-14-125013-claude-cli-sonnet.json.gz",
+      "byte": 596724,
+      "byte_gz": 173649,
+      "sha256": "aa3d48168f9880e4566694d53cb6c0362683c4281408bde7f263c1c6e0c8c503",
+      "sha256_gz": "b94ae9044848ec4483e1d83c1f4b01d8f3c884598ea86dcc14666265304623b1"
+    },
+    {
+      "namn": "2026-12-14-143659-ollama-qwen3.5_9b.json",
+      "release": "testdata-2026-12-15",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-15/2026-12-14-143659-ollama-qwen3.5_9b.json.gz",
+      "byte": 1566857,
+      "byte_gz": 467126,
+      "sha256": "03ed5e6bbfedc23b9a5caa4cba896788449535a1c7b03db92a5511851dfe15a2",
+      "sha256_gz": "67122289c57b4cb7b213d2d18ad5f855a13fd5089ee422c32987a01c5ba2a8a3"
+    },
+    {
+      "namn": "2026-12-14-151201-ollama-gemma4_26b.json",
+      "release": "testdata-2026-12-15",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-15/2026-12-14-151201-ollama-gemma4_26b.json.gz",
+      "byte": 720920,
+      "byte_gz": 204880,
+      "sha256": "54f36c1cb7aa87497bb613e69a95f7a1580c1bcaac78265aad5c10b83355a903",
+      "sha256_gz": "1fe70b41e19384b395b35f22271c51e2ff6644189c2ff018bd089843059e3413"
+    },
+    {
+      "namn": "2026-12-14-154800-ollama-gemma4_26b.json",
+      "release": "testdata-2026-12-15",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-15/2026-12-14-154800-ollama-gemma4_26b.json.gz",
+      "byte": 350174,
+      "byte_gz": 99013,
+      "sha256": "887414c4ab9e66d74e1717223fac003e1e965451b4d8ab0e61f431a7beca290d",
+      "sha256_gz": "59cb4d9d5b035c761fe0a13eab70fb2897483efd2e227168d75c28694eb47e6d"
+    },
+    {
+      "namn": "2026-12-14-160528-omdomning-claude-cli-opus.json",
+      "release": "testdata-2026-12-15",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-15/2026-12-14-160528-omdomning-claude-cli-opus.json.gz",
+      "byte": 872750,
+      "byte_gz": 226828,
+      "sha256": "c81553ab34bcccdaeba213bc77dd4fc6c52175c7f20ed3be95666c76826041a6",
+      "sha256_gz": "0d697fee46830922872260a71e40ce4351e1d2d4e44b61223fe90c9a505ccc9a"
+    },
+    {
+      "namn": "2026-12-14-160831-claude-cli-sonnet.json",
+      "release": "testdata-2026-12-15",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-15/2026-12-14-160831-claude-cli-sonnet.json.gz",
+      "byte": 588760,
+      "byte_gz": 146596,
+      "sha256": "a52652829262c9498f6f677f4bff87f6fb968532ba91f5574a0c7599023f7c69",
+      "sha256_gz": "a4207d209009091449b15376b5b26df5effb97ba53aef699f49570cb859ed657"
+    },
+    {
+      "namn": "2026-12-14-171413-omlx-Qwen4-35B-A3B-oQ3e-mtp.json",
+      "release": "testdata-2026-12-15",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-15/2026-12-14-171413-omlx-Qwen4-35B-A3B-oQ3e-mtp.json.gz",
+      "byte": 804365,
+      "byte_gz": 225396,
+      "sha256": "fa9f06f5b047477a8807fe028c5d374506c2d657c73e237596fa7460e00c7655",
+      "sha256_gz": "cf2771b6cd5d492e8c906a6a5887759363500436ee01a51d463b95e41b6b885a"
+    },
+    {
+      "namn": "2026-12-14-174544-claude-cli-sonnet.json",
+      "release": "testdata-2026-12-15",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-15/2026-12-14-174544-claude-cli-sonnet.json.gz",
+      "byte": 2179091,
+      "byte_gz": 643726,
+      "sha256": "0ebeeaa0f68ba5a89da55a3c228a18308815ddc4456c10141e5f63b6a4ac96cf",
+      "sha256_gz": "423f969e7bc76c2637cc9a08a7eebb09a0acb5d1d28c87052247ac7729b0f821"
+    },
+    {
+      "namn": "2026-12-14-180754-claude-cli-haiku.json",
+      "release": "testdata-2026-12-15",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-15/2026-12-14-180754-claude-cli-haiku.json.gz",
+      "byte": 1376100,
+      "byte_gz": 383581,
+      "sha256": "095d88e8692f841e72c5c01855d56874e251bee8a6334ef84f5c7cc5b312aba8",
+      "sha256_gz": "60fa5a857bc71a495149faf0a2ece1264873b9e0527ff412d51d8340aa40f597"
+    },
+    {
+      "namn": "2026-12-14-181033-claude-cli-opus.json",
+      "release": "testdata-2026-12-15",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-15/2026-12-14-181033-claude-cli-opus.json.gz",
+      "byte": 163183,
+      "byte_gz": 4190,
+      "sha256": "d5f11c12a9059a974b46950b3706a58282bff832ca37c72a1edbcd612bce6514",
+      "sha256_gz": "c43087504acffcfeb3c6ae82fb891bf5b06340fae6cc3483ca63e5448c1b2c9f"
+    },
+    {
+      "namn": "2026-12-14-193150-omlx-Qwen4-35B-A3B-oQ3e-mtp.json",
+      "release": "testdata-2026-12-15",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-15/2026-12-14-193150-omlx-Qwen4-35B-A3B-oQ3e-mtp.json.gz",
+      "byte": 2397893,
+      "byte_gz": 679411,
+      "sha256": "893d68612c3ffb7d7833dbebbe9094f862283b81325d9750361669338c0324ea",
+      "sha256_gz": "6b70fa72f19078fd2d53fe7e3bce6c4f951061ad54c4dd0b81804d75885e79c5"
+    },
+    {
+      "namn": "2026-12-14-213359-ollama-gemma4_26b.json",
+      "release": "testdata-2026-12-15",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-15/2026-12-14-213359-ollama-gemma4_26b.json.gz",
+      "byte": 1787896,
+      "byte_gz": 518987,
+      "sha256": "707130203a65e12b3898bcc92d6343788ef4ea780cbff2c30c50472b3d4daed9",
+      "sha256_gz": "5626248c197b08beb86663d41df801196f49b412cf006221da789ed1ab18aa4d"
+    },
+    {
+      "namn": "2026-12-14-214456-claude-cli-haiku.json",
+      "release": "testdata-2026-12-15",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-15/2026-12-14-214456-claude-cli-haiku.json.gz",
+      "byte": 3179547,
+      "byte_gz": 951751,
+      "sha256": "af40b98465573cbbb9e5f67417328e32449768fa4d9326880c76a812cc5c808c",
+      "sha256_gz": "fe50a8566da8517e8f33e1a859a356273782c4ee87239dc60d985e9ad276ba2e"
+    },
+    {
+      "namn": "2026-12-14-221759-omlx-Qwen4-35B-A3B-oQ4e-mtp.json",
+      "release": "testdata-2026-12-15",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-15/2026-12-14-221759-omlx-Qwen4-35B-A3B-oQ4e-mtp.json.gz",
+      "byte": 852419,
+      "byte_gz": 244725,
+      "sha256": "eac2e9ed1eb3197095e52ef1efb5cd421808c3fba1df15d7039f49b85745c631",
+      "sha256_gz": "e58dd09d72e4c2e5e28521579e58d9b0b5b620b20e6daa0243b5c7305ce587f6"
+    },
+    {
+      "namn": "2026-12-14-230724-claude-cli-opus.json",
+      "release": "testdata-2026-12-15",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-15/2026-12-14-230724-claude-cli-opus.json.gz",
+      "byte": 3662351,
+      "byte_gz": 1135080,
+      "sha256": "0835f21537f70aa60d27842f36fc5b9803e9fbf719589a38263b68647439dd10",
+      "sha256_gz": "ddf0bf939b1ed5a2d8ab8fdca37995adf8442abd26b443a73dd7b7b8d24c7088"
+    },
+    {
+      "namn": "2026-12-14-232205-omlx-Qwen4-35B-A3B-oQ3e-mtp.json",
+      "release": "testdata-2026-12-15",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-15/2026-12-14-232205-omlx-Qwen4-35B-A3B-oQ3e-mtp.json.gz",
+      "byte": 2819620,
+      "byte_gz": 795680,
+      "sha256": "fff98838d6f6dfde905e3e70b44684055ebc9d7564d555240d1d86c572eaabff",
+      "sha256_gz": "52e754b08a0d1713d5b5254e030adaaf4d5cb14c408b2801c8fdd3e7cb162b77"
+    },
+    {
+      "namn": "2026-12-14-234415-ollama-gemma4_26b.json",
+      "release": "testdata-2026-12-15",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-15/2026-12-14-234415-ollama-gemma4_26b.json.gz",
+      "byte": 1787968,
+      "byte_gz": 519038,
+      "sha256": "54cf204f4281cae9565000b74afac1f037946f2cbefd061d26bf3d43f0422776",
+      "sha256_gz": "39e2d8ad5953604c7e949be4424b6245daebb7a45fcb003e9f459220351abffd"
+    },
+    {
+      "namn": "2026-12-15-021602-claude-cli-opus.json",
+      "release": "testdata-2026-12-15",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-15/2026-12-15-021602-claude-cli-opus.json.gz",
+      "byte": 3662351,
+      "byte_gz": 1135080,
+      "sha256": "bba7cc467c4be36b1e261fafe2a8b3496a6ec68850fff91015f0dd8513177dc4",
+      "sha256_gz": "f185ca8fb65eba8e94890c97b658589f64c7e94d56434679ad0cb23391710f1a"
+    },
+    {
+      "namn": "2026-12-15-022021-omlx-Qwen4-35B-A3B-oQ3e-mtp.json",
+      "release": "testdata-2026-12-15",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-15/2026-12-15-022021-omlx-Qwen4-35B-A3B-oQ3e-mtp.json.gz",
+      "byte": 3033528,
+      "byte_gz": 854079,
+      "sha256": "e3cdd7c97e47aa126753285bd775755a5e6d250c1c308cc030599ca141e6fa91",
+      "sha256_gz": "5feffb30a8a5317f985689e0814391fb30411ec68818a63dd0aa4c8d29e8f02c"
+    },
+    {
+      "namn": "2026-12-15-023525-ollama-gemma4_26b.json",
+      "release": "testdata-2026-12-15",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-15/2026-12-15-023525-ollama-gemma4_26b.json.gz",
+      "byte": 2607902,
+      "byte_gz": 746748,
+      "sha256": "84a25f9f74ec0ad423d5c243d789595197d790e8d0ceda9d7778cc32c1e3811a",
+      "sha256_gz": "5e9236ee27ec99f8787714a71868c583839826c7e8fcf1be4fc4af54d674c0f4"
     }
   ]
 }
