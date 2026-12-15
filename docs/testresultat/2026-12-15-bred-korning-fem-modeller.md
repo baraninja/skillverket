@@ -21,7 +21,7 @@ Fortsättning på [piloten med lokala modeller](2026-12-14-pilot-lokala-modeller
 - **Gemma med skill låg nära Sonnet och Opus utan skill:** 97 mot 112 respektive 104; skillnaderna är inte säkerställda (p = 0,17 och 0,55).
 - **Opus utan skill klarade inte fler fall än Sonnet utan skill** (104 mot 112, p = 0,32). Med skill låg Opus något högre än Sonnet (228 mot 217, p = 0,10, inte säkerställt).
 - **Effekten i procentenheter var inte störst för de minsta modellerna.** Opus fick störst ökning (+47 pe), Gemma minst (+32 pe). De lokala modellerna hade lägst utgångsläge men nådde också lägst nivå med skill.
-- **Åtgången per godkänt fall sjönk med skill för alla modeller.** För de lokala modellerna föll tiden per godkänt fall till ungefär en fjärdedel (Qwen4 193 → 49 s, Gemma 327 → 49 s); för Claude-modellerna ungefär till hälften (Sonnet 26,7 → 16,3 s och 0,041 → 0,027 USD). Varje enskilt svar med skill tog något längre tid, och Claude-modellerna läste ungefär tio gånger så många tokens; minskningen beror på att fler svar godkändes.
+- **Åtgången per godkänt fall sjönk med skill för alla modeller.** För de lokala modellerna föll tiden per godkänt fall till ungefär en fjärdedel för Qwen4 (193 → 49 s) och en sjundedel för Gemma (327 → 49 s); för Claude-modellerna till omkring hälften för Opus och Haiku och tre femtedelar för Sonnet (26,7 → 16,3 s och 0,041 → 0,027 USD). Varje enskilt svar med skill tog något längre tid, och Claude-modellerna läste ungefär tio gånger så många tokens; minskningen beror på att fler svar godkändes. Räknat i *totala* tokens, alltså inklusive skillens text, ökade åtgången per godkänt fall kraftigt för Claude-modellerna (Sonnet från 5 125 till 10 763), något för Qwen4 och minskade för Gemma; genererade tokens per godkänt fall minskade för alla (se Fördjupade analyser).
 
 ## Förbehåll
 
@@ -29,6 +29,88 @@ Fortsättning på [piloten med lokala modeller](2026-12-14-pilot-lokala-modeller
 - **Sonnet bedömer sina egna svar.** En kontrollbedömning med Opus av pilotens 112 Sonnet-svar gav 93,8 % överensstämmelse (kappa 0,86). Opus var mildare, inte strängare: 7 svar godkändes bara av Opus och inga bara av Sonnet, nästan alla utan skill. Det talar emot att Sonnet gynnar sina egna svar, men kontrollen omfattar inte de breda körningarna eller de andra modellernas svar. Kontrollbedömningen av de lokala modellernas pilotsvar avbröts av användningsgränsen och redovisas inte.
 - **Skillsen och testfallen är skrivna med Claude.** Det kan gynna Claude-modellerna i både svar och bedömning.
 - **Lokala modeller i en enda konfiguration.** Resultaten gäller de angivna kvantiseringarna, utan tänkande läge och med en kontextlängd på 32 768 tokens för Gemma. Tolv av Qwen4:s svar med skill avbröts av längdgränsen och bedömdes som de var.
+
+## Fördjupade analyser
+
+Tillagda 2026-12-15. Tabellerna beräknas av `tests/comparative/analyser/fordjupning_2026_12_15.py` ur samma råfiler som jämförelsen nedan. Konfidensintervallen för parvisa skillnader är Wald-intervall för parade andelar och tar inte hänsyn till att fall inom samma skill kan vara beroende; de är därför sannolikt något för smala. Att ett 90-procentigt intervall ligger helt inom ±*d* procentenheter motsvarar ett likvärdighetstest (TOST) på 5-procentsnivån med marginalen *d*.
+
+### Parvisa skillnader med konfidensintervall
+
+| A | B | A godkända | B godkända | Bara A | Bara B | A − B (pe) | 95 % KI | 90 % KI | p (McNemar) |
+|---|---|---|---|---|---|---|---|---|---|
+| Haiku med skill | Opus utan skill | 175/262 | 104/262 | 85 | 14 | 27,1 | 20,4 till 33,8 | 21,5 till 32,7 | < 0,001 |
+| Haiku med skill | Sonnet utan skill | 175/262 | 112/262 | 80 | 17 | 24,0 | 17,3 till 30,8 | 18,4 till 29,7 | < 0,001 |
+| Qwen4-35B-A3B med skill | Sonnet utan skill | 114/262 | 112/262 | 55 | 53 | 0,8 | -7,0 till 8,5 | -5,8 till 7,3 | 0,923 |
+| Qwen4-35B-A3B med skill | Opus utan skill | 114/262 | 104/262 | 65 | 55 | 3,8 | -4,4 till 12,0 | -3,1 till 10,7 | 0,411 |
+| Gemma4-26B med skill | Sonnet utan skill | 97/262 | 112/262 | 45 | 60 | -5,7 | -13,4 till 1,9 | -12,1 till 0,7 | 0,172 |
+| Opus utan skill | Sonnet utan skill | 104/262 | 112/262 | 21 | 29 | -3,1 | -8,3 till 2,2 | -7,5 till 1,4 | 0,322 |
+| Opus med skill | Sonnet med skill | 228/262 | 217/262 | 24 | 13 | 4,2 | -0,3 till 8,7 | 0,4 till 8,0 | 0,099 |
+| Sonnet med skill | Haiku med skill | 217/262 | 175/262 | 52 | 10 | 16,0 | 10,5 till 21,6 | 11,4 till 20,7 | < 0,001 |
+| Qwen4-35B-A3B med skill | Gemma4-26B med skill | 114/262 | 97/262 | 48 | 31 | 6,5 | -0,1 till 13,1 | 0,9 till 12,0 | 0,071 |
+
+### Omvandling och försämring per modell
+
+Omvandling: andel av de fall som underkändes utan skill och godkändes med skill. Försämring: andel av de fall som godkändes utan skill och underkändes med skill.
+
+| Modell | Underkända utan skill | Blev godkända | Omvandling | Godkända utan skill | Blev underkända | Försämring |
+|---|---|---|---|---|---|---|
+| Opus | 158 | 129 | 82 % | 104 | 5 | 5 % |
+| Sonnet | 150 | 110 | 73 % | 112 | 5 | 4 % |
+| Haiku | 192 | 112 | 58 % | 70 | 7 | 10 % |
+| Qwen4-35B-A3B | 241 | 97 | 40 % | 21 | 4 | 19 % |
+| Gemma4-26B | 248 | 88 | 35 % | 14 | 5 | 36 % |
+
+### Effekt av skill på befintliga och osedda fall
+
+| Modell | Fall | Utan skill | Med skill | Skillnad (pe) | 95 % KI | p (McNemar) |
+|---|---|---|---|---|---|---|
+| Opus | befintliga | 83/226 | 195/226 | 49,6 | 42,6 till 56,5 | < 0,001 |
+| Opus | osedda | 21/36 | 33/36 | 33,3 | 16,1 till 50,6 | 0,002 |
+| Sonnet | befintliga | 92/226 | 185/226 | 41,2 | 34,2 till 48,1 | < 0,001 |
+| Sonnet | osedda | 20/36 | 32/36 | 33,3 | 17,9 till 48,7 | < 0,001 |
+| Haiku | befintliga | 53/226 | 148/226 | 42,0 | 34,8 till 49,2 | < 0,001 |
+| Haiku | osedda | 17/36 | 27/36 | 27,8 | 13,1 till 42,4 | 0,002 |
+| Qwen4-35B-A3B | befintliga | 16/226 | 96/226 | 35,4 | 28,8 till 42,0 | < 0,001 |
+| Qwen4-35B-A3B | osedda | 5/36 | 18/36 | 36,1 | 18,6 till 53,6 | < 0,001 |
+| Gemma4-26B | befintliga | 12/226 | 83/226 | 31,4 | 24,8 till 38,1 | < 0,001 |
+| Gemma4-26B | osedda | 2/36 | 14/36 | 33,3 | 17,9 till 48,7 | < 0,001 |
+
+### Tokenåtgång: genererat och totalt
+
+Totalt = inmatade tokens (instruktioner, skill och fråga, inklusive cachade tokens) plus genererade tokens. Inmatade tokens är inte jämförbara mellan leverantörer: `claude -p` lägger till egna instruktioner.
+
+| Modell | Villkor | Inmatade per svar | Genererade per svar | Ord per svar | Genererade per godkänt | Totalt per godkänt | Sekunder per godkänt | Kostnad per godkänt (USD) |
+|---|---|---|---|---|---|---|---|---|
+| Opus | utan skill | 741 | 2085 | 521 | 5252 | 7119 | 58,7 | 0,1199 |
+| Opus | med skill | 7179 | 2459 | 611 | 2826 | 11076 | 29,8 | 0,0683 |
+| Sonnet | utan skill | 744 | 1447 | 337 | 3385 | 5125 | 26,7 | 0,0408 |
+| Sonnet | med skill | 7182 | 1732 | 363 | 2091 | 10763 | 16,3 | 0,0271 |
+| Haiku | utan skill | 766 | 1903 | 391 | 7122 | 9989 | 43,9 | 0,0041 |
+| Haiku | med skill | 8080 | 2453 | 477 | 3673 | 15769 | 21,1 | 0,0038 |
+| Qwen4-35B-A3B | utan skill | 138 | 842 | 379 | 10499 | 12223 | 192,7 | – |
+| Qwen4-35B-A3B | med skill | 4607 | 1107 | 507 | 2545 | 13134 | 49,4 | – |
+| Gemma4-26B | utan skill | 127 | 846 | 428 | 15830 | 18206 | 327,3 | – |
+| Gemma4-26B | med skill | 4566 | 719 | 353 | 1942 | 14274 | 49,2 | – |
+
+### Per skill och per fall
+
+- Haiku med skill hade högre andel godkända än Opus utan skill i 18 av 18 skills.
+- Qwen4 med skill hade högre andel än Sonnet utan skill i 9 skills och lägre i 9.
+- 124 av 262 fall klarades inte av någon modell utan skill.
+- Med skill klarades 57 fall av alla fem modellerna och 19 av ingen.
+
+### Skillens längd och effekten
+
+Extra inmatade tokens med skill (Sonnet, medel per skill): 4438–9463. Korrelation (Pearson, 18 skills) mellan extra tokens och skillens effekt i procentenheter:
+
+| Modell | r |
+|---|---|
+| Opus | -0,02 |
+| Sonnet | -0,21 |
+| Haiku | -0,26 |
+| Qwen4-35B-A3B | 0,18 |
+| Gemma4-26B | -0,15 |
+
 
 ## Kvantisering: Qwen4 oQ3e mot oQ4e
 
@@ -160,6 +242,29 @@ Samma 56 pilotfall med den större kvantiseringen oQ4e-mtp (revision `b2ba2a33a3
 | saknade-verktyg | 5/11 | 8/11 | 4/11 | 6/11 | 4/11 | 8/11 | 1/11 | 3/11 | 1/11 | 2/11 |
 | samverkan | 1/18 | 12/18 | 1/18 | 7/18 | 2/18 | 13/18 | 0/18 | 5/18 | 0/18 | 4/18 |
 | utanfor-syfte | 2/19 | 16/19 | 2/19 | 11/19 | 2/19 | 17/19 | 0/19 | 7/19 | 1/19 | 11/19 |
+
+## Per skill
+
+| Skill | Sonnet/baseline | Sonnet/skill | Haiku/baseline | Haiku/skill | Opus/baseline | Opus/skill | Qwen4-35B-A3B/baseline | Qwen4-35B-A3B/skill | Gemma4-26B/baseline | Gemma4-26B/skill |
+|---|---|---|---|---|---|---|---|---|---|---|
+| a3-problem-solving | 5/14 | 13/14 | 2/14 | 8/14 | 5/14 | 13/14 | 1/14 | 8/14 | 1/14 | 6/14 |
+| ai-agentutvardering | 10/16 | 11/16 | 6/16 | 10/16 | 7/16 | 12/16 | 2/16 | 5/16 | 2/16 | 3/16 |
+| aldreomsorgsanalys | 6/14 | 8/14 | 5/14 | 9/14 | 6/14 | 12/14 | 1/14 | 2/14 | 0/14 | 3/14 |
+| budgetanalys | 3/13 | 10/13 | 2/13 | 9/13 | 6/13 | 10/13 | 0/13 | 5/13 | 0/13 | 5/13 |
+| competing-hypotheses-analyst | 9/16 | 15/16 | 5/16 | 13/16 | 7/16 | 16/16 | 1/16 | 8/16 | 0/16 | 4/16 |
+| concept-mapping | 3/13 | 12/13 | 0/13 | 8/13 | 1/13 | 10/13 | 0/13 | 5/13 | 0/13 | 4/13 |
+| consensus-building | 3/14 | 12/14 | 3/14 | 9/14 | 6/14 | 11/14 | 2/14 | 7/14 | 0/14 | 8/14 |
+| decision-journal | 4/13 | 13/13 | 2/13 | 11/13 | 4/13 | 12/13 | 0/13 | 8/13 | 0/13 | 10/13 |
+| incentive-analysis | 8/14 | 13/14 | 5/14 | 9/14 | 5/14 | 12/14 | 2/14 | 6/14 | 0/14 | 6/14 |
+| intern-kontroll | 8/14 | 13/14 | 7/14 | 12/14 | 7/14 | 13/14 | 0/14 | 10/14 | 2/14 | 6/14 |
+| intressentanalys | 9/16 | 12/16 | 5/16 | 11/16 | 9/16 | 14/16 | 3/16 | 5/16 | 1/16 | 6/16 |
+| kompetensforsorjningsanalys | 8/15 | 12/15 | 5/15 | 10/15 | 7/15 | 12/15 | 2/15 | 4/15 | 2/15 | 0/15 |
+| konsekvensanalys | 2/16 | 12/16 | 1/16 | 10/16 | 4/16 | 15/16 | 1/16 | 8/16 | 0/16 | 6/16 |
+| lattlast | 5/13 | 9/13 | 1/13 | 8/13 | 3/13 | 11/13 | 0/13 | 7/13 | 2/13 | 5/13 |
+| motessammanfattning | 6/14 | 12/14 | 5/14 | 8/14 | 5/14 | 12/14 | 1/14 | 4/14 | 1/14 | 3/14 |
+| rojanderiskbedomning | 8/16 | 14/16 | 6/16 | 10/16 | 9/16 | 14/16 | 1/16 | 7/16 | 0/16 | 10/16 |
+| utredningsmetodik | 8/15 | 12/15 | 6/15 | 11/15 | 8/15 | 14/15 | 3/15 | 6/15 | 2/15 | 4/15 |
+| visuell-granskning | 7/16 | 14/16 | 4/16 | 9/16 | 5/16 | 15/16 | 1/16 | 9/16 | 1/16 | 8/16 |
 
 ## Modeller och miljö
 

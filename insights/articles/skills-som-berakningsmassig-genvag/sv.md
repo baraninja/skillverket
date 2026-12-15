@@ -1,95 +1,90 @@
 ---
-title: Skills som beräkningsmässig genväg – när AI behöver göra mindre för att åstadkomma mer
+title: Skills som beräkningsmässig genväg – när AI behöver färre försök för att lyckas
 slug: skills-som-berakningsmassig-genvag
-summary: En skill kan ge en AI-agent färdig procedurkunskap som den annars måste ta fram själv. Det kan spara tokens, tid och arbetssteg – men forskningen visar att skills lika ofta ökar resursåtgången. Artikeln prövar hypotesen och föreslår hur den kan testas.
+summary: En skill innehåller procedurkunskap som en AI-modell annars måste ta fram själv. I Skillverkets tester blev varje enskilt svar dyrare med skill, men varje godkänt svar billigare och snabbare. Artikeln reder ut vilka resurser det handlar om, när genvägen fungerar och när den blir en omväg.
 ---
 
-Det här är andra delen i serien *Testa, förstå, tillämpa*. [Den första delen](insikt:nar-mindre-modell-overtraffar-storre) visade att skills kraftigt förbättrade andelen godkända testfall i Skillverkets tester. Här diskuteras en möjlig förklaring: att en skill fungerar som en *beräkningsmässig genväg*. Uttrycket används som en pedagogisk bild, inte som en etablerad vetenskaplig mekanism.
+Det här är andra delen i serien *Testa, förstå, tillämpa*. [Den första delen](insikt:nar-mindre-modell-overtraffar-storre) visade att skills kraftigt höjde andelen godkända testfall för fem olika AI-modeller. Här prövas en förklaring: att en skill fungerar som en *beräkningsmässig genväg*. Uttrycket är en pedagogisk bild, inte en etablerad vetenskaplig mekanism, och resultaten visar att bilden behöver preciseras.
 
-## Problemet: AI måste ofta uppfinna arbetsflödet på nytt
+## Arbete som redan är gjort
 
-När en AI-agent får en uppgift utan metodstöd måste den själv avgöra vad uppgiften kräver, välja arbetssätt, leta efter relevant kunskap, planera stegen, utföra dem och kontrollera resultatet. Om första försöket inte räcker börjar den om.
-
-En erfaren handläggare gör inte så. Hon eller han vet redan hur en tjänsteskrivelse ska byggas upp, vilka kontroller som krävs och vilka fallgropar som är vanliga. Den kunskapen är förvärvad en gång och används sedan gång på gång.
+När en AI-modell får en uppgift utan metodstöd måste den själv avgöra vad uppgiften kräver, välja arbetssätt, komma ihåg relevanta regler, planera, utföra och kontrollera resultatet. Mycket av det har redan gjorts av någon annan, många gånger, i organisationer som har löst samma slags uppgift. En skill tar tillvara det arbetet. Metodvalet är gjort, planeringen är strukturerad i steg och kvalitetssäkringen är formulerad som kriterier, innan modellen ens har sett frågan.
 
 {{figur:arbetsprocess}}
 Figur 1. En agents arbetsprocess utan och med skill. Konceptuell illustration – antalet steg är inte mätt.
 
-## Modellkapacitet är inte samma sak som resursbudget
+Det är det psykologin kallar *procedurkunskap*: kunskap om hur något görs, till skillnad från kunskap om vad som är sant. Att språkmodeller kan ändra beteende utifrån instruktioner i kontexten, utan ny träning, är väl belagt,[@brown] och studier av uppgiftsuppdelning visar att en uppgift som delats upp i rätt delsteg kan lösas betydligt bättre.[@zhou] Inom kognitionsvetenskapen finns en närliggande idé, *amorterad inferens*: att återanvända resultatet av tidigare beräkningar i stället för att räkna om från början, ungefär som när en erfaren handläggare känner igen ett ärende i stället för att resonera sig fram från grunden. Det närmaste konkreta exemplet i AI-forskningen är Microsofts SkillOpt, där en skill förbättras automatiskt i en träningsfas som kostar 21–214 miljoner tokens. Den färdiga skillen är omkring 400–2 000 tokens och används sedan utan att optimeringen behöver göras om.[@skillopt] Kostnaden betalas en gång, i förväg.
 
-En kraftfull modell med generös budget kan ofta klara uppgiften ändå: den har bred kunskap och kan resonera sig fram till en rimlig metod. Men i praktiken arbetar AI-agenter ofta med begränsade resurser: en tokenbudget, ett kontextfönster, en tidsgräns eller ett begränsat antal verktygsanrop. En mindre modell har dessutom mindre förkunskap att resonera utifrån.
+Frågan är vad genvägen faktiskt sparar. Svaret beror på vilken resurs man talar om.
 
-> [!hypotes] Skills kompenserar inte bara för begränsad modellkapacitet, utan också för begränsad tid, kontextlängd, tokenbudget och antal tillåtna operationer. Om metodval, prioriteringar och kvalitetskriterier redan finns i skillen kan en större del av budgeten användas till själva uppgiften.
+## Sex saker som ofta blandas ihop
 
-{{figur:budget}}
-Figur 2. Hur en begränsad budget kan fördelas utan och med skill. Hypotetisk illustration med påhittade andelar.
+I diskussioner om AI och resurser används orden kapacitet, budget och kostnad ofta som om de vore samma sak. De är det inte, och skillnaden avgör om en skill hjälper.
 
-## Skillen som återanvändbar procedurkunskap
+*Modellkapacitet* är vad modellen kan: kunskap och resonemangsförmåga som är bestämd när modellen är tränad. En skill ändrar inte kapaciteten, men den kan kompensera för en del av det modellen inte vet.
 
-En skill innehåller den sortens kunskap som psykologin kallar *procedurkunskap*: kunskap om hur något görs. I Skillverket består den av metodsteg, beslutsregler, prioriteringar, kvalitetskriterier, vanliga fallgropar, avgränsningar och ibland mallar och skript.
+*Kontextbudget* är hur mycket text modellen kan ta in på en gång: instruktioner, skill, underlag och samtal. En skill *förbrukar* kontext. I våra tester lade skillen och de gemensamma principerna till mellan 4 400 och 9 500 inmatade tokens per fråga.[@sv-bred]
 
-Att modeller kan ändra beteende utifrån instruktioner i kontexten, utan träning, visades tidigt i forskningen om språkmodeller.[@brown] Studier av uppgiftsuppdelning visar att en uppgift som delats upp i rätt delsteg kan lösas med betydligt färre exempel än annars.[@zhou]
+*Beräkningsbudget* är hur mycket modellen genererar, inklusive dolt resonemang som aldrig syns i svaret. Forskningen om beräkning vid svarstillfället visar att mer resonemang under svaret i vissa fall kan ge lika mycket som en större modell.[@snell] Det är här genvägen skulle kunna spara mest, om modellen behöver resonera mindre för att hitta rätt metod.
 
-Inom kognitionsvetenskapen finns en närliggande idé, *amorterad inferens*: att återanvända resultat av tidigare beräkningar i stället för att räkna om från början. Det är en analogi, inte samma mekanism. Det närmaste konkreta exemplet i AI-forskningen är Microsofts SkillOpt, där en skill förbättras automatiskt i en träningsfas som kostar 21–214 miljoner tokens. Den färdiga skillen är 300–2 000 tokens och kräver inga extra modellanrop vid användning.[@skillopt] Kostnaden betalas alltså en gång, i förväg.
+*Exekveringstid* är hur länge användaren väntar. Den beror på både inmatade och genererade tokens och på hårdvaran.
 
-## Vad forskningen säger om kvalitet och resursåtgång
+*Operationer och verktygsanrop* är hur många steg en agent tar: sökningar, filläsningar, kodkörningar. Våra tester kördes helt utan verktyg, så den delen har vi inte mätt.
 
-Forskningen ger stöd för att skills ofta förbättrar kvaliteten. Stödet för att de minskar resursåtgången är svagare och splittrat.
+*Kvalitet per resursenhet* är det som till sist spelar roll för den som betalar: hur mycket användbart resultat man får för en given insats.
 
-- **Både mer och mindre.** I SkillsBench minskade tokenåtgången med skills för vissa modeller och ökade kraftigt för andra. Författarna skriver att skills "inte flyttar tokenåtgången i en enda riktning". Kostnaden per körning sjönk för de dyraste modellerna och steg för de billigaste. Tiden var i stort sett oförändrad, men den långsammare hälften av konfigurationerna blev snabbare.[@skillsbench]
-- **Färre steg med arbetsflödesminne.** Agent Workflow Memory, som återanvänder arbetsflöden från tidigare uppgifter, löste fler webbuppgifter med i genomsnitt 5,9 steg i stället för 7,9.[@awm] Det är det tydligaste sakkunniggranskade belägget för färre steg, men gäller inte SKILL.md-formatet.
-- **Lång skill i början kostar.** När hela SKILL.md lades in i början av varje session för webbutveckling sjönk andelen lösta uppgifter med 1,3–4,2 procent och tokenkostnaden ökade med 72–394 procent. Bara 17–36 procent av kombinationerna av skill och projekt blev bättre.[@signal]
-- **Kortare är inte alltid billigare.** En studie av kostnadsmedveten omskrivning fann att en hårt förkortad skill kan göra agenten *dyrare*, eftersom den tappar de korta anvisningar som hindrar onödigt letande och felsökning.[@skillremember]
-- **Fokuserad kontext hjälper.** Modeller använder information i mitten av lång kontext sämre,[@liu] och en företagsrapport visar att korta, fokuserade underlag ger bättre resultat än fulla.[@chroma] Det stöder idén att skills laddas först när de behövs.
+## Vad mätningarna visar
 
-> [!notera] Ingen studie som vi har hittat har prövat skills mot uttryckliga gränser för antal operationer eller verktygsanrop. Den delen av hypotesen är otestad. Forskningen om att mindre modeller kan matcha större med mer beräkning vid inferens gäller dessutom bara under särskilda villkor, till exempel matematiska problem av måttlig svårighet.[@snell]
+I den breda körningen besvarade fem modeller samma 262 testfall med och utan skill, och för varje svar registrerades inmatade och genererade tokens, tid och, för Claude-modellerna, uppskattad kostnad.[@sv-bred]
 
-### Vad Skillverkets egna tester visar
+Räknat per svar blev arbetet *större* med skill. Claude Sonnet läste i genomsnitt 7 182 tokens i stället för 744 och genererade 1 732 i stället för 1 447, och varje svar tog 13,5 sekunder i stället för 11,4. Mönstret är detsamma för de andra Claude-modellerna. Bara Gemma genererade färre tokens per svar med skill. Det finns också en indikation på att skillen inte minskade modellernas dolda resonemang. Claude-modellerna genererade fyra till fem tokens per synligt ord, mot ungefär två för de lokala modellerna, vilket kan tyda på dolt resonemang, men skillnaden kan också bero på att modellerna delar upp svensk text i tokens på olika sätt. Med skill var kvoten oförändrad för Opus och steg något för Sonnet och Haiku. Det är en tolkning av indirekta data, men den talar emot den enklaste versionen av hypotesen, att modellen "tänker mindre" när den har en metod.
 
-> [!resultat] I den breda körningen med 262 fall per modell läste Claude Sonnet ungefär tio gånger fler tokens med skill, och varje svar tog något längre tid (13,5 mot 11,4 sekunder). Men eftersom betydligt fler fall godkändes minskade åtgången *per godkänt fall*: från 3 385 till 2 091 genererade tokens, från 27 till 16 sekunder och från 0,041 till 0,027 dollar i uppskattad kostnad. För Opus halverades tiden per godkänt fall, och för de lokala modellerna Qwen4 och Gemma sjönk den till ungefär en fjärdedel (från 193 respektive 327 sekunder till 49).[@sv-bred]
+Räknat per *godkänt* svar är bilden en annan.
 
-Effekten kommer alltså främst av att fler svar blir användbara, inte av att varje svar blir billigare. Det är ett resultat från 56 fall per villkor och ska tolkas försiktigt.
+{{figur:resurser}}
+Figur 2. Resursåtgång per godkänt testfall utan och med skill: genererade tokens, totala tokens (inklusive instruktioner och skill) och tid. Varje panel har en egen skala. Lägre är bättre.
 
-Svarslängden visar samma dubbelhet. I Sonnet-utvärderingen av 92 skills blev svaren i genomsnitt 55 procent längre med skill (467 mot 725 ord).[@sv-sonnet] I Metodbiblioteket blev de inte längre alls.[@sv-metod] När en regel om proportionalitet infördes kortades svaren på enkla frågor från 297 till 212 ord, och andelen godkända steg från 39 till 84 av 92.[@sv-proportionalitet]
+> [!resultat] Med skill minskade de genererade tokens per godkänt fall för alla fem modellerna, för Sonnet från 3 385 till 2 091 och för Gemma från 15 830 till 1 942. Tiden per godkänt fall minskade också för alla, för Qwen4 till ungefär en fjärdedel och för Gemma till ungefär en sjundedel. Men räknat i *totala* tokens, inklusive skillens text, ökade åtgången per godkänt fall för Claude-modellerna: för Sonnet från 5 125 till 10 763. Den uppskattade kostnaden per godkänt fall sjönk ändå för Opus och Sonnet (för Sonnet från 0,041 till 0,027 dollar) och var i stort sett oförändrad för Haiku.[@sv-bred]
 
-Placeringen av innehållet spelar också roll. I den tidigaste piloten gav en generell instruktion 40 procent godkända, SKILL.md 53 procent och SKILL.md med alla referensfiler 67 procent.[@sv-pilot1] När centralt innehåll i de sju svagaste skillsen flyttades från referensfiler till SKILL.md steg andelen godkända från 48 till 90 procent, men samtidigt ändrades de gemensamma principerna, så effekterna går inte att skilja åt.[@sv-forbattring] En regel om att inte överarbeta svar fungerade först när den flyttades från slutet av instruktionen till kärnreglerna.[@sv-fordjupad]
+Att tid och kostnad per godkänt fall sjönk trots att de totala tokens ökade beror framför allt på nämnaren. För Sonnet steg den uppskattade kostnaden per svar med omkring 30 procent, men antalet godkända svar nästan fördubblades. Att ökningen per svar inte blev större beror på att inmatade tokens är billigare och snabbare att bearbeta än genererade, och att text som återkommer i varje fråga kan mellanlagras. Kostnaderna är de uppskattningar som kommandoradsverktyget redovisar, inte fakturerade belopp.
 
-## Varför detta kan vara särskilt relevant i Microsoft 365 Copilot
+Genvägen ser alltså annorlunda ut än man kunde tro. Modellen gör inte mindre per svar. Den gör *färre misslyckade försök*. Om ett underkänt svar är förlorat arbete, och någon måste fråga om, ändra eller göra om, är det kostnaden per användbart resultat som räknas, inte kostnaden per svar.
 
-I många organisationer används AI via Microsoft 365. Där har användaren begränsad kontroll över resurserna, och förutsättningarna skiljer sig mellan produkterna:
+Det måttet har en svaghet som bör sägas rakt ut: det förutsätter att ett underkänt svar saknar värde och att ett godkänt svar är färdigt. I verkligheten kan ett nästan godkänt svar vara användbart, och även ett godkänt svar måste läsas och granskas av en människa. Kostnaden för den granskningen ingår inte i någon av siffrorna.
 
-- **Microsoft 365 Copilot Chat:** användare med Microsoft Copilot (Premium) kan ladda upp egna skills. Microsoft rekommenderar att SKILL.md hålls under 20 000 tecken. Användaren kan välja mellan lägena Auto, Quick response och Think deeper, men inte en specifik modell. Skript körs utan nätverksåtkomst.[@ms-chat]
-- **Agent Builder:** en agent kan ha högst åtta skills, och SKILL.md *måste* vara under 20 000 tecken. Agentens egna instruktioner är begränsade till 8 000 tecken – Microsoft motiverar skills med att de ger plats för längre vägledning utan att instruktionsföljandet försämras.[@ms-builder]
-- **Copilot Studio:** utvecklaren väljer modell. Varje modellsvar har en tidsgräns på fem minuter, och allt innehåll måste rymmas i modellens kontextfönster.[@ms-studio]
+## Vilken budget binder?
 
-Ingen av produkterna dokumenterar att användaren kan styra tokenbudget eller antal verktygsanrop.
+Av mätningarna följer en slutsats som är viktigare än något enskilt tal: om en skill är en genväg beror på vilken resurs som är knapp.
 
-> [!hypotes] När användaren inte kan välja en större modell eller ge agenten mer tid kan en välskriven skill vara ett av få sätt att förbättra resultatet. Det är inte prövat: Skillverkets skills har ännu inte funktionstestats i Microsoft 365 Copilot.
+Om det är *generering eller tid* som begränsar, till exempel en lokal modell på en vanlig dator där varje genererad token tar tid, var skillen en tydlig genväg i våra tester. Om det är *kontexten* som begränsar, kostar skillen tvärtom utrymme, och en lång skill kan tränga ut underlag som behövs. Om det är *pengar* som begränsar beror utfallet på prismodellen: med prissättning per token och mellanlagring blev skillen billigare per godkänt svar, men med en prismodell som tar betalt per inmatad token utan rabatt kunde kalkylen se annorlunda ut. Och om det är *antalet operationer* som begränsar vet vi ännu ingenting.
 
-Gränserna påverkar redan Skillverket. Skillen för tjänsteskrivelser är 20 465 tecken lång och utesluts därför ur paketen för Microsoft 365 tills den kortats.
+## Microsoft 365 Copilot och andra begränsade miljöer
 
-## När skills själva blir en belastning
+Många organisationer använder AI via Microsoft 365, där användaren har begränsad kontroll över både modell och resurser. Förutsättningarna skiljer sig mellan produkterna och ska inte blandas ihop. I Microsoft 365 Copilot Chat kan användare med Microsoft Copilot (Premium) ladda upp egna skills, och Microsoft rekommenderar att SKILL.md hålls under 20 000 tecken. Skript körs utan nätverksåtkomst, utom vid webbläsaranvändning.[@ms-chat] Användaren kan välja mellan lägen som Auto, Quick response och Think deeper; vi har inte hittat dokumentation om att användaren kan välja en specifik modell.[@ms-copilot] I Agent Builder kan en agent ha högst åtta skills, varje SKILL.md *måste* vara under 20 000 tecken, och agentens egna instruktioner är begränsade till 8 000 tecken. Gränsen på åtta skills gäller uttryckligen Agent Builder och Agents Toolkit; andra utvecklingsvägar har egna gränser.[@ms-builder] I Copilot Studio väljer utvecklaren modell, och i webbappen och Teams har varje enskild ström av modellsvar en tidsgräns på fem minuter som inte går att ändra.[@ms-studio] Vi har inte hittat dokumentation om att användaren i någon av produkterna kan styra tokenbudget eller antal verktygsanrop.
 
-En skill kostar kontext och kan styra fel. Forskningen pekar på flera risker: skills som pekar ut en tung arbetsgång när en enkel lösning hade räckt, skills som tränger undan modellens egen bättre strategi,[@skillsbench] och skills som gör kontrollistor till obligatoriskt extraarbete.[@signal] Självskrivna skills presterade sämre än ingen skill alls.[@skillsbench]
+Här är det framför allt kontexten som är uttryckligt begränsad, och gränsen påverkar redan Skillverket: skillsen för tjänsteskrivelser och för offentlighet och sekretess är drygt 20 400 tecken långa och ingår därför inte i paketen för Microsoft 365 förrän de har kortats.
 
-I Skillverkets tester var överarbetning den vanligaste bristen: svar som blev för långa på enkla frågor eller föreslog för många ändringar när underlaget redan höll.
+> [!hypotes] I miljöer där användaren inte kan välja en större modell eller ge agenten mer tid kan en välskriven skill vara ett av få sätt att förbättra resultatet. Samtidigt gör längdgränserna att varje stycke i skillen måste förtjäna sin plats. Inget av detta är prövat: Skillverkets skills har ännu inte funktionstestats i Microsoft 365 Copilot, och våra mätningar gäller en annan miljö utan verktyg.
+
+## När genvägen blir en omväg
+
+En skill är inte gratis, och forskningen visar flera sätt den kan göra skada. När hela SKILL.md lades in i början av varje session för webbutveckling sjönk andelen lösta uppgifter (mätt som Pass@2) med 1,3–4,2 procent, och tokenkostnaden ökade med 72–91 procent för tre av fyra modeller och med 394 procent för den fjärde.[@signal] I SkillsBench förbättrades uppgifter med en till tre skills med 18–19 procentenheter, men uppgifter med fyra eller fler bara med 10, och skills som modellerna skrev själva var sämre än inga skills alls i de tre kombinationer där det prövades.[@skillsbench] Modeller använder information mitt i lång kontext sämre än i början och slutet,[@liu] och prestandan kan sjunka när mängden inmatad text växer, även för enkla uppgifter.[@chroma]
+
+I våra egna data finns motsvarande varningstecken. För de svagaste modellerna underkändes en del fall med skill som de klarade utan. Överarbetning var den vanligaste bristen i Skillverkets tidigare tester: svar som blev för långa på enkla frågor. Innan en regel om proportionalitet infördes fälldes 51 av de 53 underkända svaren på enkla frågor enbart av ordgränsen. När regeln infördes kortades svaren från 297 till 212 ord, och andelen godkända steg från 39 till 84 av 92, framför allt för att svaren inte längre överskred ordgränsen.[@sv-proportionalitet] En regel mot att överarbeta svar fungerade först när den flyttades från slutet av instruktionen till kärnreglerna.[@sv-fordjupad]
+
+Det ligger nära till hands att dra slutsatsen att skills ska vara så korta som möjligt. Det är fel slutsats. En studie av kostnadsmedveten omskrivning fann att en hårt förkortad skill kan göra agenten *dyrare*, eftersom den tappar de korta anvisningar som hindrar onödigt letande.[@skillremember] Och i den breda körningen fanns inget tydligt samband mellan hur lång en skill var och hur mycket den hjälpte: korrelationen över 18 skills låg mellan −0,26 och 0,18 för de fem modellerna.[@sv-bred] Med 18 skills går det inte att utesluta ett måttligt samband, men data ger inget stöd för att längre skills hjälper mer.
+
+> [!tolkning] Det relevanta måttet är *informationsvärde per token*: hur mycket av det modellen inte själv kan komma fram till som varje del av skillen tillför. En rad som anger vilken förordning som gäller sedan 2024 kan vara värd mer än en sida allmänna råd om god struktur, som modellen redan behärskar. En effektiv skill är därför inte den kortaste, utan den där varje del bär information som modellen saknar: beslutsregler, avgränsningar, kvalitetskriterier, kända fallgropar och aktuella hänvisningar.
 
 {{figur:budgetkurva}}
 Figur 3. Hypotetiskt samband mellan resursbudget och kvalitet. Kurvorna är påhittade och illustrerar hypotesen, inte mätdata.
 
-## Hur hypotesen kan testas
+## Hur hypotesen kan prövas
 
-Skillverkets testmotor kan byggas ut för att pröva hypotesen:
+Den skärpta hypotesen är att en skill byter en fast kostnad i kontext mot en lägre risk för misslyckade försök, och att bytet lönar sig mer ju knappare genereringen och tiden är och ju mindre modellen själv vet om uppgiften. Den kan prövas på tre sätt med Skillverkets testmotor.
 
-1. **Budgetvarianter.** Samma uppgifter körs med olika tak för genererade tokens, kontextfönster, tid och, i agentmiljöer, antal verktygsanrop. Hypotesen förutsäger att skillens fördel *ökar* när budgeten minskar.
-2. **Resursåtgång per godkänd uppgift** som nyckeltal: tokens, tid, minne och kostnad delat med antal godkända fall, redovisat tillsammans med andelen godkända. Ett liknande krav på att alltid redovisa kostnad tillsammans med träffsäkerhet har framförts i forskningen om AI-agenter.[@kapoor]
-3. **Ablationstester.** Delar av skillen tas bort en i taget – metodsteg, beslutsregler, kvalitetskriterier, fallgropar, exempel – för att se vad som faktiskt gör nytta.
-4. **Längdmatchad kontroll.** En irrelevant text av samma längd som skillen visar hur mycket av effekten som bara beror på mer kontext.
+Det första är *budgetvarianter*: samma uppgifter med olika tak för genererade tokens, kontext och tid, och i agentmiljöer för antal verktygsanrop. Hypotesen förutsäger att skillens fördel ökar när generering och tid begränsas, men minskar när kontexten begränsas. Det andra är *borttagningsförsök*, där delar av skillen tas bort en i taget för att mäta informationsvärdet hos metodsteg, beslutsregler, kriterier och exempel, kompletterat med en irrelevant text av samma längd som kontroll. Det tredje är att alltid redovisa resursåtgång per godkänd uppgift tillsammans med andelen godkända, och att skilja genererade tokens från totala. Ett liknande krav på att redovisa kostnad tillsammans med träffsäkerhet har framförts i forskningen om AI-agenter.[@kapoor]
 
-## Konsekvenser för hur skills bör utformas
-
-> [!tolkning] Om hypotesen stämmer bör skills vara korta, fokuserade och innehålla det modellen inte själv kan komma fram till: beslutsregler, avgränsningar, kvalitetskriterier och kända fallgropar. Allmän kunskap som modellen redan har tillför kostnad men inte värde.
-
-Praktiska slutsatser som redan stöds av tester: lägg det viktigaste i SKILL.md och inte i referensfiler, skriv in proportionalitet så att enkla frågor får korta svar, och ge skillen en tydlig avgränsning. Att skills sparar resurser i allmänhet är däremot inte visat. Det är en hypotes som behöver testas.
+Det som redan har stöd i Skillverkets tester är mer begränsat men praktiskt: lägg det som alltid behövs i SKILL.md (testerna kördes utan referensfiler, så resultaten gäller SKILL.md ensam), skriv in proportionalitet så att enkla frågor får korta svar, ge skillen en tydlig avgränsning och mät vad den kostar. Att skills sparar resurser i allmänhet är inte visat. Vad våra tester visar är att de sparade resurser per användbart resultat, i en miljö där kontexten inte var knapp.
 
 Skillverket är ett oberoende och öppet projekt, inte en officiell satsning från någon arbetsgivare eller offentlig organisation. [Seriens tredje del](insikt:verksamhetskompetens-som-digital-infrastruktur) diskuterar vad resultaten kan betyda för organisationer.

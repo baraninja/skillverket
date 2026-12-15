@@ -615,3 +615,8 @@ html:not(.js) .js-only { display: none !important; }
 .ins-data table { margin-top: var(--s-2); border-collapse: collapse; width: 100%; max-width: 36rem; }
 .ins-data th, .ins-data td { text-align: left; padding: .3rem .6rem; border-bottom: 1px solid var(--line); }
 .ins-data th[scope=colgroup] { color: var(--ink-3); font-size: var(--fs-xs); padding-top: .7rem; }
+
+/* Insikter: diagram i flera paneler med egna skalor */
+.ins-panel-title { margin: 1.1rem 0 .2rem; font-size: .92rem; font-weight: 700; color: var(--ink-2); }
+.ins-panel-title:first-child { margin-top: 0; }
+.ins-panel-note { margin: .6rem 0 0; font-size: .82rem; color: var(--ink-3); }

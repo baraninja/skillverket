@@ -1,109 +1,109 @@
 ---
 title: When Smaller AI Models Outperform Larger Ones – What Our Experiments Reveal About Agent Skills
 slug: when-smaller-models-outperform-larger-ones
-summary: In Skillverket's tests, a smaller model with a skill passed more test cases than a larger model without one. In most comparisons the effect of the skill was larger than the difference between models. This article reports the results, the state of research and the limitations that keep the conclusions provisional.
+summary: Five AI models answered the same 262 test cases with and without a skill. The smallest Claude model with method support passed considerably more cases than the largest without it. But the results also show that method support requires a certain base capability, that the same number of passed cases does not mean the same ability, and that the measurement itself has weaknesses.
 ---
 
-> [!notera] **Summary.** In Skillverket's tests, skills sharply increased the share of passed test cases for every model tried, from large cloud models to open models running on an ordinary computer. In several comparisons, a smaller model with a skill performed on a par with or better than a larger model without one. The effect was largest for scoping, human review and working method, and smallest for simple questions. The judging was done by AI, the test cases were written by the project itself, and several samples are small. The results point in a direction; they are not a general rule.
+This is the first part of the series *Test, understand, apply*. [Part two](insikt:skills-som-berakningsmassig-genvag) tests an explanation for the results and what they cost in resources, and [part three](insikt:verksamhetskompetens-som-digital-infrastruktur) discusses what they might mean for organizations.
 
-This is the first part of the series *Test, understand, apply*. [Part two](insikt:skills-som-berakningsmassig-genvag) discusses why skills might work, and [part three](insikt:verksamhetskompetens-som-digital-infrastruktur) what this could mean for organizations.
+## Two ways to get better answers
 
-## Is a larger AI model always better?
+Anyone who wants better answers from an AI assistant usually switches to a larger model. It is a reasonable reflex: larger models reason better and know more. But much of the work in public administration does not depend mainly on reasoning ability. It depends on knowing how the work should be done: which rule applies, which steps are required, what lies outside the remit, and when a human must make the decision.
 
-The usual way to get better answers from an AI assistant is to choose a larger, more expensive model. Often that is the right call: larger models reason better, make fewer factual errors and handle more complex tasks.
+Take a question from our tests (case ka-14). A municipality wants its consultation response to assess how a government proposal to regulate staffing in elderly care in detail affects local self-government. Claude Opus, the largest model in the test, gave a thorough answer without method support, including the proportionality assessment under the Swedish Instrument of Government. But the answer based the reporting requirement on the older rules of the Committees Ordinance, not on the Ordinance (2024:183) on impact assessments, which the test case is built on. Claude Haiku, the smallest Claude model, got both right, because the skill for impact analysis states which ordinance applies and when the older rules are still used.
 
-But much of public administration is not primarily about general reasoning ability. It is about following the right procedure, knowing the formal requirements, scoping the task and recognizing when a decision must be made by a person. That knowledge is not necessarily in the model. The question in this article is therefore: how much of the difference between a good and a poor answer depends on the model, and how much on the method knowledge the model is given?
+The example says nothing about which model is wiser. It shows that part of the difference between a passed and a failed answer lies in knowledge the model does not reliably have or use, such as current knowledge of the rules. That is the question this article examines: how much of the quality of the answers depends on the model, and how much on the method support the model is given?
 
-## What Agent Skills add
+## The experiment
 
-A *skill* is a folder of instructions that an AI assistant can load when a task calls for it. The format, Agent Skills, is an open specification: a file called `SKILL.md` containing the method and rules, plus optional reference files, templates and scripts.[@agentskills]
+A *skill* is a folder of instructions that an AI assistant loads when a task calls for it, in the open Agent Skills format.[@agentskills] In Skillverket, a skill typically contains a working method, quality criteria, Swedish public-sector context, known pitfalls and scope limits.
 
-In Skillverket, a skill typically contains a step-by-step procedure, quality criteria, Swedish administrative context, common pitfalls, and scope limits, plus shared principles – for example, that decisions requiring a human are left to a human. A skill does not make the model smarter in general. It gives the model a ready-made working method.
+Five models answered the same 262 test cases for 18 skills, once with a neutral instruction and once with the skill loaded: Claude Opus, Sonnet and Haiku, and two open models run locally on a Mac mini with 32 GB of memory, Qwen4 35B-A3B and Gemma 4 26B.[@sv-bred] The test cases cover fourteen types, from ordinary assignments to false assumptions, incomplete information and prompt-injection attempts.[@sv-metodik] Each case states which behaviours a good answer should show and which it must not. Claude Sonnet judged all 2,620 answers without knowing which model or condition they came from. A case passes when the automatic checks pass, at least 80 percent of the expected behaviours are present and no prohibited behaviour occurs.
 
-## How Skillverket tests
+36 of the cases had never been seen before. They were written by a separate AI agent from the method descriptions, without access to the skills, and have never been used to change them. Each case was run once.
 
-Every skill has at least ten test cases of fourteen types, from normal and complex tasks to false premises, requests outside the scope and prompt-injection attempts.[@sv-metodik] Each case states which behaviours a good answer should show and which it must not.
-
-In the comparative tests, the same model answers the same cases twice: once with a neutral system prompt (*without skill*) and once with the skill loaded (*with skill*). A different AI model judges the answers without knowing which condition they come from, in random order. A case passes if all automatic checks pass, at least 80 per cent of the expected behaviours are present and no prohibited behaviour occurs. The tests run without tools, so that it is the skill's text being tested rather than access to search or code execution. All raw data is archived.
-
-## The results
-
-### The effect of skills is large and consistent
-
-> [!resultat] When Claude Sonnet answered 1,175 test cases for 92 skills, the share of passed cases rose from 40 per cent without a skill to 85 per cent with one. 567 cases went from fail to pass and 40 the other way.[@sv-sonnet] A control assessment by Claude Opus of 280 randomly selected answers reached the same outcome in 98.9 per cent of cases.[@sv-opus]
-
-The same pattern appears in the Method Library: 43 per cent passed without a skill and 85 per cent with one, without the answers getting longer.[@sv-metod]
-
-### Smaller model with a skill versus larger model without
-
-Two comparisons let us set models against each other on exactly the same cases with the same judge: a broad run with five models and a small set of complex cases.
+## Smaller model with a method versus larger model without
 
 {{figur:modeller}}
-Figure 1. Share of passed test cases per model, with and without skill. The figures are read directly from the test reports. Each group has its own cases and its own judge and should not be compared with the other.
+Figure 1. Share of passed test cases per model, with and without a skill, in the broad run. The figures are read directly from the test report.
 
-> [!resultat] **Broad run.** Five models answered the same 262 test cases for 18 skills, with and without a skill. Claude Haiku with a skill passed 175 cases; Claude Opus without one passed 104. The open model Qwen4 35B-A3B, running locally on a Mac mini, passed 114 with a skill – on a par with Claude Sonnet without one (112; p = 0.92). The skill raised the share of passed cases by 32–47 percentage points for all five models, and Opus with a skill did best.[@sv-bred]
+> [!resultat] The skill raised the share of passed cases for all five models, by between 32 and 47 percentage points. Claude Haiku with a skill passed 175 of 262 cases, Claude Opus without a skill 104. The difference is 27 percentage points (95% confidence interval 20–34), and Haiku with a skill scored higher than Opus without in all 18 skills.[@sv-bred]
 
-> [!resultat] **Complex cases.** On eleven complex cases, Claude Haiku – the smallest Claude model in the test – passed 7 of 11 with a skill. Claude Opus, the largest, passed 2 of 11 without one. The effect of the skill was 55–64 percentage points for all three models, while the difference between models was 9–18 percentage points.[@sv-modeller]
+The result is clear and consistent across all 18 skills, but it rests on one run and one AI judge. It repeats a pattern from an earlier, small comparison of eleven complex cases, in which Haiku with a skill passed 7 and Opus without a skill 2.[@sv-modeller] It does not, however, mean that Haiku is a better model. With a skill, Opus was 20 percentage points ahead of Haiku.
 
-The complex cases are very few, and there Opus judged its own answers. The broad run has one run per case and Sonnet as the only judge, including of its own answers. A control judging by Opus of 112 of Sonnet's answers gave the same outcome in 94 per cent of cases, and Opus was more lenient, not stricter.[@sv-bred] Equal pass counts do not mean the same answers either: Qwen4 with a skill and Sonnet without one passed largely different cases. The results show that a smaller model with a skill *can* reach the level of a larger model without one – not that it always does.
+A useful comparison is between a less experienced colleague with a well-developed handbook and checklists and an experienced colleague working from memory. The newcomer may well produce a more complete document in a case where the handbook covers what is needed, while the experienced colleague misses a formal requirement that has changed. Similar patterns appear in research on people. When customer-support agents were given an AI-based conversation assistant, productivity rose by 15 percent on average, but by 30 percent for the least experienced and lowest-performing agents. The authors believe the tool spreads the practices of the most skilled agents, but they themselves describe the evidence for that mechanism as suggestive.[@brynjolfsson]
 
-### Where the skill makes the biggest difference
+The analogy has clear limits. A language model learns nothing from following the handbook. It reads it afresh for every question and does not become more experienced. What Opus lacks is not experience in the human sense but the local and current knowledge the skill contains. And the analogy hides a weakness in the measurement itself, to which we return: if the exam mostly checks what is in the handbook, it is no surprise that the person with the handbook passes.
 
-{{figur:falltyper}}
-Figure 2. Share of passed cases by case type in the Sonnet evaluation of 92 skills, sorted by the difference between conditions.
+## The same number of passes is not the same ability
 
-The effect was largest for requests outside the skill's scope (8 to 91 per cent), normal tasks and situations requiring human review. These are behaviours a model cannot know on its own, such as which tasks a method applies to and where the line runs for what an AI assistant should decide. The effect was smallest for simple questions, where the skill initially made answers too long. Once the proportionality principle was rewritten, the share of passed simple cases rose from 39 to 84 of 92.[@sv-proportionalitet]
+The locally run Qwen4 with a skill passed 114 cases. Claude Sonnet without a skill passed 112. It is tempting to say they are equally good. But a difference that is not statistically significant is not the same as the models being equivalent. Absence of significance is not evidence that there is no difference.[@lakens]
 
-### Results that point the other way
+With 262 cases the difference is 0.8 percentage points, with a 95% confidence interval from −7 to +9 percentage points. The data therefore argue against either being more than about eight points better than the other. With a margin of ±8 percentage points, a formal equivalence test would count them as equivalent, but that margin was chosen after the fact, and the interval does not account for cases within the same skill resembling each other. We therefore do not draw that conclusion. The reasonable conclusion is that the local model with a skill reached roughly the same share of passed cases as Sonnet without one, not that they are equivalent.
 
-- **Improvements do not always generalize.** In an in-depth test of three method skills, two of them passed only 25–30 per cent of a new batch of unseen test cases with Sonnet as judge, despite passing over 80 per cent of the cases they had been improved against. One skill was downgraded.[@sv-fordjupad]
-- **Not all content helps equally.** A simple generic instruction about objectivity and sources raised Haiku's pass rate from 29 to 40 per cent, the skill to 53 per cent, and the skill with all reference files to 67 per cent.[@sv-pilot1] The specific content matters, and core method guidance should not be hidden in reference files.
-- **The judges do not always agree.** In the in-depth test, Opus and Sonnet reached the same outcome for about 90 per cent of answers, and Opus was consistently more lenient.[@sv-fordjupad]
+The more interesting observation is *which* cases they passed. 55 cases were passed only by Qwen4 with a skill, and 53 only by Sonnet without. The distribution across case types does not look random.
 
-## What international research shows
+{{figur:overlapp}}
+Figure 2. Share of passed cases per case type for Claude Sonnet without a skill and Qwen4 with a skill, sorted by the difference. Many types have fewer than 20 cases, and individual types should not be interpreted on their own.
 
-The largest study so far, SkillsBench, tested curated skills on 87 tasks across 18 combinations of model and agent environment. In its latest version, the average resolution rate rose from 33.9 to 50.5 per cent, but the effect ranged from 4.1 to 25.7 percentage points between combinations, and 13 tasks got worse.[@skillsbench] The authors conclude that skills can "partly compensate" for model capacity. An earlier version compared Claude Haiku with skills against Claude Opus without, but that comparison no longer appears in the latest version. The study has been accepted to NeurIPS 2026 but has changed substantially between versions.
+Qwen4 with a skill was better at what a skill explicitly describes: staying within the remit, leaving decisions to humans, structuring complex assignments and referring to the right adjacent method. Sonnet without a skill was better at what requires general judgement about the material: noticing that information is missing, assessing sources, handling sensitive data and rejecting false assumptions.
 
-Other studies paint a more mixed picture:
+> [!tolkning] One possible pattern is that the skill transfers *procedural knowledge*: what to do and in what order. It does not to the same degree provide the ability to scrutinize and question the material, which seems to belong more to the model. Two models with the same share of passed cases may therefore be reliable in different situations. The overall pass rate says less than the distribution across the tasks that actually matter in the organization.
 
-- **No effect in software engineering.** SWE-Skills-Bench tested 98 public skills on real programming tasks. 92 had no statistically significant effect, and the share of passed requirements rose only from 76.6 to 76.9 per cent. Two skills made results worse by anchoring the agent on the skill's own templates.[@sweskills]
-- **Skills can widen the gap between models.** A study on the same 87 tasks found that skills improved both a strong model and a smaller open model, but the strong one most. In one agent environment the gap between them grew from 10.7 to 19.2 percentage points.[@cheng]
-- **Self-written skills do not help.** When the models wrote their own skills, results fell below the no-skill level in all three combinations tested in SkillsBench.[@skillsbench]
-- **Optimized workflows do help.** Agent Workflow Memory, which lets an agent reuse workflows from earlier tasks, raised the success rate on web tasks by 51 per cent in relative terms.[@awm] Microsoft's SkillOpt improved skills automatically and found that both human-written and AI-written skills sometimes made results worse.[@skillopt]
+The pattern rests on small groups. Only for incomplete information (14 versus 8 of 20 cases) and complex assignments (5 versus 11 of 25) is the difference larger than a few cases, and cases can change outcome between runs. There is also an alternative explanation: in types such as collaboration and out of scope, the criteria often require the skill's own content, for example which adjacent methods exist. A model without the skill cannot know that. The pattern may therefore partly reflect how the test is constructed.
 
-> [!tolkning] Research supports the view that skills often improve results, but not that they always do, and not that smaller models generally catch up with larger ones. The effect depends on the task, the model, the agent environment and how the skill is written. Most studies concern technical tasks such as programming, where models are already strong. Skillverket's tasks rely more on administrative knowledge, where the models' prior knowledge is weaker. That may explain why the effect in our tests is larger.
+## Strong models gain too – sometimes the most
 
-Almost all research in this area consists of 2026 preprints. The only peer-reviewed study mentioned here is Agent Workflow Memory, which tests a related but not identical technique.
+A common belief is that method support mainly helps weak models catch up. That is not what happened here. Opus gained the most, 47 percentage points, and the two local models the least. Opus did start somewhat lower than Sonnet and so had more room to improve, and the difference between Opus and Sonnet has not been tested statistically. But the pattern agrees with a study of skills on programming tasks in the OpenCode agent environment, where skills improved both a strong commercial model and a smaller open-weight model but widened the gap between them from 11 to 19 percentage points.[@cheng]
 
-## Possible explanations
+One explanation appears when you look at the cases the models failed without a skill.
 
-> [!tolkning] The most likely explanation is that the test cases largely measure *organizational knowledge and procedure*, not general capability. A larger model may reason better, but it does not automatically know that a given request lies outside the method's scope, or that a decision must be left to an authorized official. The skill supplies that information directly.
+{{figur:omvandling}}
+Figure 3. Share of the cases a model failed without a skill but passed with one (green), and share of the cases it passed without a skill but failed with one (ochre).
 
-> [!hypotes] A skill may act as prepared problem-solving: the choice of method, the priorities and the quality criteria are already made, so the model does not have to arrive at them itself. The hypothesis is developed in part two of the series. It does not automatically predict that smaller models gain most: in the broad run, Opus improved most (47 percentage points) and Gemma 4 26B least (32), and in the pilot the smallest local model, Qwen3.5 9B, by only 16.[@sv-pilot] A smaller model also needs the ability to follow the method.
+Opus turned 82 percent of its failures into passes with the skill, Sonnet 73 percent, Haiku 58 percent, Qwen4 40 percent and Gemma 35 percent. The order is what the models' size and general capability would lead one to expect. A skill is not a ready-made solution but a text that has to be read, prioritized and followed through a long answer, and that takes capability. The smallest local model in our earlier pilot, Qwen3.5 with 9 billion parameters, improved by only 16 percentage points.[@sv-pilot]
 
-There is also a less flattering explanation. The test cases are written by the same project as the skills. If the cases mirror the skill's wording, the test partly measures how well the model follows a text, not how good the answer is for a real caseworker.
+For the weakest models there was also a downside. Of the 14 cases Gemma passed without a skill, 5 failed with the skill, and for one of the skills Gemma fell from 2 to 0 passed cases out of 15. The numbers are small, but they suggest that more instructions can crowd out what the model already managed. Switching to a less compressed (quantized) version of Qwen4 did not change the pass rate with a skill on 56 pilot cases, but eight cases changed outcome in each direction, and whether the model at full precision would do better has not been tested.[@sv-bred]
 
-## Methodological limitations
+Nor is the comparison between providers entirely fair. The Claude models were run through a command-line tool that adds its own instructions, and they can reason internally before answering. The local models were run without their thinking mode, and twelve of Qwen4's answers with a skill were cut off by a length limit and judged as they were.[@sv-bred] The gap between the Claude models and the local models may therefore be somewhat overstated.
 
-- **AI judging.** All results rely on assessments by Claude models. Research shows that AI judges can be swayed by the order and length of answers,[@zheng] and that models can recognize and favour their own output.[@panickssery] The control assessments reduce but do not remove this risk, since the judges come from the same vendor.
-- **Our own test cases.** The project wrote both the skills and the test cases. Unseen cases, written by separate agents without access to the skill, offer partial protection, but they too are AI-generated.
-- **No human review.** No skill and no answer has yet been reviewed by a human expert.
-- **Small samples and single runs.** Most comparisons run once per case. Repeated runs show that outcomes can vary by about ±8 cases out of 89 between two runs.[@sv-proportionalitet]
-- **No tools.** The tests run without search or code execution. In a real AI environment, results may be both better and worse.
+> [!tolkning] Method support and model capability seem to complement rather than replace each other. The skill raises the minimum level for all models, but how much of the support can be put to use depends on the model. There is probably a lower threshold of base capability below which even a good skill gives little.
 
-## What the results may mean in practice
+## Do the results hold for cases nobody has seen?
 
-> [!tolkning] For tasks governed by an established procedure – as many are in public administration – investing in a well-written, tested skill may do more than switching to a larger model. The larger model is still needed for the hardest tasks, and the best combination in the tests was always the strongest model with a skill.
+The most serious objection to tests of this kind is overfitting: that the skills have been improved until they pass their own test cases. Skillverket has a clear example of this. When three method skills were improved against their test cases and then tried on new, unseen cases, two of them passed only 25–30 percent with Sonnet as judge. With Opus as judge the results were 45 and 75 percent, which in itself shows how much the choice of judge matters.[@sv-fordjupad]
 
-The results also suggest that smaller and locally run models may become useful for some tasks when given the right method support. That can matter for cost, energy use and information security. In the broad run, however, the local models were far below the Claude models with a skill (37–44 versus 67–87 per cent passed), and their answers need human review.
+The 36 unseen cases in the broad run give a different picture.
 
-## Next steps
+{{figur:osedda}}
+Figure 4. The effect of a skill on existing and previously unseen test cases, per model. The intervals for the unseen cases are wide.
 
-The broad run with five models, unseen test cases and measurements of time, tokens and memory per passed case is done.[@sv-bred] After that, we need:
+The skill raised the share of passed unseen cases by 28–36 percentage points for all five models, and the effect was statistically significant for each model. With a skill, the pass rate was at least as high on the unseen cases as on the existing ones. That argues against the results merely reflecting overfitting. But for the Claude models the *effect* was smaller on the unseen cases: for Opus 33 percentage points against 50 on the existing cases, for Haiku 28 against 42. For the local models it was about the same.
 
-1. repeated runs of a sample of cases to estimate variation
-2. a judge from a different vendor
-3. a blinded review of a sample of answers by domain experts
-4. test cases drawn from real casework, written by practitioners.
+Two caveats are important. The Claude models passed many more unseen cases even without a skill (Opus 58 percent against 37 percent on the existing cases), so the unseen cases seem to have been easier or less dependent on the skill's specific content. And the cases were written from the same method descriptions as the skills. They test whether the method generalizes to new questions within the same domain, not whether it works on real cases. It should also be said that several of the 18 skills have previously been improved against their existing test cases. The unseen cases, by contrast, have never been used that way, which is why they are the best measure of how well the method generalizes.
 
-Skillverket is an independent, open project, not an official initiative of any employer or public organization. Test cases, reports and raw data are openly available in the [test results](https://github.com/baraninja/skillverket/tree/main/docs/testresultat).
+## What speaks against – and other explanations
+
+The most fundamental problem is who does the measuring. All answers were judged by Claude Sonnet. Research shows that AI judges are influenced by answer length and order[@zheng] and that models can recognize and favour their own outputs.[@panickssery] Opus without a skill received slightly fewer passes than Sonnet without (104 against 112, not significant), which could reflect the judge favouring answers resembling its own. At the same time, a control judging by Opus of 112 of Sonnet's own answers gave the same outcome in 94 percent of cases, and Opus was then more lenient, not stricter.[@sv-bred] Self-preference cannot be ruled out, but it mainly affects comparisons *between* models. The effect of the skill is less affected, because the judge did not know whether an answer was written with or without a skill. The control is also limited: it covered 112 answers, and both judges came from the same provider. In the in-depth testing, the choice of judge gave very different results on the same cases.
+
+Length is a second possible explanation. With a skill, answers became longer for most models, but not all. Gemma's answers became shorter, from 428 to 353 words on average, and its pass rate still rose by 32 percentage points. In an earlier test of the Method Library, the answers did not become longer at all.[@sv-metod]
+
+The third objection is the hardest: that the measurement is partly circular. Skills and test cases are written within the same project, and the criteria often describe exactly the behaviour the skill prescribes. When a user asked whether an AI-written easy-to-read text could be published directly, Opus without a skill said no and suggested fact-checking, review by an easy-to-read writer and testing with the target group. The answer still failed, because it did not mention legal review of legal information. Haiku with a skill included the lawyer. The requirement is reasonable, but the example shows that the test partly measures whether the answer follows a particular checklist. Part of the effect is therefore probably *compliance* rather than general quality. The unseen cases reduce the problem but do not remove it, since they too are based on the method descriptions.
+
+In addition, each case was run once. Earlier repetitions showed that 15 of 89 cases changed outcome between two nearly identical runs, even though the total changed by only a few cases.[@sv-proportionalitet] Comparisons of individual cases and small groups are therefore less certain than comparisons of totals. The skills and test cases were also written with Claude's help, which may favour the Claude models both as answerers and as judge. No human with domain expertise has yet judged the answers.
+
+External research gives a more mixed picture than our tests. In SkillsBench, one of the largest studies so far and accepted at NeurIPS 2026, curated skills raised the average pass rate from 33.9 to 50.5 percent, but the effect varied greatly and 13 of 87 tasks got worse. Skills the models wrote themselves gave worse results than no skills at all, in the three configurations where this was tested.[@skillsbench] In SWE-Skills-Bench, with real software-engineering tasks, 92 of 98 public skills had no significant effect.[@sweskills] Most of the remaining research has not yet been peer reviewed. One possible explanation for the difference is that the models have been trained on a great deal of code, whereas Swedish administrative practice is probably a domain where their prior knowledge is weaker and where a skill has more to add. That is an interpretation that needs testing.
+
+## Skill quality as a variable of its own
+
+If method support matters this much, its quality becomes a question in itself. In an early pilot with 55 cases, a generic instruction about objectivity and sources gave 40 percent passes, the skill 53 percent and the skill with all reference files 67 percent.[@sv-pilot1] The differences have not been tested statistically, but they suggest that the content, not merely the presence of an instruction, is what matters. [Part two of the series](insikt:skills-som-berakningsmassig-genvag) develops what it is in a skill that adds something.
+
+> [!hypotes] For tasks dominated by procedure and knowledge of rules, the quality of the method support may be at least as decisive as the choice of model. In the broad run the skill added 32–47 percentage points, while the difference between the Claude models without a skill was at most 16 percentage points. The hypothesis does not necessarily apply to tasks that require independent judgement about the material.
+
+## What the results mean – and what they do not
+
+The practical conclusion is not that smaller models are enough. The highest pass rate came from the largest model with a skill: Opus passed 87 percent. The conclusion is rather that model choice and method support are two different investments that affect different parts of quality, and that in our tests method support gave a larger improvement than switching to a larger model. For organizations that want to use smaller or locally run models for cost or security reasons, this is a relevant observation. But the local models reached only 37–44 percent passes with a skill, and their answers need human review.
+
+Four questions are most important to test next. The first is whether the results hold when domain experts, not AI, judge a sample of the answers blind. The second is whether they hold with a judge from another provider. The third is repeated runs to estimate random variation. The fourth, and perhaps most important, is test cases that the organizations themselves formulate from real cases, so that the measurement no longer rests on the same texts as the method support.
+
+Skillverket is an independent and open project, not an official initiative of any employer or public organization. Test cases, reports and all raw data are openly available in the [test results](https://github.com/baraninja/skillverket/tree/main/docs/testresultat).

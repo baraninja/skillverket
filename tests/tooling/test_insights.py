@@ -162,6 +162,10 @@ def test_datadiagram_laser_vardena_ur_testrapporterna():
     rows = {r[0]: r for r in f.md_table("2026-12-11-sonnet-alla-skills.md", "## Fynd 2")}
     assert f.frac(rows["utanfor-syfte"][1]) == (7, 92) and f.frac(rows["utanfor-syfte"][2]) == (84, 92)
     svg = f.figure("modeller", "sv")
-    assert "Claude Haiku: 9 → 64 %" in svg and "Claude Opus: 40 → 87 %" in svg and "Qwen4 35B-A3B (lokal): 8 → 44 %" in svg and "<table>" in svg
+    assert "Claude Haiku: 27 → 67 %" in svg and "Claude Opus: 40 → 87 %" in svg and "Qwen4 35B-A3B (lokal): 8 → 44 %" in svg and "<table>" in svg
+    assert "<td>21/36 (58 %)</td>" in f.figure("osedda", "sv") and "<td>129/158 (82 %)</td>" in f.figure("omvandling", "sv")
+    assert "<td>7/15</td>" in f.figure("overlapp", "en")
+    res = f.figure("resurser", "sv")
+    assert "Totala tokens per godkänt fall" in res and "2\xa0826 tokens" in res
     assert "Outside the scope: 8 → 91 %" in f.figure("falltyper", "en")
     assert "INTE MÄTDATA" in f.figure("budgetkurva", "sv") and "påhittade" in f.figure("budget", "sv")

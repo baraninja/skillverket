@@ -1,95 +1,90 @@
 ---
-title: Agent Skills as Computational Shortcuts – When AI Needs to Do Less to Achieve More
+title: Agent Skills as Computational Shortcuts – When AI Needs Fewer Attempts to Succeed
 slug: agent-skills-as-computational-shortcuts
-summary: A skill can give an AI agent ready-made procedural knowledge it would otherwise have to work out for itself. That may save tokens, time and steps – but research shows that skills increase resource use just as often. This article examines the hypothesis and proposes how to test it.
+summary: A skill contains procedural knowledge that an AI model would otherwise have to work out for itself. In Skillverket's tests, each individual answer became more expensive with a skill, but each passed answer became cheaper and faster. This article sorts out which resources are involved, when the shortcut works and when it becomes a detour.
 ---
 
-This is the second part of the series *Test, understand, apply*. [The first part](insikt:nar-mindre-modell-overtraffar-storre) showed that skills sharply increased the share of passed test cases in Skillverket's tests. This part discusses one possible explanation: that a skill works as a *computational shortcut*. The term is used as a teaching image, not as an established scientific mechanism.
+This is the second part of the series *Test, understand, apply*. [The first part](insikt:nar-mindre-modell-overtraffar-storre) showed that skills sharply raised the share of passed test cases for five different AI models. Here we test an explanation: that a skill works as a *computational shortcut*. The phrase is a teaching image, not an established scientific mechanism, and the results show that the image needs to be made more precise.
 
-## The problem: AI often has to reinvent the workflow
+## Work that has already been done
 
-When an AI agent gets a task without method support, it has to work out for itself what the task requires, choose an approach, look for relevant knowledge, plan the steps, carry them out and check the result. If the first attempt falls short, it starts again.
-
-An experienced caseworker does not work like that. They already know how a decision memo should be structured, which checks are required and which pitfalls are common. That knowledge was acquired once and is then used again and again.
+When an AI model is given a task without method support, it has to work out what the task requires, choose an approach, recall the relevant rules, plan, carry out the work and check the result. Much of this has already been done by someone else, many times, in organizations that have solved the same kind of task. A skill makes use of that work. The choice of method has been made, the planning is structured into steps and the quality assurance is formulated as criteria, before the model has even seen the question.
 
 {{figur:arbetsprocess}}
-Figure 1. An agent's work process without and with a skill. Conceptual illustration – the number of steps is not measured.
+Figure 1. An agent's working process without and with a skill. Conceptual illustration – the number of steps has not been measured.
 
-## Model capability is not the same as resource budget
+This is what psychology calls *procedural knowledge*: knowledge of how something is done, as opposed to knowledge of what is true. That language models can change their behaviour based on instructions in the context, without new training, is well established,[@brown] and studies of task decomposition show that a task broken into the right sub-steps can be solved considerably better.[@zhou] Cognitive science has a related idea, *amortized inference*: reusing the results of earlier computation instead of starting from scratch, rather as an experienced case officer recognizes a type of case instead of reasoning it out from first principles. The closest concrete example in AI research is Microsoft's SkillOpt, where a skill is improved automatically in a training phase costing 21–214 million tokens. The finished skill is roughly 400–2,000 tokens and is then used without the optimization having to be repeated.[@skillopt] The cost is paid once, in advance.
 
-A powerful model with a generous budget can often manage anyway: it has broad knowledge and can reason its way to a sensible method. In practice, though, AI agents often work with limited resources: a token budget, a context window, a time limit or a cap on tool calls. A smaller model also has less prior knowledge to reason from.
+The question is what the shortcut actually saves. The answer depends on which resource you mean.
 
-> [!hypotes] Skills compensate not only for limited model capability, but also for limited time, context length, token budget and number of permitted operations. If the choice of method, the priorities and the quality criteria are already in the skill, more of the budget can go to the task itself.
+## Six things that are often confused
 
-{{figur:budget}}
-Figure 2. How a limited budget might be allocated without and with a skill. Hypothetical illustration with invented shares.
+In discussions of AI and resources, the words capacity, budget and cost are often used as if they meant the same thing. They do not, and the difference determines whether a skill helps.
 
-## The skill as reusable procedural knowledge
+*Model capability* is what the model can do: knowledge and reasoning ability fixed when the model was trained. A skill does not change capability, but it can compensate for some of what the model does not know.
 
-A skill contains what psychology calls *procedural knowledge*: knowledge of how something is done. In Skillverket it consists of method steps, decision rules, priorities, quality criteria, common pitfalls, scope limits and sometimes templates and scripts.
+*Context budget* is how much text the model can take in at once: instructions, skill, material and conversation. A skill *consumes* context. In our tests, the skill and the shared principles added between 4,400 and 9,500 input tokens per question.[@sv-bred]
 
-That models can change their behaviour based on instructions in their context, without any training, was shown early in research on language models.[@brown] Studies of task decomposition show that a task broken into the right sub-steps can be solved with far fewer examples than otherwise.[@zhou]
+*Compute budget* is how much the model generates, including hidden reasoning that never appears in the answer. Research on test-time compute shows that more reasoning while answering can in some cases yield as much as a larger model.[@snell] This is where the shortcut could save the most, if the model needs to reason less to find the right method.
 
-Cognitive science has a related idea, *amortized inference*: reusing the results of earlier computation instead of starting from scratch. It is an analogy, not the same mechanism. The closest concrete example in AI research is Microsoft's SkillOpt, where a skill is improved automatically in a training phase costing 21–214 million tokens. The finished skill is 300–2,000 tokens and adds no extra model calls in use.[@skillopt] The cost is paid once, up front.
+*Execution time* is how long the user waits. It depends on both input and generated tokens and on the hardware.
 
-## What research says about quality and resource use
+*Operations and tool calls* are how many steps an agent takes: searches, file reads, code execution. Our tests were run entirely without tools, so we have not measured this.
 
-Research supports the view that skills often improve quality. The evidence that they reduce resource use is weaker and mixed.
+*Quality per unit of resource* is what ultimately matters to whoever pays: how much usable output you get for a given input.
 
-- **Both more and less.** In SkillsBench, token use with skills fell for some models and rose sharply for others. The authors write that skills "do not move token usage in a single direction". Cost per run fell for the most expensive models and rose for the cheapest. Time was broadly unchanged, but the slower half of the configurations became faster.[@skillsbench]
-- **Fewer steps with workflow memory.** Agent Workflow Memory, which reuses workflows from earlier tasks, solved more web tasks in an average of 5.9 steps instead of 7.9.[@awm] This is the clearest peer-reviewed evidence of fewer steps, but it does not concern the SKILL.md format.
-- **A long skill up front costs.** When the whole SKILL.md was inserted at the start of every web development session, the share of solved tasks fell by 1.3–4.2 per cent and token cost rose by 72–394 per cent. Only 17–36 per cent of skill–project combinations improved.[@signal]
-- **Shorter is not always cheaper.** A study of cost-aware rewriting found that a heavily shortened skill can make the agent *more* expensive, because it loses the brief pointers that prevent needless exploration and debugging.[@skillremember]
-- **Focused context helps.** Models make poorer use of information in the middle of a long context,[@liu] and a company report shows that short, focused input gives better results than full input.[@chroma] This supports loading skills only when needed.
+## What the measurements show
 
-> [!notera] No study we have found tests skills against explicit limits on the number of operations or tool calls. That part of the hypothesis is untested. Research showing that smaller models can match larger ones with more inference-time compute also holds only under specific conditions, such as maths problems of moderate difficulty.[@snell]
+In the broad run, five models answered the same 262 test cases with and without a skill, and for each answer we recorded input and generated tokens, time and, for the Claude models, estimated cost.[@sv-bred]
 
-### What Skillverket's own tests show
+Per answer, the work became *greater* with a skill. Claude Sonnet read on average 7,182 tokens instead of 744 and generated 1,732 instead of 1,447, and each answer took 13.5 seconds instead of 11.4. The pattern is the same for the other Claude models. Only Gemma generated fewer tokens per answer with a skill. There is also an indication that the skill did not reduce the models' hidden reasoning. The Claude models generated four to five tokens per visible word, against about two for the local models, which may indicate hidden reasoning, though the difference could also reflect how the models split Swedish text into tokens. With a skill, the ratio was unchanged for Opus and rose slightly for Sonnet and Haiku. This is an interpretation of indirect data, but it argues against the simplest version of the hypothesis, that the model "thinks less" when it has a method.
 
-> [!resultat] In the broad run with 262 cases per model, Claude Sonnet read about ten times as many tokens with a skill, and each answer took slightly longer (13.5 vs 11.4 seconds). But because far more cases passed, the cost *per passed case* fell: from 3,385 to 2,091 generated tokens, from 27 to 16 seconds and from 0.041 to 0.027 dollars in estimated cost. For Opus, the time per passed case halved, and for the local models Qwen4 and Gemma it fell to about a quarter (from 193 and 327 seconds respectively to 49).[@sv-bred]
+Per *passed* answer, the picture is different.
 
-The gain therefore comes mainly from more answers being usable, not from each answer being cheaper. This is a result from 56 cases per condition and should be read with caution.
+{{figur:resurser}}
+Figure 2. Resource use per passed test case without and with a skill: generated tokens, total tokens (including instructions and skill) and time. Each panel has its own scale. Lower is better.
 
-Answer length shows the same duality. In the Sonnet evaluation of 92 skills, answers were on average 55 per cent longer with a skill (467 vs 725 words).[@sv-sonnet] In the Method Library they were no longer at all.[@sv-metod] When a proportionality rule was introduced, answers to simple questions shrank from 297 to 212 words, and the share passed rose from 39 to 84 of 92.[@sv-proportionalitet]
+> [!resultat] With a skill, generated tokens per passed case fell for all five models, for Sonnet from 3,385 to 2,091 and for Gemma from 15,830 to 1,942. Time per passed case also fell for all of them, for Qwen4 to about a quarter and for Gemma to about a seventh. But counted in *total* tokens, including the text of the skill, use per passed case rose for the Claude models: for Sonnet from 5,125 to 10,763. Estimated cost per passed case nevertheless fell for Opus and Sonnet (for Sonnet from 0.041 to 0.027 dollars) and was roughly unchanged for Haiku.[@sv-bred]
 
-Where the content sits also matters. In the earliest pilot, a generic instruction gave 40 per cent passed, SKILL.md 53 per cent and SKILL.md with all reference files 67 per cent.[@sv-pilot1] When core content in the seven weakest skills was moved from reference files into SKILL.md, the pass rate rose from 48 to 90 per cent – but the shared principles changed at the same time, so the effects cannot be separated.[@sv-forbattring] A rule against over-elaborating answers worked only once it was moved from the end of the instructions into the core rules.[@sv-fordjupad]
+That time and cost per passed case fell even though total tokens rose is mainly a matter of the denominator. For Sonnet, the estimated cost per answer rose by about 30 percent, but the number of passed answers nearly doubled. The increase per answer was not larger because input tokens are cheaper and faster to process than generated ones, and text that recurs in every question can be cached. The costs are the estimates reported by the command-line tool, not invoiced amounts.
 
-## Why this may matter especially in Microsoft 365 Copilot
+So the shortcut looks different from what one might expect. The model does not do less per answer. It makes *fewer failed attempts*. If a failed answer is lost work, and someone has to ask again, revise or redo it, what counts is the cost per usable result, not the cost per answer.
 
-Many organizations use AI through Microsoft 365. There, users have limited control over resources, and conditions differ between products:
+That measure has a weakness that should be stated plainly: it assumes that a failed answer has no value and that a passed answer is finished. In reality an almost-passed answer can be useful, and even a passed answer has to be read and checked by a person. The cost of that review is not included in any of the figures.
 
-- **Microsoft 365 Copilot Chat:** users with Microsoft Copilot (Premium) can upload their own skills. Microsoft recommends keeping SKILL.md under 20,000 characters. Users can choose between Auto, Quick response and Think deeper, but not a specific model. Scripts run without network access.[@ms-chat]
-- **Agent Builder:** an agent can have at most eight skills, and SKILL.md *must* be under 20,000 characters. The agent's own instructions are capped at 8,000 characters – Microsoft presents skills as a way to provide longer guidance without degrading instruction-following.[@ms-builder]
-- **Copilot Studio:** the developer chooses the model. Each model response has a five-minute timeout, and all content must fit in the model's context window.[@ms-studio]
+## Which budget binds?
 
-None of the products documents user control over token budgets or the number of tool calls.
+The measurements lead to a conclusion more important than any single number: whether a skill is a shortcut depends on which resource is scarce.
 
-> [!hypotes] When users cannot choose a larger model or give the agent more time, a well-written skill may be one of the few ways to improve results. This is untested: Skillverket's skills have not yet been functionally tested in Microsoft 365 Copilot.
+If *generation or time* is the constraint, for example a local model on an ordinary computer where every generated token takes time, the skill was a clear shortcut in our tests. If *context* is the constraint, the skill instead costs space, and a long skill can crowd out material that is needed. If *money* is the constraint, the outcome depends on the pricing model: with per-token pricing and caching, the skill was cheaper per passed answer, but with pricing that charges for every input token without a discount, the calculation could look different. And if the *number of operations* is the constraint, we do not yet know anything.
 
-The limits already affect Skillverket. The skill for decision memos is 20,465 characters long and is therefore left out of the Microsoft 365 packages until it is shortened.
+## Microsoft 365 Copilot and other constrained environments
 
-## When skills become a burden
+Many organizations use AI through Microsoft 365, where the user has limited control over both model and resources. The conditions differ between products and should not be confused. In Microsoft 365 Copilot Chat, users with Microsoft Copilot (Premium) can upload their own skills, and Microsoft recommends keeping SKILL.md under 20,000 characters. Scripts run without network access, except during browser use.[@ms-chat] The user can choose between modes such as Auto, Quick response and Think deeper; we have not found documentation that the user can choose a specific model.[@ms-copilot] In Agent Builder, an agent can have at most eight skills, each SKILL.md *must* be under 20,000 characters, and the agent's own instructions are limited to 8,000 characters. The eight-skill limit explicitly applies to Agent Builder and the Agents Toolkit; other development routes have their own limits.[@ms-builder] In Copilot Studio the developer chooses the model, and in the web app and Teams each individual stream of model responses has a five-minute timeout that cannot be changed.[@ms-studio] We have not found documentation that the user in any of the products can control the token budget or the number of tool calls.
 
-A skill costs context and can steer the agent wrong. Research points to several risks: skills that prescribe a heavy pipeline where a simple solution would do, skills that displace the model's own better strategy,[@skillsbench] and skills that turn checklists into mandatory extra work.[@signal] Self-written skills performed worse than no skill at all.[@skillsbench]
+Here it is above all context that is explicitly limited, and the limit already affects Skillverket: the skills for official memoranda and for public access and secrecy are just over 20,400 characters long and are therefore excluded from the Microsoft 365 packages until they have been shortened.
 
-In Skillverket's tests, over-elaboration was the most common weakness: answers that were too long for simple questions, or that proposed too many changes when the input was already sound.
+> [!hypotes] In environments where the user cannot choose a larger model or give the agent more time, a well-written skill may be one of the few ways to improve the result. At the same time, the length limits mean that every section of a skill must earn its place. None of this has been tested: Skillverket's skills have not yet been functionally tested in Microsoft 365 Copilot, and our measurements concern a different environment without tools.
+
+## When the shortcut becomes a detour
+
+A skill is not free, and research shows several ways it can do harm. When the whole SKILL.md was loaded at the start of every web-development session, the share of solved tasks (measured as Pass@2) fell by 1.3–4.2 percent, and token cost rose by 72–91 percent for three of four models and by 394 percent for the fourth.[@signal] In SkillsBench, tasks with one to three skills improved by 18–19 percentage points, but tasks with four or more by only 10, and skills the models wrote themselves were worse than no skills at all in the three configurations where this was tested.[@skillsbench] Models use information in the middle of a long context less well than at the beginning and end,[@liu] and performance can decline as the amount of input grows, even for simple tasks.[@chroma]
+
+Our own data contain corresponding warning signs. For the weakest models, some cases they passed without a skill failed with one. Over-elaboration was the most common shortcoming in Skillverket's earlier tests: answers that became too long for simple questions. Before a proportionality rule was introduced, 51 of the 53 failed answers to simple questions failed solely on the word limit. When the rule was introduced, answers shrank from 297 to 212 words and the pass rate rose from 39 to 84 of 92, mainly because the answers no longer exceeded the word limit.[@sv-proportionalitet] A rule against over-elaborate answers only worked once it was moved from the end of the instructions to the core rules.[@sv-fordjupad]
+
+It is tempting to conclude that skills should be as short as possible. That is the wrong conclusion. A study of cost-aware rewriting found that a heavily shortened skill can make the agent *more* expensive, because it loses the brief directions that prevent unnecessary searching.[@skillremember] And in the broad run there was no clear relationship between how long a skill was and how much it helped: the correlation across 18 skills ranged from −0.26 to 0.18 for the five models.[@sv-bred] With 18 skills a moderate relationship cannot be ruled out, but the data give no support for longer skills helping more.
+
+> [!tolkning] The relevant measure is *information value per token*: how much of what the model cannot work out for itself each part of the skill contributes. A line stating which ordinance has applied since 2024 can be worth more than a page of general advice on good structure, which the model has already mastered. An effective skill is therefore not the shortest one, but one in which every part carries information the model lacks: decision rules, scope limits, quality criteria, known pitfalls and current references.
 
 {{figur:budgetkurva}}
-Figure 3. Hypothetical relationship between resource budget and quality. The curves are invented to illustrate the hypothesis, not measured data.
+Figure 3. Hypothetical relationship between resource budget and quality. The curves are invented and illustrate the hypothesis, not measured data.
 
 ## How the hypothesis can be tested
 
-Skillverket's test engine can be extended to test the hypothesis:
+The sharpened hypothesis is that a skill trades a fixed cost in context for a lower risk of failed attempts, and that the trade pays off more the scarcer generation and time are and the less the model itself knows about the task. It can be tested in three ways with Skillverket's test engine.
 
-1. **Budget variants.** The same tasks run under different caps on generated tokens, context window, time and – in agent environments – number of tool calls. The hypothesis predicts that the skill's advantage *grows* as the budget shrinks.
-2. **Resource use per passed task** as a key metric: tokens, time, memory and cost divided by the number of passed cases, reported alongside the pass rate. Research on AI agents has made a similar case for always reporting cost together with accuracy.[@kapoor]
-3. **Ablation tests.** Parts of the skill are removed one at a time – method steps, decision rules, quality criteria, pitfalls, examples – to see what actually adds value.
-4. **Length-matched control.** An irrelevant text of the same length as the skill shows how much of the effect is simply due to more context.
+The first is *budget variants*: the same tasks with different caps on generated tokens, context and time, and in agent environments on the number of tool calls. The hypothesis predicts that the skill's advantage grows when generation and time are limited but shrinks when context is limited. The second is *ablation*, removing parts of the skill one at a time to measure the information value of method steps, decision rules, criteria and examples, with an irrelevant text of the same length as a control. The third is to always report resource use per passed task together with the pass rate, and to separate generated from total tokens. A similar call to report cost alongside accuracy has been made in research on AI agents.[@kapoor]
 
-## Implications for how skills should be designed
+What already has support in Skillverket's tests is more limited but practical: put what is always needed in SKILL.md (the tests were run without reference files, so the results concern SKILL.md alone), build in proportionality so that simple questions get short answers, give the skill a clear scope and measure what it costs. That skills save resources in general has not been shown. What our tests show is that they saved resources per usable result, in an environment where context was not scarce.
 
-> [!tolkning] If the hypothesis holds, skills should be short, focused and contain what the model cannot work out on its own: decision rules, scope limits, quality criteria and known pitfalls. General knowledge the model already has adds cost but not value.
-
-Practical lessons already supported by tests: put the most important content in SKILL.md rather than in reference files, build in proportionality so simple questions get short answers, and give the skill a clear scope. That skills save resources in general has not been shown. It is a hypothesis that needs testing.
-
-Skillverket is an independent, open project, not an official initiative of any employer or public organization. [The third part of the series](insikt:verksamhetskompetens-som-digital-infrastruktur) discusses what the results may mean for organizations.
+Skillverket is an independent and open project, not an official initiative of any employer or public organization. [The third part of the series](insikt:verksamhetskompetens-som-digital-infrastruktur) discusses what the results might mean for organizations.

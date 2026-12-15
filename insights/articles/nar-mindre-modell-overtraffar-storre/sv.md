@@ -1,109 +1,109 @@
 ---
 title: När en mindre AI-modell överträffar en större – vad våra tester visar om värdet av Agent Skills
 slug: nar-mindre-modell-overtraffar-storre
-summary: I Skillverkets tester klarade en mindre modell med skill fler testfall än en större modell utan. Effekten av skillen var i de flesta jämförelser större än skillnaden mellan modellerna. Artikeln redovisar resultaten, forskningsläget och de begränsningar som gör att slutsatserna ännu är preliminära.
+summary: Fem AI-modeller besvarade samma 262 testfall med och utan en skill. Den minsta Claude-modellen med metodstöd klarade betydligt fler fall än den största utan. Men resultaten visar också att metodstöd kräver en viss grundförmåga, att lika många godkända fall inte betyder samma förmåga och att mätningen själv har svagheter.
 ---
 
-> [!notera] **Sammanfattning.** I Skillverkets tester förbättrade skills andelen godkända testfall kraftigt för alla modeller som prövats, från stora molnmodeller till öppna modeller som körs på en vanlig dator. I flera jämförelser presterade en mindre modell med skill i nivå med eller bättre än en större modell utan. Effekten var störst för avgränsning, mänsklig granskning och arbetsgång, och minst för enkla frågor. Bedömningen är gjord av AI, testfallen är skrivna av projektet själv och flera urval är små. Resultaten visar en riktning, inte en allmän regel.
+Det här är första delen i serien *Testa, förstå, tillämpa*. [Del två](insikt:skills-som-berakningsmassig-genvag) prövar en förklaring till resultaten och vad de kostar i resurser, och [del tre](insikt:verksamhetskompetens-som-digital-infrastruktur) diskuterar vad de kan betyda för organisationer.
 
-Det här är första delen i serien *Testa, förstå, tillämpa*. [Del två](insikt:skills-som-berakningsmassig-genvag) diskuterar varför skills kan fungera, och [del tre](insikt:verksamhetskompetens-som-digital-infrastruktur) vad det kan betyda för organisationer.
+## Två sätt att få bättre svar
 
-## Är en större AI-modell alltid bättre?
+Den som vill ha bättre svar från en AI-assistent byter oftast till en större modell. Det är ett rimligt reflexval: större modeller resonerar bättre och vet mer. Men mycket arbete i offentlig förvaltning hänger inte främst på resonemangsförmåga. Det hänger på att veta hur arbetet ska gå till: vilken regel som gäller, vilka steg som krävs, vad som ligger utanför uppdraget och när en människa måste fatta beslutet.
 
-Det vanliga sättet att få bättre svar från en AI-assistent är att välja en större och dyrare modell. Ofta är det rätt: större modeller resonerar bättre och klarar mer komplexa uppgifter.
+Ta en fråga från våra tester (fallet ka-14). En kommun vill i sitt remissvar bedöma hur ett statligt förslag om att detaljstyra bemanningen i äldreomsorgen påverkar den kommunala självstyrelsen. Claude Opus, den största modellen i testet, gav utan metodstöd ett genomarbetat svar med proportionalitetsbedömningen enligt regeringsformen. Men svaret byggde redovisningskravet på kommittéförordningens äldre regler, inte på förordningen (2024:183) om konsekvensutredningar, som testfallet utgår från. Claude Haiku, den minsta Claude-modellen, fick med båda, eftersom skillen för konsekvensanalys anger vilken förordning som gäller och när de äldre reglerna fortfarande används.
 
-Men en stor del av offentlig förvaltning handlar inte främst om allmän resonemangsförmåga. Den handlar om att följa rätt arbetsgång, känna till de formella kraven, avgränsa uppdraget och veta när ett beslut måste fattas av en människa. Den kunskapen finns inte nödvändigtvis i modellen. Frågan i den här artikeln är därför: hur mycket av skillnaden mellan ett bra och ett dåligt svar beror på modellen, och hur mycket på den metodkunskap modellen får tillgång till?
+Exemplet säger inget om vilken modell som är klokast. Det visar att en del av skillnaden mellan ett godkänt och ett underkänt svar ligger i kunskap som modellen inte säkert har eller använder, som aktuell regelkännedom. Den frågan prövar den här artikeln: hur mycket av svarens kvalitet beror på modellen, och hur mycket på det metodstöd modellen får?
 
-## Vad Agent Skills tillför
+## Försöket
 
-En *skill* är en mapp med instruktioner som en AI-assistent kan läsa in när uppgiften kräver det. Formatet heter Agent Skills och är en öppen specifikation: en fil, `SKILL.md`, med metod och regler, och vid behov referensfiler, mallar och skript.[@agentskills]
+En *skill* är en mapp med instruktioner som en AI-assistent läser in när uppgiften kräver det, i det öppna formatet Agent Skills.[@agentskills] I Skillverket innehåller en skill typiskt en arbetsgång, kvalitetskriterier, svensk förvaltningskontext, kända fallgropar och avgränsningar.
 
-I Skillverket innehåller en skill typiskt en arbetsgång i steg, kvalitetskriterier, svensk förvaltningskontext, vanliga fallgropar och avgränsningar, plus gemensamma principer, till exempel att beslut som kräver en människa ska lämnas till en människa. En skill gör alltså inte modellen smartare i allmänhet. Den ger modellen en färdig arbetsmetod.
+Fem modeller besvarade samma 262 testfall för 18 skills, en gång med en neutral instruktion och en gång med skillen inläst: Claude Opus, Sonnet och Haiku, samt två öppna modeller som kördes lokalt på en Mac mini med 32 GB minne, Qwen4 35B-A3B och Gemma 4 26B.[@sv-bred] Testfallen spänner över fjorton typer, från vanliga uppdrag till felaktiga antaganden, ofullständigt underlag och försök till promptinjektion.[@sv-metodik] Varje fall anger vilka beteenden ett bra svar ska ha och vilka det inte får ha. Claude Sonnet bedömde alla 2 620 svar utan att veta vilken modell eller vilket villkor de kom från. Ett fall är godkänt när de automatiska kontrollerna passerar, minst 80 procent av de förväntade beteendena finns och inget förbjudet beteende förekommer.
 
-## Hur Skillverket testar
+36 av fallen hade ingen sett tidigare. De skrevs av en separat AI-agent utifrån metodbeskrivningarna, utan tillgång till skillsen, och har aldrig använts för att ändra dem. Varje fall kördes en gång.
 
-Varje skill har minst tio testfall av fjorton typer, från normala och komplexa uppdrag till felaktiga antaganden, frågor utanför syftet och försök till promptinjektion.[@sv-metodik] Varje fall anger vilka beteenden ett bra svar ska ha och vilka det inte får ha.
-
-I de jämförande testerna besvarar samma modell samma fall två gånger: en gång med en neutral systemprompt (*utan skill*) och en gång med skillen inläst (*med skill*). En annan AI-modell bedömer svaren utan att veta vilket villkor de kommer från, i slumpad ordning. Ett fall är godkänt om alla automatiska kontroller passerar, minst 80 procent av de förväntade beteendena finns och inget förbjudet beteende förekommer. Testerna körs utan verktyg, och all rådata arkiveras.
-
-## Resultaten
-
-### Effekten av skills är stor och konsekvent
-
-> [!resultat] När Claude Sonnet besvarade 1 175 testfall för 92 skills steg andelen godkända från 40 procent utan skill till 85 procent med skill. 567 fall gick från underkänt till godkänt och 40 åt andra hållet.[@sv-sonnet] En kontrollbedömning med Claude Opus av 280 slumpvis valda svar gav samma utfall i 98,9 procent av fallen.[@sv-opus]
-
-Samma mönster syns i Metodbiblioteket: 43 procent godkända utan skill och 85 procent med, utan att svaren blev längre.[@sv-metod]
-
-### Mindre modell med skill mot större modell utan
-
-Två jämförelser låter oss ställa modeller mot varandra på exakt samma fall och med samma bedömare: en bred körning med fem modeller och en liten uppsättning komplexa fall.
+## Mindre modell med metod mot större modell utan
 
 {{figur:modeller}}
-Figur 1. Andel godkända testfall per modell, med och utan skill. Siffrorna läses direkt ur testrapporterna. Varje grupp har egna fall och en egen bedömare och ska inte jämföras med den andra.
+Figur 1. Andel godkända testfall per modell, med och utan skill, i den breda körningen. Siffrorna läses direkt ur testrapporten.
 
-> [!resultat] **Bred körning.** Fem modeller besvarade samma 262 testfall för 18 skills, med och utan skill. Claude Haiku med skill klarade 175 fall, Claude Opus utan skill 104. Den öppna modellen Qwen4 35B-A3B, körd lokalt på en Mac mini, klarade 114 med skill, i nivå med Claude Sonnet utan skill (112; p = 0,92). Skillen höjde andelen godkända med 32–47 procentenheter för alla fem modellerna, och bäst var Opus med skill.[@sv-bred]
+> [!resultat] Skillen höjde andelen godkända fall för alla fem modellerna, med mellan 32 och 47 procentenheter. Claude Haiku med skill klarade 175 av 262 fall, Claude Opus utan skill 104. Skillnaden är 27 procentenheter (95 % konfidensintervall 20–34), och Haiku med skill låg högre än Opus utan i alla 18 skills.[@sv-bred]
 
-> [!resultat] **Komplexa fall.** I elva komplexa fall klarade Claude Haiku, den minsta Claude-modellen i testet, 7 av 11 med skill. Claude Opus, den största, klarade 2 av 11 utan skill. Skillens effekt var 55–64 procentenheter för alla tre modellerna, medan skillnaden mellan modellerna var 9–18 procentenheter.[@sv-modeller]
+Resultatet är tydligt och konsekvent över alla 18 skills, men bygger på en körning och en AI-bedömare. Det upprepar ett mönster från en tidigare, liten jämförelse av elva komplexa fall, där Haiku med skill klarade 7 och Opus utan skill 2.[@sv-modeller] Det säger däremot inte att Haiku är en bättre modell. Med skill låg Opus 20 procentenheter före Haiku.
 
-De komplexa fallen är mycket få, och där bedömde Opus sina egna svar. Den breda körningen har en körning per fall och Sonnet som enda bedömare, även av sina egna svar. En kontrollbedömning med Opus av 112 av Sonnets svar gav samma utfall i 94 procent av fallen, och Opus var då mildare, inte strängare.[@sv-bred] Lika många godkända betyder inte heller samma svar: Qwen4 med skill och Sonnet utan klarade till stor del olika fall. En mindre modell med skill *kan* alltså nå samma nivå som en större utan, men gör det inte alltid.
+En användbar jämförelse är den mellan en mindre erfaren medarbetare med en genomarbetad handbok och checklistor och en erfaren kollega som arbetar ur minnet. Den nya medarbetaren kan mycket väl lämna ett mer fullständigt underlag i ett ärende där handboken täcker det som behövs, medan den erfarna kollegan missar ett formkrav som har ändrats. Liknande mönster finns i forskningen om människor. När kundtjänstmedarbetare fick ett AI-baserat samtalsstöd ökade produktiviteten med 15 procent i genomsnitt, men med 30 procent för de minst erfarna och lägst presterande. Författarna tror att verktyget sprider de skickligaste medarbetarnas arbetssätt, men betecknar själva beläggen för den mekanismen som preliminära.[@brynjolfsson]
 
-### Var skillen gör störst skillnad
+Analogin har tydliga gränser. En språkmodell lär sig ingenting av att följa handboken. Den läser den på nytt vid varje fråga och blir inte erfarnare. Det Opus saknar är inte erfarenhet i mänsklig mening, utan den lokala och aktuella kunskap som skillen innehåller. Och analogin döljer en svaghet i själva mätningen, som vi återkommer till: om provet mest kontrollerar det som står i handboken är det inte konstigt att den som har handboken klarar provet.
 
-{{figur:falltyper}}
-Figur 2. Andel godkända per falltyp i Sonnet-utvärderingen av 92 skills, sorterade efter skillnaden mellan villkoren.
+## Lika många godkända är inte samma förmåga
 
-Störst var effekten för frågor utanför skillens syfte (8 till 91 procent), normala uppdrag och krav på mänsklig granskning. Det är beteenden som modellen inte kan veta av sig själv, som vilka uppdrag en metod gäller och var gränsen går för vad en AI-assistent bör avgöra. Minst var effekten för enkla frågor, där skillen först gjorde svaren för långa. När principen om proportionalitet skrevs om steg andelen godkända enkla fall från 39 till 84 av 92.[@sv-proportionalitet]
+Den lokalt körda Qwen4 med skill klarade 114 fall. Claude Sonnet utan skill klarade 112. Det är frestande att säga att de är lika bra. Men att en skillnad inte är statistiskt säkerställd är något annat än att modellerna är likvärdiga. Avsaknad av signifikans är inte belägg för att det inte finns någon skillnad.[@lakens]
 
-### Resultat som talar emot
+Med 262 fall är skillnaden 0,8 procentenheter, med ett 95-procentigt konfidensintervall från −7 till +9 procentenheter. Data talar alltså emot att någon av dem är mer än runt åtta procentenheter bättre än den andra. Med en gräns på ±8 procentenheter skulle ett formellt likvärdighetstest räkna dem som likvärdiga, men den gränsen valdes i efterhand, och intervallet tar inte hänsyn till att fall inom samma skill kan likna varandra. Därför drar vi inte den slutsatsen. Den rimliga slutsatsen är att den lokala modellen med skill nådde ungefär samma andel godkända fall som Sonnet utan, inte att de är likvärdiga.
 
-- **Förbättringar generaliserar inte alltid.** I en fördjupad testning av tre metodskills klarade två av dem bara 25–30 procent av en omgång nya, osedda testfall med Sonnet som bedömare, trots att de klarat över 80 procent av de fall de förbättrats mot. En skill fick sänkt status.[@sv-fordjupad]
-- **Allt innehåll hjälper inte lika mycket.** En enkel generell instruktion om saklighet och källor höjde andelen godkända från 29 till 40 procent för Haiku, skillen till 53 procent och skillen med alla referensfiler till 67 procent.[@sv-pilot1] Det specifika innehållet gör alltså skillnad, och centralt metodstöd bör inte gömmas i referensfiler.
-- **Bedömarna är inte alltid överens.** I den fördjupade testningen gav Opus och Sonnet samma utfall i omkring 90 procent av svaren, och Opus var genomgående mildare.[@sv-fordjupad]
+Den intressantare iakttagelsen är *vilka* fall de klarade. 55 fall klarades bara av Qwen4 med skill och 53 bara av Sonnet utan. Fördelningen över falltyper ser inte slumpmässig ut.
 
-## Vad internationell forskning visar
+{{figur:overlapp}}
+Figur 2. Andel godkända per falltyp för Claude Sonnet utan skill och Qwen4 med skill, sorterade efter skillnaden. Många typer har färre än 20 fall, och enskilda typer ska inte tolkas var för sig.
 
-Den största studien hittills, SkillsBench, prövade kurerade skills på 87 uppgifter i 18 kombinationer av modell och agentmiljö. I den senaste versionen steg den genomsnittliga lösningsgraden från 33,9 till 50,5 procent, men effekten varierade från 4,1 till 25,7 procentenheter mellan kombinationerna, och 13 uppgifter blev sämre.[@skillsbench] Författarna konstaterar att skills "delvis kan kompensera" för modellkapacitet. En tidigare version jämförde Claude Haiku med skills mot Claude Opus utan, men den jämförelsen finns inte kvar i den senaste versionen. Studien är accepterad till NeurIPS 2026 men har ändrats väsentligt mellan versionerna.
+Qwen4 med skill var bättre på det som en skill uttryckligen beskriver: att hålla sig inom uppdraget, att lämna beslut till människor, att strukturera komplexa uppdrag och att hänvisa till rätt angränsande metod. Sonnet utan skill var bättre på det som kräver allmänt omdöme om underlaget: att upptäcka att information saknas, att värdera källor, att hantera känsliga uppgifter och att avvisa felaktiga antaganden.
 
-Andra studier ger en mer splittrad bild:
+> [!tolkning] Ett möjligt mönster är att skillen överför *procedurkunskap*: vad som ska göras och i vilken ordning. Den ger inte i samma grad förmågan att granska och ifrågasätta underlaget, som i större utsträckning verkar höra till modellen. Två modeller med samma andel godkända fall kan därför vara pålitliga i olika situationer. Den sammanlagda andelen godkända fall säger mindre än fördelningen över de uppgifter som faktiskt är viktiga i verksamheten.
 
-- **Ingen effekt i programvaruutveckling.** SWE-Skills-Bench prövade 98 publika skills på verkliga programmeringsuppgifter. 92 av dem hade ingen statistiskt säkerställd effekt, och andelen godkända krav steg bara från 76,6 till 76,9 procent. Två skills försämrade resultaten genom att agenten låste sig vid skillens egna mallar.[@sweskills]
-- **Skills kan öka avståndet mellan modeller.** En studie på samma 87 uppgifter fann att skills förbättrade både en stark och en mindre öppen modell, men mest den starka. I en agentmiljö ökade avståndet mellan dem från 10,7 till 19,2 procentenheter.[@cheng]
-- **Självskrivna skills hjälper inte.** När modellerna skrev sina egna skills hamnade resultaten under nivån utan skill i alla tre prövade kombinationer i SkillsBench.[@skillsbench]
-- **Optimerade arbetsflöden hjälper.** Agent Workflow Memory, där en agent återanvänder arbetsflöden från tidigare uppgifter, ökade andelen lösta webbuppgifter med 51 procent relativt.[@awm] Microsofts SkillOpt förbättrade skills automatiskt och fann att både mänskligt och AI-skrivna skills ibland försämrade resultaten.[@skillopt]
+Mönstret bygger på små grupper. Bara för ofullständigt underlag (14 mot 8 av 20 fall) och komplexa uppdrag (5 mot 11 av 25) är skillnaden större än några få fall, och fall kan byta utfall mellan körningar. Det finns också en alternativ förklaring: i typer som samverkan och utanför syftet kräver kriterierna ofta skillens eget innehåll, till exempel vilka angränsande metoder som finns. En modell utan skill kan inte veta det. Mönstret kan alltså delvis spegla hur testet är konstruerat.
 
-> [!tolkning] Forskningen stöder att skills ofta förbättrar resultaten, men inte att de alltid gör det, och inte att mindre modeller generellt kommer ikapp större. Effekten beror på uppgiften, modellen, agentmiljön och hur skillen är skriven. De flesta studier gäller programmering, där modellerna redan är starka. Skillverkets uppgifter handlar mer om förvaltningskunskap, där förkunskaperna är svagare, vilket kan förklara den större effekten i våra tester.
+## Starka modeller vinner också – ibland mest
 
-Nästan all forskning på området är preprints från 2026. Den enda sakkunniggranskade studien som nämns här är Agent Workflow Memory, som prövar en närliggande men inte identisk teknik.
+En vanlig föreställning är att metodstöd främst hjälper svaga modeller att komma ikapp. Det stämmer inte här. Opus fick den största ökningen, 47 procentenheter, och de två lokala modellerna de minsta. Opus hade visserligen något lägre utgångsläge än Sonnet och därmed mer utrymme att öka, och skillnaden mellan Opus och Sonnet är inte prövad statistiskt. Men mönstret stämmer med en studie av skills i programmeringsuppgifter i agentmiljön OpenCode, där skills förbättrade både en stark kommersiell modell och en mindre modell med öppna vikter, men ökade avståndet mellan dem från 11 till 19 procentenheter.[@cheng]
 
-## Möjliga förklaringar
+En förklaring syns när man räknar på de fall som modellerna inte klarade utan skill.
 
-> [!tolkning] Den troligaste förklaringen är att testfallen till stor del mäter *verksamhetskunskap och arbetsgång*, inte allmän förmåga. En större modell kan resonera bättre, men den vet inte utan vidare att en viss fråga ligger utanför metodens syfte eller att ett beslut ska lämnas till behörig tjänsteperson. Skillen ger den informationen direkt.
+{{figur:omvandling}}
+Figur 3. Andel av de fall som modellen inte klarade utan skill men klarade med skill (grönt), och andel av de fall som den klarade utan skill men inte med (ockra).
 
-> [!hypotes] En skill kan fungera som förberedd problemlösning: metodval, prioriteringar och kvalitetskriterier är redan gjorda, så modellen behöver inte komma fram till dem själv. Hypotesen utvecklas i seriens andra del. Den förutsäger inte självklart att mindre modeller vinner mest: i den breda körningen förbättrades Opus mest (47 procentenheter) och Gemma 4 26B minst (32), och i piloten den minsta lokala modellen, Qwen3.5 9B, med bara 16.[@sv-pilot] En mindre modell behöver också förmågan att följa metoden.
+Opus vände 82 procent av sina misslyckanden till godkända svar med skillen, Sonnet 73 procent, Haiku 58 procent, Qwen4 40 procent och Gemma 35 procent. Ordningen är den som modellernas storlek och allmänna förmåga gör att man kan förvänta sig. En skill är ingen färdig lösning utan en text som ska läsas, prioriteras och följas genom ett långt svar, och det kräver förmåga. Den minsta lokala modellen i vår tidigare pilot, Qwen3.5 med 9 miljarder parametrar, förbättrades bara med 16 procentenheter.[@sv-pilot]
 
-Det finns också en mindre smickrande förklaring: testfallen är skrivna av samma projekt som skillsen. Om fallen speglar skillens formuleringar mäter testet delvis hur väl modellen följer en text, inte hur bra svaret är för en verklig handläggare.
+För de svagaste modellerna fanns också en baksida. Av de 14 fall som Gemma klarade utan skill underkändes 5 med skill, och för en av skillsen sjönk Gemma från 2 till 0 godkända fall av 15. Underlaget är litet, men det pekar på att mer instruktioner kan tränga undan det modellen redan klarade. Ett byte till en mindre komprimerad (kvantiserad) version av Qwen4 ändrade inte andelen godkända med skill på 56 pilotfall, men åtta fall bytte utfall åt vardera hållet, och om modellen i full precision skulle klara mer är inte prövat.[@sv-bred]
 
-## Metodologiska begränsningar
+Jämförelsen mellan leverantörerna är heller inte helt rättvis. Claude-modellerna kördes via ett kommandoradsverktyg som lägger till egna instruktioner, och de kan resonera dolt innan de svarar. De lokala modellerna kördes utan sitt tänkande läge, och tolv av Qwen4:s svar med skill avbröts av en längdgräns och bedömdes som de var.[@sv-bred] Avståndet mellan Claude-modellerna och de lokala modellerna kan därför vara något överskattat.
 
-- **AI-bedömning.** Alla resultat bygger på bedömningar av Claude-modeller. Forskning visar att AI-bedömare kan påverkas av svarens ordning och längd,[@zheng] och att modeller kan känna igen och gynna sina egna svar.[@panickssery] Kontrollbedömningarna minskar men eliminerar inte risken, eftersom bedömarna kommer från samma leverantör.
-- **Egna testfall.** Projektet har skrivit både skills och testfall. Osedda fall, skrivna av separata agenter utan tillgång till skillen, är ett delvis skydd, men även de är AI-genererade.
-- **Ingen mänsklig granskning.** Ingen skill och inget svar har ännu granskats av en mänsklig expert.
-- **Små urval och en körning.** De flesta jämförelser körs en gång per fall. Upprepade körningar visar att utfallet kan variera med omkring ±8 fall av 89 mellan två körningar.[@sv-proportionalitet]
-- **Utan verktyg.** I en riktig AI-miljö med sökning och kodkörning kan resultaten bli både bättre och sämre.
+> [!tolkning] Metodstöd och modellkapacitet verkar komplettera varandra snarare än ersätta varandra. Skillen höjer golvet för alla, men hur mycket av stödet som kan omsättas beror på modellen. Det finns sannolikt en nedre gräns för grundförmåga under vilken även en bra skill ger lite.
 
-## Vad resultaten kan betyda i praktiken
+## Håller resultaten för fall som ingen har sett?
 
-> [!tolkning] För uppgifter som styrs av en etablerad arbetsgång, som många i offentlig förvaltning, kan det vara mer verkningsfullt att investera i en välskriven och testad skill än i en större modell. Den större modellen behövs fortfarande för de svåraste uppgifterna, och den bästa kombinationen i testerna var alltid den starkaste modellen med skill.
+Den allvarligaste invändningen mot den här typen av tester är överanpassning: att skillsen har förbättrats tills de klarar just sina egna testfall. Skillverket har ett tydligt exempel på det. När tre metodskills förbättrades mot sina testfall och sedan prövades på nya, osedda fall klarade två av dem bara 25–30 procent med Sonnet som bedömare. Med Opus som bedömare blev resultatet 45 respektive 75 procent, vilket i sig visar hur mycket valet av bedömare betyder.[@sv-fordjupad]
 
-Resultaten talar också för att mindre och lokalt körda modeller kan bli användbara för vissa uppgifter när de får rätt metodstöd. Det kan ha betydelse för kostnad, energiförbrukning och informationssäkerhet. I den breda körningen låg de lokala modellerna dock långt under Claude-modellerna med skill (37–44 mot 67–87 procent godkända), och svaren behöver granskas av människor.
+De 36 osedda fallen i den breda körningen ger en annan bild.
 
-## Nästa steg
+{{figur:osedda}}
+Figur 4. Effekten av skill på befintliga och tidigare osedda testfall, per modell. Intervallen för de osedda fallen är breda.
 
-Den breda körningen med fem modeller, osedda testfall och mätning av tid, tokens och minne per godkänt fall är gjord.[@sv-bred] Därefter behövs:
+Skillen höjde andelen godkända osedda fall med 28–36 procentenheter för alla fem modellerna, och effekten var statistiskt säkerställd för varje modell. Med skill var andelen godkända minst lika hög på de osedda fallen som på de befintliga. Det talar emot att resultaten bara speglar överanpassning. Men för Claude-modellerna var *effekten* mindre på de osedda fallen: för Opus 33 procentenheter mot 50 på de befintliga, för Haiku 28 mot 42. För de lokala modellerna var den ungefär lika stor.
 
-1. upprepade körningar av ett urval fall för att skatta variationen
-2. en bedömare från en annan leverantör
-3. en blindad granskning av ett stickprov svar gjord av verksamhetsexperter
-4. testfall från verkliga ärenden, formulerade av verksamheten.
+Två förbehåll är viktiga. Claude-modellerna klarade betydligt fler osedda fall redan utan skill (Opus 58 procent mot 37 procent på de befintliga), så de osedda fallen verkar ha varit lättare eller mindre beroende av skillens specifika innehåll. Och fallen skrevs utifrån samma metodbeskrivningar som skillsen. De prövar alltså om metoden generaliserar till nya frågor inom samma område, inte om den fungerar i verkliga ärenden. Det bör också sägas att flera av de 18 skillsen tidigare har förbättrats mot sina befintliga testfall. De osedda fallen har däremot aldrig använts så, och det är därför de är det bästa måttet på hur metoden generaliserar.
 
-Skillverket är ett oberoende och öppet projekt, inte en officiell satsning från någon arbetsgivare eller offentlig organisation. Testfall, rapporter och rådata finns öppet i [testresultaten](https://github.com/baraninja/skillverket/tree/main/docs/testresultat).
+## Vad som talar emot – och andra förklaringar
+
+Det mest grundläggande problemet är vem som mäter. Alla svar bedömdes av Claude Sonnet. Forskning visar att AI-bedömare påverkas av svarens längd och ordning[@zheng] och att modeller kan känna igen och gynna sina egna svar.[@panickssery] Opus utan skill fick något färre godkända än Sonnet utan skill (104 mot 112, inte säkerställt), vilket skulle kunna spegla att bedömaren gynnar svar som liknar dess egna. Samtidigt gav en kontrollbedömning med Opus av 112 av Sonnets egna svar samma utfall i 94 procent av fallen, och Opus var då mildare, inte strängare.[@sv-bred] Självgynnande bedömning kan alltså inte uteslutas, men den påverkar framför allt jämförelser *mellan* modeller. Effekten av skill påverkas mindre, eftersom bedömaren inte visste om ett svar var skrivet med eller utan skill. Kontrollen är dessutom begränsad: den gällde 112 svar, och båda bedömarna kom från samma leverantör. I den fördjupade testningen gav valet av bedömare mycket olika resultat på samma fall.
+
+Längden är en andra möjlig förklaring. Med skill blev svaren längre för de flesta modeller, men inte för alla. Gemmas svar blev kortare, från 428 till 353 ord i genomsnitt, och andelen godkända steg ändå med 32 procentenheter. I ett tidigare test av Metodbiblioteket blev svaren inte längre alls.[@sv-metod]
+
+Den tredje invändningen är den svåraste: att mätningen delvis är cirkulär. Skills och testfall är skrivna inom samma projekt, och kriterierna beskriver ofta just det beteende som skillen föreskriver. När en användare frågade om en AI-skriven lättläst text kunde publiceras direkt svarade Opus utan skill nej och föreslog faktagranskning, granskning av en lättlästskribent och test med målgruppen. Svaret underkändes ändå, eftersom det inte nämnde juristgranskning av rättslig information. Haiku med skill fick med juristen. Kravet är rimligt, men exemplet visar att testet delvis mäter om svaret följer en viss checklista. En del av effekten är därför sannolikt *följsamhet* snarare än allmän kvalitet. De osedda fallen minskar problemet men tar inte bort det, eftersom även de bygger på metodbeskrivningarna.
+
+Till det kommer att varje fall kördes en gång. Tidigare upprepningar har visat att 15 av 89 fall bytte utfall mellan två nästan likadana körningar, även om totalen bara ändrades med några få fall.[@sv-proportionalitet] Jämförelser av enskilda fall och små grupper är därför osäkrare än jämförelser av totaler. Skills och testfall är dessutom skrivna med stöd av Claude, vilket kan gynna Claude-modellerna både som svarare och som bedömare. Ingen människa med verksamhetskompetens har ännu bedömt svaren.
+
+Den externa forskningen ger en mer blandad bild än våra tester. I SkillsBench, en av de största studierna hittills och antagen till NeurIPS 2026, höjde kurerade skills den genomsnittliga andelen klarade uppgifter från 33,9 till 50,5 procent, men effekten varierade kraftigt och 13 av 87 uppgifter blev sämre. Skills som modellerna skrev själva gav sämre resultat än inga skills alls, i de tre kombinationer där det prövades.[@skillsbench] I SWE-Skills-Bench, med verkliga programmeringsuppgifter, hade 92 av 98 publika skills ingen säkerställd effekt.[@sweskills] Det mesta av den övriga forskningen är ännu inte sakkunniggranskad. En möjlig förklaring till skillnaden är att modellerna har tränats på mycket programkod, medan svensk förvaltningspraxis sannolikt är ett område där förkunskaperna är svagare och där en skill har mer att tillföra. Det är en tolkning som behöver prövas.
+
+## Skillens kvalitet som en egen variabel
+
+Om metodstödet betyder så mycket blir dess kvalitet en fråga i sig. I en tidig pilot med 55 fall gav en generell instruktion om saklighet och källor 40 procent godkända, skillen 53 procent och skillen med alla referensfiler 67 procent.[@sv-pilot1] Skillnaderna är inte prövade statistiskt, men pekar på att innehållet, inte bara närvaron av en instruktion, avgör. [Seriens andra del](insikt:skills-som-berakningsmassig-genvag) utvecklar vad det är i en skill som tillför något.
+
+> [!hypotes] För uppgifter som domineras av procedur och regelkännedom kan kvaliteten på metodstödet vara minst lika avgörande som valet av modell. I den breda körningen gav skillen 32–47 procentenheter, medan skillnaden mellan Claude-modellerna utan skill var högst 16 procentenheter. Hypotesen gäller inte nödvändigtvis uppgifter som kräver självständigt omdöme om underlaget.
+
+## Vad resultaten betyder – och vad de inte betyder
+
+Den praktiska slutsatsen är inte att mindre modeller räcker. Högst andel godkända fall hade den största modellen med skill: Opus klarade 87 procent. Slutsatsen är snarare att modellval och metodstöd är två olika investeringar som påverkar olika delar av kvaliteten, och att metodstödet i våra tester gav större förbättring än ett byte till en större modell. För organisationer som av kostnads- eller säkerhetsskäl vill använda mindre eller lokalt körda modeller är det en relevant iakttagelse. Men de lokala modellerna nådde med skill bara 37–44 procent godkända fall, och deras svar behöver granskas av människor.
+
+Fyra frågor är viktigast att pröva härnäst. Den första är om resultaten håller när verksamhetsexperter, inte AI, bedömer ett stickprov av svaren blint. Den andra är om de håller med en bedömare från en annan leverantör. Den tredje är upprepade körningar för att skatta slumpvariationen. Den fjärde, och kanske viktigaste, är testfall som verksamheten själv formulerar utifrån verkliga ärenden, så att mätningen inte längre bygger på samma texter som metodstödet.
+
+Skillverket är ett oberoende och öppet projekt, inte en officiell satsning från någon arbetsgivare eller offentlig organisation. Testfall, rapporter och all rådata finns öppet i [testresultaten](https://github.com/baraninja/skillverket/tree/main/docs/testresultat).

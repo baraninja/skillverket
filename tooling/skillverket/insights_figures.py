@@ -167,23 +167,48 @@ def _pct(k: int, n: int) -> float:
     return 100 * k / n
 
 
-def dumbbell(rows: list[dict], lang: str, title: str, desc: str, note: str = "") -> str:
-    """Hantelgraf: andel godkända utan skill (ofylld punkt) och med skill (fylld punkt) per rad.
-    rows: {"label", "base": (k, n), "skill": (k, n)} eller {"group": "rubrik"}."""
+def md_table_full(name: str, heading: str) -> tuple[list[str], list[list[str]]]:
+    """Som md_table men returnerar även kolumnrubrikerna."""
+    text = (RESULTS / name).read_text(encoding="utf-8")
+    i = text.index(heading)
+    rows = []
+    for line in text[i:].splitlines()[1:]:
+        if line.startswith("|"):
+            rows.append([c.strip() for c in line.strip().strip("|").split("|")])
+        elif rows:
+            break
+    return rows[0], rows[2:]
+
+
+def _num(cell: str) -> float:
+    return float(cell.replace("\u00a0", "").replace(" ", "").replace(",", "."))
+
+
+def _fmt(v: float, sv: bool, dec: int = 0) -> str:
+    t = f"{v:,.{dec}f}".replace(",", "\u00a0" if sv else ",")
+    return t.replace(".", ",") if sv and dec else t
+
+
+def _dumbbell(rows, lang, title, desc, note="", legend=None, vmax=100.0, ticks=(0, 25, 50, 75, 100),
+              tick_fmt=lambda v, sv: f"{v:.0f} %", val_fmt=lambda v, sv: f"{v:.0f}", lw=250) -> str:
+    """Hantelgraf: ofylld punkt (a) och fylld punkt (b) per rad, med valfri skala.
+    rows: {"label", "a": värde, "b": värde, "ta": tabelltext, "tb": tabelltext} eller {"group": "rubrik"}."""
     sv = lang == "sv"
-    lw, x0, w, rh = 230, 250, 400, 34
-    sx = lambda v: x0 + w * v / 100
+    legend = legend or (("Utan skill", "Med skill") if sv else ("Without skill", "With skill"))
+    x0, w, rh = lw, 400, 34
+    sx = lambda v: x0 + w * v / vmax
     h = 70 + sum(28 if "group" in r else rh for r in rows) + (26 if note else 0)
     out = []
-    # förklaring
-    out.append(f'<circle cx="{x0}" cy="22" r="6" fill="var(--surface)" stroke="var(--chart-base)" stroke-width="2.5"/>')
-    out.append(_text(x0 + 12, 27, "Utan skill" if sv else "Without skill", 13, 600, "var(--ink-2)", "start"))
-    out.append(f'<circle cx="{x0 + 120}" cy="22" r="6.5" fill="var(--chart-skill)"/>')
-    out.append(_text(x0 + 132, 27, "Med skill" if sv else "With skill", 13, 600, "var(--ink-2)", "start"))
+    lx = x0
+    out.append(f'<circle cx="{lx}" cy="22" r="6" fill="var(--surface)" stroke="var(--chart-base)" stroke-width="2.5"/>')
+    out.append(_text(lx + 12, 27, legend[0], 13, 600, "var(--ink-2)", "start"))
+    lx2 = lx + 24 + 7.2 * len(legend[0])
+    out.append(f'<circle cx="{lx2:.0f}" cy="22" r="6.5" fill="var(--chart-skill)"/>')
+    out.append(_text(lx2 + 12, 27, legend[1], 13, 600, "var(--ink-2)", "start"))
     top = 46
-    for v in (0, 25, 50, 75, 100):
-        out.append(f'<line x1="{sx(v)}" y1="{top}" x2="{sx(v)}" y2="{h - 22 - (26 if note else 0)}" stroke="var(--line)" stroke-width="1"/>')
-        out.append(_text(sx(v), h - 6 - (26 if note else 0), f"{v} %", 11.5, 500, "var(--ink-3)"))
+    for v in ticks:
+        out.append(f'<line x1="{sx(v):.1f}" y1="{top}" x2="{sx(v):.1f}" y2="{h - 22 - (26 if note else 0)}" stroke="var(--line)" stroke-width="1"/>')
+        out.append(_text(round(sx(v), 1), h - 6 - (26 if note else 0), tick_fmt(v, sv), 11.5, 500, "var(--ink-3)"))
     y = top
     table = []
     for r in rows:
@@ -192,25 +217,71 @@ def dumbbell(rows: list[dict], lang: str, title: str, desc: str, note: str = "")
             table.append(f'<tr><th colspan="3" scope="colgroup">{E(r["group"])}</th></tr>')
             y += 28
             continue
-        (bk, bn), (sk, sn) = r["base"], r["skill"]
-        b, s_ = _pct(bk, bn), _pct(sk, sn)
+        a, b = r["a"], r["b"]
         cy = y + rh / 2
         out.append(_text(8, cy + 5, r["label"], 13.5, 600, "var(--ink)", "start"))
-        out.append(f'<line x1="{sx(b)}" y1="{cy}" x2="{sx(s_)}" y2="{cy}" stroke="var(--line-strong)" stroke-width="2"/>')
-        tip_b = f'{r["label"]}, {"utan skill" if sv else "without skill"}: {bk}/{bn} ({b:.0f} %)'
-        tip_s = f'{r["label"]}, {"med skill" if sv else "with skill"}: {sk}/{sn} ({s_:.0f} %)'
-        out.append(f'<circle cx="{sx(b):.1f}" cy="{cy}" r="6" fill="var(--surface)" stroke="var(--chart-base)" stroke-width="2.5"><title>{E(tip_b)}</title></circle>')
-        out.append(f'<circle cx="{sx(s_):.1f}" cy="{cy}" r="6.5" fill="var(--chart-skill)"><title>{E(tip_s)}</title></circle>')
-        left, right = (b, s_) if b <= s_ else (s_, b)
-        out.append(_text(sx(left) - 11, cy + 4.5, f"{(b if b <= s_ else s_):.0f}", 12, 600, "var(--ink-2)", "end"))
-        out.append(_text(sx(right) + 11, cy + 4.5, f"{(s_ if b <= s_ else b):.0f}", 12, 700, "var(--ink)", "start"))
-        table.append(f'<tr><th scope="row">{E(r["label"])}</th><td>{bk}/{bn} ({b:.0f} %)</td><td>{sk}/{sn} ({s_:.0f} %)</td></tr>')
+        out.append(f'<line x1="{sx(a):.1f}" y1="{cy}" x2="{sx(b):.1f}" y2="{cy}" stroke="var(--line-strong)" stroke-width="2"/>')
+        out.append(f'<circle cx="{sx(a):.1f}" cy="{cy}" r="6" fill="var(--surface)" stroke="var(--chart-base)" stroke-width="2.5"><title>{E(r["label"] + ", " + legend[0] + ": " + r["ta"])}</title></circle>')
+        out.append(f'<circle cx="{sx(b):.1f}" cy="{cy}" r="6.5" fill="var(--chart-skill)"><title>{E(r["label"] + ", " + legend[1] + ": " + r["tb"])}</title></circle>')
+        lo, hi = (a, b) if a <= b else (b, a)
+        lo_bold = a > b
+        out.append(_text(round(sx(lo) - 11, 1), cy + 4.5, val_fmt(lo, sv), 12, 700 if lo_bold else 600, "var(--ink)" if lo_bold else "var(--ink-2)", "end"))
+        out.append(_text(round(sx(hi) + 11, 1), cy + 4.5, val_fmt(hi, sv), 12, 600 if lo_bold else 700, "var(--ink-2)" if lo_bold else "var(--ink)", "start"))
+        table.append(f'<tr><th scope="row">{E(r["label"])}</th><td>{E(r["ta"])}</td><td>{E(r["tb"])}</td></tr>')
         y += rh
     if note:
         out.append(_text(8, h - 6, note, 11.5, 500, "var(--ink-3)", "start"))
-    svg = _svg(x0 + w + 40, h, title, desc, "".join(out))
-    head = ("<tr><th scope=\"col\"></th><th scope=\"col\">Utan skill</th><th scope=\"col\">Med skill</th></tr>" if sv else
-            "<tr><th scope=\"col\"></th><th scope=\"col\">Without skill</th><th scope=\"col\">With skill</th></tr>")
+    svg = _svg(x0 + w + 70, h, title, desc, "".join(out))
+    head = f'<tr><th scope="col"></th><th scope="col">{E(legend[0])}</th><th scope="col">{E(legend[1])}</th></tr>'
+    return (svg + f'<details class="ins-data"><summary>{"Visa som tabell" if sv else "Show as table"}</summary>'
+            f'<table><thead>{head}</thead><tbody>{"".join(table)}</tbody></table></details>')
+
+
+def dumbbell(rows: list[dict], lang: str, title: str, desc: str, note: str = "", legend=None) -> str:
+    """Andel godkända som hantelgraf. rows: {"label", "base": (k, n), "skill": (k, n)} eller {"group": "rubrik"}."""
+    conv = []
+    for r in rows:
+        if "group" in r:
+            conv.append(r)
+            continue
+        (bk, bn), (sk, sn) = r["base"], r["skill"]
+        conv.append({"label": r["label"], "a": _pct(bk, bn), "b": _pct(sk, sn),
+                     "ta": f"{bk}/{bn} ({_pct(bk, bn):.0f} %)", "tb": f"{sk}/{sn} ({_pct(sk, sn):.0f} %)"})
+    return _dumbbell(conv, lang, title, desc, note, legend)
+
+
+def bars(rows: list[dict], lang: str, title: str, desc: str, note: str, legend: tuple[str, str], cols: tuple[str, str]) -> str:
+    """Par av tunna staplar per rad (0–100 %): primär (fylld, grön) och sekundär (ockra, streckad kant).
+    rows: {"label", "p": (k, n), "s": (k, n)}."""
+    sv = lang == "sv"
+    x0, w, rh, bh = 250, 400, 46, 12
+    sx = lambda v: x0 + w * v / 100
+    h = 70 + rh * len(rows) + (26 if note else 0)
+    out = [f'<rect x="{x0}" y="16" width="14" height="10" rx="2" fill="var(--chart-skill)"/>',
+           _text(x0 + 20, 26, legend[0], 13, 600, "var(--ink-2)", "start")]
+    lx = x0 + 34 + 7.2 * len(legend[0])
+    out += [f'<rect x="{lx:.0f}" y="16" width="14" height="10" rx="2" fill="var(--chart-base)" opacity="0.85"/>',
+            _text(lx + 20, 26, legend[1], 13, 600, "var(--ink-2)", "start")]
+    top = 46
+    for v in (0, 25, 50, 75, 100):
+        out.append(f'<line x1="{sx(v)}" y1="{top}" x2="{sx(v)}" y2="{h - 22 - (26 if note else 0)}" stroke="var(--line)" stroke-width="1"/>')
+        out.append(_text(sx(v), h - 6 - (26 if note else 0), f"{v} %", 11.5, 500, "var(--ink-3)"))
+    y, table = top, []
+    for r in rows:
+        (pk, pn), (qk, qn) = r["p"], r["s"]
+        pp, qp = _pct(pk, pn), _pct(qk, qn)
+        out.append(_text(8, y + 27, r["label"], 13.5, 600, "var(--ink)", "start"))
+        for k, (val, kk, nn, fill, op, dy, lab) in enumerate(((pp, pk, pn, "var(--chart-skill)", 1, 6, legend[0]), (qp, qk, qn, "var(--chart-base)", 0.85, 22, legend[1]))):
+            wv = max(w * val / 100, 2)
+            out.append(f'<rect x="{x0}" y="{y + dy}" width="{wv:.1f}" height="{bh}" rx="3" fill="{fill}" opacity="{op}">'
+                       f'<title>{E(r["label"] + ", " + lab.lower() + f": {kk} av {nn} ({val:.0f} %)" if sv else r["label"] + ", " + lab.lower() + f": {kk} of {nn} ({val:.0f} %)")}</title></rect>')
+            out.append(_text(round(x0 + wv + 8, 1), y + dy + 10, (f"{val:.0f} % ({kk} av {nn})" if sv else f"{val:.0f} % ({kk} of {nn})"), 11.5, 700 if k == 0 else 600, "var(--ink)" if k == 0 else "var(--ink-2)", "start"))
+        table.append(f'<tr><th scope="row">{E(r["label"])}</th><td>{pk}/{pn} ({pp:.0f} %)</td><td>{qk}/{qn} ({qp:.0f} %)</td></tr>')
+        y += rh
+    if note:
+        out.append(_text(8, h - 6, note, 11.5, 500, "var(--ink-3)", "start"))
+    svg = _svg(x0 + w + 110, h, title, desc, "".join(out))
+    head = f'<tr><th scope="col"></th><th scope="col">{E(cols[0])}</th><th scope="col">{E(cols[1])}</th></tr>'
     return (svg + f'<details class="ins-data"><summary>{"Visa som tabell" if sv else "Show as table"}</summary>'
             f'<table><thead>{head}</thead><tbody>{"".join(table)}</tbody></table></details>')
 
@@ -220,25 +291,107 @@ MODEL_NAMES = {"Sonnet": "Claude Sonnet", "Qwen4-35B-A3B": "Qwen4 35B-A3B (lokal
 MODEL_NAMES_EN = {k: v.replace("(lokal)", "(local)") for k, v in MODEL_NAMES.items()}
 
 
+BROAD = "2026-12-15-bred-korning-fem-modeller.md"
+ORDER = ["Opus", "Sonnet", "Haiku", "Qwen4-35B-A3B", "Gemma4-26B"]
+
+
 def models_chart(lang: str) -> str:
-    """Andel godkända per modell med och utan skill: den breda körningen (samma 262 fall) och de komplexa fallen (11 fall)."""
+    """Andel godkända per modell med och utan skill i den breda körningen (samma 262 fall)."""
     sv = lang == "sv"
     names = MODEL_NAMES if sv else MODEL_NAMES_EN
     broad: dict[str, dict] = {}
-    for r in md_table("2026-12-15-bred-korning-fem-modeller.md", "\n## Andel godkända"):
+    for r in md_table(BROAD, "\n## Andel godkända"):
         broad.setdefault(r[0], {})[r[1]] = frac(r[2])
-    order = ["Opus", "Sonnet", "Haiku", "Qwen4-35B-A3B", "Gemma4-26B"]
-    rows = [{"group": "Bred körning: 18 skills, 262 fall per villkor, bedömare Sonnet" if sv else "Broad run: 18 skills, 262 cases per condition, Sonnet as judge"}]
-    rows += [{"label": names.get(m, m), "base": broad[m]["baseline"], "skill": broad[m]["skill"]} for m in order]
-    rows.append({"group": "Komplexa fall: 10 skills, 11 fall, bedömare Opus" if sv else "Complex cases: 10 skills, 11 cases, Opus as judge"})
-    for r in md_table("2026-12-09-principer-och-modeller.md", "## 2. Komplexa fall"):
-        rows.append({"label": names.get(r[0], r[0]), "base": frac(r[1]), "skill": frac(r[2])})
+    rows = [{"label": names.get(m, m), "base": broad[m]["baseline"], "skill": broad[m]["skill"]} for m in ORDER]
     title = "Andel godkända testfall per modell, med och utan skill" if sv else "Share of passed test cases per model, with and without skill"
-    desc = ("Hantelgraf. " if sv else "Dumbbell chart. ") + "; ".join(
-        f'{r["label"]}: {_pct(*r["base"]):.0f} → {_pct(*r["skill"]):.0f} %' for r in rows if "label" in r)
-    note = ("En körning per fall och AI-bedömning. De komplexa fallen är mycket få." if sv else
-            "One run per case and AI judging. The complex cases are very few.")
+    desc = ("Hantelgraf, 262 fall per modell och villkor. " if sv else "Dumbbell chart, 262 cases per model and condition. ") + "; ".join(
+        f'{r["label"]}: {_pct(*r["base"]):.0f} → {_pct(*r["skill"]):.0f} %' for r in rows)
+    note = ("18 skills, 262 fall per villkor, en körning per fall, bedömare Claude Sonnet." if sv else
+            "18 skills, 262 cases per condition, one run per case, Claude Sonnet as judge.")
     return dumbbell(rows, lang, title, desc, note)
+
+
+def heldout_chart(lang: str) -> str:
+    """Effekten av skill på befintliga och tidigare osedda fall, per modell."""
+    sv = lang == "sv"
+    names = MODEL_NAMES if sv else MODEL_NAMES_EN
+    rows = []
+    for r in md_table(BROAD, "### Effekt av skill på befintliga och osedda fall"):
+        m, g = r[0], r[1]
+        if g == "befintliga":
+            rows.append({"group": names.get(m, m)})
+        lab = (f"Befintliga fall (n = {frac(r[2])[1]})" if g == "befintliga" else f"Osedda fall (n = {frac(r[2])[1]})") if sv else \
+              (f"Existing cases (n = {frac(r[2])[1]})" if g == "befintliga" else f"Unseen cases (n = {frac(r[2])[1]})")
+        rows.append({"label": lab, "base": frac(r[2]), "skill": frac(r[3])})
+    title = "Effekt av skill på befintliga och tidigare osedda testfall" if sv else "Effect of a skill on existing and previously unseen test cases"
+    desc = ("Hantelgraf per modell. " if sv else "Dumbbell chart per model. ") + "; ".join(
+        f'{r["label"]}: {_pct(*r["base"]):.0f} → {_pct(*r["skill"]):.0f} %' for r in rows if "label" in r)
+    note = ("De osedda fallen skrevs utan tillgång till skillen och har aldrig använts för att ändra den. 36 fall ger breda intervall." if sv else
+            "The unseen cases were written without access to the skill and never used to change it. 36 cases give wide intervals.")
+    return dumbbell(rows, lang, title, desc, note)
+
+
+def conversion_chart(lang: str) -> str:
+    """Andel av de underkända fallen som skillen gjorde godkända, och andel av de godkända som blev underkända."""
+    sv = lang == "sv"
+    names = MODEL_NAMES if sv else MODEL_NAMES_EN
+    rows = []
+    for r in md_table(BROAD, "### Omvandling och försämring per modell"):
+        rows.append({"label": names.get(r[0], r[0]), "p": (int(r[2]), int(r[1])), "s": (int(r[5]), int(r[4]))})
+    title = "Hur stor del av misslyckandena skillen kunde vända" if sv else "How many failures the skill could turn around"
+    legend = ("Underkänd blev godkänd" if sv else "Failed became passed", "Godkänd blev underkänd" if sv else "Passed became failed")
+    cols = ("Underkänd utan skill, godkänd med" if sv else "Failed without skill, passed with", "Godkänd utan skill, underkänd med" if sv else "Passed without skill, failed with")
+    desc = "; ".join(f'{r["label"]}: {_pct(*r["p"]):.0f} % {"omvända" if sv else "turned around"}, {_pct(*r["s"]):.0f} % {"försämrade" if sv else "worsened"}' for r in rows)
+    note = ("Andelarna räknas på olika antal fall per modell. Försämringen för de lokala modellerna bygger på 14–21 fall." if sv else
+            "The shares are based on different numbers of cases per model. The worsening for the local models rests on 14–21 cases.")
+    return bars(rows, lang, title, desc, note, legend, cols)
+
+
+def overlap_chart(lang: str) -> str:
+    """Qwen4 med skill mot Sonnet utan skill per falltyp: samma totala nivå, olika styrkor."""
+    sv = lang == "sv"
+    head, body = md_table_full(BROAD, "\n## Per falltyp")
+    qi, si = head.index("Qwen4-35B-A3B/skill"), head.index("Sonnet/baseline")
+    rows = []
+    for r in body:
+        lab = CASE_TYPES.get(r[0], (r[0], r[0]))[0 if sv else 1]
+        (sk, n), (qk, _) = frac(r[si]), frac(r[qi])
+        rows.append({"label": f"{lab} ({n})", "a": _pct(sk, n), "b": _pct(qk, n), "ta": f"{sk}/{n}", "tb": f"{qk}/{n}"})
+    rows.sort(key=lambda r: r["b"] - r["a"], reverse=True)
+    legend = ("Claude Sonnet utan skill", "Qwen4 lokal, med skill") if sv else ("Claude Sonnet without skill", "Qwen4 local, with skill")
+    title = "Samma totala nivå, olika styrkor: Qwen4 med skill mot Sonnet utan, per falltyp" if sv else "Same overall level, different strengths: Qwen4 with a skill versus Sonnet without, by case type"
+    desc = ("Hantelgraf sorterad efter skillnad. " if sv else "Dumbbell chart sorted by difference. ") + "; ".join(
+        f'{r["label"]}: Sonnet {r["a"]:.0f} %, Qwen4 {r["b"]:.0f} %' for r in rows)
+    note = ("Totalt 112 mot 114 av 262. Antal fall per typ inom parentes; många typer har färre än 20 fall." if sv else
+            "In total 112 versus 114 of 262. Number of cases per type in brackets; many types have fewer than 20 cases.")
+    return _dumbbell(rows, lang, title, desc, note, legend, lw=280)
+
+
+def resources_chart(lang: str) -> str:
+    """Resursåtgång per godkänt fall utan och med skill: genererade tokens, totala tokens och tid (tre skalor)."""
+    sv = lang == "sv"
+    names = MODEL_NAMES if sv else MODEL_NAMES_EN
+    data = {}
+    for r in md_table(BROAD, "### Tokenåtgång: genererat och totalt"):
+        k = "baseline" if r[1] in ("utan skill", "without skill") else "skill"
+        data.setdefault(r[0], {})[k] = {"gen": _num(r[5]), "tot": _num(r[6]), "sec": _num(r[7])}
+    panels = [("gen", "Genererade tokens per godkänt fall" if sv else "Generated tokens per passed case", 16000, (0, 4000, 8000, 12000, 16000), "tokens"),
+              ("tot", "Totala tokens per godkänt fall (inklusive instruktioner och skill)" if sv else "Total tokens per passed case (including instructions and skill)", 20000, (0, 5000, 10000, 15000, 20000), "tokens"),
+              ("sec", "Sekunder per godkänt fall" if sv else "Seconds per passed case", 350, (0, 100, 200, 300), "s")]
+    out = []
+    for key, title, vmax, ticks, unit in panels:
+        rows = []
+        for m in ORDER:
+            a, b = data[m]["baseline"][key], data[m]["skill"][key]
+            dec = 1 if key == "sec" else 0
+            rows.append({"label": names.get(m, m), "a": a, "b": b, "ta": f"{_fmt(a, sv, dec)} {unit}", "tb": f"{_fmt(b, sv, dec)} {unit}"})
+        desc = "; ".join(f'{r["label"]}: {r["ta"]} → {r["tb"]}' for r in rows)
+        tf = (lambda v, sv_, u=unit: _fmt(v, sv_, 0) if u == "tokens" else f"{v:.0f} s")
+        vf = (lambda v, sv_, u=unit: _fmt(v, sv_, 0) if u == "tokens" else _fmt(v, sv_, 0))
+        out.append(f'<p class="ins-panel-title">{E(title)}</p>' + _dumbbell(rows, lang, title, desc, legend=None, vmax=vmax, ticks=ticks, tick_fmt=tf, val_fmt=vf))
+    note = ("Lägre är bättre. Inmatade tokens är inte jämförbara mellan Claude och de lokala modellerna: kommandoradsverktyget för Claude lägger till egna instruktioner. Tiden för de lokala modellerna gäller en Mac mini med 32 GB minne." if sv else
+            "Lower is better. Input tokens are not comparable between Claude and the local models: the Claude command-line tool adds its own instructions. Times for the local models refer to a Mac mini with 32 GB of memory.")
+    return "".join(out) + f'<p class="ins-panel-note">{E(note)}</p>'
 
 
 CASE_TYPES = {
@@ -368,7 +521,8 @@ def budget_quality(lang: str) -> str:
 
 
 FIGURES = {"kunskapspaket": knowledge_package, "plattformar": many_platforms, "kretslopp": improvement_cycle,
-           "modeller": models_chart, "falltyper": case_types_chart,
+           "modeller": models_chart, "falltyper": case_types_chart, "osedda": heldout_chart, "omvandling": conversion_chart,
+           "overlapp": overlap_chart, "resurser": resources_chart,
            "arbetsprocess": agent_process, "budget": budget_split, "budgetkurva": budget_quality}
 
 
