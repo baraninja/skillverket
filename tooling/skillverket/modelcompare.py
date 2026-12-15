@@ -109,7 +109,7 @@ def resource(rows: list[dict]) -> dict:
 
 def compare(files: dict[str, dict], groups=("alla", "befintliga", "osedda")) -> dict:
     """files: etikett -> råfil. Returnerar tabeller för rapporten."""
-    out: dict = {"models": {}, "pairs": [], "skill_effect": {}, "by_type": {}}
+    out: dict = {"models": {}, "pairs": [], "skill_effect": {}, "by_type": {}, "by_skill": {}}
     conds = {lab: {c: rows_by_key(d, c) for c in ("baseline", "skill")} for lab, d in files.items()}
     for lab, d in files.items():
         out["models"][lab] = {"provider": d.get("provider"), "model": d.get("model"), "judge": d.get("judge"),
@@ -130,6 +130,12 @@ def compare(files: dict[str, dict], groups=("alla", "befintliga", "osedda")) -> 
                 t[0] += bool(r.get("passed"))
                 t[1] += 1
             out["by_type"].setdefault(lab, {})[c] = bt
+            bs: dict = {}
+            for r in rows:
+                t = bs.setdefault(r["skill"], [0, 0])
+                t[0] += bool(r.get("passed"))
+                t[1] += 1
+            out["by_skill"].setdefault(lab, {})[c] = bs
     # parvisa jämförelser: varje (modell, villkor) mot varje annan, på gemensamma (skill, fall), första upprepningen
     cells = [(lab, c) for lab in files for c in ("baseline", "skill") if conds[lab][c]]
     for i, (la, ca) in enumerate(cells):
@@ -203,6 +209,11 @@ def render(res: dict, title: str) -> str:
     types = sorted({t for lab in res["by_type"].values() for c in lab.values() for t in c})
     for t in types:
         L.append(f"| {t} | " + " | ".join((lambda x: f"{x[0]}/{x[1]}" if x else "–")(res["by_type"][lab][c].get(t)) for lab in res["by_type"] for c in res["by_type"][lab]) + " |")
+    L += ["", "## Per skill", "", "| Skill | " + " | ".join(f"{lab}/{c}" for lab in res["by_skill"] for c in res["by_skill"][lab]) + " |",
+          "|---|" + "---|" * sum(len(v) for v in res["by_skill"].values())]
+    skills_ = sorted({t for lab in res["by_skill"].values() for c in lab.values() for t in c})
+    for t in skills_:
+        L.append(f"| {t} | " + " | ".join((lambda x: f"{x[0]}/{x[1]}" if x else "–")(res["by_skill"][lab][c].get(t)) for lab in res["by_skill"] for c in res["by_skill"][lab]) + " |")
     L += ["", "## Modeller och miljö", ""]
     for lab, m in res["models"].items():
         env = m.get("environment") or {}

@@ -97,6 +97,43 @@ def test_validering_kraver_bada_sprak_och_ratt_seriedel(ins):
     assert "saknar språkversionen en.md" in errs and "series.part" in errs
 
 
+def test_kallregistret_visas_pa_sidans_sprak(ins):
+    article(ins, "a1")
+    meta = ins / "articles" / "a1" / "meta.yaml"
+    meta.write_text(meta.read_text(encoding="utf-8").replace(
+        '{id: k1, citation: "Källa Ett (2020). Titel", doi: 10.1000/x, kind: sakkunniggranskad}',
+        '{id: k1, citation: {sv: "Rapport (2026). Bred körning.", en: "Report (2026). Broad run (in Swedish)."}, doi: 10.1000/x, kind: sakkunniggranskad, note: {sv: En körning., en: One run.}}'), encoding="utf-8")
+    a = insights.articles()[0]
+    sv, en = insights.sources_html(a, "sv", ["k1"]), insights.sources_html(a, "en", ["k1"])
+    assert "Bred körning." in sv and "En körning." in sv
+    assert "Broad run (in Swedish)." in en and "One run." in en and "körning" not in en
+
+
+def test_validering_kraver_kallor_pa_bada_sprak(ins):
+    article(ins, "a1", extra="")
+    meta = ins / "articles" / "a1" / "meta.yaml"
+    meta.write_text(meta.read_text(encoding="utf-8").replace(
+        '{id: k1, citation: "Källa Ett (2020). Titel", doi: 10.1000/x, kind: sakkunniggranskad}',
+        '{id: k1, citation: "Microsoft (2026). Sidan x, uppdaterad 19 november 2026.", doi: 10.1000/x, kind: sakkunniggranskad, note: Bara svenska.}').replace(
+        '{id: k2, citation: "Källa Två (2025). Titel", url: "https://example.org/k2", kind: preprint}',
+        '{id: k2, citation: {sv: "Bara svenska (2025)."}, url: "https://example.org/k2", kind: preprint}'), encoding="utf-8")
+    rep = Report()
+    insights.validate(rep)
+    errs = "\n".join(rep.errors)
+    assert "källan k1: citation innehåller svensk text" in errs and "källan k1: note ska anges på båda språken" in errs
+    assert "källan k2: citation på två språk behöver både sv och en" in errs
+
+
+def test_validering_varnar_for_vi_hos_ensam_forfattare(ins):
+    article(ins, "a1", body_sv='I våra tester såg vi det. Polanyi: "vi vet mer än vi kan säga". [@k1] [@k2]',
+            body_en="Our tests showed it, and the US data too. [@k1] [@k2]")
+    rep = Report()
+    insights.validate(rep)
+    warns = "\n".join(rep.warnings)
+    assert "sv.md: ensam författare men texten använder vi, våra" in warns
+    assert "en.md: ensam författare men texten använder our" in warns
+
+
 def test_publicerad_far_inte_lanka_till_utkast(ins):
     article(ins, "a1", body_sv="Se [del två](insikt:a2) [@k1] [@k2].")
     article(ins, "a2", status="draft", part=2)
@@ -162,6 +199,10 @@ def test_datadiagram_laser_vardena_ur_testrapporterna():
     rows = {r[0]: r for r in f.md_table("2026-12-11-sonnet-alla-skills.md", "## Fynd 2")}
     assert f.frac(rows["utanfor-syfte"][1]) == (7, 92) and f.frac(rows["utanfor-syfte"][2]) == (84, 92)
     svg = f.figure("modeller", "sv")
-    assert "Claude Haiku: 9 → 64 %" in svg and "Claude Opus: 40 → 87 %" in svg and "Qwen4 35B-A3B (lokal): 8 → 44 %" in svg and "<table>" in svg
+    assert "Claude Haiku: 27 → 67 %" in svg and "Claude Opus: 40 → 87 %" in svg and "Qwen4 35B-A3B (lokal): 8 → 44 %" in svg and "<table>" in svg
+    assert "<td>21/36 (58 %)</td>" in f.figure("osedda", "sv") and "<td>129/158 (82 %)</td>" in f.figure("omvandling", "sv")
+    assert "<td>7/15</td>" in f.figure("overlapp", "en")
+    res = f.figure("resurser", "sv")
+    assert "Totala tokens per godkänt fall" in res and "2\xa0826 tokens" in res
     assert "Outside the scope: 8 → 91 %" in f.figure("falltyper", "en")
     assert "INTE MÄTDATA" in f.figure("budgetkurva", "sv") and "påhittade" in f.figure("budget", "sv")

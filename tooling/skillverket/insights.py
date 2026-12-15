@@ -135,6 +135,14 @@ def articles(include_drafts: bool | None = None) -> list[dict]:
     return out
 
 
+# Förstapersonsplural som inte passar en artikel med en enda namngiven författare.
+WE = {"sv": re.compile(r"\b(vi|våra|vår|vårt|oss)\b", re.I), "en": re.compile(r"\b([Ww]e|[Oo]urs?|us)\b")}  # "US" räknas inte
+
+# Svenska ord som inte hör hemma i en språkneutral källhänvisning.
+SWEDISH_IN_CITATION = re.compile(r"\bm\.fl\.|\bläst\b|\buppdaterad\b|\bsidan\b|\bsidorna\b|\bavsnitt\b|\bFörordning\b|\bDokumentation\b|\boch\b|\bKod:|\bbilaga\b"
+                                 r"|\b(januari|februari|mars|maj|juni|juli|augusti|oktober)\b", re.I)
+
+
 def L(obj, lang: str) -> str:
     if isinstance(obj, dict):
         return obj.get(lang) or obj.get("sv") or obj.get("en") or ""
@@ -333,7 +341,7 @@ def sources_html(a: dict, lang: str, order: list[str]) -> str:
         link = f' <a href="{E(url)}" rel="noopener">{E(url.replace("https://", "")[:80])}</a>' if url else ""
         kind = L(kinds.get(s.get("kind"), {}), lang) or s.get("kind", "")
         note = f' <span class="ins-src-note">{E(L(s.get("note"), lang))}</span>' if s.get("note") else ""
-        lis.append(f'<li id="kalla-{E(sid)}" value="{n}">{E(s["citation"])}.{link} <span class="badge plain ins-kind k-{E(s.get("kind", ""))}">{E(kind)}</span>{note}</li>')
+        lis.append(f'<li id="kalla-{E(sid)}" value="{n}">{E(L(s["citation"], lang).rstrip("."))}.{link} <span class="badge plain ins-kind k-{E(s.get("kind", ""))}">{E(kind)}</span>{note}</li>')
     return f'<section class="ins-sources" id="kallor"><h2>{E(UI[lang]["sources"])}</h2><ol>{"".join(lis)}</ol></section>' if lis else ""
 
 
@@ -635,6 +643,20 @@ def validate(rep) -> None:
                 rep.err(w, f"källan {s.get('id')}: kind måste vara en av {sorted(kinds)}")
             if not (s.get("url") or s.get("doi")):
                 rep.warn(w, f"källan {s.get('id')} saknar url eller doi")
+            for field in ("citation", "note"):
+                v = s.get(field)
+                if isinstance(v, dict) and not (v.get("sv") and v.get("en")):
+                    rep.err(w, f"källan {s.get('id')}: {field} på två språk behöver både sv och en")
+                elif field == "note" and isinstance(v, str):
+                    rep.err(w, f"källan {s.get('id')}: note ska anges på båda språken, {{sv: ..., en: ...}}")
+                elif field == "citation" and isinstance(v, str) and SWEDISH_IN_CITATION.search(v):
+                    rep.err(w, f"källan {s.get('id')}: citation innehåller svensk text och visas då på engelska sidor; ange {{sv: ..., en: ...}}")
+        if len(a.get("authors") or []) == 1:
+            for lang, t in a["text"].items():
+                text = re.sub(r'"[^"\n]*"|“[^”\n]*”', "", t.get("body", ""))  # citat är undantagna
+                hits = sorted({m.lower() for m in WE[lang].findall(text)}) if lang in WE else []
+                if hits:
+                    rep.warn(f"{w}/{lang}.md", f"ensam författare men texten använder {', '.join(hits)}; skriv Skillverkets, neutralt eller sparsamt jag (docs/insikter.md, Författarröst)")
         cited = set(CITE.findall(" ".join(t.get("body", "") for t in a["text"].values())))
         for s in a.get("sources") or []:
             if s.get("id") not in cited:
