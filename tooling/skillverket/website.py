@@ -440,8 +440,6 @@ def home(records, tax, cols, roadmap, demos, platform_pages: set[str]) -> str:
 </div></section>
 
 <section class="section" aria-label="Skillverket i siffror"><div class="wrap"><ul class="stats">{stat_html}</ul></div></section>
-{method_html}
-{insights_html}
 <section class="section"><div class="wrap">
 {section_head("Börja med din arbetsuppgift", "Beskriv vad du ska göra – katalogen hittar skills som passar.", ("katalog/index.html", "Öppna katalogen"))}
 <ul class="tasks">{task_html}</ul>
@@ -460,6 +458,7 @@ def home(records, tax, cols, roadmap, demos, platform_pages: set[str]) -> str:
 {section_head("Verksamhetsområden", f"{len(public)} skills i {len(cats)} kategorier.", ("katalog/index.html", "Alla skills"))}
 <ul class="grid tight">{cat_html}</ul>
 </div></section>
+{method_html}
 
 <section class="section"><div class="wrap">
 {section_head("Utvalda skills", "Ett urval att börja med.", ("katalog/index.html", "Visa alla"))}
@@ -490,7 +489,7 @@ def home(records, tax, cols, roadmap, demos, platform_pages: set[str]) -> str:
 <p class="small muted">{cases_defined} definierade testfall · {total_runs} genomförda testkörningar i {len(runs)} skills · {passed} godkända. Källa: skillregistret.</p></div>
 </div>
 </div></section>
-
+{insights_html}
 <section class="section"><div class="wrap">
 <div class="cta-band band"><div class="txt"><p class="eyebrow">Bidra</p><h2>Byggt för att delas – och förbättras</h2>
 <p>Kommuner, regioner, myndigheter och forskare kan föreslå skills, bidra med testfall, granska metoder eller dela erfarenheter. Du behöver inte kunna programmera.</p>
