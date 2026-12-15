@@ -340,9 +340,8 @@ def hero_note() -> str:
     if not core.methods():
         return ""
     n = len(core.methods())
-    return (f'<p class="hero-note"><a href="metodbibliotek/index.html"><strong>Metodbiblioteket</strong></a> förklarar {n} etablerade metoder '
-            "– som förändringsteori, pre&#8209;mortem och analys av konkurrerande hypoteser – med teori, exempel, källor och begränsningar. "
-            "Varje metod finns också som AI-skill.</p>")
+    return (f'<p class="hero-note">Nytt: <a href="metodbibliotek/index.html"><strong>Metodbiblioteket</strong></a> med {n} etablerade metoder, '
+            "som pre&#8209;mortem och förändringsteori.</p>")
 
 
 def home_section(records: list[dict]) -> str:
@@ -355,6 +354,6 @@ def home_section(records: list[dict]) -> str:
     from .website import section_head
     cards = "".join(f"<li>{area_card(a, 'sv', '', by_id)}</li>" for a in areas)
     return ('<section class="section"><div class="wrap">'
-            + section_head("Metodbiblioteket", f"{len(core.methods())} etablerade metoder för att tänka, analysera, besluta och lära – med källor, kunskapsgrund och begränsningar. Varje metod kan laddas ner som AI-skill.",
+            + section_head("Metodbiblioteket", f"Eller börja med en metod. {len(core.methods())} etablerade metoder för att tänka, analysera, besluta och lära gäller tvärs över verksamhetsområdena – med källor, kunskapsgrund och begränsningar. Varje metod kan laddas ner som AI-skill.",
                            ("metodbibliotek/index.html", "Öppna Metodbiblioteket"))
             + f'<ul class="grid tight">{cards}</ul></div></section>')
