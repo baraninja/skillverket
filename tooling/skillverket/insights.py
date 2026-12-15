@@ -131,7 +131,8 @@ def articles(include_drafts: bool | None = None) -> list[dict]:
         if meta.get("status") != "published" and not inc:
             continue
         out.append(meta)
-    out.sort(key=lambda a: (str(a.get("published") or ""), a["id"]), reverse=True)
+    # Nyast först; samma dag visas en serie i ordning (del 1 före del 2).
+    out.sort(key=lambda a: (str(a.get("published") or ""), -int((a.get("series") or {}).get("part") or 0), a["id"]), reverse=True)
     return out
 
 
@@ -508,7 +509,7 @@ def rss(lang: str, arts: list[dict]) -> str:
 def build(write, site: Path):
     """Skriver Insikters sidor med ``write(rel, title, body, current, desc, lang=, alt=, head=, robots=, og_type=)``."""
     arts = articles()
-    au = authors()
+    au = _authors_file()  # alltid filen: cachen töms nedan och får inte vara samma objekt
     for aid, a in au.items():
         if a.get("portrait"):
             src = DIR / a["portrait"]

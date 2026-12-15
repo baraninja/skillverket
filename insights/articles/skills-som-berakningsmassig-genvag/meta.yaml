@@ -1,7 +1,6 @@
 # SPDX-License-Identifier: CC-BY-4.0
-status: draft
-published: 2026-12-14
-updated: 2026-12-15
+status: published
+published: 2026-12-15
 authors: [anders-barane]
 type: analys
 topics: [resurseffektivitet, agent-skills, modellval, testmetodik]
@@ -29,7 +28,4 @@ sources:
   - {id: "sv-fordjupad", citation: {sv: "Skillverket (2026). Fördjupad testning av tre metodskills (2026-12-14).", en: "Skillverket (2026). In-depth testing of three method skills (2026-12-14) (in Swedish)."}, url: "https://github.com/baraninja/skillverket/blob/main/docs/testresultat/2026-12-14-fordjupad-testning-tre-metodskills.md", kind: "skillverket"}
   - {id: "ms-copilot", citation: {sv: "Microsoft (2026). Översikt över Microsoft 365 Copilot. Microsoft Learn, sidan copilot/overview, uppdaterad 10 december 2026.", en: "Microsoft (2026). Microsoft 365 Copilot overview. Microsoft Learn, page copilot/overview, updated 10 December 2026."}, url: "https://learn.microsoft.com/en-us/copilot/overview", kind: "officiell", note: {sv: "Leverantörsdokumentation. Beskriver lägena Auto, Quick response och Think deeper.", en: "Vendor documentation. Describes the Auto, Quick response and Think deeper modes."}}
 changelog:
-  - {date: 2026-12-14, change: {sv: Första utkastet., en: First draft.}}
-  - {date: 2026-12-15, change: {sv: "Omarbetad med resursmätningar från den breda körningen: åtskillnad mellan modellkapacitet, kontext, beräkning, tid, operationer och kvalitet per resursenhet; genererade och totala tokens; mer arbete per svar men mindre per godkänt fall; vilken budget som binder; informationsvärde i stället för längd. Inaktuell uppgift om 56 fall rättad, nytt diagram över resursåtgång, källor och Microsofts dokumentation kontrollerade på nytt.", en: "Reworked with resource measurements from the broad run: distinguishes model capacity, context, compute, time, operations and quality per resource unit; generated versus total tokens; more work per answer but less per passed case; which budget binds; information value rather than length. Outdated statement about 56 cases corrected, new chart of resource use, sources and Microsoft's documentation rechecked."}}
-  - {date: 2026-12-15, change: {sv: "Precisionsgranskning: ny titel utan påståendet om färre försök, eftersom omförsök inte har mätts; beräkningsbudget omfattar även bearbetning av indata; tydlig åtskillnad mellan observerad resursåtgång utan tak och den oprövade hypotesen om knappa resurser; kostnad i pengar anges bara för Claude-modellerna; förtydligad bildtext till den konceptuella figuren.", en: "Precision review: new title without the claim of fewer attempts, since retries were not measured; compute budget also covers processing of input; clear separation between observed resource use without caps and the untested hypothesis about scarce resources; monetary cost stated only for the Claude models; clarified caption for the conceptual figure."}}
-  - {date: 2026-12-15, change: {sv: "Författarrösten anpassad till en ensam namngiven författare: projektets tester beskrivs som Skillverkets, i övrigt neutrala formuleringar och sparsamt jag i stället för vi och våra. Preciserat att resursgränserna inte varierades som experimentvariabel men att tekniska gränser fanns, bland annat taket på 4 000 genererade tokens som avbröt tolv av Qwen4:s svar med skill.", en: "Author voice adapted to a single named author: the project's tests are described as Skillverket's, otherwise neutral phrasing and sparing use of I instead of we and our. Clarified that resource limits were not varied as an experimental variable but that technical limits existed, including the cap of 4,000 generated tokens that cut off twelve of Qwen4's answers with a skill."}}
+  - {date: 2026-12-15, change: {sv: Publicerad., en: Published.}}

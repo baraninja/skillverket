@@ -1,7 +1,6 @@
 # SPDX-License-Identifier: CC-BY-4.0
-status: draft
-published: 2026-12-14
-updated: 2026-12-15
+status: published
+published: 2026-12-15
 authors: [anders-barane]
 type: perspektiv
 topics: [kunskapshantering, offentlig-sektor, agent-skills, oppna-standarder, styrning]
@@ -37,8 +36,4 @@ sources:
   - {id: "sv-bred", citation: {sv: "Skillverket (2026). Bred körning: fem modeller med och utan skill (2026-12-14–15).", en: "Skillverket (2026). Broad run: five models with and without a skill (2026-12-14–15) (in Swedish)."}, url: "https://github.com/baraninja/skillverket/blob/main/docs/testresultat/2026-12-15-bred-korning-fem-modeller.md", kind: "skillverket", note: {sv: "262 fall per modell och villkor, en körning per fall, bedömare Sonnet.", en: "262 cases per model and condition, one run per case, judged by Sonnet."}}
   - {id: "sv-fordjupad", citation: {sv: "Skillverket (2026). Fördjupad testning av tre metodskills (2026-12-14).", en: "Skillverket (2026). In-depth testing of three method skills (2026-12-14) (in Swedish)."}, url: "https://github.com/baraninja/skillverket/blob/main/docs/testresultat/2026-12-14-fordjupad-testning-tre-metodskills.md", kind: "skillverket"}
 changelog:
-  - {date: 2026-12-14, change: {sv: Första utkastet., en: First draft.}}
-  - {date: 2026-12-15, change: {sv: "Omarbetad: bygger på den breda körningen med fem modeller i stället för en modell, och diskuterar vad organisationer bör äga (metoder, testfall, spårbarhet), absorptionsförmåga, rutiner som organisatoriskt minne, gemensamt och lokalt lager, professionellt ansvar, förvaltningskostnad, informationssäkerhet och var kodifieringen tar slut. Uppräkningen av skills och punktlistorna ersatta med resonerande text.", en: "Reworked: builds on the broad run with five models instead of one model, and discusses what organisations should own (methods, test cases, traceability), absorptive capacity, routines as organisational memory, a shared and a local layer, professional responsibility, maintenance cost, information security and where codification ends. The list of skills and the bullet lists replaced by connected prose."}}
-  - {date: 2026-12-15, change: {sv: "Precisionsgranskning: nyanserat om att byta modell, med integrations-, migrerings- och driftkostnader och leverantörsberoende; preciserad återgivning av förordningen om ett interoperabelt Europa (artiklarna 2.4 och 4.6).", en: "Precision review: more nuance on switching models, including integration, migration and operating costs and supplier dependence; more precise account of the Interoperable Europe Act (Articles 2(4) and 4(6))."}}
-  - {date: 2026-12-15, change: {sv: "Författarrösten anpassad till en ensam namngiven författare: projektets tester beskrivs som Skillverkets, i övrigt neutrala formuleringar och sparsamt jag i stället för vi och våra.", en: "Author voice adapted to a single named author: the project's tests are described as Skillverket's, otherwise neutral phrasing and sparing use of I instead of we and our."}}
-  - {date: 2026-12-15, change: {sv: "Begreppet kunskapspaket ersatt med kunskapsunderlag i figur 1 och bildtexten. Figur 2 ritad om så att texten i mitten inte överlappar rutorna.", en: "The term knowledge package replaced with knowledge resource in Figure 1 and its caption. Figure 2 redrawn so that the centre text no longer overlaps the boxes."}}
+  - {date: 2026-12-15, change: {sv: Publicerad., en: Published.}}
