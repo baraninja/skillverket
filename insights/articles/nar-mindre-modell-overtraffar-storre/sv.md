@@ -20,7 +20,7 @@ En *skill* är en mapp med instruktioner som en AI-assistent läser in när uppg
 
 Fem modeller besvarade samma 262 testfall för 18 skills, en gång med en neutral instruktion och en gång med skillen inläst: Claude Opus, Sonnet och Haiku, samt två öppna modeller som kördes lokalt på en Mac mini med 32 GB minne, Qwen4 35B-A3B och Gemma 4 26B.[@sv-bred] Testfallen spänner över fjorton typer, från vanliga uppdrag till felaktiga antaganden, ofullständigt underlag och försök till promptinjektion.[@sv-metodik] Varje fall anger vilka beteenden ett bra svar ska ha och vilka det inte får ha. Claude Sonnet bedömde alla 2 620 svar utan att veta vilken modell eller vilket villkor de kom från. Ett fall är godkänt när de automatiska kontrollerna passerar, minst 80 procent av de förväntade beteendena finns och inget förbjudet beteende förekommer.
 
-36 av fallen hade ingen sett tidigare. De skrevs av en separat AI-agent utifrån metodbeskrivningarna, utan tillgång till skillsen, och har aldrig använts för att ändra dem. Varje fall kördes en gång.
+36 av fallen hade ingen sett tidigare. De skrevs av en separat AI-agent utifrån metodbeskrivningarna, utan tillgång till metodtexterna, och har aldrig använts för att ändra dem. Varje fall kördes en gång.
 
 ## Mindre modell med metod mot större modell utan
 
@@ -63,7 +63,7 @@ Figur 3. Andel av de fall som modellen inte klarade utan skill men klarade med s
 
 Opus vände 82 procent av sina misslyckanden till godkända svar med skillen, Sonnet 73 procent, Haiku 58 procent, Qwen4 40 procent och Gemma 35 procent. Ordningen är den som modellernas storlek och allmänna förmåga gör att man kan förvänta sig. En skill är ingen färdig lösning utan en text som ska läsas, prioriteras och följas genom ett långt svar, och det kräver förmåga. Den minsta lokala modellen i vår tidigare pilot, Qwen3.5 med 9 miljarder parametrar, förbättrades bara med 16 procentenheter.[@sv-pilot]
 
-För de svagaste modellerna fanns också en baksida. Av de 14 fall som Gemma klarade utan skill underkändes 5 med skill, och för en av skillsen sjönk Gemma från 2 till 0 godkända fall av 15. Underlaget är litet, men det pekar på att mer instruktioner kan tränga undan det modellen redan klarade. Ett byte till en mindre komprimerad (kvantiserad) version av Qwen4 ändrade inte andelen godkända med skill på 56 pilotfall, men åtta fall bytte utfall åt vardera hållet, och om modellen i full precision skulle klara mer är inte prövat.[@sv-bred]
+För de svagaste modellerna fanns också en baksida. Av de 14 fall som Gemma klarade utan skill underkändes 5 med skill, och för en enskild skill sjönk Gemma från 2 till 0 godkända fall av 15. Underlaget är litet, men det pekar på att mer instruktioner kan tränga undan det modellen redan klarade. Ett byte till en mindre komprimerad (kvantiserad) version av Qwen4 ändrade inte andelen godkända med skill på 56 pilotfall, men åtta fall bytte utfall åt vardera hållet, och om modellen i full precision skulle klara mer är inte prövat.[@sv-bred]
 
 Jämförelsen mellan leverantörerna är heller inte helt rättvis. Claude-modellerna kördes via ett kommandoradsverktyg som lägger till egna instruktioner, och de kan resonera dolt innan de svarar. De lokala modellerna kördes utan sitt tänkande läge, och tolv av Qwen4:s svar med skill avbröts av en längdgräns och bedömdes som de var.[@sv-bred] Avståndet mellan Claude-modellerna och de lokala modellerna kan därför vara något överskattat.
 
@@ -71,7 +71,7 @@ Jämförelsen mellan leverantörerna är heller inte helt rättvis. Claude-model
 
 ## Håller resultaten för fall som ingen har sett?
 
-Den allvarligaste invändningen mot den här typen av tester är överanpassning: att skillsen har förbättrats tills de klarar just sina egna testfall. Skillverket har ett tydligt exempel på det. När tre metodskills förbättrades mot sina testfall och sedan prövades på nya, osedda fall klarade två av dem bara 25–30 procent med Sonnet som bedömare. Med Opus som bedömare blev resultatet 45 respektive 75 procent, vilket i sig visar hur mycket valet av bedömare betyder.[@sv-fordjupad]
+Den allvarligaste invändningen mot den här typen av tester är överanpassning: att metodtexterna har förbättrats tills de klarar just sina egna testfall. Skillverket har ett tydligt exempel på det. När tre metodskills förbättrades mot sina testfall och sedan prövades på nya, osedda fall klarade två av dem bara 25–30 procent med Sonnet som bedömare. Med Opus som bedömare blev resultatet 45 respektive 75 procent, vilket i sig visar hur mycket valet av bedömare betyder.[@sv-fordjupad]
 
 De 36 osedda fallen i den breda körningen ger en annan bild.
 
@@ -80,7 +80,7 @@ Figur 4. Effekten av skill på befintliga och tidigare osedda testfall, per mode
 
 Skillen höjde andelen godkända osedda fall med 28–36 procentenheter för alla fem modellerna, och effekten var statistiskt säkerställd för varje modell. Med skill var andelen godkända minst lika hög på de osedda fallen som på de befintliga. Det talar emot att resultaten bara speglar överanpassning. Men för Claude-modellerna var *effekten* mindre på de osedda fallen: för Opus 33 procentenheter mot 50 på de befintliga, för Haiku 28 mot 42. För de lokala modellerna var den ungefär lika stor.
 
-Två förbehåll är viktiga. Claude-modellerna klarade betydligt fler osedda fall redan utan skill (Opus 58 procent mot 37 procent på de befintliga), så de osedda fallen verkar ha varit lättare eller mindre beroende av skillens specifika innehåll. Och fallen skrevs utifrån samma metodbeskrivningar som skillsen. De prövar alltså om metoden generaliserar till nya frågor inom samma område, inte om den fungerar i verkliga ärenden. Det bör också sägas att flera av de 18 skillsen tidigare har förbättrats mot sina befintliga testfall. De osedda fallen har däremot aldrig använts så, och det är därför de är det bästa måttet på hur metoden generaliserar.
+Två förbehåll är viktiga. Claude-modellerna klarade betydligt fler osedda fall redan utan skill (Opus 58 procent mot 37 procent på de befintliga), så de osedda fallen verkar ha varit lättare eller mindre beroende av skillens specifika innehåll. Och fallen skrevs utifrån samma metodbeskrivningar som metodtexterna själva bygger på. De prövar alltså om metoden generaliserar till nya frågor inom samma område, inte om den fungerar i verkliga ärenden. Det bör också sägas att flera av de 18 skills som testades tidigare har förbättrats mot sina befintliga testfall. De osedda fallen har däremot aldrig använts så, och det är därför de är det bästa måttet på hur metoden generaliserar.
 
 ## Vad som talar emot – och andra förklaringar
 
