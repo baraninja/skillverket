@@ -6,6 +6,7 @@ Insikter (*Insights*) är Skillverkets redaktionella del. Beslutet och tekniken 
 
 - Skilj på **belagda resultat**, **tolkningar** och **hypoteser**. Använd rutorna `> [!resultat]`, `> [!tolkning]`, `> [!hypotes]` och `> [!notera]`.
 - Använd primärkällor och kontrollera uppgifterna mot originalet. Skriv i källans `note` om bara sammanfattningen har kunnat läsas.
+- Källregistret visas på båda språken. Ange `note` som `{sv: ..., en: ...}`. `citation` får vara en sträng bara om den är språkneutral, till exempel en vanlig engelsk referens; innehåller den svensk text ("m.fl.", "läst", svenska månadsnamn, svenska titlar) anges den som `{sv: ..., en: ...}`. Svenska rapporter får på engelska titeln översatt med tillägget "(in Swedish)". Valideringen fäller källor som bryter mot detta.
 - Ange rätt källtyp. En preprint är inte sakkunniggranskad, även om den citeras mycket.
 - Redovisa begränsningar, negativa resultat och motstridiga fynd.
 - Länka till testresultat, rådata och implementationer (`testresultat:`, `skill:`, `metod:`).

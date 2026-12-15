@@ -97,6 +97,33 @@ def test_validering_kraver_bada_sprak_och_ratt_seriedel(ins):
     assert "saknar språkversionen en.md" in errs and "series.part" in errs
 
 
+def test_kallregistret_visas_pa_sidans_sprak(ins):
+    article(ins, "a1")
+    meta = ins / "articles" / "a1" / "meta.yaml"
+    meta.write_text(meta.read_text(encoding="utf-8").replace(
+        '{id: k1, citation: "Källa Ett (2020). Titel", doi: 10.1000/x, kind: sakkunniggranskad}',
+        '{id: k1, citation: {sv: "Rapport (2026). Bred körning.", en: "Report (2026). Broad run (in Swedish)."}, doi: 10.1000/x, kind: sakkunniggranskad, note: {sv: En körning., en: One run.}}'), encoding="utf-8")
+    a = insights.articles()[0]
+    sv, en = insights.sources_html(a, "sv", ["k1"]), insights.sources_html(a, "en", ["k1"])
+    assert "Bred körning." in sv and "En körning." in sv
+    assert "Broad run (in Swedish)." in en and "One run." in en and "körning" not in en
+
+
+def test_validering_kraver_kallor_pa_bada_sprak(ins):
+    article(ins, "a1", extra="")
+    meta = ins / "articles" / "a1" / "meta.yaml"
+    meta.write_text(meta.read_text(encoding="utf-8").replace(
+        '{id: k1, citation: "Källa Ett (2020). Titel", doi: 10.1000/x, kind: sakkunniggranskad}',
+        '{id: k1, citation: "Microsoft (2026). Sidan x, uppdaterad 19 november 2026.", doi: 10.1000/x, kind: sakkunniggranskad, note: Bara svenska.}').replace(
+        '{id: k2, citation: "Källa Två (2025). Titel", url: "https://example.org/k2", kind: preprint}',
+        '{id: k2, citation: {sv: "Bara svenska (2025)."}, url: "https://example.org/k2", kind: preprint}'), encoding="utf-8")
+    rep = Report()
+    insights.validate(rep)
+    errs = "\n".join(rep.errors)
+    assert "källan k1: citation innehåller svensk text" in errs and "källan k1: note ska anges på båda språken" in errs
+    assert "källan k2: citation på två språk behöver både sv och en" in errs
+
+
 def test_publicerad_far_inte_lanka_till_utkast(ins):
     article(ins, "a1", body_sv="Se [del två](insikt:a2) [@k1] [@k2].")
     article(ins, "a2", status="draft", part=2)
