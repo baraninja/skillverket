@@ -135,6 +135,9 @@ def articles(include_drafts: bool | None = None) -> list[dict]:
     return out
 
 
+# Förstapersonsplural som inte passar en artikel med en enda namngiven författare.
+WE = {"sv": re.compile(r"\b(vi|våra|vår|vårt|oss)\b", re.I), "en": re.compile(r"\b([Ww]e|[Oo]urs?|us)\b")}  # "US" räknas inte
+
 # Svenska ord som inte hör hemma i en språkneutral källhänvisning.
 SWEDISH_IN_CITATION = re.compile(r"\bm\.fl\.|\bläst\b|\buppdaterad\b|\bsidan\b|\bsidorna\b|\bavsnitt\b|\bFörordning\b|\bDokumentation\b|\boch\b|\bKod:|\bbilaga\b"
                                  r"|\b(januari|februari|mars|maj|juni|juli|augusti|oktober)\b", re.I)
@@ -648,6 +651,12 @@ def validate(rep) -> None:
                     rep.err(w, f"källan {s.get('id')}: note ska anges på båda språken, {{sv: ..., en: ...}}")
                 elif field == "citation" and isinstance(v, str) and SWEDISH_IN_CITATION.search(v):
                     rep.err(w, f"källan {s.get('id')}: citation innehåller svensk text och visas då på engelska sidor; ange {{sv: ..., en: ...}}")
+        if len(a.get("authors") or []) == 1:
+            for lang, t in a["text"].items():
+                text = re.sub(r'"[^"\n]*"|“[^”\n]*”', "", t.get("body", ""))  # citat är undantagna
+                hits = sorted({m.lower() for m in WE[lang].findall(text)}) if lang in WE else []
+                if hits:
+                    rep.warn(f"{w}/{lang}.md", f"ensam författare men texten använder {', '.join(hits)}; skriv Skillverkets, neutralt eller sparsamt jag (docs/insikter.md, Författarröst)")
         cited = set(CITE.findall(" ".join(t.get("body", "") for t in a["text"].values())))
         for s in a.get("sources") or []:
             if s.get("id") not in cited:

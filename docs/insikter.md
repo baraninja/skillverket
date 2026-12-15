@@ -14,6 +14,17 @@ Insikter (*Insights*) är Skillverkets redaktionella del. Beslutet och tekniken 
 - Redovisa AI-medverkan i `ai_assistance`.
 - Beskriv Skillverket som ett oberoende projekt, inte som ett officiellt initiativ från någon arbetsgivare eller offentlig organisation. Skilj på vad som är byggt och vad som är ambitioner.
 
+## Författarröst
+
+Artiklarna har namngivna författare, inte en redaktion eller forskargrupp. Rösten ska spegla det.
+
+- Hänvisa till **Skillverket** när det gäller projektets tester, resultat och utveckling: "I Skillverkets tester", "Skillverkets tidigare pilot", "Skillverkets egna data". Skriv inte "våra tester" eller "vi mätte".
+- Använd **neutrala formuleringar** där det känns naturligt: "Testerna kördes utan verktyg", "Omförsök har inte testats", "Någon dokumentation om … har inte gått att hitta".
+- Använd **"jag"** sparsamt och bara för författarens egna analytiska resonemang, hypoteser och textens uppbyggnad ("som jag återkommer till"). Tillskriv inte författaren åsikter, erfarenheter eller iakttagelser som författaren inte själv har uttryckt.
+- Undvik **"vi"**, "våra" och "oss" som antyder ett kollektiv bakom texten. Citat och etablerade uttryck, som Polanyis "vi vet mer än vi kan säga", är undantagna.
+- Samma principer gäller den engelska versionen: "Skillverket's tests", neutral form eller passiv, sparsamt "I", inte "we" eller "our".
+- Om en artikel har flera namngivna författare får "vi" användas för deras gemensamma resonemang, men projektets tester beskrivs fortfarande som Skillverkets.
+
 ## Artikeltyper
 
 | Typ | Används för |

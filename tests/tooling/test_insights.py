@@ -124,6 +124,16 @@ def test_validering_kraver_kallor_pa_bada_sprak(ins):
     assert "källan k2: citation på två språk behöver både sv och en" in errs
 
 
+def test_validering_varnar_for_vi_hos_ensam_forfattare(ins):
+    article(ins, "a1", body_sv='I våra tester såg vi det. Polanyi: "vi vet mer än vi kan säga". [@k1] [@k2]',
+            body_en="Our tests showed it, and the US data too. [@k1] [@k2]")
+    rep = Report()
+    insights.validate(rep)
+    warns = "\n".join(rep.warnings)
+    assert "sv.md: ensam författare men texten använder vi, våra" in warns
+    assert "en.md: ensam författare men texten använder our" in warns
+
+
 def test_publicerad_far_inte_lanka_till_utkast(ins):
     article(ins, "a1", body_sv="Se [del två](insikt:a2) [@k1] [@k2].")
     article(ins, "a2", status="draft", part=2)
