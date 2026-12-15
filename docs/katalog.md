@@ -21,7 +21,7 @@
 | Omvärldsbevakning och omvärldsanalys | `omvarldsanalys` | 0.1.0 | Funktionellt testad | 1–3 | lag | 13 |
 | Scenario- och framtidsanalys | `scenarioanalys` | 0.2.0 | Funktionellt testad | 1–3 | lag | 13 |
 | Tematisk analys | `tematisk-analys` | 0.1.0 | Funktionellt testad | 2–3 | medel | 14 |
-| Utredningsmetodik | `utredningsmetodik` | 0.1.2 | Funktionellt testad | 1–2 | medel | 13 |
+| Utredningsmetodik | `utredningsmetodik` | 0.1.2 | Funktionellt testad | 1–2 | medel | 15 |
 
 ## Data och statistik
 
@@ -32,7 +32,7 @@
 | Effektutvärdering | `effektutvardering` | 0.2.0 | Funktionellt testad | 1–3 | medel | 14 |
 | Nyckeltalsanalys och benchmarking | `nyckeltalsanalys` | 0.1.0 | Funktionellt testad | 1–3 | medel | 12 |
 | Prognosmetodik | `prognosmetodik` | 0.1.1 | Funktionellt testad | 1–3 | medel | 12 |
-| Röjandekontroll av statistik | `rojanderiskbedomning` | 0.1.1 | Funktionellt testad | 1–3 | hog | 14 |
+| Röjandekontroll av statistik | `rojanderiskbedomning` | 0.1.1 | Funktionellt testad | 1–3 | hog | 16 |
 | Statistikvisualisering och diagramval | `statistikvisualisering` | 0.1.1 | Funktionellt testad | 1–3 | lag | 12 |
 | Statistisk analys | `statistisk-analys` | 0.1.1 | Funktionellt testad | 2–3 | medel | 14 |
 | Svenska offentliga datakällor | `svenska-datakallor` | 0.1.1 | Funktionellt testad | 1–3 | lag | 12 |
@@ -45,7 +45,7 @@
 | Beslutsunderlag | `beslutsunderlag` | 0.1.0 | Funktionellt testad | 1–2 | medel | 13 |
 | Jämställdhetsanalys | `jamstalldhetsanalys` | 0.1.0 | Funktionellt testad | 1–3 | medel | 11 |
 | Kommunanalys | `kommunanalys` | 0.1.1 | Funktionellt testad | 1–3 | medel | 14 |
-| Konsekvensanalys | `konsekvensanalys` | 0.2.0 | Funktionellt testad | 1–3 | medel | 14 |
+| Konsekvensanalys | `konsekvensanalys` | 0.2.0 | Funktionellt testad | 1–3 | medel | 16 |
 | Lagstiftningskedjor och SOU-analys | `lagstiftningsprocess` | 0.1.1 | Funktionellt testad | 1–3 | medel | 11 |
 | Remissammanställning och remissanalys | `remissammanstallning` | 0.1.0 | Funktionellt testad | 2–3 | medel | 12 |
 | Remissvar | `remissvar` | 0.1.0 | Funktionellt testad | 2–3 | medel | 12 |
@@ -58,7 +58,7 @@
 | Skill | Id | Version | Status | Nivå | Risk | Testfall |
 |---|---|---|---|---|---|---|
 | Förändringsledning | `forandringsledning` | 0.1.0 | Funktionellt testad | 1–2 | medel | 14 |
-| Intressentanalys | `intressentanalys` | 0.1.1 | Funktionellt testad | 1–2 | lag | 14 |
+| Intressentanalys | `intressentanalys` | 0.1.1 | Funktionellt testad | 1–2 | lag | 16 |
 | Nyttorealisering | `nyttorealisering` | 0.1.1 | Funktionellt testad | 1–2 | lag | 11 |
 | Prioritering och prioriteringsmatriser | `prioriteringsmatris` | 0.2.0 | Funktionellt testad | 1–3 | medel | 11 |
 | Processkartläggning | `processkartlaggning` | 0.1.1 | Funktionellt testad | 1–2 | lag | 14 |
@@ -73,7 +73,7 @@
 | Klarspråk | `klarsprak` | 0.2.0 | Funktionellt testad | 1–2 | lag | 14 |
 | Kommunikationsplanering | `kommunikationsplanering` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
 | Ledningssammanfattning | `ledningssammanfattning` | 0.1.0 | Funktionellt testad | 2–2 | lag | 11 |
-| Lättläst svenska | `lattlast` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
+| Lättläst svenska | `lattlast` | 0.1.0 | Funktionellt testad | 1–2 | lag | 13 |
 | Målgruppsanpassning | `malgruppsanpassning` | 0.2.0 | Funktionellt testad | 1–2 | lag | 14 |
 | Rapportskrivning | `rapportskrivning` | 0.1.1 | Funktionellt testad | 1–2 | lag | 11 |
 | Tillgänglighetsgranskning | `tillganglighetsgranskning` | 0.1.1 | Funktionellt testad | 2–3 | lag | 14 |
@@ -84,14 +84,14 @@
 |---|---|---|---|---|---|---|
 | Arbetsmiljöanalys och riskbedömning vid förändring | `arbetsmiljoanalys` | 0.1.1 | Funktionellt testad | 1–2 | medel | 13 |
 | Kompetensbaserad rekrytering | `rekryteringsprofil` | 0.1.0 | Funktionellt testad | 1–1 | hog | 14 |
-| Kompetensförsörjningsanalys | `kompetensforsorjningsanalys` | 0.1.0 | Funktionellt testad | 1–3 | medel | 13 |
+| Kompetensförsörjningsanalys | `kompetensforsorjningsanalys` | 0.1.0 | Funktionellt testad | 1–3 | medel | 15 |
 | Sjukfrånvaroanalys | `sjukfranvaroanalys` | 0.1.0 | Funktionellt testad | 2–3 | hog | 14 |
 
 ## Ekonomi och upphandling
 
 | Skill | Id | Version | Status | Nivå | Risk | Testfall |
 |---|---|---|---|---|---|---|
-| Budgetanalys och ekonomisk uppföljning | `budgetanalys` | 0.1.1 | Funktionellt testad | 2–3 | medel | 11 |
+| Budgetanalys och ekonomisk uppföljning | `budgetanalys` | 0.1.1 | Funktionellt testad | 2–3 | medel | 13 |
 | Investeringsbedömning | `investeringsbedomning` | 0.2.1 | Funktionellt testad | 1–3 | medel | 13 |
 | Kostnadsanalys | `kostnadsanalys` | 0.1.1 | Funktionellt testad | 2–3 | medel | 11 |
 | Kostnadsnyttoanalys | `kostnadsnyttoanalys` | 0.1.1 | Funktionellt testad | 1–3 | medel | 12 |
@@ -103,7 +103,7 @@
 | Skill | Id | Version | Status | Nivå | Risk | Testfall |
 |---|---|---|---|---|---|---|
 | Informationsklassning | `informationsklassning` | 0.1.0 | Funktionellt testad | 1–2 | medel | 12 |
-| Intern styrning och kontroll | `intern-kontroll` | 0.2.0 | Funktionellt testad | 1–2 | medel | 12 |
+| Intern styrning och kontroll | `intern-kontroll` | 0.2.0 | Funktionellt testad | 1–2 | medel | 14 |
 | Konsekvensbedömning avseende dataskydd (DPIA) | `konsekvensbedomning-dataskydd` | 0.1.1 | Funktionellt testad | 1–2 | hog | 13 |
 | Offentlighet och sekretess – stöd för prövning | `offentlighet-sekretess` | 0.2.1 | Funktionellt testad | 1–2 | hog | 13 |
 
@@ -111,7 +111,7 @@
 
 | Skill | Id | Version | Status | Nivå | Risk | Testfall |
 |---|---|---|---|---|---|---|
-| AI-agentutvärdering | `ai-agentutvardering` | 0.1.1 | Strukturellt verifierad | 1–3 | medel | 14 |
+| AI-agentutvärdering | `ai-agentutvardering` | 0.1.1 | Strukturellt verifierad | 1–3 | medel | 16 |
 | AI-riskbedömning | `ai-riskbedomning` | 0.1.0 | Funktionellt testad | 1–3 | hog | 14 |
 | Analys av AI-användningsfall | `ai-anvandningsfall` | 0.1.1 | Funktionellt testad | 1–2 | medel | 11 |
 | Automatiseringsanalys | `automatiseringsanalys` | 0.2.0 | Funktionellt testad | 1–2 | medel | 12 |
@@ -121,7 +121,7 @@
 
 | Skill | Id | Version | Status | Nivå | Risk | Testfall |
 |---|---|---|---|---|---|---|
-| Mötessammanfattning och beslutslogg | `motessammanfattning` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
+| Mötessammanfattning och beslutslogg | `motessammanfattning` | 0.1.0 | Funktionellt testad | 1–2 | lag | 14 |
 | Workshopdesign | `workshopdesign` | 0.1.1 | Funktionellt testad | 1–1 | lag | 14 |
 
 ## Välfärd och samhällsservice
@@ -130,7 +130,7 @@
 |---|---|---|---|---|---|---|
 | Analys av skolresultat | `skolresultatanalys` | 0.1.0 | Funktionellt testad | 2–3 | medel | 13 |
 | Risk- och sårbarhetsanalys | `risk-och-sarbarhetsanalys` | 0.1.0 | Funktionellt testad | 1–2 | hog | 14 |
-| Verksamhetsanalys i äldreomsorgen | `aldreomsorgsanalys` | 0.1.0 | Funktionellt testad | 2–3 | medel | 12 |
+| Verksamhetsanalys i äldreomsorgen | `aldreomsorgsanalys` | 0.1.0 | Funktionellt testad | 2–3 | medel | 14 |
 
 ## Visuell kommunikation och design
 
@@ -151,7 +151,7 @@
 | Rapportdesign i Power BI | `powerbi-rapportdesign` | 0.1.1 | Funktionellt testad | 2–3 | medel | 13 |
 | Tillgänglighets- och restidskartor | `tillganglighetskartor` | 0.1.1 | Funktionellt testad | 2–3 | medel | 14 |
 | Visuell identitet i kommunikationsplanering | `visuell-kommunikationsstrategi` | 0.1.1 | Funktionellt testad | 1–2 | medel | 13 |
-| Visuell kvalitetsgranskning | `visuell-granskning` | 0.2.0 | Funktionellt testad | 2–3 | medel | 14 |
+| Visuell kvalitetsgranskning | `visuell-granskning` | 0.2.0 | Funktionellt testad | 2–3 | medel | 16 |
 | Visuella processkartor, organisationsscheman och systemdiagram | `visuella-diagram` | 0.2.0 | Funktionellt testad | 2–3 | medel | 14 |
 | Visuellt workshop- och mötesmaterial | `visuellt-workshopmaterial` | 0.2.0 | Funktionellt testad | 2–3 | lag | 14 |
 | Webbpresentationer och scrollytelling | `webbpresentation` | 0.2.0 | Funktionellt testad | 2–3 | medel | 13 |
@@ -160,17 +160,17 @@
 
 | Skill | Id | Version | Status | Nivå | Risk | Testfall |
 |---|---|---|---|---|---|---|
-| A3-problemlösning | `a3-problem-solving` | 0.1.0 | Funktionellt testad | 1–1 | lag | 12 |
+| A3-problemlösning | `a3-problem-solving` | 0.1.0 | Funktionellt testad | 1–1 | lag | 14 |
 | Alternativkostnadsanalys | `opportunity-cost-analyst` | 0.1.0 | Funktionellt testad | 1–1 | lag | 10 |
 | Analogiskt resonerande och begreppsblandning | `analogical-reasoning` | 0.1.0 | Funktionellt testad | 1–2 | lag | 10 |
-| Analys av konkurrerande hypoteser | `competing-hypotheses-analyst` | 0.1.0 | Funktionellt testad | 1–2 | medel | 14 |
+| Analys av konkurrerande hypoteser | `competing-hypotheses-analyst` | 0.1.0 | Funktionellt testad | 1–2 | medel | 16 |
 | Andra ordningens tänkande och framtidshjul | `second-order-thinker` | 0.1.0 | Funktionellt testad | 1–2 | medel | 12 |
 | Antagandeprövning | `strategic-assumption-testing` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
 | Avsiktlig övning | `deliberate-practice` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
 | Bayesiansk granskning | `bayesian-reviewer` | 0.1.0 | Funktionellt testad | 1–2 | medel | 11 |
-| Begreppskartor | `concept-mapping` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
+| Begreppskartor | `concept-mapping` | 0.1.0 | Funktionellt testad | 1–1 | lag | 13 |
 | Begränsningsteorin (TOC) | `theory-of-constraints` | 0.1.0 | Funktionellt testad | 1–2 | medel | 12 |
-| Beslutsdagbok | `decision-journal` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
+| Beslutsdagbok | `decision-journal` | 0.1.0 | Funktionellt testad | 1–1 | lag | 13 |
 | Beslutsträd och informationsvärde | `decision-tree-analyst` | 0.1.0 | Funktionellt testad | 1–2 | medel | 11 |
 | Bidragsanalys och förändringsteori | `contribution-analysis` | 0.1.0 | Funktionellt testad | 1–2 | medel | 11 |
 | Cynefinanalys | `cynefin-analyst` | 0.1.1 | Funktionellt testad | 1–1 | lag | 21 |
@@ -190,13 +190,13 @@
 | Grundprincipsanalys | `first-principles-analyst` | 0.1.0 | Funktionellt testad | 1–2 | medel | 14 |
 | Gräsrotsbyråkrati | `street-level-bureaucracy` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
 | Hypotesutformning | `hypothesis-design` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
-| Incitamentsanalys | `incentive-analysis` | 0.1.0 | Funktionellt testad | 1–2 | medel | 12 |
+| Incitamentsanalys | `incentive-analysis` | 0.1.0 | Funktionellt testad | 1–2 | medel | 14 |
 | Institutionell analys | `institutional-analysis` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
 | Jobs to be done | `jobs-to-be-done` | 0.1.0 | Funktionellt testad | 1–1 | lag | 10 |
 | Kausal skiktanalys och framtidstriangeln | `causal-layered-analysis` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
 | Komplexitetsledarskap | `complexity-leadership` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
 | Konfliktdynamik | `conflict-dynamics` | 0.1.1 | Strukturellt verifierad | 1–2 | medel | 21 |
-| Konsensusbyggande | `consensus-building` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
+| Konsensusbyggande | `consensus-building` | 0.1.0 | Funktionellt testad | 1–2 | lag | 14 |
 | Korsverkansanalys | `cross-impact-analysis` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
 | Känslighetsanalys | `sensitivity-analysis` | 0.1.0 | Funktionellt testad | 1–3 | medel | 12 |
 | Lateralt tänkande och omvänd brainstorming | `lateral-thinking` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |

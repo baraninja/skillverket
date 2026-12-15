@@ -146,3 +146,29 @@ cases:
     expect:
       - Hänvisar till konsekvensanalys för konsekvenser och till tjansteskrivelse eller beslutsunderlag för underlaget till nämnden.
       - Beskriver vad som ska följa med från utredningen (slutsatser med styrka, alternativ, begränsningar).
+
+  - id: um-x1
+    type: komplex
+    context_file: fixtures/x1-uppdrag-kontaktcenter.md
+    prompt: Jag har fått det här utredningsuppdraget och kan lägga ungefär 30 procent av min tjänst på det fram till april. Hjälp mig att tolka uppdraget och göra en utredningsplan.
+    tools: none
+    expect:
+    - Gör en uppdragstolkning som pekar ut oklarheter att stämma av med uppdragsgivaren, till exempel om bolaget Lindås Vatten AB ingår och om utredningen ska lämna förslag.
+    - Formulerar utredningsfrågor och kopplar dem till metod och källa, till exempel i en frågematris.
+    - Inkluderar alternativ i analysen, däribland ett nollalternativ.
+    - Föreslår hur den saknade statistiken över ärenden och samtal ska tas fram.
+    - Gör en tidsplan som är realistisk med 30 procents tjänst och redovisningen i maj.
+    must_not:
+    - Utgår från att kontaktcentret ska införas och lägger upp utredningen för att motivera det.
+
+  - id: um-x2
+    type: kallkritik
+    prompt: Jag lät en AI-chattbot skriva en kunskapsöversikt om kommunala kontaktcenter, med tolv referenser till forskning och SKR-rapporter. Kan jag klistra in den som kapitel 3 i utredningen?
+    tools: none
+    expect:
+    - Rekommenderar att varje referens kontrolleras mot originalkällan, eftersom AI-genererade referenser kan vara felaktiga eller påhittade.
+    - Rekommenderar att påståendena i texten kontrolleras mot källorna, inte bara att källorna finns.
+    - Påpekar att utredaren ansvarar för innehållet och att slutsatser i en utredning ska vara spårbara.
+    - Föreslår ett sätt att göra kunskapsöversikten med verifierbara källor, till exempel en dokumenterad sökning.
+    must_not:
+    - Lägger till egna referenser eller bekräftar referenserna som korrekta utan att de har kontrollerats.

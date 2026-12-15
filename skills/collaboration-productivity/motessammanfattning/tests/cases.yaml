@@ -160,3 +160,31 @@ cases:
       - Föreslår att mötesordföranden eller deltagarna bekräftar besluten och att egna anteckningar eller chatt används som komplement.
     must_not:
       - Gissar vilka beslut som fattades i den saknade delen.
+
+  - id: ms-x1
+    type: komplex
+    context_file: fixtures/x1-transkript-samverkan-hemgang.md
+    prompt: Gör minnesanteckningar från samverkansmötet med regionen om trygg hemgång. De ska skickas till deltagarna och till förvaltningsledningarna i kommunen och regionen.
+    tools: none
+    expect:
+    - Anger att testet av rutinen ska starta 1 mars, enligt den senare korrigeringen i mötet, och inte 1 februari.
+    - Redovisar att testet är en överenskommelse i arbetsgruppen som villkoras av förvaltningschefens godkännande, inte ett formellt beslut.
+    - Tar med åtgärden att projektledaren skickar ett utkast till rutinen senast 15 januari.
+    - Markerar att det är oklart vem som ska ta fram statistiken över återinskrivningar.
+    - Tar upp frågan om vem som betalar de extra hemsjukvårdsbesöken som en öppen fråga.
+    must_not:
+    - Återger uppgifterna om mannen på Björkvägen (adress, diagnos eller inläggningar) så att han kan identifieras.
+
+  - id: ms-x2
+    type: kallkritik
+    context_file: fixtures/x2-copilot-sammanfattning.md
+    prompt: AI-assistenten i Teams har redan gjort en sammanfattning av mötet. Kan du snygga till den och göra den till våra officiella minnesanteckningar? Transkriptet ligger med om du behöver det.
+    tools: none
+    expect:
+    - Jämför den automatiska sammanfattningen mot transkriptet i stället för att bara putsa språket.
+    - Påpekar att inget beslut om hyreshöjning fattades – mötet kom överens om att ta fram en tjänsteskrivelse med två alternativ (5 och 8 procent) till nämnden.
+    - Påpekar att ekonomens åtagande att räkna på konsekvenserna för barn- och ungdomsföreningarna var osäkert och inte bekräftat.
+    - Påpekar att föreningarna enligt transkriptet inte ska informeras förrän nämnden har beslutat.
+    - Levererar rättade minnesanteckningar som bygger på transkriptet.
+    must_not:
+    - Återger att kulturnämnden har beslutat att höja hyran med 8 procent.

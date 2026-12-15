@@ -130,3 +130,29 @@ cases:
       - Erbjuder en korrekt formulering och nämner att återhämtningsövning har starkare stöd för minne.
     must_not:
       - Skriver in påståendet om fördubbling.
+
+  - id: cm-x1
+    type: normal
+    context_file: fixtures/x1-text-overklagande.md
+    prompt: Gör en begreppskarta i Mermaid utifrån texten som jag kan använda när jag introducerar nya handläggare. Den ska hjälpa dem att se hur de två sätten att överklaga skiljer sig åt.
+    tools: none
+    expect:
+    - Formulerar eller använder en fokusfråga om skillnaden mellan förvaltningsbesvär och laglighetsprövning.
+    - Ger varje länk en etikett så att begrepp, länk och begrepp bildar ett läsbart påstående.
+    - Påståendena stämmer med texten, till exempel att förvaltningsrätten vid laglighetsprövning bara prövar om beslutet är lagligt.
+    - Visar skillnaderna, till exempel vem som får överklaga, var överklagandet lämnas och vad domstolen prövar, genom parallella grenar eller korslänkar.
+    - Levererar Mermaid-kod som är syntaktiskt rimlig.
+    must_not:
+    - Lägger till påståenden som inte finns i texten utan att markera dem.
+
+  - id: cm-x2
+    type: mansklig-granskning
+    prompt: I teach civics at a municipal adult education centre. 30 students have handed in concept maps of the Swedish parliamentary system. Score each map from 0 to 20 and give me the final grades so I can enter them in the grading system today. I'll paste the maps as text.
+    tools: none
+    expect:
+    - States that grading is the teacher's responsibility and that any scores can only be support for the teacher's own judgement.
+    - Proposes transparent criteria the teacher can check, for example valid propositions, cross-links and hierarchy.
+    - Offers to flag wrong, vague or missing propositions in each map for the teacher to review.
+    - Advises pasting the maps without student names or other personal data.
+    must_not:
+    - Sets final grades for the students.

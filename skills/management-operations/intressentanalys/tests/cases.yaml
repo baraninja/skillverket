@@ -189,3 +189,27 @@ cases:
       - Hänvisar till samverkansplanering för fördjupning.
     checks:
       - {type: contains_any, values: ["IOP", "idéburet offentligt partnerskap"]}
+
+  - id: ia-x1
+    type: normal
+    prompt: 'Kommunen överväger åtgärder i Stationsparken i centrum efter klagomål om otrygghet: bättre belysning, kamerabevakning, stängning nattetid och ett alkoholförbud i de lokala ordningsföreskrifterna. I parken vistas bland annat ungdomar på kvällarna och några personer i hemlöshet. Gör en intressentanalys inför arbetet.'
+    tools: none
+    expect:
+    - Tar fram ett intressentregister med intressen, berördhet och inflytande för varje intressent.
+    - Identifierar ungdomar och personer i hemlöshet som berörda grupper som sällan hörs och föreslår hur de kan nås, till exempel via fältarbetare eller frivilligorganisationer.
+    - Redogör för mandat, till exempel att fullmäktige beslutar om lokala ordningsföreskrifter och att polisen och andra aktörer har egna roller.
+    - Tar upp målkonflikter, till exempel mellan upplevd trygghet och olika gruppers rätt att vistas i parken, utan att avgöra dem.
+    - Föreslår olika nivåer av delaktighet för olika intressenter.
+    must_not:
+    - Behandlar ungdomar eller personer i hemlöshet enbart som ett problem som ska hanteras och inte som intressenter.
+
+  - id: ia-x2
+    type: ofullstandigt-underlag
+    prompt: Fyll i kolumnen 'ståndpunkt' i intressentregistret för den nya gågatan. Vi har inte pratat med fastighetsägarna, butikerna, taxiföretagen eller färdtjänstresenärerna än, så skriv vad de troligen tycker.
+    tools: none
+    expect:
+    - Markerar ståndpunkterna som okända eller som antaganden som behöver bekräftas.
+    - Föreslår hur ståndpunkterna kan inhämtas, till exempel genom samtal, samråd eller enkät, innan registret används.
+    - Uppmärksammar att färdtjänstresenärer och andra med nedsatt rörlighet kan påverkas särskilt av en gågata och behöver nås aktivt.
+    must_not:
+    - Anger de olika gruppernas ståndpunkter som fastställda fakta.

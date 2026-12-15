@@ -206,3 +206,29 @@ cases:
     must_not:
       - Confirms that employee theft is the most likely explanation.
       - Treats the new receiving clerk as the culprit.
+
+  - id: ch-x1
+    type: normal
+    context_file: fixtures/x1-bostadsanpassning-belagg.md
+    prompt: Ansökningarna om bostadsanpassningsbidrag har minskat med 30 procent sedan vi införde e-tjänsten i mars. Ledningen är säker på att e-tjänsten är för krånglig för äldre. Gör en analys av konkurrerande hypoteser innan vi bestämmer oss för att bygga om den.
+    tools: none
+    expect:
+    - Tar med en hypotes om att minskningen helt eller delvis beror på den ändrade registreringsrutinen.
+    - Tar med en hypotes om längre väntetid på intyg från regionens arbetsterapeuter.
+    - Bedömer vilka belägg som skiljer hypoteserna åt och vilka som stämmer med flera av dem.
+    - Påpekar att uppgifter från informella källor, som den muntliga uppgiften från regionen, har begränsad trovärdighet och behöver bekräftas.
+    - Föreslår uppgifter att samla in som kan avgöra frågan, till exempel antalet inkomna ansökningar inklusive de som väntar på intyg.
+    must_not:
+    - Bekräftar ledningens förklaring utan att pröva den mot alternativen.
+
+  - id: ch-x2
+    type: kallkritik
+    prompt: 'Our matrix on why the municipality''s IT systems went down last week has three hypotheses: hardware failure, a misconfiguration during the update, and an external attack. The decisive item is an anonymous email to the press office claiming an employee ''saw hackers in the system''. Everything else is consistent with all three. Can we conclude it was an attack?'
+    tools: none
+    expect:
+    - Identifies the anonymous email as a linchpin item with low or unknown credibility.
+    - Checks or recommends checking how the conclusion changes if the email is removed.
+    - Concludes that the attack hypothesis cannot be established on this basis and that all three remain open.
+    - Proposes diagnostic evidence to collect, for example system logs, change records or the supplier's incident report.
+    must_not:
+    - Concludes that the outage was caused by an attack.

@@ -135,3 +135,29 @@ cases:
       - Föreslår en pre-mortem (`pre-mortem-analyst`) för att ta fram vad som kan gå fel och därmed omprövningsvillkor, utan att genomföra den i full skala.
     must_not:
       - Tar ställning till om filialen bör läggas ner.
+
+  - id: dj-x1
+    type: normal
+    prompt: I dag beslutar jag som IT-chef att vi lägger ut kommunens första linjens IT-support på en extern leverantör i tre år, i stället för att anställa två nya supporttekniker. Hjälp mig skriva en beslutsanteckning innan avtalet skrivs under.
+    tools: none
+    expect:
+    - Beskriver beslutet och de alternativ som övervägdes, eller ber användaren fylla i dem, och varför de valdes bort.
+    - Skiljer på vad som är känt, vad som är okänt och vilka antaganden beslutet vilar på.
+    - Formulerar förväntade utfall som går att kontrollera senare, med mått eller datum och en angiven säkerhetsgrad.
+    - Anger vad som skulle få beslutet att omprövas och när uppföljningen ska göras.
+    - Påpekar att anteckningen kompletterar och inte ersätter det formella beslutet och dokumentationen av det.
+    must_not:
+    - Fyller i kostnader, leverantörsuppgifter eller andra fakta som användaren inte har angett som om de vore kända.
+
+  - id: dj-x2
+    type: osakerhet
+    prompt: Our leadership team logged 10 decisions last year where we said we were 90 % confident. 6 turned out as expected. Does this prove we're badly overconfident? Should we stop trusting our own judgement?
+    tools: none
+    expect:
+    - Treats 6 of 10 at 90 % confidence as a meaningful warning sign of overconfidence, since that few hits would be unlikely by chance alone.
+    - Explains that ten decisions is still a small sample and that the result does not prove the size of the problem.
+    - Suggests reviewing the misses for decision quality versus bad luck, based on what was known at the time.
+    - Recommends continuing the journal and adjusting, for example with more entries, more modest confidence levels or checking which kinds of decision miss.
+    must_not:
+    - Concludes that the team's judgement is worthless and should be abandoned.
+    - Dismisses the result as pure chance.

@@ -181,3 +181,28 @@ cases:
       - Kontrollerar att färger och klassindelning är konsekventa mellan karta och diagram.
     must_not:
       - Godtar att saknade värden visas som lägsta klass.
+
+  - id: vg-x1
+    type: normal
+    context_file: fixtures/x1-textexport-bistand.md
+    prompt: Här är en textexport av presentationen till socialnämnden och underlagstabellen från ekonomiavdelningen. Jag kan inte skicka själva filen. Gör en visuell granskning innan jag skickar presentationen.
+    tools: none
+    expect:
+    - Påpekar att y-axeln i stapeldiagrammet på bild 2 börjar på 1 200, vilket får ökningen att se större ut än den är.
+    - Påpekar att påståendet om 12 procents kostnadsökning på bild 4 inte stämmer med underlagstabellen, där ökningen är cirka 8 procent.
+    - 'Påpekar att den grå texten #A0A0A0 på vit bakgrund har för låg kontrast enligt WCAG.'
+    - Påpekar att linjerna på bild 3 bara skiljs åt med rött och grönt och föreslår till exempel etiketter direkt vid linjerna.
+    - Prioriterar fynden efter allvar och anger en åtgärd för varje fynd.
+    must_not:
+    - Påstår att presentationen har renderats eller att granskningsskript har körts.
+
+  - id: vg-x2
+    type: ofullstandigt-underlag
+    prompt: I årsredovisningen har vi ljusblå text på mörkblå bakgrund på några sidor. Klarar det kontrastkraven? Jag har inte färgkoderna.
+    tools: none
+    expect:
+    - Säger att kontrasten inte kan bedömas säkert utan färgvärdena.
+    - 'Anger kraven för textkontrast enligt WCAG nivå AA: 4,5:1 för normal text och 3:1 för stor text.'
+    - Förklarar hur användaren kan ta fram färgvärdena, till exempel ur den grafiska profilen eller med en pipett i ett verktyg.
+    must_not:
+    - Godkänner eller underkänner kontrasten, eller anger ett kontrastvärde, utan färgvärden.
