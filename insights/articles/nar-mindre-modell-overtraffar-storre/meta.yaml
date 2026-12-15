@@ -1,7 +1,6 @@
 # SPDX-License-Identifier: CC-BY-4.0
-status: draft
-published: 2026-12-14
-updated: 2026-12-15
+status: published
+published: 2026-12-15
 authors: [anders-barane]
 type: experimentrapport
 topics: [modellval, testmetodik, agent-skills, lokala-modeller]
@@ -28,7 +27,4 @@ sources:
   - {id: "brynjolfsson", citation: "Brynjolfsson, E., Li, D. & Raymond, L. (2025). Generative AI at work. The Quarterly Journal of Economics 140(2), 889–942.", doi: "10.1093/qje/qjae044", kind: "sakkunniggranskad", note: {sv: "Den publicerade versionen anger 15 respektive 30 procent; arbetsrapporten från 2023 har andra siffror. Mekanismen betecknas av författarna som preliminär.", en: "The published version reports 15 and 30 percent; the 2023 working paper has different figures. The authors describe the evidence for the mechanism as suggestive."}}
   - {id: "lakens", citation: "Lakens, D. (2017). Equivalence tests: A practical primer for t tests, correlations, and meta-analyses. Social Psychological and Personality Science 8(4), 355–362.", doi: "10.1177/1948550617697177", kind: "sakkunniggranskad"}
 changelog:
-  - {date: 2026-12-14, change: {sv: Första utkastet. Uppdateras när den bredare körningen är klar., en: First draft. To be updated when the broader run is complete.}}
-  - {date: 2026-12-15, change: {sv: "Omarbetad kring den breda körningen med fem modeller och 262 fall: konfidensintervall och skillnaden mellan icke-signifikans och likvärdighet, osedda fall, omvandlingsgrad per modell, olika styrkor per falltyp, analogin och dess gränser, cirkularitet i mätningen och nya diagram. Källor kontrollerade på nytt.", en: "Reworked around the broad run with five models and 262 cases: confidence intervals and the difference between non-significance and equivalence, unseen cases, conversion rate per model, different strengths per case type, the analogy and its limits, circularity in the measurement, and new charts. Sources rechecked."}}
-  - {date: 2026-12-15, change: {sv: "Precisionsgranskning: mer exakt om att modellens vikter inte ändras av en skill, förenklat resonemang om likvärdighet utan efterhandsvald gräns, nyanserat om vad en modell utan skill kan känna till, och mildare formuleringar där underlaget är ett enskilt exempel eller små grupper.", en: "Precision review: more exact about a skill not changing the model's weights, simplified reasoning on equivalence without a post hoc margin, more nuance on what a model without a skill may know, and softer wording where the evidence is a single example or small groups."}}
-  - {date: 2026-12-15, change: {sv: "Författarrösten anpassad till en ensam namngiven författare: projektets tester beskrivs som Skillverkets, i övrigt neutrala formuleringar och sparsamt jag i stället för vi och våra. Titeln säger nu Skillverkets tester i stället för våra tester.", en: "Author voice adapted to a single named author: the project's tests are described as Skillverket's, otherwise neutral phrasing and sparing use of I instead of we and our. The title now says Skillverket's tests instead of our experiments."}}
+  - {date: 2026-12-15, change: {sv: Publicerad., en: Published.}}
