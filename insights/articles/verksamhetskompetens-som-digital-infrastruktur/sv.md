@@ -32,7 +32,7 @@ Distinktionen säger något viktigt om skills. En skill är rutinens nedskrivna 
 
 Diskussionen om AI i offentlig sektor ställs ofta som en upphandlingsfråga: vilken modell, vilken leverantör, vilken licens. Modellkapacitet går att köpa. Organisationsforskningen ger skäl att tro att den inte räcker.
 
-Cohen och Levinthal införde begreppet *absorptionsförmåga*: en organisations förmåga att känna igen värdet av ny kunskap, ta till sig den och tillämpa den. Förmågan bygger på kunskap som organisationen redan har.[@cohen] Begreppet utvecklades för företag och teknikutveckling, men logiken går att överföra. En organisation som köper AI utan egen förmåga att avgöra vad ett bra svar är kan inte heller avgöra när verktyget gör fel.
+Cohen och Levinthal införde begreppet *absorptionsförmåga*: en organisations förmåga att känna igen värdet av ny kunskap, ta till sig den och tillämpa den. Förmågan bygger på kunskap som organisationen redan har.[@cohen] Begreppet utvecklades för företag och teknikutveckling, men logiken går att överföra. En organisation som köper AI utan egen förmåga att avgöra vad ett bra svar är får svårt att avgöra när verktyget gör fel.
 
 Ett av de mest citerade fältexperimenten med generativ AI i kunskapsarbete gör poängen konkret. Konsulter som fick tillgång till en språkmodell lämnade resultat av omkring 30 procent högre kvalitet på uppgifter som låg inom modellens förmåga. På en uppgift som låg utanför den var de som använde AI 19 procentenheter mindre benägna att komma fram till rätt svar än de som arbetade utan.[@dellacqua] Gränsen för vad modellen klarade var ojämn och inte synlig för användarna.
 
@@ -48,7 +48,9 @@ Den andra, som oftare förbises, är *testfallen*: beskrivningar av vad ett bra 
 
 Den tredje är *spårbarheten*: vem som har ändrat vad, varför och med vilket underlag. Den gör det möjligt att utkräva ansvar och att i efterhand förstå varför ett svar blev som det blev.
 
-Modellen behöver organisationen inte äga. Den är en tjänst som kan bytas. Det ligger nära till hands att dra slutsatsen att mindre organisationer kan välja billigare modeller och kompensera med bättre metoder. Testerna ger visst stöd för det, men inte obegränsat. De lokala modellerna förblev klart svagare även med metodstöd, och metodstödet gav inte mindre till de största modellerna än till de minsta.[@sv-bred]
+Modellen behöver organisationen inte äga på samma sätt. Den är i princip utbytbar, men i praktiken är ett byte sällan enkelt. Integrationer med verksamhetssystem, avtal och upphandling, säkerhets- och dataskyddsbedömningar, utbildning och omtestning kostar, och vid lokal drift tillkommer hårdvara, drift och kompetens som organisationen själv måste stå för. Leverantörsberoendet kan därför vara stort även när modellen formellt sett är en tjänst.[@opara] Det är just därför metoder och testfall bör finnas i öppna format och vara oberoende av en viss modell: de minskar kostnaden för ett byte och gör det möjligt att pröva om bytet faktiskt är en förbättring.
+
+Det ligger nära till hands att dra slutsatsen att mindre organisationer kan välja billigare modeller och kompensera med bättre metoder. Testerna ger visst stöd för det, men inte obegränsat. De lokala modellerna förblev klart svagare även med metodstöd, och metodstödet gav inte mindre till de största modellerna än till de minsta.[@sv-bred]
 
 ## Gemensam grund och lokal kunskap
 
@@ -56,7 +58,7 @@ En arbetsmetod för tjänsteskrivelser, intern kontroll eller konsekvensanalys �
 
 Det talar för en uppbyggnad i två lager. Det gemensamma lagret innehåller metoden, de rättsliga ramarna och kvalitetskriterierna. Det kan formuleras, testas och förvaltas gemensamt i stället för att byggas om i varje organisation. Det lokala lagret innehåller det som bara gäller i en viss organisation och kan bara förvaltas där. Gränsen mellan lagren behöver vara uttalad, så att en kommun kan ta emot en uppdaterad gemensam metod utan att förlora sina lokala tillägg.
 
-EU:s förordning om ett interoperabelt Europa räknar riktlinjer, begreppsramar och dokumenterade tekniska komponenter till återanvändbara lösningar och uppmanar offentliga organ att föredra lösningar utan restriktiva licensvillkor.[@interop] G20 har beskrivit digital offentlig infrastruktur som delade system byggda på öppna standarder.[@g20] Ingen av källorna handlar om metodstöd för AI, men tankefiguren är överförbar.
+EU:s förordning om ett interoperabelt Europa räknar riktlinjer, konceptuella ramverk och dokumenterade tekniska komponenter till återanvändbara interoperabilitetslösningar, och den ålägger offentliga organ att prioritera lösningar utan restriktiva licensvillkor när de är likvärdiga med andra. Förordningen gäller gränsöverskridande digitala tjänster.[@interop] G20 har beskrivit digital offentlig infrastruktur som delade system byggda på öppna standarder.[@g20] Ingen av källorna handlar om metodstöd för AI, men tankefiguren är överförbar.
 
 För att en gemensam metod ska kunna förvaltas oberoende av leverantör måste den finnas i ett öppet format. Forskning om molntjänster pekar på standardiserade format som ett av de viktigaste skydden mot inlåsning.[@opara] Agent Skills är ett sådant format: en mapp med en `SKILL.md`-fil och valfria referenser, skript och resurser.[@agentskills] Det utvecklades av Anthropic och har publicerats som öppen specifikation.[@anthropic] Model Context Protocol är ett motsvarande öppet protokoll för att koppla AI-assistenter till data och verktyg.[@mcp]
 

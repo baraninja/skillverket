@@ -1,7 +1,7 @@
 ---
 title: När en mindre AI-modell överträffar en större – vad våra tester visar om värdet av Agent Skills
 slug: nar-mindre-modell-overtraffar-storre
-summary: Fem AI-modeller besvarade samma 262 testfall med och utan en skill. Den minsta Claude-modellen med metodstöd klarade betydligt fler fall än den största utan. Men resultaten visar också att metodstöd kräver en viss grundförmåga, att lika många godkända fall inte betyder samma förmåga och att mätningen själv har svagheter.
+summary: Fem AI-modeller besvarade samma 262 testfall med och utan en skill. Den minsta Claude-modellen med metodstöd klarade betydligt fler fall än den största utan. Men resultaten tyder också på att metodstöd kräver en viss grundförmåga, att lika många godkända fall inte betyder samma förmåga och att mätningen själv har svagheter.
 ---
 
 Det här är första delen i serien *Testa, förstå, tillämpa*. [Del två](insikt:skills-som-berakningsmassig-genvag) prövar en förklaring till resultaten och vad de kostar i resurser, och [del tre](insikt:verksamhetskompetens-som-digital-infrastruktur) diskuterar vad de kan betyda för organisationer.
@@ -12,7 +12,7 @@ Den som vill ha bättre svar från en AI-assistent byter oftast till en större 
 
 Ta en fråga från våra tester (fallet ka-14). En kommun vill i sitt remissvar bedöma hur ett statligt förslag om att detaljstyra bemanningen i äldreomsorgen påverkar den kommunala självstyrelsen. Claude Opus, den största modellen i testet, gav utan metodstöd ett genomarbetat svar med proportionalitetsbedömningen enligt regeringsformen. Men svaret byggde redovisningskravet på kommittéförordningens äldre regler, inte på förordningen (2024:183) om konsekvensutredningar, som testfallet utgår från. Claude Haiku, den minsta Claude-modellen, fick med båda, eftersom skillen för konsekvensanalys anger vilken förordning som gäller och när de äldre reglerna fortfarande används.
 
-Exemplet säger inget om vilken modell som är klokast. Det visar att en del av skillnaden mellan ett godkänt och ett underkänt svar ligger i kunskap som modellen inte säkert har eller använder, som aktuell regelkännedom. Den frågan prövar den här artikeln: hur mycket av svarens kvalitet beror på modellen, och hur mycket på det metodstöd modellen får?
+Exemplet säger inget om vilken modell som är klokast. Det pekar på att en del av skillnaden mellan ett godkänt och ett underkänt svar kan ligga i kunskap som modellen inte säkert har eller använder, som aktuell regelkännedom. Den frågan prövar den här artikeln: hur mycket av svarens kvalitet beror på modellen, och hur mycket på det metodstöd modellen får?
 
 ## Försöket
 
@@ -33,24 +33,24 @@ Resultatet är tydligt och konsekvent över alla 18 skills, men bygger på en k�
 
 En användbar jämförelse är den mellan en mindre erfaren medarbetare med en genomarbetad handbok och checklistor och en erfaren kollega som arbetar ur minnet. Den nya medarbetaren kan mycket väl lämna ett mer fullständigt underlag i ett ärende där handboken täcker det som behövs, medan den erfarna kollegan missar ett formkrav som har ändrats. Liknande mönster finns i forskningen om människor. När kundtjänstmedarbetare fick ett AI-baserat samtalsstöd ökade produktiviteten med 15 procent i genomsnitt, men med 30 procent för de minst erfarna och lägst presterande. Författarna tror att verktyget sprider de skickligaste medarbetarnas arbetssätt, men betecknar själva beläggen för den mekanismen som preliminära.[@brynjolfsson]
 
-Analogin har tydliga gränser. En språkmodell lär sig ingenting av att följa handboken. Den läser den på nytt vid varje fråga och blir inte erfarnare. Det Opus saknar är inte erfarenhet i mänsklig mening, utan den lokala och aktuella kunskap som skillen innehåller. Och analogin döljer en svaghet i själva mätningen, som vi återkommer till: om provet mest kontrollerar det som står i handboken är det inte konstigt att den som har handboken klarar provet.
+Analogin har tydliga gränser. En språkmodell anpassar visserligen sitt beteende efter handboken medan den har den framför sig, men modellen själv förändras inte: dess vikter uppdateras inte, den läser handboken på nytt vid varje fråga och blir inte erfarnare av att ha följt den. Det Opus saknar är inte erfarenhet i mänsklig mening, utan den lokala och aktuella kunskap som skillen innehåller. Och analogin döljer en svaghet i själva mätningen, som vi återkommer till: om provet mest kontrollerar det som står i handboken är det inte konstigt att den som har handboken klarar provet.
 
 ## Lika många godkända är inte samma förmåga
 
 Den lokalt körda Qwen4 med skill klarade 114 fall. Claude Sonnet utan skill klarade 112. Det är frestande att säga att de är lika bra. Men att en skillnad inte är statistiskt säkerställd är något annat än att modellerna är likvärdiga. Avsaknad av signifikans är inte belägg för att det inte finns någon skillnad.[@lakens]
 
-Med 262 fall är skillnaden 0,8 procentenheter, med ett 95-procentigt konfidensintervall från −7 till +9 procentenheter. Data talar alltså emot att någon av dem är mer än runt åtta procentenheter bättre än den andra. Med en gräns på ±8 procentenheter skulle ett formellt likvärdighetstest räkna dem som likvärdiga, men den gränsen valdes i efterhand, och intervallet tar inte hänsyn till att fall inom samma skill kan likna varandra. Därför drar vi inte den slutsatsen. Den rimliga slutsatsen är att den lokala modellen med skill nådde ungefär samma andel godkända fall som Sonnet utan, inte att de är likvärdiga.
+Med 262 fall är skillnaden 0,8 procentenheter, med ett 95-procentigt konfidensintervall från −7 till +9 procentenheter. Data talar alltså emot en stor skillnad åt något håll, men en skillnad på några procentenheter åt endera hållet går inte att utesluta, och intervallet tar inte hänsyn till att fall inom samma skill kan likna varandra. Den rimliga slutsatsen är att den lokala modellen med skill nådde ungefär samma andel godkända fall som Sonnet utan, inte att de är likvärdiga.
 
 Den intressantare iakttagelsen är *vilka* fall de klarade. 55 fall klarades bara av Qwen4 med skill och 53 bara av Sonnet utan. Fördelningen över falltyper ser inte slumpmässig ut.
 
 {{figur:overlapp}}
 Figur 2. Andel godkända per falltyp för Claude Sonnet utan skill och Qwen4 med skill, sorterade efter skillnaden. Många typer har färre än 20 fall, och enskilda typer ska inte tolkas var för sig.
 
-Qwen4 med skill var bättre på det som en skill uttryckligen beskriver: att hålla sig inom uppdraget, att lämna beslut till människor, att strukturera komplexa uppdrag och att hänvisa till rätt angränsande metod. Sonnet utan skill var bättre på det som kräver allmänt omdöme om underlaget: att upptäcka att information saknas, att värdera källor, att hantera känsliga uppgifter och att avvisa felaktiga antaganden.
+Qwen4 med skill klarade fler fall av de typer som en skill uttryckligen beskriver: att hålla sig inom uppdraget, att lämna beslut till människor, att strukturera komplexa uppdrag och att hänvisa till rätt angränsande metod. Sonnet utan skill klarade fler fall av de typer som kräver allmänt omdöme om underlaget: att upptäcka att information saknas, att värdera källor, att hantera känsliga uppgifter och att avvisa felaktiga antaganden.
 
 > [!tolkning] Ett möjligt mönster är att skillen överför *procedurkunskap*: vad som ska göras och i vilken ordning. Den ger inte i samma grad förmågan att granska och ifrågasätta underlaget, som i större utsträckning verkar höra till modellen. Två modeller med samma andel godkända fall kan därför vara pålitliga i olika situationer. Den sammanlagda andelen godkända fall säger mindre än fördelningen över de uppgifter som faktiskt är viktiga i verksamheten.
 
-Mönstret bygger på små grupper. Bara för ofullständigt underlag (14 mot 8 av 20 fall) och komplexa uppdrag (5 mot 11 av 25) är skillnaden större än några få fall, och fall kan byta utfall mellan körningar. Det finns också en alternativ förklaring: i typer som samverkan och utanför syftet kräver kriterierna ofta skillens eget innehåll, till exempel vilka angränsande metoder som finns. En modell utan skill kan inte veta det. Mönstret kan alltså delvis spegla hur testet är konstruerat.
+Mönstret bygger på små grupper. Bara för ofullständigt underlag (14 mot 8 av 20 fall) och komplexa uppdrag (5 mot 11 av 25) är skillnaden större än några få fall, och fall kan byta utfall mellan körningar. Det finns också en alternativ förklaring: i typer som samverkan och utanför syftet kräver kriterierna ofta skillens eget innehåll, till exempel vilka angränsande metoder som finns. En modell utan skill kan känna till sådana metoder i allmänhet, men den har inte tillgång till projektets specifika metoder och kvalitetskrav. Mönstret kan alltså delvis spegla hur testet är konstruerat.
 
 ## Starka modeller vinner också – ibland mest
 
@@ -80,7 +80,7 @@ Figur 4. Effekten av skill på befintliga och tidigare osedda testfall, per mode
 
 Skillen höjde andelen godkända osedda fall med 28–36 procentenheter för alla fem modellerna, och effekten var statistiskt säkerställd för varje modell. Med skill var andelen godkända minst lika hög på de osedda fallen som på de befintliga. Det talar emot att resultaten bara speglar överanpassning. Men för Claude-modellerna var *effekten* mindre på de osedda fallen: för Opus 33 procentenheter mot 50 på de befintliga, för Haiku 28 mot 42. För de lokala modellerna var den ungefär lika stor.
 
-Två förbehåll är viktiga. Claude-modellerna klarade betydligt fler osedda fall redan utan skill (Opus 58 procent mot 37 procent på de befintliga), så de osedda fallen verkar ha varit lättare eller mindre beroende av skillens specifika innehåll. Och fallen skrevs utifrån samma metodbeskrivningar som metodtexterna själva bygger på. De prövar alltså om metoden generaliserar till nya frågor inom samma område, inte om den fungerar i verkliga ärenden. Det bör också sägas att flera av de 18 skills som testades tidigare har förbättrats mot sina befintliga testfall. De osedda fallen har däremot aldrig använts så, och det är därför de är det bästa måttet på hur metoden generaliserar.
+Två förbehåll är viktiga. Claude-modellerna klarade betydligt fler osedda fall redan utan skill (Opus 58 procent mot 37 procent på de befintliga), så de osedda fallen verkar ha varit lättare eller mindre beroende av skillens specifika innehåll. Och fallen skrevs utifrån samma metodbeskrivningar som metodtexterna själva bygger på. De prövar alltså om metoden generaliserar till nya frågor inom samma område, inte om den fungerar i verkliga ärenden. Det bör också sägas att flera av de 18 skills som testades tidigare har förbättrats mot sina befintliga testfall. De osedda fallen har däremot aldrig använts så, och det är därför de är det bästa mått vi har på hur metoden generaliserar.
 
 ## Vad som talar emot – och andra förklaringar
 

@@ -32,7 +32,7 @@ The distinction says something important about skills. A skill is the written fo
 
 The discussion of AI in the public sector is often framed as a procurement question: which model, which supplier, which licence. Model capability can be bought. Organization research gives reason to believe it is not enough.
 
-Cohen and Levinthal introduced the concept of *absorptive capacity*: an organization's ability to recognize the value of new knowledge, assimilate it and apply it. That ability builds on knowledge the organization already has.[@cohen] The concept was developed for firms and technological innovation, but the logic carries over. An organization that buys AI without its own ability to judge what a good answer is cannot judge when the tool gets it wrong either.
+Cohen and Levinthal introduced the concept of *absorptive capacity*: an organization's ability to recognize the value of new knowledge, assimilate it and apply it. That ability builds on knowledge the organization already has.[@cohen] The concept was developed for firms and technological innovation, but the logic carries over. An organization that buys AI without its own ability to judge what a good answer is will find it hard to judge when the tool gets it wrong.
 
 One of the most cited field experiments with generative AI in knowledge work makes the point concrete. Consultants given access to a language model produced work of about 30 percent higher quality on tasks within the model's capability. On a task outside it, those using AI were 19 percentage points less likely to reach the correct answer than those working without it.[@dellacqua] The boundary of what the model could do was uneven and not visible to the users.
 
@@ -48,7 +48,9 @@ The second, more often overlooked, is the *test cases*: descriptions of what a g
 
 The third is *traceability*: who changed what, why and on what basis. It makes it possible to hold people accountable and to understand afterwards why an answer turned out as it did.
 
-The organization does not need to own the model. It is a service that can be replaced. It is tempting to conclude that smaller organizations can choose cheaper models and compensate with better methods. The tests give some support for that, but not unlimited support. The local models remained clearly weaker even with method support, and the method support gave no less to the largest models than to the smallest.[@sv-bred]
+The organization does not need to own the model in the same way. It is replaceable in principle, but in practice a switch is rarely simple. Integrations with business systems, contracts and procurement, security and data-protection assessments, training and retesting all cost, and local hosting adds hardware, operations and expertise that the organization must provide itself. Supplier dependence can therefore be substantial even when the model is formally a service.[@opara] That is precisely why methods and test cases should exist in open formats and be independent of any particular model: they lower the cost of a switch and make it possible to test whether the switch is actually an improvement.
+
+It is tempting to conclude that smaller organizations can choose cheaper models and compensate with better methods. The tests give some support for that, but not unlimited support. The local models remained clearly weaker even with method support, and the method support gave no less to the largest models than to the smallest.[@sv-bred]
 
 ## A shared foundation and local knowledge
 
@@ -56,7 +58,7 @@ A working method for official memoranda, internal control or impact analysis is 
 
 That argues for a structure in two layers. The shared layer contains the method, the legal framework and the quality criteria. It can be formulated, tested and maintained jointly instead of being rebuilt in every organization. The local layer contains what applies only in a particular organization and can only be maintained there. The boundary between the layers needs to be explicit, so that a municipality can receive an updated shared method without losing its local additions.
 
-The EU's Interoperable Europe Act counts guidelines, conceptual frameworks and documented technical components as reusable solutions and encourages public bodies to prefer solutions without restrictive licensing terms.[@interop] The G20 has described digital public infrastructure as shared systems built on open standards.[@g20] Neither source is about method support for AI, but the idea carries over.
+The EU's Interoperable Europe Act counts guidelines, conceptual frameworks and documented technical components as reusable interoperability solutions, and it requires public bodies to prioritize solutions without restrictive licensing terms when they are equivalent to others. The regulation concerns cross-border digital services.[@interop] The G20 has described digital public infrastructure as shared systems built on open standards.[@g20] Neither source is about method support for AI, but the idea carries over.
 
 For a shared method to be maintained independently of any supplier, it must exist in an open format. Research on cloud services points to standardized formats as one of the most important protections against lock-in.[@opara] Agent Skills is such a format: a folder with a `SKILL.md` file and optional references, scripts and resources.[@agentskills] It was developed by Anthropic and has been published as an open specification.[@anthropic] The Model Context Protocol is a corresponding open protocol for connecting AI assistants to data and tools.[@mcp]
 
