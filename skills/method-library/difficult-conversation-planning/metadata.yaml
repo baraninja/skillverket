@@ -6,28 +6,27 @@ name:
 summary:
   sv: Förbered ett svårt samtal – vad som hände, känslor och identitet – med en öppning båda kan känna igen och frågor som låter den andra berätta, ärligt och utan manus för manipulation.
   en: Prepare a difficult conversation – what happened, feelings and identity – with an opening both can recognise and questions that let the other tell their story, honestly and without scripts for manipulation.
+description_sv: "Förbereder svåra samtal med modellen om de tre samtalen från boken Difficult Conversations (Stone, Patton och Heen, Harvard Negotiation Project): vad-hände-samtalet (fakta mot tolkning, avsikt mot effekt, bidrag i stället för skuld), känslosamtalet och identitetssamtalet. Skillen utgår från en lärande hållning som börjar i en neutral tredje berättelse och frågar efter den andres bild. Den använder icke-våldskommunikation (observation, känsla, behov, önskemål) som ett populärt komplement. Riktar sig till chefer, handläggare och kollegor. Lägen: snabb, standard och djup. Skillen skriver inga manus för att lura eller manipulera, ersätter inte HR i formella personalprocesser och hanterar inte trakasserier."
 category: method-library
 tags: [difficult conversations, svåra samtal, three conversations, de tre samtalen, feedback, kritik, besked, medarbetarsamtal, chef, handläggare, learning conversation, nonviolent communication, NVC, intent and impact, avsikt och effekt]
 audiences: [chefer, handlaggare, hr-specialister, medarbetare, projektledare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Jag ska ta upp med en medarbetare att hen ofta kommer för sent till möten. Hjälp mig förbereda samtalet.
-  - Hur förbereder jag samtalet med en brukare som inte fått det bistånd hen ansökt om?
-  - Help me plan a difficult conversation with a colleague who took credit for my work.
-  - Review my opening line for telling my team the project is cancelled.
+  - "Jag ska ta upp med en medarbetare att hen ofta kommer för sent till möten. Hjälp mig förbereda samtalet."
+  - "Hur förbereder jag samtalet med en brukare som inte fått det bistånd hen ansökt om?"
 inputs:
-  - Description of the situation and the other person by role, without names or identifying details
-  - The user's purpose and any decisions already made
-  - A draft plan or opening to review (optional)
+  - "Beskrivning av situationen och den andra personen med roll, utan namn eller identifierande uppgifter"
+  - "Användarens syfte och beslut som redan är fattade"
+  - "Ett utkast till plan eller inledning att granska (valfritt)"
 outputs:
-  - Conversation plan – purpose, what happened, feelings, identity, opening, key messages, questions, reactions, follow-up
-  - Who else should be involved
+  - "Samtalsplan med syfte, vad som hänt, känslor, identitet, inledning, huvudbudskap, frågor, reaktioner och uppföljning"
+  - "Vilka fler som bör involveras"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: medel
-  notes: Concerns personnel matters and conversations with citizens, and may involve sensitive personal data. The skill reminds users not to paste identifiable personal data, never scripts deception or manipulation, and refers formal personnel processes, harassment and threats to HR and the employer's procedures. Decisions in the exercise of public authority must follow the law.
+  notes: "Rör personalfrågor och samtal med medborgare och kan innehålla känsliga personuppgifter. Skillen påminner om att inte klistra in identifierbara personuppgifter, skriver aldrig manus för att lura eller manipulera och hänvisar formella personalprocesser, trakasserier och hot till HR och arbetsgivarens rutiner. Beslut inom myndighetsutövning ska följa lagen."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

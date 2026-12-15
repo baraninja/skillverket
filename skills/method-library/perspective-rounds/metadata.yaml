@@ -6,28 +6,27 @@ name:
 summary:
   sv: Strukturera ett möte eller en bedömning som perspektivrundor – fakta, värde, risker, känslor, idéer och process, ett i taget för alla – efter de Bonos metod med sex tänkande hattar.
   en: Structure a meeting or an assessment as perspective rounds – facts, value, risks, feelings, ideas and process, one at a time for everyone – based on de Bono's six-thinking-hats method.
+description_sv: "Skillen strukturerar en gruppdiskussion eller en enskild bedömning som perspektivrundor i stil med Edward de Bonos metod med sex tänkande hattar: fakta, värde, risker, känslor, nya idéer och process, ett perspektiv i taget för alla, i stället för debatt för och emot. Den planerar rundornas ordning och tidsåtgång för ett möte, genomför rundorna på ett förslag som användaren lämnar, eller gör om mötesanteckningar till en perspektivsammanfattning. Skillen beskriver metoden med egna ord och återger inget licensierat material av de Bono. Den strukturerar tänkandet men ersätter inte analys av belägg, orsaker eller risker och fattar inga beslut."
 category: method-library
 tags: [six thinking hats, sex tänkande hattar, de Bono, perspective rounds, perspektivrundor, meeting structure, mötesstruktur, facilitation, facilitering, group discussion, gruppdiskussion, bedömning av förslag]
 audiences: [chefer, projektledare, verksamhetsutvecklare, utredare, medarbetare, politiker]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Gå igenom förslaget om digital bokning från flera perspektiv, ett i taget.
-  - Gör en agenda med perspektivrundor för ledningsgruppens möte om omorganisationen.
-  - Run a six-hats-style review of this proposal.
-  - Our team keeps arguing about the new policy. Give us a structured way to discuss it.
+  - "Gå igenom förslaget om digital bokning från flera perspektiv, ett i taget."
+  - "Gör en agenda med perspektivrundor för ledningsgruppens möte om omorganisationen."
 inputs:
-  - The question, proposal or decision to look at
-  - Meeting context, participants and time (for workshop mode)
+  - "Frågan, förslaget eller beslutet som ska belysas"
+  - "Mötessammanhang, deltagare och tid (för workshopläget)"
 outputs:
-  - Perspective-by-perspective assessment with open questions and next step
-  - Session plan with order, timing and instructions per round
-  - Perspective summary of meeting notes
+  - "Bedömning perspektiv för perspektiv med öppna frågor och nästa steg"
+  - "Sessionsplan med ordning, tider och instruktioner per runda"
+  - "Perspektivsammanfattning av mötesanteckningar"
 capability:
   base: 1
   enhanced: 1
 risk:
   class: lag
-  notes: Structures discussion only; does not analyse evidence or decide. "Six Thinking Hats" and "Parallel Thinking" are trademarks claimed by Edward de Bono Ltd; the skill describes the method in its own words, reproduces no licensed material and is not endorsed by the rights holder. The skill id and display name avoid both trademarks.
+  notes: "Strukturerar bara diskussionen och analyserar inte belägg eller fattar beslut. ”Six Thinking Hats” och ”Parallel Thinking” är varumärken som Edward de Bono Ltd gör anspråk på. Skillen beskriver metoden med egna ord, återger inget licensierat material och är inte godkänd av rättighetshavaren. Skillens id och visningsnamn undviker båda varumärkena."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

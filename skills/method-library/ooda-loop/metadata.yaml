@@ -6,28 +6,27 @@ name:
 summary:
   sv: Använd Boyds OODA-loop med tonvikt på orientering för att pröva lägesbilden i snabbt föränderliga lägen, hitta var tid går förlorad och utvärdera hur en händelse hanterades.
   en: Use Boyd's OODA loop with the emphasis on orientation to test the situational picture in fast-changing situations, find where time is lost and review how an event was handled.
+description_sv: "Tillämpar John Boyds OODA-loop (observera, orientera, besluta, agera) på snabbt föränderliga lägen som krishantering, incidenter, störningar samt konkurrens- och säkerhetssammanhang. Skillen lägger tyngden där Boyd gjorde det, på orienteringen: den tolkning av läget som styr vad som observeras, beslutas och görs, och på att upptäcka när tolkningen måste ändras. Den gör den rådande bilden och dess antaganden tydliga, prövar bilden mot observationer som inte passar, hittar var tid går förlorad i kedjan och stödjer utvärderingar efteråt. Den rättar den vanliga förenklingen att den snabbaste loopen vinner. Skillen är en tankemodell och inget ramverk för krishantering. Den hänvisar till etablerade ramverk och planer, och till risk-och-sarbarhetsanalys för beredskap."
 category: method-library
 tags: [OODA, Boyd, observe orient decide act, orientering, lägesbild, situational picture, krisledning, crisis management, after-action review, utvärdering, incident response, DOODA, Brehmer, sensemaking, ledning]
 audiences: [chefer, utredare, analytiker, informationssakerhetsspecialister, projektledare, verksamhetsutvecklare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Använd OODA för att utvärdera hur vi hanterade vattenläckan i mars.
-  - Var i vår krisledning tappar vi tid – i lägesbilden eller i besluten?
-  - Explain the OODA loop properly – is it really just about speed?
-  - Use OODA to review our incident response timeline.
+  - "Använd OODA för att utvärdera hur vi hanterade vattenläckan i mars."
+  - "Var i vår krisledning tappar vi tid – i lägesbilden eller i besluten?"
 inputs:
-  - A description of an ongoing or past situation, with events and times if available
-  - The team's current picture of the situation (for live checks)
+  - "Beskrivning av ett pågående eller avslutat läge, med händelser och tider om de finns"
+  - "Gruppens nuvarande lägesbild (för kontroller under pågående händelse)"
 outputs:
-  - Explicit situational picture, assumptions, non-fitting observations and alternative interpretations
-  - After-action timeline by OODA stage with bottlenecks
-  - Lessons as routines
+  - "Tydlig lägesbild, antaganden, observationer som inte passar och alternativa tolkningar"
+  - "Tidslinje i efterhand per OODA-steg med flaskhalsar"
+  - "Lärdomar formulerade som rutiner"
 capability:
   base: 1
   enhanced: 1
 risk:
   class: lag
-  notes: Thinking and review support. Does not replace crisis plans, established frameworks for leadership and coordination, mandates or operational command; reviews are framed against what was known at the time and avoid blaming individuals.
+  notes: "Stöd för tänkande och utvärdering. Skillen ersätter inte krisplaner, etablerade ramverk för ledning och samordning, mandat eller operativ ledning. Utvärderingarna utgår från vad som var känt vid tillfället och undviker att peka ut individer."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

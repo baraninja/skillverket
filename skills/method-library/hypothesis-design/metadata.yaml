@@ -6,29 +6,28 @@ name:
 summary:
   sv: Gör förväntningar och mål till prövbara, falsifierbara hypoteser med mått, riktning, motutfall och en analysplan som skiljer prövande från utforskande analyser.
   en: Turn expectations and goals into testable, falsifiable hypotheses with measures, direction, a counter-outcome and an analysis plan that separates confirmatory from exploratory analyses.
+description_sv: "Gör forskningsfrågor, projektmål och förväntade effekter till prövbara, falsifierbara hypoteser: operationaliserade begrepp, population och jämförelse, riktning och minsta betydelsefulla effekt, nollhypotes och alternativhypotes, det utfall som skulle tala emot påståendet, hjälpantaganden och konkurrerande hypoteser. Skillen skiljer prövande från utforskande analyser med en förregistrering eller en daterad analysplan. Den granskar också om en rapports hypoteser verkligen har prövats eller formulerats efter att resultaten var kända (HARKing). Skillen väljer inte hela forskningsdesignen och kör inte statistiken, utan lämnar över till research-design-review, effektutvardering och statistisk-analys."
 category: method-library
 tags: [hypothesis, hypotes, falsifiability, falsifierbarhet, operationalisation, operationalisering, null hypothesis, nollhypotes, preregistration, förregistrering, analysplan, HARKing, Popper, confirmatory, exploratory]
 audiences: [utredare, analytiker, statistiker, forskare, verksamhetsutvecklare, projektledare, studenter]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Gör om målen i vår projektplan till hypoteser som faktiskt går att pröva.
-  - Hjälp mig skriva en analysplan med hypoteser innan vi beställer registerdata.
-  - Turn this research question into testable hypotheses with null and alternative.
-  - Which of these analyses are confirmatory and which are exploratory?
+  - "Gör om målen i vår projektplan till hypoteser som faktiskt går att pröva."
+  - "Hjälp mig skriva en analysplan med hypoteser innan vi beställer registerdata."
 inputs:
-  - Research question, project goals, theory of change or draft study plan
-  - Available or planned data (optional)
-  - A report or study whose hypotheses are to be reviewed (optional)
+  - "Forskningsfråga, projektmål, förändringsteori eller utkast till studieplan"
+  - "Tillgängliga eller planerade data (valfritt)"
+  - "En rapport eller studie vars hypoteser ska granskas (valfritt)"
 outputs:
-  - Hypothesis table with measures, direction, smallest important effect, counter-outcome and auxiliary assumptions
-  - Competing hypotheses and a confirmatory/exploratory split
-  - Analysis plan or preregistration draft (deep mode)
+  - "Hypotestabell med mått, riktning, minsta betydelsefulla effekt, motutfall och hjälpantaganden"
+  - "Konkurrerande hypoteser och en uppdelning i prövande och utforskande analys"
+  - "Analysplan eller utkast till förregistrering (djupt läge)"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: Planning support for studies and evaluations. Does not compute power or sample sizes without a tool; proposed measures and thresholds are labelled as proposals for the user to decide.
+  notes: "Planeringsstöd för studier och utvärderingar. Beräknar inte styrka eller urvalsstorlekar utan verktyg. Föreslagna mått och tröskelvärden markeras som förslag som användaren avgör."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

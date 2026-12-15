@@ -6,28 +6,27 @@ name:
 summary:
   sv: Strukturera den etiska prövningen av ett beslut eller förslag med flera perspektiv – konsekvenser, rättigheter och plikter, rättvisa, omsorg, dygd och offentliga värden – och visa var de stämmer överens och var de krockar, utan att fälla moraliska eller juridiska avgöranden.
   en: Structure the ethical deliberation on a decision or proposal using several lenses – consequences, rights and duties, justice, care, virtue and public-sector values – and show where they agree and conflict, without issuing moral or legal verdicts.
+description_sv: "Strukturerar den etiska avvägningen kring ett beslut, ett förslag eller en praxis med flera perspektiv: konsekvenser, plikter och rättigheter, rättvisa, omsorg, dygd och det gemensamma bästa (som i Markkula Centers ramverk), med principlism (Beauchamp och Childress) som tillämpat exempel. För offentlig förvaltning används dessutom offentliga värden som legalitet, objektivitet och opartiskhet samt likabehandling (regeringsformen 1 kap. 1 och 9 §§, statens gemensamma värdegrund). Skillen skiljer mellan fakta, rättsliga krav och värdefrågor, visar var perspektiven stämmer överens och var de krockar, söker alternativ som minskar konflikten och tillämpar prov på öppenhet och konsekvens. Tre lägen. Skillen fäller inga moraliska domar och ger inga juridiska råd, utan hänvisar till barnkonsekvensanalys, jamstalldhetsanalys och ai-riskbedomning där de passar."
 category: method-library
 tags: [ethics, etik, ethical reasoning, etisk analys, ethical dilemma, etiskt dilemma, värdekonflikt, value conflict, den statliga värdegrunden, public sector values, objektivitet, likabehandling, principlism, Markkula, fairness, rättvisa]
 audiences: [chefer, utredare, handlaggare, jurister, politiker, analytiker, verksamhetsutvecklare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Gör en etisk analys av förslaget att stänga två filialbibliotek.
-  - Är det etiskt försvarbart att använda besöksdata från appen för att planera hemtjänsten?
-  - Walk us through the ethical dimensions of prioritising waiting lists by predicted benefit.
-  - Is it ethical to require digital-only applications? Show the main value conflicts.
+  - "Gör en etisk analys av förslaget att stänga två filialbibliotek."
+  - "Är det etiskt försvarbart att använda besöksdata från appen för att planera hemtjänsten?"
 inputs:
-  - Description of the decision or proposal, the options and those affected (without personal data)
-  - Relevant facts, data and legal context known to the user (optional)
+  - "Beskrivning av beslutet eller förslaget, alternativen och de som berörs (utan personuppgifter)"
+  - "Relevanta fakta, data och rättsligt sammanhang som användaren känner till (valfritt)"
 outputs:
-  - Question, options, facts and gaps, legal pointers and stakeholders
-  - Lens-by-lens analysis and public-sector values, with agreements and conflicts
-  - Options that reduce the conflict, transparency/consistency/reversibility tests and open questions for the decision-maker
+  - "Frågan, alternativen, fakta och kunskapsluckor, rättsliga hänvisningar och intressenter"
+  - "Analys perspektiv för perspektiv och av offentliga värden, med överensstämmelser och konflikter"
+  - "Alternativ som minskar konflikten, prov på öppenhet, konsekvens och möjlighet att ångra samt öppna frågor till beslutsfattaren"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: medel
-  notes: The analysis may influence decisions about resources, people and rights. It structures deliberation and does not issue moral verdicts or legal advice; legal requirements are flagged for legal review and the decision remains with the accountable body. Users are asked not to paste personal data.
+  notes: "Analysen kan påverka beslut om resurser, människor och rättigheter. Den strukturerar avvägningen men fäller inga moraliska domar och ger inga juridiska råd. Rättsliga krav lyfts fram för juridisk prövning, och beslutet ligger kvar hos den ansvariga instansen. Användare ombeds att inte klistra in personuppgifter."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

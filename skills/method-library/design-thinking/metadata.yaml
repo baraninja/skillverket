@@ -6,28 +6,27 @@ name:
 summary:
   sv: Utveckla tjänster utifrån hur de som berörs faktiskt upplever dem – upptäck, definiera, utveckla och pröva prototyper – och kontrollera att slutsatserna bygger på det som faktiskt observerats.
   en: Develop services from how the people affected actually experience them – discover, define, develop and test prototypes – and check that conclusions rest on what was actually observed.
+description_sv: "Skillen planerar och stöder arbete med designtänkande och tjänstedesign: att upptäcka hur människor faktiskt upplever en tjänst, definiera problemet utifrån den kunskapen, utveckla många idéer, prototypa billigt och pröva med riktiga användare. Arbetet följer Dubbeldiamanten med öppnande och avgränsande faser (Design Council, CC BY 4.0). Skillen gör om forskningsanteckningar till insikter och ”hur kan vi”-frågor, planerar upptäckts- och prototyptester och granskar om slutsatserna från en designsprint bygger på det som observerats. Metoden har rötter hos Simon, Rowe och Buchanan, medan de populära IDEO- och d.school-versionerna är praktik med begränsad evidens och känd kritik. Skillen ersätter inte juridisk prövning, konsekvensbedömning eller politisk prioritering."
 category: method-library
 tags: [design thinking, designtänkande, service design, tjänstedesign, Double Diamond, dubbeldiamanten, human-centred design, människocentrerad design, prototyping, prototyp, user research, användarinsikt, how might we, design sprint, användarresa]
 audiences: [verksamhetsutvecklare, projektledare, digitaliseringsstrateger, chefer, utredare, kommunikatorer]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Hur kan vi använda designtänkande för att göra om vår e-tjänst för bygglov?
-  - Gör om de här intervjuanteckningarna till insikter och "hur kan vi"-frågor.
-  - Plan a design thinking process for redesigning our patient discharge information.
-  - Review our design sprint – does the problem statement follow from what we observed?
+  - "Hur kan vi använda designtänkande för att göra om vår e-tjänst för bygglov?"
+  - "Gör om de här intervjuanteckningarna till insikter och \"hur kan vi\"-frågor."
 inputs:
-  - Description of the service, problem and people affected
-  - Research notes, sprint outputs or prototype results (optional)
+  - "Beskrivning av tjänsten, problemet och de som berörs"
+  - "Forskningsanteckningar, resultat från sprintar eller prototyptester (valfritt)"
 outputs:
-  - Discovery, prototype and test plans
-  - Insights traced to evidence and "how might we" questions
-  - Sprint review with gaps and missing groups
+  - "Planer för upptäckt, prototyper och tester"
+  - "Insikter med spårbarhet till underlaget och ”hur kan vi”-frågor"
+  - "Sprintgranskning med luckor och saknade grupper"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: Design support. Separates observation from interpretation, never invents user quotes or findings, flags accessibility, equal treatment and legal review. Prototype tests do not settle rights or prioritisation. Double Diamond is CC BY 4.0 (Design Council) – credit when used.
+  notes: "Designstöd. Skillen skiljer observation från tolkning, hittar aldrig på användarcitat eller resultat och uppmärksammar tillgänglighet, likabehandling och behov av juridisk prövning. Prototyptester avgör inte rättigheter eller prioriteringar. Dubbeldiamanten är CC BY 4.0 (Design Council) och ska anges som källa vid användning."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

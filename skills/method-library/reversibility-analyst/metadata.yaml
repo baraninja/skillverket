@@ -6,28 +6,27 @@ name:
 summary:
   sv: Bedöm hur svårt det är att backa från ett beslut – för organisationen och för dem som berörs – och anpassa utredning, förankring och utformning efter svaret.
   en: Judge how hard it is to back out of a decision – for the organisation and for those affected – and fit analysis, consultation and design to the answer.
+description_sv: "Bedömer hur svårt, kostsamt och långsamt det vore att göra ett beslut ogjort: kostnad och tid för att backa, skada under tiden, permanenta förluster och inlåsningar (fysiska, juridiska, ekonomiska, relationella och kunskapsmässiga), vem som bär dem och hur mycket som lärs genom att vänta. Resultatet används för att anpassa beslutsprocessen (snabb och delegerad för reversibla beslut, grundlig, förankrad och stegvis för irreversibla) och för att utforma om beslut så att de blir mer reversibla. Skillen bygger på ekonomisk teori om irreversibilitet och optionsvärde och på tumregeln om enkelriktade och dubbelriktade dörrar, som hålls isär. Den ändrar inte vem som har mandatet och ersätter inte krav på risk- eller konsekvensbedömningar."
 category: method-library
 tags: [reversibility, reversibilitet, irreversibility, oåterkallelig, one-way door, two-way door, envägsdörr, option value, optionsvärde, real options, precautionary principle, försiktighetsprincipen, pilot, etappvis, lock-in, inlåsning]
 audiences: [chefer, utredare, analytiker, projektledare, verksamhetsutvecklare, politiker]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Hur reversibelt är beslutet att lägga ner fritidsgården?
-  - Behöver det här beslutet gå till ledningsgruppen, eller kan vi pröva oss fram?
-  - Is this a one-way or a two-way door decision?
-  - We're too slow with small decisions. How do we sort which ones need the full process?
+  - "Hur reversibelt är beslutet att lägga ner fritidsgården?"
+  - "Behöver det här beslutet gå till ledningsgruppen, eller kan vi pröva oss fram?"
 inputs:
-  - The decision and its options
-  - What is known about costs, contracts, assets and those affected (optional)
+  - "Beslutet och dess alternativ"
+  - "Vad som är känt om kostnader, avtal, tillgångar och berörda (valfritt)"
 outputs:
-  - Reversibility profile per option, including permanent losses and who bears them
-  - Cost of waiting
-  - Recommended process level and ways to make the decision more reversible
+  - "Reversibilitetsprofil per alternativ, inklusive permanenta förluster och vem som bär dem"
+  - "Kostnaden för att vänta"
+  - "Rekommenderad processnivå och sätt att göra beslutet mer reversibelt"
 capability:
   base: 1
   enhanced: 1
 risk:
   class: lag
-  notes: Thinking support for fitting the decision process. Does not change mandates, delegation or required consultation and assessments; highlights irreversibility for affected individuals.
+  notes: "Tankestöd för att anpassa beslutsprocessen. Ändrar inte mandat, delegation eller krav på samråd och bedömningar. Lyfter fram irreversibilitet för berörda individer."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

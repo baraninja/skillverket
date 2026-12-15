@@ -6,28 +6,28 @@ name:
 summary:
   sv: Skriv, granska eller handled en A3 som på ett ark berättar hela förloppet från nuläge och orsaker till motåtgärder och uppföljning, och använd den i dialog enligt PDCA.
   en: Draft, review or coach a one-page A3 that tells the whole story from current condition and causes to countermeasures and follow-up, and use it in dialogue following PDCA.
+description_sv: "Stödjer A3-problemlösning enligt Toyotas tradition (Shook 2008; Sobek och Smalley 2008). Skillen skriver utkast, granskar eller coachar en A3 på ett ark som berättar förloppet från bakgrund och nuläge via mål, orsaksanalys och motåtgärder till plan och uppföljning. Den kontrollerar att varje ruta följer logiskt av den förra och stödjer den handledande dialog där A3:n prövas med frågor före beslut, som en del av en PDCA-cykel. Rotorsaksanalys för allvarliga eller återkommande problem hör till rotorsaksanalys, och kartläggning av hela processer till processkartlaggning."
 category: method-library
 tags: [A3, A3 thinking, A3-tänkande, A3-rapport, PDCA, PDSA, lean, Toyota, problem solving, problemlösning, förbättringsarbete, countermeasures, motåtgärder, coaching, handledning, kvalitetsutveckling]
 audiences: [verksamhetsutvecklare, kvalitetsutvecklare, chefer, projektledare, medarbetare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Hjälp mig skriva en A3 om att handläggningstiden för färdtjänst har ökat.
-  - Granska min A3 – hänger motåtgärderna ihop med orsakerna?
-  - Vilka frågor ska jag ställa som handledare till en medarbetare som skrivit en A3?
-  - Draft an A3 for reducing missed hand-offs between night and day shifts.
+  - "Hjälp mig skriva en A3 om att handläggningstiden för färdtjänst har ökat."
+  - "Granska min A3 – hänger motåtgärderna ihop med orsakerna?"
+  - "Vilka frågor ska jag ställa som handledare till en medarbetare som skrivit en A3?"
 inputs:
-  - Problem description, or a draft A3 to review
-  - Facts and data about the current condition (optional but important)
+  - "Problembeskrivning eller ett utkast till A3 som ska granskas"
+  - "Fakta och data om nuläget (valfritt men viktigt)"
 outputs:
-  - A3 draft in text with placeholders and a list of facts to collect
-  - Box-by-box review with logical-flow check, top three improvements and status
-  - Coaching questions per box
+  - "A3-utkast i textform med platshållare och en lista över fakta som behöver samlas in"
+  - "Granskning ruta för ruta med kontroll av det logiska flödet, de tre viktigaste förbättringarna och status"
+  - "Coachande frågor för varje ruta"
 capability:
   base: 1
   enhanced: 1
 risk:
   class: lag
-  notes: Improvement support for bounded operational problems. Does not replace going to see, dialogue with those affected or formal incident analysis; countermeasures are tests to be followed up.
+  notes: "Förbättringsstöd för avgränsade verksamhetsproblem. Ersätter inte att gå och se på plats, dialog med dem som berörs eller formell incidentanalys. Motåtgärderna är försök som ska följas upp."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

@@ -6,28 +6,27 @@ name:
 summary:
   sv: Pröva en budget, tidsplan eller prognos mot hur det faktiskt gick för jämförbara projekt – välj och jämför referensklasser, använd verkliga utfall och visa hur mycket svaret beror på valet av jämförelse.
   en: Test a budget, timeline or forecast against what actually happened in comparable projects – choose and compare reference classes, use real outcomes and show how much the answer depends on the comparison chosen.
+description_sv: "Tillämpar referensklassprognos, utifrånperspektivet (Kahneman och Tversky 1979; Lovallo och Kahneman 2003; Flyvbjerg 2006, 2008), på uppskattningar av kostnad, tid, användning eller nytta. Skillen definierar vad som prognostiseras och från vilken utgångspunkt, noterar innanförperspektivet, jämför tänkbara referensklasser, hittar eller efterfrågar utfallsfördelningen, justerar mot klassen i proportion till hur förutsägbart området är och visar hur mycket svaret beror på vald klass. Den skiljer optimismbias från strategisk missvisning och redovisar kritiken mot megaprojektens järnlag. Skillen hittar aldrig på basfrekvenser, utan ber om data eller visar var de finns. Tre lägen. Den är inte statistisk tidsserieprognos (se prognosmetodik) eller biasgranskning av ett helt beslut (se cognitive-bias-reviewer)."
 category: method-library
 tags: [reference class forecasting, referensklassprognos, outside view, utifrånperspektiv, base rate, basnivå, planning fallacy, planeringsmisstaget, optimism bias, Flyvbjerg, Kahneman, budget, tidsplan, kostnadsöverskridande, cost overrun]
 audiences: [projektledare, ekonomer, utredare, analytiker, chefer, upphandlare, politiker]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Är 24 månader från beslut till invigning realistiskt för vår nya skola? Gör en referensklassprognos.
-  - Hur ska vi välja jämförbara projekt för att pröva budgeten för det nya verksamhetssystemet?
-  - Our IT team says the migration will take six months. What would the outside view say?
-  - Which reference class should we use for this infrastructure cost estimate?
+  - "Är 24 månader från beslut till invigning realistiskt för vår nya skola? Gör en referensklassprognos."
+  - "Hur ska vi välja jämförbara projekt för att pröva budgeten för det nya verksamhetssystemet?"
 inputs:
-  - The estimate to test, its basis and the decision it informs
-  - Outcome data for completed comparable projects (own records or checked sources)
+  - "Den uppskattning som ska prövas, dess underlag och det beslut den ska informera"
+  - "Utfallsdata för genomförda jämförbara projekt (egna uppgifter eller kontrollerade källor)"
 outputs:
-  - Defined target and baseline, inside view and candidate reference classes
-  - Distribution, positioning and adjusted range when data allow – otherwise a data plan
-  - Sensitivity to class choice, incentive check and update triggers
+  - "Definierat prognosobjekt och utgångspunkt, innanförperspektiv och tänkbara referensklasser"
+  - "Fördelning, placering och justerat intervall när data räcker, annars en dataplan"
+  - "Känslighet för valet av klass, incitamentskontroll och triggers för omprövning"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: General analytical support for estimates. Never invents base rates; figures come from the user's data or checked sources. The choice of acceptable risk level and the budget decision remain with the accountable body.
+  notes: "Allmänt analysstöd för uppskattningar. Hittar aldrig på basfrekvenser, utan siffrorna kommer från användarens data eller kontrollerade källor. Valet av acceptabel risknivå och budgetbeslutet ligger kvar hos det ansvariga organet."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

@@ -6,28 +6,27 @@ name:
 summary:
   sv: Granska om en texts påståenden bärs av sina belägg och om säkerheten i formuleringarna är rätt avvägd – med Toulmins argumentmodell och kalibrerade sannolikhetsord.
   en: Review whether a text's claims are supported by its evidence and whether the certainty of the wording is calibrated – using Toulmin's argument model and calibrated likelihood terms.
+description_sv: "Skillen granskar om en text hävdar lagom mycket. Den kopplar varje central slutsats till sina grunder, sitt ofta outtalade stöd (warrant) och sin reservation (qualifier) enligt Toulmins argumentmodell, bedömer hur starkt stödet är och kontrollerar om formuleringarnas säkerhet motsvarar det: för starkt, för svagt eller väl avvägt. Den kontrollerar att osäkerhetsord används konsekvent och att sannolikhet och tillförlitlighet hålls isär, och kan införa en kalibrerad sannolikhetsskala (ICD 203, UK Probability Yardstick, IPCC) med intervall. Skillen ger konkreta omformuleringar. Det finns tre lägen: snabb kalibreringskontroll, standardgranskning och djupgranskning med argumentkartor. Den kontrollerar inte fakta mot källor (faktagranskning) och graderar inte ett forskningsunderlag (evidensgradering)."
 category: method-library
 tags: [epistemic review, epistemisk granskning, calibration, kalibrering, Toulmin, claim, evidence, belägg, warrant, uncertainty, osäkerhet, likelihood, sannolikhet, confidence, tilltro, overclaiming, beslutsunderlag]
 audiences: [utredare, analytiker, statistiker, forskare, chefer, kommunikatorer]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Granska om slutsatserna i utvärderingen är för starkt formulerade i förhållande till underlaget.
-  - Är osäkerhetsorden i rapporten konsekventa? Föreslå en skala.
-  - Is this briefing overclaimed? Quick calibration check please.
-  - Map the key argument in this paper with Toulmin's model.
+  - "Granska om slutsatserna i utvärderingen är för starkt formulerade i förhållande till underlaget."
+  - "Är osäkerhetsorden i rapporten konsekventa? Föreslå en skala."
 inputs:
-  - Text to review (report, evaluation, decision paper, briefing)
-  - Intended audience and stakes (optional)
+  - "Text att granska (rapport, utvärdering, beslutsunderlag, underlag för föredragning)"
+  - "Avsedd målgrupp och vad som står på spel (valfritt)"
 outputs:
-  - Claim table with grounds, warrant, strength of support and calibration verdict
-  - Rewording for over- and underclaimed claims
-  - Uncertainty-language audit and, if needed, a proposed likelihood scale
+  - "Påståendetabell med grunder, stöd, hur starkt stödet är och kalibreringsutlåtande"
+  - "Omformuleringar för påståenden som är för starkt eller för svagt formulerade"
+  - "Granskning av osäkerhetsspråket och vid behov förslag till sannolikhetsskala"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: Review support for decision papers. Judges support offered in the text, not factual truth; hands over to fact-checking and evidence grading.
+  notes: "Granskningsstöd för beslutsunderlag. Skillen bedömer det stöd som texten ger, inte om innehållet är sant, och lämnar över till faktagranskning och evidensgradering."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

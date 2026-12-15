@@ -6,28 +6,28 @@ name:
 summary:
   sv: Granska texter, analyser och diagram för klarhet, verklig förståelse och intellektuell ärlighet – med konkreta omskrivningar i tre lägen.
   en: Review texts, analyses and charts for clarity, real understanding and intellectual honesty – with concrete rewrites in three modes.
+description_sv: "Granskar rapporter, analyser, presentationer, datavisualiseringar och argument för klarhet, verklig förståelse och intellektuell ärlighet, med granskningsprinciper hämtade från Richard Feynman: skillnaden mellan att känna till namnet på något och att veta något, att förklara på grundnivå som test av förståelse och att redovisa vad som skulle kunna göra en slutsats fel. Skillen fångar skenbar förståelse (jargong som döljer förvirring), skenbar precision (siffror som imponerar i stället för att informera) och skenbar komplexitet, och ger konkreta omskrivningar. Tre lägen: konstruktivt (standard), skoningslöst och snabbkoll. Förklaringar förenklas men aldrig påståendet, och de distinktioner som experter behöver bevaras."
 category: method-library
 tags: [Feynman, clarity, klarhet, intellectual honesty, intellektuell ärlighet, jargon, fake precision, review, granskning, feedback, rapportgranskning, remissvar]
 audiences: [utredare, analytiker, kommunikatorer, chefer, forskare, medarbetare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Granska det här utkastet till nämndrapport – är det begripligt för politikerna?
-  - Ge mig brutal feedback på den här sammanfattningen.
-  - Snabb koll – kan jag skicka det här PM:et?
-  - Review this policy brief for jargon and fake precision.
+  - "Granska det här utkastet till nämndrapport – är det begripligt för politikerna?"
+  - "Ge mig brutal feedback på den här sammanfattningen."
+  - "Snabb koll – kan jag skicka det här PM:et?"
 inputs:
-  - Text, presentation, chart description or analysis to review
-  - Intended audience (optional)
+  - "Text, presentation, diagrambeskrivning eller analys som ska granskas"
+  - "Avsedd målgrupp (valfritt)"
 outputs:
-  - Findings by level (clarity, substance, structure, visualisations) with quoted passages
-  - Concrete rewrites and the three most important improvements
-  - Status for quick checks
+  - "Iakttagelser per nivå (klarhet, innehåll, struktur, visualiseringar) med citerade avsnitt"
+  - "Konkreta omskrivningar och de tre viktigaste förbättringarna"
+  - "Status vid snabbkoll"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: General review support. The review does not verify facts; it flags where fact-checking is needed. Rewrites must not change the meaning of claims.
+  notes: "Allmänt granskningsstöd. Granskningen verifierar inte fakta men pekar ut var faktakontroll behövs. Omskrivningar får inte ändra påståendenas innebörd."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

@@ -6,29 +6,28 @@ name:
 summary:
   sv: Analysera varför samma problem kommer tillbaka – skilj uttalad teori från teori-i-bruk, enkelloop från dubbelloop och pröva de styrande variablerna.
   en: Analyse why the same problems return – separate espoused theory from theory-in-use, single loop from double loop, and test the governing variables.
+description_sv: "Tillämpar Argyris och Schöns handlingsteori som analysperspektiv på en konkret organisatorisk situation. Skillen skiljer uttalad teori från teori-i-bruk, klassificerar tidigare åtgärder som enkelloop (att rätta handlingar inom givna mål och normer) eller dubbelloop (att ifrågasätta de styrande variablerna), identifierar defensiva rutiner och ämnen som inte går att tala om, undersöker deuterolärande (hur organisationen lär sig att lära) och redovisar vad perspektivet visar och döljer. Tre lägen: snabb klassificering, standardanalys och djupanalys. Skillen analyserar organisatoriska mönster och aldrig enskilda personer. Den diagnostiserar inte en kultur, bedömer inte medarbetare och ersätter inte dialog med dem som berörs."
 category: method-library
 tags: [double-loop learning, dubbelloopslärande, single-loop learning, enkelloopslärande, Argyris, Schön, theory-in-use, teori-i-bruk, espoused theory, uttalad teori, defensive routines, försvarsrutiner, deutero-learning, organisatoriskt lärande, organizational learning]
 audiences: [chefer, verksamhetsutvecklare, kvalitetsutvecklare, utredare, hr-specialister, analytiker]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Vi gör nya handlingsplaner efter varje tillsyn men samma brister kommer tillbaka. Gör en analys med dubbelloopslärande.
-  - Är våra åtgärder efter avvikelserna enkelloop eller dubbelloop?
-  - Our lessons-learned reports never change anything. Analyse this with double-loop learning.
-  - Which governing variables keep this pattern in place?
+  - "Vi gör nya handlingsplaner efter varje tillsyn men samma brister kommer tillbaka. Gör en analys med dubbelloopslärande."
+  - "Är våra åtgärder efter avvikelserna enkelloop eller dubbelloop?"
 inputs:
-  - Description of a recurring problem and the actions taken so far (anonymised)
-  - Relevant policy texts, action plans or evaluation findings (optional)
+  - "Beskrivning av ett återkommande problem och de åtgärder som hittills vidtagits (avidentifierad)"
+  - "Relevanta styrdokument, åtgärdsplaner eller utvärderingsresultat (valfritt)"
 outputs:
-  - Espoused theory compared with inferred theory-in-use
-  - Classification of past actions as single or double loop
-  - Governing variables, signals of defensive routines and double-loop questions
-  - What the lens reveals and hides, and how to test the inferences
+  - "Uttalad teori jämförd med den härledda teorin-i-bruk"
+  - "Klassificering av tidigare åtgärder som enkelloop eller dubbelloop"
+  - "Styrande variabler, signaler på defensiva rutiner och dubbelloopsfrågor"
+  - "Vad perspektivet visar och döljer, och hur slutsatserna kan prövas"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: General analytical support about organisational patterns. Theory-in-use is presented as inference; the skill does not assess individuals and asks for anonymised material.
+  notes: "Allmänt analysstöd om organisatoriska mönster. Teorin-i-bruk presenteras som en slutsats som dragits utifrån underlaget. Skillen bedömer inte individer och ber om avidentifierat material."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

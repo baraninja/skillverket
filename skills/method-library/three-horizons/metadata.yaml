@@ -6,30 +6,30 @@ name:
 summary:
   sv: Kartlägg en omställning som tre samtidiga mönster – dagens system, det framväxande och innovationerna däremellan – och gör om kartan till vad som ska bevaras, fasas ut, skyddas och skalas upp.
   en: Map a transformation as three coexisting patterns – today's system, the emerging one and the innovations in between – and turn the map into what to keep, phase out, protect and scale up.
+description_sv: "Tillämpar arbetssättet Tre horisonter (Sharpe, Hodgson med kollegor, International Futures Forum) på en omställningsfråga. Skillen kartlägger dagens dominerande mönster och var det förlorar passform (H1), det framväxande mönster som kan efterträda det och dess framtidsfickor i nuet (H3) samt innovationerna däremellan, sorterade i dem som öppnar vägen till H3 (H2+) och dem som absorberas av H1 (H2-). Kartan görs sedan om till vad som ska behållas, fasas ut, skyddas och skalas upp, med tecken att följa. Lägena snabb, standard och workshop. Skillen är inte McKinseys tre tillväxthorisonter (en företagsportföljmodell med samma namn) och inte en prognos eller tidtabell."
 category: method-library
 tags: [three horizons, tre horisonter, H1 H2 H3, transformation, omställning, foresight, framtidsanalys, strategi, innovation, pockets of the future, International Futures Forum, workshop]
 audiences: [utredare, analytiker, chefer, politiker, verksamhetsutvecklare, projektledare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Hjälp oss göra en tre horisonter-analys av omställningen till nära vård.
-  - Är våra digitaliseringsprojekt H2+ eller H2–?
-  - Planera en workshop med tre horisonter för förvaltningsledningen.
-  - Map our transition to a circular economy with the three horizons framework.
+  - "Hjälp oss göra en tre horisonter-analys av omställningen till nära vård."
+  - "Är våra digitaliseringsprojekt H2+ eller H2–?"
+  - "Planera en workshop med tre horisonter för förvaltningsledningen."
 inputs:
-  - The transformation question or system
-  - Current initiatives, pilots and strategy material (optional)
-  - Participants and setting, for workshop mode (optional)
+  - "Omställningsfrågan eller systemet"
+  - "Pågående initiativ, piloter och strategimaterial (valfritt)"
+  - "Deltagare och sammanhang, för workshopläget (valfritt)"
 outputs:
-  - Three-horizons map with H1, H3 and H2 innovations judged H2+ or H2– with reasons
-  - Tensions and dilemmas between the horizons
-  - Keep / phase out / protect / scale up, with signs to watch
-  - Workshop facilitation plan
+  - "Karta över tre horisonter med H1, H3 och H2-innovationer bedömda som H2+ eller H2- med motiveringar"
+  - "Spänningar och dilemman mellan horisonterna"
+  - "Behålla, fasa ut, skydda och skala upp, med tecken att följa"
+  - "Plan för facilitering av workshop"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: General foresight support. The map rests on the participants' judgements and is not a forecast or plan; decisions on what to phase out are taken by accountable people in the normal way.
+  notes: "Allmänt stöd för framtidsanalys. Kartan vilar på deltagarnas bedömningar och är varken en prognos eller en plan. Beslut om vad som ska fasas ut fattas av ansvariga personer på vanligt sätt."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

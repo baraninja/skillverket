@@ -6,29 +6,28 @@ name:
 summary:
   sv: Specificera en avvikelse med okänd orsak genom att ställa det som är mot det som inte är, ta fram särdrag och förändringar och pröva tänkbara orsaker mot alla fakta innan den mest sannolika verifieras.
   en: Specify a deviation with unknown cause by setting what is against what is not, drawing out distinctions and changes and testing possible causes against all the facts before the most probable one is verified.
+description_sv: "Skillen specificerar en avvikelse med okänd orsak med är/är-inte-logik från Kepner-Tregoe-traditionen, beskriven allmänt. Avvikelsen formuleras, det som ÄR påverkat ställs mot den närmaste jämförbara situation som INTE är det, uppdelat på vad, var, när och omfattning, särdrag och förändringar lyfts fram, tänkbara orsaker härleds och var och en prövas mot hela specifikationen innan den mest sannolika verifieras. Den passar när något som tidigare fungerat har börjat fallera och orsaken är okänd, eller när många gissningar konkurrerar. Skillen är inte knuten till Kepner-Tregoe, Inc. och återger inte företagets arbetsblad. Den finner den specifika orsaken till en avvikelse, medan orsaker på systemnivå och allvarliga händelser hör till rotorsaksanalys."
 category: method-library
 tags: [problem specification, problemspecifikation, is is not, är är inte, Kepner-Tregoe tradition, problem analysis, felsökning, troubleshooting, deviation, avvikelse, distinctions, changes, cause testing, orsaksprövning, IT-störning, felaktiga utbetalningar]
 audiences: [verksamhetsutvecklare, kvalitetsutvecklare, analytiker, chefer, handlaggare, informationssakerhetsspecialister]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Hjälp mig specificera problemet med de felaktiga fakturorna med är/är inte innan vi gissar orsaker.
-  - Vi tror att felen beror på det nya systemet. Pröva det mot fakta.
-  - Do an is / is not specification for our recurring login failures.
-  - Which of these three suspected causes fits all the facts?
+  - "Hjälp mig specificera problemet med de felaktiga fakturorna med är/är inte innan vi gissar orsaker."
+  - "Vi tror att felen beror på det nya systemet. Pröva det mot fakta."
 inputs:
-  - Description of the deviation and the expected standard
-  - Facts about where, when and how much the problem occurs and does not occur
-  - Suspected causes (optional)
+  - "Beskrivning av avvikelsen och den förväntade standarden"
+  - "Fakta om var, när och hur mycket problemet förekommer och inte förekommer"
+  - "Misstänkta orsaker (valfritt)"
 outputs:
-  - Deviation statement and is / is not specification with status per entry
-  - Distinctions, changes and cause-testing table
-  - Most probable cause with assumptions and a verification plan
+  - "Avvikelseformulering och är/är-inte-specifikation med status per post"
+  - "Särdrag, förändringar och tabell för prövning av orsaker"
+  - "Den mest sannolika orsaken med antaganden och en plan för verifiering"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: Diagnostic support for operational problems. The result is a hypothesis to verify, not a finding of fault; names functions and conditions, not individuals. Not affiliated with Kepner-Tregoe, Inc.
+  notes: "Diagnosstöd för driftproblem. Resultatet är en hypotes att verifiera, inte ett konstaterande av fel, och pekar ut funktioner och förhållanden, inte individer. Skillen är inte knuten till Kepner-Tregoe, Inc."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

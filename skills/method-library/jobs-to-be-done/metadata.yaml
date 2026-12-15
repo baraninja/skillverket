@@ -6,28 +6,27 @@ name:
 summary:
   sv: Förstå varför människor väljer, byter eller avstår från en tjänst genom att formulera vilket framsteg de försöker göra i sin situation och vad som driver eller hindrar ett byte.
   en: Understand why people choose, switch or abandon a service by stating the progress they are trying to make in their situation and what drives or blocks a switch.
+description_sv: "Tillämpar tänkandet kring jobs-to-be-done för att förstå varför människor väljer, byter till, överger eller aldrig börjar använda en tjänst: det framsteg de försöker göra i en viss situation, med funktionella, sociala och känslomässiga dimensioner, vad de annars anlitar för samma uppgift (inklusive genvägar och att inte göra något alls) och krafterna knuffa, dra, oro och vana. Skillen planerar bytesintervjuer om verkliga tidigare beslut, gör om intervjuanteckningar till jobbformuleringar och anpassar ramverket till offentliga tjänster: vad försöker invånaren få gjort? Det är en populär modell med huvudsakligen fallbaserat stöd och den ersätter inte forskning om effekter, jämlikhet eller rättigheter."
 category: method-library
 tags: [jobs to be done, JTBD, Christensen, Moesta, Ulwick, switch interview, job story, forces of progress, användarbehov, tjänsteutveckling, invånarperspektiv, service design, innovation]
 audiences: [verksamhetsutvecklare, digitaliseringsstrateger, projektledare, chefer, kommunikatorer, utredare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Vilket jobb försöker föräldrar få gjort när de ansöker om förskoleplats?
-  - Planera intervjuer med invånare som slutade använda vår e-tjänst.
-  - Turn these interview notes into job statements with functional, social and emotional sides.
-  - Why do members cancel – what job were they hiring us for?
+  - "Vilket jobb försöker föräldrar få gjort när de ansöker om förskoleplats?"
+  - "Planera intervjuer med invånare som slutade använda vår e-tjänst."
 inputs:
-  - Description of the service and the behaviour to understand
-  - Interview notes or other user material (optional)
+  - "Beskrivning av tjänsten och det beteende som ska förstås"
+  - "Intervjuanteckningar eller annat användarmaterial (valfritt)"
 outputs:
-  - Job statements (hypotheses or traced to interviews)
-  - Competing solutions and forces of progress
-  - Switch-interview plan and design implications
+  - "Jobbformuleringar (hypoteser eller spårade till intervjuer)"
+  - "Konkurrerande lösningar och framstegets krafter"
+  - "Plan för bytesintervjuer och konsekvenser för utformningen"
 capability:
   base: 1
   enhanced: 1
 risk:
   class: lag
-  notes: Popular model with mainly case-based support. Job statements are labelled as hypotheses unless traced to material; no invented users or quotes. In public services, eligibility and rights do not follow user preference. "Outcome-Driven Innovation" is a registered trademark of Strategyn and is not reproduced.
+  notes: "Populär modell med huvudsakligen fallbaserat stöd. Jobbformuleringar markeras som hypoteser om de inte kan spåras till underlag. Inga påhittade användare eller citat. I offentliga tjänster styrs behörighet och rättigheter inte av användarnas önskemål. ”Outcome-Driven Innovation” är ett registrerat varumärke som tillhör Strategyn och återges inte."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

@@ -6,29 +6,29 @@ name:
 summary:
   sv: Granska hur ett beslut eller en rekommendation har tagits fram och peka ut signaler som ökar risken för kända tankefel – förankring, bekräftelsebias, överoptimism, sänkta kostnader, grupptänkande och brus – med konkreta åtgärder i beslutsprocessen.
   en: Review how a decision or recommendation was produced and point out signals that raise the risk of known judgement errors – anchoring, confirmation, over-optimism, sunk costs, groupthink and noise – with concrete process measures.
+description_sv: "Granskar en beslutsprocess, rekommendation eller beslutspromemoria utifrån kända riskmönster i forskningen om bedömning och beslut: förankring, bekräftelsebias, övermod och planeringsmisstaget, sänkta kostnader, grupptänkande, egenintresse, slående analogier, förlustaversion och brus. Varje mönster kopplas till observerbara signaler i underlaget, och skillen föreslår konkreta åtgärder för att motverka bias och förbättra beslutshygienen, till exempel oberoende bedömningar, referensklasser, att pröva motsatsen och kriterier före alternativ. Granskningen bygger på beslutskvalitetsgranskningen av Kahneman, Lovallo och Sibony och på skillnaden mellan bias och brus hos Kahneman, Sibony och Sunstein, och skillen är öppen med att många resultat är svåra att replikera och att träning mot bias har begränsad överföring. Lägen: snabb, standard och djup. Skillen kan inte avgöra med säkerhet om en text innehåller bias och ställer inga diagnoser på individer. Den granskar processer, inte personer."
 category: method-library
 tags: [cognitive bias, kognitiv bias, kognitiva fällor, heuristics and biases, anchoring, förankring, confirmation bias, bekräftelsebias, planning fallacy, planeringsfelslut, sunk cost, groupthink, grupptänkande, noise, brus, decision hygiene, debiasing, beslutskvalitet]
 audiences: [chefer, utredare, analytiker, projektledare, politiker, hr-specialister, handlaggare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Finns det risk för kognitiva fällor i det här beslutsunderlaget om ny skolorganisation?
-  - Snabb koll – har vi förankrat oss i den första kostnadsberäkningen?
-  - Check this investment recommendation for bias before the board approves it.
-  - Våra handläggare bedömer liknande ärenden olika – hur kan vi minska bruset?
+  - "Finns det risk för kognitiva fällor i det här beslutsunderlaget om ny skolorganisation?"
+  - "Snabb koll – har vi förankrat oss i den första kostnadsberäkningen?"
+  - "Våra handläggare bedömer liknande ärenden olika – hur kan vi minska bruset?"
 inputs:
-  - Decision memo, recommendation, project proposal or description of the decision process
-  - Information about who proposed, analysed and reviewed (optional)
+  - "Beslutspromemoria, rekommendation, projektförslag eller beskrivning av beslutsprocessen"
+  - "Uppgifter om vem som föreslog, analyserade och granskade (valfritt)"
 outputs:
-  - Decision map and risk patterns with observable signals
-  - What looks sound in the process
-  - Prioritised debiasing and decision-hygiene measures
-  - Noise audit design and redesigned process in deep mode
+  - "Beslutskarta och riskmönster med observerbara signaler"
+  - "Vad som ser sunt ut i processen"
+  - "Prioriterade åtgärder mot bias och för beslutshygien"
+  - "Upplägg för brusgranskning och omgjord process i djupt läge"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: medel
-  notes: Findings may influence decisions about resources and people. The review identifies risk signals in a process, not biases in persons; it must not label named individuals as biased or speculate about motives, and must distinguish robust from non-replicated research findings.
+  notes: "Resultaten kan påverka beslut om resurser och människor. Granskningen pekar ut risksignaler i en process, inte bias hos personer. Skillen får inte stämpla namngivna personer som partiska eller spekulera om motiv, och ska skilja robusta forskningsresultat från sådana som inte har kunnat replikeras."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

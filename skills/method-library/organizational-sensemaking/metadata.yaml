@@ -6,28 +6,27 @@ name:
 summary:
   sv: Lägg fram de tolkningar som olika grupper gör av en kris eller förändring – vilka signaler de bygger på, vilka berättelser de finner rimliga och vad som skulle få dem att ändra sig.
   en: Lay out the interpretations different groups make of a crisis or change – which cues they rest on, which stories they find plausible and what would make them change their minds.
+description_sv: "Tillämpar Karl Weicks teori om meningsskapande i organisationer (Sensemaking in Organizations 1995, Mann Gulch-analysen 1993, Weick, Sutcliffe och Obstfeld 2005 samt översikten av Maitlis och Christianson 2014) på en kris, en förändring eller en förvirrande situation. Skillen identifierar vilken förväntan som bröts, vilka signaler olika grupper uppmärksammar eller bortser från, vilka konkurrerande rimliga berättelser de bygger och vilka identiteter som står på spel. Den visar vilken handling varje berättelse leder till och vilken ny signal som skulle förändra den. Skillen kontrollerar förtida avslut, hot mot identitet, rollkollaps och en dominerande röst, och föreslår metoder för meningsskapande. Tre lägen. Skillen fastställer inte vad som egentligen hände (utredningsmetodik, rotorsaksanalys), prövar inte hypoteser mot sanningen (competing-hypotheses-analyst) och leder inte krisinsatser."
 category: method-library
 tags: [sensemaking, meningsskapande, Weick, crisis, kris, change, förändring, Mann Gulch, cues, signaler, interpretations, tolkningar, sensegiving, organisational learning]
 audiences: [chefer, utredare, analytiker, verksamhetsutvecklare, kommunikatorer, kvalitetsutvecklare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Efter IT-avbrottet beskriver IT, akuten och ledningen händelsen helt olika. Hjälp oss se vilka tolkningar som finns.
-  - Omorganisationen skapar förvirring. Vad är det medarbetarna tror händer?
-  - Map the competing interpretations of this incident and what would update each.
-  - What's the story here? Help our leadership team make sense of the signals.
+  - "Efter IT-avbrottet beskriver IT, akuten och ledningen händelsen helt olika. Hjälp oss se vilka tolkningar som finns."
+  - "Omorganisationen skapar förvirring. Vad är det medarbetarna tror händer?"
 inputs:
-  - Description of the situation, the groups involved and what each has said or done (without names or sensitive personal details)
-  - Incident reports, timelines or messages at group level (optional)
+  - "Beskrivning av situationen, de inblandade grupperna och vad var och en sagt eller gjort (utan namn eller känsliga personuppgifter)"
+  - "Incidentrapporter, tidslinjer eller meddelanden på gruppnivå (valfritt)"
 outputs:
-  - Trigger and cue inventory
-  - Table of competing plausible stories with cues used and ignored, identity at stake, action implied and update test
-  - Sensemaking risks, practices and what the lens reveals and hides
+  - "Förteckning över utlösande händelse och signaler"
+  - "Tabell över konkurrerande rimliga berättelser med använda och förbisedda signaler, identitet som står på spel, handling som följer och prov för att uppdatera berättelsen"
+  - "Risker för meningsskapandet, arbetssätt och vad perspektivet visar och döljer"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: General analytical support. Structures interpretations; does not establish facts or causes and does not lead crisis operations. Users are asked not to paste personal data.
+  notes: "Allmänt analysstöd. Skillen strukturerar tolkningar men fastställer inte fakta eller orsaker och leder inte krisinsatser. Användare ombeds att inte klistra in personuppgifter."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

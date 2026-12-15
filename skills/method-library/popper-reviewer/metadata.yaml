@@ -6,28 +6,28 @@ name:
 summary:
   sv: Pröva om påståenden, mål och programteorier går att motbevisa, om beläggen kommer från riskabla förutsägelser och om misslyckanden förklaras bort i efterhand.
   en: Test whether claims, goals and programme theories could be shown wrong, whether the evidence comes from risky predictions, and whether failures are explained away after the fact.
+description_sv: "Tillämpar ett falsifieringstest på påståenden, hypoteser, programteorier, mål och slutsatser. Skillen frågar vilket observerbart utfall som skulle visa att påståendet är fel, om stödjande evidens kommer från riskfyllda förutsägelser eller hade dykt upp ändå, och om påståendet skyddas av vaga begrepp, flyttade målstolpar eller ad hoc-räddning efter misslyckade förutsägelser. Den föreslår konkreta vederläggningskriterier i förväg (indikator, tröskel, jämförelse, tid) och bedömer misslyckade test ärligt, med hänsyn till Duhem–Quine-problemet med hjälpantaganden och Lakatos skillnad mellan progressiv och ad hoc-betonad revidering. Tre lägen: snabb prövbarhetskontroll, standardgranskning och djupgranskning av en programteori eller utvärderingsplan. Skillen behandlar inte värderingar eller definitioner som brister i falsifierbarhet."
 category: method-library
 tags: [Popper, falsification, falsifiering, falsifiability, prövbarhet, hypothesis, hypotes, risky prediction, ad hoc, efterhandsförklaring, programteori, utvärdering, Duhem-Quine, Lakatos]
 audiences: [utredare, analytiker, forskare, verksamhetsutvecklare, projektledare, chefer]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Vad skulle visa att den här programteorin är fel? Gör ett falsifieringstest.
-  - Är målen i vår handlingsplan prövbara, eller går de att uppfylla hur det än går?
-  - Resultaten blev sämre än väntat – är förklaringarna rimliga eller efterhandskonstruktioner?
-  - Is this hypothesis falsifiable? What would prove it wrong?
+  - "Vad skulle visa att den här programteorin är fel? Gör ett falsifieringstest."
+  - "Är målen i vår handlingsplan prövbara, eller går de att uppfylla hur det än går?"
+  - "Resultaten blev sämre än väntat – är förklaringarna rimliga eller efterhandskonstruktioner?"
 inputs:
-  - Claim, hypothesis, goal, programme theory, evaluation plan or report
-  - Results, if a test has been run (optional)
+  - "Påstående, hypotes, mål, programteori, utvärderingsplan eller rapport"
+  - "Resultat, om ett test har genomförts (valfritt)"
 outputs:
-  - Testability verdict per claim with what would count against it
-  - Immunisation findings (vague terms, moved goalposts, ad hoc rescue)
-  - Refutation criteria set in advance, and an assessment of revisions after failed tests
+  - "Bedömning av prövbarhet per påstående och vad som skulle tala emot det"
+  - "Iakttagelser om immunisering (vaga begrepp, flyttade målstolpar, ad hoc-räddning)"
+  - "Vederläggningskriterier i förväg och en bedömning av revideringar efter misslyckade test"
 capability:
   base: 1
   enhanced: 1
 risk:
   class: lag
-  notes: General thinking support for analysis and evaluation planning. Does not identify causal effects or verify data.
+  notes: "Allmänt tankestöd för analys och utvärderingsplanering. Identifierar inte orsakseffekter och verifierar inte data."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

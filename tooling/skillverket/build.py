@@ -267,6 +267,7 @@ def skill_record(s: core.Skill, pkg_dir: Path, zip_path: Path, pkgs: dict | None
         "name": m["name"],
         "summary": m["summary"],
         "description": s.frontmatter.get("description", ""),
+        "description_sv": m.get("description_sv", ""),
         "category": m["category"],
         "category_name": {"sv": cat.get("sv"), "en": cat.get("en")},
         "tags": m.get("tags", []),

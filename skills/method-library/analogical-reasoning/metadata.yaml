@@ -6,29 +6,28 @@ name:
 summary:
   sv: Hitta och pröva analogier från områden som löst ett problem med samma struktur, överför lösningsprincipen och skapa nya koncept genom begreppsblandning.
   en: Find and test analogies from fields that solved a problem with the same structure, transfer the solution principle, and create new concepts through concept blending.
+description_sv: "Skillen hittar och prövar analogier till ett problem. Den abstraherar problemets struktur, söker i närliggande och avlägsna områden där samma struktur har lösts, kartlägger relationer snarare än ytlikheter (Gentners structure-mapping), kontrollerar var varje analogi brister och överför lösningsprincipen. Den kan också göra begreppsblandning (Fauconnier och Turner) som idéteknik, där två begrepp kombineras och det som uppstår utvecklas, och granska resonemang av typen ”det fungerade där, så det fungerar här”. Analogier ger idéer och förklaringar men bevisar inte att en lösning fungerar."
 category: method-library
 tags: [analogical reasoning, analogier, structure-mapping, Gentner, Gick, Holyoak, near analogy, far analogy, transfer, överföring, conceptual blending, begreppsblandning, Fauconnier, Turner, innovation, lära av andra]
 audiences: [utredare, analytiker, verksamhetsutvecklare, projektledare, chefer, forskare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Vilka andra branscher har löst ett problem som liknar vår planering av hemtjänst? Pröva analogierna.
-  - Det fungerade i Danmark – kommer det att fungera här? Gör en överföringskontroll.
-  - Find near and far analogies for matching volunteers to tasks.
-  - Blend "library" and "health centre" and develop what emerges.
+  - "Vilka andra branscher har löst ett problem som liknar vår planering av hemtjänst? Pröva analogierna."
+  - "Det fungerade i Danmark – kommer det att fungera här? Gör en överföringskontroll."
 inputs:
-  - Description of the problem, or a proposed analogy or transfer claim
-  - Two concepts to blend (for blend mode)
+  - "Beskrivning av problemet, eller en föreslagen analogi eller överföring"
+  - "Två begrepp som ska blandas (för blandningsläget)"
 outputs:
-  - Abstract problem structure and candidate source domains
-  - Mapping tables with breaking points and transferred ideas
-  - Transfer check verdict with conditions and tests
-  - Blends with emergent features and inherited problems
+  - "Problemets abstrakta struktur och tänkbara källområden"
+  - "Kartläggningstabeller med brytpunkter och överförda idéer"
+  - "Överföringskontroll med utlåtande, villkor och tester"
+  - "Blandningar med nya egenskaper och ärvda problem"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: Idea generation and structural checks. Analogies are not evidence of effect; transferred ideas are labelled as proposals to test. Does not invent source cases or figures.
+  notes: "Idégenerering och strukturkontroller. Analogier är inte belägg för effekt, och överförda idéer märks som förslag att pröva. Skillen hittar inte på källfall eller siffror."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

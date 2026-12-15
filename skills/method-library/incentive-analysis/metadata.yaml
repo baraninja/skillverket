@@ -6,29 +6,28 @@ name:
 summary:
   sv: Analysera vad mått, mål, ersättningar och avtal faktiskt belönar, risken för spel och undanträngd motivation, och principal–agentrelationer mellan beställare och utförare.
   en: Analyse what measures, targets, payments and contracts actually reward, the risk of gaming and crowded-out motivation, and principal–agent relationships between purchaser and provider.
+description_sv: "Skillen analyserar hur mått, mål, ersättningar, avtal och regler formar beteende. Den jämför det som faktiskt belönas med det som man hoppas på (Kerrs ”rewarding A while hoping for B”), prövar risker för spel under målstyrning (ratchet-effekt, tröskeleffekt, snedvridning av resultat, gräddfiskning; Goodhart, Campbell, Bevan och Hood) och risken för undanträngning av inre motivation (Frey; Deci, Koestner och Ryan). Den analyserar också principal–agent-relationer (målkonflikt, informationsasymmetri, resultat- eller beteendebaserade avtal, flera uppdrag samtidigt, stewardship) mellan beställare och utförare, stat och kommun samt ledning och personal. Det finns tre lägen: snabbkontroll, standardanalys och djupanalys. Skillen ger hypoteser om beteende, inte förutsägelser, och sätter inte individuella löner och bedömer inte enskilda personers prestation."
 category: method-library
 tags: [incentives, incitament, perverse incentives, gaming, spel, targets, målstyrning, Goodhart, Campbell, Kerr, motivation crowding, undanträngning, principal-agent, agentteori, stewardship, förvaltarskapsteori, ersättningsmodell, beställare-utförare, performance management]
 audiences: [chefer, ekonomer, verksamhetsutvecklare, utredare, analytiker, upphandlare, hr-specialister, politiker]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Vi ska införa ersättning per besök för hemtjänstens utförare. Vilka beteenden kan det belöna som vi inte vill ha?
-  - Finns det risk för spel med det nya nyckeltalet för handläggningstid?
-  - What behaviour does this bonus scheme actually reward?
-  - Use agency theory to analyse this outsourcing contract.
+  - "Vi ska införa ersättning per besök för hemtjänstens utförare. Vilka beteenden kan det belöna som vi inte vill ha?"
+  - "Finns det risk för spel med det nya nyckeltalet för handläggningstid?"
 inputs:
-  - Description of the measure, target, payment model, contract or rule and its purpose
-  - Who is affected and how results are reported (anonymised)
+  - "Beskrivning av måttet, målet, ersättningsmodellen, avtalet eller regeln och dess syfte"
+  - "Vilka som berörs och hur resultat redovisas (anonymiserat)"
 outputs:
-  - Purpose compared with what is actually rewarded
-  - Gaming and crowding-out risks with warning signs
-  - Principal–agent reading of delegated relationships
-  - Adjustments with their own side effects, and what to monitor
+  - "Syftet jämfört med det som faktiskt belönas"
+  - "Risker för spel och undanträngning med varningstecken"
+  - "Principal–agent-tolkning av delegerade relationer"
+  - "Justeringar med egna biverkningar, och vad som bör följas upp"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: medel
-  notes: May influence decisions on payment models, targets and staff conditions. Gives hypotheses, not predictions; does not set individual pay or assess individuals. Decisions on pay and contracts need review by responsible decision-makers and HR, legal or procurement functions.
+  notes: "Kan påverka beslut om ersättningsmodeller, mål och personalvillkor. Skillen ger hypoteser, inte förutsägelser, och sätter inte individuella löner eller bedömer enskilda personer. Beslut om lön och avtal behöver granskas av ansvariga beslutsfattare och av HR-, juridik- eller upphandlingsfunktioner."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

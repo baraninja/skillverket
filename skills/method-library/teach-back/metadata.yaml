@@ -6,28 +6,27 @@ name:
 summary:
   sv: Hjälper personal att kontrollera att medborgare, patienter och andra förstått viktig information – genom att be om en återberättelse med egna ord och förklara om vid behov.
   en: Helps staff check that citizens, patients and others have understood important information – by asking for a restatement in their own words and re-explaining when needed.
+description_sv: "Skillen hjälper personal att kontrollera att medborgare, patienter, elevers vårdnadshavare eller kollegor har förstått viktig information. Den använder teach-back-metoden från arbetet med hälsolitteracitet (AHRQ Health Literacy Universal Precautions Toolkit): välj två eller tre punkter som måste förstås, förklara enkelt, be om en återberättelse med personens egna ord med ansvaret på den som förklarar, förklara på ett annat sätt och kontrollera igen. Skillen tar fram formuleringar för teach-back, samtalsguider, upplägg för personalutbildning och kontroller av brev och broschyrer utifrån de huvudpunkter som läsaren ska kunna återberätta. Den ger inga medicinska eller juridiska råd om innehållet, och lämnar textbearbetning till klarsprak och målgruppsanpassning till malgruppsanpassning."
 category: method-library
 tags: [teach-back, återberättande, health literacy, hälsolitteracitet, förståelse, understanding, medborgarkommunikation, citizen communication, patientkommunikation, bemötande, AHRQ, samtalsguide]
 audiences: [handlaggare, medarbetare, kommunikatorer, pedagoger, larare, chefer]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Hur använder jag teach-back när jag förklarar ett beslut om bostadsanpassning för en äldre person?
-  - Skriv teach-back-frågor till vår information om att ansöka om skolskjuts.
-  - Create teach-back prompts for explaining a new medication to patients.
-  - Train our call-centre staff to use teach-back – what should they say?
+  - "Hur använder jag teach-back när jag förklarar ett beslut om bostadsanpassning för en äldre person?"
+  - "Skriv teach-back-frågor till vår information om att ansöka om skolskjuts."
 inputs:
-  - The information to convey and the setting
-  - Audience and constraints (time, channel, interpreter)
+  - "Informationen som ska förmedlas och sammanhanget"
+  - "Målgrupp och begränsningar (tid, kanal, tolk)"
 outputs:
-  - Key points, teach-back questions and re-explain options
-  - Conversation guide or staff training outline
-  - Review of a letter or leaflet's must-know points
+  - "Huvudpunkter, teach-back-frågor och alternativ för att förklara om"
+  - "Samtalsguide eller upplägg för personalutbildning"
+  - "Granskning av ett brevs eller en broschyrs huvudpunkter"
 capability:
   base: 1
   enhanced: 1
 risk:
   class: lag
-  notes: Communication support. Does not decide medical, legal or benefit content; marks content for checking by the responsible professional.
+  notes: "Kommunikationsstöd. Skillen avgör inte medicinskt, juridiskt eller bidragsrelaterat innehåll och markerar innehåll som ska kontrolleras av ansvarig yrkesperson."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

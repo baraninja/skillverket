@@ -6,29 +6,28 @@ name:
 summary:
   sv: Pröva om ett påstått orsakssamband håller – kontrafaktisk jämförelse, störfaktorer, omvänd kausalitet, selektion och regression mot medelvärdet – och få en formulering som beläggen bär.
   en: Test whether a claimed causal effect holds up – counterfactual comparison, confounding, reverse causation, selection and regression to the mean – and get wording the evidence supports.
+description_sv: "Granskar påståenden om orsakssamband i rapporter, utvärderingar, analyser och argument, alltså att X orsakade, ledde till, förbättrade eller minskade Y. Skillen använder kontrafaktiskt resonemang (jämfört med vad?), Bradford Hills synpunkter som stöd för bedömningen snarare än som checklista och kausala diagram (DAG) enligt Pearl samt Hernán och Robins. Den söker störfaktorer (confounding), omvänd kausalitet, selektion och kolliderbias, regression mot medelvärdet och mediatorer som justerats bort. Skillen anger vad beläggen kan och inte kan stödja och föreslår lagom försiktiga formuleringar samt de data eller den design som skulle avgöra frågan. Lägen: snabbkontroll, standardgranskning och djupgranskning. Skillen utformar inte effektutvärderingar (effektutvardering) och genomför inga statistiska analyser (statistisk-analys)."
 category: method-library
 tags: [causal inference, kausalitet, orsakssamband, confounding, störfaktor, confounder, collider, mediator, DAG, Bradford Hill, regression to the mean, regression mot medelvärdet, korrelation, correlation, effekt, granskning]
 audiences: [utredare, analytiker, statistiker, forskare, kvalitetsutvecklare, chefer, politiker]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Rapporten säger att heltidsreformen minskade personalomsättningen. Håller det?
-  - Ska vi kontrollera för sjukskrivningar när vi analyserar effekten av arbetstid på personalomsättning?
-  - Is this before-after comparison enough to say the programme worked?
-  - Which variables in this regression are confounders, mediators or colliders?
+  - "Rapporten säger att heltidsreformen minskade personalomsättningen. Håller det?"
+  - "Ska vi kontrollera för sjukskrivningar när vi analyserar effekten av arbetstid på personalomsättning?"
 inputs:
-  - Text, report section, evaluation summary or model description containing a causal claim
-  - Description of data, design and covariates (optional)
+  - "Text, rapportavsnitt, utvärderingssammanfattning eller modellbeskrivning som innehåller ett orsakspåstående"
+  - "Beskrivning av data, design och kovariater (valfritt)"
 outputs:
-  - Causal claim and counterfactual made explicit
-  - Alternative explanations by type with plausibility and likely direction of bias
-  - Covariate roles and adjustment problems
-  - Calibrated wording and what data or design would settle the question
+  - "Orsakspåståendet och den kontrafaktiska jämförelsen gjorda tydliga"
+  - "Alternativa förklaringar per typ, med rimlighet och trolig riktning på snedvridningen"
+  - "Kovariaternas roller och problem med justering"
+  - "Lagom försiktiga formuleringar och vilka data eller vilken design som skulle avgöra frågan"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: medel
-  notes: Causal conclusions often drive decisions about resources and services. The review assesses reasoning, not data; it does not estimate effects and must not present assumed causal structures as facts. Subject-matter experts should confirm the causal assumptions before major decisions.
+  notes: "Slutsatser om orsakssamband styr ofta beslut om resurser och tjänster. Granskningen bedömer resonemanget, inte data. Den skattar inga effekter och får inte presentera antagna kausala strukturer som fakta. Ämnesexperter bör bekräfta de kausala antagandena före större beslut."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

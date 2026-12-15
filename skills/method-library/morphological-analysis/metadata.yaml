@@ -6,28 +6,27 @@ name:
 summary:
   sv: Strukturera ett problem med många dimensioner i en morfologisk låda, gör en konsistensbedömning av alla par av värden och utforska de kombinationer som går ihop.
   en: Structure a many-dimensional problem in a morphological box, assess the consistency of every pair of values and explore the combinations that fit together.
+description_sv: "Strukturerar ett problem med många dimensioner med allmän morfologisk analys (Zwicky; Ritchey vid Totalförsvarets forskningsinstitut, FOI). Skillen väljer parametrar, listar ömsesidigt uteslutande värden, genomför en korskonsistensbedömning av varje värdepar med angivna skäl och härleder de internt konsistenta konfigurationer som blir kvar, som underlag för alternativ, koncept eller scenarioramar. Den visar den morfologiska lådan som en tabell, räknar kombinationerna ärligt och håller varje bedömning öppen för granskning och ändring av användarens experter. Skillen visar vad som är möjligt och konsistent, inte vad som är önskvärt eller sannolikt, och ger inga sannolikheter."
 category: method-library
 tags: [morphological analysis, morfologisk analys, general morphological analysis, GMA, Zwicky, Ritchey, FOI, cross-consistency assessment, konsistensbedömning, morphological box, morfologisk låda, solution space, lösningsrum, scenarios, scenarier, wicked problems]
 audiences: [utredare, analytiker, verksamhetsutvecklare, projektledare, chefer, forskare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Bygg en morfologisk analys över hur kollektivtrafiken på landsbygden kan organiseras.
-  - Gör en konsistensbedömning av vår morfologiska låda för framtidens äldreboende.
-  - Set up a morphological box for our product line and run a cross-consistency check.
-  - Which combinations of these policy options are internally consistent?
+  - "Bygg en morfologisk analys över hur kollektivtrafiken på landsbygden kan organiseras."
+  - "Gör en konsistensbedömning av vår morfologiska låda för framtidens äldreboende."
 inputs:
-  - Focus question and the problem's dimensions (or a draft box)
-  - Known rules, constraints and expert judgements (optional)
+  - "Fokusfråga och problemets dimensioner (eller ett utkast till låda)"
+  - "Kända regler, begränsningar och expertbedömningar (valfritt)"
 outputs:
-  - Morphological box with combination counts
-  - Cross-consistency assessment with reasons and open judgements
-  - Remaining configurations grouped into families; next steps
+  - "Morfologisk låda med antal kombinationer"
+  - "Korskonsistensbedömning med skäl och öppna bedömningar"
+  - "Kvarvarande konfigurationer grupperade i familjer och nästa steg"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: Structuring support. Consistency judgements are drafts for the user's experts; possible is not preferable, and the method gives no probabilities.
+  notes: "Strukturstöd. Konsistensbedömningarna är utkast för användarens experter. Möjligt är inte detsamma som önskvärt, och metoden ger inga sannolikheter."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

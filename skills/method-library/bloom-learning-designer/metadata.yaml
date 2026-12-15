@@ -6,28 +6,27 @@ name:
 summary:
   sv: Formulerar och granskar lärandemål, aktiviteter och examination med den reviderade Blooms taxonomi och konstruktiv länkning.
   en: Writes and reviews learning objectives, activities and assessment using the revised Bloom's taxonomy and constructive alignment.
+description_sv: "Utformar och granskar lärandemål, aktiviteter och examination med den reviderade Blooms taxonomi (Anderson och Krathwohl 2001), alltså kognitiv process efter kunskapstyp, och konstruktiv länkning (Biggs). Skillen skriver om vaga mål till observerbara, klassificerar frågor och mål, kontrollerar om undervisning och examination övar och prövar det som målen anger, och tar fram frågor på valda nivåer. Den används för kurser, lektioner, personalutbildning och introduktionsprogram. Taxonomin behandlas som ett gemensamt språk och inte som en värdetrappa. Skillen betygsätter inte enskilda elever eller studenter och ersätter inte nationella kursplaner."
 category: method-library
 tags: [Bloom, Blooms taxonomi, learning objectives, lärandemål, kursmål, constructive alignment, konstruktiv länkning, assessment, examination, kursdesign, course design, personalutbildning]
 audiences: [larare, pedagoger, hr-specialister, studenter]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Hjälp mig skriva om lärandemålen för vår introduktionsutbildning så att de går att examinera.
-  - Prövar mitt prov det som kursmålen säger?
-  - Align these learning outcomes with the assessment for my first-year course.
-  - Classify my quiz questions using the revised Bloom's taxonomy.
+  - "Hjälp mig skriva om lärandemålen för vår introduktionsutbildning så att de går att examinera."
+  - "Prövar mitt prov det som kursmålen säger?"
 inputs:
-  - Learning objectives, activities and assessment tasks
-  - Learner level, time and fixed requirements (optional)
+  - "Lärandemål, aktiviteter och examinationsuppgifter"
+  - "Deltagarnas nivå, tid och fasta krav (valfritt)"
 outputs:
-  - Rewritten objectives and classification by process and knowledge type
-  - Alignment table with gaps and suggested changes
-  - Questions at chosen levels (on request)
+  - "Omskrivna mål och klassificering efter process och kunskapstyp"
+  - "Länkningstabell med luckor och förslag till ändringar"
+  - "Frågor på valda nivåer (på begäran)"
 capability:
   base: 1
   enhanced: 1
 risk:
   class: lag
-  notes: Design support for teachers and trainers. Does not grade learners or interpret national grading criteria authoritatively.
+  notes: "Utformningsstöd för lärare och utbildare. Betygsätter inte elever och tolkar inte nationella betygskriterier med auktoritet."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

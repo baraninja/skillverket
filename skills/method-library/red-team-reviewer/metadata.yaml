@@ -6,29 +6,29 @@ name:
 summary:
   sv: Utsätt en plan, strategi eller ett förslag för strukturerad motprövning – antagandekontroll, djävulens advokat, motplan och aktörsperspektiv – och få rangordnade svagheter, det som håller och konkreta åtgärder.
   en: Subject a plan, strategy or proposal to structured adversarial challenge – assumptions check, devil's advocacy, counter-plan and actor perspectives – and get ranked weaknesses, what holds up and concrete fixes.
+description_sv: "Skillen utsätter en plan, strategi, ett förslag, en policy eller ett beslut för strukturerad motprövning (red teaming av planer och idéer). Den lyfter fram och prövar centrala antaganden, argumenterar emot (djävulens advokat), bygger den starkaste motplanen på motsatta antaganden (dialektisk prövning), betraktar förslaget ur en motparts eller berörd intressents position (red cell) och spårar hur det kan misslyckas. Svagheter rangordnas efter konsekvens och sannolikhet, skillen säger vad som håller och föreslår åtgärder och tester. Det finns lägena snabbkontroll, standardgranskning och djupgranskning. Skillen är inte till för red teaming av AI-system eller promptattacker (ai-riskbedomning) eller penetrationstester, och fattar inte beslutet."
 category: method-library
 tags: [red teaming, red team, motprövning, devil's advocacy, djävulens advokat, dialectical inquiry, key assumptions check, antagandekontroll, red cell, plan review, stress test, utmana planen, strategi, beslutsunderlag]
 audiences: [chefer, utredare, analytiker, projektledare, verksamhetsutvecklare, politiker]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Red teama vår plan för att samordna hemtjänsten i tre kommuner innan styrgruppen beslutar.
-  - Var djävulens advokat – varför kommer den här digitaliseringsstrategin att misslyckas?
-  - Snabb koll – vilka är de tre svagaste antagandena i det här projektförslaget?
-  - Stress-test our market-entry plan from a competitor's point of view.
+  - "Red teama vår plan för att samordna hemtjänsten i tre kommuner innan styrgruppen beslutar."
+  - "Var djävulens advokat – varför kommer den här digitaliseringsstrategin att misslyckas?"
+  - "Snabb koll – vilka är de tre svagaste antagandena i det här projektförslaget?"
 inputs:
-  - Plan, strategy, proposal or decision memo
-  - The decision to be taken and time frame (optional)
+  - "Plan, strategi, förslag eller beslutsunderlag"
+  - "Beslutet som ska fattas och tidsram (valfritt)"
 outputs:
-  - Key-assumptions table with early tests
-  - Case against, actor perspectives and failure paths
-  - Ranked findings with fixes, and what holds up
-  - Counter-plan and sponsor summary in deep mode
+  - "Tabell över nyckelantaganden med tidiga tester"
+  - "Argument mot, aktörsperspektiv och vägar till misslyckande"
+  - "Rangordnade iakttagelser med åtgärder, och vad som håller"
+  - "Motplan och sammanfattning för beslutsägaren i djupläge"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: medel
-  notes: Findings may influence decisions about resources, organisation and services. The review is a challenge function, not a decision; it is not independent of the user's framing and should be complemented by challenge from people with real stakes when stakes are high. It does not test AI systems or IT security and does not produce instructions for wrongdoing.
+  notes: "Iakttagelserna kan påverka beslut om resurser, organisation och tjänster. Granskningen är en utmaningsfunktion och inte ett beslut. Den är inte oberoende av användarens ramar och bör kompletteras med utmaning från personer med verkligt intresse i frågan när insatserna är höga. Skillen testar inte AI-system eller IT-säkerhet och tar inte fram instruktioner för brottsliga handlingar."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

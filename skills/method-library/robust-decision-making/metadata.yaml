@@ -6,30 +6,29 @@ name:
 summary:
   sv: Stresstesta strategier mot många möjliga framtider, hitta när de misslyckas, gör dem anpassningsbara med signaler och utlösare, och jämför alternativ utan sannolikheter med en ångertabell.
   en: Stress-test strategies across many possible futures, find when they fail, make them adaptive with signposts and triggers, and compare options without probabilities using a regret table.
+description_sv: "Skillen stöder beslut under djup osäkerhet med Robust Decision Making (RAND; Lempert, Popper och Bankes) och adaptiva vägar. En strategi stresstestas mot många rimliga framtider, de förhållanden under vilka den misslyckas (sårbarheter) identifieras, och den förbättras med garderingar, etapper, signalposter och utlösare. Alternativ jämförs med robusthetskriterier, bland annat Savages minimax regret, redovisat i en ångertabell. Skillen arbetar kvalitativt när det saknas simuleringsmodell och säger vad det kostar i precision. Den håller Bezos personliga ”regret minimization framework” och den beskrivande ångerteorin isär från det formella kriteriet. Den är inte till för att bygga själva scenarierna (scenarioanalys) eller för prognoser."
 category: method-library
 tags: [robust decision making, robust beslutsfattande, RDM, deep uncertainty, djup osäkerhet, DMDU, stress test, stresstest, adaptive pathways, anpassningsbara handlingsvägar, signposts, triggers, minimax regret, ånger, regret theory, Savage]
 audiences: [utredare, analytiker, chefer, projektledare, verksamhetsutvecklare, politiker, ekonomer]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Stresstesta vår lokalförsörjningsplan mot olika befolkningsutvecklingar.
-  - Gör en ångertabell för våra tre lokalalternativ.
-  - Under what conditions does our ten-year strategy fail?
-  - Help me design an adaptive plan with triggers for changing course.
+  - "Stresstesta vår lokalförsörjningsplan mot olika befolkningsutvecklingar."
+  - "Gör en ångertabell för våra tre lokalalternativ."
 inputs:
-  - The strategy, plan or options to test
-  - Goals and acceptable thresholds (optional – proposed as assumptions if missing)
-  - Known uncertainties, forecasts or scenarios (optional)
+  - "Strategin, planen eller alternativen som ska prövas"
+  - "Mål och acceptabla tröskelvärden (valfritt – föreslås som antaganden om de saknas)"
+  - "Kända osäkerheter, prognoser eller scenarier (valfritt)"
 outputs:
-  - Uncertain factors with plausible ranges and the futures tested
-  - Vulnerabilities stated as conditions, with plausibility
-  - Improved, adaptive strategy with signposts, triggers and actions
-  - Regret table with minimax-regret comparison
+  - "Osäkra faktorer med rimliga intervall och de framtider som prövats"
+  - "Sårbarheter uttryckta som villkor, med sannolikhet"
+  - "Förbättrad, anpassningsbar strategi med signalposter, utlösare och åtgärder"
+  - "Ångertabell med jämförelse enligt minimax regret"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: medel
-  notes: Outputs can shape long-term decisions about budgets, premises and services. Without a model the analysis is a labelled qualitative stress test; thresholds and trade-offs are left to decision-makers; vulnerabilities are reported with their plausibility.
+  notes: "Resultaten kan påverka långsiktiga beslut om budget, planeringsförutsättningar och tjänster. Utan modell är analysen ett kvalitativt stresstest som redovisas som sådant. Tröskelvärden och avvägningar överlåts till beslutsfattarna, och sårbarheter redovisas tillsammans med hur sannolika de är."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

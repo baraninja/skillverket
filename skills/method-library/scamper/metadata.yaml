@@ -6,28 +6,27 @@ name:
 summary:
   sv: Ta fram förbättringsidéer för en befintlig tjänst, process eller produkt med SCAMPER-frågorna och välj de bästa i ett separat steg.
   en: Generate improvement ideas for an existing service, process or product with the SCAMPER questions and select the best in a separate step.
+description_sv: "Tar fram förbättringsidéer för en befintlig tjänst, process, blankett eller produkt med checklistan SCAMPER: Substitute (ersätt), Combine (kombinera), Adapt (anpassa), Modify (förstora, förminska), Put to other uses (använd på annat sätt), Eliminate (ta bort), Reverse eller rearrange (vänd eller ordna om). Metoden är framtagen av Bob Eberle utifrån Alex Osborns idéväckande frågor. Skillen ställer frågorna till det användaren beskriver, förbereder stödkort för en workshop eller granskar en idélista för att se vilka SCAMPER-drag som saknas. Idégenerering hålls isär från bedömning, och utvalda idéer kontrolleras mot rättsliga gränser, användare och kostnad. Skillen är inte till för att formulera problemet, lösa hårda motsättningar eller välja mellan färdiga alternativ."
 category: method-library
 tags: [SCAMPER, Osborn, Eberle, ideation, idégenerering, checklist, checklista, service improvement, tjänsteutveckling, förbättring, brainstorming, innovation]
 audiences: [verksamhetsutvecklare, projektledare, chefer, handlaggare, medarbetare, kvalitetsutvecklare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Använd SCAMPER på vår process för ansökan om bostadsanpassning.
-  - Gör SCAMPER-kort för workshopen om skolans föräldramöten.
-  - Run SCAMPER on our volunteer onboarding.
-  - Which SCAMPER moves are missing from this idea list?
+  - "Använd SCAMPER på vår process för ansökan om bostadsanpassning."
+  - "Gör SCAMPER-kort för workshopen om skolans föräldramöten."
 inputs:
-  - Description of the service, process, form or product to change
-  - The problem the change should solve and fixed constraints (optional)
+  - "Beskrivning av tjänsten, processen, blanketten eller produkten som ska förändras"
+  - "Problemet som förändringen ska lösa och givna begränsningar (valfritt)"
 outputs:
-  - Ideas per SCAMPER letter tied to parts of the object
-  - Separate shortlist with criteria, flags and small tests
-  - Workshop prompt cards and timing
+  - "Idéer per SCAMPER-bokstav, kopplade till delar av objektet"
+  - "Separat urval med kriterier, flaggor och små prov"
+  - "Stödkort och tidsplan för workshop"
 capability:
   base: 1
   enhanced: 1
 risk:
   class: lag
-  notes: Idea generation only. Proposals that touch legal requirements, rights or equal treatment are flagged for human review; the skill does not decide.
+  notes: "Enbart idégenerering. Förslag som rör rättsliga krav, rättigheter eller likabehandling flaggas för mänsklig granskning. Skillen fattar inga beslut."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad
