@@ -935,7 +935,29 @@ Claude Team och Enterprise kan provisionera plugins med skills till hela organis
 Skript i skills körs lokalt med användarens behörigheter efter godkännande. Granska <code>scripts/</code> innan central distribution.</p>"""
 
 
-def roadmap_page(roadmap, tax) -> str:
+def method_library_roadmap(records, tax) -> str:
+    """Metodbiblioteket på roadmapsidan: ett eget avsnitt, eftersom det inte ingick i vågplanen."""
+    ms = core.methods()
+    skills = [r for r in records if r["category"] == "method-library" and not r["internal"]]
+    if not ms or not skills:
+        return ""
+    areas = {m.get("area") for m in ms.values()}
+    tested = sum(1 for r in skills if tier_rank(tier(r["status"], tax).get("id", ""), tax) >= tier_rank("testad", tax))
+    ai_rev = sum(1 for r in skills if (r.get("review") or {}).get("ai_method_review"))
+    human = sum(1 for r in skills if (r.get("review") or {}).get("human_review"))
+    tried = sum(1 for r in skills if any(v in ("installationstestad", "funktionellt-verifierad") for v in r["platforms"].values()))
+    return f"""<h2 id="metodbiblioteket">Metodbiblioteket</h2>
+<p>Metodbiblioteket ingick inte i den ursprungliga vågplanen och räknas därför inte i siffrorna ovan. Det tillkom i december 2026 och består av
+{len(ms)} etablerade metoder i {len(areas)} metodområden, beskrivna på svenska och engelska, och {len(skills)} skills som gör metoderna användbara med AI.
+<a href="../metodbibliotek/index.html">Till Metodbiblioteket</a></p>
+<ul>
+<li>{tested} av {len(skills)} skills är funktionellt testade.</li>
+<li>{"Ingen har ännu dokumenterad AI-metodgranskning eller mänsklig granskning." if not (ai_rev or human) else f"{ai_rev} har dokumenterad AI-metodgranskning och {human} har mänsklig granskning."}</li>
+<li>{"Alla" if tried == 0 else f"{len(skills) - tried} av {len(skills)}"} är paketerade för plattformarna men {"inte provade i dem" if tried == 0 else "ännu inte provade i dem"}.</li>
+</ul>"""
+
+
+def roadmap_page(roadmap, tax, records=()) -> str:
     cats = {c["id"]: loc(c) for c in tax["categories"]}
     items = roadmap["items"]
     waves = sorted({i["wave"] for i in items})
@@ -952,6 +974,7 @@ def roadmap_page(roadmap, tax) -> str:
     return page_head("Roadmap", f"{done} av {len(items)} planerade skills är implementerade ({pct} %). Målet är substantiella och genomarbetade verksamhetsskills – inte ett visst antal promptmallar.", "Utveckling",
                      extra=f'<div class="progress" role="img" aria-label="{pct} procent implementerat" style="max-width:40rem;margin-top:var(--s-4)"><span style="width:{pct}%"></span></div>') + f"""
 <h2 class="visually-hidden">Översikt</h2><div class="panels"><div class="panel"><h3>Implementerade per våg</h3>{per_wave}<p class="small muted">Planerade totalt per våg – {E(totals)}.</p></div></div>
+{method_library_roadmap(records, tax)}
 <h2>Alla planerade skills</h2>
 <div class="table-wrap"><table><thead><tr><th>Skill</th><th class="col-id">Id</th><th>Kategori</th><th>Våg</th><th class="num">Prioritet</th><th>Status</th></tr></thead><tbody>{rows}</tbody></table></div>"""
 
@@ -1172,7 +1195,7 @@ def build_site(records: list[dict], out: Path):
     methodsite.build(write, records)   # Metodbiblioteket, svenska och engelska (ADR-0009)
     from . import insights
     insights.build(write, site)         # Insikter / Insights, svenska och engelska (ADR-0010)
-    write("roadmap/index.html", "Roadmap", roadmap_page(roadmap, tax), "roadmap/index.html")
+    write("roadmap/index.html", "Roadmap", roadmap_page(roadmap, tax, records), "roadmap/index.html")
     if GALLERY_DIR.exists():
         shutil.copytree(GALLERY_DIR, site / "galleri", ignore=shutil.ignore_patterns("logg.txt"))
     write("galleri/index.html", "Galleri", gallery_page(demos), "galleri/index.html",
