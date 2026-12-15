@@ -6,29 +6,28 @@ name:
 summary:
   sv: Analysera organisationskultur med Scheins tre nivåer – artefakter, uttalade värderingar och grundantaganden – och pröva vad kulturen förklarar och inte förklarar.
   en: Analyse organisational culture with Schein's three levels – artifacts, espoused values and basic assumptions – and test what culture does and does not explain.
+description_sv: "Skillen använder Edgar Scheins tre nivåer av organisationskultur – artefakter, uttalade värderingar och grundläggande underliggande antaganden – som analytiskt perspektiv på en konkret situation, till exempel en avstannad förändring, en sammanslagning eller ett glapp mellan värdegrund och praktik. Den skiljer observation från tolkning, formulerar hypoteser om grundantaganden, prövar alternativa förklaringar (resurser, regler, incitament, makt, subkulturer) och kan jämföra med Competing Values Framework (klan, adhokrati, marknad, hierarki) utan att återge det upphovsrättsskyddade OCAI-formuläret. Skillen anger vad perspektivet synliggör och vad det döljer. Det finns tre lägen: snabbläsning, standardanalys och djupanalys. Den ger hypoteser, inte en kulturdiagnos, och mäter inte kultur med enkäter eller bedömer individer."
 category: method-library
 tags: [organizational culture, organisationskultur, Schein, artifacts, artefakter, espoused values, uttalade värderingar, basic assumptions, grundantaganden, competing values framework, konkurrerande värderingar, subcultures, subkulturer, värdegrund, kulturanalys]
 audiences: [chefer, hr-specialister, verksamhetsutvecklare, utredare, kvalitetsutvecklare, analytiker]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Varför fastnar vårt nya arbetssätt? Analysera det med Scheins tre kulturnivåer.
-  - Vi ska slå ihop två förvaltningar – vilka kulturskillnader bör vi vara uppmärksamma på?
-  - Analyse the culture behind this failed change using Schein's levels.
-  - Compare these two teams with the Competing Values Framework.
+  - "Varför fastnar vårt nya arbetssätt? Analysera det med Scheins tre kulturnivåer."
+  - "Vi ska slå ihop två förvaltningar – vilka kulturskillnader bör vi vara uppmärksamma på?"
 inputs:
-  - Description of the situation, artifacts and stated values (anonymised)
-  - Value statements, strategies or other documents (optional)
+  - "Beskrivning av situationen, artefakter och uttalade värderingar (anonymiserat)"
+  - "Värdegrunder, strategier eller andra dokument (valfritt)"
 outputs:
-  - Artifacts and espoused values with gaps
-  - Hypotheses about basic assumptions with basis and tests
-  - Alternative explanations and subcultures
-  - Implications for the change and how to test the hypotheses
+  - "Artefakter och uttalade värderingar med glapp"
+  - "Hypoteser om grundantaganden med underlag och sätt att pröva dem"
+  - "Alternativa förklaringar och subkulturer"
+  - "Konsekvenser för förändringen och hur hypoteserna kan prövas"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: General analytical support. Produces hypotheses, not a culture diagnosis; does not measure culture, reproduce the copyrighted OCAI or assess individuals.
+  notes: "Allmänt analytiskt stöd. Skillen ger hypoteser, inte en kulturdiagnos, och mäter inte kultur, återger inte det upphovsrättsskyddade OCAI och bedömer inte individer."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

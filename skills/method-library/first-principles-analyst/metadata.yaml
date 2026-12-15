@@ -6,28 +6,27 @@ name:
 summary:
   sv: Skilj verkliga begränsningar från vanor och antaganden i en process, kostnad eller ett förslag – och bygg upp lösningen på nytt utifrån det som håller.
   en: Separate real constraints from habits and assumptions in a process, cost or proposal – and rebuild the solution from what holds.
+description_sv: "Tillämpar förstaprincipsresonemang på problem, processer, kostnader och förslag. Skillen listar varje krav och ”måste” som uttalas eller tas för givet och klassar var och en som verifierad begränsning (lag, fysik, budget, teknisk gräns), konvention (vana eller tidigare val) eller antagande (något man tror men inte vet). Konventioner och antaganden prövas, och lösningar byggs upp på nytt av det som återstår. Konventioner som ger rättssäkerhet, säkerhet eller ansvarsutkrävande behålls. Tre lägen: snabbkontroll, standardanalys och djup ombyggnad. Skillen avgör inga rättsfrågor utan pekar ut var juridisk prövning behövs."
 category: method-library
 tags: [first principles, grundprinciper, constraints, begränsningar, assumptions, antaganden, conventions, konventioner, rutiner, lagkrav, process redesign, kostnadsnedbrytning, innovation]
 audiences: [utredare, analytiker, verksamhetsutvecklare, chefer, projektledare, digitaliseringsstrateger]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Vilka av kraven i den här processen är verkliga begränsningar och vilka är bara vana?
-  - Gör en grundprincipsanalys av varför vår upphandling av skolskjutsar tar ett halvår.
-  - Break this cost estimate down to first principles – what must it really cost?
-  - Is this a legal requirement or just a routine?
+  - "Vilka av kraven i den här processen är verkliga begränsningar och vilka är bara vana?"
+  - "Gör en grundprincipsanalys av varför vår upphandling av skolskjutsar tar ett halvår."
 inputs:
-  - Description of the process, cost, proposal or problem
-  - Known requirements, rules and figures (optional)
+  - "Beskrivning av processen, kostnaden, förslaget eller problemet"
+  - "Kända krav, regler och siffror (valfritt)"
 outputs:
-  - Table of conditions classified as constraint, convention, assumption or unclear, with basis and tests
-  - One or more rebuilt options and what each relaxes
-  - Checks needed before change, including legal review
+  - "Tabell över villkor klassade som begränsning, konvention, antagande eller oklart, med underlag och prov"
+  - "Ett eller flera ombyggda alternativ och vad var och ett lättar på"
+  - "Kontroller som behövs före en förändring, inklusive juridisk prövning"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: medel
-  notes: Output may influence how public services are organised. The skill does not determine legal requirements; it flags where legal review is needed and treats conventions that carry legal certainty or equal treatment with care.
+  notes: "Resultaten kan påverka hur offentliga tjänster organiseras. Skillen avgör inte vilka rättsliga krav som gäller utan pekar ut var juridisk prövning behövs. Konventioner som ger rättssäkerhet eller likabehandling behandlas med försiktighet."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

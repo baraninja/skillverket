@@ -6,29 +6,29 @@ name:
 summary:
   sv: Följ ett besluts, måls eller en trends följder bortom den första effekten – med konsekvenskedjor eller framtidshjul – och bygg in justeringar och uppföljning innan beslutet fattas.
   en: Trace the consequences of a decision, target or trend beyond the first effect – with consequence chains or a futures wheel – and build in adjustments and monitoring before the decision is taken.
+description_sv: "Följer konsekvenserna av beslut, policyer, mål, trender och händelser bortom den första effekten. Skillen frågar ”och vad händer sedan?” för dem som berörs, över tid, och kontrollerar om ett mått som blir ett mål kommer att manipuleras (Campbells och Goodharts lagar i Strathems formulering). Två metoder: andra ordningens analys (konsekvenskedjor med rimlighet och betydelse) och framtidshjul (Jerome Glenns ringar av första, andra och tredje ordningens konsekvenser, för workshoppar och omvärldsanalys). Lägena snabb, standard och djup. Skillen skiljer belagda konsekvenser från spekulation och avbryter kedjor där resonemanget inte längre håller. Den är ingen formell konsekvensutredning."
 category: method-library
 tags: [second-order thinking, andra ordningens tänkande, unintended consequences, oavsedda konsekvenser, futures wheel, framtidshjul, konsekvenshjul, Goodhart, Campbell, mål och mått, styrning, foresight, framtidsanalys]
 audiences: [utredare, analytiker, chefer, politiker, verksamhetsutvecklare, projektledare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Vilka andra ordningens effekter kan avgiftsfri kollektivtrafik för pensionärer få?
-  - Vi ska införa ett mål om antal genomförda hembesök. Vad kan gå snett?
-  - Gör ett framtidshjul för att kommunen inför AI-stöd i bygglovshandläggningen.
-  - Trace the knock-on effects of this policy two or three steps out.
+  - "Vilka andra ordningens effekter kan avgiftsfri kollektivtrafik för pensionärer få?"
+  - "Vi ska införa ett mål om antal genomförda hembesök. Vad kan gå snett?"
+  - "Gör ett framtidshjul för att kommunen inför AI-stöd i bygglovshandläggningen."
 inputs:
-  - The decision, target, policy, trend or event
-  - Context – affected groups, existing rules and measures (optional)
+  - "Beslutet, målet, policyn, trenden eller händelsen"
+  - "Sammanhang – berörda grupper, befintliga regler och åtgärder (valfritt)"
 outputs:
-  - Consequence chains by actor and time horizon with plausibility labels
-  - Measure-gaming check for targets and payments
-  - Futures wheel in text, or a facilitation plan
-  - Adjustments and indicators to monitor
+  - "Konsekvenskedjor per aktör och tidshorisont med rimlighetsmärkning"
+  - "Kontroll av risken att mått manipuleras för mål och ersättningar"
+  - "Framtidshjul i textform eller en plan för facilitering"
+  - "Justeringar och indikatorer att följa"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: medel
-  notes: Output may influence decisions on targets, resources and services. Consequences are labelled by plausibility; the skill does not replace formal impact assessments or consultation with affected groups.
+  notes: "Resultatet kan påverka beslut om mål, resurser och tjänster. Konsekvenserna märks efter rimlighet. Skillen ersätter inte formella konsekvensutredningar eller samråd med berörda grupper."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

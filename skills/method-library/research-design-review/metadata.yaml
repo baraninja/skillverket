@@ -6,28 +6,28 @@ name:
 summary:
   sv: Granska om en studies design bär dess slutsatser – passform mellan fråga och design, de fyra validitetstyperna, kvalitativ tillförlitlighet och triangulering.
   en: Review whether a study's design carries its conclusions – design–question fit, the four validity types, qualitative trustworthiness and triangulation.
+description_sv: "Skillen granskar om en studies design kan bära dess slutsatser. Den klassificerar påståendet (beskrivning, samband, effekt, förklaring, tolkning), kontrollerar hur väl designen passar frågan och bedömer hot mot statistisk slutledningsvaliditet, intern, begrepps- och extern validitet (Shadish, Cook och Campbell 2002), kvalitativ tillförlitlighet (trovärdighet, överförbarhet, pålitlighet, möjlighet att styrka – Lincoln och Guba 1985) och triangulering (Denzins typer: data, forskare, teori och metod). Skillen skiljer rimliga hot från blott tänkbara och säger vad som skulle stärka slutsatsen. Den graderar inte ett helt forskningsunderlag (evidensgradering) och planerar inte en utvärdering från början till slut (effektutvardering)."
 category: method-library
 tags: [research design, forskningsdesign, validity, validitet, internal validity, intern validitet, external validity, extern validitet, construct validity, trustworthiness, tillförlitlighet, triangulation, triangulering, Shadish Cook Campbell, Lincoln Guba, Denzin, studiegranskning]
 audiences: [utredare, analytiker, forskare, statistiker, verksamhetsutvecklare, chefer, studenter]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Granska designen i den här utvärderingen – håller slutsatsen om effekt?
-  - Vilka validitetshot finns i vår planerade studie av ett nytt arbetssätt?
-  - Hur bedömer jag kvaliteten i en kvalitativ intervjustudie?
-  - Review this study's design using the four validity types.
+  - "Granska designen i den här utvärderingen – håller slutsatsen om effekt?"
+  - "Vilka validitetshot finns i vår planerade studie av ett nytt arbetssätt?"
+  - "Hur bedömer jag kvaliteten i en kvalitativ intervjustudie?"
 inputs:
-  - Study report, evaluation, research article or study plan
-  - The decision or use the study is meant to inform (optional)
+  - "Studierapport, utvärdering, forskningsartikel eller studieplan"
+  - "Beslutet eller användningen som studien ska ge underlag för (valfritt)"
 outputs:
-  - Claim type and design–question fit
-  - Validity and trustworthiness assessment with basis in the material
-  - Triangulation check, overall judgement, suggested wording and what would strengthen the conclusion
+  - "Typ av påstående och hur väl designen passar frågan"
+  - "Bedömning av validitet och tillförlitlighet med stöd i materialet"
+  - "Trianguleringskontroll, helhetsbedömning, förslag till formulering och vad som skulle stärka slutsatsen"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: Appraisal support. The review relies on what the material reports and does not verify data; conclusions about high-stakes decisions should be checked by someone with domain expertise.
+  notes: "Bedömningsstöd. Granskningen utgår från det som materialet redovisar och verifierar inte data. Slutsatser som rör beslut med höga insatser bör kontrolleras av någon med ämneskompetens."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

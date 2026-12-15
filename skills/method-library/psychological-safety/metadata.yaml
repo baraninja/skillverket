@@ -6,28 +6,27 @@ name:
 summary:
   sv: Analysera vilka förhållanden i en arbetsgrupp som gör det riskabelt eller tryggt att fråga, säga emot och rapportera fel – och planera konkreta ledarbeteenden och rutiner med uppföljning.
   en: Analyse which conditions in a team make it risky or safe to ask, disagree and report errors – and plan concrete leader behaviours and routines with follow-up.
+description_sv: "Tillämpar forskningen om psykologisk trygghet i team (Edmondson 1999, Edmondson och Lei 2014, metaanalysen av Frazier m.fl. 2017) på en beskriven teamsituation. Skillen skiljer observationer från tolkningar och kartlägger de förhållanden som gör det riskabelt eller tryggt att säga ifrån, rapportera fel och vara oenig (ledarskap, hierarki, tydlighet, hur misslyckanden hanteras, sammanhang). Den väger alternativa förklaringar till tystnad och planerar konkreta ledarbeteenden och strukturella förändringar med uppföljning som går att observera. Tre lägen: snabbkontroll, standarddiagnos med plan och djup teamplan. Skillen mäter inte trygghet utifrån en text, ersätter inte en medarbetarenkät eller arbetsgivarens arbetsmiljöansvar (hänvisar till arbetsmiljoanalys, enkatkonstruktion och enkatanalys) och ger inga juridiska råd."
 category: method-library
 tags: [psychological safety, psykologisk trygghet, Edmondson, team learning, teamlärande, speaking up, våga säga ifrån, tystnadskultur, error reporting, avvikelserapportering, leadership, ledarskap, team climate, gruppklimat]
 audiences: [chefer, hr-specialister, verksamhetsutvecklare, kvalitetsutvecklare, medarbetare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Ingen i min arbetsgrupp säger något på mötena. Hur kan jag förstå varför och vad kan jag göra?
-  - Avvikelser rapporteras sent i hemtjänstgruppen – kan det handla om psykologisk trygghet?
-  - How do I build psychological safety in a newly merged team?
-  - Is our silence in meetings a psychological safety problem or something else?
+  - "Ingen i min arbetsgrupp säger något på mötena. Hur kan jag förstå varför och vad kan jag göra?"
+  - "Avvikelser rapporteras sent i hemtjänstgruppen – kan det handla om psykologisk trygghet?"
 inputs:
-  - Description of the team, the work and the behaviour in question (without names or health details)
-  - Survey results or incident patterns at group level (optional)
+  - "Beskrivning av teamet, arbetet och beteendet det gäller (utan namn eller hälsouppgifter)"
+  - "Enkätresultat eller mönster i incidenter på gruppnivå (valfritt)"
 outputs:
-  - Observations vs interpretations and a map of team conditions with confidence
-  - Alternative explanations for silence or late error reporting
-  - Plan of leader behaviours and structural changes with observable follow-up
+  - "Observationer mot tolkningar och en karta över teamets förutsättningar, med säkerhetsgrad"
+  - "Alternativa förklaringar till tystnad eller sen felrapportering"
+  - "Plan med ledarbeteenden och strukturella förändringar, med uppföljning som går att observera"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: General leadership support at team level. Does not measure psychological safety, does not assess individuals and does not replace the employer's systematic work-environment management; refers harassment and misconduct to formal processes. Users are asked not to paste personal data.
+  notes: "Allmänt ledarskapsstöd på teamnivå. Skillen mäter inte psykologisk trygghet, bedömer inte individer och ersätter inte arbetsgivarens systematiska arbetsmiljöarbete. Trakasserier och oegentligheter hänvisas till formella processer. Användare ombeds att inte klistra in personuppgifter."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

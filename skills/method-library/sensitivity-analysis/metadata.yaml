@@ -6,29 +6,28 @@ name:
 summary:
   sv: Pröva hur robust en kalkyl, rangordning eller prognos är – tornadodiagram, brytpunkter och switching values, scenarier och global känslighetsanalys.
   en: Test how robust an appraisal, ranking or forecast is – tornado diagrams, switching values, scenarios and global sensitivity analysis.
+description_sv: "Skillen prövar hur robust en kalkyl, rangordning eller prognos är mot sina osäkra antaganden. Den använder envägsanalys med tornadodiagram, brytpunkter och switching values (som HM Treasurys Green Book kräver), sammanhängande scenarier och global känslighetsanalys (Monte Carlo, Morris-screening, variansbaserade index, efter Saltelli m.fl.) som fångar samspel. Den kan tillämpas på kostnads–nyttoanalyser, investeringskalkyler, flerkriterieanalys (MCDA) och prioriteringsvikter, prognoser och framskrivningar. Skillen redovisar vilka slutsatser som håller, vilka som slår om och vad som skulle minska osäkerheten. Den bygger inte själva kostnadsnyttoanalysen (kostnadsnyttoanalys) eller prioriteringsmodellen (prioriteringsmatris), utan använder dem."
 category: method-library
 tags: [sensitivity analysis, känslighetsanalys, switching value, brytpunkt, break-even, tornado diagram, tornadodiagram, scenario analysis, scenarioanalys, Monte Carlo, global sensitivity analysis, Sobol, Morris, Green Book, CBA, kostnadsnyttoanalys, MCDA, prioritering, prognos, robusthet]
 audiences: [analytiker, ekonomer, utredare, statistiker, projektledare, chefer, verksamhetsutvecklare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Gör en känslighetsanalys av den här kostnadsnyttokalkylen och visa var slutsatsen slår om.
-  - Hur känslig är rangordningen i vår prioriteringsmatris för vikterna?
-  - Calculate switching values for the key assumptions in this business case.
-  - Is a one-at-a-time sensitivity analysis enough for this model?
+  - "Gör en känslighetsanalys av den här kostnadsnyttokalkylen och visa var slutsatsen slår om."
+  - "Hur känslig är rangordningen i vår prioriteringsmatris för vikterna?"
 inputs:
-  - The appraisal, ranking model or forecast with its assumptions (table, spreadsheet description or report)
-  - Ranges or evidence on uncertainty (optional)
-  - The decision the result feeds into
+  - "Kalkylen, rangordningsmodellen eller prognosen med sina antaganden (tabell, kalkylbladsbeskrivning eller rapport)"
+  - "Intervall eller belägg för osäkerheten (valfritt)"
+  - "Beslutet som resultatet ska ligga till grund för"
 outputs:
-  - Assumption table with ranges and bases
-  - One-way results in tornado order, switching values and scenarios
-  - Robustness verdict and what would reduce uncertainty; global analysis with a tool in deep mode
+  - "Antagandetabell med intervall och underlag"
+  - "Envägsresultat i tornadoordning, switching values och scenarier"
+  - "Utlåtande om robusthet och vad som skulle minska osäkerheten, samt global analys med verktyg i djupläge"
 capability:
   base: 1
   enhanced: 3
 risk:
   class: medel
-  notes: Outputs feed decisions on investments, service levels and priorities. Calculations are shown step by step or computed with a tool; ranges and results must be checked by a responsible analyst before use. Value judgements (weights, discount rate) are shown as choices for decision-makers.
+  notes: "Resultaten används som underlag för beslut om investeringar, servicenivåer och prioriteringar. Beräkningar visas steg för steg eller görs med verktyg, och intervall och resultat måste kontrolleras av en ansvarig analytiker före användning. Värderingar (vikter, diskonteringsränta) redovisas som val som beslutsfattarna ska göra."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

@@ -6,31 +6,31 @@ name:
 summary:
   sv: Ta fram och pröva de antaganden en strategi eller plan vilar på, och gör om de viktiga och sårbara till signalposter, påverkande åtgärder och garderingar.
   en: Surface and test the assumptions a strategy or plan rests on, and turn the important, vulnerable ones into signposts, shaping actions and hedges.
+description_sv: "Skillen lyfter fram och prövar de antaganden som en strategi, plan, investering eller prognosbaserat beslut vilar på, med tre etablerade angreppssätt. Det första är Key Assumptions Check (US government Tradecraft Primer 2009). Det andra är RANDs Assumption-Based Planning (Dewar m.fl.) med viktiga och sårbara antaganden, signalposter, påverkande åtgärder och garderingsåtgärder. Det tredje är Mason och Mitroffs Strategic Assumption Surfacing and Testing (SAST) med intressentbaserad kartläggning, skattning av vikt och säkerhet samt dialektisk debatt. Resultatet är ett antaganderegister, en uppföljningsplan och åtgärder som håller planen robust. Det finns lägena snabb, standard och workshop. Skillen är inte motpröving i form av red teaming (red-team-reviewer) eller ett riskregister (riskanalys), och fattar inte beslutet."
 category: method-library
 tags: [assumption testing, antagandeprövning, key assumptions check, nyckelantaganden, assumption-based planning, antagandebaserad planering, SAST, signposts, signalposter, hedging, garderingar, strategy, strategi, planering]
 audiences: [utredare, analytiker, chefer, politiker, verksamhetsutvecklare, projektledare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Vilka antaganden bygger vår nya äldreomsorgsplan på, och vilka är sårbara?
-  - Ta fram signalposter och garderingar för vår lokalförsörjningsplan.
-  - Gör en snabb prövning av nyckelantagandena i den här strategin.
-  - Run an assumption-based planning exercise on our five-year strategy.
+  - "Vilka antaganden bygger vår nya äldreomsorgsplan på, och vilka är sårbara?"
+  - "Ta fram signalposter och garderingar för vår lokalförsörjningsplan."
+  - "Gör en snabb prövning av nyckelantagandena i den här strategin."
 inputs:
-  - The strategy, plan or decision proposal
-  - Planning horizon (optional)
-  - Scenarios or environmental scan results (optional)
-  - Options and participants, for workshop mode (optional)
+  - "Strategin, planen eller beslutsförslaget"
+  - "Planeringshorisont (valfritt)"
+  - "Scenarier eller resultat från omvärldsanalys (valfritt)"
+  - "Alternativ och deltagare, för workshopläget (valfritt)"
 outputs:
-  - Assumption register with source, importance and certainty
-  - Vulnerabilities, signposts, shaping actions and hedging actions
-  - What holds up and when to review
-  - SAST workshop plan with dialectical debate
+  - "Antaganderegister med källa, vikt och säkerhet"
+  - "Sårbarheter, signalposter, påverkande åtgärder och garderingsåtgärder"
+  - "Vad som håller och när det bör ses över"
+  - "Workshopplan för SAST med dialektisk debatt"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: Planning support. Inferred assumptions are labelled as candidates to check; the skill does not assess political goals, does not predict, and does not take decisions.
+  notes: "Planeringsstöd. Antaganden som skillen själv härlett märks som kandidater att kontrollera. Skillen bedömer inte politiska mål, förutsäger inget och fattar inga beslut."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

@@ -6,28 +6,27 @@ name:
 summary:
   sv: Utforma och granska processer där många parter arbetar fram en överenskommelse som alla kan leva med – med ärlighet om påverkansutrymmet, tydlig beslutsregel, gemensam faktainsamling och det demokratiska ansvaret kvar hos de beslutande.
   en: Design and review processes in which many parties work out an agreement they can all live with – honest about the room to influence, with a clear decision rule, joint fact-finding and democratic accountability left with the decision-makers.
+description_sv: "Utformar och granskar processer för samsyn och deliberation mellan många parter med stöd av Consensus Building Handbook (Susskind, McKearnan och Thomas-Larmer) och samverkansrationalitet (Innes och Booher): behovsbedömning, sammankallande, mandat och beslutsregler, gemensam faktainsamling, framtagande av alternativ, överenskommelse och genomförande, samt ömsesidig vinst-ansatsen för arga eller misstänksamma parter. Skillen skiljer konsensus från enighet, låter det demokratiska ansvaret ligga kvar hos de förtroendevalda organen och prövar om en process är genuin eller bara ett samråd. Lägen: snabb, standard och djup. Skillen ersätter inte en processledare, tar inte fram workshopens agenda (se workshopdesign) och kartlägger inte alla intressenter (se intressentanalys)."
 category: method-library
 tags: [consensus building, konsensus, samsyn, samsynsprocess, deliberation, deliberativ dialog, collaborative planning, kollaborativ planering, joint fact-finding, gemensam faktainsamling, mutual gains, ömsesidiga vinster, samråd, medborgardialog, multi-stakeholder]
 audiences: [utredare, projektledare, chefer, verksamhetsutvecklare, politiker, kommunikatorer]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Hur lägger vi upp en samsynsprocess med kommunerna, lantbrukarna och föreningarna om sjöns vattenkvalitet?
-  - Är vår medborgardialog verkligen ett samarbete, eller bara samråd?
-  - Design a consensus-building process for a regional transport plan with ten stakeholder groups.
-  - What decision rule should we use if not everyone agrees?
+  - "Hur lägger vi upp en samsynsprocess med kommunerna, lantbrukarna och föreningarna om sjöns vattenkvalitet?"
+  - "Är vår medborgardialog verkligen ett samarbete, eller bara samråd?"
 inputs:
-  - Description of the issue, parties, mandate and decision-making
-  - Planned or ongoing process (optional)
+  - "Beskrivning av frågan, parterna, mandatet och beslutsfattandet"
+  - "Planerad eller pågående process (valfritt)"
 outputs:
-  - Readiness check and process design with stages, roles and decision rule
-  - Joint fact-finding plan and mutual gains commitments where relevant
-  - Risks and how to address them
+  - "Mognadskontroll och processupplägg med steg, roller och beslutsregel"
+  - "Plan för gemensam faktainsamling och åtaganden om ömsesidig vinst där det är relevant"
+  - "Risker och hur de kan hanteras"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: Process design support. Must be honest about the room to influence, keep decisions with elected bodies and responsible authorities, and not attribute positions to parties beyond the material. Legal requirements on consultation and planning must be checked.
+  notes: "Stöd för processutformning. Måste vara ärligt om påverkansutrymmet, låta besluten ligga kvar hos förtroendevalda organ och ansvariga myndigheter och inte tillskriva parterna ståndpunkter utöver vad underlaget visar. Rättsliga krav på samråd och planering måste kontrolleras."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

@@ -6,30 +6,30 @@ name:
 summary:
   sv: Bedöm hur trender, händelser eller faktorer påverkar varandra i en matris med motiverade bedömningar – och se vilka som driver systemet, vilka som påverkas och vilka kombinationer som hänger ihop.
   en: Judge how trends, events or factors affect one another in a matrix of reasoned ratings – and see which drive the system, which are driven and which combinations hang together.
+description_sv: "Genomför en kvalitativ korsverkansanalys. Trender, händelser eller systemfaktorer sätts upp som rader och kolumner, och för varje par bedöms om och hur starkt den ena främjar eller hämmar den andra, med motivering. Matrisen läses sedan för att hitta drivande, beroende, förmedlande och autonoma faktorer, viktiga indirekta kedjor och vilka kombinationer av utvecklingar som hänger ihop. Resultatet är underlag för scenarier, bevakning och strategi. Skillen bygger på Gordon och Helmers korsverkansmetod, Godets strukturanalys (MICMAC) och korsverkansbalanser. Lägen: snabb, standard och workshop. Skillen använder ordinala bedömningar och räknar aldrig fram sannolikheter, om inte användaren själv tillhandahåller data och ber om den sannolikhetsbaserade varianten. Den utforskar möjligheter och gör inga prognoser."
 category: method-library
 tags: [cross-impact analysis, korsverkansanalys, cross-impact matrix, korsverkansmatris, structural analysis, strukturanalys, MICMAC, cross-impact balances, drivers, drivkrafter, scenario consistency, foresight, framtidsanalys]
 audiences: [utredare, analytiker, chefer, verksamhetsutvecklare, projektledare, forskare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Gör en korsverkansmatris för de tio trender som påverkar vår kollektivtrafik.
-  - Vilka av våra omvärldsfaktorer är drivande och vilka är beroende?
-  - Hänger de här scenariokombinationerna ihop?
-  - Build a cross-impact matrix for the drivers in our foresight report.
+  - "Gör en korsverkansmatris för de tio trender som påverkar vår kollektivtrafik."
+  - "Vilka av våra omvärldsfaktorer är drivande och vilka är beroende?"
+  - "Hänger de här scenariokombinationerna ihop?"
 inputs:
-  - A question and time horizon
-  - A list of trends, events or factors (or material to derive them from)
-  - Ratings from participants, or probability estimates for the probabilistic variant (optional)
+  - "En fråga och en tidshorisont"
+  - "En lista med trender, händelser eller faktorer (eller material att ta fram dem ur)"
+  - "Deltagarnas bedömningar, eller sannolikhetsskattningar för den sannolikhetsbaserade varianten (valfritt)"
 outputs:
-  - Factor definitions and a signed ordinal matrix with reasons
-  - Influence–dependence reading (drivers, relays, dependent, autonomous) and indirect chains
-  - Robustness notes on uncertain ratings
-  - Consistency check of scenario combinations, or a workshop rating protocol
+  - "Faktordefinitioner och en matris med ordinala bedömningar med tecken och motiveringar"
+  - "Läsning av påverkan och beroende (drivande, förmedlande, beroende, autonoma) samt indirekta kedjor"
+  - "Anmärkningar om hur tåliga osäkra bedömningar är"
+  - "Konsistenskontroll av scenariokombinationer, eller ett protokoll för bedömning i workshop"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: General foresight support. Ratings are judgements, not measurements; the skill does not compute probabilities unless the user supplies estimates. Results feed scenario and strategy work that accountable people decide on.
+  notes: "Allmänt stöd för omvärldsanalys. Bedömningarna är omdömen, inte mätningar. Skillen räknar inte fram sannolikheter om inte användaren tillhandahåller skattningar. Resultaten ingår i scenario- och strategiarbete där ansvariga personer fattar besluten."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

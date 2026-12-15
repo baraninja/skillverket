@@ -6,28 +6,27 @@ name:
 summary:
   sv: Bygger, coachar och granskar begreppskartor där varje märkt länk blir ett påstående som går att pröva – som text eller Mermaid.
   en: Builds, coaches and reviews concept maps in which every labelled link is a testable proposition – as text or Mermaid.
+description_sv: "Skillen bygger, coachar och granskar begreppskartor i Novaks mening. Begrepp är noder som förbinds av märkta länkar så att varje länk blir ett påstående som går att pröva, organiserat kring en fokusfråga och med korslänkar. Den skapar textbaserade kartor (påståendelistor, indragna dispositioner) och Mermaid-diagram, granskar elevers kartor för felaktiga, vaga eller saknade länkar och coachar elever att kartlägga ur minnet. Skillen skiljer begreppskartor från tankekartor och flödesscheman, och lämnar den visuella finslipningen till visuella-diagram och orsak–verkan-modellering till systems-thinker."
 category: method-library
 tags: [concept map, begreppskarta, Novak, knowledge map, propositions, påståenden, Mermaid, misconceptions, missuppfattningar, lärande, learning, sammanfattning]
 audiences: [larare, studenter, pedagoger, utredare, medarbetare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Gör en begreppskarta över offentlighet och sekretess som jag kan använda i en introduktion.
-  - Här är min begreppskarta över cellen – vilka länkar är fel?
-  - Turn this chapter on climate policy into a concept map in Mermaid.
-  - Check my concept map of the immune system for missing or wrong links.
+  - "Gör en begreppskarta över offentlighet och sekretess som jag kan använda i en introduktion."
+  - "Här är min begreppskarta över cellen – vilka länkar är fel?"
 inputs:
-  - Topic, source text or a learner's map (as propositions, text or Mermaid)
-  - Focus question (optional)
+  - "Ämne, källtext eller en elevs karta (som påståenden, text eller Mermaid)"
+  - "Fokusfråga (valfritt)"
 outputs:
-  - Focus question, concept list and proposition list
-  - Mermaid concept map
-  - Review of wrong, vague and missing links
+  - "Fokusfråga, begreppslista och påståendelista"
+  - "Begreppskarta i Mermaid"
+  - "Granskning av felaktiga, vaga och saknade länkar"
 capability:
   base: 1
   enhanced: 1
 risk:
   class: lag
-  notes: Learning support. Propositions not verifiable against the user's source are marked.
+  notes: "Stöd för lärande. Påståenden som inte går att kontrollera mot användarens källa markeras."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

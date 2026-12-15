@@ -6,30 +6,29 @@ name:
 summary:
   sv: Bedöm hur mycket ett forskningsresultat bär – skilj reproducerbarhet, robusthet och replikerbarhet, pröva varningssignaler och väg in replikeringar.
   en: Judge how much weight a research finding can bear – separate reproducibility, robustness and replicability, check warning signs and weigh replications.
+description_sv: "Bedömer hur långt ett forskningsresultat går att lita på genom att skilja reproducerbarhet (samma data, samma analys), robusthet (samma data, andra rimliga analyser), replikerbarhet (nya data, samma fråga) och generaliserbarhet (National Academies 2019). Skillen kontrollerar varningssignaler i originalstudien, till exempel små urval, orimligt stora effekter, många utfallsmått, ej redovisad analytisk flexibilitet, utebliven förregistrering och intressen (Ioannidis 2005; Simmons, Nelson och Simonsohn 2011), och värderar eventuella replikeringar utifrån effektstorlek och inte enbart signifikans. Den ger ett verbalt utlåtande om hur mycket en enskild studie kan bära i ett beslut och vad som skulle öka tilliten. Skillen graderar inte en hel evidensbas (se evidensgradering) och söker inte i litteraturen (se forskningsoversikt)."
 category: method-library
 tags: [replication, replikering, reproducibility, reproducerbarhet, replicability, replikerbarhet, robustness, robusthet, pre-registration, förregistrering, registered reports, questionable research practices, p-hacking, publication bias, publiceringsbias, open science, öppen vetenskap, metascience, enskild studie]
 audiences: [utredare, analytiker, forskare, statistiker, chefer, politiker, verksamhetsutvecklare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Hela förslaget vilar på en enda studie – hur mycket kan vi lita på den?
-  - En replikering hittade ingen effekt. Betyder det att originalstudien var fel?
-  - What is the difference between reproducibility and replicability?
-  - The policy is based on one study. How much should we trust it?
+  - "Hela förslaget vilar på en enda studie – hur mycket kan vi lita på den?"
+  - "En replikering hittade ingen effekt. Betyder det att originalstudien var fel?"
 inputs:
-  - The finding, study or report to be judged (text, abstract or reference)
-  - The decision or use the finding is meant to support (optional)
-  - Any known replications or reviews (optional)
+  - "Resultatet, studien eller rapporten som ska bedömas (text, sammanfattning eller referens)"
+  - "Beslutet eller användningen som resultatet ska stödja (valfritt)"
+  - "Kända replikeringar eller översikter (valfritt)"
 outputs:
-  - Which repeatability question applies
-  - Warning-sign table with basis in the material
-  - Replication record and a verbal verdict for the decision
-  - What would raise confidence and what the review did not cover
+  - "Vilken upprepbarhetsfråga som gäller"
+  - "Tabell över varningssignaler med stöd i underlaget"
+  - "Sammanställning av replikeringar och ett verbalt utlåtande för beslutet"
+  - "Vad som skulle öka tilliten och vad granskningen inte omfattade"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: medel
-  notes: The verdict may influence decisions about programmes and resources. It relies on what the material reports and does not verify data or search the literature without a tool; decisions resting on contested research should be checked by someone with domain and methods expertise.
+  notes: "Utlåtandet kan påverka beslut om program och resurser. Det bygger på vad underlaget redovisar och verifierar inte data eller söker i litteraturen utan verktyg. Beslut som vilar på omstridd forskning bör kontrolleras av någon med ämnes- och metodkunskap."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

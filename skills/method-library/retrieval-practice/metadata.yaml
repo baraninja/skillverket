@@ -6,28 +6,27 @@ name:
 summary:
   sv: Gör om läromaterial till lågt insatta frågor med återkoppling och ett schema för utspridd repetition – i stället för att läsa om.
   en: Turns learning material into low-stakes questions with feedback and a spaced review schedule – instead of rereading.
+description_sv: "Gör om lärstoff till återhämtningsövning och utspridd repetition: frågor med låga insatser som kräver att man minns, förklarar och tillämpar (inte bara känner igen), återkoppling på varje svar samt ett repetitionsschema eller en Leitner-låda. Skillen coachar också den som lär sig att testa sig själv i stället för att läsa om. Den bygger på testeffekten och spridningseffekten, som Dunlosky m.fl. (2013) bedömde som mycket användbara. Frågorna är till för lärande, inte för betygssättning eller rangordning av personal, och innehållet kommer från användarens eget material."
 category: method-library
 tags: [retrieval practice, återhämtningsövning, testing effect, testeffekten, spaced repetition, utspridd repetition, quiz, självtest, frågekort, flashcards, Leitner, exit ticket, studieteknik]
 audiences: [larare, studenter, pedagoger, hr-specialister, medarbetare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Gör tio frågor om offentlighetsprincipen som personalen kan öva på, med facit och förklaringar.
-  - Gör ett repetitionsschema för de här 40 begreppen inför tentan om sex veckor.
-  - Turn these lecture notes into retrieval practice questions with feedback.
-  - Explain the Leitner system and set one up for my Spanish vocabulary.
+  - "Gör tio frågor om offentlighetsprincipen som personalen kan öva på, med facit och förklaringar."
+  - "Gör ett repetitionsschema för de här 40 begreppen inför tentan om sex veckor."
 inputs:
-  - Learning material (notes, chapter, routine, slides)
-  - Learner level and time horizon (optional)
+  - "Lärstoff (anteckningar, kapitel, rutin, bilder)"
+  - "Den lärandes nivå och tidshorisont (valfritt)"
 outputs:
-  - Questions of several types with answers and feedback
-  - Spaced review schedule or Leitner box set-up
-  - Advice on how to use the questions
+  - "Frågor av flera slag med svar och återkoppling"
+  - "Repetitionsschema med utspridda tillfällen eller upplägg för Leitner-låda"
+  - "Råd om hur frågorna bör användas"
 capability:
   base: 1
   enhanced: 1
 risk:
   class: lag
-  notes: Low-stakes practice questions. Content must come from the user's material; not for high-stakes tests or ranking staff.
+  notes: "Övningsfrågor med låga insatser. Innehållet måste komma från användarens eget material. Inte till för prov med stora konsekvenser eller för att rangordna personal."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

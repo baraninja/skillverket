@@ -6,29 +6,29 @@ name:
 summary:
   sv: Pröva om ett mått, nyckeltal eller index stöder den tolkning och användning det är tänkt för – innehåll, svarsprocesser, struktur, samband, konsekvenser, reliabilitet och jämförbarhet.
   en: Test whether a measure, indicator or index supports its intended interpretation and use – content, response processes, structure, relations, consequences, reliability and comparability.
+description_sv: "Granskar om ett mått, en indikator, ett index, en skattning, ett test eller en enkätskala stöder den tolkning och användning det är avsett för. Skillen utgår från den samlade synen på validitet (Messick; Standards 2014 från AERA, APA och NCME) med belägg om innehåll, svarsprocesser, intern struktur, samband med andra variabler (inklusive kriterievaliditet) och konsekvenser. Dessutom granskas reliabilitet, mätinvarians mellan grupper och över tid samt risken att en indikator som blir mål snedvrids (Campbells lag, Goodharts lag). Skillen skriver inga enkätfrågor (enkatkonstruktion) och jämför inga kommuner (nyckeltalsanalys)."
 category: method-library
 tags: [validity, validitet, reliability, reliabilitet, construct validity, begreppsvaliditet, criterion validity, kriterievaliditet, measurement invariance, mätinvarians, indicators, indikatorer, nyckeltal, index, Goodhart, Campbell, Messick, psychometrics]
 audiences: [analytiker, statistiker, utredare, forskare, kvalitetsutvecklare, verksamhetsutvecklare, chefer]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Mäter det här nyckeltalet verkligen kvaliteten i äldreomsorgen?
-  - Kan vi jämföra trygghetsindexet mellan stadsdelar och språkgrupper?
-  - Vad händer om vi knyter bonus till det här måttet?
-  - Is this wellbeing index valid for comparing regions?
+  - "Mäter det här nyckeltalet verkligen kvaliteten i äldreomsorgen?"
+  - "Kan vi jämföra trygghetsindexet mellan stadsdelar och språkgrupper?"
+  - "Vad händer om vi knyter bonus till det här måttet?"
 inputs:
-  - The measure, indicator, index or instrument with its definition and documentation
-  - The intended interpretation and use
-  - Data or validation reports (optional)
+  - "Måttet, indikatorn, indexet eller instrumentet med definition och dokumentation"
+  - "Avsedd tolkning och användning"
+  - "Data eller valideringsrapporter (valfritt)"
 outputs:
-  - Validity evidence by source, with gaps
-  - Reliability, comparability and consequences assessment
-  - Verdict for the intended use and recommendations; validity argument and validation plan in deep mode
+  - "Valideringsbelägg per källa, med luckor"
+  - "Bedömning av reliabilitet, jämförbarhet och konsekvenser"
+  - "Slutsats för den avsedda användningen och rekommendationer. I djupläget även valideringsargument och valideringsplan"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: medel
-  notes: Measures reviewed with this skill may be used to compare units, allocate resources or set targets. The review does not compute psychometric statistics without a tool, and high-stakes uses need expert human review.
+  notes: "Mått som granskas med skillen kan användas för att jämföra enheter, fördela resurser eller sätta mål. Granskningen beräknar inga psykometriska mått utan verktyg, och användning med stora konsekvenser kräver granskning av mänskliga experter."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

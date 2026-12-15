@@ -6,29 +6,28 @@ name:
 summary:
   sv: Ta fram och pröva förändringsteorier och bedöm om en insats rimligen bidrog till resultaten när ingen jämförelsegrupp finns – länk för länk, med alternativa förklaringar.
   en: Build and test theories of change and assess whether an intervention plausibly contributed to results when no comparison group exists – link by link, with rival explanations.
+description_sv: "Skillen tar fram och prövar förändringsteorier och bedömer om en insats rimligen bidragit till observerade resultat när det inte finns någon trovärdig jämförelsegrupp. Metoden följer John Maynes bidragsanalys (2001, 2008, omarbetad 2019). Orsak–verkan-frågan formuleras, en robust förändringsteori med antaganden om orsakslänkar och påverkande faktorer utvecklas, belägg samlas länk för länk, bidragsberättelsen sätts samman och utmanas, ny riktad evidens söks för svaga länkar och konkurrerande förklaringar, och teorin revideras. Skillen ger ett verbalt bidragsutlåtande per länk och aldrig en påhittad procentandel. Den skattar inte effektstorlekar med kontrafaktiska upplägg (effektutvardering) och förklarar inte för vem och varför något fungerar (realist-evaluation)."
 category: method-library
 tags: [contribution analysis, bidragsanalys, theory of change, förändringsteori, programme theory, programteori, logic model, programlogik, Mayne, contribution story, bidragsberättelse, attribution, theory-based evaluation, teoribaserad utvärdering, statsbidrag, resultatredovisning]
 audiences: [utredare, analytiker, verksamhetsutvecklare, projektledare, chefer, kvalitetsutvecklare, ekonomer, forskare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Vi har ingen jämförelsegrupp – hur kan vi ändå säga något om vad satsningen bidragit till?
-  - Hjälp oss ta fram en förändringsteori som går att pröva.
-  - Review our contribution story before the annual report. Does it hold up?
-  - Which links in our theory of change are weakest, and what evidence would test them?
+  - "Vi har ingen jämförelsegrupp – hur kan vi ändå säga något om vad satsningen bidragit till?"
+  - "Hjälp oss ta fram en förändringsteori som går att pröva."
 inputs:
-  - Description of the intervention, its theory of change or logic model, and the results claimed
-  - Available monitoring data, reports or other evidence (optional)
-  - The decision or report the analysis is for (optional)
+  - "Beskrivning av insatsen, dess förändringsteori eller programlogik och de påstådda resultaten"
+  - "Tillgängliga uppföljningsdata, rapporter eller annat underlag (valfritt)"
+  - "Beslutet eller rapporten som analysen ska användas till (valfritt)"
 outputs:
-  - Testable theory of change with causal-link assumptions, influencing factors and indicators
-  - Evidence table per link with rival explanations
-  - Verbal contribution verdict per link and overall, evidence gaps and a targeted data plan
+  - "Prövbar förändringsteori med antaganden om orsakslänkar, påverkande faktorer och indikatorer"
+  - "Beläggstabell per länk med konkurrerande förklaringar"
+  - "Verbalt bidragsutlåtande per länk och totalt, beläggsluckor och en riktad dataplan"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: medel
-  notes: Contribution verdicts inform decisions about continuing, scaling or funding programmes. The skill structures and appraises; it does not collect evidence, and verdicts must be checked by an evaluator and by people who know the programme before they are reported.
+  notes: "Bidragsutlåtanden kan påverka beslut om att fortsätta, skala upp eller finansiera program. Skillen strukturerar och värderar men samlar inte in belägg, och utlåtandena måste kontrolleras av en utvärderare och av personer som känner programmet innan de redovisas."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

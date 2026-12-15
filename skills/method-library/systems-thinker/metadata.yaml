@@ -6,29 +6,28 @@ name:
 summary:
   sv: Kartlägg lager, flöden, återkopplingsslingor och fördröjningar bakom ett återkommande problem och bedöm var en åtgärd verkligen ändrar systemets beteende.
   en: Map the stocks, flows, feedback loops and delays behind a recurring problem and assess where an intervention really changes how the system behaves.
+description_sv: "Tillämpar systemtänkande och systemdynamikens kvalitativa verktyg på återkommande problem, motstånd mot politik och insatser som slår tillbaka. Skillen beskriver beteende över tid, sätter en systemgräns, identifierar lager, flöden, förstärkande och balanserande återkopplingsslingor och fördröjningar, skriver ett orsakssambandsdiagram i text, jämför med systemarketyper (misslyckade lösningar, att flytta bördan, tillväxtgränser med flera) och bedömer påverkanspunkter med Donella Meadows lista. Den redovisar vad kartan bygger på och vad den inte kan visa: orsakssambandsdiagram visar riktning, inte storlek. Tre lägen: snabb mönsterkontroll, standardkarta över systemet och djupanalys. Skillen kör inga kvantitativa simuleringar och ritar inga bilder, utan lämnar ritandet till visuella-diagram."
 category: method-library
 tags: [systems thinking, systemtänkande, system dynamics, systemdynamik, feedback loops, återkoppling, causal loop diagram, orsakssambandsdiagram, stocks and flows, lager och flöden, leverage points, påverkanspunkter, Meadows, Senge, archetypes, systemarketyper]
 audiences: [utredare, analytiker, verksamhetsutvecklare, chefer, kvalitetsutvecklare, politiker]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Varför kommer köerna tillbaka varje gång vi tillför resurser? Gör en systemanalys.
-  - Rita ett orsakssambandsdiagram över personalomsättningen i äldreomsorgen.
-  - Map the feedback loops behind our recurring backlog.
-  - Which system archetype does this pattern resemble?
+  - "Varför kommer köerna tillbaka varje gång vi tillför resurser? Gör en systemanalys."
+  - "Rita ett orsakssambandsdiagram över personalomsättningen i äldreomsorgen."
 inputs:
-  - Description of the problem and its history over time
-  - Data series, if available (optional)
+  - "Beskrivning av problemet och dess historia över tid"
+  - "Dataserier, om sådana finns (valfritt)"
 outputs:
-  - Behaviour over time, boundary, stocks and flows
-  - Causal loop diagram in text (and optionally Mermaid) with labelled loops and delays
-  - Archetype comparison, leverage points and what could backfire
-  - Statement of what the map rests on and how to test it
+  - "Beteende över tid, systemgräns, lager och flöden"
+  - "Orsakssambandsdiagram i text (och som tillval Mermaid) med namngivna slingor och fördröjningar"
+  - "Jämförelse med arketyper, påverkanspunkter och vad som kan slå tillbaka"
+  - "Redovisning av vad kartan bygger på och hur den kan prövas"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: General analytical support. Maps are hypotheses about structure; the skill states what they rest on and does not predict magnitudes.
+  notes: "Allmänt analysstöd. Kartor är hypoteser om struktur. Skillen redovisar vad de bygger på och förutsäger inte storlekar."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

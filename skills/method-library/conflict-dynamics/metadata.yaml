@@ -6,28 +6,27 @@ name:
 summary:
   sv: Förstå hur långt en konflikt har eskalerat, vilka hanteringssätt parterna använder och om den är konstruktiv eller destruktiv – och välj rätt nästa steg och rätt stöd, från eget samtal till HR, företagshälsovård och medling.
   en: Understand how far a conflict has escalated, which handling styles the parties use and whether it is constructive or destructive – and choose the right next step and support, from one's own conversation to HR, occupational health and mediation.
+description_sv: "Analyserar hur en konflikt fungerar och vilken sorts hjälp den behöver, med Glasls nio eskaleringssteg, tvåfaktormodellen för konflikthantering (Thomas 1976: konkurrera, samarbeta, kompromissa, undvika, anpassa sig) och Deutschs skillnad mellan konstruktiv och destruktiv konflikt. Skillen bedömer eskaleringsnivån utifrån synliga tecken, vilka hanteringsstilar som används och vad som förstärker eller dämpar konflikten. Därefter anpassar den insatsen till nivån: eget samtal, chefsstöd, processledning, medling, eller beslut och insats tillsammans med HR och företagshälsovård. Lägen: snabb, standard och djup. Skillen utreder inte skuld, bedömer inte individer psykologiskt, hanterar inte mobbning eller trakasserier och återger inte det kommersiella TKI-testet."
 category: method-library
 tags: [conflict, konflikt, Glasl, konflikttrappan, escalation, eskalering, conflict styles, konflikthanteringsstilar, dual concern, Deutsch, mediation, medling, arbetsgrupp, workplace conflict, HR, företagshälsovård]
 audiences: [chefer, hr-specialister, medarbetare, projektledare, verksamhetsutvecklare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Två grupper i min arbetsgrupp pratar inte längre med varandra. Hur långt har konflikten gått, och behöver jag ta in HR?
-  - Hjälp mig förstå konflikten mellan förvaltningarna om ansvaret för hemsjukvården.
-  - Which conflict-handling style am I using here, and does it fit?
-  - Assess how escalated this conflict between two partner organisations is.
+  - "Två grupper i min arbetsgrupp pratar inte längre med varandra. Hur långt har konflikten gått, och behöver jag ta in HR?"
+  - "Hjälp mig förstå konflikten mellan förvaltningarna om ansvaret för hemsjukvården."
 inputs:
-  - Description of the conflict by role, without names or identifying details
-  - The user's role and what has been tried (optional)
+  - "Beskrivning av konflikten med roller, utan namn eller identifierande uppgifter"
+  - "Användarens roll och vad som redan prövats (valfritt)"
 outputs:
-  - Provisional escalation stage with observable signs
-  - Handling styles, drivers and dampeners
-  - Fitting intervention, who to involve, next steps and follow-up signs
+  - "Preliminär eskaleringsnivå med synliga tecken"
+  - "Hanteringsstilar, drivkrafter och dämpande faktorer"
+  - "Lämplig insats, vilka som bör involveras, nästa steg och tecken att följa upp"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: medel
-  notes: Concerns personnel matters and may involve sensitive personal data. The skill reminds users not to paste identifiable personal data, works with roles, treats one account as provisional, does not assess individuals or apportion blame, and refers bullying, harassment, threats and formal personnel matters to the employer's procedures, HR, safety representatives and occupational health. Does not reproduce the commercial TKI.
+  notes: "Rör personalfrågor och kan innehålla känsliga personuppgifter. Skillen påminner om att inte klistra in identifierbara personuppgifter, arbetar med roller och behandlar en enskild berättelse som preliminär. Den bedömer inte individer och fördelar inte skuld. Mobbning, trakasserier, hot och formella personalärenden hänvisas till arbetsgivarens rutiner, HR, skyddsombud och företagshälsovård. Skillen återger inte det kommersiella TKI-testet."
 status: strukturellt-verifierad
 platforms:
   claude-code: paketerad

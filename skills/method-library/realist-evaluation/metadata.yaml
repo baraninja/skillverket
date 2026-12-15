@@ -6,30 +6,29 @@ name:
 summary:
   sv: Planera, genomföra och granska realistiska utvärderingar och synteser – vad fungerar för vem, under vilka omständigheter och hur, med kontext–mekanism–utfall.
   en: Plan, conduct and appraise realist evaluations and syntheses – what works for whom, in what circumstances and how, using context–mechanism–outcome.
+description_sv: "Planerar, genomför och granskar realistiska utvärderingar och realistiska synteser (Pawson och Tilley 1997). Skillen frågar vad som fungerar, för vem, under vilka omständigheter och hur, bygger en inledande programteori, formulerar konfigurationer av kontext, mekanism och utfall (CMO) där mekanismerna är människors resonemang som svar på programmets resurser och inte aktiviteter, planerar data som kan pröva dem, analyserar utfallsmönster genom retroduktion inklusive motsatta fall och kontrollerar rapporter mot RAMESES-standarderna (Wong m.fl. 2013, 2016). Skillen skattar inte genomsnittliga effekter (se effektutvardering) och bedömer inte det samlade bidraget utan frågan för vem (se contribution-analysis)."
 category: method-library
 tags: [realist evaluation, realistisk utvärdering, realist synthesis, realistisk syntes, realist review, CMO, context mechanism outcome, kontext mekanism utfall, programme theory, programteori, Pawson, Tilley, RAMESES, teoribaserad utvärdering, theory-based evaluation]
 audiences: [utredare, analytiker, forskare, verksamhetsutvecklare, kvalitetsutvecklare, projektledare, chefer]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Varför fungerade insatsen i två stadsdelar men inte i den tredje? Hjälp mig ta fram kontext–mekanism–utfall-konfigurationer.
-  - Granska om den här rapporten verkligen är en realistisk utvärdering.
-  - Help me draft an initial programme theory for a realist evaluation of a youth mentoring scheme.
-  - Is this a mechanism or just an activity?
+  - "Varför fungerade insatsen i två stadsdelar men inte i den tredje? Hjälp mig ta fram kontext–mekanism–utfall-konfigurationer."
+  - "Granska om den här rapporten verkligen är en realistisk utvärdering."
 inputs:
-  - Description of the intervention, its documents or an evaluation report
-  - Information about where and for whom outcomes differ (optional)
-  - Available data and resources for the evaluation (optional)
+  - "Beskrivning av insatsen, dess dokument eller en utvärderingsrapport"
+  - "Uppgifter om var och för vem utfallen skiljer sig åt (valfritt)"
+  - "Tillgängliga data och resurser för utvärderingen (valfritt)"
 outputs:
-  - Fit assessment and initial programme theory
-  - CMO configurations labelled as propositions, with data to test each
-  - Appraisal of a realist report against realist principles and RAMESES themes
-  - Synthesis protocol for a realist review (deep mode)
+  - "Bedömning av lämplighet och inledande programteori"
+  - "CMO-konfigurationer märkta som antaganden, med data för att pröva var och en"
+  - "Granskning av en realistisk rapport mot realistiska principer och RAMESES-teman"
+  - "Syntesprotokoll för en realistisk översikt (djupt läge)"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: medel
-  notes: Evaluation findings inform decisions about programmes, resources and who receives services. The skill drafts and appraises; configurations must be tested with real data and checked by people who know the programme and by an experienced evaluator.
+  notes: "Utvärderingsresultat påverkar beslut om program, resurser och vem som får tjänster. Skillen tar fram utkast och granskar. Konfigurationerna måste prövas mot verkliga data och kontrolleras av personer som känner programmet och av en erfaren utvärderare."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

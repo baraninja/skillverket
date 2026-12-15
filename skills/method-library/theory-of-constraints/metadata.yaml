@@ -6,29 +6,28 @@ name:
 summary:
   sv: Hitta flaskhalsen som begränsar hela flödet och förbättra den först med de fem fokuseringsstegen – utnyttja, underordna, förstärk och börja om.
   en: Find the constraint that limits the whole flow and improve it first with the five focusing steps – exploit, subordinate, elevate and repeat.
+description_sv: "Tillämpar Goldratts begränsningsteori på flöden av ärenden, patienter, beställningar eller leveranser. Skillen identifierar den begränsning som sätter taket för hela systemets genomflöde, kontrollerar att det verkligen är en begränsning och inte ett symtom, och går igenom de fem fokuseringsstegen (identifiera, utnyttja, underordna, höj, upprepa utan att tröghet blir begränsningen), inklusive policybegränsningar som regler och mått. Vid behov används ett träd över nuläget (current reality tree) för att spåra oönskade effekter till några få grundorsaker. Skillen diagnostiserar kapacitet och flöde. Den kartlägger inte hela processer (processkartlaggning) och utreder inte incidenter (rotorsaksanalys)."
 category: method-library
 tags: [theory of constraints, begränsningsteorin, TOC, Goldratt, bottleneck, flaskhals, five focusing steps, fem fokuseringssteg, throughput, genomflöde, ledtid, kö, flow, flöde, current reality tree, nulägesträd, patientflöde]
 audiences: [verksamhetsutvecklare, chefer, kvalitetsutvecklare, analytiker, projektledare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Var sitter flaskhalsen i vårt flöde för bygglov? Här är stegen och väntetiderna.
-  - Vi har förbättrat alla steg men ledtiden är densamma. Varför?
-  - Apply the five focusing steps to our hospital discharge process.
-  - Should we hire more staff in the step where cases queue?
+  - "Var sitter flaskhalsen i vårt flöde för bygglov? Här är stegen och väntetiderna."
+  - "Vi har förbättrat alla steg men ledtiden är densamma. Varför?"
 inputs:
-  - Description of the flow (steps, case types) and its goal
-  - Data on queues, waiting times, capacity and demand per step (optional but important)
+  - "Beskrivning av flödet (steg, ärendetyper) och dess mål"
+  - "Data om köer, väntetider, kapacitet och efterfrågan per steg (valfritt men viktigt)"
 outputs:
-  - The constraint with evidence status
-  - Actions per focusing step with owners and measures
-  - Risks to quality, legal certainty and work environment, and a follow-up plan
-  - Current reality tree for policy constraints (deep mode)
+  - "Begränsningen och hur väl den är styrkt"
+  - "Åtgärder per fokuseringssteg med ansvariga och mått"
+  - "Risker för kvalitet, rättssäkerhet och arbetsmiljö samt uppföljningsplan"
+  - "Träd över nuläget för policybegränsningar (i djupläget)"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: medel
-  notes: Recommendations can influence staffing, priorities and resource allocation. Throughput gains must not be bought at the expense of quality, legal certainty or the work environment; elevation decisions belong to those accountable.
+  notes: "Rekommendationerna kan påverka bemanning, prioriteringar och resursfördelning. Ökat genomflöde får inte köpas på bekostnad av kvalitet, rättssäkerhet eller arbetsmiljö. Beslut om att höja kapaciteten ligger hos de ansvariga."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

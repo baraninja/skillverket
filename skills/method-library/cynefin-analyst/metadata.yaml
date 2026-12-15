@@ -6,28 +6,27 @@ name:
 summary:
   sv: Bedöm del för del om en situation är tydlig, komplicerad, komplex, kaotisk eller oklar, och välj arbetssätt därefter – beprövad praxis, expertanalys, små försök eller stabiliserande handling.
   en: Judge part by part whether a situation is clear, complicated, complex, chaotic or confused, and choose the way of working accordingly – established practice, expert analysis, small probes or stabilising action.
+description_sv: "Använder ramverket Cynefin (Kurtz och Snowden 2003; Snowden och Boone 2007) för att bedöma vilken typ av situation användaren står inför – tydlig, komplicerad, komplex, kaotisk eller oklar – del för del, och för att välja arbetssätt därefter: beprövad praxis, expertanalys, små försök som är säkra att misslyckas med eller stabiliserande handling. Skillen påpekar typiska felmatchningar, till exempel att en komplex fråga behandlas som ett komplicerat projekt, och anger signaler på att en del är på väg mellan domäner. Den är inte ett verktyg för tvåxtvå-indelning, har inte The Cynefin Companys stöd och avgör inte sakfrågan."
 category: method-library
 tags: [Cynefin, complexity, komplexitet, complex vs complicated, komplext, komplicerat, sense-making, meningsskapande, safe-to-fail, probe-sense-respond, krishantering, crisis management, Snowden, osäkerhet, försöksverksamhet]
 audiences: [chefer, verksamhetsutvecklare, projektledare, utredare, analytiker, digitaliseringsstrateger]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Vilka delar av införandet av vår nya e-tjänst är komplexa och vilka är komplicerade?
-  - Hjälp krisledningen att sortera vad som kräver snabb handling och vad som kan utredas.
-  - Should we plan this reorganisation in detail or run pilots? Use Cynefin.
-  - Is our team treating a complex problem as if it were complicated?
+  - "Vilka delar av införandet av vår nya e-tjänst är komplexa och vilka är komplicerade?"
+  - "Hjälp krisledningen att sortera vad som kräver snabb handling och vad som kan utredas."
 inputs:
-  - Description of the situation, project or decision and its parts
-  - Current way of working or plan (optional)
+  - "Beskrivning av situationen, projektet eller beslutet och dess delar"
+  - "Nuvarande arbetssätt eller plan (valfritt)"
 outputs:
-  - Part-by-part placement with reasons from the material
-  - Matching approach and mismatches with the current way of working
-  - Signals of movement between domains and, in deep mode, safe-to-fail probe designs
+  - "Placering del för del med motiveringar utifrån underlaget"
+  - "Passande arbetssätt och avvikelser från nuvarande arbetssätt"
+  - "Signaler på förflyttning mellan domäner och, i djupt läge, upplägg för försök som är säkra att misslyckas med"
 capability:
   base: 1
   enhanced: 1
 risk:
   class: lag
-  notes: General sense-making support. Placements are interpretations to be discussed with people who know the situation; the skill does not decide the substance. Experiments in public services need a legal basis and attention to equal treatment. Not endorsed by The Cynefin Company.
+  notes: "Allmänt stöd för att förstå en situation. Placeringarna är tolkningar som ska diskuteras med människor som känner situationen. Skillen avgör inte sakfrågan. Försök i offentlig verksamhet kräver rättslig grund och hänsyn till likabehandling. Har inte The Cynefin Companys stöd."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

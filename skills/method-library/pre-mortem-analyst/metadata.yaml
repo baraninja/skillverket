@@ -6,29 +6,28 @@ name:
 summary:
   sv: Pröva en plan innan den genomförs – föreställ dig att den redan har misslyckats, eller fråga vad som skulle garantera ett misslyckande – och gör om svaren till ändringar, ansvar och varningstecken.
   en: Stress-test a plan before it starts – imagine it has already failed, or ask what would guarantee failure – and turn the answers into changes, owners and warning signs.
+description_sv: "Skillen stresstestar planer, projekt och beslut innan de påbörjas med två besläktade metoder: pre-mortem (Gary Klein, 2007 – föreställ dig att planen redan har misslyckats och förklara varför) och inversion (fråga vad som skulle garantera misslyckande och undvik det; via negativa – förbättra genom att ta bort). Resultatet blir misslyckandeberättelser, skäl grupperade och rangordnade efter sannolikhet och allvar, planändringar, ansvariga och tidiga varningstecken, eller ett facilitatormanus för att genomföra en pre-mortem med ett team. Det finns lägena snabb, standard och djup. Skillen kompletterar men ersätter inte formella riskregister (riskanalys) och sätter inga sannolikheter som den inte kan styrka."
 category: method-library
 tags: [pre-mortem, premortem, förhandsobduktion, inversion, via negativa, prospective hindsight, risk, risker, projektplanering, stress test, Klein, Munger, workshop]
 audiences: [projektledare, chefer, utredare, verksamhetsutvecklare, digitaliseringsstrateger, upphandlare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Gör en pre-mortem på vår plan för att införa digitala signaturer i nämndarbetet.
-  - Vad skulle garantera att vår nya e-tjänst inte används? Vänd sedan på det.
-  - Run a pre-mortem on this product launch plan.
-  - Help me facilitate a 45-minute pre-mortem with my project team.
+  - "Gör en pre-mortem på vår plan för att införa digitala signaturer i nämndarbetet."
+  - "Vad skulle garantera att vår nya e-tjänst inte används? Vänd sedan på det."
 inputs:
-  - The plan, project or decision – or the goal, for inversion
-  - Context – timeline, stakeholders, constraints (optional)
+  - "Planen, projektet eller beslutet – eller målet, vid inversion"
+  - "Sammanhang – tidplan, intressenter, begränsningar (valfritt)"
 outputs:
-  - Failure frame and story, reasons grouped with plausibility, severity and basis
-  - Top reasons turned into plan changes, owners and early warning signs
-  - Inversion list with already-happening checks and reversed actions
-  - Facilitation script for a team session
+  - "Misslyckanderamar och berättelse, skäl grupperade med sannolikhet, allvar och underlag"
+  - "De viktigaste skälen omsatta i planändringar, ansvariga och tidiga varningstecken"
+  - "Inversionslista med kontroller av det som redan pågår och omvända åtgärder"
+  - "Facilitatormanus för en teamsession"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: General planning support. Rankings are qualitative; the skill does not produce formal risk scores and refers to riskanalys for risk registers.
+  notes: "Allmänt planeringsstöd. Rangordningarna är kvalitativa. Skillen tar inte fram formella riskpoäng och hänvisar till riskanalys för riskregister."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

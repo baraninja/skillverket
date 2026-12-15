@@ -73,6 +73,10 @@
       },
       "description": "Verksamhetsområden, t.ex. äldreomsorg, skola."
     },
+    "description_sv": {
+      "type": "string",
+      "description": "Svensk beskrivning för katalogsidan när SKILL.md är skriven på engelska (t.ex. Metodbibliotekets skills)."
+    },
     "example_prompts": {
       "type": "array",
       "items": {

@@ -6,29 +6,28 @@ name:
 summary:
   sv: Synliggör vad ett beslut väljer bort – vad pengar, arbetstid, lokaler och uppmärksamhet annars hade använts till – och skilj framåtblickande kostnader från sänkta kostnader.
   en: Make visible what a decision gives up – what money, staff time, premises and attention would otherwise be used for – and separate forward-looking costs from sunk costs.
+description_sv: "Gör ett besluts alternativkostnad synlig: vad pengarna, arbetstiden, lokalerna, ledningens uppmärksamhet eller kalendertiden annars hade använts till, vilket realistiskt alternativ som är det bästa som väljs bort och hur dess värde jämförs. Skillen skiljer relevanta framåtblickande kostnader från sänkta kostnader. Den fångar resonemang som ”det kostar ingenting eftersom personalen redan är anställd”, ”huset är ändå betalt”, ”vi har investerat för mycket för att sluta nu” och jämförelser med att göra ingenting i stället för med det bästa alternativet. Skillen är ingen fullständig kostnads-nyttoanalys eller budgetberäkning och hänvisar till de skillsen."
 category: method-library
 tags: [opportunity cost, alternativkostnad, sunk cost, sänkta kostnader, staff time, arbetstid, befintlig personal, prioritering, prioritisation, budget, trade-off, avvägning, resource allocation, resursfördelning]
 audiences: [chefer, ekonomer, utredare, analytiker, projektledare, politiker, verksamhetsutvecklare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Projektet bemannas med befintlig personal – har det verkligen ingen kostnad?
-  - Vi har redan investerat tre miljoner. Måste vi fortsätta?
-  - What is the opportunity cost of me spending a month on this report?
-  - Help me show the board what we give up if we fund this initiative.
+  - "Projektet bemannas med befintlig personal – har det verkligen ingen kostnad?"
+  - "Vi har redan investerat tre miljoner. Måste vi fortsätta?"
 inputs:
-  - The proposal or decision and the resources it uses
-  - What else the resources could be used for, if known (optional)
+  - "Förslaget eller beslutet och de resurser det tar i anspråk"
+  - "Vad resurserna annars skulle kunna användas till, om det är känt (valfritt)"
 outputs:
-  - Inventory of resources tied up
-  - The best realistic alternative per resource and constraints on reallocation
-  - Comparison with the best alternative and a sunk-cost check
-  - Suggested wording for a decision paper
+  - "Förteckning över bundna resurser"
+  - "Det bästa realistiska alternativet per resurs och begränsningar för omfördelning"
+  - "Jämförelse med det bästa alternativet och kontroll av sänkta kostnader"
+  - "Förslag till formulering i ett beslutsunderlag"
 capability:
   base: 1
   enhanced: 1
 risk:
   class: lag
-  notes: Thinking support that makes trade-offs visible. Does not replace cost-benefit or investment calculations and leaves value judgments between kinds of public value to decision-makers.
+  notes: "Tankestöd som gör avvägningar synliga. Ersätter inte kostnads-nyttoanalys eller investeringskalkyler och överlåter värderingar mellan olika slag av offentligt värde till beslutsfattarna."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

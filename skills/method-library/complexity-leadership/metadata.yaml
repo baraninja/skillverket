@@ -6,29 +6,28 @@ name:
 summary:
   sv: Analysera var ledarskap faktiskt sker i en organisation – formellt, informellt och i kopplingen mellan dem – skilj tekniska utmaningar från adaptiva och utforma förutsättningar för att nya lösningar ska nå fram till beslut.
   en: Analyse where leadership actually happens in an organisation – formally, informally and in the connection between them – separate technical from adaptive challenges and design conditions that let new solutions reach decisions.
+description_sv: "Tillämpar komplexitetsledarskapsteori (Uhl-Bien, Marion och McKelvey 2007; Uhl-Bien och Arena 2018 om adaptivt utrymme) och Heifetz åtskillnad mellan tekniska och adaptiva utmaningar (1994) på en konkret organisatorisk situation. Skillen skiljer de tekniska delarna av utmaningen från de adaptiva, kartlägger var administrativt, adaptivt och möjliggörande ledarskap sker, diagnostiserar spänningen mellan det operativa systemet och nya idéer och utformar möjliggörande insatser med tydliga gränser för vad som förblir formellt och ansvarsbärande. Den redovisar vad perspektivet visar och vad det döljer. Tre lägen. Teoribaserat med framför allt fallbaserad evidens. Skillen bedömer inte om en situation är komplex i Cynefins mening (se cynefin-analyst) och planerar inte något förändringsprogram (se forandringsledning)."
 category: method-library
 tags: [complexity leadership, komplexitetsledarskap, adaptive challenge, adaptiv utmaning, adaptive space, Uhl-Bien, Heifetz, enabling leadership, möjliggörande ledarskap, innovation, pilots, piloter, tillitsbaserad styrning, emergence]
 audiences: [chefer, verksamhetsutvecklare, utredare, projektledare, politiker]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Våra förbättringspiloter i äldreomsorgen sprids aldrig. Hur kan vi se på det med komplexitetsledarskap?
-  - Är det här en teknisk eller en adaptiv utmaning?
-  - Our innovation teams keep clashing with operations. How do we create adaptive space?
-  - Use complexity leadership to analyse why our cross-department initiative stalls.
+  - "Våra förbättringspiloter i äldreomsorgen sprids aldrig. Hur kan vi se på det med komplexitetsledarskap?"
+  - "Är det här en teknisk eller en adaptiv utmaning?"
 inputs:
-  - Description of the challenge, the units involved and the formal structure
-  - What is known about informal networks, pilots and where ideas stop (optional)
+  - "Beskrivning av utmaningen, de enheter som berörs och den formella strukturen"
+  - "Vad som är känt om informella nätverk, piloter och var idéer stannar av (valfritt)"
 outputs:
-  - Technical versus adaptive parts with reasons
-  - Map of administrative, adaptive and enabling leadership and the main tension
-  - Enabling moves, what stays formal, signals to follow up
-  - What the lens reveals and hides
+  - "Tekniska respektive adaptiva delar med motiveringar"
+  - "Karta över administrativt, adaptivt och möjliggörande ledarskap och den huvudsakliga spänningen"
+  - "Möjliggörande insatser, vad som förblir formellt och signaler att följa upp"
+  - "Vad perspektivet visar och vad det döljer"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: General analytical support. A theoretical lens with mainly case-based evidence; formal decisions and accountability remain with those who hold them.
+  notes: "Allmänt analysstöd. Ett teoretiskt perspektiv med huvudsakligen fallbaserad evidens. Formella beslut och ansvar ligger kvar hos dem som har dem."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

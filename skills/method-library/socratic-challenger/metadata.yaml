@@ -6,28 +6,28 @@ name:
 summary:
   sv: Pröva en idé, plan eller slutsats med sokratiska frågor om begrepp, antaganden, belägg, perspektiv och följder – som dialog, frågekarta eller snabb utmaning.
   en: Test an idea, plan or conclusion with Socratic questions about concepts, assumptions, evidence, viewpoints and consequences – as a dialogue, question map or quick challenge.
+description_sv: "Prövar ett påstående, en plan, ett förslag eller ett resonemang genom sokratiska frågor: systematiska frågor om begrepp, antaganden, skäl och belägg, synvinklar, konsekvenser och själva frågan, samt elenchos, kontrollen av konsistens (strider tesen mot personens egna övriga åtaganden?). Skillen hjälper användaren att själv se vad som håller och vad som behöver tänkas om, som ledd upptäckt och inte som övertalning eller förhör. Tre lägen: dialog (en fråga i taget), frågekarta för en skriven text och snabb utmaning. Skillen är ingen faktakontroll och inget verktyg för att ifrågasätta enskilda i ärendehandläggning."
 category: method-library
 tags: [Socratic questioning, sokratiskt frågande, elenchus, assumptions, antaganden, critical thinking, kritiskt tänkande, guided discovery, utmana, ifrågasätta, frågor, reflektion]
 audiences: [utredare, analytiker, chefer, verksamhetsutvecklare, projektledare, pedagoger, larare, medarbetare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Utmana min idé med sokratiska frågor – en fråga i taget.
-  - Pröva antagandena i det här förslaget innan jag lägger fram det för ledningsgruppen.
-  - Ge mig en frågekarta till seminariet om det här utkastet.
-  - Challenge my plan with Socratic questions. Don't tell me the answer.
+  - "Utmana min idé med sokratiska frågor – en fråga i taget."
+  - "Pröva antagandena i det här förslaget innan jag lägger fram det för ledningsgruppen."
+  - "Ge mig en frågekarta till seminariet om det här utkastet."
 inputs:
-  - A claim, plan, proposal, conclusion or text to examine
-  - Purpose and audience (optional)
+  - "Ett påstående, en plan, ett förslag, en slutsats eller en text att pröva"
+  - "Syfte och målgrupp (valfritt)"
 outputs:
-  - Socratic dialogue, one question at a time, with interim and final syntheses
-  - Question map with prioritised questions tied to passages
-  - Quick challenge with the three most decisive questions
+  - "Sokratisk dialog, en fråga i taget, med delsammanfattningar och en slutsammanfattning"
+  - "Frågekarta med prioriterade frågor kopplade till textavsnitt"
+  - "Snabb utmaning med de tre mest avgörande frågorna"
 capability:
   base: 1
   enhanced: 1
 risk:
   class: lag
-  notes: General thinking support. Not for questioning individuals in case work or investigations, and not therapy. Does not verify facts.
+  notes: "Allmänt stöd för tänkande. Inte till för att ifrågasätta enskilda i ärendehandläggning eller utredningar, och inte terapi. Skillen kontrollerar inte fakta."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

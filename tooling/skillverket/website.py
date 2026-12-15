@@ -692,6 +692,15 @@ def ladder(r: dict, tax: dict) -> str:
     return f'<ol class="ladder" aria-label="Mognadstrappa">{items}</ol>{side}'
 
 
+def method_en_links(skill_id: str) -> str:
+    """Metodbibliotekets skills: länk till metodens engelska sida, eftersom katalogen bara finns på svenska."""
+    ms = [m for m in core.methods().values() if skill_id in (m.get("skills") or [])]
+    if not ms:
+        return ""
+    links = ", ".join(f'<a href="../../en/method-library/methods/{E(m["id"])}/index.html">{E(m["name"]["en"])}</a>' for m in ms)
+    return f' <span class="small">· In English: {links}</span>'
+
+
 def skill_page(r, tax, records_by_id, install_html, srcs, skill_dir: Path | None, m365_index=None, demos=None, cols=None) -> str:
     plats = tax["platforms"]
     pst = tax["platform_statuses"]
@@ -763,7 +772,7 @@ def skill_page(r, tax, records_by_id, install_html, srcs, skill_dir: Path | None
 <div>
 <h1>{E(loc(r["name"]))}</h1>
 <p class="lead">{E(loc(r["summary"]))}</p>
-<p class="en" lang="en"><em>{E(r["name"].get("en", ""))}</em>{" – " + E(r["summary"].get("en", "")) if r["summary"].get("en") else ""}</p>
+<p class="en" lang="en"><em>{E(r["name"].get("en", ""))}</em>{" – " + E(r["summary"].get("en", "")) if r["summary"].get("en") else ""}{method_en_links(r["id"])}</p>
 <div class="badges">{badge_tier(r, tax)}{risk_html(rc, tax)}<span class="platforms">{E(", ".join(loc(plats[p]) for p in sup))}</span></div>
 <div class="btn-row"><a class="btn" href="#installera">{design.icon("download", 18)} Installera</a><a class="btn secondary" href="{E(src_url)}">{design.icon("github", 18)} Källkod</a></div>
 </div>
@@ -771,7 +780,7 @@ def skill_page(r, tax, records_by_id, install_html, srcs, skill_dir: Path | None
 {risk_box}
 <div class="skill-body"><div class="main">
 <section id="om"><h2>Vad skillen gör</h2>
-<p>{E(r["description"])}</p>
+<p>{E(r.get("description_sv") or r["description"])}</p>
 <div class="twocol"><div><h3>Det här får du</h3><ul class="checklist">{outputs}</ul></div><div><h3>Underlag du behöver</h3><ul>{inputs}</ul></div></div>
 </section>
 <section id="exempel"><h2>Exempel på frågor</h2><p>Ställ frågan som vanligt. Assistenten använder skillen när frågan passar.</p><ul class="prompts">{examples}</ul></section>

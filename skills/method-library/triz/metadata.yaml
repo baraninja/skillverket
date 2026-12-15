@@ -6,28 +6,27 @@ name:
 summary:
   sv: Lös problem som fastnat i en avvägning genom att formulera motsättningen, sikta mot ett idealt slutresultat och pröva separationsprinciper och uppfinningsprinciper.
   en: Solve problems stuck in a trade-off by stating the contradiction, aiming at an ideal final result and trying separation and inventive principles.
+description_sv: "Tillämpar TRIZ, Genrich Altshullers teori för uppfinningsrik problemlösning, på problem som har fastnat i en avvägning. Skillen anger det ideala slutresultatet, formulerar den tekniska eller fysikaliska motsättningen, prövar separation i tid, rum och villkor och använder utvalda uppfinningsprinciper ur de 40 som impulser. Metoden är starkast för tekniska och fysikaliska system. För tjänster, organisationer och offentlig sektor fungerar den genom analogi, och skillen säger det eftersom den användningen är omstridd och oprövad. Skillen löser inte konflikter om värderingar eller intressen, som kräver politiskt beslut eller förhandling."
 category: method-library
 tags: [TRIZ, Altshuller, contradiction, motsättning, 40 inventive principles, uppfinningsprinciper, ideal final result, idealt slutresultat, separation principles, innovation, problemlösning, trade-off, avvägning]
 audiences: [verksamhetsutvecklare, projektledare, analytiker, utredare, kvalitetsutvecklare, digitaliseringsstrateger]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Vi vill korta handläggningstiden utan att rättssäkerheten blir sämre. Använd TRIZ.
-  - Vilket är det ideala slutresultatet för vår återvinningscentral?
-  - The casing must be rigid and lightweight – apply TRIZ.
-  - Which inventive principles could help with this trade-off?
+  - "Vi vill korta handläggningstiden utan att rättssäkerheten blir sämre. Använd TRIZ."
+  - "Vilket är det ideala slutresultatet för vår återvinningscentral?"
 inputs:
-  - Description of the system, its function and the trade-off
-  - Constraints and available resources (optional)
+  - "Beskrivning av systemet, dess funktion och avvägningen"
+  - "Begränsningar och tillgängliga resurser (valfritt)"
 outputs:
-  - Ideal final result and stated contradictions
-  - Separation options and principle-based ideas
-  - Separate evaluation with side effects, tests and flags
+  - "Ideal slutresultat och formulerade motsättningar"
+  - "Separationsalternativ och idéer utifrån principerna"
+  - "Separat bedömning med bieffekter, prov och flaggor"
 capability:
   base: 1
   enhanced: 1
 risk:
   class: lag
-  notes: Idea generation for trade-offs. Outside technical systems the principles are used by analogy and the skill says so. Conflicts of values or interests are flagged as decisions for people, not inventive problems.
+  notes: "Idégenerering för avvägningar. Utanför tekniska system används principerna som analogier, och skillen säger det. Konflikter om värderingar eller intressen flaggas som beslut för människor, inte som uppfinningsproblem."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

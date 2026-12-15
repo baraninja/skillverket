@@ -6,28 +6,27 @@ name:
 summary:
   sv: Förstå hur medborgare, brukare, kollegor eller motparter ser på en situation – gör föreställningarna till uttalade antaganden och pröva dem genom att fråga, eftersom forskning visar att det är säkrare än att gissa.
   en: Understand how citizens, service users, colleagues or counterparts see a situation – turn imagined views into explicit assumptions and test them by asking, since research shows that is more reliable than guessing.
+description_sv: "Hjälper användare att förstå hur en annan person eller grupp, till exempel medborgare, brukare, kollegor eller motparter, ser på en situation. Skillen bygger på forskning om perspektivtagande (Galinsky och Moskowitz) och dess gränser (Eyal, Steffel och Epley 2018: att föreställa sig andras tankar misslyckas ofta, att fråga fungerar bättre). Föreställda perspektiv görs om till uttalade antaganden, det som gruppen faktiskt har sagt tas fram och en plan för hur man frågar dem läggs upp (perspective getting). Empatikartor används bara som antagandelistor som ska prövas. Lägen: snabb, standard och djup. Skillen låtsas inte veta vad en grupp tycker, ersätter inte användarundersökningar eller medborgardialog och kartlägger inte alla intressenter (intressentanalys)."
 category: method-library
 tags: [perspective taking, perspektivtagande, perspective getting, perspektivinhämtning, empathy map, empatikarta, brukarperspektiv, medborgarperspektiv, citizen perspective, user perspective, egocentrism, Epley, Galinsky]
 audiences: [utredare, handlaggare, verksamhetsutvecklare, chefer, kommunikatorer, projektledare, medarbetare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Hur ser föräldrarna på beslutet att flytta förskolan? Hjälp oss sätta oss in i deras situation och planera hur vi frågar dem.
-  - Gör en empatikarta för de äldre som ska använda den nya digitala tjänsten.
-  - Help me understand how my counterpart sees this negotiation – and what I should ask them.
-  - We made an empathy map of our users. How do we check if it is right?
+  - "Hur ser föräldrarna på beslutet att flytta förskolan? Hjälp oss sätta oss in i deras situation och planera hur vi frågar dem."
+  - "Gör en empatikarta för de äldre som ska använda den nya digitala tjänsten."
 inputs:
-  - The group or person, and the decision, service or situation
-  - Existing material with the group's own voice (optional, aggregated or anonymised)
+  - "Gruppen eller personen och beslutet, tjänsten eller situationen"
+  - "Befintligt material där gruppen själv kommer till tals (valfritt, aggregerat eller anonymiserat)"
 outputs:
-  - Explicit assumptions about the group's perspective, with sub-groups and blind spots
-  - A perspective-getting plan – whom to ask, what to ask, how
-  - The assumptions that matter most for the decision
+  - "Uttalade antaganden om gruppens perspektiv, med undergrupper och blinda fläckar"
+  - "En plan för att ta reda på perspektivet: vem som ska frågas, vad och hur"
+  - "De antaganden som betyder mest för beslutet"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: Thinking support. Must label imagined perspectives as assumptions, never speak for a group, avoid stereotypes and decline to use perspective taking to manipulate. Users should use aggregated or anonymised material, not case files.
+  notes: "Stöd för tänkande. Skillen måste märka föreställda perspektiv som antaganden, aldrig tala för en grupp, undvika stereotyper och avstå från att använda perspektivtagande för att manipulera. Användare bör använda aggregerat eller anonymiserat material, inte ärendeakter."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

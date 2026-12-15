@@ -6,28 +6,28 @@ name:
 summary:
   sv: Bedöm hur mycket ett belägg bör ändra en bedömning – med basnivå, sannolikhetskvot och naturliga frekvenser, och utan falsk precision.
   en: Judge how much evidence should change an assessment – with base rates, likelihood ratios and natural frequencies, and without false precision.
+description_sv: "Använder bayesiansk uppdatering för att bedöma hur mycket ett belägg bör ändra en bedömning. Skillen utgår från basnivån i en relevant referensklass, uppskattar hur mycket vanligare belägget är om hypotesen stämmer än om den inte gör det (sannolikhetskvot) och för samman dem i naturliga frekvenser (”av 1 000 …”) som även icke-experter kan följa. Den fångar att basnivån glöms bort, att testets träffsäkerhet förväxlas med sannolikheten att en flaggning är rätt, att beroende belägg räknas dubbelt och att precisionen blir falsk. Saknas data arbetar den med intervall och storleksordningar, märkta som skattningar, och gör en känslighetskontroll. Tre lägen: snabb basnivåkontroll, standarduppdatering och djupgranskning av en modell eller ett resonemang. Skillen fattar inte beslut om enskilda personer utifrån sannolikheter."
 category: method-library
 tags: [Bayes, Bayesian updating, bayesiansk uppdatering, base rate, basnivå, likelihood ratio, sannolikhetskvot, natural frequencies, naturliga frekvenser, false positives, falska positiva, screening, riskmodell, prognos, sannolikhet]
 audiences: [utredare, analytiker, statistiker, forskare, chefer, digitaliseringsstrateger]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Modellen hittar 90 procent av felen – hur många av de flaggade ärendena är då egentligen fel?
-  - Hur mycket bör det här nya beskedet ändra vår bedömning? Räkna med naturliga frekvenser.
-  - Vi har inga bra data – kan du göra en grov uppskattning i storleksordning?
-  - A screening test is 95 % accurate. If someone tests positive, how likely is it that they have the condition?
+  - "Modellen hittar 90 procent av felen – hur många av de flaggade ärendena är då egentligen fel?"
+  - "Hur mycket bör det här nya beskedet ändra vår bedömning? Räkna med naturliga frekvenser."
+  - "Vi har inga bra data – kan du göra en grov uppskattning i storleksordning?"
 inputs:
-  - Hypothesis and evidence to assess
-  - Base rate, hit rate and false-positive rate if available (otherwise estimated and labelled)
+  - "Hypotes och belägg som ska bedömas"
+  - "Basnivå, träffsäkerhet och andel falska positiva om de finns (annars skattade och märkta som skattningar)"
 outputs:
-  - Natural-frequency tree or table with the updated probability as a range
-  - Labelled assumptions and a sensitivity check
-  - The most diagnostic next piece of evidence, and communication advice
+  - "Träd eller tabell med naturliga frekvenser och den uppdaterade sannolikheten som ett intervall"
+  - "Märkta antaganden och en känslighetskontroll"
+  - "Nästa belägg som skulle vara mest vägledande, och råd om hur resultatet kan kommuniceras"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: medel
-  notes: Results may influence decisions about screening, risk models and checks that affect individuals. Group probabilities must not alone decide individual cases; human assessment required.
+  notes: "Resultaten kan påverka beslut om screening, riskmodeller och kontroller som rör enskilda. Sannolikheter för en grupp får inte ensamma avgöra enskilda ärenden. Mänsklig bedömning krävs."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

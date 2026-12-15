@@ -6,28 +6,27 @@ name:
 summary:
   sv: Dokumentera beslut, förväntningar och säkerhet innan utfallet är känt, och utvärdera besluten i efterhand efter vad som var känt – inte efter hur det gick.
   en: Record decisions, expectations and confidence before outcomes are known, and review decisions afterwards by what was known – not by how they turned out.
+description_sv: "Skillen hjälper till att dokumentera beslut innan utfallet är känt: beslutet, överblickade alternativ, vad som är känt och okänt, förväntade utfall formulerade så att de går att kontrollera, säkerhetsnivåer, resonemang och när beslutet ska följas upp. Den hjälper sedan till att utvärdera besluten rättvist genom att jämföra anteckningen med det som hände, och skiljer beslutskvalitet från utfall och slump (skydd mot efterhandsbias och utfallsbias, ”resulting”). Skillen sätter upp lätta beslutsloggar för individer och ledningsgrupper och genomför uppföljningar som söker mönster som övertro. Den kompletterar formella protokoll, ärendehandlingar och registrering men ersätter dem aldrig, och ger inga juridiska råd."
 category: method-library
 tags: [decision journal, beslutsdagbok, beslutslogg, decision log, hindsight bias, efterhandskunskap, outcome bias, utfallsbias, resulting, calibration, kalibrering, learning, lärande, uppföljning]
 audiences: [chefer, utredare, analytiker, projektledare, verksamhetsutvecklare, medarbetare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Hjälp mig sätta upp en enkel beslutslogg för ledningsgruppen.
-  - Vi fattade ett beslut för ett år sedan som gick dåligt. Var beslutet dåligt?
-  - Create a decision journal template I can fill in in ten minutes.
-  - Help me review last year's decisions without hindsight bias.
+  - "Hjälp mig sätta upp en enkel beslutslogg för ledningsgruppen."
+  - "Vi fattade ett beslut för ett år sedan som gick dåligt. Var beslutet dåligt?"
 inputs:
-  - A decision being taken now, or a past decision and its outcome
-  - Earlier journal entries (optional)
+  - "Ett beslut som fattas nu, eller ett tidigare beslut och dess utfall"
+  - "Tidigare loggposter (valfritt)"
 outputs:
-  - A pre-decision entry with checkable expectations and confidence levels
-  - A journal template and routine
-  - A review separating decision quality from outcome quality, with process lessons and calibration patterns
+  - "En anteckning före beslutet med kontrollerbara förväntningar och säkerhetsnivåer"
+  - "En loggmall och en rutin"
+  - "En utvärdering som skiljer beslutskvalitet från utfallskvalitet, med processlärdomar och kalibreringsmönster"
 capability:
   base: 1
   enhanced: 1
 risk:
   class: lag
-  notes: Learning support. Complements and never replaces formal decision records, minutes and registration; gives no legal advice on official documents; advises against personal data in learning logs.
+  notes: "Stöd för lärande. Kompletterar och ersätter aldrig formella beslutsunderlag, protokoll och registrering. Ger inga juridiska råd om allmänna handlingar och avråder från personuppgifter i lärandeloggar."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

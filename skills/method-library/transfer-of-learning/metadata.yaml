@@ -6,28 +6,27 @@ name:
 summary:
   sv: Planerar och felsöker om utbildning och undervisning faktiskt används i nya situationer – genom utformning, deltagarnas förutsättningar och arbetsmiljön.
   en: Plans and diagnoses whether training and teaching are actually used in new situations – through design, learner conditions and the work environment.
+description_sv: "Skillen planerar och felsöker om utbildning och undervisning överförs till verklig användning, i arbetet, i andra ämnen eller i verkliga ärenden. Den bygger på transferforskning (Thorndike och Woodworth; Perkins och Salomons nära och långt transfer samt low-road och high-road; Barnett och Cecis taxonomi) och modellen för utbildningstransfer (Baldwin och Ford; metaanalysen av Blume m.fl.): utbildningens utformning, deltagarnas förutsättningar och arbetsmiljön före, under och efter utbildningen. Resultatet kan vara transferplaner, diagnoser av ”vi utbildade alla men inget förändrades”, hugging- och bridging-aktiviteter för lärare samt upplägg för uppföljning och utvärdering. Skillen gör ingen behovsanalys av utbildning och utvärderar inte programs effekt kausalt."
 category: method-library
 tags: [transfer of learning, transfer, överföring, transfer of training, personalutbildning, staff training, kompetensutveckling, near transfer, far transfer, Baldwin Ford, uppföljning, evaluation, implementering]
 audiences: [hr-specialister, chefer, pedagoger, larare, verksamhetsutvecklare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Vi har utbildat alla chefer i arbetsmiljö men inget har hänt. Varför, och vad gör vi?
-  - Planera vår utbildning i det nya ärendesystemet så att den faktiskt används.
-  - Design a follow-up plan so our data-protection training changes behaviour.
-  - Why don't my students apply statistics outside the statistics course?
+  - "Vi har utbildat alla chefer i arbetsmiljö men inget har hänt. Varför, och vad gör vi?"
+  - "Planera vår utbildning i det nya ärendesystemet så att den faktiskt används."
 inputs:
-  - The training or teaching, target group and intended change
-  - Known conditions at work or school (optional)
+  - "Utbildningen eller undervisningen, målgruppen och den avsedda förändringen"
+  - "Kända förhållanden på arbetsplatsen eller i skolan (valfritt)"
 outputs:
-  - Target behaviours and type of transfer
-  - Barriers and enablers by lever, marked known or to verify
-  - Before–during–after transfer plan with follow-up and evaluation
+  - "Målbeteenden och typ av transfer"
+  - "Hinder och möjliggörare per hävstång, markerade som kända eller att verifiera"
+  - "Transferplan för före, under och efter med uppföljning och utvärdering"
 capability:
   base: 1
   enhanced: 1
 risk:
   class: lag
-  notes: Planning support for training. Does not evaluate individual staff or establish causal impact of programmes.
+  notes: "Planeringsstöd för utbildning. Skillen utvärderar inte enskilda medarbetare och fastställer inte programs kausala effekt."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

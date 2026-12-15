@@ -6,29 +6,28 @@ name:
 summary:
   sv: Analysera hur skrivna och faktiska regler formar samspelet kring en gemensam resurs eller samverkan – med Ostroms IAD-ramverk, regeltyper, nivåer och designprinciper.
   en: Analyse how written and actual rules shape interaction around a shared resource or cooperation – with Ostrom's IAD framework, rule types, levels and design principles.
+description_sv: "Använder Elinor Ostroms ramverk Institutional Analysis and Development (IAD) som analysverktyg för en återkommande situation där flera aktörer samverkar under regler. Skillen avgränsar handlingssituationen, skiljer skrivna regler från regler i bruk och sorterar reglerna i sju typer (position, gräns, val, aggregering, information, utfall, omfattning) och tre nivåer (operativ, kollektivt val, konstitutionell). Den bedömer utfallen mot uttalade kriterier och jämför, när en gemensam resurs ingår, med Ostroms åtta designprinciper för uthålliga allmänningar. Isomorfism (DiMaggio och Powell) och lämplighetens logik (March och Olsen) finns med som varianter. Tre lägen: snabb regelkontroll, standardanalys och djupanalys. Skillen förklarar hur regler formar beteende men tolkar inte lag och förutsäger inte utfall."
 category: method-library
 tags: [institutional analysis, institutionell analys, Ostrom, IAD, rules-in-use, regler, commons, allmänning, gemensam resurs, design principles, designprinciper, collective action, kollektivt handlande, samverkan, isomorphism, isomorfism, logic of appropriateness, lämplighetslogik]
 audiences: [utredare, analytiker, chefer, verksamhetsutvecklare, politiker, forskare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Vår gemensamma vikariepool fungerar inte. Gör en institutionell analys med Ostroms ramverk.
-  - Vilka regler styr egentligen samverkan mellan skola och socialtjänst hos oss?
-  - Use the IAD framework to analyse why our shared data platform is poorly maintained.
-  - Which of Ostrom's design principles are missing in this arrangement?
+  - "Vår gemensamma vikariepool fungerar inte. Gör en institutionell analys med Ostroms ramverk."
+  - "Vilka regler styr egentligen samverkan mellan skola och socialtjänst hos oss?"
 inputs:
-  - Description of the recurring situation, the actors and the rules (anonymised)
-  - Agreements, guidelines or cooperation documents (optional)
+  - "Beskrivning av den återkommande situationen, aktörerna och reglerna (anonymiserad)"
+  - "Överenskommelser, riktlinjer eller samverkansdokument (valfritt)"
 outputs:
-  - Action situation, conditions and rules sorted by type (written vs in use)
-  - What the rules make rational and the outcomes against explicit criteria
-  - Comparison with design principles where a shared resource is involved
-  - Change options with level (operational, collective choice, constitutional) and owner
+  - "Handlingssituation, förutsättningar och regler sorterade efter typ (skrivna mot i bruk)"
+  - "Vad reglerna gör rationellt och utfallen mot uttalade kriterier"
+  - "Jämförelse med designprinciper när en gemensam resurs ingår"
+  - "Förändringsalternativ med nivå (operativ, kollektivt val, konstitutionell) och ägare"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: General analytical support about rules and cooperation. Does not interpret law or predict outcomes; rules-in-use are marked as sourced or assumed.
+  notes: "Allmänt analysstöd om regler och samverkan. Skillen tolkar inte lag och förutsäger inte utfall. Regler i bruk markeras som styrkta av källa eller antagna."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

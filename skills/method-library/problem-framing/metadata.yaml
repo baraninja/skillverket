@@ -6,29 +6,29 @@ name:
 summary:
   sv: Formulera och pröva vad problemet egentligen är innan lösningen väljs – med problemformulering, alternativa ramar, problemträd och målträd, granskning av problembilder och diagnos av svårlösta (wicked) problem.
   en: Frame and test what the problem actually is before a solution is chosen – with problem statements, alternative frames, problem and objectives trees, analysis of problem representations and diagnosis of wicked problems.
+description_sv: "Formulerar och prövar vad ett problem egentligen är innan någon väljer lösning. Skillen skiljer iakttagelse från tolkning och förklädda lösningar, skriver en beskrivande problemformulering, frågar för vem det är ett problem och vilka antaganden det vilar på, prövar alternativa ramar (omformulering, ramskapande), granskar problembilden i ett förslag (Bacchis ”What’s the problem represented to be?”), bygger och kontrollerar problemträd med målträd och diagnostiserar om ett problem är tämjt eller svårlöst (wicked, Rittel och Webber). Skillen definierar och strukturerar problemet. Den hittar inte grundorsaker till en incident (se rotorsaksanalys) och planerar inte en hel utredning (se utredningsmetodik)."
 category: method-library
 tags: [problem framing, problemformulering, problem definition, reframing, omformulering, frame creation, problem tree, problemträd, målträd, objectives tree, WPR, Bacchi, problembild, wicked problems, Rittel, Webber, logical framework approach, ZOPP]
 audiences: [utredare, analytiker, chefer, verksamhetsutvecklare, projektledare, politiker]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Vårt uppdrag är att "utreda behovet av ett nytt IT-system". Hjälp mig formulera det egentliga problemet.
-  - Bygg ett problemträd kring "för många unga varken arbetar eller studerar" och vänd det till ett målträd.
-  - Vilken problembild bygger det här förslaget på, och vad lämnas utanför?
-  - Is this a wicked problem, or are we using the label as an excuse?
+  - "Vårt uppdrag är att \"utreda behovet av ett nytt IT-system\". Hjälp mig formulera det egentliga problemet."
+  - "Bygg ett problemträd kring \"för många unga varken arbetar eller studerar\" och vänd det till ett målträd."
+  - "Vilken problembild bygger det här förslaget på, och vad lämnas utanför?"
 inputs:
-  - The problem as formulated (assignment, brief, motion, proposal or description)
-  - Known facts, stakeholders and constraints (optional)
+  - "Problemet som det är formulerat (uppdrag, direktiv, motion, förslag eller beskrivning)"
+  - "Kända fakta, intressenter och begränsningar (valfritt)"
 outputs:
-  - Problem statement separated from interpretation and disguised solutions
-  - Assumptions, alternative frames and a recommended working formulation
-  - Problem tree and objectives tree with evidence tags
-  - Wicked-problem diagnosis or reading of a problem representation
+  - "Problemformulering åtskild från tolkning och förklädda lösningar"
+  - "Antaganden, alternativa ramar och en rekommenderad arbetsformulering"
+  - "Problemträd och målträd med evidensmärkning"
+  - "Diagnos av svårlöst problem eller läsning av en problembild"
 capability:
   base: 1
   enhanced: 1
 risk:
   class: lag
-  notes: General thinking support for scoping problems. Framing choices can carry value judgements; the skill presents frames even-handedly and leaves the choice to those responsible. It does not establish causes.
+  notes: "Allmänt tankestöd för att avgränsa problem. Valet av ram kan rymma värderingar. Skillen presenterar ramarna likvärdigt och överlåter valet åt dem som ansvarar. Den fastställer inte orsaker."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

@@ -6,28 +6,27 @@ name:
 summary:
   sv: Granskar läromaterial, instruktioner och presentationer för onödig kognitiv belastning och föreslår konkreta omarbetningar för nybörjare.
   en: Reviews learning materials, instructions and presentations for unnecessary cognitive load and proposes concrete redesigns for novices.
+description_sv: "Skillen granskar läromaterial, instruktioner, presentationer, e-lärande och handledningar för kognitiv överbelastning med hjälp av kognitiv belastningsteori (Sweller; Sweller, van Merriënboer och Paas) och Mayers multimedieprinciper. Den tittar på elementinteraktivitet för målgruppen, delad uppmärksamhet, redundans, saknade genomarbetade exempel, ordningsföljd, signalering och expertisomvändningseffekten, och föreslår konkreta omarbetningar. Den ger designråd för nybörjare och ersätter inte tillgänglighetsgranskning, klarspråksbearbetning eller faktagranskning."
 category: method-library
 tags: [cognitive load theory, kognitiv belastning, worked examples, lösta exempel, split attention, redundancy, multimedia principles, Mayer, Sweller, instruktionsdesign, instructional design, läromaterial, presentation, e-learning]
 audiences: [larare, pedagoger, kommunikatorer, hr-specialister, verksamhetsutvecklare]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Granska den här introduktionspresentationen för nyanställda – är det för mycket på en gång?
-  - Hur gör jag den här instruktionen för vårt nya system lättare att lära sig?
-  - Review this e-learning module for cognitive overload.
-  - My slides have a lot of text and I read them aloud – is that a problem?
+  - "Granska den här introduktionspresentationen för nyanställda – är det för mycket på en gång?"
+  - "Hur gör jag den här instruktionen för vårt nya system lättare att lära sig?"
 inputs:
-  - Learning material, instructions, slides or a description of them
-  - Target learners and their prior knowledge (optional)
+  - "Läromaterial, instruktioner, bilder eller en beskrivning av dem"
+  - "Målgrupp och förkunskaper (valfritt)"
 outputs:
-  - Findings by design effect with locations and redesigns
-  - Top three changes and what already works
-  - Sequencing plan and variants (deep mode)
+  - "Iakttagelser per designeffekt med platser och omarbetningar"
+  - "De tre viktigaste ändringarna och det som redan fungerar"
+  - "Plan för ordningsföljd och varianter (djupläge)"
 capability:
   base: 1
   enhanced: 1
 risk:
   class: lag
-  notes: Design advice. Does not measure load, check facts or replace accessibility review.
+  notes: "Designråd. Skillen mäter inte belastning, kontrollerar inte fakta och ersätter inte tillgänglighetsgranskning."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

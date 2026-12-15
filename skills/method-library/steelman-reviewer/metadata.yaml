@@ -6,29 +6,29 @@ name:
 summary:
   sv: Återge en motståndares eller kritikers ståndpunkt i dess starkaste rättvisa form innan den bemöts – med tydlig gräns mellan vad de säger och vad som är rekonstruktion – och hitta de frågor oenigheten egentligen hänger på.
   en: Restate an opponent's or critic's position in its strongest fair form before answering it – clearly separating what they say from reconstruction – and find the questions the disagreement really turns on.
+description_sv: "Rekonstruerar en motståndares eller kritiserad ståndpunkt i dess starkaste rättvisa form innan den värderas eller bemöts (steelmanning), med välviljeprincipen, de fyra reglerna för kritik som Daniel Dennett presenterar som Rapoports regler och det ideologiska Turingtestet som kontroll av trohet. Skillen skiljer argumentet som det framförts från den förstärkta rekonstruktionen, identifierar överensstämmelser och crux-punkterna, alltså de sak- eller värderingsfrågor som oenigheten egentligen hänger på, och granskar texter för halmgubbar, svaga motståndare och urholkade framställningar av motparter. Lägen: snabb, standard och djup. Skillen ställer sig inte bakom ståndpunkten, hittar inte på vem som hyser den och stresstestar inte den egna planen (se red-team-reviewer)."
 category: method-library
 tags: [steelman, steelmanning, principle of charity, välvillig tolkning, Rapoport's rules, ideological Turing test, straw man, halmgubbe, motargument, counter-argument, remissvar, bemöta kritik, debatt, oenighet]
 audiences: [utredare, analytiker, chefer, politiker, kommunikatorer, forskare, studenter]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Vad är det starkaste argumentet mot att slå ihop våra två gymnasieskolor?
-  - Hjälp oss förstå remissinstansernas invändningar i sin starkaste form innan vi skriver propositionstexten.
-  - Är vi rättvisa mot kritikerna i det här debattinlägget?
-  - Steelman the case against a four-day working week for our agency.
+  - "Vad är det starkaste argumentet mot att slå ihop våra två gymnasieskolor?"
+  - "Hjälp oss förstå remissinstansernas invändningar i sin starkaste form innan vi skriver propositionstexten."
+  - "Är vi rättvisa mot kritikerna i det här debattinlägget?"
 inputs:
-  - The position, critique or objections to reconstruct (text or summary)
-  - The user's own position (optional)
+  - "Ståndpunkten, kritiken eller invändningarna som ska rekonstrueras (text eller sammanfattning)"
+  - "Användarens egen ståndpunkt (valfritt)"
 outputs:
-  - Position as stated, charitable reading and labelled strongest version
-  - Points of agreement and cruxes (fact, value, framing)
-  - Remaining vulnerabilities and implications for the response
-  - Fairness review of portrayals of opposing views
+  - "Ståndpunkten som den framförts, en välvillig läsning och en märkt starkaste version"
+  - "Överensstämmelser och crux-punkter (fakta, värderingar, inramning)"
+  - "Kvarstående sårbarheter och konsekvenser för bemötandet"
+  - "Granskning av rättvisan i skildringar av motsatta åsikter"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: lag
-  notes: General thinking method. The skill must not attribute positions to organisations or persons that are not evident from the material, and must keep its own reconstruction separate from what others said.
+  notes: "Allmän tankemetod. Skillen får inte tillskriva organisationer eller personer ståndpunkter som inte framgår av underlaget och måste hålla sin egen rekonstruktion åtskild från vad andra har sagt."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad

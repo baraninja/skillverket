@@ -6,28 +6,28 @@ name:
 summary:
   sv: Jämför flera förklaringar i en matris, bedöm vilka belägg som verkligen skiljer dem åt och pröva att förkasta hypoteser – med basnivåer, viktning och ärlig redovisning av metodens begränsningar.
   en: Compare several explanations in a matrix, judge which evidence really distinguishes them and try to reject hypotheses – with base rates, weighting and an honest account of the method's limits.
+description_sv: "Genomför en analys av konkurrerande hypoteser (ACH, efter Richards Heuer). Skillen tar fram ömsesidigt uteslutande förklaringar, listar belägg och antaganden, bygger en matris med hypoteser och belägg, bedömer varje beläggs diagnostiska värde och försöker förkasta hypoteser i stället för att bekräfta en favorit. Den testar känsligheten för några avgörande belägg, redovisar den relativa sannolikheten för alla hypoteser i kalibrerade termer och anger indikatorer att bevaka. Skillen lägger till det som originalmetoden saknar, nämligen basnivåer samt beläggens trovärdighet och vikt, och är ärlig med att experiment visar liten eller ingen minskning av tankefel av enbart ACH. Tre lägen: snabb kontroll av diagnostiskt värde, standardmatris och djupanalys. Skillen är inte till för att skatta orsakseffekter eller för problem med flera samverkande orsaker."
 category: method-library
 tags: [ACH, analysis of competing hypotheses, konkurrerande hypoteser, Heuer, diagnosticity, diagnosticitet, hypotheses, hypoteser, alternative explanations, alternativa förklaringar, structured analytic techniques, strukturerad analys, matris]
 audiences: [utredare, analytiker, forskare, chefer, kvalitetsutvecklare, informationssakerhetsspecialister]
 sectors: [kommun, region, stat]
 example_prompts:
-  - Vi har fyra möjliga förklaringar till att kostnaderna ökat. Gör en ACH-matris.
-  - Vilka belägg skiljer egentligen våra hypoteser åt?
-  - Pröva vår förklaring mot alternativen innan vi går till nämnden.
-  - Run an analysis of competing hypotheses on why the pilot failed.
+  - "Vi har fyra möjliga förklaringar till att kostnaderna ökat. Gör en ACH-matris."
+  - "Vilka belägg skiljer egentligen våra hypoteser åt?"
+  - "Pröva vår förklaring mot alternativen innan vi går till nämnden."
 inputs:
-  - The question and any hypotheses already considered
-  - Evidence, data, reports and assumptions, with sources where known
+  - "Frågan och eventuella hypoteser som redan övervägts"
+  - "Belägg, data, rapporter och antaganden, med källor där de är kända"
 outputs:
-  - Hypotheses-by-evidence matrix with diagnosticity and credibility
-  - Tentative ranking of all hypotheses in calibrated terms, with sensitivity to linchpin items
-  - Indicators to watch and evidence to collect
+  - "Matris med hypoteser och belägg, med diagnostiskt värde och trovärdighet"
+  - "Preliminär rangordning av alla hypoteser i kalibrerade termer, med känslighet för de avgörande beläggen"
+  - "Indikatorer att bevaka och belägg att samla in"
 capability:
   base: 1
   enhanced: 2
 risk:
   class: medel
-  notes: Analyses can influence decisions about resources and, when hypotheses concern people, investigations. The result supports human judgement and investigation under applicable rules; it is not a finding about individuals. Experimental evidence does not show a debiasing effect.
+  notes: "Analyserna kan påverka beslut om resurser och, när hypoteserna rör personer, utredningar. Resultatet stöder mänsklig bedömning och utredning enligt gällande regler. Det är inte ett konstaterande om enskilda. Experimentella belägg visar ingen minskad påverkan av tankefel."
 status: funktionellt-testad
 platforms:
   claude-code: paketerad
