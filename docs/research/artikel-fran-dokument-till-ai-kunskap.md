@@ -117,3 +117,43 @@ Exemplet används inte i avsnitten om föregångare, RAG eller nyttor. Avsnittet
 - Den engelska versionen är bearbetad för engelsk läsare. Delmi-citaten följer den officiella engelska utgåvan.
 
 **Kostnad:** texten blev längre, cirka 4 700 ord på svenska mot tidigare 4 000. Om den behöver kortas kan avsnittet *Ett komplement till RAG* och listan över föregångare kortas utan att dramaturgin påverkas.
+
+## Slutbearbetning (december 2026)
+
+**Riktade ändringar:**
+- **Ingress:** kortad från cirka 70 till 45 ord.
+- **Kunskapsteknik:** tolkningsrutan förklarar nu varför de gamla idéerna blir intressanta med språkmodeller. De kan stödja både uppbyggnad och förvaltning (föreslå uppgifter, leta upp citat, bevaka ändringar) och användning (samtal på rådgivarens eller den sökandes språk). Rutan säger också att sakkunnig granskning behövs fortfarande.
+- **Infrastruktur:**
+  - Ett nytt stycke efter Delmi-avsnittet kopplar rådgivarens behov till frågan om ett gemensamt, kontrollerat underlag. Det säger uttryckligen att Delmis länk är institutionell, inte teknisk.
+  - Inledningens sista stycke och avslutningen knyter an till samma tanke.
+- **Samtalets längd:** antagandet att samtalet skulle ta en timme även med bättre underlag är ersatt. Nu står att ett bättre underlag "knappast" gör samtalet mycket kortare, med Delmis förklaring att samtalen är interaktiva.
+- **GraphRAG:** jämförelsen är preciserad. Påståendena granskas inte ett och ett mot källorna i standardutförandet. Målen skiljer sig: överblick över stora textmängder mot enskilda uppgifter. Ett paket är "i regel" dyrare.
+- **Arkitekturlagren:** de beskrivs nu som en avsikt ("ska kunna bytas"). Texten tar upp att en vägledning på uzbekiska kräver översättning som granskas, och att hållbarheten behöver prövas. Påståendet om flerkanalspublicering är struket som upprepning.
+- **Försöksdesignen:**
+  - Intilliggande villkor ska skilja i en sak. Därför ges villkor 3–6 i sin helhet, vilket kräver ett litet paket.
+  - Villkor 2 och 3 skiljer i både urval och leverans, så urvalet bör också prövas via RAG.
+  - Steget från 3 till 4 ändrar både uppdelning och ordalydelse.
+  - Distributionen mäts för sig.
+
+**Faktagranskning:**
+- **Migrationsverket:** 90 och 75 procent, medianlönen vid ansökan, ny medianlön 16 juni 2026. Kontrollerat.
+- **Socialstyrelsen:** fem steg, svenska från steg 2, C1, 2–4 år, kompletterande utbildning. Kontrollerat. I den engelska versionen är "health-care legislation" ändrat till "Swedish legislation".
+- **Delmi:**
+  - Citaten om Tasjkent är kontrollerade mot den svenska och den engelska utgåvan.
+  - "mer än korrekt" heter "more than accurate" i den engelska utgåvan och är rättat.
+  - Rapporten publicerades den 1 december 2026.
+- **Barnett:** metadata-lärdomen bygger på ett av tre fall och gällde filnamn och styckenummer. Den är omformulerad i stället för att stå som en allmän slutsats.
+- **Verktygen:** kontrollerade mot koden.
+  - Sökningen har en lätt svensk ordstamning.
+  - `kp mcp-http` serverar ett eller flera paket.
+  - `get_package_info` redovisar täckningen.
+  - Den återkommande kontrollen beskrivs nu som "stöd för", eftersom schemaläggningen sker utanför verktygen.
+- **"Det mest belysande exemplet":** ändrat till "Ett belysande exempel".
+
+**Längd:** de nya resonemangen vägdes delvis upp med strykningar:
+- kommunexemplen i löptext
+- en mening om var AI-tjänsten körs
+- en dubblering i avsnittet om ett underlag för flera användare
+- kortare formuleringar i RAG- och förvaltningsavsnitten
+
+Nettot är cirka 90 ord mer på svenska och 100 på engelska, ungefär två procent.
