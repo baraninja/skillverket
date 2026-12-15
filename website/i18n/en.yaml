@@ -5,6 +5,7 @@ locale: en_GB
 ui:
   site_tagline: Open working methods for AI in the public sector
   nav_methods: Method Library
+  nav_insights: Insights
   nav_catalog_sv: Skill catalogue (Swedish)
   nav_kits_sv: Toolboxes (Swedish)
   nav_install_sv: Install (Swedish)

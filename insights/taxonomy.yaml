@@ -1,0 +1,46 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# Skillverket Insikter: artikeltyper, ämnen och källtyper. Etiketter på svenska och engelska.
+# Ett nytt ämne läggs till här innan det används i en artikel (valideras).
+
+types:
+  analys:
+    sv: Analys
+    en: Analysis
+    description: {sv: Resonemang grundade i dokumenterade resultat., en: Reasoning grounded in documented results.}
+  forskningsoversikt:
+    sv: Forskningsöversikt
+    en: Research review
+    description: {sv: Sammanställning och kritisk analys av extern forskning., en: A synthesis and critical analysis of external research.}
+  experimentrapport:
+    sv: Experimentrapport
+    en: Experiment report
+    description: {sv: Egna tester med metod, resultat och begränsningar., en: Our own tests with method, results and limitations.}
+  perspektiv:
+    sv: Perspektiv
+    en: Perspective
+    description: {sv: Välgrundade resonemang och hypoteser., en: Well-founded reasoning and hypotheses.}
+  utvecklingslogg:
+    sv: Utvecklingslogg
+    en: Development log
+    description: {sv: Erfarenheter och lärdomar från utvecklingen av Skillverket., en: Experience and lessons from building Skillverket.}
+
+topics:
+  kunskapshantering: {sv: Kunskapshantering, en: Knowledge management}
+  offentlig-sektor: {sv: Offentlig sektor, en: Public sector}
+  agent-skills: {sv: Agent Skills, en: Agent Skills}
+  oppna-standarder: {sv: Öppna standarder, en: Open standards}
+  lokala-modeller: {sv: Lokala modeller, en: Local models}
+  modellval: {sv: Modellval, en: Model choice}
+  resurseffektivitet: {sv: Resurseffektivitet, en: Resource efficiency}
+  styrning: {sv: Styrning och förvaltning, en: Governance}
+  testmetodik: {sv: Testmetodik, en: Evaluation methodology}
+
+# Hur källan är granskad. Visas vid varje källa så att läsaren kan skilja forskning från preprints.
+source_kinds:
+  sakkunniggranskad: {sv: Sakkunniggranskad, en: Peer-reviewed}
+  preprint: {sv: Preprint (ej sakkunniggranskad), en: Preprint (not peer-reviewed)}
+  officiell: {sv: Officiell publikation, en: Official publication}
+  standard: {sv: Standard eller specifikation, en: Standard or specification}
+  bok: {sv: Bok, en: Book}
+  ovrigt: {sv: Övrig källa, en: Other source}
+  skillverket: {sv: Skillverket (egen dokumentation), en: Skillverket (own documentation)}

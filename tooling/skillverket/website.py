@@ -30,13 +30,13 @@ LANG = "sv"
 E = html.escape
 
 NAV = [("metodbibliotek/index.html", "nav_methods", "Metodbiblioteket"), ("katalog/index.html", "nav_catalog", "Katalog"), ("verktygslador/index.html", "nav_kits", "Verktygslådor"),
-       ("galleri/index.html", "nav_gallery", "Galleri"), ("plattformar/index.html", "nav_install", "Installera"),
+       ("insikter/index.html", "nav_insights", "Insikter"), ("galleri/index.html", "nav_gallery", "Galleri"), ("plattformar/index.html", "nav_install", "Installera"),
        ("kvalitet/index.html", "nav_quality", "Kvalitet"), ("administrator/index.html", "nav_it", "För IT"),
        ("roadmap/index.html", "nav_roadmap", "Roadmap"), ("bidra/index.html", "nav_contribute", "Bidra"),
        ("om/index.html", "about_link", "Om Skillverket")]
 
 # Engelska sidor (Metodbiblioteket, ADR-0009). Övriga sidor finns bara på svenska och märks så i menyn.
-NAV_EN = [("en/method-library/index.html", "nav_methods", "Method Library"), ("katalog/index.html", "nav_catalog_sv", "Skill catalogue (Swedish)"),
+NAV_EN = [("en/method-library/index.html", "nav_methods", "Method Library"), ("en/insights/index.html", "nav_insights", "Insights"), ("katalog/index.html", "nav_catalog_sv", "Skill catalogue (Swedish)"),
           ("verktygslador/index.html", "nav_kits_sv", "Toolboxes (Swedish)"), ("plattformar/index.html", "nav_install_sv", "Install (Swedish)"),
           ("en/index.html", "about_link", "About Skillverket")]
 
@@ -166,8 +166,9 @@ def _url(rel: str) -> str:
 
 
 def page(title: str, body: str, depth: int, current: str = "", description: str = "", rel: str = "", full: bool = False,
-         lang: str = LANG, alt: dict | None = None) -> str:
-    """En sida. ``lang`` styr gränssnittets språk; ``alt`` = {språk: relativ sökväg} för språkversioner (hreflang)."""
+         lang: str = LANG, alt: dict | None = None, head: str = "", robots: str | None = None, og_type: str = "website") -> str:
+    """En sida. ``lang`` styr gränssnittets språk; ``alt`` = {språk: relativ sökväg} för språkversioner (hreflang).
+    ``head`` läggs sist i <head> (t.ex. JSON-LD), ``robots`` blir en robots-metatagg och ``og_type`` Open Graph-typen."""
     up = "../" * depth
     url = _url(rel)
     st = strings(lang)
@@ -188,7 +189,7 @@ def page(title: str, body: str, depth: int, current: str = "", description: str 
 <title>{E(title)} – Skillverket</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{E(url)}">
-{hreflang}<meta property="og:type" content="website">
+{hreflang}{f'<meta name="robots" content="{E(robots)}">' + chr(10) if robots else ""}<meta property="og:type" content="{E(og_type)}">
 <meta property="og:site_name" content="Skillverket">
 <meta property="og:locale" content="{E(st['locale'])}">
 <meta property="og:title" content="{E(title)} – Skillverket">
@@ -205,6 +206,7 @@ def page(title: str, body: str, depth: int, current: str = "", description: str 
 <link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="{up}assets/site.webmanifest">
 <script src="{asset(up, 'theme.js')}"></script>
+{head}
 </head>
 <body>
 <a class="skip" href="#innehall">{E(S("skip", "", lang))}</a>
@@ -235,10 +237,10 @@ def page(title: str, body: str, depth: int, current: str = "", description: str 
 
 
 FOOTER = {
-    "sv": [("footer_explore", [("metodbibliotek/index.html", "Metodbiblioteket"), ("katalog/index.html", "Katalog"), ("verktygslador/index.html", "Verktygslådor"), ("galleri/index.html", "Galleri"), ("roadmap/index.html", "Roadmap")]),
+    "sv": [("footer_explore", [("metodbibliotek/index.html", "Metodbiblioteket"), ("insikter/index.html", "Insikter"), ("katalog/index.html", "Katalog"), ("verktygslador/index.html", "Verktygslådor"), ("galleri/index.html", "Galleri"), ("roadmap/index.html", "Roadmap")]),
            ("footer_use", [("plattformar/index.html", "Installera"), ("administrator/index.html", "För IT-administratörer"), ("api/index.html", "Maskinläsbart register (JSON)"), ("designsystem/index.html", "Designsystem")]),
            ("footer_project", [("om/index.html", "Om Skillverket"), ("kvalitet/index.html", "Kvalitet och transparens"), ("bidra/index.html", "Bidra"), ("@github", "Källkod på GitHub")])],
-    "en": [("footer_explore", [("en/method-library/index.html", "Method Library"), ("katalog/index.html", "Skill catalogue (Swedish)"), ("verktygslador/index.html", "Toolboxes (Swedish)")]),
+    "en": [("footer_explore", [("en/method-library/index.html", "Method Library"), ("en/insights/index.html", "Insights"), ("katalog/index.html", "Skill catalogue (Swedish)"), ("verktygslador/index.html", "Toolboxes (Swedish)")]),
            ("footer_use", [("plattformar/index.html", "Install (Swedish)"), ("api/index.html", "Machine-readable register (JSON)")]),
            ("footer_project", [("en/index.html", "About Skillverket"), ("kvalitet/index.html", "Quality and transparency (Swedish)"), ("@github", "Source code on GitHub")])],
 }
@@ -415,6 +417,8 @@ def home(records, tax, cols, roadmap, demos, platform_pages: set[str]) -> str:
     total_runs = sum(x["total"] for x in runs)
     from . import methodsite
     method_html = methodsite.home_section(records)
+    from . import insights
+    insights_html = insights.home_section()
     method_note = methodsite.hero_note()
     gal = [d for d in demos if d["status"] == "ok" and d.get("previews")][:3]
     gal_html = ('<section class="section"><div class="wrap">' + section_head("Exempel på resultat", "Riktiga filer som skillsens skript har producerat – presentationer, kartor, diagram och dokument.", ("galleri/index.html", "Hela galleriet"))
@@ -437,6 +441,7 @@ def home(records, tax, cols, roadmap, demos, platform_pages: set[str]) -> str:
 
 <section class="section" aria-label="Skillverket i siffror"><div class="wrap"><ul class="stats">{stat_html}</ul></div></section>
 {method_html}
+{insights_html}
 <section class="section"><div class="wrap">
 {section_head("Börja med din arbetsuppgift", "Beskriv vad du ska göra – katalogen hittar skills som passar.", ("katalog/index.html", "Öppna katalogen"))}
 <ul class="tasks">{task_html}</ul>
@@ -1132,12 +1137,13 @@ def build_site(records: list[dict], out: Path):
     srcs = core.sources()
     pages: list[str] = []
 
-    def write(rel, title, body, current="", desc="", full=False, lang=LANG, alt=None):
+    def write(rel, title, body, current="", desc="", full=False, lang=LANG, alt=None, head="", robots=None, og_type="website", sitemap=True):
         depth = rel.count("/")
         p = site / rel
         p.parent.mkdir(parents=True, exist_ok=True)
-        p.write_text(page(title, body, depth, current, desc, rel, full, lang, alt), encoding="utf-8")
-        pages.append(rel)
+        p.write_text(page(title, body, depth, current, desc, rel, full, lang, alt, head, robots, og_type), encoding="utf-8")
+        if sitemap:
+            pages.append(rel)
 
     m365_path = out / "registry" / "m365-packages.json"
     m365_index = json.loads(m365_path.read_text(encoding="utf-8"))["packages"] if m365_path.exists() else []
@@ -1156,6 +1162,8 @@ def build_site(records: list[dict], out: Path):
         write(f"verktygslador/{c['id']}/index.html", loc(c), collection_page(c, by_id, tax, m365_index), "verktygslador/index.html", loc_field(c, "description"))
     from . import methodsite
     methodsite.build(write, records)   # Metodbiblioteket, svenska och engelska (ADR-0009)
+    from . import insights
+    insights.build(write, site)         # Insikter / Insights, svenska och engelska (ADR-0010)
     write("roadmap/index.html", "Roadmap", roadmap_page(roadmap, tax), "roadmap/index.html")
     if GALLERY_DIR.exists():
         shutil.copytree(GALLERY_DIR, site / "galleri", ignore=shutil.ignore_patterns("logg.txt"))

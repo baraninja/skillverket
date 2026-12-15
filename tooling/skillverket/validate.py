@@ -411,6 +411,8 @@ def run(verbose: bool = True) -> Report:
     validate_upstream(rep)
     validate_spdx(rep)
     validate_changelogs(rep)
+    from . import insights
+    insights.validate(rep)
     if verbose:
         for w in rep.warnings:
             print(f"VARNING  {w}")

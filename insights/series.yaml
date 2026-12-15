@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# Artikelserier. Delarna listas i ordning; en del utan publicerad artikel visas som "kommande" med sin arbetstitel.
+
+testa-forsta-tillampa:
+  title: {sv: "Testa, förstå, tillämpa", en: "Test, understand, apply"}
+  description:
+    sv: En serie om vad Skillverkets tester visar om mindre modeller med skills, varför det kan fungera och vad det betyder för organisationer.
+    en: A series on what Skillverket's tests show about smaller models with skills, why it may work, and what it means for organisations.
+  parts:
+    - article: nar-mindre-modell-overtraffar-storre
+      title: {sv: När en mindre AI-modell överträffar en större, en: When a smaller AI model outperforms a larger one}
+    - article: skills-som-berakningsmassig-genvag
+      title: {sv: Skills som beräkningsmässig genväg, en: Skills as a computational shortcut}
+    - article: verksamhetskompetens-som-digital-infrastruktur
+      title: {sv: Verksamhetskompetens som digital infrastruktur, en: Organisational expertise as digital infrastructure}
