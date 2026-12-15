@@ -6,11 +6,17 @@
 anders-barane:
   name: Anders Barane
   role:
-    sv: Grundare av Skillverket
-    en: Founder of Skillverket
+    sv: Samhällsvetare och utredare, grundare av Skillverket
+    en: Social scientist and policy analyst, founder of Skillverket
   bio:
-    sv: Anders Barane grundade Skillverket, ett oberoende och öppet projekt som utvecklar, testar och delar AI-skills och arbetsmetoder för offentlig sektor.
-    en: Anders Barane founded Skillverket, an independent open project that develops, tests and shares AI skills and working methods for the public sector.
+    sv: |-
+      Jag är samhällsvetare och utredare med ett stort intresse för AI, teknisk utveckling och verksamhetsutveckling. Jag drivs av att utforska hur ny teknik kan kombineras med etablerade metoder, sakkunskap och professionellt omdöme för att skapa nytta i offentlig sektor.
+
+      Skillverket är ett fristående initiativ där jag prövar, utvecklar och delar konkreta exempel på hur AI kan användas på ett strukturerat, transparent och kvalitetssäkrat sätt. För mig är målet inte att använda mer AI, utan att bli bättre på att använda AI.
+    en: |-
+      I am a social scientist and policy analyst with a strong interest in AI, technological change and organisational development. I am driven by exploring how new technology can be combined with established methods, subject expertise and professional judgement to create value in the public sector.
+
+      Skillverket is an independent initiative where I test, develop and share concrete examples of how AI can be used in a structured, transparent and quality-assured way. For me, the goal is not to use more AI, but to become better at using it.
   portrait: authors/anders-barane.webp
   links:
     github: https://github.com/baraninja

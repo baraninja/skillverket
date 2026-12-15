@@ -63,7 +63,7 @@ EU:s förordning om ett interoperabelt Europa räknar riktlinjer, konceptuella r
 För att en gemensam metod ska kunna förvaltas oberoende av leverantör måste den finnas i ett öppet format. Forskning om molntjänster pekar på standardiserade format som ett av de viktigaste skydden mot inlåsning.[@opara] Agent Skills är ett sådant format: en mapp med en `SKILL.md`-fil och valfria referenser, skript och resurser.[@agentskills] Det utvecklades av Anthropic och har publicerats som öppen specifikation.[@anthropic] Model Context Protocol är ett motsvarande öppet protokoll för att koppla AI-assistenter till data och verktyg.[@mcp]
 
 {{figur:plattformar}}
-Figur 1. Samma kunskapspaket kan göras tillgängligt i flera AI-miljöer genom öppna format. Stödet varierar mellan plattformarna.
+Figur 1. Samma kunskapsunderlag kan göras tillgängligt i flera AI-miljöer genom öppna format. Stödet varierar mellan plattformarna.
 
 Portabiliteten har gränser som bör sägas tydligt. Specifikationen beskriver mappstruktur och fält, men inte versionshantering, testning eller säkerhetsmodell. Skillverkets paket för Claude Code, Codex, Gemini CLI och Microsoft 365 Copilot är strukturellt kontrollerade mot respektive format. Funktionellt har Skillverkets skills hittills bara testats med Claude-modeller via kommandoraden, och 18 av dem dessutom med två öppna modeller som kördes lokalt. Att formatet är portabelt betyder inte att effekten är det.
 
