@@ -157,3 +157,30 @@ Exemplet används inte i avsnitten om föregångare, RAG eller nyttor. Avsnittet
 - kortare formuleringar i RAG- och förvaltningsavsnitten
 
 Nettot är cirka 90 ord mer på svenska och 100 på engelska, ungefär två procent.
+
+## Sista formuleringskontroll och publiceringskontroll (december 2026)
+
+**Formuleringar.** Författarens fem förslag är genomförda, med små anpassningar till omgivande text:
+1. **GraphRAG:** ett kunskapspaket är "normalt mer avgränsat och kan kräva mer arbete per uppgift". Det tidigare "dyrare att bygga" är struket. Samma påstående fanns i figur 2 och är ändrat där till "kräver mer arbete".
+2. **Avslutningen:** ett bättre underlag gör inte samtalet överflödigt; rådgivningen är också förklarings- och tillitsarbete. IOM-citatet är kvar. Antagandet om samtalets längd är borta.
+3. **Nyttorna:** "Ingen av de två nyttorna har ännu utvärderats systematiskt för det arbetssätt som beskrivs här."
+4. **Inledningen:** det räcker inte att assistenten är bra på att söka, sammanfatta och översätta. Den behöver också ett aktuellt och tillförlitligt underlag. Det tidigare påståendet om vad modellen "vet" är borttaget.
+5. **Infrastruktur:** "samma uppgifter, gemensamt och löpande förvaltade, tillgängliga för alla som behöver dem".
+
+**Fyra kategorier.** Texten är genomläst för att skilja implementerad funktion, prototyperfarenhet, potentiell nytta och belagda resultat. Det ledde till tre ändringar:
+- "Kontrollen kan i stor utsträckning automatiseras" blev "delvis", eftersom omfattningen inte är prövad.
+- En tvetydig mening om status och myndighetens ansvar är förtydligad.
+- Meningen om 75-procentsuppgiften i ett paket är omformulerad för läsbarhetens skull.
+
+**Kontroller:**
+- **Länkar:** alla 15 externa länkar och 12 DOI:er svarar med 200.
+- **Versioner:** knowledge-kit har v0.1.9 och knowledge-package-template v0.4.2 på GitHub. Båda repona är publika med licenserna Apache-2.0 respektive CC0-1.0, och artikeln och källregistret stämmer med det.
+- **Författarröst:** inget "vi" eller "we" utanför citat. "Jag" används bara för eget resonemang och egna verktyg.
+- **Figurer:** granskade i ljust och mörkt läge och i 390 px bredd. Figur 1 har fått rätt versaler i lagens namn.
+- **Automatiska kontroller:** validate ger 0 fel, pytest 304 passerade. Publish-check visar inga fynd i artikeln. Dess blockerare gäller paketlänkar som saknas när bara webbplatsen byggs.
+
+**Kvarstående, inte blockerande:**
+- Texten i figurerna är liten i mobil, som i övriga insiktsartiklar.
+- Figur 2 nämner OpenFisca utan källa i källregistret.
+- Artikeln är cirka 4 800 ord (24 minuters läsning).
+- Före publicering behöver `status` sättas till `published` och `published` till publiceringsdagen.

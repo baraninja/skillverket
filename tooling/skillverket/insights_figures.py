@@ -137,7 +137,7 @@ def fact_anatomy(lang: str) -> str:
     """En uppgift i ett kunskapspaket: påståendet och de fyra slags uppgifter som följer med det."""
     sv = lang == "sv"
     claim = ("Påskdagen är söndagen närmast efter den fullmåne som" if sv else "Easter Day is the Sunday after the full moon that falls")
-    claim2 = ("infaller på eller närmast efter den 21 mars." if sv else "on or next after 21 March (Swedish public holidays act).")
+    claim2 = ("infaller på eller närmast efter den 21 mars." if sv else "on or next after 21 March (Swedish Public Holidays Act).")
     parts = ([("Källa", ["käll-ID och utgivare", "plats: 2 §", "ordagrant citat"]),
               ("Kontroll mot källan", ["stöds helt, delvis, inte", "kontrollerad datum", "av agent eller människa"]),
               ("Tid", ["gäller från och till", "kontrollera igen senast", "iakttagen datum"]),
@@ -192,15 +192,15 @@ def structure_spectrum(lang: str) -> str:
     out.append(_arrow(30, 196, 690, 196))
     out.append(_text(30, 222, "Mer struktur: lättare att kontrollera, spåra och räkna på" if sv else "More structure: easier to check, trace and compute",
                      12.5, 600, "var(--ink-2)", "start"))
-    out.append(_text(30, 242, "men dyrare att bygga och förvalta, och mindre av sammanhanget följer med" if sv else
-                     "but costlier to build and maintain, and less of the context comes along", 12.5, 500, "var(--ink-3)", "start"))
+    out.append(_text(30, 242, "men det kräver mer arbete att bygga och förvalta, och mindre av sammanhanget följer med" if sv else
+                     "but more work to build and maintain, and less of the context comes along", 12.5, 500, "var(--ink-3)", "start"))
     out.append(_text(360, 280, "Formerna kombineras ofta: ett kunskapspaket kan vara underlaget för RAG, och en regel i paketet kan vara körbar." if sv else
                      "The forms are often combined: a package can be the corpus for RAG, and a rule in it can be executable.", 12, 500, "var(--ink-3)"))
     title = "Fyra sätt att ge AI tillgång till verksamhetskunskap" if sv else "Four ways to give AI access to organisational knowledge"
     desc = ("Fyra rutor från vänster till höger: " + "; ".join(f"{h.lower()} ({a} {b}, {c})" for h, a, b, c in cols)
-            + ". En pil under rutorna visar att mer struktur gör kunskapen lättare att kontrollera, spåra och räkna på, men dyrare att bygga och förvalta. Formerna kombineras ofta." if sv else
+            + ". En pil under rutorna visar att mer struktur gör kunskapen lättare att kontrollera, spåra och räkna på, men kräver mer arbete att bygga och förvalta. Formerna kombineras ofta." if sv else
             "Four boxes from left to right: " + "; ".join(f"{h.lower()} ({a} {b}, {c})" for h, a, b, c in cols)
-            + ". An arrow below shows that more structure makes knowledge easier to check, trace and compute, but costlier to build and maintain. The forms are often combined.")
+            + ". An arrow below shows that more structure makes knowledge easier to check, trace and compute, but takes more work to build and maintain. The forms are often combined.")
     return _svg(720, 300, title, desc, "".join(out))
 
 
