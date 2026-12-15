@@ -1,33 +1,49 @@
 ---
-title: From documents to AI-ready organisational knowledge
+title: What applies now? From documents to AI-ready organisational knowledge
 slug: from-documents-to-ai-ready-organisational-knowledge
-summary: An alternative to training your own AI models is to invest in the knowledge the models read. This article separates two possible benefits of sourced knowledge packages, better answers and better stewardship, and discusses architecture, maintenance, collaboration and how the benefits could be tested. Neither is yet established.
+summary: An adviser in Tashkent has to give a nurse up-to-date answers about working in Sweden. This hypothetical but realistic example points to a problem many organisations share, and the article follows it through the question of how knowledge can be structured, quality-assured and maintained so that people and AI systems can draw on the same base. It separates two possible benefits, better answers and better stewardship. Neither is yet established.
 ---
 
-When an organisation wants AI to get better at its own work, two answers come to mind: buy a better model, or adapt a model with its own data. A third answer gets less attention. The organisation can improve the knowledge the model has access to when it answers.
+Three people staff a migrant resource centre in Tashkent. They are expected to answer questions about any country their visitors are interested in. "We might just have been talking about Sweden, and twenty minutes later someone comes along and asks about Russia, which has completely different legislation," one of them told the Swedish Migration Studies Delegation (Delmi). A session usually lasts nearly an hour, because "you answer one question, and then the next one pops up". Much of the contact happens on Telegram and Instagram, and most of the information is given in very simple Uzbek.[@delmi]
 
-[The previous article](insikt:verksamhetskompetens-som-digital-infrastruktur) was about working methods: how a task is done. This one is about factual knowledge: what applies, according to which source, from when and until when. Methods change too, but facts such as amounts, thresholds and eligibility rules often change on a set date, and an answer that was right last spring can be wrong today.
+Suppose the next visitor is a nurse who wants to know whether working in Sweden is possible. The nurse is invented; the questions are the ones Swedish rules give rise to. Can I get a work permit? What does it take to work as a nurse? How will a degree from Uzbekistan be assessed, how much Swedish do I need, and is there a quicker route?
 
-The article discusses how such knowledge can be made available to AI in a structured, maintainable form, which I call knowledge packages. It separates two questions that are often mixed up. The first is whether knowledge packages give better answers from AI systems. The second is whether they give the organisation something else of value: easier maintenance, reuse, review, traceability and control over its own knowledge. The answer to the second question could be yes even if the answer to the first is no. Neither has been answered yet.
+The answers exist, but in different places. The National Board of Health and Welfare (Socialstyrelsen) describes a five-step route. First the education is reviewed. Then come a knowledge test with a theoretical and a practical part, a course on Swedish health-care legislation, a period of supervised practice and, finally, the application for a licence. Swedish is needed from the second step, for example at level C1. The route usually takes two to four years. An alternative is a bridging programme at a Swedish university.[@sos-ssk] For a work permit, the Swedish Migration Agency normally requires a salary of at least 90 percent of the median wage, but for nurses with a foreign degree who are in the process of getting a Swedish licence, 75 percent is enough. What counts is the median wage in force when the application was submitted, and it changed in June 2026.[@mv-anstalld]
 
-This article is a perspective. It draws on research and established practice, on a prototype I have built, and on two open tools I have developed: [knowledge-kit](https://github.com/baraninja/knowledge-kit) and [knowledge-package-template](https://github.com/baraninja/knowledge-package-template).
+So the adviser has to find information from two agencies, work out how it fits together, check that it is still current and explain it in Uzbek, before the next person comes in to ask about Russia. It is easy to see how an AI assistant could help: searching, summarising, translating. This article is about what it would take for that help to be trustworthy. Much of the answer lies in what the model reads rather than in the model itself.
 
-## Documents are written for readers
+## A problem many share
 
-Most of an organisation's knowledge lives in documents: legislation, handbooks, web pages, decisions and memos. They are written to be read by a person who understands the context and can tell for themselves what is the main rule, what is an exception and what has become outdated.
+In December 2026, Delmi published a report on how regular migration pathways are organised and how information about them is provided in Pakistan, Uzbekistan and Iraq, and what this means for Sweden.[@delmi] The study rests on 29 interviews with 48 people at authorities, organisations and advice centres. It is not designed to measure effects, and potential migrants were not interviewed. Even so, it describes the information problem concretely. In Sweden, "responsibility and information are spread across multiple actors", and between the systems in Sweden and in countries of origin there is no "durable link" that brings together verified opportunities. Changing rules make updating and source-checking part of counselling practice itself.[@delmi] Without up-to-date information on employers, programmes, qualification requirements and application routes, counselling often stops at general orientation.[@delmi-pb]
 
-Connecting those documents to an AI model is now fairly quick. The most common approach is *retrieval-augmented generation*, RAG: when a question is asked, relevant passages are retrieved and added to what the model sees. The technique was described in 2020, and one of its advantages was that knowledge can be updated by swapping the document collection, without retraining the model.[@lewis] Making such a system work well is harder. A study of three RAG systems in production identified seven typical failure points. The first is that the answer is not in the documents at all; the others are that the right passage is not found, not included or not used correctly. The authors concluded that such systems can only be validated in operation and that metadata improves retrieval.[@barnett] A study of legal AI tools that retrieve from legal sources found that 17–33 percent of answers contained fabricated or incorrectly grounded statements.[@magesh]
+The report's main point matters just as much. Information "cannot compensate for limited, selective or relatively inaccessible migration pathways", and what is needed is not primarily more stand-alone information efforts but a durable institutional link between actors in Sweden and in countries of origin.[@delmi][@delmi-pb] The report does not discuss AI.
 
-From an AI model's point of view, documents often lack exactly what an experienced reader supplies: which statement applies at which time, which source carries more weight when two disagree, what has been checked and by whom, and what the documents do *not* answer. A model can mix an old and a new version of the same page and still produce a coherent answer.
+> [!notera] Delmi has not assessed or recommended any technical solution. The report is used here to describe the problem, not as evidence that the approach this article discusses works.
 
-By a knowledge package I mean a collection of discrete facts, each carrying its own quality information: a reference to the exact place in the source, the status of the check against the source, a date by which it must be checked again and, where needed, a validity period. What differs from documents is not the file format, but that the knowledge carries information about its own reliability.
+The adviser's problem is not peculiar to migration. A procurement officer who needs the current threshold, an HR officer applying a new collective agreement and a caseworker deciding on a benefit all ask the same three questions: what applies now, according to which source, and since when? [The previous article](insikt:verksamhetskompetens-som-digital-infrastruktur) was about working methods: how a task is done. This one is about facts of that kind. They often change on a set date, and an answer that was right last spring can be wrong today.
+
+When an organisation wants AI to get better at its own work, two answers come to mind: buy a better model, or adapt a model with its own data. A third gets less attention. The organisation can improve the knowledge the model draws on when it answers, in a structured, maintainable form that I call knowledge packages.
+
+Two questions tend to get mixed up here. The first is whether knowledge packages give better answers from AI systems. The second is whether they give the organisation something else of value: easier maintenance, reuse, review, traceability and control over its own knowledge. The answer to the second could be yes even if the answer to the first is no. Neither has been answered yet. This article is a perspective. It draws on research and established practice, on a prototype I have built, and on two open tools I have developed: [knowledge-kit](https://github.com/baraninja/knowledge-kit) and [knowledge-package-template](https://github.com/baraninja/knowledge-package-template).
+
+## When AI reads the documents
+
+Most of an organisation's knowledge lives in documents: legislation, handbooks, web pages, decisions and memos. They are written for a person who understands the context and can tell for themselves what is the main rule, what is an exception and what is out of date.
+
+Connecting those documents to an AI model is now fairly quick. The most common approach is *retrieval-augmented generation*, RAG: when a question is asked, relevant passages are retrieved and added to what the model sees. The technique was described in 2020, and one of its selling points was that knowledge can be updated without retraining the model.[@lewis] Making it work well is harder. A study of three RAG systems in production identified seven typical failure points, from the answer not being in the documents at all to the right passage not being found, not being included or not being used correctly. The authors concluded that such systems can only be validated in operation and that metadata improves retrieval.[@barnett] A study of legal AI tools that retrieve from legal sources found that 17–33 percent of answers contained fabricated or incorrectly grounded statements.[@magesh]
+
+Now suppose the adviser puts the nurse's questions to an AI assistant that searches the web. It may find the Migration Agency's current page, but also older news stories, recruitment agencies' pages and social media posts that give the salary requirement based on an earlier median wage, or leave out the exception for health professions. According to Delmi, the digital environment in Uzbekistan is also full of fake job offers, unlicensed actors and misleading information, and the advisers' work is as much about sifting out what is wrong as about spreading what is right.[@delmi] An assistant that summarises what it finds can turn an old and a new version of the same rule into one fluent answer, and nobody will notice.
+
+From an AI model's point of view, documents often lack exactly what an experienced reader brings: which statement applies at which time, which source carries more weight when two disagree, what has been checked and by whom, and what the documents do *not* answer.
+
+By a knowledge package I mean a collection of discrete facts, each carrying its own quality information: a reference to the exact place in the source, the status of the check against that source, a date by which it must be checked again and, where needed, a validity period. What sets it apart from documents is not the file format, but that the knowledge carries information about its own reliability. In such a package, the fact that nurses working towards a licence fall under the 75 percent rule would point to the Migration Agency's page and the regulation behind it, with a status and the date it was last checked.
 
 {{figur:uppgift}}
 Figure 1. A fact in a knowledge package. The example comes from the sample package in knowledge-package-template, which is based on the Swedish Public Holidays Act.
 
 ## Not a new concept
 
-The idea of breaking knowledge into checkable units with sources is old, and its predecessors have a lot to teach.
+The idea of breaking knowledge into checkable, sourced units is old, and its predecessors have a lot to teach.
 
 - **Knowledge engineering.** The expert systems of the 1970s and 1980s rested on formalising experts' knowledge as rules. As early as 1977, Edward Feigenbaum described acquiring that knowledge as the bottleneck.[@feigenbaum]
 - **Wikidata.** Statements can carry references and be ranked. A statement known to be wrong is marked as deprecated, while a value that used to be correct gets start and end dates.[@wikidata] That is close to the model needed for rules that change on a given date.
@@ -46,17 +62,15 @@ Figure 2. Four ways to give AI access to organisational knowledge. They are not 
 
 It would be wrong to set knowledge packages against RAG. A package can be the collection that RAG retrieves from. A small package can be placed in the model's context in full; one comparative study found that long-context models on average answered better than RAG when resources allowed, while RAG was far cheaper.[@li] A third option is a tool that searches the package and hands the facts, with sources and status, to the model, which is what an MCP server does.
 
-There are also automated ways to structure documents. Microsoft's GraphRAG lets a language model build a knowledge graph from the texts, which according to its authors improves answers to questions that need an overview of the whole collection.[@graphrag] The graph is then produced by a model and not checked against the sources. A knowledge package is smaller and more expensive to build, but each fact records whether and how it has been checked. The techniques can be combined, so that automatically extracted statements become proposals that are checked before they are added.
+There are also automated ways to structure documents. Microsoft's GraphRAG has a language model build a knowledge graph from the texts, which according to its authors improves answers to questions that need an overview of the whole collection.[@graphrag] The graph is then produced by a model and not checked against the sources. A knowledge package is smaller and more expensive to build, but each fact records whether and how it has been checked. The two can be combined, so that automatically extracted statements become proposals that are checked before they are added.
 
 The most instructive public-sector example is the UK's GOV.UK Chat, which answers only from guidance on GOV.UK. It is built on RAG, and its developers added metadata and re-ranking that favour authoritative, current pages.[@govuk-dev] In the latest published evaluation, the share of answers rated accurate rose from 76 to 90 percent. An answer counted as accurate only if it met all the standards of published content.[@govuk-chat] Well-maintained content with metadata about currency was part of the solution, not an alternative to RAG.
-
-Few studies compare a curated source with raw ones. A Japanese study of a cancer-information chatbot found fewer fabricated statements when answers drew on an expert-reviewed source than when they drew on web search, but on questions the source did not cover, the chatbot declined to answer.[@nishisako] That points to a trade-off that may hold more generally: a bounded source can give fewer wrong answers, but also fewer answers.
 
 Fine-tuning a model on your own data is another way to add knowledge. Two studies give reason for caution where facts are concerned. In one, RAG did better than fine-tuning, both for knowledge the model had seen in training and for new knowledge.[@ovadia] In the other, models learned new facts slowly through fine-tuning and became more prone to fabricate once they had learned them.[@gekhman] The results apply to the set-ups tested, but they suggest that facts which change on a given date belong outside the model, where they can be traced to a source and corrected without retraining.
 
 ## Two kinds of benefit
 
-Discussion of AI and knowledge is mostly about answer quality. That question matters, but it is not the only one. A knowledge package might benefit an organisation even if answers are no better than with well-kept documents and RAG:
+Discussion of AI and knowledge is mostly about answer quality. That matters, but it is not the only question. A knowledge package might benefit an organisation even if answers are no better than with well-kept documents and RAG:
 
 - **Maintenance.** A rule change is entered in one place and reaches every channel that reads from the package.
 - **Review.** Subject experts assess discrete claims with their sources, rather than long texts or AI instructions.
@@ -67,53 +81,36 @@ Discussion of AI and knowledge is mostly about answer quality. That question mat
 
 > [!hypotes] The organisational benefits may matter as much as the effect on answers, and they may exist even when answers are no better. But they are not a given. Breaking knowledge into facts takes time, and a format nobody else uses offers limited portability. These benefits need to be studied just as answer quality does.
 
-## An example: information about routes to work in Sweden
+## One base, several users
 
-One area where the need is plain is information about regular migration pathways: the legal routes to work and study in Sweden for people from outside the EU.
-
-In December 2026, the Swedish Migration Studies Delegation (Delmi) published a report on how regular pathways are organised and how information about them is provided in Pakistan, Uzbekistan and Iraq, and what this means for Sweden.[@delmi] The study rests on 29 interviews with 48 people at authorities, organisations and advice centres. It is not designed to measure effects, and potential migrants were not interviewed. Even so, it describes the information problem concretely:
-
-- **Information is scattered.** In Sweden, "responsibility and information are spread across multiple actors", and between the systems in Sweden and in countries of origin there is no "durable link" that brings together verified opportunities.[@delmi]
-- **Rules change.** The salary requirement for work permits was raised to 90 percent of the median wage on 1 June 2026, with 75 percent for about twenty shortage occupations. Drawing on an interview with an advice centre in Baghdad, Delmi notes that changing rules make updating and source-checking part of counselling practice itself.[@delmi]
-- **Target groups need different information.** A centre in Erbil described how the content differs completely between rural youth centres and universities.[@delmi]
-- **Advisers need current material.** Without up-to-date information on employers, programmes, qualification requirements and application routes, counselling often stops at general orientation.[@delmi-pb]
-
-The report's main point is just as important. Information "cannot compensate for limited, selective or relatively inaccessible migration pathways", and what is needed is not primarily more stand-alone information efforts but a durable institutional link between actors in Sweden and in countries of origin.[@delmi][@delmi-pb] The report does not discuss AI.
-
-> [!notera] Delmi has not assessed or recommended any technical solution. The report is used here to describe the problem, not as evidence that the approach below works.
-
-The same facts are needed by many. A potential migrant wants to know which route fits, an employer what hiring requires, an adviser in Baghdad or Tashkent what applies now, and a caseworker on what basis something was said. Today, each gathers the facts from the Swedish Migration Agency, the National Board of Health and Welfare and other sources, and puts them together on their own. The idea is one shared, sourced base that several services read from: public guidance in several languages, AI support for potential migrants, knowledge support for employers and advisers, and a review tool for subject experts.
+The nurse's questions do not only need answering in Tashkent. The applicant will want to read about the route directly, in their own language and at their own pace. A Swedish region that wants to hire needs to know what salary it must offer and what applies during the period of supervised practice. Today, each of them gathers the facts from the Migration Agency and Socialstyrelsen and puts them together separately, and the three may well end up with different answers. The idea is one shared, sourced base that several services read from.
 
 I have tried the idea in a prototype, Legal Pathways, covering first work permits in Sweden and licensing for a few regulated professions. The code is not public, and the prototype is not a finished service. It does suggest that the approach is workable, and it shows where the difficulties lie:
 
 - **Dates were harder than content.** For the salary requirement, the decision date determines whether the requirement applies, while the application date determines the amount. The prototype made such rules computable, so that the same date logic is applied every time instead of being rephrased in each answer.
 - **The sources' own text is needed.** AI agents' web-fetching tools often return summaries, and some agencies' websites block automated retrieval. Checks have to be made against saved copies of the sources' text.
 - **Sources sometimes disagree.** An agency's guidance could differ from the legislation, and such conflicts had to be recorded openly.
-- **Human review is the bottleneck.** The agents checked many facts against their sources, but only a small share could be reviewed by a person. That difference needs to show in every answer.
+- **Human review is the bottleneck.** The agents checked many facts against their sources, but only a small share could be reviewed by a person.
 
-Just as important is what such a base cannot do. It creates no new routes, does not replace the institutional link Delmi calls for, and does not solve the problem of trust. Informal sources may be seen as more credible than official channels, and information needs to be more than correct: it must also fit the situation, be up to date and be linked to options people see as possible.[@delmi] Experience with AI chatbots in this field is also mixed; the Finnish Immigration Service closed its chatbot in 2024, saying it could not meet customers' needs.[@migri]
-
-## An architecture in four layers
-
-The example points to a principle that can be generalised: knowledge should be maintainable independently of the model, the AI platform and the form of presentation used to reach it. This can be described as four layers.
+The experience points to a principle that can be generalised: knowledge should be maintainable independently of the model, the AI platform and the form of presentation used to reach it. This can be described as four layers.
 
 1. **The knowledge layer** holds the facts, the source register, open questions and source conflicts, in open text formats.
 2. **The maintenance layer** holds what keeps the knowledge correct: checks against sources, watching for changes, expert review and version control.
 3. **The distribution layer** makes a given release of the knowledge available in different forms: to AI assistants through MCP or skills, to people through the web.
-4. **The use layer** is the services where the knowledge is used: assistants, guidance, caseworker support.
+4. **The use layer** is the services where the knowledge is used; in the example, the adviser's assistant, guidance for applicants and support for employers.
 
 {{figur:arkitektur}}
-Figure 3. Knowledge is maintained in two layers and made available through a third. Solid boxes exist in knowledge-kit and knowledge-package-template; dashed boxes describe the principle but are not part of the tools.
+Figure 3. Knowledge is maintained in two layers and made available through a third. The services in the use layer are examples. Solid boxes exist in knowledge-kit and knowledge-package-template; dashed boxes describe the principle but are not part of the tools.
 
-The value of the separation is that the layers can be replaced one at a time. A new model or AI platform affects only the top two layers. A new channel, such as guidance in a new language, reads the same release as the others. A rule change is entered in the knowledge layer and reviewed in the maintenance layer, regardless of where it is later shown. It is the thinking behind multi-channel publishing and docs-as-code, applied to knowledge that AI is to use.
+The point of the separation is that the layers can be replaced one at a time. If the advice centre switches AI service, only the top two layers are affected. Guidance in a new language reads the same release as everything else. A rule change is entered in the knowledge layer and reviewed in the maintenance layer, regardless of where it is later shown. It is the thinking behind multi-channel publishing and docs-as-code, applied to knowledge that AI is to use.
 
-Knowledge-package-template and knowledge-kit implement the first two layers and part of the third. The template describes the format: a manifest stating what the package does and does not cover, a source register, one file per fact, and notes on open questions, conflicts and watch points.[@kpt] The toolkit contains the `kp` command, which validates a package, fetches the sources' text, looks up every quote in it and builds a versioned release; a review web app where experts mark facts as Correct, Wrong or Unclear (Stämmer, Fel, Oklart in the Swedish interface) without editing files; a recurring check against sources; a read-only MCP server; and ready-made delivery formats for Microsoft 365 Copilot, Claude Code and your own server.[@kk] The use layer is not included. The tools build no public guidance or chatbot.
+Knowledge-package-template and knowledge-kit implement the first two layers and part of the third. The template defines the format: a manifest stating what the package does and does not cover, a source register, one file per fact, and notes on open questions, conflicts and watch points.[@kpt] The toolkit contains the `kp` command, which validates a package, fetches the sources' text, looks up every quote in it and builds a versioned release; a review web app where experts mark facts as Correct, Wrong or Unclear (Stämmer, Fel, Oklart in the Swedish interface) without editing files; a recurring check against sources; a read-only MCP server; and ready-made delivery formats for Microsoft 365 Copilot, Claude Code and your own server.[@kk] The use layer is not included. The tools build no public guidance or chatbot.
 
 > [!notera] The tools were created in December 2026, and `kp` is at version 0.1.9. They have been tried on a few test packages of my own. The interface is in Swedish, search is based on words and word forms, the quote check shows that a quote occurs in the source but not that the claim follows from it, and reviewer names are not verified. The Copilot delivery has not been tried in Copilot. No one has compared answer quality with and without a package.
 
-## The life cycle of a fact
+## When the rules change
 
-Maintenance is what determines whether a knowledge package becomes an asset or a burden. An example from the migration field shows what it involves. The salary requirement for work permits is calculated from the median wage. When the Swedish Migration Agency sets a new median wage, the amount changes for new applications, but not for those already submitted. This is how such a change is meant to pass through a knowledge package:
+Maintenance is what decides whether a knowledge package becomes an asset or a burden. The salary requirement shows what it involves. When the Migration Agency sets a new median wage, the amount changes for new applications but not for those already submitted. If the nurse in the example has already applied, the old amount applies; the next applicant gets the new one. This is how such a change is meant to pass through a knowledge package:
 
 1. **The source changes.** The agency publishes the new amount. The package has a watch point for that very fact, with a rough time when it usually changes.
 2. **The change is detected.** The recurring check selects sources whose watch window is open or whose review date has passed. An AI agent fetches the source's current text and compares it with the package's facts.
@@ -125,11 +122,11 @@ Maintenance is what determines whether a knowledge package becomes an asset or a
 {{figur:livscykel}}
 Figure 4. The life cycle of a fact from a change in the source to a new release. Steps 2–5 and part of step 6 are supported by knowledge-kit. Scheduling the check and publishing the deliveries happen outside the tools.
 
-For step 3, proposals can be opened as a draft change in the repository, which a person must approve. The chain has been tried in tests but has not been run end to end on a real rule change. The life cycle also shows where the cost lies. Checking can largely be automated, but every substantive change takes an expert's time.
+For step 3, proposals can be opened as a draft change in the repository, which a person must approve. The chain has been tried in tests but has not been run end to end on a real rule change. If it works as intended, the adviser in Tashkent, the applicant and the employer all get the new amount from the same release, and it is possible afterwards to see which amount applied when. The life cycle also shows where the cost lies. Checking can largely be automated, but every substantive change takes an expert's time.
 
 ## Shared and local packages
 
-Much of the knowledge Swedish municipalities and regions need is the same across the country: legislation, regulations, central agreements and agency guidance. What differs is local: their own guidelines, delegation rules and local agreements. That argues for the same split [the previous article](insikt:verksamhetskompetens-som-digital-infrastruktur) proposed for working methods: shared packages for what applies to everyone and local packages for what applies to one organisation.
+What holds for migration holds for Swedish municipalities and regions too. Much of the knowledge they need is the same across the country: legislation, regulations, central agreements and agency guidance. What differs is local: their own guidelines, delegation rules and local agreements. That argues for the same split the previous article proposed for working methods: shared packages for what applies to everyone and local packages for what applies to one organisation.
 
 That raises questions of responsibility. A shared package needs a named steward, such as an agency, a local-government association or a group of municipalities taking turns, and an agreement on how often it is checked and who reviews it. A local package is maintained by the organisation itself. In use, an assistant can read both the shared and the local package, but which fact applies when they disagree has to be settled by rules the tools do not have today. An MCP server can serve several packages, but it does not rank them.
 
@@ -137,22 +134,26 @@ Some areas where shared packages might be worth trying:
 
 - **Procurement:** thresholds, which the European Commission usually revises every two years, and rules on direct awards.
 - **Employer matters:** provisions in legislation and central collective agreements, which change after bargaining rounds.
-- **Skills supply:** eligibility requirements and licensing routes.
+- **Skills supply:** eligibility requirements and licensing routes, the very facts that recruiting regions and the adviser in Tashkent both need.
 - **Information security, emergency preparedness and local government finance:** requirements and figures that apply to a given year or change with new regulations.
 
 **Public and internal knowledge must be kept apart.** A package on legislation and agency guidance can be open. A package on internal procedures, security measures or contingency plans may contain information that should not be shared. The format has no per-fact information classification, and access is governed by where the package is stored and who may read it: permissions on the repository and, for an MCP server on the network, an access token. In practice, classification is therefore done per package, and facts with different protection needs belong in different packages. Knowledge packages are also meant for general knowledge, not for information about individual people or cases. Where the AI service that reads the package runs is a separate question that has to be assessed in the environment where it is used.
 
 **Copyright needs attention.** Facts as such are not protected, but wording can be. Under Swedish law (section 9 of the Copyright Act), legislation, official decisions and statements by Swedish public authorities are not protected by copyright. Reports and other material are, but quoting is permitted to the extent the purpose justifies and in accordance with good practice (section 22). That argues for writing facts in your own words, keeping quotes short, and using full copies of protected material for checking but not redistributing them. Knowledge-kit therefore does not commit such copies by default.
 
-## Risks and when it is the wrong choice
+## What the base cannot answer
 
-**Maintenance costs.** The bottleneck of the expert systems still applies: knowledge has to be elicited, checked and kept current. A package that is not maintained can become worse than the documents it was built from, because outdated facts can look more reliable than they are.
+A knowledge package is never complete, and how it handles its own limits may matter most. The nurse's session contains three kinds of question that the base should not answer as if it knew.
 
-**Breaking knowledge down can lose context.** A fact lifted out of its context can mislead. Assessments that must take an individual's situation into account cannot be written as facts, and should be marked as assessments the authority makes.
+**Questions outside its scope.** A Swedish package says nothing about Russia, Korea or Japan, which the adviser is also asked about. The package's manifest states what it covers, and an assistant reading it should say that a question falls outside, not guess. This is the trade-off a Japanese study of a cancer-information chatbot points to: answers based on an expert-reviewed source contained fewer fabrications than answers based on web search, but on questions the source did not cover, the chatbot declined to answer.[@nishisako] A bounded source can give fewer wrong answers, but also fewer answers.
 
-**Status can be read as a guarantee.** "Checked against the source by an AI agent" may be read as if the fact had been reviewed, and no status means that the authority stands behind the fact. A package built by someone other than the responsible authority is a compilation, not an official statement.
+**Individual assessments.** Whether this particular degree is enough is for Socialstyrelsen to decide when it reviews the education. The base can describe the route, who decides and how long it usually takes, but not predict the outcome. Such questions should be marked as assessments the authority makes.
 
-A knowledge package is probably not the right answer when the knowledge is small and stable, when it consists mainly of experience and judgement, when questions require an overview of large text collections, or when nobody has the mandate and time to maintain it.
+**Facts no expert has reviewed.** An answer should show the difference between a fact a subject expert has reviewed and one that an AI agent has only checked against the source. Otherwise status may be read as a guarantee, and no status means that the authority stands behind the fact. A package built by someone other than the responsible authority is a compilation, not an official statement.
+
+Some limits no knowledge base can shift. It creates no new routes, does not replace the institutional link Delmi calls for, and does not solve the problem of trust. Informal sources may be seen as more credible than official channels, and information needs to be more than correct: it must also fit the situation, be up to date and be linked to options people see as realistic.[@delmi] Experience with AI chatbots in this field is also mixed; the Finnish Immigration Service closed its chatbot in 2024, saying it could not meet customers' needs.[@migri]
+
+Finally, the approach carries risks of its own. The expert systems' bottleneck still applies: knowledge has to be elicited, checked and kept current. A package that is not maintained can become worse than the documents it was built from, because outdated facts can look more reliable than they are. A fact lifted out of its context can mislead. A knowledge package is probably not the right answer when the knowledge is small and stable, when it consists mainly of experience and judgement, when questions require an overview of large text collections, or when nobody has the mandate and time to maintain it.
 
 ## What needs testing
 
@@ -167,7 +168,7 @@ Both kinds of benefit need to be studied.
 5. the facts with metadata (metadata)
 6. the facts with metadata and explicit rules on how status and dates are to be reported (instructions).
 
-Condition 5 or 6 can then be delivered in different ways, in full, through RAG and through an MCP tool, with the same content, to measure the effect of distribution. The questions should be divided into ones the material covers, ones it does not, rules that have recently changed, questions where sources disagree and questions that require an individual assessment. Answers can be judged claim by claim against the sources[@factscore] and the citations separately,[@alce] with subject experts judging a sample without knowing which condition an answer came from. The experiment should cover several models and repeated runs.
+Condition 5 or 6 can then be delivered in different ways, in full, through RAG and through an MCP tool, with the same content, to measure the effect of distribution. The questions should mirror the nurse's session: ones the material covers, ones it does not, rules that have recently changed, questions where sources disagree and questions that require an individual assessment. Answers can be judged claim by claim against the sources[@factscore] and the citations separately,[@alce] with subject experts judging a sample without knowing which condition an answer came from. The experiment should cover several models and repeated runs.
 
 **Organisational benefit and cost.** The benefits listed above could be studied in a pilot where a package is maintained over a longer period, ideally compared with a similar area maintained as documents:
 
@@ -188,6 +189,12 @@ Without figures on cost, there is no way to tell whether the benefit is worth th
 - **Can human review scale**, and what should an answer say about facts no person has reviewed?
 - **How do organisations find and trust each other's packages?** That may require registries, signing and shared quality rules.
 
-The argument of this article is that the knowledge AI systems read is worth looking after, both for the sake of the answers and for the organisation's. How large the benefit is in practice, and what it costs, is what needs to be studied.
+## Back in Tashkent
+
+Even with a good knowledge base, the session with the nurse would still take the best part of an hour. Delmi describes counselling as a work of explanation and trust-building. An IOM representative in Tashkent said that sometimes "you have to sit down with people and, step by step, bit by bit, explain what is going to happen, how they can verify what we're saying, and what outcome they can expect".[@delmi] No knowledge package can do that work. Nor does the route to a licence get any shorter.
+
+What could change is the ground the adviser stands on. The facts about the salary requirement, the knowledge test and the language requirement would be the same ones the applicant reads directly and the employer in Sweden works from. Each fact would have a source and a date. The answer would show what a subject expert has reviewed and what an AI agent has only checked. And when a question calls for Socialstyrelsen's judgement, the base would say so rather than guess.
+
+The same goes for the procurement officer, the HR officer and everyone else who needs to know what applies now. The argument of this article is that the knowledge people and AI systems read is worth looking after, both for the sake of the answers and for the organisation's. How large the benefit is in practice, and what it costs, is what remains to be studied.
 
 Skillverket is an independent, open experiment, not an official initiative of any employer or public body. Knowledge-kit and knowledge-package-template are open to scrutiny and further development.

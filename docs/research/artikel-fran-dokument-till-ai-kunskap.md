@@ -80,3 +80,40 @@ Författaren bad om en andra redaktionell och metodologisk bearbetning i sju pun
 - **Gemensamma och lokala paket:** det finns ingen mekanism för företräde mellan dem.
 - **Klassning:** det finns ingen klassning per uppgift.
 - **Organisatoriska nyttor:** de är helt oprövade.
+
+## Tredje bearbetningen: dramaturgi (december 2026)
+
+Författaren bad om en mer berättande inledning och dramaturgi. Artikeln skulle börja i Tasjkent, och exemplet skulle bli en röd tråd.
+
+**Finns en verklig situation i Delmi 2026:13?** Ja, delvis. Kapitlet om Uzbekistan beskriver rådgivningen vid Migrant Resource Centre i Tasjkent (sv s. 126 och 133–135, en s. 128 och 135–137). Rapporten tar upp:
+- att verksamheten bara har tre personer
+- att ett samtal tar nästan en timme
+- att frågor om Sverige följs av frågor om Ryssland tjugo minuter senare
+- att kontakten sker via Telegram och Instagram, på enkel uzbekiska
+- att många falska jobberbjudanden granskas
+- att IOM förklarar "steg för steg, bit för bit"
+
+Rapporten beskriver däremot ingen sjuksköterska och inget enskilt ärende. Inledningen bygger därför på Delmis verkliga beskrivning av rådgivningen. Sjuksköterskan anges uttryckligen som påhittad: "Personen är påhittad, men frågorna är de som de svenska reglerna ger upphov till." Ingen person har fått ett namn. Sjuksköterskan omtalas utan pronomen.
+
+**Nya sakuppgifter och källor.** Kontrollerade mot myndigheternas sidor 15 december 2026:
+- **`sos-ssk`, Socialstyrelsen:** fem steg, svenska från steg 2 (till exempel C1), kunskapsprov hos Göteborgs universitet, vanligtvis 2–4 år, kompletterande utbildning som alternativ.
+- **`mv-anstalld`, Migrationsverket:** 90 procent av medianlönen; 75 procent för läkare, tandläkare och sjuksköterskor med utländsk examen som håller på att bli legitimerade; det är medianlönen vid ansökan som gäller; ny medianlön från 16 juni 2026.
+
+**Den röda tråden:**
+- **Inledning:** rådgivarens uppgift.
+- **När AI läser dokumenten:** webbsök som blandar versioner, plus Delmis iakttagelse om falska jobberbjudanden.
+- **Ett underlag, flera användare:** rådgivare, sökande och arbetsgivare. Figur 3:s användningslager visar nu dessa tre som exempel.
+- **När reglerna ändras:** gammalt och nytt belopp beroende på ansökningsdag.
+- **Det som underlaget inte kan svara på** (nytt avsnitt): frågor utanför underlaget (Ryssland, Korea, Japan), individuell bedömning (Socialstyrelsens granskning) och ogranskade uppgifter. Riskavsnittet har flyttats in här.
+- **Testförslaget:** frågekategorierna kopplas till samtalet.
+- **Tillbaka i Tasjkent** (ny avslutning): samtalet tar fortfarande en timme. Det som kan ändras är grunden.
+
+Exemplet används inte i avsnitten om föregångare, RAG eller nyttor. Avsnittet om gemensamma och lokala paket knyter tillbaka till kommuner och regioner, så att den generella relevansen behålls.
+
+**Övrigt:**
+- Ny titel: *Vad gäller nu? Från dokument till AI-anpassad verksamhetskunskap*. Slug och id är oförändrade.
+- Ny ingress.
+- Delmi-avsnittet är flyttat fram och komprimerat. Erbil-punkten är borttagen.
+- Den engelska versionen är bearbetad för engelsk läsare. Delmi-citaten följer den officiella engelska utgåvan.
+
+**Kostnad:** texten blev längre, cirka 4 700 ord på svenska mot tidigare 4 000. Om den behöver kortas kan avsnittet *Ett komplement till RAG* och listan över föregångare kortas utan att dramaturgin påverkas.

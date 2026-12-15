@@ -1,26 +1,42 @@
 ---
-title: Från dokument till AI-anpassad verksamhetskunskap
+title: Vad gäller nu? Från dokument till AI-anpassad verksamhetskunskap
 slug: fran-dokument-till-ai-anpassad-verksamhetskunskap
-summary: Ett alternativ till att träna egna AI-modeller är att investera i den kunskap modellerna får läsa. Artikeln skiljer mellan två möjliga nyttor av källbelagda kunskapspaket, bättre svar och bättre förvaltning, och diskuterar arkitektur, förvaltning, samverkan och hur nyttorna kan prövas. Ingen av dem är ännu belagd.
+summary: En rådgivare i Tasjkent ska ge en sjuksköterska aktuella besked om vägen till arbete i Sverige. Det tänkta men realistiska exemplet visar ett problem som många organisationer delar, och artikeln följer det genom frågan om hur kunskap kan struktureras, kvalitetssäkras och förvaltas så att människor och AI-system kan använda samma underlag. Den skiljer mellan två möjliga nyttor, bättre svar och bättre förvaltning. Ingen av dem är ännu belagd.
 ---
 
-När en organisation vill att AI ska bli bättre på den egna verksamheten ligger två svar nära till hands: köp en bättre modell eller anpassa en modell med egna data. Ett tredje svar får mindre uppmärksamhet. Organisationen kan förbättra den kunskap som modellen får tillgång till när den svarar.
+På ett rådgivningscenter för migranter i Tasjkent arbetar tre personer. De ska kunna svara på frågor om alla länder som besökarna är intresserade av. "Vi kan till exempel nyss ha talat om Sverige, och tjugo minuter senare kommer någon och frågar om Ryssland, med helt annan lagstiftning", berättade en av dem för Delegationen för migrationsstudier (Delmi). Ett samtal tar vanligtvis nästan en timme, eftersom "man svarar på en fråga, och sedan dyker nästa upp". Mycket av kontakten sker via Telegram och Instagram, och informationen ges oftast på enkel uzbekiska.[@delmi]
 
-[Förra artikeln](insikt:verksamhetskompetens-som-digital-infrastruktur) handlade om arbetsmetoder, alltså hur ett arbete görs. Den här handlar om sakuppgifter: vad som gäller, enligt vilken källa, från när och till när. Metoder förändras också, men sakuppgifter som belopp, tröskelvärden och behörighetskrav ändras ofta ett bestämt datum, och ett svar som var rätt i våras kan vara fel i dag.
+Tänk dig att nästa besökare är sjuksköterska och vill veta om det går att arbeta i Sverige. Personen är påhittad, men frågorna är de som de svenska reglerna ger upphov till. Går det att få arbetstillstånd? Vad krävs för att få arbeta som sjuksköterska? Hur bedöms en utbildning från Uzbekistan, hur mycket svenska behövs, och finns det en kortare väg?
 
-Artikeln diskuterar hur sådan kunskap kan göras tillgänglig för AI på ett strukturerat och förvaltningsbart sätt, i form av det jag kallar kunskapspaket. Den skiljer mellan två frågor som ofta blandas ihop. Den första är om kunskapspaket ger bättre svar från AI-system. Den andra är om de ger organisationen något annat av värde: enklare förvaltning, återanvändning, granskning, spårbarhet och rådighet över den egna kunskapen. Svaret på den andra frågan kan vara ja även om svaret på den första är nej. Ingen av frågorna är ännu besvarad.
+Svaren finns, men på olika ställen. Socialstyrelsen beskriver en väg i fem steg. Först granskas utbildningen. Sedan följer ett kunskapsprov med en teoretisk och en praktisk del, en kurs i svenska författningar, praktisk tjänstgöring och till sist ansökan om legitimation. Svenska behövs från andra steget, till exempel på nivå C1. Vägen tar vanligtvis två till fyra år. Ett alternativ är en kompletterande utbildning vid ett svenskt lärosäte.[@sos-ssk] Migrationsverket kräver för arbetstillstånd normalt en lön på minst 90 procent av medianlönen. För sjuksköterskor med utländsk examen som håller på att bli legitimerade räcker 75 procent. Det är den medianlön som gällde när ansökan skickades in som räknas, och den ändrades i juni 2026.[@mv-anstalld]
 
-Artikeln är ett perspektiv. Den bygger på forskning och etablerad praxis, på en prototyp som jag har byggt och på två öppna verktyg som jag har utvecklat: [knowledge-kit](https://github.com/baraninja/knowledge-kit) och [knowledge-package-template](https://github.com/baraninja/knowledge-package-template).
+Rådgivaren behöver alltså hitta uppgifter hos två myndigheter, förstå hur de hänger ihop, kontrollera att de fortfarande gäller och förklara dem på uzbekiska, innan nästa person kommer och frågar om Ryssland. Det är lätt att se hur en AI-assistent skulle kunna hjälpa till: söka, sammanfatta och översätta. Den här artikeln handlar om vad som krävs för att den hjälpen ska gå att lita på. En stor del av svaret ligger i underlaget snarare än i modellen.
 
-## Dokument är skrivna för läsare
+## Ett problem som många delar
 
-Det mesta av en organisations kunskap finns i dokument: författningar, handböcker, webbsidor, beslut och promemorior. De är skrivna för att läsas av en människa som förstår sammanhanget och själv kan avgöra vad som är huvudregel, vad som är undantag och vad som har blivit inaktuellt.
+Delmi publicerade i december 2026 en rapport om hur reguljära migrationsvägar organiseras och hur information om dem förmedlas i Pakistan, Uzbekistan och Irak, och vad det innebär för Sverige.[@delmi] Studien bygger på 29 intervjuer med 48 personer hos myndigheter, organisationer och rådgivningscenter. Den är inte utformad för att mäta effekter, och potentiella migranter intervjuades inte. Rapporten beskriver ändå informationsproblemet konkret. "I Sverige är ansvar och information fördelade mellan flera aktörer", och mellan systemen i Sverige och i ursprungsländerna saknas "en varaktig länk som samlar verifierade möjligheter". Ändrade regler gör "uppdatering och källkontroll till en del av själva rådgivningspraktiken".[@delmi] Utan aktuell information om arbetsgivare, program, kvalifikationskrav och ansökningsvägar "stannar rådgivningen dock ofta vid generell orientering".[@delmi-pb]
 
-Att koppla dokumenten till en AI-modell går i dag ganska snabbt. Det vanligaste sättet kallas *retrieval-augmented generation*, RAG: när en fråga ställs söks relevanta textstycken fram och läggs in i modellens underlag. Tekniken beskrevs 2020, och en av poängerna var att kunskapen kan uppdateras genom att dokumentsamlingen byts ut, utan att modellen tränas om.[@lewis] Att få en sådan lösning att fungera väl är svårare. En studie av tre RAG-system i drift identifierade sju typiska felkällor. Den första är att svaret inte finns i dokumenten alls, de övriga att rätt stycke inte hittas, inte kommer med eller inte används rätt. Författarna drog slutsatsen att systemen bara går att validera i drift och att metadata förbättrar sökningen.[@barnett] En studie av juridiska AI-verktyg med sökning i rättskällor fann att 17–33 procent av svaren innehöll påhittade eller felaktigt underbyggda uppgifter.[@magesh]
+Rapportens huvudpoäng är lika viktig. Information "kan inte kompensera för begränsade, selektiva eller svåråtkomliga migrationsvägar", och behovet är "inte främst fler fristående informationsinsatser, utan en varaktig institutionell länk mellan aktörer i Sverige och ursprungsländerna".[@delmi][@delmi-pb] Rapporten tar inte upp AI.
 
-Ur en AI-modells perspektiv saknar dokument ofta just det som en erfaren läsare tillför: vilket påstående som gäller vid vilken tidpunkt, vilken källa som väger tyngst när två säger olika saker, vad som har kontrollerats och av vem, och vad dokumenten *inte* besvarar. En modell kan blanda en gammal och en ny version av samma sida och ändå formulera ett sammanhängande svar.
+> [!notera] Delmi har inte bedömt eller rekommenderat någon teknisk lösning. Rapporten används här för att beskriva problemet, inte som stöd för att det angreppssätt som artikeln diskuterar fungerar.
 
-Med ett kunskapspaket menar jag här en samling avgränsade uppgifter där varje uppgift bär sin egen kvalitetsinformation: en hänvisning till exakt plats i källan, en status för kontrollen mot källan, ett datum då den ska kontrolleras igen och, när det behövs, en giltighetsperiod. Det som skiljer sig från dokument är inte filformatet, utan att kunskapen bär med sig uppgifter om sin egen tillförlitlighet.
+Rådgivarens problem är inte unikt för migration. En upphandlare som behöver veta vilket tröskelvärde som gäller, en personalhandläggare som ska tillämpa ett nytt avtal och en handläggare som ska ge besked om ett bidrag ställer samma tre frågor: vad gäller nu, enligt vilken källa, och från när? [Förra artikeln](insikt:verksamhetskompetens-som-digital-infrastruktur) handlade om arbetsmetoder, alltså hur ett arbete görs. Den här handlar om sådana sakuppgifter. De ändras ofta ett bestämt datum, och ett svar som var rätt i våras kan vara fel i dag.
+
+När en organisation vill att AI ska bli bättre på den egna verksamheten ligger två svar nära till hands: köp en bättre modell eller anpassa en modell med egna data. Ett tredje svar får mindre uppmärksamhet. Organisationen kan förbättra den kunskap som modellen får tillgång till när den svarar, i en strukturerad och förvaltningsbar form som jag kallar kunskapspaket.
+
+Två frågor blandas ofta ihop. Den första är om kunskapspaket ger bättre svar från AI-system. Den andra är om de ger organisationen något annat av värde: enklare förvaltning, återanvändning, granskning, spårbarhet och rådighet över den egna kunskapen. Svaret på den andra frågan kan vara ja även om svaret på den första är nej. Ingen av frågorna är ännu besvarad. Artikeln är ett perspektiv. Den bygger på forskning och etablerad praxis, på en prototyp som jag har byggt och på två öppna verktyg som jag har utvecklat: [knowledge-kit](https://github.com/baraninja/knowledge-kit) och [knowledge-package-template](https://github.com/baraninja/knowledge-package-template).
+
+## När AI läser dokumenten
+
+Det mesta av en organisations kunskap finns i dokument: författningar, handböcker, webbsidor, beslut och promemorior. De är skrivna för en människa som förstår sammanhanget och själv kan avgöra vad som är huvudregel, vad som är undantag och vad som har blivit inaktuellt.
+
+Att koppla dokumenten till en AI-modell går i dag ganska snabbt. Det vanligaste sättet kallas *retrieval-augmented generation*, RAG: när en fråga ställs söks relevanta textstycken fram och läggs in i modellens underlag. Tekniken beskrevs 2020, och en av poängerna var att kunskapen kan uppdateras utan att modellen tränas om.[@lewis] Att få en sådan lösning att fungera väl är svårare. En studie av tre RAG-system i drift identifierade sju typiska felkällor, från att svaret inte finns i dokumenten alls till att rätt stycke inte hittas, inte kommer med eller inte används rätt. Författarna drog slutsatsen att systemen bara går att validera i drift och att metadata förbättrar sökningen.[@barnett] En studie av juridiska AI-verktyg med sökning i rättskällor fann att 17–33 procent av svaren innehöll påhittade eller felaktigt underbyggda uppgifter.[@magesh]
+
+Anta att rådgivaren ställer sjuksköterskans frågor till en AI-assistent som söker på webben. Den kan hitta Migrationsverkets aktuella sida, men också äldre nyhetsartiklar, sidor från rekryteringsföretag och inlägg i sociala medier där lönekravet anges med en tidigare medianlön eller utan undantaget för vårdyrken. Enligt Delmi präglas den digitala miljön i Uzbekistan dessutom av falska jobberbjudanden och vilseledande information, och rådgivarnas arbete består lika mycket i att sålla bort fel som i att sprida rätt.[@delmi] En assistent som sammanfattar det den hittar kan formulera ett sammanhängande svar av en gammal och en ny version av samma regel, utan att det märks.
+
+Ur en AI-modells perspektiv saknar dokument ofta just det som en erfaren läsare tillför: vilket påstående som gäller vid vilken tidpunkt, vilken källa som väger tyngst när två säger olika saker, vad som har kontrollerats och av vem, och vad dokumenten *inte* besvarar.
+
+Med ett kunskapspaket menar jag en samling avgränsade uppgifter där varje uppgift bär sin egen kvalitetsinformation: en hänvisning till exakt plats i källan, en status för kontrollen mot källan, ett datum då den ska kontrolleras igen och, när det behövs, en giltighetsperiod. Det som skiljer sig från dokument är inte filformatet, utan att kunskapen bär med sig uppgifter om sin egen tillförlitlighet. Uppgiften att sjuksköterskor under legitimation omfattas av 75 procent skulle i ett sådant paket ha en hänvisning till Migrationsverkets sida och utlänningsförordningen, en status och ett datum då den senast kontrollerades.
 
 {{figur:uppgift}}
 Figur 1. En uppgift i ett kunskapspaket. Exemplet kommer från exempelpaketet i knowledge-package-template, som bygger på lagen om allmänna helgdagar.
@@ -50,8 +66,6 @@ Det finns också automatiska sätt att strukturera dokument. Microsofts GraphRAG
 
 Det mest belysande exemplet från offentlig sektor är brittiska GOV.UK Chat, som bara svarar utifrån vägledningen på GOV.UK. Den bygger på RAG, och utvecklarna har lagt till metadata och rangordning som gynnar auktoritativa och aktuella sidor.[@govuk-dev] I den senaste redovisade utvärderingen ökade andelen svar som bedömdes som korrekta från 76 till 90 procent. Ett svar räknades som korrekt bara om det uppfyllde alla krav som ställs på publicerat innehåll.[@govuk-chat] Väl förvaltat innehåll med metadata om aktualitet var alltså en del av lösningen, inte ett alternativ till RAG.
 
-Få studier jämför ett kuraterat underlag med råa källor. En japansk studie av en chattbot för cancerinformation fann färre påhittade uppgifter när svaren byggde på en expertgranskad källa än när de byggde på webbsökning, men på frågor som källan inte täckte avböjde chattboten att svara.[@nishisako] Det pekar på en avvägning som kan gälla mer generellt: ett avgränsat underlag kan ge färre felaktiga svar men också färre svar.
-
 Att i stället finjustera en modell med egna data är ett annat sätt att föra in kunskap. Två studier ger skäl till försiktighet när det gäller sakuppgifter. I den ena gav RAG bättre resultat än finjustering, både för kunskap som modellen hade sett under träningen och för ny kunskap.[@ovadia] I den andra lärde sig modellerna ny faktakunskap långsamt genom finjustering och blev mer benägna att hitta på när de väl hade lärt sig den.[@gekhman] Resultaten gäller de uppställningar som prövades, men de talar för att uppgifter som ändras ett visst datum hör hemma utanför modellen, där de kan spåras till en källa och rättas utan ny träning.
 
 ## Två slags nytta
@@ -67,53 +81,36 @@ Diskussionen om AI och kunskap handlar oftast om svarskvalitet. Den frågan är 
 
 > [!hypotes] De organisatoriska nyttorna kan vara lika viktiga som effekten på svaren, och de kan finnas även när svaren inte blir bättre. Men de är inte självklara. Uppdelningen i uppgifter kostar tid, och ett format som ingen annan använder ger begränsad portabilitet. Nyttorna behöver undersökas på samma sätt som svarskvaliteten.
 
-## Ett exempel: information om vägar till arbete i Sverige
+## Ett underlag, flera användare
 
-Ett område där behovet blir tydligt är information om reguljära migrationsvägar, alltså de lagliga vägarna till arbete och studier i Sverige för personer från länder utanför EU.
-
-Delegationen för migrationsstudier (Delmi) publicerade i december 2026 en rapport om hur reguljära vägar organiseras och hur information om dem förmedlas i Pakistan, Uzbekistan och Irak, och vad det innebär för Sverige.[@delmi] Studien bygger på 29 intervjuer med 48 personer hos myndigheter, organisationer och rådgivningscenter. Den är inte utformad för att mäta effekter, och potentiella migranter intervjuades inte. Rapporten beskriver ändå informationsproblemet konkret:
-
-- **Informationen är utspridd.** "I Sverige är ansvar och information fördelade mellan flera aktörer", och mellan systemen i Sverige och i ursprungsländerna saknas "en varaktig länk som samlar verifierade möjligheter".[@delmi]
-- **Reglerna ändras.** Lönekravet för arbetstillstånd höjdes till 90 procent av medianlönen den 1 juni 2026, med 75 procent för ett tjugotal bristyrken. Delmi konstaterar, utifrån en intervju med ett rådgivningscenter i Bagdad, att ändrade regler gör "uppdatering och källkontroll till en del av själva rådgivningspraktiken".[@delmi]
-- **Målgrupperna behöver olika information.** Ett center i Erbil beskrev hur innehållet skiljer sig helt mellan ungdomscenter på landsbygden och universitet.[@delmi]
-- **Rådgivningen behöver aktuellt underlag.** "Utan aktuell information om arbetsgivare, program, kvalifikationskrav och ansökningsvägar stannar rådgivningen dock ofta vid generell orientering."[@delmi-pb]
-
-Rapportens huvudpoäng är lika viktig. Information "kan inte kompensera för begränsade, selektiva eller svåråtkomliga migrationsvägar", och behovet är "inte främst fler fristående informationsinsatser, utan en varaktig institutionell länk mellan aktörer i Sverige och ursprungsländerna".[@delmi][@delmi-pb] Rapporten tar inte upp AI.
-
-> [!notera] Delmi har inte bedömt eller rekommenderat någon teknisk lösning. Rapporten används här för att beskriva problemet, inte som stöd för att lösningen nedan fungerar.
-
-Samma sakuppgifter behövs av många. En potentiell migrant vill veta vilken väg som passar, en arbetsgivare vad en anställning kräver, en rådgivare i Bagdad eller Tasjkent vad som gäller nu, och en handläggare på vilken grund något sades. I dag hämtar var och en uppgifterna från Migrationsverket, Socialstyrelsen och andra källor och sammanställer dem själv. Idén är ett gemensamt, källbelagt underlag som flera tjänster läser från: en publik vägledning på flera språk, AI-stöd för potentiella migranter, kunskapsstöd för arbetsgivare och rådgivare, och ett granskningsverktyg för sakkunniga.
+Sjuksköterskans frågor behöver inte bara besvaras i Tasjkent. Den sökande vill själv kunna läsa om vägen, på sitt eget språk och i sin egen takt. En region i Sverige som vill anställa behöver veta vilken lön som krävs och vad som gäller under den praktiska tjänstgöringen. I dag hämtar var och en uppgifterna från Migrationsverket och Socialstyrelsen och sammanställer dem själv, med risk för att de tre får olika besked. Idén är ett gemensamt, källbelagt underlag som flera tjänster läser från.
 
 Jag har prövat idén i en prototyp, Legal Pathways, om första arbetstillstånd i Sverige och legitimation för några reglerade yrken. Koden är inte publik, och prototypen är inte en färdig tjänst. Den tyder ändå på att angreppssättet går att genomföra, och den visar var svårigheterna ligger:
 
 - **Datum var svårare än innehållet.** För lönekravet avgör beslutsdatumet om kravet gäller, medan ansökningsdatumet avgör beloppet. Prototypen gjorde sådana regler beräkningsbara, så att samma datumlogik tillämpas varje gång i stället för att formuleras om i varje svar.
 - **Källornas egen text behövs.** AI-agenters verktyg för att hämta webbsidor lämnar ofta sammanfattningar, och vissa myndigheters webbplatser stoppar automatisk hämtning. Kontrollen behöver göras mot sparade kopior av källornas text.
 - **Källorna säger ibland olika saker.** En myndighets vägledning kunde avvika från lagtexten, och sådana konflikter behövde redovisas öppet.
-- **Mänsklig granskning är flaskhalsen.** Agenterna kontrollerade många uppgifter mot källorna, men bara en liten del hann granskas av en människa. Den skillnaden behöver synas i varje svar.
+- **Mänsklig granskning är flaskhalsen.** Agenterna kontrollerade många uppgifter mot källorna, men bara en liten del hann granskas av en människa.
 
-Lika viktigt är vad ett sådant underlag inte kan göra. Det skapar inga nya vägar, ersätter inte den institutionella länk Delmi efterlyser och löser inte förtroendeproblemet. Informella källor kan uppfattas som mer trovärdiga än officiella kanaler, och informationen "behöver vara mer än korrekt": den behöver också vara anpassad till situationen, uppdaterad och kopplad till möjligheter som känns verkliga.[@delmi] Erfarenheterna av AI-chattbotar på området är dessutom blandade; finska Migrationsverket stängde sin chattbot 2024 med motiveringen att den inte kunde möta kundernas behov.[@migri]
-
-## En arkitektur i fyra lager
-
-Exemplet pekar på en princip som går att generalisera: kunskapen bör kunna förvaltas oberoende av den modell, den AI-plattform och den presentationsform som används för att nå den. Det går att beskriva som fyra lager.
+Erfarenheterna pekar på en princip som går att generalisera: kunskapen bör kunna förvaltas oberoende av den modell, den AI-plattform och den presentationsform som används för att nå den. Det går att beskriva som fyra lager.
 
 1. **Kunskapslagret** innehåller uppgifterna, källregistret, öppna frågor och källkonflikter, i öppna textformat.
 2. **Förvaltningslagret** innehåller det som håller kunskapen korrekt: kontroll mot källorna, bevakning av förändringar, sakkunnig granskning och versionshantering.
 3. **Distributionslagret** gör en viss utgåva av kunskapen tillgänglig i olika former: för AI-assistenter via MCP eller skills, för människor via webben.
-4. **Användningslagret** är de tjänster där kunskapen används: assistenter, vägledningar, handläggarstöd.
+4. **Användningslagret** är de tjänster där kunskapen används, i exemplet rådgivarens assistent, vägledningen för den sökande och stödet till arbetsgivaren.
 
 {{figur:arkitektur}}
-Figur 3. Kunskapen förvaltas i två lager och görs tillgänglig genom ett tredje. Heldragna rutor finns i knowledge-kit och knowledge-package-template, streckade beskriver principen men ingår inte i verktygen.
+Figur 3. Kunskapen förvaltas i två lager och görs tillgänglig genom ett tredje. Tjänsterna i användningslagret är exempel. Heldragna rutor finns i knowledge-kit och knowledge-package-template, streckade beskriver principen men ingår inte i verktygen.
 
-Värdet av uppdelningen ligger i att lagren kan bytas var för sig. En ny modell eller AI-plattform påverkar bara de två översta lagren. En ny kanal, som en vägledning på ett nytt språk, läser samma utgåva som de övriga. En regeländring förs in i kunskapslagret och granskas i förvaltningslagret, oberoende av var den sedan visas. Det är samma tanke som bakom flerkanalspublicering och docs-as-code, tillämpad på kunskap som AI ska använda.
+Värdet av uppdelningen ligger i att lagren kan bytas var för sig. Om rådgivningscentret byter AI-tjänst påverkas bara de två översta lagren. En vägledning på ett nytt språk läser samma utgåva som de övriga. En regeländring förs in i kunskapslagret och granskas i förvaltningslagret, oberoende av var den sedan visas. Det är samma tanke som bakom flerkanalspublicering och docs-as-code, tillämpad på kunskap som AI ska använda.
 
 Knowledge-package-template och knowledge-kit är en implementation av de två första lagren och en del av det tredje. Mallen beskriver formatet: ett manifest som säger vad paketet täcker och inte täcker, ett källregister, en fil per uppgift och anteckningar om öppna frågor, konflikter och bevakningspunkter.[@kpt] Verktygslådan innehåller kommandot `kp`, som kontrollerar paketet, hämtar källornas text, letar upp varje citat i den och bygger en versionsmärkt utgåva; en granskningswebb där sakkunniga markerar uppgifter som Stämmer, Fel eller Oklart utan att redigera filer; en återkommande kontroll mot källorna; en MCP-server som bara kan läsa; och färdiga leveransformer för Microsoft 365 Copilot, Claude Code och egen server.[@kk] Användningslagret ingår inte. Verktygen bygger ingen publik vägledning eller chattbot.
 
 > [!notera] Verktygen skapades i december 2026, och `kp` har version 0.1.9. De har prövats på några egna testpaket. Gränssnittet är på svenska, sökningen bygger på ord och ordformer, citatkontrollen visar att citatet finns i källan men inte att påståendet följer av det, och granskarens namn kontrolleras inte. Copilot-leveransen har inte provats i Copilot. Ingen har jämfört svarens kvalitet med och utan ett paket.
 
-## En uppgifts livscykel
+## När reglerna ändras
 
-Förvaltningen är det som avgör om ett kunskapspaket blir en tillgång eller en belastning. Ett exempel från migrationsområdet visar vad den innebär. Lönekravet för arbetstillstånd räknas från medianlönen. När Migrationsverket anger en ny medianlön ändras beloppet för nya ansökningar, men inte för dem som redan är inlämnade. Så här är det tänkt att en sådan ändring ska gå genom ett kunskapspaket:
+Förvaltningen är det som avgör om ett kunskapspaket blir en tillgång eller en belastning. Lönekravet visar vad den innebär. När Migrationsverket anger en ny medianlön ändras beloppet för nya ansökningar, men inte för dem som redan är inlämnade. Har sjuksköterskan i exemplet redan sökt gäller det gamla beloppet; nästa sökande får det nya. Så här är det tänkt att en sådan ändring ska gå genom ett kunskapspaket:
 
 1. **Källan ändras.** Migrationsverket publicerar det nya beloppet. Paketet har en bevakningspunkt för just den uppgiften, med en ungefärlig tidpunkt då den brukar ändras.
 2. **Ändringen upptäcks.** Den återkommande kontrollen väljer ut källor vars bevakningsfönster är öppet eller vars granskningsdatum har passerat. En AI-agent hämtar källans aktuella text och jämför den med paketets uppgifter.
@@ -125,11 +122,11 @@ Förvaltningen är det som avgör om ett kunskapspaket blir en tillgång eller e
 {{figur:livscykel}}
 Figur 4. En uppgifts livscykel från ändring i källan till ny utgåva. Steg 2–5 och en del av steg 6 stöds av knowledge-kit. Schemaläggningen av kontrollen och publiceringen av leveranserna sker utanför verktygen.
 
-För steg 3 kan förslagen läggas som ett utkast till ändring i kodförrådet, som en människa måste godkänna. Kedjan har prövats i tester, men den har inte körts igenom på en verklig regeländring. Livscykeln visar också var kostnaden ligger. Kontrollen kan i stor utsträckning automatiseras, men varje ändring i sak kräver en sakkunnigs tid.
+För steg 3 kan förslagen läggas som ett utkast till ändring i kodförrådet, som en människa måste godkänna. Kedjan har prövats i tester, men den har inte körts igenom på en verklig regeländring. Om den fungerar som tänkt får rådgivaren i Tasjkent, den sökande och arbetsgivaren det nya beloppet från samma utgåva, och det går i efterhand att se vilket belopp som gällde när. Livscykeln visar också var kostnaden ligger. Kontrollen kan i stor utsträckning automatiseras, men varje ändring i sak kräver en sakkunnigs tid.
 
 ## Gemensamma och lokala paket
 
-En stor del av den kunskap som kommuner och regioner behöver är densamma i hela landet: lagar, föreskrifter, centrala avtal och myndigheters vägledning. Det som skiljer är det lokala: egna riktlinjer, delegationsordningar och lokala avtal. Det talar för samma uppdelning som [förra artikeln](insikt:verksamhetskompetens-som-digital-infrastruktur) föreslog för arbetsmetoder: gemensamma paket för det som gäller alla och lokala paket för det som bara gäller en organisation.
+Det som gäller för migration gäller också för kommuner och regioner. En stor del av den kunskap de behöver är densamma i hela landet: lagar, föreskrifter, centrala avtal och myndigheters vägledning. Det som skiljer är det lokala: egna riktlinjer, delegationsordningar och lokala avtal. Det talar för samma uppdelning som förra artikeln föreslog för arbetsmetoder: gemensamma paket för det som gäller alla och lokala paket för det som bara gäller en organisation.
 
 Det väcker frågor om ansvar. Ett gemensamt paket behöver en namngiven förvaltare, till exempel en myndighet, en kommunal samarbetsorganisation eller en grupp kommuner som turas om, och en överenskommelse om hur ofta det kontrolleras och vem som granskar. Ett lokalt paket förvaltas av organisationen själv. Vid användningen kan en assistent läsa både det gemensamma och det lokala paketet, men vilken uppgift som gäller när de säger olika saker måste avgöras av regler som verktygen i dag inte har. En MCP-server kan visserligen tillhandahålla flera paket, men den rangordnar dem inte.
 
@@ -137,22 +134,26 @@ Några exempel där gemensamma paket kan vara värda att pröva:
 
 - **Upphandling:** tröskelvärden, som EU-kommissionen vanligtvis ändrar vartannat år, och regler om direktupphandling.
 - **Arbetsgivarfrågor:** bestämmelser i lagar och centrala kollektivavtal, som ändras efter avtalsrörelser.
-- **Kompetensförsörjning:** behörighetskrav och legitimationsvägar.
+- **Kompetensförsörjning:** behörighetskrav och legitimationsvägar, alltså samma uppgifter som rekryterande regioner och rådgivaren i Tasjkent behöver.
 - **Informationssäkerhet, krisberedskap och kommunal ekonomi:** krav och uppgifter som gäller ett visst år eller ändras med nya föreskrifter.
 
 **Publik och intern kunskap måste hållas isär.** Ett paket om lagar och myndigheters vägledning kan vara öppet. Ett paket om interna rutiner, säkerhetsåtgärder eller beredskapsplaner kan innehålla uppgifter som inte ska spridas. Formatet har ingen informationsklassning per uppgift, och åtkomsten styrs av var paketet lagras och vem som får läsa det: behörigheten till kodförrådet och, för en MCP-server på nätet, en åtkomstnyckel. Det betyder att klassningen i praktiken görs per paket, och att uppgifter med olika skyddsbehov bör ligga i olika paket. Kunskapspaket är dessutom avsedda för generell kunskap, inte för uppgifter om enskilda personer eller ärenden. Var AI-tjänsten som läser paketet körs är en separat fråga, som måste bedömas i den miljö där den används.
 
 **Upphovsrätten behöver hanteras.** Sakuppgifter i sig skyddas inte, men formuleringar kan göra det. Författningar, myndighetsbeslut och yttranden av svenska myndigheter omfattas inte av upphovsrätt enligt 9 § upphovsrättslagen. För rapporter och annat material gäller upphovsrätten, men det är tillåtet att citera i den omfattning som ändamålet motiverar och i enlighet med god sed (22 §). Det talar för att uppgifterna formuleras med egna ord, att citaten hålls korta och att fullständiga textkopior av skyddat material används för kontroll men inte sprids. Knowledge-kit checkar därför inte in sådana kopior som standard.
 
-## Risker och när det inte är rätt väg
+## Det som underlaget inte kan svara på
 
-**Förvaltningen kostar.** Samma flaskhals som i expertsystemen gäller: kunskapen måste hämtas fram, kontrolleras och hållas aktuell. Ett paket som inte förvaltas kan bli sämre än dokumenten det byggde på, eftersom inaktuella uppgifter kan se mer tillförlitliga ut än de är.
+Ett kunskapspaket blir aldrig fullständigt, och det viktigaste kan vara hur det hanterar sina gränser. Sjuksköterskans samtal innehåller tre sorters frågor som underlaget inte ska besvara som om det visste.
 
-**Uppdelningen kan tappa sammanhang.** En uppgift som lyfts ur sitt sammanhang kan bli missvisande. Bedömningar som ska ta hänsyn till den enskildes situation går inte att skriva som uppgifter, och de bör markeras som bedömningar som myndigheten gör.
+**Frågor utanför underlaget.** Ett svenskt paket säger inget om Ryssland, Korea eller Japan, som rådgivaren också får frågor om. Paketets manifest anger vad det täcker, och en assistent som läser det bör säga att frågan ligger utanför, inte gissa. Det är samma avvägning som en japansk studie av en chattbot för cancerinformation pekar på: när svaren byggde på en expertgranskad källa blev de påhittade uppgifterna färre än med webbsökning, men på frågor som källan inte täckte avböjde chattboten att svara.[@nishisako] Ett avgränsat underlag kan ge färre felaktiga svar men också färre svar.
 
-**Status kan uppfattas som garanti.** "Kontrollerad mot källan av AI-agent" kan läsas som om uppgiften är granskad, och ingen status betyder att myndigheten står bakom uppgiften. Ett paket som någon annan än den ansvariga myndigheten har byggt är en sammanställning, inte ett officiellt besked.
+**Individuella bedömningar.** Om just den här utbildningen räcker avgör Socialstyrelsen när den granskas. Underlaget kan beskriva vägen, vem som beslutar och hur lång tid det brukar ta, men inte förutsäga utfallet. Sådana frågor bör markeras som bedömningar som myndigheten gör.
 
-Ett kunskapspaket är sannolikt inte rätt lösning när kunskapen är liten och stabil, när den främst består av erfarenhet och omdöme, när frågorna kräver överblick över stora textsamlingar, eller när ingen har mandat och tid att förvalta paketet.
+**Uppgifter som ingen sakkunnig har granskat.** Ett svar bör visa skillnaden mellan en uppgift som en sakkunnig har granskat och en som bara har kontrollerats mot källan av en AI-agent. Annars kan status uppfattas som en garanti, och ingen status betyder att myndigheten står bakom uppgiften. Ett paket som någon annan än den ansvariga myndigheten har byggt är en sammanställning, inte ett officiellt besked.
+
+Det finns också gränser som inget underlag kan flytta. Det skapar inga nya vägar, ersätter inte den institutionella länk Delmi efterlyser och löser inte förtroendeproblemet. Informella källor kan uppfattas som mer trovärdiga än officiella kanaler, och informationen "behöver vara mer än korrekt": den behöver också vara anpassad till situationen, uppdaterad och kopplad till möjligheter som känns verkliga.[@delmi] Erfarenheterna av AI-chattbotar på området är dessutom blandade; finska Migrationsverket stängde sin chattbot 2024 med motiveringen att den inte kunde möta kundernas behov.[@migri]
+
+Till sist finns risker i själva angreppssättet. Samma flaskhals som i expertsystemen gäller: kunskapen måste hämtas fram, kontrolleras och hållas aktuell. Ett paket som inte förvaltas kan bli sämre än dokumenten det byggde på, eftersom inaktuella uppgifter kan se mer tillförlitliga ut än de är. En uppgift som lyfts ur sitt sammanhang kan bli missvisande. Ett kunskapspaket är sannolikt inte rätt lösning när kunskapen är liten och stabil, när den främst består av erfarenhet och omdöme, när frågorna kräver överblick över stora textsamlingar, eller när ingen har mandat och tid att förvalta paketet.
 
 ## Vad som behöver prövas
 
@@ -167,7 +168,7 @@ Båda slagen av nytta behöver undersökas.
 5. uppgifterna med metadata (metadata)
 6. uppgifterna med metadata och uttryckliga regler för hur status och datum ska redovisas (instruktioner).
 
-Villkor 5 eller 6 kan sedan levereras på olika sätt, i sin helhet, via RAG och via ett MCP-verktyg, med samma innehåll, för att mäta effekten av distributionen. Frågorna bör delas in i sådana som underlaget täcker, sådana det inte täcker, regler som nyligen har ändrats, frågor där källorna säger olika saker och frågor som kräver en individuell bedömning. Svaren kan bedömas påstående för påstående mot källorna[@factscore] och källhänvisningarna för sig,[@alce] med sakkunniga som bedömer ett urval utan att veta vilket villkor svaret kommer från. Försöket bör omfatta flera modeller och upprepade körningar.
+Villkor 5 eller 6 kan sedan levereras på olika sätt, i sin helhet, via RAG och via ett MCP-verktyg, med samma innehåll, för att mäta effekten av distributionen. Frågorna bör spegla sjuksköterskans samtal: sådana som underlaget täcker, sådana det inte täcker, regler som nyligen har ändrats, frågor där källorna säger olika saker och frågor som kräver en individuell bedömning. Svaren kan bedömas påstående för påstående mot källorna[@factscore] och källhänvisningarna för sig,[@alce] med sakkunniga som bedömer ett urval utan att veta vilket villkor svaret kommer från. Försöket bör omfatta flera modeller och upprepade körningar.
 
 **Organisatorisk nytta och kostnad.** De nyttor som räknades upp ovan kan undersökas i en pilot där ett paket förvaltas under en längre tid, helst jämfört med ett likartat område som förvaltas som dokument:
 
@@ -188,6 +189,12 @@ Utan siffror på kostnaden går det inte att avgöra om nyttan är värd priset.
 - **Kan mänsklig granskning skalas upp**, och vad ska ett svar säga om uppgifter som ingen människa har granskat?
 - **Hur hittar och litar organisationer på varandras paket?** Det kan kräva register, signering och gemensamma kvalitetsregler.
 
-Artikelns argument är att kunskapen som AI-system läser är värd att ta hand om, både för svarens skull och för organisationens. Hur stor nyttan blir i praktiken, och vad den kostar, är det som behöver undersökas.
+## Tillbaka i Tasjkent
+
+Även med ett bra underlag skulle samtalet med sjuksköterskan ta nästan en timme. Delmi beskriver rådgivningen som ett förklaringsarbete och ett tillitsbyggande arbete. En företrädare för IOM i Tasjkent berättade att man ibland måste sätta sig ned och "steg för steg, bit för bit" förklara vad som kommer att hända och hur människor kan kontrollera det som sägs.[@delmi] Det arbetet kan inget kunskapspaket göra. Vägen till legitimation blir inte heller kortare.
+
+Det som skulle kunna ändras är grunden som rådgivaren står på. Uppgifterna om lönekrav, kunskapsprov och språkkrav skulle vara desamma som den sökande läser själv och som arbetsgivaren i Sverige utgår från. Varje uppgift skulle ha en källa och ett datum. Svaret skulle visa vad som har granskats av en sakkunnig och vad som bara har kontrollerats av en AI-agent. Och när en fråga kräver Socialstyrelsens bedömning skulle underlaget säga det i stället för att gissa.
+
+Samma sak gäller upphandlaren, personalhandläggaren och alla andra som behöver veta vad som gäller nu. Artikelns argument är att kunskapen som människor och AI-system läser är värd att ta hand om, både för svarens skull och för organisationens. Hur stor nyttan blir i praktiken, och vad den kostar, är det som behöver undersökas.
 
 Skillverket är ett oberoende och öppet experiment, inte ett officiellt initiativ från någon arbetsgivare eller offentlig organisation. Knowledge-kit och knowledge-package-template är öppna för granskning och vidareutveckling.

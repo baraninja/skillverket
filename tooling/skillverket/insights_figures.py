@@ -208,11 +208,11 @@ def layered_architecture(lang: str) -> str:
     """Kunskap, förvaltning, distribution och användning som fyra lager; vad som finns i verktygen."""
     sv = lang == "sv"
     D = 'stroke-dasharray="5 4"'
-    layers = ([("Användning", "tjänster", [("AI-assistenter", "", 0), ("Webbvägledning", "", 0), ("Handläggarstöd", "", 0)]),
+    layers = ([("Användning", "tjänster, exempel", [("Rådgivarens", "AI-assistent", 0), ("Vägledning", "för den sökande", 0), ("Stöd", "för arbetsgivaren", 0)]),
                ("Distribution", "en utgåva, flera former", [("MCP-server", "bara läsning", 1), ("Skill", "för Copilot", 1), ("Plugin", "för Claude Code", 1), ("Webbsidor", "för människor", 0)]),
                ("Förvaltning", "håller kunskapen rätt", [("Kontroll", "mot källan", 1), ("Bevakning", "och omkontroll", 1), ("Sakkunnig", "granskning", 1), ("Versioner", "och utgåvor", 1), ("Schema-", "läggning", 0)]),
                ("Kunskap", "öppna textformat", [("Uppgifter", "med källor", 1), ("Källregister", "", 1), ("Öppna frågor", "och konflikter", 1)])] if sv else
-              [("Use", "services", [("AI assistants", "", 0), ("Web guidance", "", 0), ("Caseworker support", "", 0)]),
+              [("Use", "services, examples", [("Adviser's", "AI assistant", 0), ("Guidance", "for applicants", 0), ("Support", "for employers", 0)]),
                ("Distribution", "one release, many forms", [("MCP server", "read-only", 1), ("Skill", "for Copilot", 1), ("Plugin", "for Claude Code", 1), ("Web pages", "for people", 0)]),
                ("Maintenance", "keeps knowledge right", [("Checks", "against sources", 1), ("Watch points", "and rechecks", 1), ("Expert", "review", 1), ("Versions", "and releases", 1), ("Schedul-", "ing", 0)]),
                ("Knowledge", "open text formats", [("Facts", "with sources", 1), ("Source register", "", 1), ("Open questions", "and conflicts", 1)])])
