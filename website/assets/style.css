@@ -597,6 +597,7 @@ html:not(.js) .js-only { display: none !important; }
 .ins-links { display: flex; flex-wrap: wrap; gap: .4rem 1rem; font-weight: 600; font-size: var(--fs-sm); }
 .ins-related { margin-top: var(--s-7); }
 .ins-author-head { display: flex; flex-wrap: wrap; gap: var(--s-5); align-items: flex-start; }
+.page-head.ins-author-head .lead { margin-bottom: var(--s-3); }
 .ins-author-head .breadcrumb { flex-basis: 100%; }
 .ins-author-head > div { flex: 1; min-width: min(100%, 22rem); }
 .ins-intro { margin: 0 0 var(--s-6); }

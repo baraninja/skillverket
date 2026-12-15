@@ -63,7 +63,7 @@ The EU's Interoperable Europe Act counts guidelines, conceptual frameworks and d
 For a shared method to be maintained independently of any supplier, it must exist in an open format. Research on cloud services points to standardized formats as one of the most important protections against lock-in.[@opara] Agent Skills is such a format: a folder with a `SKILL.md` file and optional references, scripts and resources.[@agentskills] It was developed by Anthropic and has been published as an open specification.[@anthropic] The Model Context Protocol is a corresponding open protocol for connecting AI assistants to data and tools.[@mcp]
 
 {{figur:plattformar}}
-Figure 1. The same knowledge package can be made available in several AI environments through open formats. Support varies between platforms.
+Figure 1. The same knowledge resource can be made available in several AI environments through open formats. Support varies between platforms.
 
 Portability has limits that should be stated clearly. The specification describes folder structure and fields, but not versioning, testing or a security model. Skillverket's packages for Claude Code, Codex, Gemini CLI and Microsoft 365 Copilot have been checked structurally against each format. Functionally, the skills have so far only been tested with Claude models via the command line, and 18 of them also with two open models run locally. That the format is portable does not mean the effect is.
 

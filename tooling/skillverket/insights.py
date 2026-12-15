@@ -287,6 +287,11 @@ def topic_label(t: str, lang: str) -> str:
     return L((taxonomy().get("topics") or {}).get(t, {}), lang) or t
 
 
+def bio_html(au: dict, lang: str) -> str:
+    """Författarens presentation; en tom rad i bio ger ett nytt stycke."""
+    return "".join(f"<p>{E(' '.join(x.split()))}</p>" for x in L(au.get("bio"), lang).split("\n\n") if x.strip())
+
+
 def author_path(aid: str, lang: str) -> str:
     return f"{ROOTS[lang]}/{AUTHOR_DIR[lang]}/{aid}/index.html"
 
@@ -360,14 +365,14 @@ def author_box(aid: str, lang: str, up: str) -> str:
     links = "".join(f'<a href="{E(u)}" rel="noopener me">{E(UI[lang].get(k, k))}</a>' for k, u in (au.get("links") or {}).items() if u)
     return (f'<aside class="ins-author">{avatar(au, up, 64)}<div><p class="eyebrow">{E(UI[lang]["about_author"])}</p>'
             f'<h2><a href="{up}{author_path(aid, lang)}">{E(au["name"])}</a></h2><p class="small">{E(L(au.get("role"), lang))}</p>'
-            f'<p>{E(L(au.get("bio"), lang))}</p><p class="ins-links">{links}</p></div></aside>')
+            f'{bio_html(au, lang)}<p class="ins-links">{links}</p></div></aside>')
 
 
 def person_ld(aid: str, lang: str) -> dict:
     from .website import BASE_URL
     au = authors().get(aid, {})
     d = {"@type": "Person", "name": au.get("name", aid), "url": f"{BASE_URL}/{author_path(aid, lang)[:-len('index.html')]}",
-         "jobTitle": L(au.get("role"), lang), "description": L(au.get("bio"), lang),
+         "jobTitle": L(au.get("role"), lang), "description": " ".join(L(au.get("bio"), lang).split()),
          "sameAs": [u for u in (au.get("links") or {}).values() if u]}
     if au.get("portrait"):
         d["image"] = f'{BASE_URL}/{au["_portrait_url"]}'
@@ -474,7 +479,7 @@ def author_page(aid: str, lang: str, arts: list[dict]) -> tuple[str, str]:
     mine = [a for a in arts if aid in (a.get("authors") or []) and lang in a["text"]]
     links = "".join(f'<a href="{E(x)}" rel="noopener me">{E(UI[lang].get(k, k))}</a>' for k, x in (au.get("links") or {}).items() if x)
     body = (f'<header class="page-head ins-author-head"><nav class="breadcrumb"><a href="{up}{ROOTS[lang]}/index.html">{E(u["name"])}</a> <span aria-hidden="true">/</span> {E(u["authors"])}</nav>'
-            f'{avatar(au, up, 112)}<div><h1>{E(au["name"])}</h1><p class="lead">{E(L(au.get("role"), lang))}</p><p>{E(L(au.get("bio"), lang))}</p>'
+            f'{avatar(au, up, 112)}<div><h1>{E(au["name"])}</h1><p class="lead">{E(L(au.get("role"), lang))}</p>{bio_html(au, lang)}'
             f'<p class="ins-links">{links}</p><p class="small">{E(u["independent_author"])}</p></div></header>'
             f'<h2>{E(u["articles_by"])}</h2><ul class="grid ins-list">{"".join(f"<li>{article_card(a, lang, up)}</li>" for a in mine) or "<li>" + E(u["no_articles"]) + "</li>"}</ul>')
     return body, jsonld({"@type": "ProfilePage", "mainEntity": person_ld(aid, lang)})
@@ -532,7 +537,7 @@ def build(write, site: Path):
         for aid in au:
             alt = {l: author_path(aid, l) for l in LANGS}
             body, extra = author_page(aid, lang, arts)
-            write(author_path(aid, lang), f'{au[aid]["name"]} – {UI[lang]["name"]}', body, home[lang], L(au[aid].get("bio"), lang), lang=lang, alt=alt,
+            write(author_path(aid, lang), f'{au[aid]["name"]} – {UI[lang]["name"]}', body, home[lang], " ".join(L(au[aid].get("bio"), lang).split()), lang=lang, alt=alt,
                   head=extra, og_type="profile")
 
 
