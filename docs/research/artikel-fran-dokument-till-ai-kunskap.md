@@ -40,10 +40,43 @@ Anteckningarna dokumenterar redaktionella och metodologiska beslut, kunskapsluck
 
 ## Förslag till nästa etapp
 
-1. **Författarens granskning** av tes, ton och exemplen från kommuner och regioner. Författaren bör särskilt bekräfta de fem lärdomarna från prototypen och formuleringen att koden inte är publik.
+1. **Författarens granskning** av tes, ton och exemplen från kommuner och regioner. Författaren bör särskilt bekräfta de fyra lärdomarna från prototypen och formuleringen att koden inte är publik.
 2. **Ett litet jämförande test** enligt artikelns avsnitt *Vad som behöver prövas*, till exempel på exempelpaketet om allmänna helgdagar eller ett nytt paket inom upphandling, med fyra villkor och frågor utanför täckningen och kring datumgränser. Resultatet kan bli en egen experimentrapport.
 3. **Redovisa förvaltningskostnaden** för ett verkligt paket: timmar för uppbyggnad, agentkontroll och mänsklig granskning.
 4. **Fördjupa jämförelsen med regler som kod** (OpenFisca, Catala, Kanadas och New South Wales projekt) om artikeln ska riktas till utredare med juridisk inriktning. Nuvarande status för de projekten är inte kontrollerad.
 5. **Ägarskap och delning:** ett avsnitt eller en egen artikel om vem som bör förvalta gemensamma paket och hur de kan delas (register, signering, licenser).
 6. **Ett publikt exempel från kommunal verksamhet** i stället för, eller vid sidan av, migrationsexemplet.
 7. **Kontrollera före publicering:** att GOV.UK-siffrorna fortfarande är de senast redovisade, och att länkarna i källregistret fungerar.
+
+## Andra bearbetningen (december 2026)
+
+Författaren bad om en andra redaktionell och metodologisk bearbetning i sju punkter. Så här hanterades de.
+
+1. **Bredare tes.** Artikeln skiljer nu mellan två frågor: om kunskapspaket ger bättre svar och om de ger organisatorisk nytta (förvaltning, granskning, spårbarhet, portabilitet, samverkan, rådighet). Ett nytt avsnitt, *Två slags nytta*, beskriver de organisatoriska nyttorna som hypoteser, med de motskäl som finns: kostnaden för uppdelningen och att ett format som få använder ger begränsad portabilitet. Ingressen och avslutningen är omskrivna.
+2. **Arkitektur i fyra lager.** Det nya avsnittet beskriver kunskaps-, förvaltnings-, distributions- och användningslagret. En ny figur (3) markerar vad som finns i verktygen och vad som bara är princip. Beskrivningen av knowledge-kit och mallen ligger nu där och ersätter det tidigare avsnittet *Från exempel till verktyg*. Figuren *Ett underlag, flera tjänster* togs bort, eftersom arkitekturfiguren täcker samma sak.
+3. **Livscykel.** Exemplet är en ny medianlön, som ändrar lönekravets belopp för nya ansökningar men inte för inlämnade. Det kommer från migrationsområdet, men stegen beskrivs som knowledge-kit stöder dem, inte som Legal Pathways gjorde. **Kritisk bedömning:** prototypens underhållsflöde har knappt körts, och ingen del av kedjan har körts på en verklig regeländring. Ett "verkligt" exempel ur prototypen hade därför gett en missvisande bild. Artikeln säger uttryckligen att kedjan bara har prövats i tester. Implementerat enligt koden:
+   - bevakningspunkter och `kp recheck queue` (steg 2)
+   - agentjämförelse och import som bara flyttar datum när citaten finns i en samma dag hämtad textkopia; ändringar i sak blir förslag, eventuellt som utkast-PR (steg 3)
+   - fingeravtryck och granskningswebb (steg 4)
+   - utgåve-id (steg 5)
+   - MCP-servern läser om exporten när filen ändras; paketerade leveranser måste byggas om (steg 6)
+   
+   Utanför verktygen: schemaläggning och publicering.
+4. **Organisationsperspektiv.** Det nya avsnittet *Gemensamma och lokala paket* tar upp ansvarsfördelning, förvaltare och samverkan. Det säger att verktygen saknar regler för vilken uppgift som gäller när ett gemensamt och ett lokalt paket säger olika saker; `kp mcp-http` kan servera flera paket men rangordnar dem inte. Om informationsklassning: formatet har ingen klassning per uppgift, och åtkomsten styrs av lagringen (repo-behörighet, åtkomstnyckel för MCP via HTTP). Därför görs klassningen per paket. Kommunexemplen flyttades hit och kortades.
+5. **Kategoriska formuleringar.** Följande ändrades:
+   - "Metoder ändras sällan" blev "Metoder förändras också, men sakuppgifter … ändras ofta ett bestämt datum".
+   - "Att ge AI tillgång till dokument är enkelt" blev "går i dag ganska snabbt … att få det att fungera väl är svårare".
+   - Beräkningsbara regler gör inte svaret rätt; de gör att samma datumlogik tillämpas varje gång.
+   - Ett oförvaltat paket "kan bli" sämre.
+   - Finjusteringen begränsas till "två studier … i de uppställningar som prövades".
+   - **Upphovsrätt:** det tidigare "fria" ersattes med en korrekt beskrivning. Sakuppgifter skyddas inte. 9 § upphovsrättslagen undantar författningar, myndighetsbeslut och yttranden av svenska myndigheter. Annat material skyddas men får citeras enligt 22 §. Därför skrivs uppgifterna med egna ord, citaten hålls korta och fullständiga textkopior sprids inte.
+6. **Testförslaget** har sex villkor. Varje villkor ändrar en sak i taget: urval, struktur, metadata och instruktioner. Distributionsmekanismen jämförs separat med samma innehåll. Frågorna delas in i fem typer, bedömningen sker blint av sakkunniga, och flera modeller och körningar ingår. Ett nytt delavsnitt föreslår hur organisatorisk nytta och kostnad kan mätas i en pilot: ledtid, inkonsekvens mellan kanaler, tidsåtgång, andel granskat, bytesinsats, spårbarhet och upplevelse.
+7. **Redaktionellt.** Artikeln har ungefär samma längd (cirka 4 000 ord på svenska), trots tre nya avsnitt. Delmi-avsnittet, föregångarna, RAG-avsnittet, verktygsbeskrivningen och riskavsnittet kortades. Upprepningar togs bort, bland annat samma reservation i flera rutor. Mognadsgraden redovisas på ett ställe, i en notera-ruta. Den saknade empirin redovisas i ingressen och i testavsnittet.
+
+**Förslag som inte genomfördes fullt ut:** artikeln blev ingen teknisk rapport. Detaljer som fingeravtryckets innehåll, leveransernas kontroller och prototypens siffror lämnades utanför. Bedömningen var att de inte bär argumentet. De går att läsa i verktygens dokumentation.
+
+**Nya kunskapsluckor:**
+- **Livscykeln:** den har inte körts på en verklig ändring.
+- **Gemensamma och lokala paket:** det finns ingen mekanism för företräde mellan dem.
+- **Klassning:** det finns ingen klassning per uppgift.
+- **Organisatoriska nyttor:** de är helt oprövade.
