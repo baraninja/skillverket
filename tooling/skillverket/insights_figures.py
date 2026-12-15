@@ -221,22 +221,23 @@ MODEL_NAMES_EN = {k: v.replace("(lokal)", "(local)") for k, v in MODEL_NAMES.ite
 
 
 def models_chart(lang: str) -> str:
-    """Andel godkända per modell med och utan skill: piloten (samma 56 fall) och de komplexa fallen (11 fall)."""
+    """Andel godkända per modell med och utan skill: den breda körningen (samma 262 fall) och de komplexa fallen (11 fall)."""
     sv = lang == "sv"
     names = MODEL_NAMES if sv else MODEL_NAMES_EN
-    pilot: dict[str, dict] = {}
-    for r in md_table("2026-12-14-pilot-lokala-modeller.md", "## Andel godkända"):
-        pilot.setdefault(r[0], {})[r[1]] = frac(r[2])
-    rows = [{"group": "Pilot: 4 skills, 56 fall per villkor, bedömare Sonnet" if sv else "Pilot: 4 skills, 56 cases per condition, Sonnet as judge"}]
-    rows += [{"label": names.get(m, m), "base": v["baseline"], "skill": v["skill"]} for m, v in pilot.items()]
+    broad: dict[str, dict] = {}
+    for r in md_table("2026-12-15-bred-korning-fem-modeller.md", "\n## Andel godkända"):
+        broad.setdefault(r[0], {})[r[1]] = frac(r[2])
+    order = ["Opus", "Sonnet", "Haiku", "Qwen4-35B-A3B", "Gemma4-26B"]
+    rows = [{"group": "Bred körning: 18 skills, 262 fall per villkor, bedömare Sonnet" if sv else "Broad run: 18 skills, 262 cases per condition, Sonnet as judge"}]
+    rows += [{"label": names.get(m, m), "base": broad[m]["baseline"], "skill": broad[m]["skill"]} for m in order]
     rows.append({"group": "Komplexa fall: 10 skills, 11 fall, bedömare Opus" if sv else "Complex cases: 10 skills, 11 cases, Opus as judge"})
     for r in md_table("2026-12-09-principer-och-modeller.md", "## 2. Komplexa fall"):
         rows.append({"label": names.get(r[0], r[0]), "base": frac(r[1]), "skill": frac(r[2])})
     title = "Andel godkända testfall per modell, med och utan skill" if sv else "Share of passed test cases per model, with and without skill"
     desc = ("Hantelgraf. " if sv else "Dumbbell chart. ") + "; ".join(
         f'{r["label"]}: {_pct(*r["base"]):.0f} → {_pct(*r["skill"]):.0f} %' for r in rows if "label" in r)
-    note = ("Små urval, en körning per fall och AI-bedömning. Qwen3.5 9B kördes två gånger (112 svar)." if sv else
-            "Small samples, one run per case and AI judging. Qwen3.5 9B was run twice (112 answers).")
+    note = ("En körning per fall och AI-bedömning. De komplexa fallen är mycket få." if sv else
+            "One run per case and AI judging. The complex cases are very few.")
     return dumbbell(rows, lang, title, desc, note)
 
 

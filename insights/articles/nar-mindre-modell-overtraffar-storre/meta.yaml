@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: CC-BY-4.0
 status: draft
 published: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 authors: [anders-barane]
 type: experimentrapport
 topics: [modellval, testmetodik, agent-skills, lokala-modeller]
@@ -18,6 +18,7 @@ sources:
   - {id: sv-metod, citation: "Skillverket (2026). Metodbiblioteket: funktionella tester (2026-12-13–14).", url: "https://github.com/baraninja/skillverket/blob/main/docs/testresultat/2026-12-14-metodbiblioteket.md", kind: skillverket}
   - {id: sv-modeller, citation: "Skillverket (2026). Principernas effekt och starkare modeller (2026-12-09), avsnitt 2.", url: "https://github.com/baraninja/skillverket/blob/main/docs/testresultat/2026-12-09-principer-och-modeller.md", kind: skillverket, note: "11 fall, en körning per fall; Opus bedömer även sina egna svar."}
   - {id: sv-pilot, citation: "Skillverket (2026). Pilot: lokala modeller och Sonnet med och utan skill (2026-12-14).", url: "https://github.com/baraninja/skillverket/blob/main/docs/testresultat/2026-12-14-pilot-lokala-modeller.md", kind: skillverket, note: "Preliminär pilot, 56 fall per villkor."}
+  - {id: sv-bred, citation: "Skillverket (2026). Bred körning: fem modeller med och utan skill (2026-12-14–15).", url: "https://github.com/baraninja/skillverket/blob/main/docs/testresultat/2026-12-15-bred-korning-fem-modeller.md", kind: skillverket, note: "262 fall per modell och villkor, en körning per fall, bedömare Sonnet."}
   - {id: sv-pilot1, citation: "Skillverket (2026). Pilot del 1: Haiku med fyra villkor (2026-12-08).", url: "https://github.com/baraninja/skillverket/blob/main/docs/testresultat/2026-12-08-pilot-del1.md", kind: skillverket, note: "Fyra skills, 55 fall per villkor."}
   - {id: sv-proportionalitet, citation: "Skillverket (2026). Proportionalitet: kortare svar på enkla frågor (2026-12-11).", url: "https://github.com/baraninja/skillverket/blob/main/docs/testresultat/2026-12-11-proportionalitet.md", kind: skillverket}
   - {id: sv-fordjupad, citation: "Skillverket (2026). Fördjupad testning av tre metodskills (2026-12-14).", url: "https://github.com/baraninja/skillverket/blob/main/docs/testresultat/2026-12-14-fordjupad-testning-tre-metodskills.md", kind: skillverket}

@@ -1,12 +1,12 @@
 # Pilot: lokala modeller och Sonnet med och utan skill (2026-12-14)
 
-**Status: preliminär pilot.** Den bredare körningen med fler skills, Haiku och Opus pågår och redovisas i en egen rapport. Slutsatser ska inte dras av enskilda falltyper här, eftersom de har 2–9 fall.
+**Status: pilot.** Den bredare körningen med 18 skills, Haiku och Opus redovisas i [en egen rapport](2026-12-15-bred-korning-fem-modeller.md), där pilotens svar för Sonnet, Qwen4 och Gemma ingår. Slutsatser ska inte dras av enskilda falltyper här, eftersom de har 2–9 fall.
 
 - **Urval:** fyra skills (`motessammanfattning`, `kompetensforsorjningsanalys`, `consensus-building`, `decision-journal`) med 48 befintliga och 8 osedda testfall, alltså 56 fall per villkor. De osedda fallen skrevs av en separat agent enbart utifrån metodposterna, utan tillgång till skillinstruktionerna.
 - **Modeller:** Claude Sonnet via `claude -p`; Qwen4-35B-A3B (oQ3e-mtp) via oMLX 0.8.5; Gemma 4 26B och Qwen3.5 9B via Ollama (NVFP4). De lokala modellerna kördes på en Mac mini M6 med 32 GB minne, utan tänkande läge och med samma neutrala systemprompt.
-- **Bedömare:** Claude Sonnet, blindad. Sonnet bedömer alltså också sina egna svar; en kontrollbedömning med Opus av Sonnet-svaren ingår i den bredare rapporten.
+- **Bedömare:** Claude Sonnet, blindad. Sonnet bedömer alltså också sina egna svar; en kontrollbedömning med Opus av Sonnet-svaren gav 93,8 % överensstämmelse (kappa 0,86) och redovisas i den bredare rapporten.
 - **Upprepningar:** en per fall, utom Qwen3.5 9B som kördes två gånger. Effekttabellen använder första upprepningen.
-- **Rådata:** `tests/comparative/runs/2026-12-14-125013-claude-cli-sonnet.json`, `2026-12-14-171413-omlx-Qwen4-35B-A3B-oQ3e-mtp.json`, `2026-12-14-151201-ollama-gemma4_26b.json` och `2026-12-14-143659-ollama-qwen3.5_9b.json`. Arkiveras i en `testdata`-release tillsammans med den bredare körningen.
+- **Rådata:** `tests/comparative/runs/2026-12-14-125013-claude-cli-sonnet.json`, `2026-12-14-171413-omlx-Qwen4-35B-A3B-oQ3e-mtp.json`, `2026-12-14-151201-ollama-gemma4_26b.json` och `2026-12-14-143659-ollama-qwen3.5_9b.json`. Arkiverade i release [`testdata-2026-12-15`](https://github.com/baraninja/skillverket/releases/tag/testdata-2026-12-15).
 - **Resursåtgång:** kostnaden för Sonnet är den uppskattning som `claude -p` rapporterar. "Per godkänt" är total åtgång delad med antal godkända fall och påverkas därför både av åtgången per svar och av andelen godkända.
 
 
