@@ -46,7 +46,7 @@ Forskningen ger stöd för att skills ofta förbättrar kvaliteten. Stödet för
 
 ### Vad Skillverkets egna tester visar
 
-> [!resultat] I piloten med lokala modeller använde Claude Sonnet åtta gånger fler inmatade tokens med skill, och varje svar tog något längre tid (12,5 mot 10,9 sekunder). Men eftersom betydligt fler fall godkändes halverades åtgången *per godkänt fall*: från 3 612 till 1 789 genererade tokens, från 29 till 14 sekunder och från 0,044 till 0,024 dollar i uppskattad kostnad. För den lokala modellen Qwen4 sjönk tiden per godkänt fall från 166 till 45 sekunder.[@sv-pilot]
+> [!resultat] I den breda körningen med 262 fall per modell läste Claude Sonnet ungefär tio gånger fler tokens med skill, och varje svar tog något längre tid (13,5 mot 11,4 sekunder). Men eftersom betydligt fler fall godkändes minskade åtgången *per godkänt fall*: från 3 385 till 2 091 genererade tokens, från 27 till 16 sekunder och från 0,041 till 0,027 dollar i uppskattad kostnad. För Opus halverades tiden per godkänt fall, och för de lokala modellerna Qwen4 och Gemma sjönk den till ungefär en fjärdedel (från 193 respektive 327 sekunder till 49).[@sv-bred]
 
 Effekten kommer alltså främst av att fler svar blir användbara, inte av att varje svar blir billigare. Det är ett resultat från 56 fall per villkor och ska tolkas försiktigt.
 

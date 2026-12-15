@@ -46,7 +46,7 @@ Research supports the view that skills often improve quality. The evidence that 
 
 ### What Skillverket's own tests show
 
-> [!resultat] In the pilot with local models, Claude Sonnet consumed eight times as many input tokens with a skill, and each answer took slightly longer (12.5 vs 10.9 seconds). But because far more cases passed, the cost *per passed case* halved: from 3,612 to 1,789 generated tokens, from 29 to 14 seconds, and from 0.044 to 0.024 dollars in estimated cost. For the local model Qwen4, time per passed case fell from 166 to 45 seconds.[@sv-pilot]
+> [!resultat] In the broad run with 262 cases per model, Claude Sonnet read about ten times as many tokens with a skill, and each answer took slightly longer (13.5 vs 11.4 seconds). But because far more cases passed, the cost *per passed case* fell: from 3,385 to 2,091 generated tokens, from 27 to 16 seconds and from 0.041 to 0.027 dollars in estimated cost. For Opus, the time per passed case halved, and for the local models Qwen4 and Gemma it fell to about a quarter (from 193 and 327 seconds respectively to 49).[@sv-bred]
 
 The gain therefore comes mainly from more answers being usable, not from each answer being cheaper. This is a result from 56 cases per condition and should be read with caution.
 

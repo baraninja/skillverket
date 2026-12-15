@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: CC-BY-4.0
 status: draft
 published: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 authors: [anders-barane]
 type: analys
 topics: [resurseffektivitet, agent-skills, modellval, testmetodik]
@@ -25,7 +25,7 @@ sources:
   - {id: ms-chat, citation: "Microsoft (2026). Dokumentation om skills i Microsoft 365 Copilot Chat. Microsoft Learn, sidan build-copilot-chat-skills, uppdaterad 19 november 2026.", url: "https://learn.microsoft.com/en-us/plugins/build-copilot-chat-skills", kind: officiell, note: "Leverantörsdokumentation. Gäller bara Copilot Chat."}
   - {id: ms-builder, citation: "Microsoft (2026). Dokumentation om skills i deklarativa agenter och Agent Builder. Microsoft Learn, sidan declarative-agent-skills, uppdaterad 19 november 2026.", url: "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/declarative-agent-skills", kind: officiell, note: "Leverantörsdokumentation. Gäller Agent Builder och deklarativa agenter."}
   - {id: ms-studio, citation: "Microsoft (2026). Dokumentation om kvoter och gränser samt modellval i Copilot Studio. Microsoft Learn, sidorna requirements-quotas (27 oktober 2026) och authoring-select-agent-model (8 december 2026).", url: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-quotas", kind: officiell, note: "Leverantörsdokumentation. Gäller bara Copilot Studio."}
-  - {id: sv-pilot, citation: "Skillverket (2026). Pilot: lokala modeller och Sonnet med och utan skill (2026-12-14).", url: "https://github.com/baraninja/skillverket/blob/main/docs/testresultat/2026-12-14-pilot-lokala-modeller.md", kind: skillverket, note: "Preliminär pilot, 56 fall per villkor. Kostnaden är en uppskattning."}
+  - {id: sv-bred, citation: "Skillverket (2026). Bred körning: fem modeller med och utan skill (2026-12-14–15).", url: "https://github.com/baraninja/skillverket/blob/main/docs/testresultat/2026-12-15-bred-korning-fem-modeller.md", kind: skillverket, note: "262 fall per modell och villkor, en körning per fall, bedömare Sonnet."}
   - {id: sv-sonnet, citation: "Skillverket (2026). Sonnet på alla användarskills (testrapport 2026-12-11).", url: "https://github.com/baraninja/skillverket/blob/main/docs/testresultat/2026-12-11-sonnet-alla-skills.md", kind: skillverket}
   - {id: sv-metod, citation: "Skillverket (2026). Metodbiblioteket: funktionella tester (2026-12-13–14).", url: "https://github.com/baraninja/skillverket/blob/main/docs/testresultat/2026-12-14-metodbiblioteket.md", kind: skillverket}
   - {id: sv-proportionalitet, citation: "Skillverket (2026). Proportionalitet: kortare svar på enkla frågor (2026-12-11).", url: "https://github.com/baraninja/skillverket/blob/main/docs/testresultat/2026-12-11-proportionalitet.md", kind: skillverket}
