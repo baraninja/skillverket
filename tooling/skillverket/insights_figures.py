@@ -133,6 +133,157 @@ def improvement_cycle(lang: str) -> str:
 
 
 
+def fact_anatomy(lang: str) -> str:
+    """En uppgift i ett kunskapspaket: påståendet och de fyra slags uppgifter som följer med det."""
+    sv = lang == "sv"
+    claim = ("Sjuksköterskor med utländsk examen som håller på att bli" if sv else "Nurses with a foreign degree who are becoming licensed in")
+    claim2 = ("legitimerade i Sverige: lönekravet är 75 % av medianlönen." if sv else "Sweden: the salary threshold is 75% of the median wage.")
+    parts = ([("Källa", ["Migrationsverket", "plats: undantag", "ordagrant citat"]),
+              ("Kontroll mot källan", ["stöds helt, delvis, inte", "kontrollerad datum", "av agent eller människa"]),
+              ("Tid", ["gäller från och till", "kontrollera igen senast", "iakttagen datum"]),
+              ("Mänsklig granskning", ["Stämmer, Fel eller Oklart", "gäller just denna version", "ändras den: ny granskning"])] if sv else
+             [("Source", ["Migration Agency", "location: exemptions", "verbatim quote"]),
+              ("Check against source", ["fully, partly, not supported", "date checked", "by AI agent or human"]),
+              ("Time", ["valid from and to", "recheck by", "date observed"]),
+              ("Human review", ["Correct, Wrong or Unclear", "for this version only", "changed: review again"])])
+    out = [_DEFS]
+    out.append(_box(120, 20, 480, 92, "var(--surface)", "var(--brand)", 14, 'stroke-width="2"'))
+    out.append(_text(140, 46, "Uppgift: lonekrav-sjukskoterska" if sv else "Fact: lonekrav-sjukskoterska", 13, 650, "var(--brand)", "start"))
+    out.append(_text(140, 72, claim, 13.5, 500, "var(--ink)", "start"))
+    out.append(_text(140, 92, claim2, 13.5, 500, "var(--ink)", "start"))
+    fills = ["var(--sage-soft)", "var(--ochre-soft)", "var(--info-soft)", "var(--surface-2)"]
+    for i, ((h, lines), f) in enumerate(zip(parts, fills)):
+        x = 12 + i * 176
+        out.append(_arrow(360, 114, x + 84, 162, color="var(--ink-3)"))
+        out.append(_box(x, 166, 168, 118, f, "var(--line)", 10))
+        out.append(_text(x + 84, 192, h, 13.5, 650))
+        for j, s in enumerate(lines):
+            out.append(_text(x + 84, 218 + j * 21, s, 12, 500, "var(--ink-2)"))
+    out.append(_text(360, 314, "Det som inte går att belägga förs som öppen fråga eller källkonflikt, inte som uppgift." if sv else
+                     "What cannot be sourced is recorded as an open question or a source conflict, not as a fact.", 12.5, 500, "var(--ink-3)"))
+    title = "En uppgift i ett kunskapspaket" if sv else "A fact in a knowledge package"
+    desc = (f"Överst ett påstående: {claim} {claim2} Under det fyra slags uppgifter som följer med påståendet: "
+            + "; ".join(f"{h.lower()} ({', '.join(l)})" for h, l in parts) + ". En fotnot säger att det som inte går att belägga förs som öppen fråga eller källkonflikt." if sv else
+            f"At the top a claim: {claim} {claim2} Below it four kinds of information that travel with the claim: "
+            + "; ".join(f"{h.lower()} ({', '.join(l)})" for h, l in parts) + ". A footnote says that what cannot be sourced is recorded as an open question or source conflict.")
+    return _svg(720, 330, title, desc, "".join(out))
+
+
+def structure_spectrum(lang: str) -> str:
+    """Från dokument till regler som kod: fyra sätt att ge AI tillgång till kunskap."""
+    sv = lang == "sv"
+    cols = ([("Dokument", "RAG över befintliga", "texter", "snabbt att börja"),
+             ("Förvaltat innehåll", "texter med ägare,", "metadata och datum", "t.ex. GOV.UK"),
+             ("Kunskapspaket", "källbelagda uppgifter", "med status och datum", "jfr Wikidata"),
+             ("Regler som kod", "körbara regler", "med giltighetstider", "OpenFisca, Catala")] if sv else
+            [("Documents", "RAG over existing", "texts", "quick to start"),
+             ("Managed content", "texts with owners,", "metadata and dates", "e.g. GOV.UK"),
+             ("Knowledge packages", "sourced facts", "with status and dates", "cf. Wikidata"),
+             ("Rules as code", "executable rules", "with validity periods", "OpenFisca, Catala")])
+    out = [_DEFS]
+    fills = ["var(--surface-2)", "var(--info-soft)", "var(--sage-soft)", "var(--ochre-soft)"]
+    for i, ((h, a, b, c), f) in enumerate(zip(cols, fills)):
+        x = 20 + i * 175
+        out.append(_box(x, 30, 160, 130, f, "var(--brand)" if i == 2 else "var(--line)", 12, 'stroke-width="2"' if i == 2 else ""))
+        out.append(_text(x + 80, 60, h, 14, 650, "var(--brand)" if i == 2 else "var(--ink)"))
+        out.append(_text(x + 80, 88, a, 12.5, 500, "var(--ink-2)"))
+        out.append(_text(x + 80, 106, b, 12.5, 500, "var(--ink-2)"))
+        out.append(_text(x + 80, 138, c, 11.5, 500, "var(--ink-3)"))
+    out.append(_arrow(30, 196, 690, 196))
+    out.append(_text(30, 222, "Mer struktur: lättare att kontrollera, spåra och räkna på" if sv else "More structure: easier to check, trace and compute",
+                     12.5, 600, "var(--ink-2)", "start"))
+    out.append(_text(30, 242, "men det kräver mer arbete att bygga och förvalta, och mindre av sammanhanget följer med" if sv else
+                     "but more work to build and maintain, and less of the context comes along", 12.5, 500, "var(--ink-3)", "start"))
+    out.append(_text(360, 280, "Formerna kombineras ofta: ett kunskapspaket kan vara underlaget för RAG, och en regel i paketet kan vara körbar." if sv else
+                     "The forms are often combined: a package can be the corpus for RAG, and a rule in it can be executable.", 12, 500, "var(--ink-3)"))
+    title = "Fyra sätt att ge AI tillgång till verksamhetskunskap" if sv else "Four ways to give AI access to organisational knowledge"
+    desc = ("Fyra rutor från vänster till höger: " + "; ".join(f"{h.lower()} ({a} {b}, {c})" for h, a, b, c in cols)
+            + ". En pil under rutorna visar att mer struktur gör kunskapen lättare att kontrollera, spåra och räkna på, men kräver mer arbete att bygga och förvalta. Formerna kombineras ofta." if sv else
+            "Four boxes from left to right: " + "; ".join(f"{h.lower()} ({a} {b}, {c})" for h, a, b, c in cols)
+            + ". An arrow below shows that more structure makes knowledge easier to check, trace and compute, but takes more work to build and maintain. The forms are often combined.")
+    return _svg(720, 300, title, desc, "".join(out))
+
+
+def layered_architecture(lang: str) -> str:
+    """Kunskap, förvaltning, distribution och användning som fyra lager; vad som finns i verktygen."""
+    sv = lang == "sv"
+    D = 'stroke-dasharray="5 4"'
+    layers = ([("Användning", "tjänster, exempel", [("Rådgivarens", "AI-assistent", 0), ("Vägledning", "för den sökande", 0), ("Stöd", "för arbetsgivaren", 0)]),
+               ("Distribution", "en utgåva, flera former", [("MCP-server", "bara läsning", 1), ("Skill", "för Copilot", 1), ("Plugin", "för Claude Code", 1), ("Webbsidor", "för människor", 0)]),
+               ("Förvaltning", "håller kunskapen rätt", [("Kontroll", "mot källan", 1), ("Bevakning", "och omkontroll", 1), ("Sakkunnig", "granskning", 1), ("Versioner", "och utgåvor", 1), ("Schema-", "läggning", 0)]),
+               ("Kunskap", "öppna textformat", [("Uppgifter", "med källor", 1), ("Källregister", "", 1), ("Öppna frågor", "och konflikter", 1)])] if sv else
+              [("Use", "services, examples", [("Adviser's", "AI assistant", 0), ("Guidance", "for applicants", 0), ("Support", "for employers", 0)]),
+               ("Distribution", "one release, many forms", [("MCP server", "read-only", 1), ("Skill", "for Copilot", 1), ("Plugin", "for Claude Code", 1), ("Web pages", "for people", 0)]),
+               ("Maintenance", "keeps knowledge right", [("Checks", "against sources", 1), ("Watch points", "and rechecks", 1), ("Expert", "review", 1), ("Versions", "and releases", 1), ("Schedul-", "ing", 0)]),
+               ("Knowledge", "open text formats", [("Facts", "with sources", 1), ("Source register", "", 1), ("Open questions", "and conflicts", 1)])])
+    fills = ["var(--surface-2)", "var(--info-soft)", "var(--ochre-soft)", "var(--sage-soft)"]
+    out = [_DEFS]
+    for li, ((name, sub, items), f) in enumerate(zip(layers, fills)):
+        y = 20 + li * 82
+        out.append(_box(20, y, 680, 70, f, "var(--line)", 12))
+        out.append(_text(36, y + 32, name, 14, 650, "var(--ink)", "start"))
+        out.append(_text(36, y + 51, sub, 11.5, 500, "var(--ink-3)", "start"))
+        n = len(items); x0, wtot, gap = 190, 500, 8
+        w = (wtot - gap * (n - 1)) / n
+        for i, (a, b, done) in enumerate(items):
+            x = x0 + i * (w + gap)
+            out.append(_box(x, y + 12, w, 46, "var(--surface)", "var(--ink-3)" if done else "var(--line-strong)", 8, "" if done else D))
+            if b:
+                out.append(_text(x + w / 2, y + 31, a, 12, 650))
+                out.append(_text(x + w / 2, y + 48, b, 11, 500, "var(--ink-3)"))
+            else:
+                out.append(_text(x + w / 2, y + 40, a, 12, 650))
+    out.append(_box(190, 358, 30, 16, "var(--surface)", "var(--ink-3)", 4))
+    out.append(_text(228, 371, "finns i knowledge-kit och mallen" if sv else "exists in knowledge-kit and the template", 11.5, 500, "var(--ink-3)", "start"))
+    out.append(_box(480, 358, 30, 16, "var(--surface)", "var(--line-strong)", 4, D))
+    out.append(_text(518, 371, "princip, ingår inte i verktygen" if sv else "principle, not in the tools", 11.5, 500, "var(--ink-3)", "start"))
+    title = "Fyra lager: kunskap, förvaltning, distribution och användning" if sv else "Four layers: knowledge, maintenance, distribution and use"
+    def lst(items):
+        return ", ".join((f"{a} {b}".replace("- ", "").strip()) + (" (finns)" if d else " (princip)") if sv else
+                         (f"{a} {b}".replace("- ", "").strip()) + (" (exists)" if d else " (principle)") for a, b, d in items)
+    desc = (" ".join(f"Lagret {n.lower()} ({s}): {lst(it)}." for n, s, it in layers) + " Heldragna rutor finns i verktygen, streckade beskriver principen." if sv else
+            " ".join(f"The {n.lower()} layer ({s}): {lst(it)}." for n, s, it in layers) + " Solid boxes exist in the tools; dashed boxes describe the principle.")
+    return _svg(720, 385, title, desc, "".join(out))
+
+
+def fact_lifecycle(lang: str) -> str:
+    """En uppgifts livscykel från ändring i källan till ny utgåva, med vad som stöds av verktygen."""
+    sv = lang == "sv"
+    D = 'stroke-dasharray="5 4"'
+    steps = ([("1  Källan ändras", "Migrationsverket uppdaterar", "beloppet efter ny medianlön", 0),
+              ("2  Upptäcks", "bevakningspunkt eller passerat", "datum; agent läser källan", 1),
+              ("3  Förslag", "ändring i sak blir förslag", "med citat som belägg", 1),
+              ("4  Granskning", "nytt fingeravtryck: en", "sakkunnig granskar igen", 1),
+              ("5  Ny version", "ny uppgift med giltighet;", "ny utgåva med eget id", 1),
+              ("6  Distribution", "MCP läser den nya utgåvan;", "paket byggs om och publiceras", 2)] if sv else
+             [("1  Source changes", "the Migration Agency updates", "the amount for a new median", 0),
+              ("2  Detected", "watch point or passed date;", "an agent reads the source", 1),
+              ("3  Proposal", "a substantive change becomes", "a proposal with a quote", 1),
+              ("4  Review", "new fingerprint: an expert", "reviews it again", 1),
+              ("5  New version", "new fact with validity;", "new release with its own id", 1),
+              ("6  Distribution", "MCP reads the new release;", "packages rebuilt and published", 2)])
+    out = [_DEFS]
+    pos = [(20, 30), (260, 30), (500, 30), (500, 160), (260, 160), (20, 160)]
+    for i, ((h, a, b, done), (x, y)) in enumerate(zip(steps, pos)):
+        f = "var(--sage-soft)" if done == 1 else ("var(--surface-2)" if done == 0 else "var(--info-soft)")
+        out.append(_box(x, y, 200, 90, f, "var(--ink-3)" if done else "var(--line-strong)", 12, "" if done else D))
+        out.append(_text(x + 14, y + 28, h, 13.5, 650, "var(--ink)", "start"))
+        out.append(_text(x + 14, y + 52, a, 11.5, 500, "var(--ink-2)", "start"))
+        out.append(_text(x + 14, y + 70, b, 11.5, 500, "var(--ink-2)", "start"))
+    out.append(_arrow(222, 75, 256, 75)); out.append(_arrow(462, 75, 496, 75))
+    out.append(_arrow(600, 122, 600, 156))
+    out.append(_arrow(498, 205, 464, 205)); out.append(_arrow(258, 205, 224, 205))
+    out.append(_text(360, 282, "Grön: stöds av knowledge-kit · blå: delvis · streckad: sker utanför verktygen" if sv else
+                     "Green: supported by knowledge-kit · blue: partly · dashed: happens outside the tools", 12, 500, "var(--ink-3)"))
+    out.append(_text(360, 302, "Kedjan har prövats i tester men inte körts på en verklig regeländring." if sv else
+                     "The chain has been tried in tests but not run on a real rule change.", 12, 500, "var(--ink-3)"))
+    title = "En uppgifts livscykel" if sv else "The life cycle of a fact"
+    status = {0: "utanför verktygen", 1: "stöds", 2: "delvis"} if sv else {0: "outside the tools", 1: "supported", 2: "partly"}
+    desc = (("Sex steg: " if sv else "Six steps: ") + "; ".join(f"{h.split('  ')[1]} ({a} {b}; {status[d]})" for h, a, b, d in steps)
+            + (". Kedjan har prövats i tester men inte körts på en verklig regeländring." if sv else ". The chain has been tried in tests but not run on a real rule change."))
+    return _svg(720, 320, title, desc, "".join(out))
+
+
 # ---------------------------------------------------------------- Datadrivna diagram
 # Siffrorna läses vid bygget ur tabellerna i docs/testresultat/, så att diagrammet alltid visar samma
 # värden som den granskade rapporten. Färgerna (--chart-base, --chart-skill) är validerade för
@@ -525,7 +676,8 @@ def budget_quality(lang: str) -> str:
 FIGURES = {"kunskapspaket": knowledge_package, "plattformar": many_platforms, "kretslopp": improvement_cycle,
            "modeller": models_chart, "falltyper": case_types_chart, "osedda": heldout_chart, "omvandling": conversion_chart,
            "overlapp": overlap_chart, "resurser": resources_chart,
-           "arbetsprocess": agent_process, "budget": budget_split, "budgetkurva": budget_quality}
+           "arbetsprocess": agent_process, "budget": budget_split, "budgetkurva": budget_quality,
+           "uppgift": fact_anatomy, "spektrum": structure_spectrum, "arkitektur": layered_architecture, "livscykel": fact_lifecycle}
 
 
 def figure(fid: str, lang: str) -> str:
