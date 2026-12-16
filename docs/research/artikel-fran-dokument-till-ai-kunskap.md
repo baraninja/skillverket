@@ -181,6 +181,6 @@ Nettot är cirka 90 ord mer på svenska och 100 på engelska, ungefär två proc
 
 **Kvarstående, inte blockerande:**
 - Texten i figurerna är liten i mobil, som i övriga insiktsartiklar.
-- Figur 2 nämner OpenFisca utan källa i källregistret.
+- Figur 2 nämnde OpenFisca utan källa. Åtgärdat 2026-12-16: OpenFisca Documentation (openfisca.org/doc) finns i källregistret och citeras i brödtexten bredvid Catala.
 - Artikeln är cirka 4 800 ord (24 minuters läsning).
 - Före publicering behöver `status` sättas till `published` och `published` till publiceringsdagen.
