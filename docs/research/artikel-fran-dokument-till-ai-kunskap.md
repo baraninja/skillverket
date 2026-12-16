@@ -216,3 +216,47 @@ Reservationerna om Delmi, sakkunnig granskning, informationsklassning och förva
 **Kvarstår:**
 - Texten i figurerna är liten i mobil.
 - Status är fortfarande `draft`.
+
+## Språklig slutbearbetning 2026-12-16
+
+**Författarens förslag.** Alla fem är genomförda och anpassade till sammanhanget:
+- "En stor del av en organisations dokumenterade kunskap finns i texter …"
+- "Ett vanligt sätt"
+- "något som en MCP-server kan göra möjligt"
+- "En regeländring kan föras in på ett ställe och sedan nå alla kanaler som är anslutna till paketet"
+- "Svarskvaliteten med och utan ett paket har ännu inte utvärderats systematiskt."
+
+**Genomgång av svepande påståenden och möjligheter som framställdes som fakta:**
+- **Nyttorna** granskning, spårbarhet och ändringar på ett ställe beskrivs nu som möjligheter ("kan", "blir möjligt").
+- **"De flesta frågor"** är ändrat till "många frågor".
+- **GOV.UK-slutsatsen** gäller nu just det fallet ("Där var …") och är inte längre en generell slutsats.
+- **Barnetts slutsats** tillskrivs författarna.
+- **Prototyperfarenheterna** står i preteritum.
+- **Upphovsrätten:** fullständiga kopior av skyddat material "bör bara användas för kontroll", i stället för att texten säger att de får användas.
+
+**Källkontroll, granskning och myndighetsbesked.** Meningen lyder nu "Varken kontroll mot källan eller sakkunnig granskning innebär att myndigheten står bakom uppgiften."
+
+**Migrationsexemplet**, kontrollerat 2026-12-16 mot Migrationsverkets sida:
+- **Flera villkor.** Lönekravet beskrivs nu som ett av flera villkor för arbetstillstånd, tillsammans med till exempel anställningsavtal och anställningsvillkor i nivå med kollektivavtal. Därmed kan undantaget inte läsas som en generell rätt till arbetstillstånd.
+- **Vem som publicerar medianlönen.** Det är SCB, inte Migrationsverket. Migrationsverket uppdaterar beloppet på sin webbplats.
+- **Figur 1** säger nu "lönekravet är 75 % av medianlönen" och lägger till "i Sverige", i överensstämmelse med källan och brödtexten.
+
+**Bevarat.** De tre formuleringar som författaren ville behålla står kvar, och artikeln börjar och slutar fortfarande i Tasjkent.
+
+**Engelska.** Den engelska versionen är genomläst för sig och har fått idiomatiska justeringar:
+- "To an AI model"
+- "without it being obvious"
+- "a self-hosted server"
+- "counselling is also about explaining and building trust"
+
+Stavningen är brittisk. "Percent" behålls för att stämma med webbplatsens övriga engelska artiklar. "Unlicensed actors" är struket, så att den engelska versionen stämmer med den svenska. Begreppen översätts så här:
+- verksamhetskunskap: organisational knowledge
+- förvaltning: maintenance
+- sakkunnig granskning: expert review
+- rådighet: control
+
+**Kontroller:**
+- knowledge-kit v0.1.9 och knowledge-package-template v0.4.2 är fortfarande de senaste versionerna.
+- validate ger 0 fel och pytest 304 passerade.
+- Figur 1 är granskad i ljust och mörkt läge.
+- Längden är 4 279 ord på svenska och 4 812 på engelska (brödtext).

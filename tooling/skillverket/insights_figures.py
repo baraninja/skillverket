@@ -136,8 +136,8 @@ def improvement_cycle(lang: str) -> str:
 def fact_anatomy(lang: str) -> str:
     """En uppgift i ett kunskapspaket: påståendet och de fyra slags uppgifter som följer med det."""
     sv = lang == "sv"
-    claim = ("Sjuksköterskor med utländsk examen som håller på att" if sv else "Nurses with a foreign degree who are becoming licensed")
-    claim2 = ("bli legitimerade behöver minst 75 % av medianlönen." if sv else "in Sweden need at least 75% of the median wage.")
+    claim = ("Sjuksköterskor med utländsk examen som håller på att bli" if sv else "Nurses with a foreign degree who are becoming licensed in")
+    claim2 = ("legitimerade i Sverige: lönekravet är 75 % av medianlönen." if sv else "Sweden: the salary threshold is 75% of the median wage.")
     parts = ([("Källa", ["Migrationsverket", "plats: undantag", "ordagrant citat"]),
               ("Kontroll mot källan", ["stöds helt, delvis, inte", "kontrollerad datum", "av agent eller människa"]),
               ("Tid", ["gäller från och till", "kontrollera igen senast", "iakttagen datum"]),
