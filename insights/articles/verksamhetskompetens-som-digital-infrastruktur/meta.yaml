@@ -1,7 +1,6 @@
 # SPDX-License-Identifier: CC-BY-4.0
 status: published
 published: 2026-12-15
-updated: 2026-12-16
 authors: [anders-barane]
 type: perspektiv
 topics: [kunskapshantering, offentlig-sektor, agent-skills, oppna-standarder, styrning]
@@ -38,4 +37,3 @@ sources:
   - {id: "sv-fordjupad", citation: {sv: "Skillverket (2026). Fördjupad testning av tre metodskills (2026-12-14).", en: "Skillverket (2026). In-depth testing of three method skills (2026-12-14) (in Swedish)."}, url: "https://github.com/baraninja/skillverket/blob/main/docs/testresultat/2026-12-14-fordjupad-testning-tre-metodskills.md", kind: "skillverket"}
 changelog:
   - {date: 2026-12-15, change: {sv: Publicerad., en: Published.}}
-  - {date: 2026-12-16, change: {sv: Redovisningen av AI-stöd rättad. Texten var granskad och godkänd av författaren före publiceringen men angavs felaktigt som ogranskad., en: The AI assistance statement corrected. The author had reviewed and approved the text before publication but it was wrongly described as not yet reviewed.}}
