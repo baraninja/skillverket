@@ -250,13 +250,13 @@ def fact_lifecycle(lang: str) -> str:
     """En uppgifts livscykel från ändring i källan till ny utgåva, med vad som stöds av verktygen."""
     sv = lang == "sv"
     D = 'stroke-dasharray="5 4"'
-    steps = ([("1  Källan ändras", "Migrationsverket anger", "en ny medianlön", 0),
+    steps = ([("1  Källan ändras", "Migrationsverket uppdaterar", "beloppet efter ny medianlön", 0),
               ("2  Upptäcks", "bevakningspunkt eller passerat", "datum; agent läser källan", 1),
               ("3  Förslag", "ändring i sak blir förslag", "med citat som belägg", 1),
               ("4  Granskning", "nytt fingeravtryck: en", "sakkunnig granskar igen", 1),
               ("5  Ny version", "ny uppgift med giltighet;", "ny utgåva med eget id", 1),
               ("6  Distribution", "MCP läser den nya utgåvan;", "paket byggs om och publiceras", 2)] if sv else
-             [("1  Source changes", "the Migration Agency sets", "a new median wage", 0),
+             [("1  Source changes", "the Migration Agency updates", "the amount for a new median", 0),
               ("2  Detected", "watch point or passed date;", "an agent reads the source", 1),
               ("3  Proposal", "a substantive change becomes", "a proposal with a quote", 1),
               ("4  Review", "new fingerprint: an expert", "reviews it again", 1),

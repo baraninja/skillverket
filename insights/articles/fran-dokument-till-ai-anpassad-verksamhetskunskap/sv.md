@@ -60,7 +60,7 @@ Figur 2. Fyra sätt att ge AI tillgång till verksamhetskunskap. De utesluter in
 
 ## Ett komplement till RAG
 
-Kunskapspaket är inget alternativ till RAG. Ett paket kan vara den samling som RAG söker i, och ett litet paket kan läggas in i sin helhet i modellens underlag; en jämförande studie fann att modeller som fick hela texten i sitt underlag i genomsnitt svarade bättre än med RAG när resurserna räckte till, medan RAG var mycket billigare.[@li] Ett tredje sätt är att ett verktyg söker i paketet och lämnar uppgifterna med källor och status till modellen, något som en MCP-server kan göra möjligt.
+Kunskapspaket och RAG är inte konkurrerande angreppssätt. Ett paket kan vara den samling som RAG söker i, och ett litet paket kan läggas in i sin helhet i modellens underlag; en jämförande studie fann att modeller som fick hela texten i sitt underlag i genomsnitt svarade bättre än med RAG när resurserna räckte till, medan RAG var mycket billigare.[@li] Ett tredje sätt är att ett verktyg söker i paketet och lämnar uppgifterna med källor och status till modellen, något som en MCP-server kan göra möjligt.
 
 Dokument kan också struktureras automatiskt. Microsofts GraphRAG låter en språkmodell bygga en kunskapsgraf ur texterna, vilket enligt författarna förbättrar svaren på frågor som kräver överblick över hela samlingen.[@graphrag] Påståendena i grafen granskas i standardutförandet inte ett och ett mot källorna. GraphRAG är gjort för överblick, ett kunskapspaket för enskilda uppgifter som måste stämma, och paketet kan kräva mer arbete per uppgift eftersom det dokumenterar hur varje uppgift har kontrollerats. Teknikerna kan kombineras, så att automatiskt framtagna påståenden blir förslag som kontrolleras innan de förs in.
 
