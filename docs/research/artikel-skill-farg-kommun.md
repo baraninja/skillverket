@@ -1,0 +1,69 @@
+# Arbetsanteckningar: "En skill behöver inte veta vilken färg din kommun har"
+
+Artikel: `insights/articles/en-skill-behover-inte-veta-vilken-farg-din-kommun-har/`. Utkast, december 2026.
+
+## Uppdrag
+
+Artikel om varför metod, kunskap, visuell design och organisationsspecifik grafisk identitet bör hållas isär när Agent Skills utvecklas och används. Microsoft 365 Copilot som konkret exempel, men leverantörsoberoende. Koppling till Skillverkets skills och till artikeln om kunskapspaket. Designbibliotek som möjlig utvecklingsriktning. Försöksupplägg beskrivs men genomförs inte.
+
+## Avvägningar
+
+- **Byggstenarnas namn.** Uppdraget kallade den andra byggstenen "Knowledge Kit". I artikeln heter den *kunskapspaket*, eftersom knowledge-kit är verktyget och kunskapspaket begreppet som förra artikeln införde. Den fjärde byggstenen heter *grafisk profil* (*brand profile*); Brand Kit är Microsofts namn och nämns som exempel.
+- **Underrubriken** i uppdraget innehöll "vi". Den har arbetats in i ingressen med "organisationer" i stället, enligt författarguidens regel om "vi".
+- **Designbibliotek.** Skillverket har redan 19 skills i kategorin visuell kommunikation, bland annat `grafisk-profil`, `presentationsdesign`, `dokumentdesign`, `statistikvisualisering` och `visuell-granskning`. Artikeln beskriver därför ett designbibliotek som en samling och komplettering av dem, inte som något helt nytt.
+- **Exemplet med tre kommuner** använder Kommun A, B och C för att undvika att likna verkliga kommuner.
+- **Länk till utkast.** Artikeln länkar till artikeln om kunskapspaket, som ännu är ett utkast. Den måste publiceras först, annars stoppar valideringen publiceringen.
+
+## Verifiering av uppgifter om Microsoft 365 Copilot (2026-12-16)
+
+Kontrollerat mot Microsofts dokumentation i två omgångar, först en genomgång och sedan en separat faktakontroll av artikelns formuleringar.
+
+| Uppgift | Status | Källa |
+|---|---|---|
+| Brand Kit kan innehålla logotyper, färgpaletter, typsnitt, bilder och mallar | Verifierad | Learn, brand kit governance (2026-11-04) |
+| Brand Kit och skills i PowerPoint allmänt tillgängliga, licens för Microsoft 365 Copilot | Verifierad | Tech Community, 14 september 2026 |
+| Varumärkesansvariga delar skills genom Brand Kit; Brand Kit och skills kan kombineras | Verifierad | Support, brand skill |
+| Personliga och organisationsgemensamma skills | Verifierad (används inte i artikeln) | Support, PowerPoint skills; deploy organization skills |
+| Strikt efterlevnad begränsar layouter; användare kan inte ändra | Verifierad | Support, manage Brand kit template settings (aug 2026) |
+| Instruktioner i talaranteckningar läses vid varje ny presentation | Verifierad som funktion. Namnet "Note Steering" har inte hittats hos Microsoft och används inte | Samma |
+| Copilot utgår i första hand från exempelbilder, bildbakgrunder bara när de inte räcker | Verifierad | Support, keep your presentation on brand (nov 2026) |
+| Record a skill | Verifierad (används inte i artikeln) | Support, record a skill |
+| SKILL.md och agentskills.io-formatet i Copilot Chat och PowerPoint | Verifierad | Support, create and edit skills; PowerPoint skills |
+| PowerPoint: inga bilder eller PDF bland skillens filer | Verifierad | Support, PowerPoint skills |
+| Copilot Chat: fler filtyper, skript utan nätverksåtkomst utom vid webbläsaranvändning | Verifierad | Learn, Build Skills for Microsoft 365 Copilot Chat (2026-12-15) |
+| Administratörer och varumärkesansvariga styr via policyer i Microsoft 365 Apps admin center | Verifierad (används inte i detalj) | Learn, brand kit governance |
+
+## Öppna frågor om Copilot
+
+1. Hur Copilot prioriterar mellan skill, Brand Kit, mall och talaranteckningar vid motstridiga instruktioner. Inte dokumenterat.
+2. Om skript i skills för PowerPoint och Brand Kit körs.
+3. Storleks- och antalsgränser för skills i PowerPoint och Brand Kit.
+4. Officiellt stöd för skills i Word och för Brand Kit i Copilot Chat.
+5. Särskilda villkor för EU, EU Data Boundary och språk för Brand Kit och skills. Inget hittat.
+6. Uppgiften om högst 40 layouter i en mall finns bara i andrahandskällor.
+7. Microsofts sidor anger olika plattformar (Windows, Mac, webb, iPad, iPhone, Android) för samma funktioner.
+8. En sida råder att vägledande innehåll ska ligga utanför mallen, en annan beskriver instruktioner i talaranteckningar. Sannolikt olika saker (platshållartext respektive anteckningar), men inte klarlagt.
+
+## Användarerfarenheter
+
+- Microsofts egen dokumentation säger att Copilot utgår från exempelbilderna. Det är förenligt med erfarenheten att ifyllda presentationer fungerar bättre än tomma mallar, men ingen oberoende jämförelse har hittats.
+- Ett blogginlägg från en mallleverantör (Pitch Department, oktober 2026) rekommenderar 20–25 ifyllda exempelbilder utifrån egen erfarenhet. Kommersiell källa utan data; används inte i artikeln.
+- Kommentarer till Microsofts blogginlägg: två användare rapporterar att knappen för Brand Kit försvunnit. Självrapporterat.
+- Inga belägg har hittats för att kombinationen av en kapabel modell, Brand Kit och egna skills ger goda resultat, eller för att strikt styrning försämrar den visuella kvaliteten. Artikeln presenterar inte dessa som resultat.
+
+## Andra AI-miljöer (2026-12-16)
+
+- **Claude:** skills kan kombineras (Anthropics blogg); Team- och Enterpriseägare kan göra skills tillgängliga för alla. Exempelsamlingen anthropics/skills har `brand-guidelines` (bara Anthropics färger och typsnitt) och generiska designskills.
+- **Claude Code:** företag, användare och projekt; namnkollision avgörs i ordningen företag, användare, projekt; flera skills i samma meddelande (högst första plus fem). CLAUDE.md: Claude kan välja godtyckligt vid motstridiga instruktioner.
+- **Codex och ChatGPT:** skills bygger på den öppna standarden; ChatGPT kan använda en eller flera skills. Codex slår inte ihop skills med samma namn.
+- **Gemini:** skills i Gemini-appen och Workspace med SKILL.md, annonserade 30 september 2026, utrullning oktober–november 2026. Flera skills i samma fråga. Gemini CLI ersattes av Antigravity CLI i juni 2026 (inte med i artikeln).
+- **Agent Skills-specifikationen** reglerar inte kombination av skills eller konflikter mellan dem.
+- **W3C Design Tokens Format Module 2025.10:** gemenskapsgruppsrapport, inte W3C-standard.
+
+## Genomgång av Skillverkets skills
+
+- Skillstandarden §11 skiljer metodskills från produktionsskills och anger att en grafisk profil i JSON ersätter färger och typsnitt.
+- `grafisk-profil` samlar profilen; `skillverket_design.theme()` lägger profilen över ett neutralt designuttryck.
+- `dokumentdesign`: "Organisationens mall eller profil går före skillens egna designuttryck."
+- `presentationsdesign`: ber användaren öppna mallen eller välja Brand Kit innan något skapas i PowerPoint.
+- Möjliga förbättringar, inte genomförda: kontrast- och färgråd upprepas i flera skills; `rapportskrivning` frågar efter grafisk profil utan att hänvisa till `grafisk-profil`; `statistikvisualisering` saknar `grafisk-profil` i `related`; flera skills hänvisar till `visuell-kommunikation`, som bara finns i färdplanen; två versioner av `designuttryck.md` skiljer sig åt.
