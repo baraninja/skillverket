@@ -1,16 +1,16 @@
 ---
 title: A skill doesn't need to know your council's colours
 slug: a-skill-does-not-need-to-know-your-councils-colours
-summary: Why method, knowledge, design and visual identity should be kept apart when organisations work with AI. Three fictional Swedish municipalities that use the same impact assessment method but have their own local circumstances and brand profiles show how specialised building blocks can be combined to deliver both shared quality and local results. Microsoft 365 Copilot is a current example, but the principle applies whatever the vendor.
+summary: Shared methods need not produce generic results. By separating method, knowledge, design and visual identity, organisations can reuse AI skills while tailoring the results to their own circumstances. Microsoft 365 Copilot offers a concrete example, but the principle applies whatever the vendor.
 ---
 
 Imagine that all 290 of Sweden's municipalities want to use the same AI skill to carry out an impact assessment. Each has its own visual identity, with its own colours, fonts and document templates. Do they need 290 versions of the same skill?
 
 Hardly.
 
-A good method for impact assessment does not need to know the colour of the municipality's logo. What it does need to know is which perspectives to cover, how to weigh the evidence and how to quality-assure the conclusions. How the result then looks is a separate question.
+A good method for impact assessment does not need to know the colour of the municipality's logo. What it does need to know is which perspectives to cover, how to weigh the evidence and how to ensure the quality of the conclusions. How the result then looks is a separate question.
 
-That is one of the core ideas behind Skillverket. Many of its skills are generic and independent of any one organisation, and that is a deliberate choice. By separating method, knowledge, visual design and visual identity, organisations can reuse shared methods without giving up their own identity. Recent developments in Microsoft 365 Copilot, among others, is one example of how these parts are starting to be combined.
+That is one of the core ideas behind Skillverket. Many of its skills are generic and independent of any one organisation, and that is a deliberate choice. By separating method, knowledge, visual design and visual identity, organisations can reuse shared methods without giving up their own identity. Recent developments in Microsoft 365 Copilot, among others, illustrate how these components can work together.
 
 Being generic does not make a skill simple. A method skill that is not tied to any organisation can still contain advanced ways of working, detailed quality requirements and extensive expertise in how a task should be done. What makes it generic is that the method is not bound to a particular organisation, not that it lacks depth.
 
@@ -27,18 +27,18 @@ This article starts from four building blocks, each answering its own question.
 
 A **method skill** describes a way of working. Skillverket's [impact assessment skill](skill:konsekvensanalys), for example, works through the groups affected, financial and legal consequences, distributional effects, alternatives and uncertainties. It says nothing about colours or fonts.
 
-A **knowledge package** holds the facts the work should rest on, with sources, validity periods and review status. [The previous article](insikt:fran-dokument-till-ai-anpassad-verksamhetskunskap) described how such packages can be maintained with the knowledge-kit tool and used by both people and AI systems.
+A **knowledge package** holds the facts the work should rest on, with sources, validity periods and review status. [The article on knowledge packages](insikt:fran-dokument-till-ai-anpassad-verksamhetskunskap) describes how such packages can be maintained with the knowledge-kit tool and used by both people and AI systems.
 
 A **design skill** describes how to make a result clear and accessible: how to structure a presentation, which chart suits which data, and how to check contrast and reading order. Skillverket's [presentation design](skill:presentationsdesign) and [statistical visualisation](skill:statistikvisualisering) skills are examples.
 
 A **brand profile** holds the organisation's own colours, fonts, logo rules and templates. Microsoft 365 has a related feature called a Brand Kit. In Skillverket, the [brand profile skill](skill:grafisk-profil) turns an organisation's brand guidelines into design tokens: named values for colours, fonts and dimensions in a JSON file that the visual skills can read.
 
-A skill, in other words, does not have to handle the whole task on its own. One of the possibilities of Agent Skills is that several specialised skills can complement one another. The method skill contributes the analytical method, the design skill the principles of visual communication and the brand profile the organisation's identity, while the knowledge package supplies the facts. It is the combination that produces support tailored to the organisation. How well skills can be combined does, however, vary between AI environments, as discussed below.
+A skill, in other words, does not have to handle the whole task on its own. Agent Skills make it possible for several specialised skills to complement one another. The method skill contributes the analytical method, the design skill the principles of visual communication and the brand profile the organisation's identity, while the knowledge package supplies the facts. It is the combination that produces support tailored to the organisation. How well skills can be combined does, however, vary between AI environments, as discussed below.
 
 {{figur:byggstenar}}
 Figure 1. Four building blocks combined into one result. The examples come from Skillverket and Microsoft 365. Who owns each building block is a suggestion, not a description of how any organisation works today.
 
-[The article on organisational expertise](insikt:verksamhetskompetens-som-digital-infrastruktur) was about working methods that an organisation can own independently of any AI model. The article on knowledge packages was about the facts. This article adds the two visual building blocks. Together they describe a model in which each part has its own purpose, its own owner and its own pace of change.
+The article [Organizational Expertise as Digital Infrastructure](insikt:verksamhetskompetens-som-digital-infrastruktur) describes how an organisation can own and maintain its working methods independently of any AI model. The article on knowledge packages describes how knowledge can be maintained independently of any AI application. This article adds the two visual building blocks and shows how shared methods can be combined with local circumstances and visual identity. Together, the articles describe a model in which each part has its own purpose, its own owner and its own pace of change.
 
 ## Three municipalities, one method
 
@@ -47,11 +47,11 @@ Picture three fictional municipalities, A, B and C, each presenting an impact as
 {{figur:tre-kommuner}}
 Figure 2. Three fictional municipalities share a method, national knowledge and design but have their own local evidence and brand profiles. The presentations share a structure but reach their own conclusions and have their own look. Conceptual illustration.
 
-The municipalities do not, then, have to reach the same conclusions. Their circumstances differ. What they can do is use the same method to reach well-founded conclusions, report them in a comparable way and present them in their own visual identity.
+The municipalities do not, then, have to reach the same conclusions. Their circumstances differ. A change to school transport rules can, for instance, have very different financial and practical consequences in a sparsely populated rural municipality and in an urban one, even when the consequences are analysed with the same method. What the municipalities can do is use the same method to reach well-founded conclusions, report them in a comparable way and present them in their own visual identity.
 
 The result is three presentations with the same structure. Each opens with the most important consequences and uncertainties, sets out the alternatives and shows the costs in charts chosen for what they need to show. But the content rests on each municipality's own evidence, and the colours, fonts, logo and template are its own.
 
-The interesting part is what happens when something changes. If the national rules change, the shared knowledge package is updated, and if a municipality changes its own policy, its local evidence is updated. If the method is improved, say with a clearer analysis of the best interests of the child, the method skill changes. And if municipality B adopts a new brand profile, only the profile changes. In each case the change can be handled mainly in the building block concerned, without the others having to be rewritten from scratch. The combination may, however, need to be quality-assured again.
+The interesting part is what happens when something changes. If the national rules change, the shared knowledge package is updated, and if a municipality changes its own policy, its local evidence is updated. If the method is improved, say with a clearer analysis of the best interests of the child, the method skill changes. And if municipality B adopts a new brand profile, only the profile changes. In each case the change can be handled mainly in the building block concerned, without the others having to be rewritten from scratch. The combined solution may, however, need to be validated again.
 
 ## What the separation offers
 
@@ -90,7 +90,7 @@ Skills in Copilot Chat and Copilot in PowerPoint follow the format of the open A
 
 > [!notera] Several questions are not answered in the documentation that could be found. It is not stated how Copilot prioritises when a skill, a Brand Kit, the template and the speaker notes give conflicting instructions. Nor is it stated whether Brand Kits and skills have particular restrictions in the EU or for certain languages, or whether scripts in PowerPoint skills are run. Microsoft's pages also give differing information about which versions of PowerPoint are supported.
 
-There is still little evidence of how well the combination works. Microsoft's own demonstrations and guidance describe how the features are meant to be used, but they are not evaluations. Microsoft's documentation, which says Copilot works from the sample slides, is consistent with the idea that representative, filled-in slides give better results than empty templates. In comments on Microsoft's blog post, two users reported that the Brand Kit button had disappeared from the interface.[@ms-ga] Self-reported experiences like these say something about the feature being new, but nothing about how well it works in general. No independent comparison could be found, either of sample slides or of how strict control affects visual quality.
+There is still little evidence of how well the combination works. Microsoft's own demonstrations and guidance describe how the features are meant to be used, but they are not evaluations. Microsoft's documentation, which says Copilot works from the sample slides, is consistent with the idea that representative, filled-in slides give better results than empty templates. In comments on Microsoft's blog post, two users reported that the Brand Kit button had disappeared from the interface.[@ms-ga] Self-reported experiences like these show that the feature is new, but say nothing about how well it works in general. No independent comparison could be found, either of sample slides or of how strict control affects visual quality.
 
 ## The same principle elsewhere
 
@@ -117,11 +117,11 @@ This is a recommended design principle for people writing skills, not a technica
 
 ## How it looks in Skillverket
 
-A review of Skillverket's skills shows that much of this separation is already in place. The skill standard distinguishes between method skills, which describe the way of working, and production skills, which produce the file, and states that a brand profile in JSON replaces the skills' default colours and fonts. The brand profile skill is itself a production skill.[@sv-standard] Method skills such as process mapping and concept mapping refer to production skills when the result is to become a finished diagram. The document design skill says explicitly that the organisation's template or brand profile takes precedence over the skill's own design styles. The presentation design skill asks the user to open the organisation's template or select a Brand Kit before anything is created in PowerPoint.
+A review of Skillverket's skills shows that much of this separation is already in place. The skill standard distinguishes between method skills, which describe the way of working, and production skills, which produce the file, and states that a brand profile in JSON replaces the skills' default colours and fonts.[@sv-standard] The brand profile skill is itself a production skill. Method skills such as process mapping and concept mapping refer to production skills when the result is to become a finished diagram. The document design skill says explicitly that the organisation's template or brand profile takes precedence over the skill's own design styles. The presentation design skill asks the user to open the organisation's template or select a Brand Kit before anything is created in PowerPoint.
 
 So the split is not just a model for the future. A municipality with brand guidelines in a PDF can use the brand profile skill to transfer the colours, fonts and logo rules into a JSON file, check the contrast and get questions about anything the guidelines leave out. The communications team reviews and approves the profile. The same file can then be read by the presentation design, document design and infographics skills and several other visual skills, without rewriting the instructions for how a good presentation or report is put together. The brand profile skill can also export the profile to a PowerPoint template, Word styles and style files for the web and for charts. Where there is no profile, the visual skills use a neutral design style. The review found no skill that contains a real organisation's colours, fonts or logo. The examples use a fictional municipality called Exempelkommun ("Example Municipality").
 
-What has been built is not the same as what has been tested, however. The profile format, the checks and the exports exist, and the brand profile skill has been tested on its own against Skillverket's test cases. How the profile works together with other visual skills has not been systematically tested, and nor has the combination in Microsoft 365 Copilot or other AI environments. Skillverket's JSON profile and Microsoft's Brand Kit are different implementations of a similar principle. The profile can supply a template and values to put into a Brand Kit, but it is not a Brand Kit.
+What has been built is not the same as what has been tested, however. The profile format, the checks and the exports exist. The brand profile skill has also been tested on its own. In Skillverket's [broad test run with Claude Sonnet in December 2026](testresultat:2026-12-11-sonnet-alla-skills-data.md) (in Swedish), it passed 12 of 13 test cases. A case counts as passed when the response clears every automated check, meets at least 80 per cent of the expected behaviours and shows no prohibited behaviour, as judged by an AI model. The test used only the skill's instructions, and the scripts were not run. The result therefore says nothing about how the profile works together with other visual skills, which has not been systematically tested, or about how the combination works in Microsoft 365 Copilot or other AI environments. Skillverket's JSON profile and Microsoft's Brand Kit are different implementations of a similar principle. The profile can supply a template and values to put into a Brand Kit, but it is not a Brand Kit.
 
 The review also shows where the separation could be clearer. General advice on contrast and colour choice is repeated in several skills and could be gathered in one place. Some skills that are not visual, such as report writing, ask for the organisation's brand profile without referring to the brand profile skill. No changes have been made to the skills as part of this article.
 
@@ -144,7 +144,7 @@ Skillverket already has a Method Library of generic method skills. One possible 
 
 ## How the benefit could be tested
 
-That the split is easier to maintain is an argument about organisation and responsibility. Whether it also produces better results is an empirical question that has not yet been tested. An experiment could compare four conditions for the same task, such as presenting an impact assessment:
+The claim that the split is easier to maintain is an argument about organisation and responsibility. Whether it also produces better results is an empirical question that has not yet been tested. An experiment could compare four conditions for the same task, such as presenting an impact assessment:
 
 1. AI with neither a design skill nor a brand profile.
 2. AI with a generic design skill.

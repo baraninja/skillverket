@@ -83,3 +83,17 @@ Riktad redigeringsomgång på samma branch. Ändringar i artikeln:
 - Avslutningen omskriven enligt granskningens förslag.
 
 Möjlig förbättring av skills, inte genomförd: `grafisk-profil` och övriga visuella skills saknar testfall där flera skills kombineras.
+
+## Slutredigering efter andra externa granskningen (2026-12-16)
+
+- Ingressen (summary) kortad till tre meningar på båda språken. Leverantörsoberoendet behålls i sista meningen.
+- Kommunexemplet: mening om att samma regeländring kan få olika ekonomiska och praktiska konsekvenser i en glesbygdskommun och en tätortskommun.
+- Testresultatet för `grafisk-profil` redovisas med länk till datarapporten `docs/testresultat/2026-12-11-sonnet-alla-skills-data.md`. Verifierat: körning 2026-12-11, modell `claude-cli:sonnet` (Claude Sonnet via `claude -p` utan verktyg; exakt modellversion registreras inte i rapporten och anges därför inte), bedömare Claude Sonnet blindad, 12 av 13 testfall godkända med skill (4 av 13 utan). Godkänt fall: alla automatiska kontroller passerar, minst 80 % av förväntade beteenden uppfyllda och inga förbjudna beteenden. Bara SKILL.md och gemensamma principer laddades; skript och referensfiler användes inte. SKILL.md och testfallen är oförändrade sedan 2026-12-09, så resultatet gäller nuvarande version. Artikeln säger uttryckligen att resultatet inte belägger kombinationer eller funktion i Copilot.
+- Tidsberoende hänvisningar ("Förra artikeln") ersatta med namngivna artiklar. Stycket efter figur 1 beskriver nu sambandet mellan de tre artiklarna: arbetsmetoder oberoende av AI-modell, kunskap oberoende av AI-applikation, gemensamma metoder kombinerade med lokala förutsättningar och grafisk identitet.
+- Engelska: grammatikfel i inledningen rättat ("developments … illustrate"), "ensure the quality of", "validated again", "Agent Skills make it possible …". "Council" finns bara kvar i rubriken och sluggen, som brittiskt idiom; brödtexten använder "municipality".
+
+### Länkning efter publicering (förslag, inte genomfört)
+
+- `docs/bidra/anpassa-skill.md` nämner "egna mallar, grafisk profil och terminologi" som skäl att göra en lokal variant av en skill. Artikeln argumenterar för att grafisk profil och mallar i stället tillförs separat med `grafisk-profil`. Guiden bör efter publicering hänvisa till artikeln och till `grafisk-profil`, så att en lokal kopia av skillen inte blir förstahandsvalet för visuell anpassning.
+- `docs/skillstandard.md` §11 (Visuella skills) kan länka till artikeln som bakgrund till uppdelningen mellan metodskills, produktionsskills och grafisk profil.
+- Båda ändringarna kräver att artikeln är publicerad, och att artikeln om kunskapspaket är publicerad före den.

@@ -1,7 +1,7 @@
 ---
 title: En skill behöver inte veta vilken färg din kommun har
 slug: en-skill-behover-inte-veta-vilken-farg-din-kommun-har
-summary: Om varför metod, kunskap, design och grafisk identitet bör hållas isär när organisationer arbetar med AI. Tre fiktiva kommuner som använder samma metod för konsekvensanalys men har egna lokala förutsättningar och grafiska profiler visar hur specialiserade byggstenar kan kombineras så att de ger både gemensam kvalitet och lokalt anpassade resultat. Microsoft 365 Copilot är ett aktuellt exempel, men principen gäller oavsett leverantör.
+summary: Gemensamma metoder behöver inte ge generiska resultat. Genom att skilja mellan metod, kunskap, design och grafisk identitet kan organisationer återanvända AI-skills och samtidigt anpassa resultaten till sina egna förutsättningar. Microsoft 365 Copilot är ett konkret exempel, men principen gäller oavsett leverantör.
 ---
 
 Tänk dig att Sveriges 290 kommuner vill använda samma AI-skill för att göra en konsekvensanalys. Var och en har sin egen grafiska profil, med egna färger, typsnitt och dokumentmallar. Behöver de därför 290 olika versioner av samma skill?
@@ -27,7 +27,7 @@ Den här artikeln utgår från fyra byggstenar som svarar på var sin fråga.
 
 En **metodskill** beskriver ett arbetssätt. Skillverkets [konsekvensanalys](skill:konsekvensanalys) går till exempel igenom berörda grupper, ekonomiska och rättsliga konsekvenser, fördelningseffekter, alternativ och osäkerheter. Den säger ingenting om färger eller typsnitt.
 
-Ett **kunskapspaket** innehåller de sakuppgifter arbetet ska bygga på, med källor, giltighetstider och granskningsstatus. [Förra artikeln](insikt:fran-dokument-till-ai-anpassad-verksamhetskunskap) beskrev hur sådana paket kan förvaltas med verktyget knowledge-kit och användas av både människor och AI-system.
+Ett **kunskapspaket** innehåller de sakuppgifter arbetet ska bygga på, med källor, giltighetstider och granskningsstatus. [Artikeln om kunskapspaket](insikt:fran-dokument-till-ai-anpassad-verksamhetskunskap) beskriver hur sådana paket kan förvaltas med verktyget knowledge-kit och användas av både människor och AI-system.
 
 En **designskill** beskriver hur ett resultat blir begripligt och tillgängligt: hur en presentation byggs upp, vilket diagram som passar vilka data och hur kontrast och läsordning kontrolleras. Skillverkets [presentationsdesign](skill:presentationsdesign) och [statistikvisualisering](skill:statistikvisualisering) är sådana skills.
 
@@ -38,7 +38,7 @@ En skill behöver alltså inte lösa hela arbetsuppgiften på egen hand. En av m
 {{figur:byggstenar}}
 Figur 1. Fyra byggstenar som kombineras till ett resultat. Exemplen är hämtade från Skillverket och Microsoft 365. Uppgifterna om vem som äger byggstenarna är ett förslag, inte en beskrivning av hur någon organisation arbetar i dag.
 
-[Artikeln om verksamhetskompetens](insikt:verksamhetskompetens-som-digital-infrastruktur) handlade om arbetsmetoder som organisationen kan äga oberoende av AI-modell. Artikeln om kunskapspaket handlade om sakuppgifterna. Den här artikeln lägger till de två visuella byggstenarna. Tillsammans beskriver de en modell där varje del har ett eget syfte, en egen ägare och en egen takt för förändring.
+Artikeln [Verksamhetskompetens som digital infrastruktur](insikt:verksamhetskompetens-som-digital-infrastruktur) beskriver hur en organisation kan äga och förvalta sina arbetsmetoder oberoende av AI-modell. Artikeln om kunskapspaket beskriver hur kunskap kan förvaltas oberoende av AI-applikation. Den här artikeln lägger till de två visuella byggstenarna och visar hur gemensamma metoder kan kombineras med lokala förutsättningar och grafisk identitet. Tillsammans beskriver artiklarna en modell där varje del har ett eget syfte, en egen ägare och en egen takt för förändring.
 
 ## Tre kommuner, en metod
 
@@ -47,7 +47,7 @@ Tänk dig tre fiktiva kommuner, A, B och C, som ska presentera en konsekvensanal
 {{figur:tre-kommuner}}
 Figur 2. Tre fiktiva kommuner delar metod, nationell kunskap och design men har egna lokala underlag och grafiska profiler. Presentationerna får samma struktur men egna slutsatser och eget utseende. Konceptuell illustration.
 
-Kommunerna behöver alltså inte komma fram till samma slutsatser. Deras förutsättningar skiljer sig åt. Däremot kan de använda samma metod för att komma fram till välgrundade slutsatser, redovisa dem på ett jämförbart sätt och presentera dem i sin egen grafiska identitet.
+Kommunerna behöver alltså inte komma fram till samma slutsatser. Deras förutsättningar skiljer sig åt. En ändrad skolskjutsregel kan till exempel få helt olika ekonomiska och praktiska konsekvenser i en glesbygdskommun och i en tätortskommun, även när konsekvenserna analyseras med samma metod. Däremot kan kommunerna använda samma metod för att komma fram till välgrundade slutsatser, redovisa dem på ett jämförbart sätt och presentera dem i sin egen grafiska identitet.
 
 Resultatet blir tre presentationer med samma struktur. Var och en inleds med de viktigaste konsekvenserna och osäkerheterna, redovisar alternativen och visar kostnaderna i diagram som är valda efter vad de ska visa. Men innehållet bygger på kommunens eget underlag, och färger, typsnitt, logotyp och mall är kommunens egna.
 
@@ -117,11 +117,11 @@ Det är en rekommenderad designprincip för den som skriver skills, inte en tekn
 
 ## Så ser det ut i Skillverket
 
-En genomgång av Skillverkets skills visar att mycket av uppdelningen redan finns. Skillstandarden skiljer mellan metodskills, som beskriver arbetssättet, och produktionsskills, som producerar filen, och anger att en grafisk profil i JSON ersätter skillsens standardfärger och standardtypsnitt. Skillen för grafisk profil är själv en produktionsskill.[@sv-standard] Metodskills som processkartläggning och begreppskartor hänvisar till produktionsskills när resultatet ska bli ett färdigt diagram. Skillen för dokumentdesign säger uttryckligen att organisationens mall eller grafiska profil går före skillens egna designuttryck. Skillen för presentationsdesign ber användaren öppna organisationens mall eller välja ett Brand Kit innan något skapas i PowerPoint.
+En genomgång av Skillverkets skills visar att mycket av uppdelningen redan finns. Skillstandarden skiljer mellan metodskills, som beskriver arbetssättet, och produktionsskills, som producerar filen, och anger att en grafisk profil i JSON ersätter skillsens standardfärger och standardtypsnitt.[@sv-standard] Skillen för grafisk profil är själv en produktionsskill. Metodskills som processkartläggning och begreppskartor hänvisar till produktionsskills när resultatet ska bli ett färdigt diagram. Skillen för dokumentdesign säger uttryckligen att organisationens mall eller grafiska profil går före skillens egna designuttryck. Skillen för presentationsdesign ber användaren öppna organisationens mall eller välja ett Brand Kit innan något skapas i PowerPoint.
 
 Uppdelningen är alltså inte bara en tänkt framtida modell. En kommun som har en grafisk manual i PDF kan låta skillen för grafisk profil föra över färger, typsnitt och logotypregler till en JSON-fil, kontrollera kontrasten och få frågor om det som saknas i manualen. Kommunikationsavdelningen granskar och godkänner profilen. Samma fil kan sedan läsas av skillsen för presentationsdesign, dokumentdesign, infografik och flera andra visuella skills, utan att instruktionerna för hur en bra presentation eller rapport byggs upp behöver skrivas om. Skillen för grafisk profil kan också exportera profilen till en PowerPoint-mall, Word-formatmallar och stilfiler för webb och diagram. När ingen profil finns använder de visuella skillsen ett neutralt designuttryck. Genomgången hittade ingen skill som innehåller en verklig organisations färger, typsnitt eller logotyp. Exemplen använder den fiktiva kommunen Exempelkommun.
 
-Det som är byggt är dock inte detsamma som det som är prövat. Profilformatet, kontrollerna och exporterna finns, och skillen för grafisk profil har testats separat med Skillverkets testfall. Hur profilen fungerar tillsammans med andra visuella skills har inte testats systematiskt, och inte heller hur kombinationen fungerar i Microsoft 365 Copilot eller andra AI-miljöer. Skillverkets profil i JSON och Microsofts Brand Kit är olika lösningar som bygger på en liknande princip. Profilen kan ge en mall och värden att lägga in i ett Brand Kit, men den är inget Brand Kit.
+Det som är byggt är dock inte detsamma som det som är prövat. Profilformatet, kontrollerna och exporterna finns. Skillen för grafisk profil har också testats separat. I Skillverkets [breda körning med Claude Sonnet i december 2026](testresultat:2026-12-11-sonnet-alla-skills-data.md) klarade den 12 av 13 testfall. Ett fall räknas som godkänt när svaret klarar alla automatiska kontroller, uppfyller minst 80 procent av de förväntade beteendena och inte innehåller något förbjudet beteende, bedömt av en AI-modell. I testet lästes bara skillens instruktioner, och skripten kördes inte. Resultatet säger därför inget om hur profilen fungerar tillsammans med andra visuella skills, vilket inte har testats systematiskt, och inte heller om hur kombinationen fungerar i Microsoft 365 Copilot eller andra AI-miljöer. Skillverkets profil i JSON och Microsofts Brand Kit är olika lösningar som bygger på en liknande princip. Profilen kan ge en mall och värden att lägga in i ett Brand Kit, men den är inget Brand Kit.
 
 Genomgången visar också var uppdelningen kan bli tydligare. Allmänna råd om kontrast och färgval upprepas i flera skills och skulle kunna samlas på ett ställe. Några skills som inte är visuella, som rapportskrivning, frågar efter organisationens grafiska profil utan att hänvisa till skillen för grafisk profil. Inga ändringar har gjorts i skillsen inom ramen för den här artikeln.
 
