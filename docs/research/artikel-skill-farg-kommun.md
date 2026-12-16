@@ -66,7 +66,7 @@ Kontrollerat mot Microsofts dokumentation i två omgångar, först en genomgång
 - `grafisk-profil` samlar profilen; `skillverket_design.theme()` lägger profilen över ett neutralt designuttryck.
 - `dokumentdesign`: "Organisationens mall eller profil går före skillens egna designuttryck."
 - `presentationsdesign`: ber användaren öppna mallen eller välja Brand Kit innan något skapas i PowerPoint.
-- Möjliga förbättringar, inte genomförda: kontrast- och färgråd upprepas i flera skills; `rapportskrivning` frågar efter grafisk profil utan att hänvisa till `grafisk-profil`; `statistikvisualisering` saknar `grafisk-profil` i `related`; flera skills hänvisar till `visuell-kommunikation`, som bara finns i färdplanen; två versioner av `designuttryck.md` skiljer sig åt.
+- Möjliga förbättringar vid genomgången: kontrast- och färgråd upprepas i flera skills; `rapportskrivning` frågar efter grafisk profil utan att hänvisa till `grafisk-profil`; `statistikvisualisering` saknar `grafisk-profil` i `related`; flera skills hänvisar till `visuell-kommunikation`, som bara finns i färdplanen; två versioner av `designuttryck.md` skiljer sig åt. Hänvisningarna rättades 2026-12-16, se nedan.
 
 ## Redigering efter extern granskning (2026-12-16)
 
@@ -97,3 +97,12 @@ Möjlig förbättring av skills, inte genomförd: `grafisk-profil` och övriga v
 - `docs/bidra/anpassa-skill.md` nämner "egna mallar, grafisk profil och terminologi" som skäl att göra en lokal variant av en skill. Artikeln argumenterar för att grafisk profil och mallar i stället tillförs separat med `grafisk-profil`. Guiden bör efter publicering hänvisa till artikeln och till `grafisk-profil`, så att en lokal kopia av skillen inte blir förstahandsvalet för visuell anpassning.
 - `docs/skillstandard.md` §11 (Visuella skills) kan länka till artikeln som bakgrund till uppdelningen mellan metodskills, produktionsskills och grafisk profil.
 - Båda ändringarna kräver att artikeln är publicerad, och att artikeln om kunskapspaket är publicerad före den.
+
+## Småfix i skills efter genomgången (2026-12-16)
+
+Med författarens godkännande rättades hänvisningarna som genomgången hittade, och artikelns stycke om förbättringsbehov uppdaterades:
+
+- `statistikvisualisering` 0.1.2: `related` pekar på `grafisk-profil` i stället för den planerade `visuell-kommunikation`.
+- `tillganglighetsgranskning` 0.1.2, `lattlast` 0.1.1 och `kommunikationsplanering` 0.1.1: `visuell-kommunikation` ersatt med `visuell-kommunikationsstrategi` (i `kommunikationsplanering` även i SKILL.md; i referensfilen för tillgänglighetsgranskning togs hänvisningen bort eftersom den gällde diagramval).
+- `rapportskrivning` 0.1.2: hänvisar till `grafisk-profil` i arbetsgången och i `related`.
+- Inte åtgärdat: de upprepade råden om kontrast och färgval, och de två versionerna av `designuttryck.md`. De två filerna har olika syften (val av uttryck i strategin respektive presentationsdesign) och säger samma sak om att profilen ersätter färger och typsnitt, så skillnaden är avsiktlig snarare än en motsägelse.
