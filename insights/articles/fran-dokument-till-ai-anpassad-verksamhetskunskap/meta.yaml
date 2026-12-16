@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: CC-BY-4.0
-status: draft
-published: 2026-12-15
+status: published
+published: 2026-12-16
 authors: [anders-barane]
 type: perspektiv
 topics: [kunskapshantering, offentlig-sektor, oppna-standarder, styrning, agent-skills]
@@ -38,10 +38,4 @@ sources:
   - {id: "kk", citation: {sv: "Barane, A. (2026). knowledge-kit, version 0.1.9. GitHub (läst 2026-12-15).", en: "Barane, A. (2026). knowledge-kit, version 0.1.9. GitHub (accessed 2026-12-15)."}, url: "https://github.com/baraninja/knowledge-kit", kind: "ovrigt", note: {sv: "Författarens eget projekt. Apache-2.0.", en: "The author's own project. Apache-2.0."}}
   - {id: "kpt", citation: {sv: "Barane, A. (2026). knowledge-package-template, mallversion 0.4.2. GitHub (läst 2026-12-15).", en: "Barane, A. (2026). knowledge-package-template, template version 0.4.2. GitHub (accessed 2026-12-15)."}, url: "https://github.com/baraninja/knowledge-package-template", kind: "ovrigt", note: {sv: "Författarens eget projekt. CC0 1.0.", en: "The author's own project. CC0 1.0."}}
 changelog:
-  - {date: 2026-12-15, change: {sv: Första utkast., en: First draft.}}
-  - {date: 2026-12-15, change: {sv: Andra bearbetning med bredare tes, arkitektur i fyra lager, en uppgifts livscykel, organisationsperspektiv och utvecklat testförslag., en: Second revision with a broader thesis, a four-layer architecture, the life cycle of a fact, an organisational perspective and an expanded test design.}}
-  - {date: 2026-12-15, change: {sv: Ny dramaturgi med ett tänkt exempel från Tasjkent som röd tråd, ny titel och ingress., en: New narrative structure with a hypothetical example from Tashkent as a common thread, new title and summary.}}
-  - {date: 2026-12-15, change: {sv: Slutbearbetning inför publicering med kortare ingress, skärpta formuleringar och faktagranskning., en: Final edit before publication with a shorter summary, tightened wording and fact-check.}}
-  - {date: 2026-12-16, change: {sv: Tydligare tes om kunskap som självständig resurs, koppling till artikeln om verksamhetskompetens, förkortning med cirka tio procent, ny figur 1 med lönekravet för sjuksköterskor och förtydligad försöksdesign., en: Clearer thesis on knowledge as a resource in its own right, link to the article on organisational expertise, shortened by about ten percent, new Figure 1 with the salary requirement for nurses and a clarified test design.}}
-  - {date: 2026-12-16, change: {sv: Språklig slutbearbetning av båda språkversionerna och preciserad beskrivning av lönekravet för sjuksköterskor under legitimation., en: Final language edit of both versions and a more precise description of the salary requirement for nurses working towards a licence.}}
-  - {date: 2026-12-16, change: {sv: Preciserad beskrivning av förhållandet mellan kunskapspaket och RAG, rättat steg 1 i figur 4 (SCB publicerar medianlönen) och språkliga justeringar i den engelska versionen., en: More precise description of how knowledge packages relate to RAG, a correction to step 1 in figure 4 (Statistics Sweden publishes the median wage) and language adjustments to the English version.}}
+  - {date: 2026-12-16, change: {sv: Publicerad., en: Published.}}
