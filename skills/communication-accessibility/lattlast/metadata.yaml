@@ -1,5 +1,5 @@
 id: lattlast
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Lättläst svenska
   en: Easy-to-read Swedish
@@ -37,12 +37,13 @@ platforms:
   m365-copilot: paketerad
 sources: [mtm-att-skriva-lattlast, mtm-lattlast, spraklagen-2009-600, klarsprak-isof, forvaltningslagen-2017-900, dos-lagen-2018-1937, digg-digital-tillganglighet, wcag-2-2]
 upstream: []
-related: [klarsprak, malgruppsanpassning, tillganglighetsgranskning, kommunikationsplanering, visuell-kommunikation]
+related: [klarsprak, malgruppsanpassning, tillganglighetsgranskning, kommunikationsplanering, visuell-kommunikationsstrategi]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: 2026-12-16, change: "Hänvisning till visuell-kommunikationsstrategi i stället för den planerade skillen visuell-kommunikation."}
   - {version: 0.1.0, date: 2026-12-11, change: "Status funktionellt testad: 10 av 11 testfall godkända (91 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:sonnet. Kontrollbedömning av ett urval med claude-cli:opus gav samma resultat. Se tests/results/2026-12-11-skill.json, docs/testresultat/2026-12-11-sonnet-alla-skills.md och docs/testresultat/2026-12-11-kontrollbedomning-opus.md."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

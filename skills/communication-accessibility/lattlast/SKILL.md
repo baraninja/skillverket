@@ -4,7 +4,7 @@ description: Skriver och granskar lättläst svenska för offentlig sektor enlig
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 

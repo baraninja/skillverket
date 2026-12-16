@@ -1,5 +1,5 @@
 id: statistikvisualisering
-version: 0.1.1
+version: 0.1.2
 name:
   sv: Statistikvisualisering och diagramval
   en: Statistical visualisation and chart choice
@@ -39,13 +39,14 @@ platforms:
   m365-copilot: paketerad
 sources: [uk-analysis-function-guidance, uk-af-colours-in-charts, wcag-2-2, myndigheternas-skrivregler, dos-lagen-2018-1937, spraklagen-2009-600, kolada-api-v3]
 upstream: []
-related: [statistisk-analys, kartvisualisering, tillganglighetsgranskning, presentationsdesign, rojanderiskbedomning, malgruppsanpassning, visuell-kommunikation, nyckeltalsanalys, prognosmetodik, avancerade-diagram, dashboarddesign, excel-rapport, visuell-granskning, infografik]
+related: [statistisk-analys, kartvisualisering, tillganglighetsgranskning, presentationsdesign, rojanderiskbedomning, malgruppsanpassning, grafisk-profil, nyckeltalsanalys, prognosmetodik, avancerade-diagram, dashboarddesign, excel-rapport, visuell-granskning, infografik]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.2, date: 2026-12-16, change: "Hänvisning till grafisk-profil i stället för den planerade skillen visuell-kommunikation."}
   - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 11 av 12 testfall godkända (92 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:sonnet. Kontrollbedömning av ett urval med claude-cli:opus gav samma resultat. Se tests/results/2026-12-11-skill.json, docs/testresultat/2026-12-11-sonnet-alla-skills.md och docs/testresultat/2026-12-11-kontrollbedomning-opus.md."}
   - {version: 0.1.1, date: 2026-12-08, change: "Hänvisningar till de visuella produktionsskillsen."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

@@ -647,7 +647,7 @@ def validate(rep) -> None:
                 rep.err(w, "varje källa behöver id och citation")
             if s.get("kind") not in kinds:
                 rep.err(w, f"källan {s.get('id')}: kind måste vara en av {sorted(kinds)}")
-            if not (s.get("url") or s.get("doi")):
+            if s.get("kind") != "bok" and not (s.get("url") or s.get("doi")):
                 rep.warn(w, f"källan {s.get('id')} saknar url eller doi")
             for field in ("citation", "note"):
                 v = s.get(field)

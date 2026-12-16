@@ -4,7 +4,7 @@ description: Stödjer skrivandet av rapporter i offentlig verksamhet – disposi
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.1
+  version: 0.1.2
   language: sv
 ---
 
@@ -32,7 +32,7 @@ Hjälper dig att skriva rapporter som är lätta att läsa, där slutsatserna f�
 
 ### 1. Klargör läsare, syfte och format
 
-Vem läser och vad ska de göra med rapporten (besluta, lära, följa upp, informera sig)? Vilken omfattning passar? Finns organisationens rapportmall och grafiska profil? Välj format:
+Vem läser och vad ska de göra med rapporten (besluta, lära, följa upp, informera sig)? Vilken omfattning passar? Finns organisationens rapportmall och grafiska profil (se `grafisk-profil`)? Välj format:
 
 | Behov | Format |
 |---|---|

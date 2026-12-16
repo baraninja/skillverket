@@ -4,7 +4,7 @@ description: Tar fram kommunikationsplaner för offentlig verksamhet – syfte, 
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 
@@ -20,7 +20,7 @@ Hjälper dig att planera kommunikation som når rätt mottagare med begripliga b
 - Planering av sociala medier i tjänsten.
 - Grundstruktur för kriskommunikation, som utgångspunkt för organisationens krisplan.
 
-**Inte för:** själva texterna i detalj (`klarsprak`, `malgruppsanpassning`, `lattlast`), intern kommunikation som egen strategi (`internkommunikation`), operativ kriskommunikation under en pågående kris – följ organisationens krisledningsplan och MCF:s stöd – samt riskbedömning inför kris (`risk-och-sarbarhetsanalys`), intressentanalys i djupet (`intressentanalys`), förändringsarbete med människor (`forandringsledning`), presentationsmaterial (`presentationsdesign`), visuell kommunikation (`visuell-kommunikation`).
+**Inte för:** själva texterna i detalj (`klarsprak`, `malgruppsanpassning`, `lattlast`), intern kommunikation som egen strategi (`internkommunikation`), operativ kriskommunikation under en pågående kris – följ organisationens krisledningsplan och MCF:s stöd – samt riskbedömning inför kris (`risk-och-sarbarhetsanalys`), intressentanalys i djupet (`intressentanalys`), förändringsarbete med människor (`forandringsledning`), presentationsmaterial (`presentationsdesign`), visuell kommunikation (`visuell-kommunikationsstrategi`).
 
 ## Grundregler
 

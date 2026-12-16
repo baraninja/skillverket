@@ -33,7 +33,7 @@
 | Nyckeltalsanalys och benchmarking | `nyckeltalsanalys` | 0.1.0 | Funktionellt testad | 1–3 | medel | 12 |
 | Prognosmetodik | `prognosmetodik` | 0.1.1 | Funktionellt testad | 1–3 | medel | 12 |
 | Röjandekontroll av statistik | `rojanderiskbedomning` | 0.1.1 | Funktionellt testad | 1–3 | hog | 16 |
-| Statistikvisualisering och diagramval | `statistikvisualisering` | 0.1.1 | Funktionellt testad | 1–3 | lag | 12 |
+| Statistikvisualisering och diagramval | `statistikvisualisering` | 0.1.2 | Funktionellt testad | 1–3 | lag | 12 |
 | Statistisk analys | `statistisk-analys` | 0.1.1 | Funktionellt testad | 2–3 | medel | 14 |
 | Svenska offentliga datakällor | `svenska-datakallor` | 0.1.1 | Funktionellt testad | 1–3 | lag | 12 |
 
@@ -71,12 +71,12 @@
 | Skill | Id | Version | Status | Nivå | Risk | Testfall |
 |---|---|---|---|---|---|---|
 | Klarspråk | `klarsprak` | 0.2.0 | Funktionellt testad | 1–2 | lag | 14 |
-| Kommunikationsplanering | `kommunikationsplanering` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
+| Kommunikationsplanering | `kommunikationsplanering` | 0.1.1 | Funktionellt testad | 1–1 | lag | 11 |
 | Ledningssammanfattning | `ledningssammanfattning` | 0.1.0 | Funktionellt testad | 2–2 | lag | 11 |
-| Lättläst svenska | `lattlast` | 0.1.0 | Funktionellt testad | 1–2 | lag | 13 |
+| Lättläst svenska | `lattlast` | 0.1.1 | Funktionellt testad | 1–2 | lag | 13 |
 | Målgruppsanpassning | `malgruppsanpassning` | 0.2.0 | Funktionellt testad | 1–2 | lag | 14 |
-| Rapportskrivning | `rapportskrivning` | 0.1.1 | Funktionellt testad | 1–2 | lag | 11 |
-| Tillgänglighetsgranskning | `tillganglighetsgranskning` | 0.1.1 | Funktionellt testad | 2–3 | lag | 14 |
+| Rapportskrivning | `rapportskrivning` | 0.1.2 | Funktionellt testad | 1–2 | lag | 11 |
+| Tillgänglighetsgranskning | `tillganglighetsgranskning` | 0.1.2 | Funktionellt testad | 2–3 | lag | 14 |
 
 ## HR och kompetensförsörjning
 

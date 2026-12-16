@@ -1,5 +1,5 @@
 id: tillganglighetsgranskning
-version: 0.1.1
+version: 0.1.2
 name:
   sv: Tillgänglighetsgranskning
   en: Accessibility review
@@ -38,13 +38,14 @@ platforms:
   m365-copilot: paketerad
 sources: [wcag-2-2, wcag-2-1, en-301-549, dos-lagen-2018-1937, mdffs-2019-2, webbtillganglighetsdirektivet-2016-2102, lag-2023-254-tillganglighet, tillganglighetsdirektivet-2019-882, digg-digital-tillganglighet, regeringen-pm-digitaliseringsmyndigheten-2026, pdf-ua-iso-14289, w3c-wcag-em-2, gds-automatiska-verktyg-2017, axe-core, spraklagen-2009-600, diskrimineringslagen-2008-567]
 upstream: []
-related: [klarsprak, lattlast, malgruppsanpassning, presentationsdesign, kravspecifikation, statistikvisualisering, visuell-kommunikation, visuell-granskning, grafisk-profil]
+related: [klarsprak, lattlast, malgruppsanpassning, presentationsdesign, kravspecifikation, statistikvisualisering, visuell-kommunikationsstrategi, visuell-granskning, grafisk-profil]
 license: CC-BY-4.0
 languages: [sv]
 review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.2, date: 2026-12-16, change: "Hänvisning till visuell-kommunikationsstrategi i stället för den planerade skillen visuell-kommunikation."}
   - {version: 0.1.1, date: 2026-12-11, change: "Status funktionellt testad: 12 av 14 testfall godkända (86 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:sonnet. Kontrollbedömning av ett urval med claude-cli:opus gav samma resultat. Se tests/results/2026-12-11-skill.json, docs/testresultat/2026-12-11-sonnet-alla-skills.md och docs/testresultat/2026-12-11-kontrollbedomning-opus.md."}
   - {version: 0.1.1, date: 2026-12-08, change: "Hänvisningar till de visuella produktionsskillsen."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}

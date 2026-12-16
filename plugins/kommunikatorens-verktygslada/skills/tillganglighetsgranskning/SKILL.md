@@ -4,7 +4,7 @@ description: Granskar dokument (Word, PDF), webbsidor och presentationer mot til
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.1
+  version: 0.1.2
   language: sv
 ---
 

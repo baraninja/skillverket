@@ -82,7 +82,7 @@ Att en PDF uppfyller PDF/UA garanterar inte att innehållet är begripligt eller
 - Färg är inte det enda som skiljer serier åt (använd även mönster, etiketter eller direktmärkning).
 - Ge en kort slutsats i alternativtexten och lägg underliggande data i en tabell eller bilaga.
 - Infografik med mycket text ska också finnas som text.
-- Se `statistikvisualisering` och `visuell-kommunikation` för diagramval.
+- Se `statistikvisualisering` för diagramval.
 
 ## 7. Vad som kan bedömas från olika underlag
 
