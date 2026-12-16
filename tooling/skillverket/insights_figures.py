@@ -136,21 +136,21 @@ def improvement_cycle(lang: str) -> str:
 def fact_anatomy(lang: str) -> str:
     """En uppgift i ett kunskapspaket: påståendet och de fyra slags uppgifter som följer med det."""
     sv = lang == "sv"
-    claim = ("Påskdagen är söndagen närmast efter den fullmåne som" if sv else "Easter Day is the Sunday after the full moon that falls")
-    claim2 = ("infaller på eller närmast efter den 21 mars." if sv else "on or next after 21 March (Swedish Public Holidays Act).")
-    parts = ([("Källa", ["käll-ID och utgivare", "plats: 2 §", "ordagrant citat"]),
+    claim = ("Sjuksköterskor med utländsk examen som håller på att" if sv else "Nurses with a foreign degree who are becoming licensed")
+    claim2 = ("bli legitimerade behöver minst 75 % av medianlönen." if sv else "in Sweden need at least 75% of the median wage.")
+    parts = ([("Källa", ["Migrationsverket", "plats: undantag", "ordagrant citat"]),
               ("Kontroll mot källan", ["stöds helt, delvis, inte", "kontrollerad datum", "av agent eller människa"]),
               ("Tid", ["gäller från och till", "kontrollera igen senast", "iakttagen datum"]),
               ("Mänsklig granskning", ["Stämmer, Fel eller Oklart", "gäller just denna version", "ändras den: ny granskning"])] if sv else
-             [("Source", ["source ID and publisher", "location: section 2", "verbatim quote"]),
+             [("Source", ["Migration Agency", "location: exemptions", "verbatim quote"]),
               ("Check against source", ["fully, partly, not supported", "date checked", "by AI agent or human"]),
               ("Time", ["valid from and to", "recheck by", "date observed"]),
               ("Human review", ["Correct, Wrong or Unclear", "for this version only", "changed: review again"])])
     out = [_DEFS]
-    out.append(_box(150, 20, 420, 92, "var(--surface)", "var(--brand)", 14, 'stroke-width="2"'))
-    out.append(_text(170, 46, "Uppgift: datum-paskdagen" if sv else "Fact: datum-paskdagen", 13, 650, "var(--brand)", "start"))
-    out.append(_text(170, 72, claim, 13.5, 500, "var(--ink)", "start"))
-    out.append(_text(170, 92, claim2, 13.5, 500, "var(--ink)", "start"))
+    out.append(_box(120, 20, 480, 92, "var(--surface)", "var(--brand)", 14, 'stroke-width="2"'))
+    out.append(_text(140, 46, "Uppgift: lonekrav-sjukskoterska" if sv else "Fact: lonekrav-sjukskoterska", 13, 650, "var(--brand)", "start"))
+    out.append(_text(140, 72, claim, 13.5, 500, "var(--ink)", "start"))
+    out.append(_text(140, 92, claim2, 13.5, 500, "var(--ink)", "start"))
     fills = ["var(--sage-soft)", "var(--ochre-soft)", "var(--info-soft)", "var(--surface-2)"]
     for i, ((h, lines), f) in enumerate(zip(parts, fills)):
         x = 12 + i * 176

@@ -184,3 +184,35 @@ Nettot är cirka 90 ord mer på svenska och 100 på engelska, ungefär två proc
 - Figur 2 nämnde OpenFisca utan källa. Åtgärdat 2026-12-16: OpenFisca Documentation (openfisca.org/doc) finns i källregistret och citeras i brödtexten bredvid Catala.
 - Artikeln är cirka 4 800 ord (24 minuters läsning).
 - Före publicering behöver `status` sättas till `published` och `published` till publiceringsdagen.
+
+## Avgränsad slutbearbetning 2026-12-16
+
+**Tes.** Inledningen säger nu uttryckligen att verksamhetskunskap bör kunna förvaltas som en självständig organisatorisk resurs, oberoende av AI-modell, leverantör och användningsområde: modeller byts ut, medan kunskap, källor och granskningsarbete kan leva vidare. Ingressen nämner samma sak kort. Avsnittet om lagren hänvisar tillbaka till tesen i stället för att formulera en ny princip.
+
+**Koppling till förra artikeln.** Ett nytt stycke i avsnittet "Ett problem som många delar" säger att Agent Skills beskriver hur arbetet ska utföras och att kunskapspaket ger de sakuppgifter arbetet bygger på. De två kompletterar varandra, med rådgivaren som exempel.
+
+**Förkortning.** Brödtexten är cirka 10 procent kortare på svenska (från 4 738 till 4 247 ord, utan frontmatter) och cirka 9 procent på engelska (från 5 245 till 4 786 ord). Strukna eller förenklade delar:
+- **Inledningen:** detaljer om legitimationsvägen (teoretisk och praktisk del av provet, nivå C1, kompletterande utbildning) och frågan om en kortare väg.
+- **Delmi:** en upprepad mening om generell orientering, ur policy briefen. Policy briefen citeras fortfarande.
+- **Barnett:** detaljen om metadata.
+- **Lagren:** listan över de fyra lagren är skriven som löptext.
+- **Nyttorna:** portabilitet och rådighet är sammanslagna.
+- **Övrigt:** förkortade livscykelsteg, upphovsrättsstycket, utvärderingslistan och delar av avslutningen.
+
+Reservationerna om Delmi, sakkunnig granskning, informationsklassning och förvaltningskostnader är kvar.
+
+**Figur 1** visar nu uppgiften om att 75 procent av medianlönen räcker för sjuksköterskor med utländsk examen under legitimation. Uppgiften kontrollerades 2026-12-16 mot Migrationsverkets sida (källan mv-anstalld). Där står att den som omfattas av undantagen "måste lönen vara minst 75 procent av medianlönen i Sverige vid tidpunkten för ansökan", och att undantaget gäller "Läkare, tandläkare och sjuksköterskor med utländsk examen som håller på att bli legitimerade i Sverige" (under "Vissa vårdyrken"). Bildtexten säger att exemplet är konstruerat för artikeln. Det finns inte som fil i något publicerat paket.
+
+**Försöksdesign.** Strukturen beskrivs nu som uppdelning och formulering. Ett mellanvillkor föreslås där varje uppgift ges med sitt ordagranna citat ur källan, så att uppdelning kan skiljas från ändrad ordalydelse. Förbehållet är att citaten innehåller mindre text än källavsnitten. Texten säger också att ett fullständigt försöksprotokoll behöver tas fram separat.
+
+**Metadata.** AI-redovisningen beskriver nu bearbetningen i flera omgångar och kontrollen av figur 1. Ändringsloggen har fått en ny post, och läsdatumet för mv-anstalld är uppdaterat till 2026-12-16.
+
+**Kontroller:**
+- validate ger 0 fel och pytest 304 passerade.
+- Samma 28 källhänvisningar och 12 rubriker finns i båda språken.
+- Figur 1 är granskad i ljust och mörkt läge och i mobilbredd.
+- Inget "vi" eller "we" förekommer utanför citat.
+
+**Kvarstår:**
+- Texten i figurerna är liten i mobil.
+- Status är fortfarande `draft`.
