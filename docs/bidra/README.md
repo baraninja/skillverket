@@ -7,7 +7,7 @@ Skillverket utvecklas gemensamt. Guiderna nedan kompletterar [CONTRIBUTING.md](.
 | [Ditt första bidrag](forsta-bidraget.md) | komma igång, oavsett bakgrund |
 | [Bidra utan att programmera](utan-programmering.md) | bidra med verksamhetskunskap, granskning, källor eller testresultat |
 | [Utveckla en ny skill](ny-skill.md) | skriva en skill från början |
-| [Anpassa en befintlig skill](anpassa-skill.md) | förbättra en skill eller göra en lokal variant |
+| [Anpassa en befintlig skill](anpassa-skill.md) | förbättra en skill, anpassa den till din organisation utan att kopiera den, eller göra en lokal variant |
 | [Testa en skill](testa-skill.md) | köra testfall, rapportera plattformstester |
 | [Dela skills från din organisation](dela-fran-organisation.md) | bidra med färdigheter som er kommun, region eller myndighet tagit fram |
 
