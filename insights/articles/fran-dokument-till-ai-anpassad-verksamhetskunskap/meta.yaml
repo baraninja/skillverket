@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: CC-BY-4.0
-status: draft
-published: 2026-12-15
+status: published
+published: 2026-12-16
 authors: [anders-barane]
 type: perspektiv
 topics: [kunskapshantering, offentlig-sektor, oppna-standarder, styrning, agent-skills]
@@ -45,3 +45,4 @@ changelog:
   - {date: 2026-12-16, change: {sv: Tydligare tes om kunskap som självständig resurs, koppling till artikeln om verksamhetskompetens, förkortning med cirka tio procent, ny figur 1 med lönekravet för sjuksköterskor och förtydligad försöksdesign., en: Clearer thesis on knowledge as a resource in its own right, link to the article on organisational expertise, shortened by about ten percent, new Figure 1 with the salary requirement for nurses and a clarified test design.}}
   - {date: 2026-12-16, change: {sv: Språklig slutbearbetning av båda språkversionerna och preciserad beskrivning av lönekravet för sjuksköterskor under legitimation., en: Final language edit of both versions and a more precise description of the salary requirement for nurses working towards a licence.}}
   - {date: 2026-12-16, change: {sv: Preciserad beskrivning av förhållandet mellan kunskapspaket och RAG, rättat steg 1 i figur 4 (SCB publicerar medianlönen) och språkliga justeringar i den engelska versionen., en: More precise description of how knowledge packages relate to RAG, a correction to step 1 in figure 4 (Statistics Sweden publishes the median wage) and language adjustments to the English version.}}
+  - {date: 2026-12-16, change: {sv: Publicerad., en: Published.}}
