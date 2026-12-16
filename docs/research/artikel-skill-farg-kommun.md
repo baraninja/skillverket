@@ -25,7 +25,7 @@ Kontrollerat mot Microsofts dokumentation i två omgångar, först en genomgång
 | Varumärkesansvariga delar skills genom Brand Kit; Brand Kit och skills kan kombineras | Verifierad | Support, brand skill |
 | Personliga och organisationsgemensamma skills | Verifierad (används inte i artikeln) | Support, PowerPoint skills; deploy organization skills |
 | Strikt efterlevnad begränsar layouter; användare kan inte ändra | Verifierad | Support, manage Brand kit template settings (aug 2026) |
-| Instruktioner i talaranteckningar läses vid varje ny presentation | Verifierad som funktion. Namnet "Note Steering" har inte hittats hos Microsoft och används inte | Samma |
+| Instruktioner i talaranteckningar läses vid varje ny presentation | Verifierad. Rättat 2026-12-16: Microsoft kallar funktionen *note steering* ("Note instructions (note steering)") på sidan om mallinställningar. Nämns nu i artikeln | Samma |
 | Copilot utgår i första hand från exempelbilder, bildbakgrunder bara när de inte räcker | Verifierad | Support, keep your presentation on brand (nov 2026) |
 | Record a skill | Verifierad (används inte i artikeln) | Support, record a skill |
 | SKILL.md och agentskills.io-formatet i Copilot Chat och PowerPoint | Verifierad | Support, create and edit skills; PowerPoint skills |
@@ -42,7 +42,7 @@ Kontrollerat mot Microsofts dokumentation i två omgångar, först en genomgång
 5. Särskilda villkor för EU, EU Data Boundary och språk för Brand Kit och skills. Inget hittat.
 6. Uppgiften om högst 40 layouter i en mall finns bara i andrahandskällor.
 7. Microsofts sidor anger olika plattformar (Windows, Mac, webb, iPad, iPhone, Android) för samma funktioner.
-8. En sida råder att vägledande innehåll ska ligga utanför mallen, en annan beskriver instruktioner i talaranteckningar. Sannolikt olika saker (platshållartext respektive anteckningar), men inte klarlagt.
+8. Sidan om att hålla presentationen enligt profilen råder att instruerande innehåll ska ligga utanför mallen och att platshållartext inte tolkas som instruktioner. Sidan om mallinställningar beskriver instruktioner i talaranteckningar (note steering). Det gäller olika delar av mallen (bildinnehåll respektive anteckningar), men sidorna hänvisar inte till varandra.
 
 ## Användarerfarenheter
 
@@ -67,3 +67,19 @@ Kontrollerat mot Microsofts dokumentation i två omgångar, först en genomgång
 - `dokumentdesign`: "Organisationens mall eller profil går före skillens egna designuttryck."
 - `presentationsdesign`: ber användaren öppna mallen eller välja Brand Kit innan något skapas i PowerPoint.
 - Möjliga förbättringar, inte genomförda: kontrast- och färgråd upprepas i flera skills; `rapportskrivning` frågar efter grafisk profil utan att hänvisa till `grafisk-profil`; `statistikvisualisering` saknar `grafisk-profil` i `related`; flera skills hänvisar till `visuell-kommunikation`, som bara finns i färdplanen; två versioner av `designuttryck.md` skiljer sig åt.
+
+## Redigering efter extern granskning (2026-12-16)
+
+Riktad redigeringsomgång på samma branch. Ändringar i artikeln:
+
+- Kombinerbarhet lyfts fram efter de fyra byggstenarna och som första fördel ("Stöd efter uppgift").
+- Nytt stycke i inledningen om att generisk inte betyder enkel. Meningen "Att en skill är generisk betyder inte att resultatet behöver vara det" används i det nya avsnittet *Anpassa utan att bygga om* och i avslutningen.
+- Kommunexemplet: gemensamt kunskapspaket om nationell reglering plus lokalt reglemente, verksamhetsdata och ekonomi. Stycke om att gemensamma metoder inte ger standardiserade slutsatser. Figur 2 visar nu lokala underlag och olika staplar per kommun.
+- "påverkas bara en byggsten" ersatt med en nyanserad formulering. Testpunkten säger att modularitet förenklar men inte ersätter kvalitetssäkring. Två överlappande fördelspunkter slogs ihop.
+- Prioritering vid motstridiga instruktioner: garanterar inte efterlevnad, behöver prövas i den AI-miljö där kombinationen används. Rekommenderad prioriteringsprincip i tre punkter.
+- Tillgänglighet: preciserat mot Diggs rättsliga vägledning och lagen (2018:1937). Lagen gäller digital service via webbplatser och mobilappar, inklusive dokument som publiceras där och intranät utformade som informationswebbplatser; interna ärendehanteringssystem räknas inte som intranät. Kravnivån är EN 301 549 (WCAG 2.1 AA). Artikeln säger att en kontrastkontroll inte gör ett material tillgängligt eller uppfyller alla rättsliga krav.
+- Skillverket: konkret flöde från grafisk manual till JSON-profil som läses av flera visuella skills (11 visuella skills hänvisar till profilen). Status: profilformat, kontroller och exporter finns; `grafisk-profil` testad på egen hand (2026-12-11, 12 av 13 testfall med Sonnet); kombinationer med andra skills och i Copilot inte testade. JSON-profilen och Brand Kit beskrivs som olika implementationer.
+- Designbibliotek: "behöver inte börja från noll". Förslaget om visuellt berättande togs bort eftersom det täcks av `presentationsdesign` (storyline), `webbpresentation` (scrollytelling) och `visuell-kommunikationsstrategi`. Förslaget om AI-anpassning av grafiska manualer togs bort eftersom `grafisk-profil` redan gör det. Kvar: granskning av PowerPoint-mallar inför AI-användning (exempelbilder, platshållare, talaranteckningar), som inte täcks av `presentationsforbattring` eller `visuell-granskning` (de granskar presentationer, inte mallar), och en samlad beskrivning av hur visuella skills kombineras.
+- Avslutningen omskriven enligt granskningens förslag.
+
+Möjlig förbättring av skills, inte genomförd: `grafisk-profil` och övriga visuella skills saknar testfall där flera skills kombineras.

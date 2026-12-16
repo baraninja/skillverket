@@ -710,41 +710,46 @@ def building_blocks(lang: str) -> str:
 
 
 def three_municipalities(lang: str) -> str:
-    """Tre fiktiva kommuner använder samma metod- och designskill men får resultat i sina egna profiler."""
+    """Tre fiktiva kommuner delar metod, nationell kunskap och design men har egna lokala underlag och profiler."""
     sv = lang == "sv"
     out = [_DEFS]
-    out.append(_box(20, 92, 220, 120, "var(--sage-soft)", "var(--line-strong)", 12))
-    shared = (["Gemensamt", "metodskill: konsekvensanalys", "kunskapspaket: regler och källor", "designskill: presentationsdesign"] if sv else
-              ["Shared", "method skill: impact assessment", "knowledge package: rules, sources", "design skill: presentation design"])
-    out.append(_text(130, 120, shared[0], 14, 700))
+    out.append(_box(12, 92, 240, 120, "var(--sage-soft)", "var(--line-strong)", 12))
+    shared = (["Gemensamt", "metodskill: konsekvensanalys", "kunskapspaket: nationell reglering", "designskill: presentationsdesign"] if sv else
+              ["Shared", "method skill: impact assessment", "knowledge package: national rules", "design skill: presentation design"])
+    out.append(_text(132, 120, shared[0], 14, 700))
     for i, s in enumerate(shared[1:]):
-        out.append(_text(130, 146 + i * 21, s, 11.5, 500, "var(--ink-2)"))
-    profs = [("Kommun A" if sv else "Municipality A", "var(--petrol)", "var(--sage-soft)"),
-             ("Kommun B" if sv else "Municipality B", "var(--ochre)", "var(--ochre-soft)"),
-             ("Kommun C" if sv else "Municipality C", "var(--info)", "var(--info-soft)")]
-    for i, (name, col, soft) in enumerate(profs):
+        out.append(_text(132, 146 + i * 21, s, 11.5, 500, "var(--ink-2)"))
+    profs = [("Kommun A" if sv else "Municipality A", "var(--petrol)", "var(--sage-soft)", (18, 28, 12)),
+             ("Kommun B" if sv else "Municipality B", "var(--ochre)", "var(--ochre-soft)", (26, 14, 22)),
+             ("Kommun C" if sv else "Municipality C", "var(--info)", "var(--info-soft)", (12, 20, 30))]
+    for i, (name, col, soft, bars) in enumerate(profs):
         y = 20 + i * 96
-        out.append(_arrow(242, 152, 300, y + 40))
-        out.append(_box(304, y + 14, 170, 52, "var(--surface)", "var(--line-strong)", 10))
-        out.append(_text(389, y + 36, ("Profil: " if sv else "Profile: ") + name, 12.5, 650))
-        out.append(f'<circle cx="352" cy="{y + 52}" r="6" fill="{col}"/><circle cx="370" cy="{y + 52}" r="6" fill="{soft}" stroke="var(--line-strong)"/>')
-        out.append(_text(384, y + 56, "Aa", 12, 700, "var(--ink-2)", "start"))
-        out.append(_arrow(478, y + 40, 532, y + 40))
-        # miniatyrbild
-        out.append(_box(538, y + 4, 150, 74, "var(--surface)", "var(--line-strong)", 6))
-        out.append(f'<rect x="538" y="{y + 4}" width="150" height="16" rx="6" fill="{col}"/>')
-        out.append(f'<rect x="548" y="{y + 28}" width="80" height="6" rx="3" fill="var(--ink-3)"/>')
-        for k, h in enumerate((18, 28, 12)):
-            out.append(f'<rect x="{556 + k * 22}" y="{y + 70 - h}" width="14" height="{h}" fill="{col}"/>')
-        out.append(f'<rect x="628" y="{y + 44}" width="50" height="22" rx="3" fill="{soft}" stroke="var(--line)"/>')
-        out.append(_text(700, y + 36, ("samma struktur," if sv else "same structure,"), 11.5, 500, "var(--ink-3)", "start"))
-        out.append(_text(700, y + 52, ("egen profil" if sv else "own profile"), 11.5, 500, "var(--ink-3)", "start"))
-    title = "Samma metod och design, tre grafiska profiler" if sv else "Same method and design, three brand profiles"
-    desc = ("Tre fiktiva kommuner, A, B och C, använder samma metodskill för konsekvensanalys, samma kunskapspaket och samma designskill för presentationer. "
-            "Var och en har sin egen grafiska profil med egna färger och typsnitt. Resultatet blir tre presentationer med samma struktur men olika utseende." if sv else
-            "Three fictional municipalities, A, B and C, use the same impact assessment method skill, the same knowledge package and the same presentation design skill. "
-            "Each has its own brand profile with its own colours and fonts. The result is three presentations with the same structure but a different look.")
-    return _svg(820, 300, title, desc, "".join(out))
+        out.append(_arrow(254, 152, 296, y + 40))
+        out.append(_box(300, y + 2, 196, 78, "var(--surface)", "var(--line-strong)", 10))
+        out.append(_text(398, y + 22, name, 12.5, 700))
+        out.append(_text(398, y + 42, ("lokalt: reglemente, data, ekonomi" if sv else "local: rules, data, budget"), 10.5, 500, "var(--ink-2)"))
+        out.append(f'<circle cx="340" cy="{y + 60}" r="6" fill="{col}"/><circle cx="356" cy="{y + 60}" r="6" fill="{soft}" stroke="var(--line-strong)"/>')
+        out.append(_text(368, y + 64, ("Aa  grafisk profil" if sv else "Aa  brand profile"), 11, 600, "var(--ink-2)", "start"))
+        out.append(_arrow(500, y + 40, 546, y + 40))
+        # miniatyrbild; staplarna skiljer sig eftersom underlaget och slutsatserna gör det
+        out.append(_box(552, y + 4, 150, 74, "var(--surface)", "var(--line-strong)", 6))
+        out.append(f'<rect x="552" y="{y + 4}" width="150" height="16" rx="6" fill="{col}"/>')
+        out.append(f'<rect x="562" y="{y + 28}" width="80" height="6" rx="3" fill="var(--ink-3)"/>')
+        for k, h in enumerate(bars):
+            out.append(f'<rect x="{570 + k * 22}" y="{y + 70 - h}" width="14" height="{h}" fill="{col}"/>')
+        out.append(f'<rect x="642" y="{y + 44}" width="50" height="22" rx="3" fill="{soft}" stroke="var(--line)"/>')
+        lines = (["samma struktur,", "egna slutsatser,", "egen profil"] if sv else ["same structure,", "own conclusions,", "own profile"])
+        for j, t in enumerate(lines):
+            out.append(_text(714, y + 28 + j * 15, t, 11, 500, "var(--ink-3)", "start"))
+    title = ("Samma metod och design, egna underlag och tre grafiska profiler" if sv else
+             "Same method and design, local evidence and three brand profiles")
+    desc = ("Tre fiktiva kommuner, A, B och C, använder samma metodskill för konsekvensanalys, samma kunskapspaket om den nationella regleringen och samma designskill för presentationer. "
+            "Var och en lägger till sitt eget skolskjutsreglemente, sina verksamhetsdata och sina ekonomiska förutsättningar, och har sin egen grafiska profil. "
+            "Resultatet blir tre presentationer med samma struktur men egna slutsatser och eget utseende." if sv else
+            "Three fictional municipalities, A, B and C, use the same impact assessment method skill, the same knowledge package on national rules and the same presentation design skill. "
+            "Each adds its own local school transport rules, operational data and budget, and has its own brand profile. "
+            "The result is three presentations with the same structure but their own conclusions and their own look.")
+    return _svg(830, 300, title, desc, "".join(out))
 
 
 FIGURES = {"kunskapspaket": knowledge_package, "plattformar": many_platforms, "kretslopp": improvement_cycle,
