@@ -178,13 +178,17 @@ INTERNAL = re.compile(r'href="(insikt|skill|metod|testresultat):([^"#]+)(#[^"]*)
 CITE = re.compile(r"\[@([a-z0-9][a-z0-9-]*)\]")
 
 
+_BUILT_SKILLS: set[str] | None = None   # skills som får en sida i bygget; None = alla skills i repot (validering)
+
+
 def resolve_link(kind: str, target: str, lang: str, up: str, arts_by_id: dict) -> str | None:
     from . import methodsite
     if kind == "insikt":
         a = arts_by_id.get(target)
         return up + art_path(a, lang) if a and lang in a["text"] else None
     if kind == "skill":
-        return f"{up}skills/{target}/index.html" if any((core.ROOT / "skills").glob(f"*/{target}/SKILL.md")) else None
+        exists = target in _BUILT_SKILLS if _BUILT_SKILLS is not None else any((core.ROOT / "skills").glob(f"*/{target}/SKILL.md"))
+        return f"{up}skills/{target}/index.html" if exists else None
     if kind == "metod":
         return up + methodsite.method_path(target, lang) if target in core.methods() else None
     if kind == "testresultat":
@@ -506,8 +510,19 @@ def rss(lang: str, arts: list[dict]) -> str:
             f'<atom:link href="{BASE_URL}/{ROOTS[lang]}/rss.xml" rel="self" type="application/rss+xml"/>' + "".join(items) + "</channel></rss>\n")
 
 
-def build(write, site: Path):
-    """Skriver Insikters sidor med ``write(rel, title, body, current, desc, lang=, alt=, head=, robots=, og_type=)``."""
+def build(write, site: Path, skill_ids: set[str] | None = None):
+    """Skriver Insikters sidor med ``write(rel, title, body, current, desc, lang=, alt=, head=, robots=, og_type=)``.
+
+    ``skill_ids`` är de skills som får en sida i bygget; skill:-länkar till andra blir inte länkar."""
+    global _BUILT_SKILLS
+    _BUILT_SKILLS = skill_ids
+    try:
+        _build(write, site)
+    finally:
+        _BUILT_SKILLS = None
+
+
+def _build(write, site: Path):
     arts = articles()
     au = _authors_file()  # alltid filen: cachen töms nedan och får inte vara samma objekt
     for aid, a in au.items():

@@ -1194,7 +1194,7 @@ def build_site(records: list[dict], out: Path):
     from . import methodsite
     methodsite.build(write, records)   # Metodbiblioteket, svenska och engelska (ADR-0009)
     from . import insights
-    insights.build(write, site)         # Insikter / Insights, svenska och engelska (ADR-0010)
+    insights.build(write, site, {r["id"] for r in records})   # Insikter / Insights, svenska och engelska (ADR-0010)
     write("roadmap/index.html", "Roadmap", roadmap_page(roadmap, tax, records), "roadmap/index.html")
     if GALLERY_DIR.exists():
         shutil.copytree(GALLERY_DIR, site / "galleri", ignore=shutil.ignore_patterns("logg.txt"))
