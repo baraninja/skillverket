@@ -711,6 +711,51 @@
       "byte_gz": 746748,
       "sha256": "84a25f9f74ec0ad423d5c243d789595197d790e8d0ceda9d7778cc32c1e3811a",
       "sha256_gz": "5e9236ee27ec99f8787714a71868c583839826c7e8fcf1be4fc4af54d674c0f4"
+    },
+    {
+      "namn": "2026-12-17-052509-claude-cli-sonnet.json",
+      "release": "testdata-2026-12-17",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-17/2026-12-17-052509-claude-cli-sonnet.json.gz",
+      "byte": 124035,
+      "byte_gz": 32002,
+      "sha256": "49271664098e4893eacdc6adb71e360c3f8164d585750276a5a05d50e2bdf779",
+      "sha256_gz": "f2986ba33e920b9989f9963e71782d0f6002a64695cbada72650782c876cbfde"
+    },
+    {
+      "namn": "2026-12-17-052543-claude-cli-sonnet.json",
+      "release": "testdata-2026-12-17",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-17/2026-12-17-052543-claude-cli-sonnet.json.gz",
+      "byte": 14488,
+      "byte_gz": 3484,
+      "sha256": "458cf0f006cde8cb9bc1898bb1119eec871f657ffa96e86ee7135792f760ae2b",
+      "sha256_gz": "91f36f012c428f3cf7736921a5ccca9dc900c4799f4e8330c7af32c13b3c0f1a"
+    },
+    {
+      "namn": "2026-12-17-052700-claude-cli-sonnet.json",
+      "release": "testdata-2026-12-17",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-17/2026-12-17-052700-claude-cli-sonnet.json.gz",
+      "byte": 70035,
+      "byte_gz": 18082,
+      "sha256": "1cf7ee8667fff997b1f92439a2000308b8d40fb68c92023c0ec546730623c8c4",
+      "sha256_gz": "64d3d332250a0a2e2396ecb665c82ee8c59ed4110e9527c85f50f9b57a68a34a"
+    },
+    {
+      "namn": "2026-12-17-052728-claude-cli-sonnet.json",
+      "release": "testdata-2026-12-17",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-17/2026-12-17-052728-claude-cli-sonnet.json.gz",
+      "byte": 22212,
+      "byte_gz": 4532,
+      "sha256": "ee3455f3f8ce2e5eca061d6ce8de42be880022581d226aa17defb2e43e7c555f",
+      "sha256_gz": "807485d78d9cd3fc73bb71520949a7b94e5ee14feb4a2cbd158cd05a2d839d2d"
+    },
+    {
+      "namn": "2026-12-17-052925-claude-cli-sonnet.json",
+      "release": "testdata-2026-12-17",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-17/2026-12-17-052925-claude-cli-sonnet.json.gz",
+      "byte": 126786,
+      "byte_gz": 32536,
+      "sha256": "d1278ac0abee689de7f1bc4007e008ab0cbb4b28c29d2b76e0b181f67b6fefaf",
+      "sha256_gz": "18693d3831aa78c5981ef1f598b0331d2ba0681758aac725c96a54bf4a87c44b"
     }
   ]
 }
