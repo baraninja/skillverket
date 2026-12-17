@@ -51,4 +51,4 @@ Cite a source only for what it is listed as supporting, and check the original b
   - Limitation: Popular source; describes a technique, not evidence of its effect.
   - Verification status: partially-verified – check the claim.
 
-Applies to version 0.1.0 (2026-12-13).
+Applies to version 0.1.1 (2026-12-17).

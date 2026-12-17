@@ -179,7 +179,7 @@
 | Epistemisk granskning | `epistemic-reviewer` | 0.1.0 | Funktionellt testad | 1–2 | lag | 15 |
 | Etisk analys | `ethical-reasoning-reviewer` | 0.1.1 | Funktionellt testad | 1–2 | medel | 21 |
 | Falsifieringstest (Popper) | `popper-reviewer` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
-| Feynmangranskning | `feynman-reviewer` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
+| Feynmangranskning | `feynman-reviewer` | 0.1.1 | Funktionellt testad | 1–2 | lag | 12 |
 | Feynmantekniken – lär genom att förklara | `feynman-tutor` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
 | Förbereda svåra samtal | `difficult-conversation-planning` | 0.1.0 | Funktionellt testad | 1–2 | medel | 12 |
 | Granskning av forskningsdesign | `research-design-review` | 0.1.0 | Funktionellt testad | 1–2 | lag | 15 |
