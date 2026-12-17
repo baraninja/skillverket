@@ -44,4 +44,4 @@ review:
   human_review: null
 changelog:
   - {version: 0.1.1, date: '2026-12-17', change: "Maintained as an independent skill in Skillverket."}
-  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library, adapted from the author's Feynman Reviewer (MIT). Reference implementation for perspective skills."}
+  - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Reference implementation for perspective skills."}
