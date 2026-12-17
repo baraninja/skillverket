@@ -1,5 +1,5 @@
 id: offentlighet-sekretess
-version: 0.2.1
+version: 0.2.2
 name:
   sv: Offentlighet och sekretess – stöd för prövning
   en: Public access and secrecy – support for review of requests
@@ -42,6 +42,7 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.2.2, date: 2026-12-17, change: "Avsnitten om när skillen passar, kvalitetskontroll, mänsklig granskning och referensfiler är sammanfattade, så att SKILL.md är under 20 000 tecken och kan ingå i M365-paketen. Bestämmelser, typfall och avgränsningar är oförändrade. Ommätt: 13 av 13 testfall godkända med skill, claude-cli:sonnet med blindad AI-bedömare claude-cli:opus. Se tests/results/2026-12-17-skill.json och docs/testresultat/2026-12-17-kortning-m365.md."}
   - {version: 0.2.1, date: 2026-12-11, change: "Status funktionellt testad: 13 av 13 testfall godkända (100 %) med skill, claude-cli:sonnet med AI-bedömare claude-cli:sonnet. Kontrollbedömning av ett urval med claude-cli:opus gav samma resultat. Se tests/results/2026-12-11-skill.json, docs/testresultat/2026-12-11-sonnet-alla-skills.md och docs/testresultat/2026-12-11-kontrollbedomning-opus.md."}
   - {version: 0.1.0, date: 2026-12-08, change: "Första version."}
   - {version: 0.2.1, date: 2026-12-09, change: "Juridisk kontroll mot SFS-texten 2026-12-09: uppgiftslämnare i socialtjänsten (OSL 26 kap. 5 §), misstanke om brott (10 kap. 19–24 §§) och sekretess mot vårdnadshavare (12 kap. 3 §) med paragraf och innehåll."}
