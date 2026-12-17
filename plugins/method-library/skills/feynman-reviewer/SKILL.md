@@ -4,7 +4,7 @@ description: Reviews reports, analyses, presentations, data visualisations and a
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: en
 ---
 
