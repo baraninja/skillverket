@@ -226,7 +226,8 @@ input[type=checkbox], input[type=radio] { accent-color: var(--brand); width: 1.0
 select, .input { font: inherit; font-size: .95rem; color: var(--ink); background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--r-sm); padding: .45rem .7rem; min-height: 40px; }
 label { cursor: pointer; }
 .catalog { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: var(--s-6); align-items: start; }
-.filters { position: sticky; top: 80px; max-height: calc(100vh - 96px); overflow: auto; padding-right: var(--s-2); scrollbar-width: thin; }
+.filters { position: sticky; top: 80px; max-height: calc(100vh - 96px); overflow: auto; padding-right: var(--s-2); scrollbar-width: thin;
+  padding-left: 6px; margin-left: -6px; }   /* luft för kryssrutornas kant och fokusmarkering, som annars klipps vid bråkdelspixlar */
 .filters .fhead { display: none; }
 .filters details { border-bottom: 1px solid var(--line); padding: var(--s-2) 0; }
 .filters details:first-of-type { border-top: 1px solid var(--line); }
@@ -256,6 +257,7 @@ label { cursor: pointer; }
 .fapply { display: none; }
 @media (max-width: 959px) {
   .catalog { grid-template-columns: minmax(0, 1fr); }
+  .filters { margin-left: 0; padding-left: 0; }
   .js .filter-open { display: inline-flex; }
   .js .filters { display: none; position: fixed; inset: 0; z-index: 80; background: var(--bg); max-height: none; padding: 0 clamp(1rem, 4vw, 2rem); }
   .js .filters.open { display: block; }
