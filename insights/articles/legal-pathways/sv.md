@@ -1,12 +1,12 @@
 ---
 title: Ett kunskapsunderlag – många möjligheter
 slug: legal-pathways
-summary: Legal Pathways började som ett experiment med källbelagd AI-vägledning om arbetstillstånd. På en vecka blev det ett underlag som en guide, en granskningsapp, en MCP-server och en AI-chatt läser från – och förlagan till knowledge-kit. Fallstudien visar vad som byggdes, varför prototypen inte publiceras öppet och vad som återstår innan något liknande kan användas på riktigt.
+summary: Legal Pathways började som ett experiment med källbelagd AI-vägledning om arbetstillstånd. På en vecka blev det ett underlag som en guide, en granskningsapp, en MCP-server och en AI-chatt läser från – och förlagan till knowledge-kit. Fallstudien visar vad som byggdes, varför prototypen inte görs publikt tillgänglig och vad som skulle krävas innan en liknande tjänst kan användas i praktiken.
 ---
 
 En lastbilschaufför från Uzbekistan har fått ett erbjudande från ett svenskt åkeri: 33 000 kronor i månaden. Vad gäller? Frågan är en av testfrågorna i Legal Pathways, och den ser enkel ut. Svaret kräver ändå uppgifter från flera håll: Migrationsverkets lönekrav och vilket datum som avgör beloppet, regeringens förteckning över yrken som är undantagna från kravet, regeringens lista över länder vars medborgare behöver visum och vilken svensk beskickning som tar emot den som bor i Uzbekistan. Körkortet hör till en annan myndighet.
 
-När en AI-agent fick frågan i ett blindtest den 3 december 2026 räknade den rätt på lönen men skrev att underlaget inte sade om lastbilsförare fanns bland undantagen. Det stämde. Listan saknades i underlaget. Samma dag lades alla 27 yrkesgrupper i förordningen in, med yrkeskoder och en anteckning om att lastbilsförare inte är en av dem. Nästa gång samma fråga ställs finns svaret i underlaget, i granskningsappen, i guiden och i MCP-servern på en gång.
+När en AI-agent fick frågan i ett blindtest den 3 december 2026 räknade den rätt på lönen men skrev att underlaget inte sade om lastbilsförare fanns bland undantagen. Det stämde. Listan saknades i underlaget. Samma dag lades alla 27 yrkesgrupper i förordningen in, med yrkeskoder och en anteckning om att lastbilsförare inte är en av dem. När underlaget har uppdaterats och tjänsterna byggts om finns samma uppgift i granskningsappen, i guiden och i MCP-servern.
 
 Det är den här fallstudiens poäng i liten skala. Ett underlag som flera tjänster läser från blir bättre på ett ställe, och förbättringen syns överallt. Artikeln [Vad gäller nu?](insikt:fran-dokument-till-ai-anpassad-verksamhetskunskap) beskriver idén i allmänna termer, med en tänkt rådgivare i Tasjkent som utgångspunkt.[@delmi] Här handlar det om projektet som artikeln bara nämnde i förbigående: hur det växte fram, hur tjänsterna ser ut och varför en fungerande prototyp ändå inte är en färdig tjänst.
 
@@ -22,7 +22,7 @@ Den första versionen var en skill för Claude Code och ett litet kommandoradsve
 {{figur:lp-tidslinje}}
 Figur 1. Projektets första vecka, sammanfattad ur commit-historiken.
 
-Den andra dagen fattades ett beslut som styrde arbetet: Sverige skulle göras komplett först, bland annat eftersom svenska uppgifter kan granskas av en människa på svenska. Under veckan kom fler tillståndsvägar, legitimationsvägar för reglerade yrken, en webbapp, en granskningsfunktion, en MCP-server och en publik guide. Efter den sjätte dagen fanns 46 vägar i fyra länder i underlaget, varav 21 svenska i webbvyerna.
+Den andra dagen fattades ett beslut som styrde arbetet: det svenska kunskapsunderlaget skulle utvecklas först, bland annat eftersom svenska uppgifter kan granskas av en människa på svenska. Under veckan kom fler tillståndsvägar, legitimationsvägar för reglerade yrken, en webbapp, en granskningsfunktion, en MCP-server och en webbvägledning. Efter den sjätte dagen fanns 46 vägar i fyra länder i underlaget, varav 21 svenska i webbvyerna.
 
 ## Kunskapen skild från instruktionerna
 
@@ -45,7 +45,7 @@ Så här såg lönekravet ut i underlaget den 18 december 2026 (dataversion 2a0d
   volatile: true
 ```
 
-Varje fält svarar på en fråga som annars hade fått gissas: vilket datum som avgör beloppet, var uppgiften står, när och hur den kontrollerades, vem som gjorde det och när den behöver kontrolleras igen. Texten finns på svenska och engelska i samma post, så att en översättning inte kan glida isär från originalet utan att det syns. Källan är Migrationsverkets sida om lönekrav.[@mv-lonekrav] Beloppet är det som gällde när utdraget togs; det ändras när lönekravet ändras.
+Varje fält svarar på en fråga som annars hade fått gissas: vilket datum som avgör beloppet, var uppgiften står, när och hur den kontrollerades, vem som gjorde det och när den behöver kontrolleras igen. Texten finns på svenska och engelska i samma post. Det gör det lättare att upptäcka och hantera skillnader mellan språkversionerna. Källan är Migrationsverkets sida om lönekrav.[@mv-lonekrav] Beloppet är det som gällde när utdraget togs; det ändras när lönekravet ändras.
 
 Uppdelningen gör att samma filer kan läsas av mer än en AI-assistent. Skillen läser dem direkt. Kommandoradsverktyget läser samma filer utan nätverk och utan språkmodell. Webbappen, guiden och MCP-servern byggs ur dem.
 
@@ -68,7 +68,7 @@ Samma avsnitt i planen två gånger. Till vänster i dag. Till höger med datume
 
 Tre slags metadata visade sig bära mer av arbetet än väntat.
 
-**Källregistret.** Varje källa har en post med utgivare, titel, adress, när den lästes, om agenten faktiskt kunde läsa den och när den ska läsas igen. Den svenska delen har 437 källor. En källa som används av flera tillståndsvägar finns en gång och vet vilka uppgifter den stöder. En regel i underlaget säger att en AI-agent inte kan verifiera mot en källa den inte har kunnat läsa.
+**Källregistret.** Varje källa har en post med utgivare, titel, adress, när den lästes, om agenten faktiskt kunde läsa den och när den ska läsas igen. Den svenska delen har 437 källor. Varje källa registreras en gång, med kopplingar till de uppgifter den stöder. En regel i underlaget säger att en AI-agent inte kan verifiera mot en källa den inte har kunnat läsa.
 
 **Datum.** Belopp ändras, och det är inte alltid samma datum som avgör om en regel gäller och vilket belopp den har. För lönekravet avgör beslutsdagen om kravet gäller och ansökningsdagen beloppet. Lönetröskeln för EU-blåkort har tre perioder i underlaget med var sin föreskrift. Sådana regler är beräkningsbara, och samma uträkning används i appen, i guiden och i MCP-servern. Ett passerat granskningsdatum betyder att uppgiften ska kontrolleras mot källan, inte att regeln har upphört.
 
@@ -94,16 +94,16 @@ Ett kort i granskningsläget. Agentens anmärkning visar hur uppgiften har tolka
 Den 5 december granskades 36 uppgifter på det sättet: alla ansökningsavgifter i de svenska tillståndsvägarna och lönekraven för arbetstillstånd, EU-blåkort och förlängning. Av drygt 2 000 kontrollerade uppgifter i fyra länder är det alla som en människa har granskat.
 
 {{figur:lp-granskning}}
-Figur 4. Kontrollerade uppgifter per land, och hur många av dem som också har granskats av en människa.
+Figur 4. Kontrollerade uppgifter per land, och hur många av dem som också har granskats av en människa. Siffrorna gäller hela underlaget, också tillståndsvägar som inte visas i webbvyerna.
 
 {{bild:oversikt}}
-Granskningsappens översikt. Märkningen 36 av 751 uppgifter granskade av människa står på första sidan, inte i en fotnot. Skärmbild 18 december 2026; belopp och antal ändras när underlaget uppdateras.
+Granskningsappens översikt. Märkningen 36 av 751 uppgifter granskade av människa står på första sidan, inte i en fotnot. 751 är alla uppgifter i webbvyerna, också de som inte är kontrollerade. Skärmbild 18 december 2026; belopp och antal ändras när underlaget uppdateras.
 
 Projektet prövade också att låta AI-agenter granska varandra. Två oberoende agentgranskningar den 5 och 6 december gav sammanlagt 529 anmärkningar, från rena fel till överdrifter och inkonsekvenser, och alla åtgärdades enligt projektets dokumentation. Agentgranskningarna ersätter inte mänsklig granskning. Projektet samlade också 41 frågor och tips till myndigheterna, där källor säger olika eller en sida verkar fel. Ingen av dem har skickats.
 
 ## Guiden och chatten
 
-Samma underlag används i dag av fem tjänster: skillen i Claude Code, kommandoradsverktyget, granskningsappen, MCP-servern och den publika guiden. Guiden har en ingång för den som vill arbeta i Sverige och en för den som vill rekrytera, på svenska och engelska. Guidens egna texter är skrivna för hand, men alla regler, belopp, datum och länkar hämtas ur underlaget. Bygget stoppar en guidetext som innehåller en siffra.
+Samma underlag läses av fem tjänster: skillen i Claude Code, kommandoradsverktyget, granskningsappen, MCP-servern och webbvägledningen. Vägledningen har en ingång för den som vill arbeta i Sverige och en för den som vill rekrytera, på svenska och engelska. Guidens egna texter är skrivna för hand, men alla regler, belopp, datum och länkar hämtas ur underlaget. Bygget stoppar en guidetext som innehåller en siffra.
 
 {{bild:guide-sv}}
 Guidens startsida med de två ingångarna. Lokal körning, skärmbild 18 december 2026.
@@ -123,21 +123,21 @@ Chatten som sidopanel bredvid planen, med en påhittad fråga. Uppslagen via MCP
 
 ## Från fungerande prototyp till tillförlitlig tjänst
 
-I december 2026 förbereddes en öppen demonstration: en egen adress, en ingång som förklarade vad tjänsterna är, en informationsrad i alla vyer och chatten med ett kostnadstak per dygn och en gräns per besökare. Allt fungerade tekniskt, och i testmiljön hade chatten svarat med en riktig språkmodell. Det var arbetet med att göra det publikt som ställde frågorna som prototypen inte kunde svara på.
+I december 2026 förbereddes en öppen demonstration: en egen adress, en ingång som förklarade vad tjänsterna är, en informationsrad i alla vyer och chatten med ett kostnadstak per dygn och en gräns per besökare. De centrala funktionerna hade testats och fungerade i testmiljön, där chatten hade svarat med en riktig språkmodell. Det var arbetet med att göra det publikt som ställde frågorna som prototypen inte kunde svara på.
 
-**Personuppgifter.** En chatt om arbetstillstånd lockar fram verkliga situationer: medborgarskap, lön, familj, ibland ett personnummer. Prototypen bad om påhittade uppgifter och stoppade uppenbara personuppgifter, men ett filter kan inte hitta allt. Frågorna skulle behandlas av en AI-leverantör utanför EU, och någon dataskyddsbedömning var inte gjord.
+**Personuppgifter.** En chatt om arbetstillstånd lockar fram verkliga situationer: medborgarskap, lön, familj, ibland ett personnummer. Prototypen bad om påhittade uppgifter och stoppade uppenbara personuppgifter, men ett filter kan inte hitta allt. Frågorna skulle kunna behandlas utanför EU, vilket behöver beaktas i en dataskyddsbedömning. Någon sådan var inte gjord.
 
-**Granskning.** 36 av 751 svenska uppgifter var granskade av en människa. Resten var kontrollerade av AI-agenter. Det räcker för ett experiment, men inte för besked som någon kan komma att agera på.
+**Granskning.** Av de 751 uppgifterna i webbvyerna var 744 kontrollerade av AI-agenter, och 36 av dem var också granskade av en människa. Det räcker för ett experiment, men inte för besked som någon kan komma att agera på.
 
-**Kvalitetssäkring.** Kontrollen i chatten säkrar siffrorna, inte tolkningen. Ingen hade systematiskt utvärderat om svaren var riktiga för de situationer som beskrevs.
+**Kvalitetssäkring.** Kontrollen i chatten minskar risken för påhittade siffror, men kan inte säkerställa att rätt regel eller belopp används. Ingen hade systematiskt utvärderat om svaren var riktiga för de situationer som beskrevs.
 
-**Ansvar.** Ett underlag som flera tjänster litar på behöver någon som följer regeländringar och svarar för innehållet. Den rollen finns inte i ett experiment.
+**Ansvar.** Ett underlag som flera tjänster litar på behöver någon som följer regeländringar och svarar för innehållet. Någon långsiktig förvaltningsorganisation har inte etablerats inom projektet.
 
-**Leverantörens villkor.** Anthropics användarpolicy, i den version som gäller från 8 december 2026, räknar juridisk rådgivning till en enskild om hens rättigheter och skyldigheter, och att avgöra någons status i migrations-, asyl- eller medborgarskapsfrågor, till högriskområden.[@aup] När en AI-tjänst ger en rekommendation till eller om en enskild person inom sådana områden ska en kvalificerad person granska rekommendationen på riktigt och ha mandat att ändra den, och det ska framgå att AI har använts. Policyn undantar uttryckligen allmän information och utbildningsinnehåll, som att förklara vad en lag säger utan att tillämpa den på den enskildes omständigheter, liksom att tillämpa en fast regel där modellen inte gör någon bedömning av individen. Information om migration är alltså inte förbjuden. Men gränsen går genom just den fråga chatten var byggd för. Guiden jämför en lön med en fast regel. En chatt som tar emot en persons yrke, land och lön och svarar vad som gäller för just den personen kommer nära en individuell rekommendation, och där räcker inte en mekanisk kontroll.
+**Leverantörens villkor.** Anthropics användarpolicy, i den version som gäller från 8 december 2026, räknar juridisk rådgivning till en enskild om hens rättigheter och skyldigheter, och att avgöra någons status i migrations-, asyl- eller medborgarskapsfrågor, till högriskområden.[@aup] När en AI-tjänst ger en rekommendation till eller om en enskild person inom sådana områden ska en kvalificerad person granska rekommendationen på ett meningsfullt sätt innan den förmedlas till den berörda personen, med mandat att ändra den, och det ska framgå att AI har använts. Policyn undantar uttryckligen allmän information och utbildningsinnehåll, som att förklara vad en lag säger utan att tillämpa den på den enskildes omständigheter, liksom att tillämpa en fast regel där modellen inte gör någon bedömning av individen. Information om migration är alltså inte förbjuden. Men gränsen går genom just den fråga chatten var byggd för. Guiden jämför en lön med en fast regel. En chatt som tar emot en persons yrke, land och lön och svarar vad som gäller för just den personen kommer nära en individuell rekommendation, och där räcker inte en mekanisk kontroll.
 
-Slutsatsen blev att inte publicera prototypen öppet. Legal Pathways finns kvar som en privat test- och utvecklingsmiljö, med allt som har byggts, och den här fallstudien visar tjänsterna med skärmbilder i stället. Det var inte ett tekniskt problem som stoppade demonstrationen. Det var frågan om vem som tar ansvar för svaren.
+Slutsatsen blev att inte göra prototypen publikt tillgänglig. Den finns inte på någon publik adress utan körs lokalt som en privat test- och utvecklingsmiljö, med allt som har byggts kvar, och den här fallstudien visar tjänsterna med skärmbilder i stället. Det var inte ett tekniskt problem som stoppade demonstrationen. Det var frågan om vem som tar ansvar för svaren.
 
-## Vad som återstår före verklig användning
+## Vad som skulle krävas före verklig användning
 
 Innan en tjänst som den här kan användas av sökande, arbetsgivare eller rådgivare behövs mer än teknik:
 

@@ -29,7 +29,7 @@ UI = {
     "sv": {
         "name": "Fallstudier & demo",
         "lead": "Fallstudier av hur strukturerad, förvaltningsbar verksamhetskunskap kan bli praktiska digitala tjänster – för både människor och AI-system.",
-        "how": "Fallstudierna berättar hur projekten växte fram, visar tjänsterna med skärmbilder och figurer och redovisar vad som återstår innan de kan användas på riktigt. Interaktiva demonstrationer läggs till när de kan drivas ansvarsfullt.",
+        "how": "Fallstudierna berättar hur projekten växte fram, visar tjänsterna med skärmbilder och figurer och redovisar vad som skulle krävas innan de kan användas i praktiken. Interaktiva demonstrationer läggs till när de kan drivas ansvarsfullt.",
         "status_note": "Projekten är experimentella. De är inte officiella myndighetstjänster, och innehållet är inte rådgivning.",
         "read": "Läs fallstudien", "open": "Öppna demonstrationen", "new_tab": "(öppnas på en egen webbplats)", "draft": "Utkast",
         "none": "Inga fallstudier är publicerade ännu.", "home": "index.html", "start": "Start",
@@ -37,7 +37,7 @@ UI = {
     "en": {
         "name": "Case Studies & Demos",
         "lead": "Case studies of how structured, maintainable organisational knowledge can become practical digital services – for people and AI systems alike.",
-        "how": "The case studies tell how the projects grew, show the services with screenshots and figures, and set out what remains before they can be used for real. Interactive demonstrations are added when they can be run responsibly.",
+        "how": "The case studies tell how the projects grew, show the services with screenshots and figures, and set out what would be needed before they could be deployed in practice. Interactive demonstrations are added when they can be run responsibly.",
         "status_note": "The projects are experimental. They are not official government services, and the content is not advice.",
         "read": "Read the case study", "open": "Open the demonstration", "new_tab": "(opens on a separate website)", "draft": "Draft",
         "none": "No case studies have been published yet.", "home": "en/index.html", "start": "Home",

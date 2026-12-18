@@ -7,8 +7,8 @@
 # Skillverket innehåller ingen kod, inget kunskapsunderlag, ingen intern dokumentation och inga
 # byggfiler från projekten. Pedagogiska utdrag och skärmbilder väljs medvetet.
 #
-# Legal Pathways har ingen url: projektet körs som privat test- och utvecklingsmiljö och publiceras
-# inte som interaktiv demonstration (beslut 18 december 2026).
+# Legal Pathways har ingen url: prototypen körs lokalt som privat test- och utvecklingsmiljö och görs
+# inte publikt tillgänglig (beslut 18 december 2026).
 
 demos:
   - id: legal-pathways
@@ -17,5 +17,5 @@ demos:
     status: {sv: "Fallstudie", en: "Case study"}
     title: {sv: "Legal Pathways: ett kunskapsunderlag – många möjligheter", en: "Legal Pathways: one knowledge base – many possibilities"}
     summary:
-      sv: "Källbelagd kunskap om arbetstillstånd i Sverige. Samma underlag styr en guide på två språk, en granskningsapp, en MCP-server och en prototyp till AI-chatt. Fallstudien visar vad som byggdes, varför prototypen inte publiceras öppet och vad som återstår innan något liknande kan användas på riktigt."
-      en: "Sourced knowledge about work permits in Sweden. The same knowledge base drives a guide in two languages, a review app, an MCP server and a prototype AI chat. The case study shows what was built, why the prototype is not published openly and what remains before something similar can be used for real."
+      sv: "Källbelagd kunskap om arbetstillstånd i Sverige. Samma underlag styr en guide på två språk, en granskningsapp, en MCP-server och en prototyp till AI-chatt. Fallstudien visar vad som byggdes, varför prototypen inte görs publikt tillgänglig och vad som skulle krävas innan en liknande tjänst kan användas i praktiken."
+      en: "Source-based knowledge about work permits in Sweden. The same knowledge base powers a guide in two languages, a review app, an MCP server and a prototype AI chat. The case study shows what was built, why the prototype has not been made publicly available, and what would be needed before a comparable service could be deployed in practice."
