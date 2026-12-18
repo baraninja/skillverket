@@ -50,7 +50,7 @@ Each field answers a question that would otherwise be guesswork: which date sets
 The separation means the same files can be read by more than one AI assistant. The skill reads them directly. The command-line tool reads the same files without a network and without a language model. The web app, the guide and the MCP server are built from them.
 
 {{figur:lp-ett-underlag}}
-Figure 2. The instructions are used only by the skill. The knowledge base is checked at every build and used by five services. The chat is built but switched off.
+Figure 2. The instructions are used only by the skill. The knowledge base is checked at every build and used by five services. The chat in the guide reads the same knowledge base through the MCP server; it is prepared but switched off.
 
 ## Sources, dates and conflicts
 
@@ -104,7 +104,9 @@ The public guide in Swedish. The amounts come from the knowledge base; the text 
 {{bild:guide-en}}
 The same guide in English on a phone.
 
-A chat for follow-up questions in the guide has been built. It lets a language model use the MCP server and checks the answer against the lookups before it is shown. It is switched off, and the demonstration does not turn it on. A public AI chat requires decisions on cost, personal data and quality assurance that have not been made.
+The guide also has a chat for follow-up questions. It has no knowledge base of its own. A language model looks up the facts through the MCP server, the same facts the guide shows, and the answer is checked against the lookups before it is shown. Facts that are not checked, or that have passed their review date, are not stated. This is also the clearest way to show what an MCP server is for: the person asking does not see the tool calls, but every amount in the answer comes from one of them.
+
+For the demonstration the chat was given a cap on its estimated cost per day, a limit on how many questions one visitor can ask per day, and a requirement that the counters exist before it answers at all. It is still switched off. A public AI chat requires decisions on cost, personal data and quality assurance that have not been made, and the cost per question has not been measured in operation. The demonstration's entrance shows whether the chat is on, paused or off.
 
 {{bild:oversikt}}
 The review app's overview (in Swedish). The label 36 of 751 facts reviewed by a person is on the front page, not in a footnote.
@@ -121,15 +123,13 @@ The relationship runs one way only. Legal Pathways does not use knowledge-kit or
 
 ## What the project has taught me
 
-**Dates were harder than content.** That an amount appears on a page is easy to check. Which date sets the amount, and whether a different date decides whether the rule applies at all, is harder, and that is where answers risk going wrong.
-
-**Sources sometimes disagreed.** An authority's guidance could differ from the legal text or from another authority. The conflicts had to be shown openly rather than smoothed over.
+The article on knowledge packages sums up four lessons from the project: that dates were harder than content, that the sources' own text was needed, that sources sometimes disagreed, and that human review was the bottleneck. Three more belong here.
 
 **Gaps show only when someone asks.** According to the project's review of the blind tests, the gaps did not lead to wrong answers, but they made the answers less useful. The truck driver learned that the salary was not enough, but not whether the exemption for certain occupations applied.
 
 **Sources break and close.** Authority pages move and addresses stop working. Finland's immigration service Migri has blocked automated retrieval since its new website on 1 December 2026. That is why Finland deliberately has only two permit pathways in the knowledge base.
 
-**Human review was the bottleneck.** The agents checked thousands of facts against the sources, but only a small share could be reviewed by a person. The review app and the demonstration show on their front pages how large that share is.
+**Every new surface needed the same status rule.** An amount is shown only if the fact is checked and its review date has not passed. The rule has to hold in the app, the guide, the MCP server, the chat and the demonstration's entrance, or one surface may show an amount that another has stopped showing. The entrance therefore reads the salary requirement again in the browser and works out its status against today's date, instead of showing what applied when the page was built.
 
 ## What has not been tested
 
@@ -145,4 +145,4 @@ Anyone who wants to start does not need to build their own app. The template des
 
 ## Try the demonstration
 
-[The demonstration](https://legal-pathways-demo.skillverket.se/) has four entrances: the knowledge base with the source register, the review with conflicts and open items, the guide in Swedish and English, and the MCP server. There you can also follow the salary requirement from the Migration Agency's page through the knowledge base to the app, the guide and a tool call to the MCP server. The demonstration runs separately from Skillverket and is a project of its own with its own code and knowledge base. It is not a government service, and the content is not advice.
+[The demonstration](https://legal-pathways-demo.skillverket.se/) has two entrances. **Try the guide** leads to the guide for people who want to work in Sweden and for those who want to recruit, in Swedish and English, and to the chat when it is switched on. **Explore the knowledge behind it** leads to the knowledge base, the source register, the review with conflicts and open items, and the MCP server, where a couple of tool calls can be tried directly. There you can also follow the salary requirement from the Migration Agency's page through the knowledge base and the review to the guide and the chat. The demonstration runs separately from Skillverket and is a project of its own with its own code and knowledge base. It is not a government service, and the content is not advice.

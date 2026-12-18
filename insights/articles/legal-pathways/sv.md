@@ -50,7 +50,7 @@ Varje fält svarar på en fråga som annars hade fått gissas: vilket datum som 
 Uppdelningen gör att samma filer kan läsas av mer än en AI-assistent. Skillen läser dem direkt. Kommandoradsverktyget läser samma filer utan nätverk och utan språkmodell. Webbappen, guiden och MCP-servern byggs ur dem.
 
 {{figur:lp-ett-underlag}}
-Figur 2. Instruktionerna används bara av skillen. Underlaget kontrolleras vid varje bygge och används av fem tjänster. Chatten är byggd men avstängd.
+Figur 2. Instruktionerna används bara av skillen. Underlaget kontrolleras vid varje bygge och används av fem tjänster. Chatten i guiden läser samma underlag via MCP-servern; den är förberedd men avstängd.
 
 ## Källor, datum och konflikter
 
@@ -104,7 +104,9 @@ Den publika guiden. Beloppen i guiden kommer ur underlaget; texten runt dem är 
 {{bild:guide-en}}
 Samma guide på engelska i en mobil.
 
-En chatt för följdfrågor i guiden är byggd. Den låter en språkmodell använda MCP-servern och kontrollerar svaret mot uppslagen innan det visas. Den är avstängd, och demonstrationen slår inte på den. En publik AI-chatt kräver beslut om kostnader, personuppgifter och kvalitetssäkring som inte är fattade.
+Guiden har också en chatt för följdfrågor. Den bygger inte på ett eget underlag. En språkmodell slår upp uppgifterna via MCP-servern, alltså samma uppgifter som guiden visar, och svaret kontrolleras mot uppslagen innan det visas. Uppgifter som inte är kontrollerade, eller som har passerat sitt granskningsdatum, sägs inte. Det är också det tydligaste sättet att visa vad en MCP-server är till för: verktygsanropen syns inte för den som frågar, men varje belopp i svaret kommer ur ett av dem.
+
+Inför demonstrationen fick chatten ett tak för den skattade kostnaden per dygn, en gräns för hur många frågor en besökare kan ställa per dygn och ett krav på att räknarna finns innan den svarar alls. Den är ändå avstängd. En publik AI-chatt kräver beslut om kostnader, personuppgifter och kvalitetssäkring som inte är fattade, och kostnaden per fråga är inte uppmätt i drift. Demonstrationens ingång visar om chatten är på, pausad eller avstängd.
 
 {{bild:oversikt}}
 Granskningsappens översikt. Märkningen 36 av 751 uppgifter granskade av människa står på första sidan, inte i en fotnot.
@@ -121,15 +123,13 @@ Relationen går bara åt ett håll. Legal Pathways använder inte knowledge-kit 
 
 ## Vad projektet har lärt mig
 
-**Datum var svårare än innehållet.** Att ett belopp står på en sida är lätt att kontrollera. Vilket datum som avgör beloppet, och om det är ett annat datum som avgör om regeln gäller alls, är svårare, och det är där svaren riskerar att bli fel.
-
-**Källorna sade ibland olika saker.** En myndighets vägledning kunde avvika från lagtexten eller från en annan myndighet. Konflikterna behövde redovisas öppet i stället för att jämnas ut.
+Artikeln om kunskapspaket sammanfattar fyra erfarenheter från projektet: att datum var svårare än innehållet, att källornas egen text behövdes, att källorna ibland sade olika saker och att mänsklig granskning var flaskhalsen. Tre erfarenheter till hör hemma här.
 
 **Luckor syns först när någon frågar.** Enligt projektets genomgång av blindtesterna gav luckorna inga felaktiga svar, men de gjorde svaren mindre användbara. Lastbilschauffören fick veta att lönen inte räckte, men inte om undantaget för vissa yrken gällde.
 
 **Källor går sönder och stänger.** Myndighetssidor flyttar och adresser slutar fungera. Finlands migrationsverk Migri stoppar automatiska hämtningar sedan sin nya webbplats den 1 december 2026. Därför har Finland medvetet bara två tillståndsvägar i underlaget.
 
-**Mänsklig granskning var flaskhalsen.** Agenterna kontrollerade tusentals uppgifter mot källorna, men bara en liten del hann granskas av en människa. Granskningsappen och demonstrationen visar på första sidan hur stor den delen är.
+**Varje ny yta behövde samma statusregel.** Ett belopp visas bara om uppgiften är kontrollerad och granskningsdatumet inte har passerat. Regeln måste gälla i appen, guiden, MCP-servern, chatten och demonstrationens ingång, annars kan en yta visa ett belopp som en annan har slutat visa. Ingången läser därför lönekravet på nytt i webbläsaren och räknar statusen mot dagens datum, i stället för att visa det som gällde när sidan byggdes.
 
 ## Vad som inte är prövat
 
@@ -145,4 +145,4 @@ Den som vill börja behöver inte bygga en egen app. Mallen beskriver formatet, 
 
 ## Prova demonstrationen
 
-[Demonstrationen](https://legal-pathways-demo.skillverket.se/) har fyra ingångar: kunskapsunderlaget med källregistret, granskningen med konflikter och öppna punkter, guiden på svenska och engelska, och MCP-servern. Där går det också att följa lönekravet från Migrationsverkets sida genom underlaget till appen, guiden och ett verktygsanrop till MCP-servern. Demonstrationen drivs separat från Skillverket och är ett eget projekt med egen kod och eget underlag. Den är inte en myndighetstjänst, och innehållet är inte rådgivning.
+[Demonstrationen](https://legal-pathways-demo.skillverket.se/) har två ingångar. **Prova vägledningen** leder till guiden för den som vill arbeta i Sverige och för den som vill rekrytera, på svenska och engelska, och till chatten när den är påslagen. **Utforska kunskapen bakom** leder till underlaget, källregistret, granskningen med konflikter och öppna punkter, och MCP-servern, där ett par verktygsanrop går att prova direkt. Där går det också att följa lönekravet från Migrationsverkets sida genom underlaget och granskningen till guiden och chatten. Demonstrationen drivs separat från Skillverket och är ett eget projekt med egen kod och eget underlag. Den är inte en myndighetstjänst, och innehållet är inte rådgivning.

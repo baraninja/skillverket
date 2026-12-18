@@ -14,5 +14,5 @@ demos:
     status: {sv: "Experimentell demonstration", en: "Experimental demonstration"}
     title: {sv: "Legal Pathways: ett kunskapsunderlag – många möjligheter", en: "Legal Pathways: one knowledge base – many possibilities"}
     summary:
-      sv: "Källbelagd kunskap om arbetstillstånd i Sverige, använd av en granskningsapp, en publik guide på två språk och en MCP-server för AI-assistenter. Projektet som blev förlaga till knowledge-kit."
-      en: "Sourced knowledge about work permits in Sweden, used by a review app, a public guide in two languages and an MCP server for AI assistants. The project that became the model for knowledge-kit."
+      sv: "Källbelagd kunskap om arbetstillstånd i Sverige. Samma underlag styr en regelstyrd guide på två språk, en granskningsapp och en MCP-server som en AI-chatt kan använda. Projektet som blev förlaga till knowledge-kit."
+      en: "Sourced knowledge about work permits in Sweden. The same knowledge base drives a rule-based guide in two languages, a review app and an MCP server that an AI chat can use. The project that became the model for knowledge-kit."
