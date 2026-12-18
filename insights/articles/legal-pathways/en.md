@@ -62,7 +62,7 @@ Figure 3. The salary requirement from the Migration Agency's page to the service
 What holds the chain together is a single status rule. A fact counts as confirmed only if it has been verified and its review date has not passed. The rule is applied in the same way in the guide, the review app, the MCP server and the chat, but each service handles the result differently – by design. The review app exists to make things visible: it shows every fact, including out-of-date ones, and flags them for checking. The guide and the chat give answers, so they must avoid giving unconfirmed ones. The MCP server returns each fact with its verification status and leaves the decision to whoever uses the response.
 
 {{bild:granskningsdatum}}
-The same section of the plan shown twice (in Swedish). On the left, as of today. On the right, with the date set to 1 July 2027, after the salary requirement's review date: the guide shows no amount and refers the user to the Migration Agency. The date was simulated in a local run; the knowledge base is unchanged. Screenshot taken on 18 December 2026.
+The same section of the plan shown twice (in Swedish). On the left, as of 18 December 2026. On the right, with the date set to 1 July 2027, after the salary requirement's review date: the guide shows no amount and refers the user to the Migration Agency. The date was simulated in a local run; the knowledge base is unchanged. Screenshot taken on 18 December 2026.
 
 ## Sources, dates and conflicts
 

@@ -62,7 +62,7 @@ Figur 3. Lönekravet från Migrationsverkets sida till tjänsterna. Uppgifterna 
 Det som binder ihop kedjan är en enda statusregel. En uppgift räknas som bekräftad bara om den är kontrollerad och dess granskningsdatum inte har passerat. Regeln räknas likadant i guiden, granskningsappen, MCP-servern och chatten, men tjänsterna gör olika saker med resultatet, och det är avsiktligt. Granskningsappen ska synliggöra: den visar alla uppgifter, också de inaktuella, och markerar dem så att de kan kontrolleras. Guiden och chatten ger besked och ska därför undvika obekräftade besked. MCP-servern lämnar uppgiften med sin status, och det är den som använder svaret som avgör.
 
 {{bild:granskningsdatum}}
-Samma avsnitt i planen två gånger. Till vänster i dag. Till höger med datumet satt till 1 juli 2027, efter lönekravets granskningsdatum: guiden visar inget belopp och hänvisar till Migrationsverket. Datumet är simulerat i en lokal körning; underlaget är detsamma. Skärmbild 18 december 2026.
+Samma avsnitt i planen två gånger. Till vänster den 18 december 2026. Till höger med datumet satt till 1 juli 2027, efter lönekravets granskningsdatum: guiden visar inget belopp och hänvisar till Migrationsverket. Datumet är simulerat i en lokal körning; underlaget är detsamma. Skärmbild 18 december 2026.
 
 ## Källor, datum och konflikter
 
