@@ -413,6 +413,8 @@ def run(verbose: bool = True) -> Report:
     validate_changelogs(rep)
     from . import insights
     insights.validate(rep)
+    from . import demosite
+    demosite.validate(rep)
     if verbose:
         for w in rep.warnings:
             print(f"VARNING  {w}")

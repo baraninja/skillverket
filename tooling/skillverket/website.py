@@ -40,6 +40,20 @@ NAV_EN = [("en/method-library/index.html", "nav_methods", "Method Library"), ("e
           ("verktygslador/index.html", "nav_kits_sv", "Toolboxes (Swedish)"), ("plattformar/index.html", "nav_install_sv", "Install (Swedish)"),
           ("en/index.html", "about_link", "About Skillverket")]
 
+# Demo-sektionen visas i menyn bara när en demonstration finns i bygget (demosite.py); sätts av build_site.
+NAV_DEMO = {"sv": ("demo/index.html", "nav_demo", "Fallstudier & demo"), "en": ("en/demos/index.html", "nav_demo", "Case Studies & Demos")}
+_SHOW_DEMO = False
+
+
+def nav_items(lang: str) -> list[tuple[str, str, str]]:
+    items = list(NAV_EN if lang == "en" else NAV)
+    if _SHOW_DEMO:
+        after = "en/insights/index.html" if lang == "en" else "insikter/index.html"
+        i = next(n for n, x in enumerate(items) if x[0] == after) + 1
+        items.insert(i, NAV_DEMO["en" if lang == "en" else "sv"])
+    return items
+
+
 OFFICE_APPS = {"m365-powerpoint": "PowerPoint", "m365-excel": "Excel", "m365-word": "Word"}
 GALLERY_DIR = core.ROOT / "website" / "gallery"
 SIDE_TIERS = {"behover-uppdateras", "avvecklad"}   # sidospår i mognadstrappan
@@ -173,7 +187,7 @@ def page(title: str, body: str, depth: int, current: str = "", description: str 
     url = _url(rel)
     st = strings(lang)
     nav = "".join(
-        f'<li><a href="{up}{href}"{" aria-current=\"page\"" if href == current else ""}>{E(S(key, label, lang))}</a></li>' for href, key, label in (NAV_EN if lang == "en" else NAV))
+        f'<li><a href="{up}{href}"{" aria-current=\"page\"" if href == current else ""}>{E(S(key, label, lang))}</a></li>' for href, key, label in nav_items(lang))
     alt = alt or {}
     hreflang = "".join(f'<link rel="alternate" hreflang="{E(l)}" href="{E(_url(r))}">\n' for l, r in sorted({lang: rel, **alt}.items())) if alt else ""
     switch = "".join(f'<a class="lang-switch" href="{up}{E(r)}" hreflang="{E(l)}" lang="{E(l)}">{"English" if l == "en" else "Svenska"}</a>' for l, r in alt.items() if l != lang)
@@ -249,6 +263,10 @@ FOOTER = {
 def footer_cols(up: str, lang: str = LANG) -> str:
     out = []
     for key, links in FOOTER.get(lang, FOOTER["sv"]):
+        if key == "footer_explore" and _SHOW_DEMO:   # Fallstudier & demo efter Insikter, som i menyn
+            href, _, label = NAV_DEMO["en" if lang == "en" else "sv"]
+            i = next(n for n, (h, _) in enumerate(links) if h.endswith("insights/index.html") or h.startswith("insikter/")) + 1
+            links = links[:i] + [(href, label)] + links[i:]
         lis = "".join(f'<li><a href="{E("https://github.com/" + core.project()["github_repo"]) if h == "@github" else up + h}">{E(t)}</a></li>' for h, t in links)
         out.append(f'<div><h2>{E(S(key, "", lang))}</h2><ul>{lis}</ul></div>')
     return "\n".join(out)
@@ -1149,8 +1167,10 @@ def text_page(text: str, blocks: dict) -> tuple[str, str]:
 
 
 def build_site(records: list[dict], out: Path):
-    from . import platforms
+    from . import demosite, platforms
+    global _SHOW_DEMO
 
+    _SHOW_DEMO = bool(demosite.visible())
     site = out / "site"
     if site.exists():
         shutil.rmtree(site)
@@ -1195,6 +1215,7 @@ def build_site(records: list[dict], out: Path):
     methodsite.build(write, records)   # Metodbiblioteket, svenska och engelska (ADR-0009)
     from . import insights
     insights.build(write, site, {r["id"] for r in records})   # Insikter / Insights, svenska och engelska (ADR-0010)
+    demosite.build(write)   # Demo / Demos: fallstudier med länk till separat driftsatta demonstrationer
     write("roadmap/index.html", "Roadmap", roadmap_page(roadmap, tax, records), "roadmap/index.html")
     if GALLERY_DIR.exists():
         shutil.copytree(GALLERY_DIR, site / "galleri", ignore=shutil.ignore_patterns("logg.txt"))

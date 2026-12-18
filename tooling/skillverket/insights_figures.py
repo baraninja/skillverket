@@ -752,12 +752,251 @@ def three_municipalities(lang: str) -> str:
     return _svg(830, 300, title, desc, "".join(out))
 
 
+# ---------------------------------------------------------------- Fallstudie: Legal Pathways (Fallstudier & demo)
+
+def lp_timeline(lang: str) -> str:
+    """Legal Pathways dag för dag: sex dagar i december 2026, ur projektets commit-historik."""
+    sv = lang == "sv"
+    days = ([("1 dec", "Pilot och datamodell", "tre länder, schema och CLI;", "vem verifierade och hur"),
+             ("2 dec", "Sverige som mall", "fler vägar och testfrågor;", "webbapp och granskning"),
+             ("3 dec", "Luckor och MCP", "blindtest visar luckor;", "MCP-server och underhåll"),
+             ("4 dec", "Webbvägledning", "svenska och engelska;", "chatt byggs, slås inte på"),
+             ("5 dec", "Människa i kedjan", "36 uppgifter granskade;", "agentgranskning, 126 fynd"),
+             ("6 dec", "Fler länder", "Norge och Danmark;", "Finland avgränsas")] if sv else
+            [("1 Dec", "Pilot and data model", "three countries, schema, CLI;", "who verified, and how"),
+             ("2 Dec", "Sweden as template", "more pathways, test questions;", "web app and review"),
+             ("3 Dec", "Gaps and MCP", "blind test finds gaps;", "MCP server, maintenance"),
+             ("4 Dec", "Web guide", "Swedish and English;", "chat built, not enabled"),
+             ("5 Dec", "Person in the loop", "36 facts reviewed;", "agent review, 126 findings"),
+             ("6 Dec", "More countries", "Norway and Denmark;", "Finland scoped down")])
+    out = [_DEFS]
+    for i, (d, h, a, b) in enumerate(days):
+        col, row = i % 3, i // 3
+        x, y = 20 + col * 232, 20 + row * 120
+        out.append(_box(x, y, 216, 104, "var(--surface)", "var(--line)", 10))
+        out.append(f'<rect x="{x}" y="{y}" width="6" height="104" rx="3" fill="var(--brand)"/>')
+        out.append(_text(x + 18, y + 24, d, 12, 700, "var(--ochre-ink)", "start"))
+        out.append(_text(x + 18, y + 46, h, 14, 650, "var(--ink)", "start"))
+        out.append(_text(x + 18, y + 68, a, 12, 500, "var(--ink-2)", "start"))
+        out.append(_text(x + 18, y + 86, b, 12, 500, "var(--ink-2)", "start"))
+        if col < 2:
+            out.append(_arrow(x + 218, y + 52, x + 230, y + 52))
+    out.append(_text(20, 278, "Källa: projektets commit-historik, 137 commits 1–6 december 2026." if sv else
+                     "Source: the project's commit history, 137 commits 1–6 December 2026.", 11.5, 500, "var(--ink-3)", "start"))
+    title = "Legal Pathways dag för dag, 1–6 december 2026" if sv else "Legal Pathways day by day, 1–6 December 2026"
+    desc = "; ".join(f"{d}: {h} ({a} {b})" for d, h, a, b in days) + "."
+    return _svg(720, 290, title, desc, "".join(out))
+
+
+def lp_one_base(lang: str) -> str:
+    """Ett kunskapsunderlag, en kontroll vid bygget och fem användningar; instruktionerna ligger separat."""
+    sv = lang == "sv"
+    D = 'stroke-dasharray="5 4"'
+    out = [_DEFS]
+    # instruktioner
+    out.append(_box(20, 20, 200, 74, "var(--surface-2)", "var(--line-strong)", 10))
+    out.append(_text(36, 46, "Instruktioner" if sv else "Instructions", 13.5, 650, "var(--ink)", "start"))
+    out.append(_text(36, 66, "SKILL.md: arbetsgång och" if sv else "SKILL.md: workflow and", 11.5, 500, "var(--ink-2)", "start"))
+    out.append(_text(36, 82, "regler för AI-assistenten" if sv else "rules for the AI assistant", 11.5, 500, "var(--ink-2)", "start"))
+    # kunskapsunderlag
+    out.append(_box(20, 116, 200, 204, "var(--sage-soft)", "var(--ink-3)", 12))
+    out.append(_text(36, 142, "Kunskapsunderlaget" if sv else "The knowledge base", 13.5, 650, "var(--ink)", "start"))
+    items = (["uppgifter med källor", "källregister", "datumstyrda regler", "källkonflikter", "öppna punkter", "text på två språk"] if sv else
+             ["facts with sources", "source register", "date-governed rules", "source conflicts", "open items", "text in two languages"])
+    for i, t in enumerate(items):
+        out.append(_text(40, 168 + i * 24, "· " + t, 11.8, 500, "var(--ink-2)", "start"))
+    # kontroll
+    out.append(_box(262, 150, 170, 136, "var(--ochre-soft)", "var(--line)", 12))
+    out.append(_text(278, 176, "Kontroll vid bygget" if sv else "Checks at build", 13, 650, "var(--ink)", "start"))
+    chk = (["schema och referenser", "konflikt stoppar status", "granskningsdatum", "samma regel överallt"] if sv else
+           ["schema and references", "conflict blocks status", "review dates", "same rule everywhere"])
+    for i, t in enumerate(chk):
+        out.append(_text(280, 202 + i * 21, "· " + t, 11.2, 500, "var(--ink-2)", "start"))
+    out.append(_arrow(222, 218, 258, 218))
+    # användningar
+    uses = ([("Skill i Claude Code", "läser filerna direkt", 1), ("CLI regmig", "slår upp, jämför, räknar", 1), ("Granskningsapp", "källor, status, granskning", 1),
+             ("Webbvägledning", "svenska och engelska", 1), ("MCP-server", "sju skrivskyddade verktyg", 1), ("Chatt i guiden", "prototyp i testmiljö", 1)] if sv else
+            [("Skill in Claude Code", "reads the files directly", 1), ("CLI regmig", "looks up, compares, computes", 1), ("Review app", "sources, status, review", 1),
+             ("Web guide", "Swedish and English", 1), ("MCP server", "seven read-only tools", 1), ("Chat in the guide", "prototype, test environment", 1)])
+    for i, (h, sub, on) in enumerate(uses):
+        y = 20 + i * 52
+        out.append(_box(500, y, 220, 44, "var(--surface)", "var(--ink-3)" if on else "var(--line-strong)", 9, "" if on else D))
+        out.append(_text(514, y + 19, h, 12.5, 650, "var(--ink)" if on else "var(--ink-3)", "start"))
+        out.append(_text(514, y + 35, sub, 11, 500, "var(--ink-3)", "start"))
+        out.append(_arrow(434, 218, 496, y + 22, "var(--ink-3)", "" if on else "4 4"))
+    out.append(f'<path d="M220 57 C 360 57, 380 42, 496 42" fill="none" stroke="var(--ink-3)" stroke-width="1.6" stroke-dasharray="2 4"/>')
+    out.append(_text(20, 344, "Prickad: instruktionerna används bara av skillen." if sv else
+                     "Dotted: the instructions are used only by the skill.", 11.5, 500, "var(--ink-3)", "start"))
+    title = "Ett underlag, flera användningar" if sv else "One knowledge base, several uses"
+    desc = ((f"Instruktionerna i SKILL.md ligger skilda från kunskapsunderlaget ({', '.join(items)}). Underlaget kontrolleras vid bygget ({', '.join(chk)}) "
+             f"och används av: " + "; ".join(f"{h} ({s})" for h, s, _ in uses) + ". Chatten är en prototyp som har körts i en testmiljö men inte är publicerad.") if sv else
+            (f"The instructions in SKILL.md are kept apart from the knowledge base ({', '.join(items)}). The knowledge base is checked at build ({', '.join(chk)}) "
+             f"and used by: " + "; ".join(f"{h} ({s})" for h, s, _ in uses) + ". The chat is a prototype that has run in a test environment but is not published."))
+    return _svg(740, 356, title, desc, "".join(out))
+
+
+def lp_mcp(lang: str) -> str:
+    """Hur chatten hämtar uppgifter via MCP-servern och hur svaret kontrolleras innan det visas."""
+    sv = lang == "sv"
+    out = [_DEFS]
+    def head(x, y, n, t):
+        out.append(f'<circle cx="{x + 12}" cy="{y + 14}" r="10" fill="var(--ink)"/>')
+        out.append(_text(x + 12, y + 18.5, str(n), 11.5, 700, "var(--surface)"))
+        out.append(_text(x + 30, y + 19, t, 13, 650, "var(--ink)", "start"))
+    def lines(x, y, rows, size=11.2, step=18, fill="var(--ink-2)"):
+        for i, t in enumerate(rows):
+            out.append(_text(x, y + i * step, t, size, 500, fill, "start"))
+    # 1 fråga
+    out.append(_box(20, 20, 150, 120, "var(--surface)", "var(--ink-3)", 10))
+    head(30, 28, 1, "Frågan" if sv else "The question")
+    lines(32, 72, ["skrivs i guiden," , "med vald roll", "och språk"] if sv else ["typed in the guide,", "with the chosen role", "and language"])
+    # 2 modell
+    out.append(_box(200, 20, 160, 120, "var(--surface)", "var(--ink-3)", 10))
+    head(210, 28, 2, "Språkmodellen" if sv else "Language model")
+    lines(212, 72, ["väljer verktyg och", "formulerar svaret", "(Anthropic)"] if sv else ["chooses tools and", "generates the response", "(Anthropic)"])
+    # 3 MCP
+    out.append(_box(400, 20, 200, 196, "var(--sage-soft)", "var(--ink-3)", 12))
+    head(410, 28, 3, "MCP-servern" if sv else "The MCP server")
+    lines(412, 70, ["sex av sju skrivskyddade verktyg:" if sv else "six of seven read-only tools:"], 11.2)
+    tools = ["list_pathways", "get_pathway", "evaluate_rule", "check_visa", "find_regulated_profession", "get_country_profile"]
+    for i, t in enumerate(tools):
+        out.append(f'<text x="414" y="{94 + i * 18}" font-size="10.8" font-weight="500" fill="var(--ink)" font-family="var(--font-mono, monospace)">{E(t)}</text>')
+    # underlag
+    out.append(_box(626, 20, 94, 196, "var(--surface-2)", "var(--line-strong)", 10))
+    out.append(_text(636, 46, "Underlaget" if sv else "Knowledge", 13, 650, "var(--ink)", "start"))
+    if not sv:
+        out.append(_text(636, 62, "base", 13, 650, "var(--ink)", "start"))
+    lines(636, 88 if not sv else 72, (["uppgifter", "med källor,", "status och", "gransknings-", "datum"] if sv else ["facts with", "sources,", "status and", "review dates"]), 11, 18)
+    # pilar rad 1
+    out.append(_arrow(172, 80, 196, 80))
+    out.append(_arrow(362, 62, 396, 62))
+    out.append(_arrow(398, 104, 364, 104))
+    out.append(_text(380, 56, "anrop" if sv else "call", 10, 500, "var(--ink-3)"))
+    out.append(_text(380, 120, "svar" if sv else "result", 10, 500, "var(--ink-3)"))
+    out.append(_arrow(602, 118, 622, 118))
+    out.append(_arrow(622, 134, 604, 134))
+    # 4 kontroll
+    out.append(_box(200, 250, 380, 118, "var(--ochre-soft)", "var(--line)", 12))
+    head(210, 258, 4, "Kontroll på servern" if sv else "Check on the server")
+    chk = (["varje siffra ska finnas i uppslagen eller i frågan", "hänvisade uppgifter måste ha slagits upp", "obekräftad uppgift: hänvisa till myndigheten", "länkarna tas ur uppgifternas källor"] if sv else
+           ["every number must be in the lookups or the question", "referenced facts must have been looked up", "unconfirmed fact: refer to the authority", "the links come from the facts' sources"])
+    lines(214, 300, ["· " + t for t in chk], 11, 18)
+    out.append(_arrow(280, 142, 280, 246))
+    out.append(_arrow(490, 218, 490, 246, "var(--ink-3)", "4 4"))
+    out.append(_text(498, 236, "uppslagen jämförs" if sv else "lookups compared", 10, 500, "var(--ink-3)", "start"))
+    # 5 svar
+    out.append(_box(610, 250, 110, 118, "var(--surface)", "var(--ink-3)", 10))
+    head(616, 258, 5, "Svaret" if sv else "Answer")
+    lines(620, 300, ["med länkar", "till källan", "och till", "guiden"] if sv else ["with links", "to the source", "and to", "the guide"], 11, 18)
+    out.append(_arrow(582, 309, 606, 309))
+    out.append(_text(20, 398, "Kontrollen fångar påhittade belopp och datum, inte om modellen har valt rätt regel för situationen." if sv else
+                     "The check catches invented amounts and dates, not whether the model chose the right rule for the situation.", 11.5, 500, "var(--ink-3)", "start"))
+    title = "Så hämtar chatten sina uppgifter" if sv else "How the chat gets its facts"
+    desc = (("1. Frågan skrivs i guiden. 2. Språkmodellen väljer verktyg och formulerar svaret. 3. Chatten använder sex av MCP-serverns sju skrivskyddade verktyg ("
+             + ", ".join(tools) + ") och läser kunskapsunderlaget. 4. Servern kontrollerar svaret: " + "; ".join(chk)
+             + ". 5. Svaret visas med länkar till myndigheten och guiden. Kontrollen fångar påhittade belopp och datum, inte om modellen har valt rätt regel.") if sv else
+            ("1. The question is typed in the guide. 2. The language model chooses tools and generates the response. 3. The chat uses six of the MCP server's seven read-only tools ("
+             + ", ".join(tools) + ") and reads the knowledge base. 4. The server checks the answer: " + "; ".join(chk)
+             + ". 5. The answer is shown with links to the authority and the guide. The check catches invented amounts and dates, not whether the model chose the right rule."))
+    return _svg(740, 410, title, desc, "".join(out))
+
+
+def lp_trace(lang: str) -> str:
+    """En uppgift, lönekravet, från myndighetens sida genom underlaget och granskningen till tjänsterna."""
+    sv = lang == "sv"
+    out = [_DEFS]
+    def card(x, y, w, h, kicker, title, rows, fill="var(--surface)", stroke="var(--ink-3)", mono=()):
+        out.append(_box(x, y, w, h, fill, stroke, 10))
+        out.append(_text(x + 12, y + 20, kicker.upper(), 9.5, 700, "var(--ink-3)", "start"))
+        out.append(_text(x + 12, y + 40, title, 13, 650, "var(--ink)", "start"))
+        for i, t in enumerate(rows):
+            if i in mono:
+                out.append(f'<text x="{x + 12}" y="{y + 62 + i * 17}" font-size="10.6" font-weight="500" fill="var(--ink-2)" font-family="var(--font-mono, monospace)">{E(t)}</text>')
+            else:
+                out.append(_text(x + 12, y + 62 + i * 17, t, 11, 500, "var(--ink-2)", "start"))
+    card(20, 20, 220, 132, "Källan" if sv else "The source", "Migrationsverket",
+         ["Salary requirements for a", "work permit", "läst av AI-agent 3 dec 2026" if sv else "read by AI agent 3 Dec 2026", "90 % av medianlönen" if sv else "90 % of the median salary"])
+    card(260, 20, 220, 132, "Underlaget" if sv else "Knowledge base", "se-c-salary",
+         ["amount: 34470 SEK/month", "governed_by: application_date", "verified_by: agent_and_human", "review_by: 2027-06-15"], "var(--sage-soft)", mono=(0, 1, 2, 3))
+    card(500, 20, 220, 132, "Granskningen" if sv else "Review", "Stämmer" if sv else "Stämmer (correct)",
+         ["markerad av en människa" if sv else "marked by a human reviewer", "5 december 2026" if sv else "5 December 2026", "sparad med fingeravtryck" if sv else "saved with a fingerprint", "av uppgiften" if sv else "of the fact"])
+    out.append(_arrow(242, 86, 256, 86)); out.append(_arrow(482, 86, 496, 86))
+    # regel
+    out.append(_box(20, 178, 700, 46, "var(--ochre-soft)", "var(--line)", 10))
+    out.append(_text(370, 200, "Samma regel överallt: bekräftad = kontrollerad och granskningsdatumet har inte passerat" if sv else
+                     "The same rule everywhere: confirmed = verified and the review date has not passed", 12.5, 650, "var(--ink)"))
+    out.append(_text(370, 216, "efter 15 juni 2027 visar guiden och chatten inget belopp förrän uppgiften är kontrollerad igen" if sv else
+                     "after 15 June 2027 the guide and the chat show no amount until the fact has been verified again", 10.8, 500, "var(--ink-2)"))
+    out.append(_arrow(610, 154, 610, 174))
+    uses = ([("Guiden", "Jämför lönen 33 000 kr", "med kravet 34 470 kr"), ("Granskningsappen", "Visar uppgiften med källor,", "status och datum"),
+             ("MCP: evaluate_rule", "Ger beloppet för ett", "visst ansökningsdatum"), ("Chatten", "Beloppet ur uppslaget,", "länken ur källan")] if sv else
+            [("The guide", "Compares a salary of 33,000", "with the requirement 34,470"), ("Review app", "Shows the fact with sources,", "status and dates"),
+             ("MCP: evaluate_rule", "Gives the amount for a", "given application date"), ("The chat", "Amount from the lookup,", "link from the source")])
+    for i, (h, a, b) in enumerate(uses):
+        x = 20 + i * 178
+        out.append(_box(x, 250, 166, 76, "var(--surface)", "var(--ink-3)", 9))
+        out.append(_text(x + 12, 272, h, 12.5, 650, "var(--ink)", "start"))
+        out.append(_text(x + 12, 292, a, 10.8, 500, "var(--ink-2)", "start"))
+        out.append(_text(x + 12, 308, b, 10.8, 500, "var(--ink-2)", "start"))
+        out.append(_arrow(x + 83, 226, x + 83, 246))
+    out.append(_text(20, 352, "Dataversion 2a0d45580205, 18 december 2026. Beloppet ändras när lönekravet ändras." if sv else
+                     "Data version 2a0d45580205, 18 December 2026. The amount changes when the salary requirement changes.", 11.5, 500, "var(--ink-3)", "start"))
+    title = "En uppgift genom kedjan: lönekravet" if sv else "One fact through the chain: the salary requirement"
+    desc = (("Migrationsverkets sida om lönekrav lästes av en AI-agent 3 december 2026. I underlaget är uppgiften se-c-salary 34 470 kronor i månaden, "
+             "styrd av ansökningsdagen, kontrollerad av AI-agent och människa, att kontrollera igen senast 15 juni 2027. En människa markerade den som Stämmer 5 december 2026. "
+             "Samma regel gäller överallt: bekräftad betyder kontrollerad och granskningsdatumet inte passerat. Uppgiften används av " + "; ".join(f"{h} ({a} {b})" for h, a, b in uses)
+             + ". Dataversion 2a0d45580205, 18 december 2026.") if sv else
+            ("The Migration Agency's page on salary requirements was read by an AI agent on 3 December 2026. In the knowledge base the fact se-c-salary is SEK 34,470 a month, "
+             "governed by the application date, verified by an AI agent and a human reviewer, due for review by 15 June 2027. A human reviewer marked it Correct on 5 December 2026. "
+             "The same rule applies everywhere: confirmed means verified and the review date not passed. The fact is used by " + "; ".join(f"{h} ({a} {b})" for h, a, b in uses)
+             + ". Data version 2a0d45580205, 18 December 2026."))
+    return _svg(740, 366, title, desc, "".join(out))
+
+
+LP_REVIEW = [("SE", 885, 36), ("DK", 640, 0), ("NO", 480, 0), ("FI", 79, 0)]   # regmig provenance --today 2026-12-18
+
+
+def lp_review_share(lang: str) -> str:
+    """Kontrollerade uppgifter per land: bara AI-agent, eller AI-agent och människa (18 december 2026)."""
+    sv = lang == "sv"
+    names = {"SE": ("Sverige", "Sweden"), "DK": ("Danmark", "Denmark"), "NO": ("Norge", "Norway"), "FI": ("Finland", "Finland")}
+    lab = ("AI-agent och människa", "Bara AI-agent") if sv else ("AI agent and human reviewer", "AI agent only")
+    x0, w, rh, bh = 120, 520, 40, 16
+    vmax = max(n for _, n, _ in LP_REVIEW)
+    out = [f'<rect x="{x0}" y="14" width="14" height="14" rx="3" fill="var(--chart-skill)"/>', _text(x0 + 20, 26, lab[0], 12.5, 600, "var(--ink-2)", "start"),
+           f'<rect x="{x0 + 200}" y="14" width="14" height="14" rx="3" fill="var(--chart-base)"/>', _text(x0 + 220, 26, lab[1], 12.5, 600, "var(--ink-2)", "start")]
+    table = []
+    for i, (c, n, h) in enumerate(LP_REVIEW):
+        y = 48 + i * rh
+        name = names[c][0 if sv else 1]
+        wh, wa = w * h / vmax, w * (n - h) / vmax
+        out.append(_text(8, y + 13, name, 13.5, 600, "var(--ink)", "start"))
+        if h:
+            out.append(f'<rect x="{x0}" y="{y}" width="{wh:.1f}" height="{bh}" rx="3" fill="var(--chart-skill)"><title>{E(name)}: {h} {E(lab[0].lower())}</title></rect>')
+        out.append(f'<rect x="{x0 + wh + (2 if h else 0):.1f}" y="{y}" width="{wa:.1f}" height="{bh}" rx="3" fill="var(--chart-base)"><title>{E(name)}: {n - h} {E(lab[1].lower())}</title></rect>')
+        val = (f"{_fmt(n, sv)} · {h} {'av människa' if sv else 'by a human reviewer'}") if h else _fmt(n, sv)
+        out.append(_text(x0 + wh + wa + 10, y + 13, val, 12, 600, "var(--ink-2)", "start"))
+        table.append(f'<tr><th scope="row">{E(name)}</th><td>{_fmt(n, sv)}</td><td>{h}</td><td>{_fmt(n - h, sv)}</td></tr>')
+    note = ("Uppgifter med status kontrollerad, 18 december 2026. Källa: projektets eget kommando regmig provenance." if sv else
+            "Facts with status verified, 18 December 2026. Source: the project's own command regmig provenance.")
+    h_svg = 48 + len(LP_REVIEW) * rh + 18
+    out.append(_text(8, h_svg, note, 11.5, 500, "var(--ink-3)", "start"))
+    title = "Hur många uppgifter en människa har granskat" if sv else "How many facts a human reviewer has checked"
+    desc = "; ".join(f"{names[c][0 if sv else 1]}: {n} {'kontrollerade, varav' if sv else 'verified, of which'} {h} {'också av människa' if sv else 'also by a human reviewer'}" for c, n, h in LP_REVIEW) + "."
+    head = (f'<tr><th scope="col">{"Land" if sv else "Country"}</th><th scope="col">{"Kontrollerade" if sv else "Verified"}</th>'
+            f'<th scope="col">{E(lab[0])}</th><th scope="col">{E(lab[1])}</th></tr>')
+    return (_svg(780, h_svg + 10, title, desc, "".join(out)) + f'<details class="ins-data"><summary>{"Visa som tabell" if sv else "Show as table"}</summary>'
+            f'<table><thead>{head}</thead><tbody>{"".join(table)}</tbody></table></details>')
+
+
 FIGURES = {"kunskapspaket": knowledge_package, "plattformar": many_platforms, "kretslopp": improvement_cycle,
            "modeller": models_chart, "falltyper": case_types_chart, "osedda": heldout_chart, "omvandling": conversion_chart,
            "overlapp": overlap_chart, "resurser": resources_chart,
            "arbetsprocess": agent_process, "budget": budget_split, "budgetkurva": budget_quality,
            "uppgift": fact_anatomy, "spektrum": structure_spectrum, "arkitektur": layered_architecture, "livscykel": fact_lifecycle,
-           "byggstenar": building_blocks, "tre-kommuner": three_municipalities}
+           "byggstenar": building_blocks, "tre-kommuner": three_municipalities,
+           "lp-tidslinje": lp_timeline, "lp-ett-underlag": lp_one_base, "lp-granskning": lp_review_share,
+           "lp-mcp": lp_mcp, "lp-sparbarhet": lp_trace}
 
 
 def figure(fid: str, lang: str) -> str:
