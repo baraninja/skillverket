@@ -50,7 +50,7 @@ Each field answers a question that would otherwise be guesswork: which date sets
 The separation means the same files can be read by more than one AI assistant. The skill reads them directly. The command-line tool reads the same files without a network and without a language model. The web app, the guide and the MCP server are built from them.
 
 {{figur:lp-ett-underlag}}
-Figure 2. The instructions are used only by the skill. The knowledge base is checked at every build and used by five services. The chat in the guide reads the same knowledge base through the MCP server; it is a prototype that has only been tried in local runs.
+Figure 2. The instructions are used only by the skill. The knowledge base is checked at every build and used by five services. The chat in the guide reads the same knowledge base through the MCP server; it is a prototype that has run with a language model in a test environment but is not published.
 
 ## One fact through the chain
 
@@ -123,7 +123,7 @@ The chat as a side panel next to the plan, with a made-up question (in Swedish).
 
 ## From working prototype to reliable service
 
-In December 2026 an open demonstration was prepared: an address of its own, an entrance explaining what the services are, an info bar in every view, and the chat with a daily cost cap and a limit per visitor. It all worked technically. It was the work of making it public that raised the questions the prototype could not answer.
+In December 2026 an open demonstration was prepared: an address of its own, an entrance explaining what the services are, an info bar in every view, and the chat with a daily cost cap and a limit per visitor. It all worked technically, and in the test environment the chat had answered with a real language model. It was the work of making it public that raised the questions the prototype could not answer.
 
 **Personal data.** A chat about work permits draws out real situations: citizenship, salary, family, sometimes a personal identity number. The prototype asked for made-up details and stopped obvious personal data, but a filter cannot find everything. The questions would be processed by an AI provider outside the EU, and no data protection assessment had been made.
 

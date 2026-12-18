@@ -50,7 +50,7 @@ Varje fält svarar på en fråga som annars hade fått gissas: vilket datum som 
 Uppdelningen gör att samma filer kan läsas av mer än en AI-assistent. Skillen läser dem direkt. Kommandoradsverktyget läser samma filer utan nätverk och utan språkmodell. Webbappen, guiden och MCP-servern byggs ur dem.
 
 {{figur:lp-ett-underlag}}
-Figur 2. Instruktionerna används bara av skillen. Underlaget kontrolleras vid varje bygge och används av fem tjänster. Chatten i guiden läser samma underlag via MCP-servern; den är en prototyp som bara har provats i lokala körningar.
+Figur 2. Instruktionerna används bara av skillen. Underlaget kontrolleras vid varje bygge och används av fem tjänster. Chatten i guiden läser samma underlag via MCP-servern; den är en prototyp som har körts med en språkmodell i en testmiljö men inte är publicerad.
 
 ## En uppgift genom kedjan
 
@@ -123,7 +123,7 @@ Chatten som sidopanel bredvid planen, med en påhittad fråga. Uppslagen via MCP
 
 ## Från fungerande prototyp till tillförlitlig tjänst
 
-I december 2026 förbereddes en öppen demonstration: en egen adress, en ingång som förklarade vad tjänsterna är, en informationsrad i alla vyer och chatten med ett kostnadstak per dygn och en gräns per besökare. Allt fungerade tekniskt. Det var arbetet med att göra det publikt som ställde frågorna som prototypen inte kunde svara på.
+I december 2026 förbereddes en öppen demonstration: en egen adress, en ingång som förklarade vad tjänsterna är, en informationsrad i alla vyer och chatten med ett kostnadstak per dygn och en gräns per besökare. Allt fungerade tekniskt, och i testmiljön hade chatten svarat med en riktig språkmodell. Det var arbetet med att göra det publikt som ställde frågorna som prototypen inte kunde svara på.
 
 **Personuppgifter.** En chatt om arbetstillstånd lockar fram verkliga situationer: medborgarskap, lön, familj, ibland ett personnummer. Prototypen bad om påhittade uppgifter och stoppade uppenbara personuppgifter, men ett filter kan inte hitta allt. Frågorna skulle behandlas av en AI-leverantör utanför EU, och någon dataskyddsbedömning var inte gjord.
 

@@ -815,9 +815,9 @@ def lp_one_base(lang: str) -> str:
     out.append(_arrow(222, 218, 258, 218))
     # användningar
     uses = ([("Skill i Claude Code", "läser filerna direkt", 1), ("CLI regmig", "slår upp, jämför, räknar", 1), ("Granskningsapp", "källor, status, granskning", 1),
-             ("Publik guide", "svenska och engelska", 1), ("MCP-server", "sju skrivskyddade verktyg", 1), ("Chatt i guiden", "prototyp, provad lokalt", 0)] if sv else
+             ("Publik guide", "svenska och engelska", 1), ("MCP-server", "sju skrivskyddade verktyg", 1), ("Chatt i guiden", "prototyp i testmiljö", 1)] if sv else
             [("Skill in Claude Code", "reads the files directly", 1), ("CLI regmig", "looks up, compares, computes", 1), ("Review app", "sources, status, review", 1),
-             ("Public guide", "Swedish and English", 1), ("MCP server", "seven read-only tools", 1), ("Chat in the guide", "prototype, tried locally", 0)])
+             ("Public guide", "Swedish and English", 1), ("MCP server", "seven read-only tools", 1), ("Chat in the guide", "prototype, test environment", 1)])
     for i, (h, sub, on) in enumerate(uses):
         y = 20 + i * 52
         out.append(_box(500, y, 220, 44, "var(--surface)", "var(--ink-3)" if on else "var(--line-strong)", 9, "" if on else D))
@@ -825,13 +825,13 @@ def lp_one_base(lang: str) -> str:
         out.append(_text(514, y + 35, sub, 11, 500, "var(--ink-3)", "start"))
         out.append(_arrow(434, 218, 496, y + 22, "var(--ink-3)", "" if on else "4 4"))
     out.append(f'<path d="M220 57 C 360 57, 380 42, 496 42" fill="none" stroke="var(--ink-3)" stroke-width="1.6" stroke-dasharray="2 4"/>')
-    out.append(_text(20, 344, "Streckad: provad i lokala körningar, inte i drift. Prickad: instruktionerna används bara av skillen." if sv else
-                     "Dashed: tried in local runs, not in operation. Dotted: the instructions are used only by the skill.", 11.5, 500, "var(--ink-3)", "start"))
+    out.append(_text(20, 344, "Prickad: instruktionerna används bara av skillen." if sv else
+                     "Dotted: the instructions are used only by the skill.", 11.5, 500, "var(--ink-3)", "start"))
     title = "Ett underlag, flera användningar" if sv else "One knowledge base, several uses"
     desc = ((f"Instruktionerna i SKILL.md ligger skilda från kunskapsunderlaget ({', '.join(items)}). Underlaget kontrolleras vid bygget ({', '.join(chk)}) "
-             f"och används av: " + "; ".join(f"{h} ({s})" for h, s, _ in uses) + ". Chatten är en prototyp som bara har provats i lokala körningar.") if sv else
+             f"och används av: " + "; ".join(f"{h} ({s})" for h, s, _ in uses) + ". Chatten är en prototyp som har körts i en testmiljö men inte är publicerad.") if sv else
             (f"The instructions in SKILL.md are kept apart from the knowledge base ({', '.join(items)}). The knowledge base is checked at build ({', '.join(chk)}) "
-             f"and used by: " + "; ".join(f"{h} ({s})" for h, s, _ in uses) + ". The chat is a prototype that has only been tried in local runs."))
+             f"and used by: " + "; ".join(f"{h} ({s})" for h, s, _ in uses) + ". The chat is a prototype that has run in a test environment but is not published."))
     return _svg(740, 356, title, desc, "".join(out))
 
 
