@@ -5,7 +5,7 @@
 # Inga filer, inget underlag och inga byggfiler från projektet förs över.
 # Skärmbilderna i img/ och YAML-utdraget i texten är medvetet valda, pedagogiska exempel med påhittade
 # situationer, tagna ur lokala körningar och märkta med datum.
-status: draft
+status: published
 section: demo
 published: 2026-12-18
 authors: [anders-barane]
@@ -34,4 +34,4 @@ sources:
   - {id: "kk", citation: {sv: "Barane, A. (2026). knowledge-kit, version 0.1.9. GitHub (läst 2026-12-18).", en: "Barane, A. (2026). knowledge-kit, version 0.1.9. GitHub (accessed 2026-12-18)."}, url: "https://github.com/baraninja/knowledge-kit", kind: "ovrigt", note: {sv: "Författarens eget projekt. Apache-2.0. README anger att arbetssättet kommer från ett tidigare projekt med källbelagd vägledning om arbetstillstånd.", en: "The author's own project. Apache-2.0. The README states that the approach comes from an earlier project with sourced guidance on work permits."}}
   - {id: "kpt", citation: {sv: "Barane, A. (2026). knowledge-package-template, mallversion 0.4.2. GitHub (läst 2026-12-18).", en: "Barane, A. (2026). knowledge-package-template, template version 0.4.2. GitHub (accessed 2026-12-18)."}, url: "https://github.com/baraninja/knowledge-package-template", kind: "ovrigt", note: {sv: "Författarens eget projekt. CC0 1.0.", en: "The author's own project. CC0 1.0."}}
 changelog:
-  - {date: 2026-12-18, change: {sv: "Utkast. Omarbetat från demonstration till fallstudie: prototypen görs inte publikt tillgänglig.", en: "Draft. Reworked from a demonstration into a case study: the prototype has not been made publicly available."}}
+  - {date: 2026-12-18, change: {sv: Publicerad., en: Published.}}
