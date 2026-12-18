@@ -105,7 +105,7 @@ def exposure_check(site: Path) -> list[str]:
     return problems
 
 
-HREF_RE = re.compile(r'(?:href|src)="([^"#?]+)')
+HREF_RE = re.compile(r'(?<![\w-])(?:href|src)="([^"]+)')
 
 
 def broken_links(site: Path) -> list[str]:
@@ -115,7 +115,13 @@ def broken_links(site: Path) -> list[str]:
         if page.name == "404.html":
             continue
         for ref in HREF_RE.findall(page.read_text(encoding="utf-8", errors="ignore")):
-            if re.match(r"^[a-z]+:", ref) or ref.startswith("//") or "{{" in ref:  # {{…}} = klientmall
+            if "{{" in ref:
+                # En oersatt mallvariabel i en riktig länk följs av sökmotorer (som /katalog/{{href}}).
+                # Klientmallar ska använda data-tpl-href (website.catalog_page).
+                out.append(f"oersatt mallvariabel i {page.relative_to(site).as_posix()}: {ref}")
+                continue
+            ref = re.split(r"[#?]", ref, maxsplit=1)[0]
+            if not ref or re.match(r"^[a-z]+:", ref) or ref.startswith("//"):
                 continue
             target = (site / ref.lstrip("/")) if ref.startswith("/") else (page.parent / ref)
             target = target.resolve()
