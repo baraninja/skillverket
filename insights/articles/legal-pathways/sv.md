@@ -11,7 +11,7 @@ När en AI-agent fick frågan i ett blindtest den 3 december 2026 räknade den r
 Det är den här fallstudiens poäng i liten skala. Ett underlag som flera tjänster läser från blir bättre på ett ställe, och förbättringen syns överallt. Artikeln [Vad gäller nu?](insikt:fran-dokument-till-ai-anpassad-verksamhetskunskap) beskriver idén i allmänna termer, med en tänkt rådgivare i Tasjkent som utgångspunkt.[@delmi] Här handlar det om projektet som artikeln bara nämnde i förbigående: hur det växte fram, vad det består av och vad det har lärt mig. Demonstrationen går att prova på [legal-pathways-demo.skillverket.se](https://legal-pathways-demo.skillverket.se/).
 
 {{bild:demo}}
-Demonstrationens startsida. Informationsraden överst följer med i alla vyer: det här är ett experiment, inte en myndighetstjänst och inte rådgivning.
+Demonstrationens startsida. Informationsraden överst följer med i alla vyer: det här är ett experiment, inte en myndighetstjänst och inte rådgivning. Skärmbild 18 december 2026.
 
 ## Från fyra frågor till ett experiment
 
@@ -28,7 +28,7 @@ Den andra dagen fattades ett beslut som styrde arbetet: Sverige skulle göras ko
 
 En skill brukar vara en instruktionsfil som en AI-assistent läser. I Legal Pathways är instruktionerna kortare än underlaget. Instruktionsfilen beskriver arbetsgången och reglerna för assistenten, till exempel att aldrig hitta på belopp och aldrig påstå att en uppgift är kontrollerad ett visst datum om den inte har kontrollerats då. Själva kunskapen ligger i egna filer, en per tillståndsväg och en per land, med strukturerade uppgifter överst och en klarspråkstext under.
 
-Så här ser lönekravet ut i underlaget, förkortat:
+Så här såg lönekravet ut i underlaget den 18 december 2026 (dataversion 2a0d45580205), förkortat:
 
 ```
 - id: se-c-salary
@@ -45,7 +45,7 @@ Så här ser lönekravet ut i underlaget, förkortat:
   volatile: true
 ```
 
-Varje fält svarar på en fråga som annars hade fått gissas: vilket datum som avgör beloppet, var uppgiften står, när och hur den kontrollerades, vem som gjorde det och när den behöver kontrolleras igen. Texten finns på svenska och engelska i samma post, så att en översättning inte kan glida isär från originalet utan att det syns. Källan är Migrationsverkets sida om lönekrav.[@mv-lonekrav]
+Varje fält svarar på en fråga som annars hade fått gissas: vilket datum som avgör beloppet, var uppgiften står, när och hur den kontrollerades, vem som gjorde det och när den behöver kontrolleras igen. Texten finns på svenska och engelska i samma post, så att en översättning inte kan glida isär från originalet utan att det syns. Källan är Migrationsverkets sida om lönekrav.[@mv-lonekrav] Beloppet är det som gällde när utdraget togs; det ändras när lönekravet ändras och ska kontrolleras igen senast det datum som står i posten.
 
 Uppdelningen gör att samma filer kan läsas av mer än en AI-assistent. Skillen läser dem direkt. Kommandoradsverktyget läser samma filer utan nätverk och utan språkmodell. Webbappen, guiden och MCP-servern byggs ur dem.
 
@@ -63,12 +63,12 @@ Tre slags metadata visade sig bära mer av arbetet än väntat.
 **Källkonflikter.** När två officiella källor säger olika saker registreras det som en konflikt, med vad varje källa säger, vilken källa som följs och varför. En uppgift kan inte märkas som kontrollerad så länge en konflikt kring den är olöst. Den svenska delen har 46 sådana konflikter. Ett exempel gäller EU-blåkortet: Migrationsverkets sidor för arbetsgivare angav fel år för när en ny lönetröskel började gälla, och föreskriften följs.
 
 {{bild:konflikt}}
-En källkonflikt i källregistret. Märkningen säger öppet att avvägningen är gjord av en AI-agent och inte granskad av en människa.
+En källkonflikt i källregistret. Märkningen säger öppet att avvägningen är gjord av en AI-agent och inte granskad av en människa. Skärmbild 18 december 2026.
 
 Uzbekistan finns med här också. För den som bor i Uzbekistan anger Migrationsverkets väljare ambassaden i Amman, medan swedenabroad.se säger att generalkonsulatet i Istanbul handlägger ansökningar.[@swedenabroad-uz] Underlaget följer Migrationsverket, som handlägger ansökan, men visar båda uppgifterna.
 
 {{bild:visum}}
-Visumrutan i granskningsappen med Uzbekistan valt. Skillnaden mellan källorna visas i stället för att jämnas ut.
+Visumrutan i granskningsappen med Uzbekistan valt. Skillnaden mellan källorna visas i stället för att jämnas ut. Skärmbild 18 december 2026.
 
 ## Människan i kedjan
 
@@ -77,7 +77,7 @@ Kontrollen mot källorna gjordes av AI-agenter. Granskningen av vad agenterna ko
 Granskningsappen visar varje uppgift med text, belopp, agentens anmärkning, källor och kontrolldatum. Granskaren väljer Stämmer, Fel eller Oklart. Markeringarna sparas med ett fingeravtryck av uppgiften och förs in i underlaget med ett kommando som först visar vad som skulle ändras. Bara uppgifter som är markerade som riktiga och som inte har ändrats sedan dess får statusen kontrollerad av AI-agent och människa. Fel och oklart listas för rättning.
 
 {{bild:granska}}
-Ett kort i granskningsläget. Agentens anmärkning visar hur uppgiften har tolkats, så att granskaren kan bedöma tolkningen och inte bara texten.
+Ett kort i granskningsläget. Agentens anmärkning visar hur uppgiften har tolkats, så att granskaren kan bedöma tolkningen och inte bara texten. Skärmbild 18 december 2026.
 
 Den 5 december granskades 36 uppgifter på det sättet: alla ansökningsavgifter i de svenska tillståndsvägarna och lönekraven för arbetstillstånd, EU-blåkort och förlängning. Av drygt 2 000 kontrollerade uppgifter i fyra länder är det alla som en människa har granskat.
 
@@ -98,18 +98,22 @@ Samma underlag används på fem sätt i dag.
 - **Den publika guiden** har en ingång för den som vill arbeta i Sverige och en för den som vill rekrytera, på svenska och engelska. Guidens egna texter är skrivna för hand, men alla regler, belopp, datum och länkar hämtas ur underlaget. Bygget stoppar en guidetext som innehåller en siffra.
 - **MCP-servern** ger AI-assistenter sju skrivskyddade verktyg, bland annat för att slå upp en tillståndsväg, räkna ut en datumstyrd regel, kontrollera visumkrav och hitta reglerade yrken.[@mcp] Varje svar har källor och verifieringsstatus.
 
+Tjänsterna gör olika saker med en uppgift som inte är bekräftad eller har passerat sitt granskningsdatum, och det är avsiktligt. Granskningsappen ska synliggöra: den visar alla uppgifter, också de inaktuella, och markerar dem så att de kan kontrolleras. Guiden och chatten ger besked och ska därför undvika obekräftade besked: där visas inget belopp, bara att uppgiften behöver kontrolleras hos myndigheten. MCP-servern lämnar uppgiften med sin status, och det är den som använder svaret som avgör.
+
 {{bild:guide-sv}}
-Den publika guiden. Beloppen i guiden kommer ur underlaget; texten runt dem är guidens egen.
+Den publika guiden. Beloppen i guiden kommer ur underlaget; texten runt dem är guidens egen. Skärmbild 18 december 2026.
 
 {{bild:guide-en}}
-Samma guide på engelska i en mobil.
+Samma guide på engelska i en mobil. Skärmbild 18 december 2026.
 
-Guiden har också en chatt för följdfrågor. Den bygger inte på ett eget underlag. En språkmodell slår upp uppgifterna via MCP-servern, alltså samma uppgifter som guiden visar, och svaret kontrolleras mot uppslagen innan det visas. Uppgifter som inte är kontrollerade, eller som har passerat sitt granskningsdatum, sägs inte. Det är också det tydligaste sättet att visa vad en MCP-server är till för: verktygsanropen syns inte för den som frågar, men varje belopp i svaret kommer ur ett av dem.
+Guiden har också en chatt för följdfrågor. Den bygger inte på ett eget underlag. En språkmodell slår upp uppgifterna via MCP-servern, alltså samma uppgifter som guiden visar. Det är också det tydligaste sättet att visa vad en MCP-server är till för: verktygsanropen syns inte för den som frågar, men beloppen i svaret ska komma ur dem.
 
-Inför demonstrationen fick chatten ett tak för den skattade kostnaden per dygn, en gräns för hur många frågor en besökare kan ställa per dygn och ett krav på att räknarna finns innan den svarar alls. Den är ändå avstängd. En publik AI-chatt kräver beslut om kostnader, personuppgifter och kvalitetssäkring som inte är fattade, och kostnaden per fråga är inte uppmätt i drift. Demonstrationens ingång visar om chatten är på, pausad eller avstängd.
+Innan ett svar visas gör servern en mekanisk kontroll. Varje siffra i svaret måste finnas i uppslagen eller i frågan, varje uppgift som svaret hänvisar till måste ha slagits upp, och länkarna tas från uppgifternas källor, inte från modellens text. Hänvisar svaret till en uppgift som inte är bekräftad, eller som har passerat sitt granskningsdatum, blir svaret i stället att uppgiften behöver klarläggas hos myndigheten. Kontrollen fångar påhittade belopp och datum. Den kan däremot inte avgöra om modellen har förstått frågan, valt rätt regel eller dragit rätt slutsats för situationen. Ett svar kan ha rätt belopp och ändå vara fel.
+
+Chatten är tänkt för påhittade situationer. Innan den första frågan står det att inga personuppgifter eller verkliga ärenden ska skrivas in och att frågorna skickas till Anthropic. Servern stoppar uppenbara personuppgifter som personnummer, telefonnummer och e-postadresser, men ett filter kan inte hitta alla. Chatten har också ett tak för den skattade kostnaden per dygn och en gräns för hur många frågor en besökare kan ställa. Den är ändå avstängd. En publik AI-chatt kräver beslut om kostnader, personuppgifter och kvalitetssäkring som inte är fattade, och kostnaden per fråga är inte uppmätt i drift. Demonstrationens ingång visar om chatten är på, pausad eller avstängd.
 
 {{bild:oversikt}}
-Granskningsappens översikt. Märkningen 36 av 751 uppgifter granskade av människa står på första sidan, inte i en fotnot.
+Granskningsappens översikt. Märkningen 36 av 751 uppgifter granskade av människa står på första sidan, inte i en fotnot. Skärmbild 18 december 2026; belopp och antal ändras när underlaget uppdateras.
 
 ## Från experiment till verktyg
 
@@ -129,7 +133,7 @@ Artikeln om kunskapspaket sammanfattar fyra erfarenheter från projektet: att da
 
 **Källor går sönder och stänger.** Myndighetssidor flyttar och adresser slutar fungera. Finlands migrationsverk Migri stoppar automatiska hämtningar sedan sin nya webbplats den 1 december 2026. Därför har Finland medvetet bara två tillståndsvägar i underlaget.
 
-**Varje ny yta behövde samma statusregel.** Ett belopp visas bara om uppgiften är kontrollerad och granskningsdatumet inte har passerat. Regeln måste gälla i appen, guiden, MCP-servern, chatten och demonstrationens ingång, annars kan en yta visa ett belopp som en annan har slutat visa. Ingången läser därför lönekravet på nytt i webbläsaren och räknar statusen mot dagens datum, i stället för att visa det som gällde när sidan byggdes.
+**Varje ny yta behövde samma statusregel.** En uppgift räknas som bekräftad bara om den är kontrollerad och granskningsdatumet inte har passerat. Regeln måste räknas likadant i appen, guiden, MCP-servern, chatten och demonstrationens ingång, annars kan en yta ge ett besked som en annan har slutat ge. Ingången läser därför lönekravet på nytt i webbläsaren och räknar statusen mot dagens datum, i stället för att visa det som gällde när sidan byggdes.
 
 ## Vad som inte är prövat
 

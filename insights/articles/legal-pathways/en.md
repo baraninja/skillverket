@@ -11,7 +11,7 @@ When an AI agent was given the question in a blind test on 3 December 2026, it g
 That is the point of this case study on a small scale. A knowledge base that several services read from gets better in one place, and the improvement shows everywhere. The article [What applies now?](insikt:fran-dokument-till-ai-anpassad-verksamhetskunskap) describes the idea in general terms, starting from an imagined adviser in Tashkent.[@delmi] This piece is about the project that article only mentioned in passing: how it grew, what it consists of and what it has taught me. The demonstration can be tried at [legal-pathways-demo.skillverket.se](https://legal-pathways-demo.skillverket.se/).
 
 {{bild:demo}}
-The demonstration's start page. The info bar at the top follows the visitor through every view: this is an experiment, not a government service and not advice.
+The demonstration's start page. The info bar at the top follows the visitor through every view: this is an experiment, not a government service and not advice. Screenshot from 18 December 2026.
 
 ## From four questions to an experiment
 
@@ -28,7 +28,7 @@ On the second day a decision was made that steered the work: Sweden would be com
 
 A skill is usually an instruction file that an AI assistant reads. In Legal Pathways the instructions are shorter than the knowledge. The instruction file describes the workflow and the rules for the assistant, for example never to invent amounts and never to claim a fact was checked on a date when it was not. The knowledge itself is kept in separate files, one per permit pathway and one per country, with structured facts at the top and a plain-language text below.
 
-This is the salary requirement in the knowledge base, shortened:
+This is how the salary requirement looked in the knowledge base on 18 December 2026 (data version 2a0d45580205), shortened:
 
 ```
 - id: se-c-salary
@@ -45,7 +45,7 @@ This is the salary requirement in the knowledge base, shortened:
   volatile: true
 ```
 
-Each field answers a question that would otherwise be guesswork: which date sets the amount, where the fact is stated, when and how it was checked, who did it and when it must be checked again. The text is in Swedish and English in the same entry, so a translation cannot drift from the original without it showing. The source is the Swedish Migration Agency's page on salary requirements.[@mv-lonekrav]
+Each field answers a question that would otherwise be guesswork: which date sets the amount, where the fact is stated, when and how it was checked, who did it and when it must be checked again. The text is in Swedish and English in the same entry, so a translation cannot drift from the original without it showing. The source is the Swedish Migration Agency's page on salary requirements.[@mv-lonekrav] The amount is the one that applied when the excerpt was taken; it changes when the requirement changes and must be checked again by the date given in the entry.
 
 The separation means the same files can be read by more than one AI assistant. The skill reads them directly. The command-line tool reads the same files without a network and without a language model. The web app, the guide and the MCP server are built from them.
 
@@ -63,12 +63,12 @@ Three kinds of metadata turned out to carry more of the work than expected.
 **Source conflicts.** When two official sources say different things, it is recorded as a conflict, with what each source says, which one is followed and why. A fact cannot be marked as verified while a conflict about it is unresolved. The Swedish part has 46 such conflicts. One concerns the EU Blue Card: the Migration Agency's pages for employers gave the wrong year for when a new salary threshold took effect, and the regulation is followed.
 
 {{bild:konflikt}}
-A source conflict in the source register (in Swedish). The label says openly that the weighing was done by an AI agent and has not been reviewed by a person.
+A source conflict in the source register (in Swedish). The label says openly that the weighing was done by an AI agent and has not been reviewed by a person. Screenshot from 18 December 2026.
 
 Uzbekistan appears here too. For people living in Uzbekistan, the Migration Agency's selector names the embassy in Amman, while swedenabroad.se says the consulate-general in Istanbul handles applications.[@swedenabroad-uz] The knowledge base follows the Migration Agency, which handles the application, but shows both.
 
 {{bild:visum}}
-The visa box in the review app with Uzbekistan selected (in Swedish). The difference between the sources is shown rather than smoothed over.
+The visa box in the review app with Uzbekistan selected (in Swedish). The difference between the sources is shown rather than smoothed over. Screenshot from 18 December 2026.
 
 ## The person in the loop
 
@@ -77,7 +77,7 @@ The checks against the sources were made by AI agents. Reviewing what the agents
 The review app shows every fact with its text, amount, the agent's note, sources and check date. The reviewer chooses Correct, Wrong or Unclear. The marks are stored with a fingerprint of the fact and imported into the knowledge base with a command that first shows what would change. Only facts marked as correct and unchanged since then get the status verified by an AI agent and a person. Wrong and unclear are listed for correction.
 
 {{bild:granska}}
-A card in review mode (in Swedish). The agent's note shows how the fact was interpreted, so the reviewer can judge the interpretation and not just the text.
+A card in review mode (in Swedish). The agent's note shows how the fact was interpreted, so the reviewer can judge the interpretation and not just the text. Screenshot from 18 December 2026.
 
 On 5 December, 36 facts were reviewed this way: every application fee in the Swedish permit pathways and the salary requirements for work permits, the EU Blue Card and extensions. Of more than 2,000 verified facts in four countries, those are all that a person has reviewed.
 
@@ -98,18 +98,22 @@ The same knowledge base is used in five ways today.
 - **The public guide** has one entrance for people who want to work in Sweden and one for those who want to recruit, in Swedish and English. The guide's own texts are written by hand, but every rule, amount, date and link comes from the knowledge base. The build rejects a guide text that contains a number.
 - **The MCP server** gives AI assistants seven read-only tools, among them looking up a permit pathway, computing a date-governed rule, checking visa requirements and finding regulated professions.[@mcp] Every response carries sources and verification status.
 
+The services treat a fact that is not confirmed, or has passed its review date, differently, and on purpose. The review app is there to make things visible: it shows every fact, stale ones included, and marks them so that they can be checked. The guide and the chat give answers and must therefore avoid unconfirmed ones: they show no amount, only that the fact needs to be checked with the authority. The MCP server hands over the fact with its status, and whoever uses the answer decides.
+
 {{bild:guide-sv}}
-The public guide in Swedish. The amounts come from the knowledge base; the text around them is the guide's own.
+The public guide in Swedish. The amounts come from the knowledge base; the text around them is the guide's own. Screenshot from 18 December 2026.
 
 {{bild:guide-en}}
-The same guide in English on a phone.
+The same guide in English on a phone. Screenshot from 18 December 2026.
 
-The guide also has a chat for follow-up questions. It has no knowledge base of its own. A language model looks up the facts through the MCP server, the same facts the guide shows, and the answer is checked against the lookups before it is shown. Facts that are not checked, or that have passed their review date, are not stated. This is also the clearest way to show what an MCP server is for: the person asking does not see the tool calls, but every amount in the answer comes from one of them.
+The guide also has a chat for follow-up questions. It has no knowledge base of its own. A language model looks up the facts through the MCP server, the same facts the guide shows. This is also the clearest way to show what an MCP server is for: the person asking does not see the tool calls, but the amounts in the answer are meant to come from them.
 
-For the demonstration the chat was given a cap on its estimated cost per day, a limit on how many questions one visitor can ask per day, and a requirement that the counters exist before it answers at all. It is still switched off. A public AI chat requires decisions on cost, personal data and quality assurance that have not been made, and the cost per question has not been measured in operation. The demonstration's entrance shows whether the chat is on, paused or off.
+Before an answer is shown, the server makes a mechanical check. Every number in the answer must appear in the lookups or in the question, every fact the answer refers to must have been looked up, and links are taken from the facts' sources, not from the model's text. If the answer refers to a fact that is not confirmed, or has passed its review date, the answer becomes a note that the fact needs to be clarified with the authority. The check catches made-up amounts and dates. It cannot tell whether the model has understood the question, chosen the right rule or drawn the right conclusion for the situation. An answer can have the right amount and still be wrong.
+
+The chat is meant for made-up situations. Before the first question it says that no personal data or real cases should be entered and that the questions are sent to Anthropic. The server stops obvious personal data such as personal identity numbers, phone numbers and email addresses, but no filter can find everything. The chat also has a cap on its estimated cost per day and a limit on how many questions one visitor can ask. It is still switched off. A public AI chat requires decisions on cost, personal data and quality assurance that have not been made, and the cost per question has not been measured in operation. The demonstration's entrance shows whether the chat is on, paused or off.
 
 {{bild:oversikt}}
-The review app's overview (in Swedish). The label 36 of 751 facts reviewed by a person is on the front page, not in a footnote.
+The review app's overview (in Swedish). The label 36 of 751 facts reviewed by a person is on the front page, not in a footnote. Screenshot from 18 December 2026; amounts and counts change when the knowledge base is updated.
 
 ## From experiment to tools
 
@@ -129,7 +133,7 @@ The article on knowledge packages sums up four lessons from the project: that da
 
 **Sources break and close.** Authority pages move and addresses stop working. Finland's immigration service Migri has blocked automated retrieval since its new website on 1 December 2026. That is why Finland deliberately has only two permit pathways in the knowledge base.
 
-**Every new surface needed the same status rule.** An amount is shown only if the fact is checked and its review date has not passed. The rule has to hold in the app, the guide, the MCP server, the chat and the demonstration's entrance, or one surface may show an amount that another has stopped showing. The entrance therefore reads the salary requirement again in the browser and works out its status against today's date, instead of showing what applied when the page was built.
+**Every new surface needed the same status rule.** A fact counts as confirmed only if it is checked and its review date has not passed. The rule has to be worked out the same way in the app, the guide, the MCP server, the chat and the demonstration's entrance, or one surface may give an answer that another has stopped giving. The entrance therefore reads the salary requirement again in the browser and works out its status against today's date, instead of showing what applied when the page was built.
 
 ## What has not been tested
 

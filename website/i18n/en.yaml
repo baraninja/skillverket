@@ -28,6 +28,10 @@ ui:
   about_link: About Skillverket
   copy: Copy
   copied: Copied
+  copied_sr: Copied to clipboard
+  copy_failed: Could not copy
+  copy_code: Copy the code
+  copy_prompt: Copy the example prompt
   one_skill: 1 skill
   skills: skills
   show_more: Show more
