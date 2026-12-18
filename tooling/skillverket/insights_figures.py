@@ -752,12 +752,132 @@ def three_municipalities(lang: str) -> str:
     return _svg(830, 300, title, desc, "".join(out))
 
 
+# ---------------------------------------------------------------- Fallstudie: Legal Pathways (Demo)
+
+def lp_timeline(lang: str) -> str:
+    """Legal Pathways dag för dag: sex dagar i december 2026, ur projektets commit-historik."""
+    sv = lang == "sv"
+    days = ([("1 dec", "Pilot och datamodell", "tre länder, schema och CLI;", "vem verifierade och hur"),
+             ("2 dec", "Sverige som mall", "fler vägar och testfrågor;", "webbapp och granskning"),
+             ("3 dec", "Luckor och MCP", "blindtest visar luckor;", "MCP-server och underhåll"),
+             ("4 dec", "Publik guide", "svenska och engelska;", "chatt byggs, slås inte på"),
+             ("5 dec", "Människa i kedjan", "36 uppgifter granskade;", "agentgranskning, 126 fynd"),
+             ("6 dec", "Fler länder", "Norge och Danmark;", "Finland avgränsas")] if sv else
+            [("1 Dec", "Pilot and data model", "three countries, schema, CLI;", "who verified, and how"),
+             ("2 Dec", "Sweden as template", "more pathways, test questions;", "web app and review"),
+             ("3 Dec", "Gaps and MCP", "blind test finds gaps;", "MCP server, maintenance"),
+             ("4 Dec", "Public guide", "Swedish and English;", "chat built, not enabled"),
+             ("5 Dec", "Person in the loop", "36 facts reviewed;", "agent review, 126 findings"),
+             ("6 Dec", "More countries", "Norway and Denmark;", "Finland scoped down")])
+    out = [_DEFS]
+    for i, (d, h, a, b) in enumerate(days):
+        col, row = i % 3, i // 3
+        x, y = 20 + col * 232, 20 + row * 120
+        out.append(_box(x, y, 216, 104, "var(--surface)", "var(--line)", 10))
+        out.append(f'<rect x="{x}" y="{y}" width="6" height="104" rx="3" fill="var(--brand)"/>')
+        out.append(_text(x + 18, y + 24, d, 12, 700, "var(--ochre-ink)", "start"))
+        out.append(_text(x + 18, y + 46, h, 14, 650, "var(--ink)", "start"))
+        out.append(_text(x + 18, y + 68, a, 12, 500, "var(--ink-2)", "start"))
+        out.append(_text(x + 18, y + 86, b, 12, 500, "var(--ink-2)", "start"))
+        if col < 2:
+            out.append(_arrow(x + 218, y + 52, x + 230, y + 52))
+    out.append(_text(20, 278, "Källa: projektets commit-historik, 137 commits 1–6 december 2026." if sv else
+                     "Source: the project's commit history, 137 commits 1–6 December 2026.", 11.5, 500, "var(--ink-3)", "start"))
+    title = "Legal Pathways dag för dag, 1–6 december 2026" if sv else "Legal Pathways day by day, 1–6 December 2026"
+    desc = "; ".join(f"{d}: {h} ({a} {b})" for d, h, a, b in days) + "."
+    return _svg(720, 290, title, desc, "".join(out))
+
+
+def lp_one_base(lang: str) -> str:
+    """Ett kunskapsunderlag, en kontroll vid bygget och fem användningar; instruktionerna ligger separat."""
+    sv = lang == "sv"
+    D = 'stroke-dasharray="5 4"'
+    out = [_DEFS]
+    # instruktioner
+    out.append(_box(20, 20, 200, 74, "var(--surface-2)", "var(--line-strong)", 10))
+    out.append(_text(36, 46, "Instruktioner" if sv else "Instructions", 13.5, 650, "var(--ink)", "start"))
+    out.append(_text(36, 66, "SKILL.md: arbetsgång och" if sv else "SKILL.md: workflow and", 11.5, 500, "var(--ink-2)", "start"))
+    out.append(_text(36, 82, "regler för AI-assistenten" if sv else "rules for the AI assistant", 11.5, 500, "var(--ink-2)", "start"))
+    # kunskapsunderlag
+    out.append(_box(20, 116, 200, 204, "var(--sage-soft)", "var(--ink-3)", 12))
+    out.append(_text(36, 142, "Kunskapsunderlaget" if sv else "The knowledge base", 13.5, 650, "var(--ink)", "start"))
+    items = (["uppgifter med källor", "källregister", "datumstyrda regler", "källkonflikter", "öppna punkter", "text på två språk"] if sv else
+             ["facts with sources", "source register", "date-governed rules", "source conflicts", "open items", "text in two languages"])
+    for i, t in enumerate(items):
+        out.append(_text(40, 168 + i * 24, "· " + t, 11.8, 500, "var(--ink-2)", "start"))
+    # kontroll
+    out.append(_box(262, 150, 170, 136, "var(--ochre-soft)", "var(--line)", 12))
+    out.append(_text(278, 176, "Kontroll vid bygget" if sv else "Checks at build", 13, 650, "var(--ink)", "start"))
+    chk = (["schema och referenser", "konflikt stoppar status", "granskningsdatum", "samma regel överallt"] if sv else
+           ["schema and references", "conflict blocks status", "review dates", "same rule everywhere"])
+    for i, t in enumerate(chk):
+        out.append(_text(280, 202 + i * 21, "· " + t, 11.2, 500, "var(--ink-2)", "start"))
+    out.append(_arrow(222, 218, 258, 218))
+    # användningar
+    uses = ([("Skill i Claude Code", "läser filerna direkt", 1), ("CLI regmig", "slår upp, jämför, räknar", 1), ("Granskningsapp", "källor, status, granskning", 1),
+             ("Publik guide", "svenska och engelska", 1), ("MCP-server", "sju skrivskyddade verktyg", 1), ("Chatt i guiden", "byggd, avstängd", 0)] if sv else
+            [("Skill in Claude Code", "reads the files directly", 1), ("CLI regmig", "looks up, compares, computes", 1), ("Review app", "sources, status, review", 1),
+             ("Public guide", "Swedish and English", 1), ("MCP server", "seven read-only tools", 1), ("Chat in the guide", "built, switched off", 0)])
+    for i, (h, sub, on) in enumerate(uses):
+        y = 20 + i * 52
+        out.append(_box(500, y, 220, 44, "var(--surface)", "var(--ink-3)" if on else "var(--line-strong)", 9, "" if on else D))
+        out.append(_text(514, y + 19, h, 12.5, 650, "var(--ink)" if on else "var(--ink-3)", "start"))
+        out.append(_text(514, y + 35, sub, 11, 500, "var(--ink-3)", "start"))
+        out.append(_arrow(434, 218, 496, y + 22, "var(--ink-3)", "" if on else "4 4"))
+    out.append(f'<path d="M220 57 C 360 57, 380 42, 496 42" fill="none" stroke="var(--ink-3)" stroke-width="1.6" stroke-dasharray="2 4"/>')
+    out.append(_text(20, 344, "Streckad: byggd men inte påslagen. Prickad: instruktionerna används bara av skillen." if sv else
+                     "Dashed: built but not enabled. Dotted: the instructions are used only by the skill.", 11.5, 500, "var(--ink-3)", "start"))
+    title = "Ett underlag, flera användningar" if sv else "One knowledge base, several uses"
+    desc = ((f"Instruktionerna i SKILL.md ligger skilda från kunskapsunderlaget ({', '.join(items)}). Underlaget kontrolleras vid bygget ({', '.join(chk)}) "
+             f"och används av: " + "; ".join(f"{h} ({s})" for h, s, _ in uses) + ". Chatten är byggd men avstängd.") if sv else
+            (f"The instructions in SKILL.md are kept apart from the knowledge base ({', '.join(items)}). The knowledge base is checked at build ({', '.join(chk)}) "
+             f"and used by: " + "; ".join(f"{h} ({s})" for h, s, _ in uses) + ". The chat is built but switched off."))
+    return _svg(740, 356, title, desc, "".join(out))
+
+
+LP_REVIEW = [("SE", 885, 36), ("DK", 640, 0), ("NO", 480, 0), ("FI", 79, 0)]   # regmig provenance --today 2026-12-18
+
+
+def lp_review_share(lang: str) -> str:
+    """Kontrollerade uppgifter per land: bara AI-agent, eller AI-agent och människa (18 december 2026)."""
+    sv = lang == "sv"
+    names = {"SE": ("Sverige", "Sweden"), "DK": ("Danmark", "Denmark"), "NO": ("Norge", "Norway"), "FI": ("Finland", "Finland")}
+    lab = ("AI-agent och människa", "Bara AI-agent") if sv else ("AI agent and a person", "AI agent only")
+    x0, w, rh, bh = 120, 520, 40, 16
+    vmax = max(n for _, n, _ in LP_REVIEW)
+    out = [f'<rect x="{x0}" y="14" width="14" height="14" rx="3" fill="var(--chart-skill)"/>', _text(x0 + 20, 26, lab[0], 12.5, 600, "var(--ink-2)", "start"),
+           f'<rect x="{x0 + 200}" y="14" width="14" height="14" rx="3" fill="var(--chart-base)"/>', _text(x0 + 220, 26, lab[1], 12.5, 600, "var(--ink-2)", "start")]
+    table = []
+    for i, (c, n, h) in enumerate(LP_REVIEW):
+        y = 48 + i * rh
+        name = names[c][0 if sv else 1]
+        wh, wa = w * h / vmax, w * (n - h) / vmax
+        out.append(_text(8, y + 13, name, 13.5, 600, "var(--ink)", "start"))
+        if h:
+            out.append(f'<rect x="{x0}" y="{y}" width="{wh:.1f}" height="{bh}" rx="3" fill="var(--chart-skill)"><title>{E(name)}: {h} {E(lab[0].lower())}</title></rect>')
+        out.append(f'<rect x="{x0 + wh + (2 if h else 0):.1f}" y="{y}" width="{wa:.1f}" height="{bh}" rx="3" fill="var(--chart-base)"><title>{E(name)}: {n - h} {E(lab[1].lower())}</title></rect>')
+        val = (f"{_fmt(n, sv)} · {h} {'av människa' if sv else 'by a person'}") if h else _fmt(n, sv)
+        out.append(_text(x0 + wh + wa + 10, y + 13, val, 12, 600, "var(--ink-2)", "start"))
+        table.append(f'<tr><th scope="row">{E(name)}</th><td>{_fmt(n, sv)}</td><td>{h}</td><td>{_fmt(n - h, sv)}</td></tr>')
+    note = ("Uppgifter med status kontrollerad, 18 december 2026. Källa: projektets eget kommando regmig provenance." if sv else
+            "Facts with status verified, 18 December 2026. Source: the project's own command regmig provenance.")
+    h_svg = 48 + len(LP_REVIEW) * rh + 18
+    out.append(_text(8, h_svg, note, 11.5, 500, "var(--ink-3)", "start"))
+    title = "Hur många uppgifter en människa har granskat" if sv else "How many facts a person has reviewed"
+    desc = "; ".join(f"{names[c][0 if sv else 1]}: {n} {'kontrollerade, varav' if sv else 'verified, of which'} {h} {'också av människa' if sv else 'also by a person'}" for c, n, h in LP_REVIEW) + "."
+    head = (f'<tr><th scope="col">{"Land" if sv else "Country"}</th><th scope="col">{"Kontrollerade" if sv else "Verified"}</th>'
+            f'<th scope="col">{E(lab[0])}</th><th scope="col">{E(lab[1])}</th></tr>')
+    return (_svg(780, h_svg + 10, title, desc, "".join(out)) + f'<details class="ins-data"><summary>{"Visa som tabell" if sv else "Show as table"}</summary>'
+            f'<table><thead>{head}</thead><tbody>{"".join(table)}</tbody></table></details>')
+
+
 FIGURES = {"kunskapspaket": knowledge_package, "plattformar": many_platforms, "kretslopp": improvement_cycle,
            "modeller": models_chart, "falltyper": case_types_chart, "osedda": heldout_chart, "omvandling": conversion_chart,
            "overlapp": overlap_chart, "resurser": resources_chart,
            "arbetsprocess": agent_process, "budget": budget_split, "budgetkurva": budget_quality,
            "uppgift": fact_anatomy, "spektrum": structure_spectrum, "arkitektur": layered_architecture, "livscykel": fact_lifecycle,
-           "byggstenar": building_blocks, "tre-kommuner": three_municipalities}
+           "byggstenar": building_blocks, "tre-kommuner": three_municipalities,
+           "lp-tidslinje": lp_timeline, "lp-ett-underlag": lp_one_base, "lp-granskning": lp_review_share}
 
 
 def figure(fid: str, lang: str) -> str:

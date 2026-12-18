@@ -206,3 +206,23 @@ def test_datadiagram_laser_vardena_ur_testrapporterna():
     assert "Totala tokens per godkänt fall" in res and "2\xa0826 tokens" in res
     assert "Outside the scope: 8 → 91 %" in f.figure("falltyper", "en")
     assert "INTE MÄTDATA" in f.figure("budgetkurva", "sv") and "påhittade" in f.figure("budget", "sv")
+
+
+def test_demo_visas_bara_nar_fallstudien_finns_i_bygget(ins, tmp_path, monkeypatch):
+    """Demo i menyn och demosidan kommer med fallstudien: ett utkast syns på dev men inte i produktion."""
+    from tooling.skillverket import demosite
+    demos = tmp_path / "demos.yaml"
+    demos.write_text("demos:\n  - id: d1\n    article: a2\n    url: https://demo.example.org/\n"
+                     "    status: {sv: Experimentell, en: Experimental}\n    title: {sv: Demo ett, en: Demo one}\n"
+                     "    summary: {sv: Kort., en: Short.}\n", encoding="utf-8")
+    monkeypatch.setattr(demosite, "FILE", demos)
+    article(ins, "a1")
+    article(ins, "a2", status="draft", part=2, extra="section: demo\n")
+    assert demosite.visible() == []
+    monkeypatch.setenv("SKILLVERKET_DRAFTS", "1")
+    [(d, a)] = demosite.visible()
+    assert insights.art_path(a, "sv") == "demo/titel-a2/index.html"
+    assert insights.art_path(a, "en") == "en/demos/title-a2/index.html"
+    rep = Report()
+    demosite.validate(rep)
+    assert not rep.errors

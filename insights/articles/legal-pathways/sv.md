@@ -1,0 +1,148 @@
+---
+title: Ett kunskapsunderlag – många möjligheter
+slug: legal-pathways
+summary: Legal Pathways började som ett experiment med källbelagd AI-vägledning om arbetstillstånd. På en vecka blev det ett underlag som en skill, en granskningsapp, en publik guide och en MCP-server läser från – och förlagan till knowledge-kit. Fallstudien berättar hur det gick till, vad som fungerade, vad som var svårt och vad som inte är prövat.
+---
+
+En lastbilschaufför från Uzbekistan har fått ett erbjudande från ett svenskt åkeri: 33 000 kronor i månaden. Vad gäller? Frågan är en av testfrågorna i Legal Pathways, och den ser enkel ut. Svaret kräver ändå uppgifter från flera håll: Migrationsverkets lönekrav och vilket datum som avgör beloppet, regeringens förteckning över yrken som är undantagna från kravet, regeringens lista över länder vars medborgare behöver visum och vilken svensk beskickning som tar emot den som bor i Uzbekistan. Körkortet hör till en annan myndighet.
+
+När en AI-agent fick frågan i ett blindtest den 3 december 2026 räknade den rätt på lönen men skrev att underlaget inte sade om lastbilsförare fanns bland undantagen. Det stämde. Listan saknades i underlaget. Samma dag lades alla 27 yrkesgrupper i förordningen in, med yrkeskoder och en anteckning om att lastbilsförare inte är en av dem. Nästa gång samma fråga ställs finns svaret i underlaget, i granskningsappen, i guiden och i MCP-servern på en gång.
+
+Det är den här fallstudiens poäng i liten skala. Ett underlag som flera tjänster läser från blir bättre på ett ställe, och förbättringen syns överallt. Artikeln [Vad gäller nu?](insikt:fran-dokument-till-ai-anpassad-verksamhetskunskap) beskriver idén i allmänna termer, med en tänkt rådgivare i Tasjkent som utgångspunkt.[@delmi] Här handlar det om projektet som artikeln bara nämnde i förbigående: hur det växte fram, vad det består av och vad det har lärt mig. Demonstrationen går att prova på [legal-pathways-demo.skillverket.se](https://legal-pathways-demo.skillverket.se/).
+
+{{bild:demo}}
+Demonstrationens startsida. Informationsraden överst följer med i alla vyer: det här är ett experiment, inte en myndighetstjänst och inte rådgivning.
+
+## Från fyra frågor till ett experiment
+
+Projektet började den 1 december 2026 med en avgränsad uppgift: källbelagd vägledning om ett första arbetstillstånd för en person från ett land utanför EU/EES som redan har ett jobberbjudande. Utvecklingsplanen formulerade fyra frågor som en sökande eller en arbetsgivare skulle kunna ställa: vilka vägar finns, vilken passar mig, vad gör jag och vad gör arbetsgivaren, och hur skiljer sig länderna åt.
+
+Den första versionen var en skill för Claude Code och ett litet kommandoradsverktyg, med en tillståndsväg per land i Sverige, Finland och Norge. Redan samma dag fick varje uppgift två fält som blev avgörande för resten av projektet: vem som har kontrollerat uppgiften, en AI-agent eller en människa, och hur.
+
+{{figur:lp-tidslinje}}
+Figur 1. Projektets första vecka, sammanfattad ur commit-historiken.
+
+Den andra dagen fattades ett beslut som styrde arbetet: Sverige skulle göras komplett först, bland annat eftersom svenska uppgifter kan granskas av en människa på svenska. Under veckan kom fler tillståndsvägar, legitimationsvägar för reglerade yrken, en webbapp, en granskningsfunktion, en MCP-server och en publik guide. Efter den sjätte dagen fanns 46 vägar i fyra länder i underlaget, varav 21 svenska i webbvyerna.
+
+## Kunskapen skild från instruktionerna
+
+En skill brukar vara en instruktionsfil som en AI-assistent läser. I Legal Pathways är instruktionerna kortare än underlaget. Instruktionsfilen beskriver arbetsgången och reglerna för assistenten, till exempel att aldrig hitta på belopp och aldrig påstå att en uppgift är kontrollerad ett visst datum om den inte har kontrollerats då. Själva kunskapen ligger i egna filer, en per tillståndsväg och en per land, med strukturerade uppgifter överst och en klarspråkstext under.
+
+Så här ser lönekravet ut i underlaget, förkortat:
+
+```
+- id: se-c-salary
+  kind: requirement
+  value: { amount: 34470, currency: SEK, period: month }
+  governed_by: application_date
+  rule_ref: se-r-salary-requirement
+  status: verified
+  sources: [se-mv-salary, se-mv-employees, se-mv-employer-wp, se-utl-2005-716]
+  verified_on: "2026-12-03"
+  verified_by: agent_and_human
+  verification_method: authority_page
+  review_by: "2027-06-15"
+  volatile: true
+```
+
+Varje fält svarar på en fråga som annars hade fått gissas: vilket datum som avgör beloppet, var uppgiften står, när och hur den kontrollerades, vem som gjorde det och när den behöver kontrolleras igen. Texten finns på svenska och engelska i samma post, så att en översättning inte kan glida isär från originalet utan att det syns. Källan är Migrationsverkets sida om lönekrav.[@mv-lonekrav]
+
+Uppdelningen gör att samma filer kan läsas av mer än en AI-assistent. Skillen läser dem direkt. Kommandoradsverktyget läser samma filer utan nätverk och utan språkmodell. Webbappen, guiden och MCP-servern byggs ur dem.
+
+{{figur:lp-ett-underlag}}
+Figur 2. Instruktionerna används bara av skillen. Underlaget kontrolleras vid varje bygge och används av fem tjänster. Chatten är byggd men avstängd.
+
+## Källor, datum och konflikter
+
+Tre slags metadata visade sig bära mer av arbetet än väntat.
+
+**Källregistret.** Varje källa har en post med utgivare, titel, adress, när den lästes, om agenten faktiskt kunde läsa den och när den ska läsas igen. Den svenska delen har 437 källor. En källa som används av flera tillståndsvägar finns en gång och vet vilka uppgifter den stöder. En regel i underlaget säger att en AI-agent inte kan verifiera mot en källa den inte har kunnat läsa.
+
+**Datum.** Belopp ändras, och det är inte alltid samma datum som avgör om en regel gäller och vilket belopp den har. För lönekravet avgör beslutsdagen om kravet gäller och ansökningsdagen beloppet. Lönetröskeln för EU-blåkort har tre perioder i underlaget med var sin föreskrift. Sådana regler är beräkningsbara, och samma uträkning används i appen, i guiden och i MCP-servern. Uppgifter som ändras ofta har ett datum då de ska kontrolleras igen. Ett passerat datum betyder att uppgiften ska kontrolleras mot källan, inte att regeln har upphört.
+
+**Källkonflikter.** När två officiella källor säger olika saker registreras det som en konflikt, med vad varje källa säger, vilken källa som följs och varför. En uppgift kan inte märkas som kontrollerad så länge en konflikt kring den är olöst. Den svenska delen har 46 sådana konflikter. Ett exempel gäller EU-blåkortet: Migrationsverkets sidor för arbetsgivare angav fel år för när en ny lönetröskel började gälla, och föreskriften följs.
+
+{{bild:konflikt}}
+En källkonflikt i källregistret. Märkningen säger öppet att avvägningen är gjord av en AI-agent och inte granskad av en människa.
+
+Uzbekistan finns med här också. För den som bor i Uzbekistan anger Migrationsverkets väljare ambassaden i Amman, medan swedenabroad.se säger att generalkonsulatet i Istanbul handlägger ansökningar.[@swedenabroad-uz] Underlaget följer Migrationsverket, som handlägger ansökan, men visar båda uppgifterna.
+
+{{bild:visum}}
+Visumrutan i granskningsappen med Uzbekistan valt. Skillnaden mellan källorna visas i stället för att jämnas ut.
+
+## Människan i kedjan
+
+Kontrollen mot källorna gjordes av AI-agenter. Granskningen av vad agenterna kommit fram till kan bara en människa göra, och här finns projektets största begränsning.
+
+Granskningsappen visar varje uppgift med text, belopp, agentens anmärkning, källor och kontrolldatum. Granskaren väljer Stämmer, Fel eller Oklart. Markeringarna sparas med ett fingeravtryck av uppgiften och förs in i underlaget med ett kommando som först visar vad som skulle ändras. Bara uppgifter som är markerade som riktiga och som inte har ändrats sedan dess får statusen kontrollerad av AI-agent och människa. Fel och oklart listas för rättning.
+
+{{bild:granska}}
+Ett kort i granskningsläget. Agentens anmärkning visar hur uppgiften har tolkats, så att granskaren kan bedöma tolkningen och inte bara texten.
+
+Den 5 december granskades 36 uppgifter på det sättet: alla ansökningsavgifter i de svenska tillståndsvägarna och lönekraven för arbetstillstånd, EU-blåkort och förlängning. Av drygt 2 000 kontrollerade uppgifter i fyra länder är det alla som en människa har granskat.
+
+{{figur:lp-granskning}}
+Figur 3. Kontrollerade uppgifter per land, och hur många av dem som också har granskats av en människa.
+
+Projektet prövade också att låta AI-agenter granska varandra. Två oberoende agentgranskningar den 5 och 6 december gav sammanlagt 529 anmärkningar, från rena fel till överdrifter och inkonsekvenser, och alla åtgärdades enligt projektets dokumentation. Dokumentationen säger också att agentgranskningarna inte ersätter mänsklig granskning.
+
+Projektet samlade också 41 frågor och tips till myndigheterna, där källor säger olika eller en sida verkar fel. Ingen av dem har skickats.
+
+## Ett underlag, flera tjänster
+
+Samma underlag används på fem sätt i dag.
+
+- **Skillen** i Claude Code läser filerna direkt och svarar med källor.
+- **Kommandoradsverktyget** slår upp vägar, jämför dem, räknar ut datumstyrda regler och listar uppgifter som ska kontrolleras igen.
+- **Granskningsappen** visar hela det svenska underlaget med källregister, öppna punkter och konflikter, och fungerar offline.
+- **Den publika guiden** har en ingång för den som vill arbeta i Sverige och en för den som vill rekrytera, på svenska och engelska. Guidens egna texter är skrivna för hand, men alla regler, belopp, datum och länkar hämtas ur underlaget. Bygget stoppar en guidetext som innehåller en siffra.
+- **MCP-servern** ger AI-assistenter sju skrivskyddade verktyg, bland annat för att slå upp en tillståndsväg, räkna ut en datumstyrd regel, kontrollera visumkrav och hitta reglerade yrken.[@mcp] Varje svar har källor och verifieringsstatus.
+
+{{bild:guide-sv}}
+Den publika guiden. Beloppen i guiden kommer ur underlaget; texten runt dem är guidens egen.
+
+{{bild:guide-en}}
+Samma guide på engelska i en mobil.
+
+En chatt för följdfrågor i guiden är byggd. Den låter en språkmodell använda MCP-servern och kontrollerar svaret mot uppslagen innan det visas. Den är avstängd, och demonstrationen slår inte på den. En publik AI-chatt kräver beslut om kostnader, personuppgifter och kvalitetssäkring som inte är fattade.
+
+{{bild:oversikt}}
+Granskningsappens översikt. Märkningen 36 av 751 uppgifter granskade av människa står på första sidan, inte i en fotnot.
+
+## Från experiment till verktyg
+
+Legal Pathways kom först. Arbetssättet – en uppgift per post, källregister, granskningsdatum, källkonflikter, mänsklig granskning med fingeravtryck och en skrivskyddad MCP-server – byggdes för ett enda ämne under första veckan i december 2026.
+
+Därefter, från den 6 december, gjordes arbetssättet generellt i två andra projekt: verktygslådan knowledge-kit och mallen knowledge-package-template.[@kk][@kpt] Verktygslådans README säger själv att arbetssättet kommer från ett tidigare projekt med källbelagd vägledning om arbetstillstånd. Mallen beskriver ett format som vem som helst kan använda för ett eget ämne, och verktygslådan har motsvarigheter till det som Legal Pathways byggde för just migration: kontroll av paketet, granskningswebb, import av bedömningar, MCP-server och återkommande kontroll mot källorna.
+
+Relationen går bara åt ett håll. Legal Pathways använder inte knowledge-kit eller mallen; det har sin egen kod och sitt eget format. Det var det konkreta experimentet som visade vad en generell lösning behövde innehålla. Vilka delar som behövdes upptäcktes i arbetet med ett verkligt ämne, inte i förväg.
+
+> [!tolkning] Ordningen är en del av berättelsen. Ett konkret verksamhetsproblem kom först, och de återanvändbara metoderna och verktygen växte fram ur det. Det som blev generellt i knowledge-kit hade redan prövats på ett verkligt ämne.
+
+## Vad projektet har lärt mig
+
+**Datum var svårare än innehållet.** Att ett belopp står på en sida är lätt att kontrollera. Vilket datum som avgör beloppet, och om det är ett annat datum som avgör om regeln gäller alls, är svårare, och det är där svaren riskerar att bli fel.
+
+**Källorna sade ibland olika saker.** En myndighets vägledning kunde avvika från lagtexten eller från en annan myndighet. Konflikterna behövde redovisas öppet i stället för att jämnas ut.
+
+**Luckor syns först när någon frågar.** Enligt projektets genomgång av blindtesterna gav luckorna inga felaktiga svar, men de gjorde svaren mindre användbara. Lastbilschauffören fick veta att lönen inte räckte, men inte om undantaget för vissa yrken gällde.
+
+**Källor går sönder och stänger.** Myndighetssidor flyttar och adresser slutar fungera. Finlands migrationsverk Migri stoppar automatiska hämtningar sedan sin nya webbplats den 1 december 2026. Därför har Finland medvetet bara två tillståndsvägar i underlaget.
+
+**Mänsklig granskning var flaskhalsen.** Agenterna kontrollerade tusentals uppgifter mot källorna, men bara en liten del hann granskas av en människa. Granskningsappen och demonstrationen visar på första sidan hur stor den delen är.
+
+## Vad som inte är prövat
+
+> [!notera] Legal Pathways är ett experiment, inte en tjänst i drift. Underlaget byggdes på en vecka och det mesta är bara kontrollerat av en AI-agent. Ingen sökande, arbetsgivare eller rådgivare har använt tjänsterna i ett verkligt ärende. Svarskvaliteten med och utan underlaget har inte jämförts systematiskt; de två blindtesterna omfattade 14 och 12 frågor. Webbvyerna har bara testats i Chrome, och skärmläsare har inte prövats. Webbvyerna och MCP-servern täcker bara Sverige.
+
+Det finns också frågor som projektet inte kan besvara själv. Vem ska granska uppgifterna för Danmark, Finland och Norge? Hur ofta behöver ett belopp kontrolleras, och vem ansvarar när en myndighet ändrar sin sida utan att det märks? Ett underlag som flera tjänster litar på behöver en förvaltare, och den rollen finns inte i ett experiment.
+
+## Återanvändning i offentlig sektor
+
+> [!hypotes] Samma mönster borde gå att använda där offentlig sektor förklarar regler som ändras över tid och berör flera aktörer: bidrag och avgifter, tillståndsprocesser, upphandlingsregler eller behörighetskrav. Det som skulle återanvändas är arbetssättet – uppgifter med källor, datum och status, en granskning där en människa bekräftar det som en agent har kontrollerat, och ett underlag som flera tjänster läser från – inte koden i Legal Pathways. Det är vad knowledge-kit och mallen är till för. Om mönstret håller i en verklig förvaltning har ingen prövat.
+
+Den som vill börja behöver inte bygga en egen app. Mallen beskriver formatet, och verktygslådan har granskningswebben och MCP-servern. Demonstrationen visar hur det kan se ut när ett ämne har kommit en bit på vägen, med de svagheter som är kvar.
+
+## Prova demonstrationen
+
+[Demonstrationen](https://legal-pathways-demo.skillverket.se/) har fyra ingångar: kunskapsunderlaget med källregistret, granskningen med konflikter och öppna punkter, guiden på svenska och engelska, och MCP-servern. Där går det också att följa lönekravet från Migrationsverkets sida genom underlaget till appen, guiden och ett verktygsanrop till MCP-servern. Demonstrationen drivs separat från Skillverket och är ett eget projekt med egen kod och eget underlag. Den är inte en myndighetstjänst, och innehållet är inte rådgivning.

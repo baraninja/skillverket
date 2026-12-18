@@ -13,7 +13,11 @@ Markdown är Skillverkets lilla dialekt (website.md) med några tillägg:
   [@kall-id]                 källhänvisning, numreras efter första förekomst och länkar till källistan
   > [!resultat] / [!tolkning] / [!hypotes] / [!notera]   markerad ruta – skiljer belagda resultat från tolkningar
   {{figur:id}}               självgenererande illustration (insights_figures.py), bildtext på raden efter
+  {{bild:id}}                skärmbild eller foto ur artikelns img/, med alt-text och mått under images i meta.yaml
   [text](insikt:id) · [text](skill:id) · [text](metod:id) · [text](testresultat:fil.md)   interna länkar
+
+section: demo i meta.yaml lägger artikeln under Demo-sektionen (demo/<slug>/, en/demos/<slug>/) i stället för
+under Insikter; den listas ändå bland artiklarna. Demonstrationerna beskrivs i website/demos.yaml (demosite.py).
 
 Utkast (status: draft) byggs bara när SKILLVERKET_DRAFTS=1 (dev.skillverket.se och lokal förhandsvisning).
 De märks som utkast, får noindex och kommer inte med i RSS eller sitemap.
@@ -38,6 +42,10 @@ E = html.escape
 DIR = core.ROOT / "insights"
 LANGS = ("sv", "en")
 ROOTS = {"sv": "insikter", "en": "en/insights"}
+# Artiklar med section: demo är fallstudier till en demonstration och ligger under Demo-sektionen
+# (demosite.py), men listas också bland Insikter.
+SECTION_ROOTS = {"demo": {"sv": "demo", "en": "en/demos"}}
+SECTION_NAME = {"demo": {"sv": "Demo", "en": "Demos"}}
 TOPIC_DIR = {"sv": "amnen", "en": "topics"}
 AUTHOR_DIR = {"sv": "forfattare", "en": "authors"}
 WPM = 200  # ord per minut för lästid
@@ -150,8 +158,25 @@ def L(obj, lang: str) -> str:
     return obj or ""
 
 
+def art_root(a: dict, lang: str) -> str:
+    return SECTION_ROOTS.get(a.get("section") or "", ROOTS)[lang]
+
+
 def art_path(a: dict, lang: str) -> str:
-    return f'{ROOTS[lang]}/{a["text"][lang]["slug"]}/index.html'
+    return f'{art_root(a, lang)}/{a["text"][lang]["slug"]}/index.html'
+
+
+def section_home(a: dict, lang: str) -> tuple[str, str]:
+    """(sökväg, namn) för den sektion artikeln hör till: Insikter eller t.ex. Demo."""
+    sec = a.get("section")
+    if sec in SECTION_ROOTS:
+        return f"{SECTION_ROOTS[sec][lang]}/index.html", SECTION_NAME[sec][lang]
+    return f"{ROOTS[lang]}/index.html", UI[lang]["name"]
+
+
+def image_url(a: dict, iid: str) -> str:
+    """Sökväg (från webbplatsens rot) till en bild som hör till artikeln (images i meta.yaml)."""
+    return f'assets/insights/{a["id"]}/{a["images"][iid]["file"]}'
 
 
 def words(text: str) -> int:
@@ -222,6 +247,19 @@ def render_body(a: dict, lang: str, up: str, arts_by_id: dict) -> tuple[str, lis
                 i += 1
             svg = insights_figures.figure(fig.group(1), lang)
             segs.append(f'<figure class="ins-fig">{svg}' + (f"<figcaption>{md(cap)[3:-4]}</figcaption>" if cap else "") + "</figure>")
+            i += 1
+            continue
+        img = re.match(r"^\{\{bild:([a-z0-9-]+)\}\}\s*$", line)
+        if img:
+            flush()
+            cap = ""
+            if i + 1 < len(lines) and lines[i + 1].strip() and not lines[i + 1].startswith(("#", ">", "{{")):
+                cap = lines[i + 1].strip()
+                i += 1
+            im = a["images"][img.group(1)]
+            src = up + image_url(a, img.group(1))
+            segs.append(f'<figure class="ins-fig ins-shot"><a href="{E(src)}"><img src="{E(src)}" alt="{E(L(im.get("alt"), lang))}" width="{int(im["width"])}" '
+                        f'height="{int(im["height"])}" loading="lazy" decoding="async"></a>' + (f"<figcaption>{md(cap)[3:-4]}</figcaption>" if cap else "") + "</figure>")
             i += 1
             continue
         if line.startswith(">"):
@@ -407,7 +445,7 @@ def article_page(a: dict, lang: str, arts: list[dict]) -> tuple[str, str]:
     switch = "".join(f'<a href="{up}{art_path(a, o)}" hreflang="{o}" lang="{o}">{E(u["en_version"] if o == "en" else u["sv_version"])}</a>' for o in other)
     draft = f'<div class="callout warn" role="status">{design.icon("alert", 20)}<div><p>{E(u["draft"])}</p></div></div>' if a.get("status") != "published" else ""
     crumbs = (f'<nav class="breadcrumb" aria-label="{"Brödsmulor" if lang == "sv" else "Breadcrumbs"}"><a href="{up}{u["home"]}">{E(u["start"])}</a> <span aria-hidden="true">/</span> '
-              f'<a href="{up}{ROOTS[lang]}/index.html">{E(u["name"])}</a></nav>')
+              f'<a href="{up}{section_home(a, lang)[0]}">{E(section_home(a, lang)[1])}</a></nav>')
     head = (f'<header class="ins-head">{crumbs}<p class="eyebrow">{E(type_label(a, lang))}'
             + (f' · {E(u["part"].format(n=a["series"]["part"], m=len(series().get(a["series"]["id"], {}).get("parts") or [])))}' if a.get("series") else "")
             + f'</p><h1>{E(t["title"])}</h1><p class="lead">{E(t.get("summary", ""))}</p>'
@@ -542,10 +580,14 @@ def _build(write, site: Path):
         for a in arts:
             if lang not in a["text"]:
                 continue
+            for iid, im in (a.get("images") or {}).items():
+                dst = site / image_url(a, iid)
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(a["_dir"] / "img" / im["file"], dst)
             body, extra = article_page(a, lang, arts)
             alt = {l: art_path(a, l) for l in LANGS if l in a["text"]}
             draft = a.get("status") != "published"
-            write(art_path(a, lang), a["text"][lang]["title"], body, home[lang], a["text"][lang].get("summary", ""), lang=lang, alt=alt,
+            write(art_path(a, lang), a["text"][lang]["title"], body, section_home(a, lang)[0], a["text"][lang].get("summary", ""), lang=lang, alt=alt,
                   head=extra, robots="noindex" if draft else None, og_type="article", sitemap=not draft)
         for t in sorted({x for a in arts for x in a.get("topics") or []}):
             alt = {l: topic_path(t, l) for l in LANGS}
@@ -657,6 +699,19 @@ def validate(rep) -> None:
             for fig in re.findall(r"\{\{figur:([a-z0-9-]+)\}\}", body):
                 if fig not in insights_figures.FIGURES:
                     rep.err(f"{w}/{lang}.md", f"okänd figur {fig}")
+            for iid in re.findall(r"\{\{bild:([a-z0-9-]+)\}\}", body):
+                if iid not in (a.get("images") or {}):
+                    rep.err(f"{w}/{lang}.md", f"bilden {iid} finns inte under images i meta.yaml")
+        if a.get("section") is not None and a.get("section") not in SECTION_ROOTS:
+            rep.err(w, f"section måste vara en av {sorted(SECTION_ROOTS)}")
+        for iid, im in (a.get("images") or {}).items():
+            if not (a["_dir"] / "img" / str(im.get("file"))).is_file():
+                rep.err(w, f"bilden {iid}: filen img/{im.get('file')} saknas")
+            alt = im.get("alt")
+            if not (isinstance(alt, dict) and alt.get("sv") and alt.get("en")):
+                rep.err(w, f"bilden {iid}: alt-text behövs på svenska och engelska")
+            if not (isinstance(im.get("width"), int) and isinstance(im.get("height"), int)):
+                rep.err(w, f"bilden {iid}: ange width och height i pixlar")
         for s in a.get("sources") or []:
             if not s.get("id") or not s.get("citation"):
                 rep.err(w, "varje källa behöver id och citation")

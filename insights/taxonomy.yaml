@@ -19,6 +19,10 @@ types:
     sv: Perspektiv
     en: Perspective
     description: {sv: Välgrundade resonemang och hypoteser., en: Well-founded reasoning and hypotheses.}
+  fallstudie:
+    sv: Fallstudie
+    en: Case study
+    description: {sv: Ett konkret projekt beskrivet från behov till erfarenheter, med en fungerande demonstration., en: A concrete project described from need to lessons learned, with a working demonstration.}
   utvecklingslogg:
     sv: Utvecklingslogg
     en: Development log

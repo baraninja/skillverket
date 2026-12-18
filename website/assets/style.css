@@ -58,7 +58,9 @@ nav.main a[aria-current="page"] { color: var(--ink); background: var(--surface-2
 :root[data-theme=dark] .theme-toggle .i-moon { display: block; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .theme-toggle .i-sun { display: none; } :root:not([data-theme=light]) .theme-toggle .i-moon { display: block; } }
 .menu-toggle { display: none; }
-@media (max-width: 1199px) {
+/* Menyn har tolv punkter med Demo: den fälls ihop under 1440 px och blir tätare upp till 1759 px. */
+@media (min-width: 1440px) and (max-width: 1759px) { nav.main ul { gap: 0; } nav.main a { padding: .45rem .5rem; font-size: .92rem; } }
+@media (max-width: 1439px) {
   .js .menu-toggle { display: inline-grid; }
   .js nav.main { display: none; position: absolute; left: 0; right: 0; top: 100%; background: var(--surface); border-bottom: 1px solid var(--line); box-shadow: 0 18px 30px -18px rgba(0,0,0,.25); }
   .js nav.main.open { display: block; }
@@ -623,3 +625,19 @@ html:not(.js) .js-only { display: none !important; }
 .ins-panel-title { margin: 1.1rem 0 .2rem; font-size: .92rem; font-weight: 700; color: var(--ink-2); }
 .ins-panel-title:first-child { margin-top: 0; }
 .ins-panel-note { margin: .6rem 0 0; font-size: .82rem; color: var(--ink-3); }
+
+/* Demo-sektionen (demosite.py) och skärmbilder i artiklar ({{bild:id}}) */
+.demo-list { display: grid; gap: var(--s-5); margin: var(--s-6) 0; }
+.demo-card { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--s-5); align-items: center; padding: var(--s-5);
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); }
+.demo-card h2 { margin: .2rem 0 .5rem; font-size: var(--fs-xl); }
+.demo-card h2 a { color: var(--ink); }
+.demo-shot { width: 100%; height: auto; border-radius: var(--r-md); border: 1px solid var(--line); background: var(--surface-2); }
+.demo-actions { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-top: var(--s-4); }
+@media (max-width: 760px) { .demo-card { grid-template-columns: 1fr; padding: var(--s-4); } }
+.ins-shot img { display: block; width: 100%; height: auto; border-radius: var(--r-md); border: 1px solid var(--line); }
+.ins-shot a { display: block; }
+/* Kodblock i artiklar ska rulla i sidled i stället för att göra spalten bredare än skärmen. */
+.ins-main { min-width: 0; }
+.ins-prose pre { max-width: 100%; overflow-x: auto; }
+.demo-how { max-width: 46rem; }

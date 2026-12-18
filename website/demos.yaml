@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# Demonstrationer (demosite.py): en fallstudie här på Skillverket och en fungerande miljö som drivs separat.
+# Fallstudien är en artikel med section: demo. Demonstrationen visas bara när fallstudien finns i bygget,
+# så ett utkast syns på dev.skillverket.se men inte i produktion.
+#
+# Skillverket länkar till miljön men innehåller ingen kod, inget kunskapsunderlag, ingen intern
+# dokumentation och inga byggfiler från den. Pedagogiska utdrag och skärmbilder väljs medvetet.
+
+demos:
+  - id: legal-pathways
+    article: legal-pathways
+    image: demo
+    url: https://legal-pathways-demo.skillverket.se/
+    status: {sv: "Experimentell demonstration", en: "Experimental demonstration"}
+    title: {sv: "Legal Pathways: ett kunskapsunderlag – många möjligheter", en: "Legal Pathways: one knowledge base – many possibilities"}
+    summary:
+      sv: "Källbelagd kunskap om arbetstillstånd i Sverige, använd av en granskningsapp, en publik guide på två språk och en MCP-server för AI-assistenter. Projektet som blev förlaga till knowledge-kit."
+      en: "Sourced knowledge about work permits in Sweden, used by a review app, a public guide in two languages and an MCP server for AI assistants. The project that became the model for knowledge-kit."
