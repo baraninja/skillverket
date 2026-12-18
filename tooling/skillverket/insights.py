@@ -16,7 +16,7 @@ Markdown är Skillverkets lilla dialekt (website.md) med några tillägg:
   {{bild:id}}                skärmbild eller foto ur artikelns img/, med alt-text och mått under images i meta.yaml
   [text](insikt:id) · [text](skill:id) · [text](metod:id) · [text](testresultat:fil.md)   interna länkar
 
-section: demo i meta.yaml lägger artikeln under Demo-sektionen (demo/<slug>/, en/demos/<slug>/) i stället för
+section: demo i meta.yaml lägger artikeln under sektionen Fallstudier & demo (demo/<slug>/, en/demos/<slug>/) i stället för
 under Insikter; den listas ändå bland artiklarna. Demonstrationerna beskrivs i website/demos.yaml (demosite.py).
 
 Utkast (status: draft) byggs bara när SKILLVERKET_DRAFTS=1 (dev.skillverket.se och lokal förhandsvisning).
@@ -42,10 +42,10 @@ E = html.escape
 DIR = core.ROOT / "insights"
 LANGS = ("sv", "en")
 ROOTS = {"sv": "insikter", "en": "en/insights"}
-# Artiklar med section: demo är fallstudier till en demonstration och ligger under Demo-sektionen
+# Artiklar med section: demo är fallstudier och ligger under sektionen Fallstudier & demo
 # (demosite.py), men listas också bland Insikter.
 SECTION_ROOTS = {"demo": {"sv": "demo", "en": "en/demos"}}
-SECTION_NAME = {"demo": {"sv": "Demo", "en": "Demos"}}
+SECTION_NAME = {"demo": {"sv": "Fallstudier & demo", "en": "Case Studies & Demos"}}
 TOPIC_DIR = {"sv": "amnen", "en": "topics"}
 AUTHOR_DIR = {"sv": "forfattare", "en": "authors"}
 WPM = 200  # ord per minut för lästid
@@ -167,7 +167,7 @@ def art_path(a: dict, lang: str) -> str:
 
 
 def section_home(a: dict, lang: str) -> tuple[str, str]:
-    """(sökväg, namn) för den sektion artikeln hör till: Insikter eller t.ex. Demo."""
+    """(sökväg, namn) för den sektion artikeln hör till: Insikter eller t.ex. Fallstudier & demo."""
     sec = a.get("section")
     if sec in SECTION_ROOTS:
         return f"{SECTION_ROOTS[sec][lang]}/index.html", SECTION_NAME[sec][lang]

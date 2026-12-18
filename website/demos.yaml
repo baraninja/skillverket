@@ -1,18 +1,21 @@
 # SPDX-License-Identifier: CC-BY-4.0
-# Demonstrationer (demosite.py): en fallstudie här på Skillverket och en fungerande miljö som drivs separat.
-# Fallstudien är en artikel med section: demo. Demonstrationen visas bara när fallstudien finns i bygget,
-# så ett utkast syns på dev.skillverket.se men inte i produktion.
+# Fallstudier & demo (demosite.py). Varje post är en fallstudie här på Skillverket: en artikel med
+# section: demo som visar tjänsterna med skärmbilder och figurer. En post kan ha en url till en
+# fungerande miljö som drivs separat; utan url visas ingen länk ut. Posten visas bara när fallstudien
+# finns i bygget, så ett utkast syns på dev.skillverket.se men inte i produktion.
 #
-# Skillverket länkar till miljön men innehåller ingen kod, inget kunskapsunderlag, ingen intern
-# dokumentation och inga byggfiler från den. Pedagogiska utdrag och skärmbilder väljs medvetet.
+# Skillverket innehåller ingen kod, inget kunskapsunderlag, ingen intern dokumentation och inga
+# byggfiler från projekten. Pedagogiska utdrag och skärmbilder väljs medvetet.
+#
+# Legal Pathways har ingen url: projektet körs som privat test- och utvecklingsmiljö och publiceras
+# inte som interaktiv demonstration (beslut 18 december 2026).
 
 demos:
   - id: legal-pathways
     article: legal-pathways
-    image: demo
-    url: https://legal-pathways-demo.skillverket.se/
-    status: {sv: "Experimentell demonstration", en: "Experimental demonstration"}
+    image: flode
+    status: {sv: "Fallstudie", en: "Case study"}
     title: {sv: "Legal Pathways: ett kunskapsunderlag – många möjligheter", en: "Legal Pathways: one knowledge base – many possibilities"}
     summary:
-      sv: "Källbelagd kunskap om arbetstillstånd i Sverige. Samma underlag styr en regelstyrd guide på två språk, en granskningsapp och en MCP-server som en AI-chatt kan använda. Projektet som blev förlaga till knowledge-kit."
-      en: "Sourced knowledge about work permits in Sweden. The same knowledge base drives a rule-based guide in two languages, a review app and an MCP server that an AI chat can use. The project that became the model for knowledge-kit."
+      sv: "Källbelagd kunskap om arbetstillstånd i Sverige. Samma underlag styr en guide på två språk, en granskningsapp, en MCP-server och en prototyp till AI-chatt. Fallstudien visar vad som byggdes, varför prototypen inte publiceras öppet och vad som återstår innan något liknande kan användas på riktigt."
+      en: "Sourced knowledge about work permits in Sweden. The same knowledge base drives a guide in two languages, a review app, an MCP server and a prototype AI chat. The case study shows what was built, why the prototype is not published openly and what remains before something similar can be used for real."

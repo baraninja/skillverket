@@ -226,3 +226,28 @@ def test_demo_visas_bara_nar_fallstudien_finns_i_bygget(ins, tmp_path, monkeypat
     rep = Report()
     demosite.validate(rep)
     assert not rep.errors
+
+
+def test_fallstudie_utan_url_har_ingen_lank_ut(ins, tmp_path, monkeypatch):
+    """En post utan url är en fallstudie: kortet länkar bara till artikeln, och url är frivillig i valideringen."""
+    from tooling.skillverket import demosite
+    demos = tmp_path / "demos.yaml"
+    demos.write_text("demos:\n  - id: d1\n    article: a2\n"
+                     "    status: {sv: Fallstudie, en: Case study}\n    title: {sv: Fall ett, en: Case one}\n"
+                     "    summary: {sv: Kort., en: Short.}\n", encoding="utf-8")
+    monkeypatch.setattr(demosite, "FILE", demos)
+    monkeypatch.setenv("SKILLVERKET_DRAFTS", "1")
+    article(ins, "a2", status="draft", part=2, extra="section: demo\n")
+    [(d, a)] = demosite.visible()
+    for lang in ("sv", "en"):
+        html = demosite.card(d, a, lang, "../")
+        assert demosite.UI[lang]["read"] in html and demosite.UI[lang]["open"] not in html and "https://" not in html
+    rep = Report()
+    demosite.validate(rep)
+    assert not rep.errors
+    demos.write_text(demos.read_text(encoding="utf-8") + "    url: http://osaker.example.org/\n", encoding="utf-8")
+    rep = Report()
+    demosite.validate(rep)
+    assert any("https://" in e for e in map(str, rep.errors))
+    with_url = dict(d, url="https://demo.example.org/")
+    assert demosite.UI["sv"]["open"] in demosite.card(with_url, a, "sv", "../")

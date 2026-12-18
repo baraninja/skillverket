@@ -41,7 +41,7 @@ NAV_EN = [("en/method-library/index.html", "nav_methods", "Method Library"), ("e
           ("en/index.html", "about_link", "About Skillverket")]
 
 # Demo-sektionen visas i menyn bara när en demonstration finns i bygget (demosite.py); sätts av build_site.
-NAV_DEMO = {"sv": ("demo/index.html", "nav_demo", "Demo"), "en": ("en/demos/index.html", "nav_demo", "Demos")}
+NAV_DEMO = {"sv": ("demo/index.html", "nav_demo", "Fallstudier & demo"), "en": ("en/demos/index.html", "nav_demo", "Case Studies & Demos")}
 _SHOW_DEMO = False
 
 
@@ -263,7 +263,7 @@ FOOTER = {
 def footer_cols(up: str, lang: str = LANG) -> str:
     out = []
     for key, links in FOOTER.get(lang, FOOTER["sv"]):
-        if key == "footer_explore" and _SHOW_DEMO:   # Demo efter Insikter, som i menyn
+        if key == "footer_explore" and _SHOW_DEMO:   # Fallstudier & demo efter Insikter, som i menyn
             href, _, label = NAV_DEMO["en" if lang == "en" else "sv"]
             i = next(n for n, (h, _) in enumerate(links) if h.endswith("insights/index.html") or h.startswith("insikter/")) + 1
             links = links[:i] + [(href, label)] + links[i:]

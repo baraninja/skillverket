@@ -1,13 +1,14 @@
 # SPDX-License-Identifier: Apache-2.0
-"""Demo / Demos – demonstrationer av hur strukturerad verksamhetskunskap blir digitala tjänster.
+"""Fallstudier & demo / Case Studies & Demos – hur strukturerad verksamhetskunskap blir digitala tjänster.
 
-Källan är website/demos.yaml. Varje demonstration har två delar:
-  en fallstudie här på Skillverket – en artikel i insights/articles/ med section: demo – och
-  en fungerande miljö som är ett eget projekt med egen kod, eget underlag och egen driftsättning.
-Skillverket länkar till miljön men innehåller ingen kod, inget underlag och inga byggfiler från den.
+Källan är website/demos.yaml. Varje post har en fallstudie här på Skillverket – en artikel i
+insights/articles/ med section: demo – som visar tjänsterna med skärmbilder och figurer. En post kan
+också ha en url till en fungerande miljö som drivs separat, som ett eget projekt med egen kod, eget
+underlag och egen driftsättning. Utan url visas ingen länk ut. Skillverket innehåller ingen kod, inget
+underlag och inga byggfiler från sådana projekt.
 
-En demonstration visas bara när dess fallstudie finns i bygget, så ett utkast syns på dev men inte i
-produktion. Finns ingen demonstration i bygget visas inte heller Demo i menyn.
+En post visas bara när dess fallstudie finns i bygget, så ett utkast syns på dev men inte i
+produktion. Finns ingen post i bygget visas inte heller sektionen i menyn.
 
 Sökvägar: sv demo/index.html · demo/<slug>/   en en/demos/index.html · en/demos/<slug>/
 """
@@ -26,20 +27,20 @@ ROOTS = insights.SECTION_ROOTS["demo"]
 
 UI = {
     "sv": {
-        "name": "Demo",
-        "lead": "Demonstrationer av hur strukturerad, förvaltningsbar verksamhetskunskap kan bli praktiska digitala tjänster – för både människor och AI-system.",
-        "how": "Varje demonstration har två delar: en fallstudie här som berättar hur projektet växte fram och vilka erfarenheter det har gett, och en fungerande miljö som drivs separat.",
-        "status_note": "Demonstrationerna är experimentella. De är inte officiella myndighetstjänster, och innehållet är inte rådgivning.",
+        "name": "Fallstudier & demo",
+        "lead": "Fallstudier av hur strukturerad, förvaltningsbar verksamhetskunskap kan bli praktiska digitala tjänster – för både människor och AI-system.",
+        "how": "Fallstudierna berättar hur projekten växte fram, visar tjänsterna med skärmbilder och figurer och redovisar vad som återstår innan de kan användas på riktigt. Interaktiva demonstrationer läggs till när de kan drivas ansvarsfullt.",
+        "status_note": "Projekten är experimentella. De är inte officiella myndighetstjänster, och innehållet är inte rådgivning.",
         "read": "Läs fallstudien", "open": "Öppna demonstrationen", "new_tab": "(öppnas på en egen webbplats)", "draft": "Utkast",
-        "none": "Inga demonstrationer är publicerade ännu.", "home": "index.html", "start": "Start",
+        "none": "Inga fallstudier är publicerade ännu.", "home": "index.html", "start": "Start",
     },
     "en": {
-        "name": "Demos",
-        "lead": "Demonstrations of how structured, maintainable organisational knowledge can become practical digital services – for people and AI systems alike.",
-        "how": "Each demonstration has two parts: a case study here that tells how the project grew and what experience it has given, and a working environment that runs separately.",
-        "status_note": "The demonstrations are experimental. They are not official government services, and the content is not advice.",
+        "name": "Case Studies & Demos",
+        "lead": "Case studies of how structured, maintainable organisational knowledge can become practical digital services – for people and AI systems alike.",
+        "how": "The case studies tell how the projects grew, show the services with screenshots and figures, and set out what remains before they can be used for real. Interactive demonstrations are added when they can be run responsibly.",
+        "status_note": "The projects are experimental. They are not official government services, and the content is not advice.",
         "read": "Read the case study", "open": "Open the demonstration", "new_tab": "(opens on a separate website)", "draft": "Draft",
-        "none": "No demonstrations have been published yet.", "home": "en/index.html", "start": "Home",
+        "none": "No case studies have been published yet.", "home": "en/index.html", "start": "Home",
     },
 }
 
@@ -55,7 +56,7 @@ def demos() -> list[dict]:
 
 
 def visible(arts: list[dict] | None = None) -> list[tuple[dict, dict]]:
-    """(demonstration, fallstudie) för demonstrationer vars fallstudie finns i bygget."""
+    """(post, fallstudie) för poster vars fallstudie finns i bygget."""
     by_id = {a["id"]: a for a in (insights.articles() if arts is None else arts)}
     return [(d, by_id[d["article"]]) for d in demos() if d.get("article") in by_id]
 
@@ -73,11 +74,14 @@ def card(d: dict, a: dict, lang: str, up: str) -> str:
         img = (f'<img class="demo-shot" src="{up}{E(insights.image_url(a, d["image"]))}" alt="" width="{int(im["width"])}" height="{int(im["height"])}" '
                f'loading="lazy" decoding="async">')
     t = a["text"].get(lang) or {}
+    out = ""
+    if d.get("url"):
+        out = (f' <a class="btn ghost" href="{E(d["url"])}" rel="noopener">{E(u["open"])} {design.icon("external", 16)}'
+               f'<span class="visually-hidden"> {E(u["new_tab"])}</span></a>')
     return (f'<article class="demo-card">{img}<div class="demo-body"><p class="eyebrow">{draft}{E(L(d.get("status"), lang))}</p>'
             f'<h2><a href="{up}{insights.art_path(a, lang)}">{E(L(d.get("title"), lang) or t.get("title", ""))}</a></h2>'
             f'<p>{E(L(d.get("summary"), lang))}</p>'
-            f'<p class="demo-actions"><a class="btn" href="{up}{insights.art_path(a, lang)}">{E(u["read"])}</a> '
-            f'<a class="btn ghost" href="{E(d["url"])}" rel="noopener">{E(u["open"])} {design.icon("external", 16)}<span class="visually-hidden"> {E(u["new_tab"])}</span></a></p>'
+            f'<p class="demo-actions"><a class="btn" href="{up}{insights.art_path(a, lang)}">{E(u["read"])}</a>{out}</p>'
             "</div></article>")
 
 
@@ -105,20 +109,20 @@ def validate(rep) -> None:
     arts = {a["id"]: a for a in insights.articles(include_drafts=True)}
     for d in demos():
         did = d.get("id") or "?"
-        for f in ("id", "article", "title", "summary", "url", "status"):
+        for f in ("id", "article", "title", "summary", "status"):
             if not d.get(f):
-                rep.err(w, f"demonstrationen {did}: {f} saknas")
+                rep.err(w, f"posten {did}: {f} saknas")
         for f in ("title", "summary", "status"):
             v = d.get(f)
             if v and not (isinstance(v, dict) and v.get("sv") and v.get("en")):
-                rep.err(w, f"demonstrationen {did}: {f} behövs på svenska och engelska")
+                rep.err(w, f"posten {did}: {f} behövs på svenska och engelska")
         a = arts.get(d.get("article"))
         if not a:
-            rep.err(w, f"demonstrationen {did}: artikeln {d.get('article')} finns inte")
+            rep.err(w, f"posten {did}: artikeln {d.get('article')} finns inte")
             continue
         if a.get("section") != "demo":
-            rep.err(w, f"demonstrationen {did}: artikeln {a['id']} behöver section: demo")
+            rep.err(w, f"posten {did}: artikeln {a['id']} behöver section: demo")
         if d.get("image") and d["image"] not in (a.get("images") or {}):
-            rep.err(w, f"demonstrationen {did}: bilden {d['image']} finns inte under images i artikelns meta.yaml")
-        if not str(d.get("url", "")).startswith("https://"):
-            rep.err(w, f"demonstrationen {did}: url ska börja med https://")
+            rep.err(w, f"posten {did}: bilden {d['image']} finns inte under images i artikelns meta.yaml")
+        if d.get("url") and not str(d["url"]).startswith("https://"):
+            rep.err(w, f"posten {did}: url ska börja med https://")
