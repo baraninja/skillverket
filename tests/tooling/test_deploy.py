@@ -49,3 +49,16 @@ def test_broken_internal_links_are_found(tmp_path):
     assert deploy.broken_links(s) == []
     (s / "katalog" / "index.html").write_text('<a href="../saknas/">x</a>', encoding="utf-8")
     assert len(deploy.broken_links(s)) == 1
+
+
+def test_mallvariabel_i_lank_ar_ett_fel_men_data_tpl_href_ar_det_inte(tmp_path):
+    """href="{{href}}" följs av sökmotorer och rapporteras; data-tpl-href i en klientmall gör det inte."""
+    s = _site(tmp_path)
+    page = s / "katalog" / "index.html"
+    page.write_text('<template><a data-tpl-href="{{href}}">x</a></template>', encoding="utf-8")
+    assert deploy.broken_links(s) == []
+    page.write_text('<template><a href="{{href}}">x</a></template>', encoding="utf-8")
+    [p] = deploy.broken_links(s)
+    assert "oersatt mallvariabel" in p and "{{href}}" in p
+    page.write_text('<a href="../index.html#topp">x</a><img src="../index.html?v=1">', encoding="utf-8")
+    assert deploy.broken_links(s) == []

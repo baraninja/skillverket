@@ -61,8 +61,11 @@ def links_ok(site, pages):
         if rel == "404.html":
             continue
         base = (site / rel).parent
-        for href in re.findall(r'href="([^"#?]+)', text):
-            if "{{" in href or href.startswith(("http", "mailto:", "/", "data:")) or href.endswith((".zip", ".json")):
+        for href in re.findall(r'(?<![\w-])href="([^"#?]+)', text):
+            if "{{" in href:
+                bad.append(f"{rel} → {href} (oersatt mallvariabel)")
+                continue
+            if href.startswith(("http", "mailto:", "/", "data:")) or href.endswith((".zip", ".json")):
                 continue
             if not (base / href).resolve().exists():
                 bad.append(f"{rel} → {href}")
@@ -222,3 +225,14 @@ def test_verktygsladeillustrationer():
     # Ny låda utan skills och utan metadata fungerar också.
     assert design.collection_illustration({"id": "ny-lada"}, []).startswith("<svg")
     assert design.collection_illustration({"id": "ny-lada"}, [{"id": "data-statistics"}] * 3, "banner").count("<rect") > 3
+
+
+def test_katalogens_klientmall_har_inga_foljbara_lankar(tmp_path, monkeypatch, base_record):
+    """Kortmallen i katalogen får inte exponera {{href}} som en länk för sökmotorer (Search Console: 404 på /katalog/{{href}})."""
+    site, pages = build_site(tmp_path, monkeypatch, [base_record])
+    for rel, text in pages.items():
+        assert not re.search(r'(?<![\w-])(?:href|src)="[^"]*\{\{', text), rel
+    tpl = re.search(r'<template id="card-tpl">(.*?)</template>', pages["katalog/index.html"], re.S).group(1)
+    assert 'data-tpl-href="{{href}}"' in tpl
+    js = (core.ROOT / "website" / "assets" / "site.js").read_text(encoding="utf-8")
+    assert '.replace(/ data-tpl-href="/g, " href=\\"")' in js

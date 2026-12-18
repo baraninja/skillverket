@@ -174,7 +174,8 @@
     return w;
   }
   function render(s) {
-    return tpl.replace(/\{\{(\w+)\}\}/g, function (_, k) { return esc(s.d[k]); });
+    // Mallen har data-tpl-href i stället för href, så att sökmotorer inte följer {{href}} (website.py).
+    return tpl.replace(/\{\{(\w+)\}\}/g, function (_, k) { return esc(s.d[k]); }).replace(/ data-tpl-href="/g, " href=\"");
   }
 
   function facets() { return data.facets; }

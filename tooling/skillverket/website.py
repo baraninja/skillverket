@@ -614,6 +614,9 @@ def catalog_page(records, tax) -> str:
     cat_links = "".join(f'<li><a class="task" href="{E(c["id"])}/index.html"><span class="tile acc-{design.accent(c)}">{design.icon(design.icon_name(c))}</span>{E(loc(c))}'
                         f'<span class="arrow">{len([r for r in public if r["category"] == c["id"]])}</span></a></li>' for c in cats)
     tpl = card_html({k: "{{" + k + "}}" for k in card_values(public[0], tax, "../")}, asset("../", "icons.svg")) if public else ""
+    # Mallen får inga riktiga href-attribut: sökmotorer läser länkar även inuti <template> och skulle
+    # annars följa /katalog/{{href}}. site.js gör om data-tpl-href till href när kortet fylls i.
+    tpl = tpl.replace(' href="', ' data-tpl-href="')
     issues = f"https://github.com/{core.project()['github_repo']}/issues/new/choose"
     skeleton = "".join('<li class="js-only"><div class="skeleton"></div></li>' for _ in range(6))
     return f"""
