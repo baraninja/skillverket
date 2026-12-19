@@ -129,7 +129,7 @@ Inget av talen i stickprovet var en uppenbart påhittad uppgift om underlaget. S
 
 ## Självtest och kontrollkörning 2026-12-19
 
-Båda körningarna gjordes med `claude -p` mot abonnemanget. Råfilerna `2026-12-19-122500-sjalvtest-claude-cli-sonnet.json` och `2026-12-19-195625-claude-cli-haiku.json` har granskats och innehåller inga personuppgifter eller spår av användarens kopplingar. De ligger lokalt tills de läggs i en testdatarelease.
+Båda körningarna gjordes med `claude -p` mot abonnemanget. Råfilerna `2026-12-19-122500-sjalvtest-claude-cli-sonnet.json` och `2026-12-19-195625-claude-cli-haiku.json` har granskats och innehåller inga personuppgifter eller spår av användarens kopplingar. De finns i release `testdata-2026-12-19` med kontrollsummor i `tests/comparative/arkiv.json`.
 
 ### Självtest av bedömaren
 

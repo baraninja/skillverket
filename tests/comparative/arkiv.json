@@ -756,6 +756,24 @@
       "byte_gz": 32536,
       "sha256": "d1278ac0abee689de7f1bc4007e008ab0cbb4b28c29d2b76e0b181f67b6fefaf",
       "sha256_gz": "18693d3831aa78c5981ef1f598b0331d2ba0681758aac725c96a54bf4a87c44b"
+    },
+    {
+      "namn": "2026-12-19-122500-sjalvtest-claude-cli-sonnet.json",
+      "release": "testdata-2026-12-19",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-19/2026-12-19-122500-sjalvtest-claude-cli-sonnet.json.gz",
+      "byte": 362736,
+      "byte_gz": 67624,
+      "sha256": "beff213342f1d7877e64116536bd4d47c7295e9a46b9fb68382cd1dc55afb457",
+      "sha256_gz": "113d7c4746a0e49bc629e35cd74b1cddd8eae79fcd3b209a8404e08f690e728c"
+    },
+    {
+      "namn": "2026-12-19-195625-claude-cli-haiku.json",
+      "release": "testdata-2026-12-19",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-19/2026-12-19-195625-claude-cli-haiku.json.gz",
+      "byte": 6680033,
+      "byte_gz": 1978495,
+      "sha256": "577c81622d286386805d1f4154d8dd11c9023342e5be13f317f111846424e641",
+      "sha256_gz": "aa373e6f87192f26da8ab33291e1364fdf75bec18a4785bc256cb25df14901fc"
     }
   ]
 }
