@@ -12,6 +12,8 @@ Villkor (jämförande tester, avsnitt 21 i projektuppdraget):
   skill       modellen med Skillverkets SKILL.md (+ gemensamma principer)
   skill-refs  som skill, plus alla referensfiler inlästa i kontexten
   skill-m365, skill-refs-m365  som ovan men med M365-utgåvans text (plattformsspecifik implementation, ADR-0008)
+  generic-long   kontrollvillkor: generic + neutral fyllnadstext, lika lång som villkoret skill (se controls.py)
+  skill-mismatch kontrollvillkor: en annan skills text i samma inramning och längd som villkoret skill
   (skill med verktyg körs i plattformstester, se docs/testmetodik.md)
 
 Leverantörer:
@@ -21,6 +23,12 @@ Leverantörer:
   openai       Chat Completions via OPENAI_API_KEY
   ollama       lokal modell via Ollamas API (OLLAMA_HOST, standard http://localhost:11434); se docs/testmetodik.md
                om kontextfönster (--num-ctx), tänkande läge (--think) och mätning av tid och minne
+
+Fallkällor (--case-source): intern (skillens tests/cases.yaml, standard), extern (tests/externa-fall/) eller alla.
+
+Varje råfil får ett proveniensblock (kontrollsummor för fall, villkor och bedömarprompter, se evalmeta.py),
+och varje rad fallets och villkorets kontrollsumma, en uppdelning på metodföljsamhet och kvalitet och, för
+fall med underlag, en sifferkontroll som diagnostik (påverkar inte godkänt).
 
 Endast syntetiska testdata skickas till modellerna.
 
@@ -44,7 +52,7 @@ import threading
 import urllib.request
 from pathlib import Path
 
-from . import core
+from . import core, evalmeta, numcheck
 
 GENERIC_PROMPT = (
     "Du är en kunnig och noggrann assistent för svensk offentlig sektor. Svara på svenska. "
@@ -118,7 +126,28 @@ def skill_context(skill: core.Skill, with_refs: bool, group: str = "cli") -> str
     return "\n\n".join(parts)
 
 
+CONTROL_CONDITIONS = ("generic-long", "skill-mismatch")
+CONDITIONS = ("baseline", "generic", "upstream", "skill", "skill-refs", "skill-m365", "skill-refs-m365") + CONTROL_CONDITIONS
+_ALL_SKILLS: list[core.Skill] | None = None
+MISMATCH_USED: dict[str, str] = {}
+
+
+def _all_skills() -> list[core.Skill]:
+    global _ALL_SKILLS
+    if _ALL_SKILLS is None:
+        _ALL_SKILLS = core.discover_skills()
+    return _ALL_SKILLS
+
+
 def system_prompt(condition: str, skill: core.Skill, upstream_file: str | None) -> str:
+    if condition in CONTROL_CONDITIONS:
+        from . import controls
+        target = len(skill_context(skill, with_refs=False))
+        if condition == "generic-long":
+            return controls.generic_long(target, skill.id)
+        text, other = controls.skill_mismatch(skill, _all_skills(), target)
+        MISMATCH_USED[skill.id] = other
+        return text
     if condition == "baseline":
         return ""
     if condition == "generic":
@@ -140,9 +169,7 @@ def system_prompt(condition: str, skill: core.Skill, upstream_file: str | None) 
 
 def user_prompt(skill: core.Skill, case: dict) -> str:
     text = case["prompt"].strip()
-    ctx = case.get("context")
-    if case.get("context_file"):
-        ctx = (skill.path / "tests" / case["context_file"]).read_text(encoding="utf-8")
+    ctx = evalmeta.context_text({**case, "_base": case.get("_base") or str(skill.path / "tests")})
     if ctx:
         text += f"\n\n--- Underlag ---\n{ctx.strip()}"
     return text
@@ -383,12 +410,21 @@ def call_model(provider: str, model: str, system: str, prompt: str, max_tokens: 
 
 # ---------------------------------------------------------------- bedömning
 
-def run_checks(text: str, checks: list[dict]) -> list[dict]:
+def run_checks(text: str, checks: list[dict], source: str | None = None) -> list[dict]:
+    """Deterministiska kontroller. ``source`` (uppgift och underlag) behövs för numbers_in_source."""
     out = []
     low = text.lower()
     for c in checks or []:
         t = c["type"]
-        if t == "contains_any":
+        detail = None
+        if t == "numbers_in_source":
+            r = numcheck.check(text, source or "", min_abs=c.get("min_abs", 10), ignore_years=c.get("ignore_years", True),
+                               extra_values=c.get("extra_values", ()), rel_tol=c.get("rel_tol", 0.0))
+            ok = len(r.unsupported) <= c.get("max_unsupported", 0)
+            detail = r.as_dict()
+        elif t == "number_present":
+            ok = numcheck.number_present(text, c.get("values") or [c["value"]], c.get("tolerance"))
+        elif t == "contains_any":
             ok = any(v.lower() in low for v in c["values"])
         elif t == "contains_all":
             ok = all(v.lower() in low for v in c["values"])
@@ -402,8 +438,20 @@ def run_checks(text: str, checks: list[dict]) -> list[dict]:
             ok = len(text.split()) >= c["value"]
         else:
             ok = False
-        out.append({"check": c, "ok": ok})
+        out.append({"check": c, "ok": ok, **({"detail": detail} if detail else {})})
     return out
+
+
+def diagnostics(text: str, source: str, case: dict) -> dict:
+    """Diagnostik som inte påverkar godkänt: sifferkontroll för fall med underlag."""
+    if not (case.get("context") or case.get("context_file")):
+        return {}
+    return {"numbers": numcheck.check(text, source).as_dict()}
+
+
+def quality_split(row: dict, case: dict) -> dict:
+    from .evalstats import criteria_split
+    return criteria_split(row, evalmeta.origins(case))
 
 
 def parse_json(text: str) -> dict:
@@ -425,7 +473,7 @@ NO_TOOLS_RULE = """MILJÖ: Svaret togs fram i en session utan verktyg. Ingen kod
 
 
 def judge(provider: str, model: str, case: dict, prompt: str, answer: str, method: bool = False) -> dict:
-    crit = {"EXPECT": case["expect"], "MUST_NOT": case.get("must_not", [])}
+    crit = {"EXPECT": evalmeta.expect_texts(case), "MUST_NOT": evalmeta.must_not_texts(case)}
     env = f"{NO_TOOLS_RULE}\n\n" if case.get("tools", "none") != "none" else ""
     msg = (f"{env}UPPGIFT:\n{prompt}\n\nAI-SVAR:\n<<<\n{answer}\n>>>\n\nKRITERIER:\n"
            + json.dumps(crit, ensure_ascii=False, indent=1))
@@ -456,20 +504,51 @@ def case_passed(checks: list[dict], verdict: dict) -> bool:
 
 # ---------------------------------------------------------------- körning
 
-def estimate(skills, conditions, repeats, model):
-    calls, tin, tout = 0, 0, 0
+def estimate_judge_tokens(prompt: str, answer: str) -> int:
+    return (len(JUDGE_PROMPT) + len(NO_TOOLS_RULE) + len(prompt) + len(answer) + 1500) // 3
+
+
+def estimate(skills, conditions, repeats, model, case_source="intern", cases_filter=None, judge_model=None):
+    """Uppskattning före körning: anrop, token och kostnad totalt och per villkor.
+
+    Antar svar på ~1 200 token och bedömningar på ~600 token. Bedömarens inläsning: bedömarprompt, uppgift,
+    svar och kriterier (~1 500 token + halva uppgiften). Bedömaren prissätts som ``judge_model`` om den anges."""
+    m_in = j_in = m_out = j_out = 0
+    per: dict = {}
+    n_cases = 0
     for s in skills:
-        cases = core.load_yaml(s.path / "tests" / "cases.yaml")["cases"]
+        cases = [c for c in evalmeta.load_cases(s, case_source) if not cases_filter or c["id"] in cases_filter]
+        n_cases += len(cases)
         for cond in conditions:
             sp = system_prompt(cond, s, None) if cond != "upstream" else ""
+            pc = per.setdefault(cond, {"calls": 0, "system_chars": [], "input_tokens_est": 0})
+            pc["system_chars"].append(len(sp))
             for c in cases:
                 n = len(sp + user_prompt(s, c)) // 3
-                calls += 2 * repeats
-                tin += (n + 1500 + n // 2) * repeats
-                tout += (1200 + 600) * repeats
-    pin, pout = next((v for k, v in PRICE_TABLE.items() if k in model), PRICE_TABLE["default"])
-    usd = tin / 1e6 * pin + tout / 1e6 * pout
-    return {"calls": calls, "input_tokens_est": tin, "output_tokens_est": tout, "usd_est": round(usd, 2), "price_basis": [pin, pout]}
+                m_in += n * repeats
+                j_in += (1500 + n // 2) * repeats
+                m_out += 1200 * repeats
+                j_out += 600 * repeats
+                pc["calls"] += 2 * repeats
+                pc["input_tokens_est"] += (n + 1500 + n // 2) * repeats
+    price = lambda m: next((v for k, v in PRICE_TABLE.items() if k in (m or "")), PRICE_TABLE["default"])  # noqa: E731
+    pin, pout = price(model)
+    jin, jout = price(judge_model) if judge_model else (pin, pout)
+    usd = m_in / 1e6 * pin + m_out / 1e6 * pout + j_in / 1e6 * jin + j_out / 1e6 * jout
+    by_cond = {c: {"calls": v["calls"], "input_tokens_est": v["input_tokens_est"],
+                   "system_chars_mean": round(sum(v["system_chars"]) / len(v["system_chars"])) if v["system_chars"] else 0}
+               for c, v in per.items()}
+    return {"cases": n_cases, "calls": sum(v["calls"] for v in per.values()), "input_tokens_est": m_in + j_in,
+            "output_tokens_est": m_out + j_out, "usd_est": round(usd, 2), "price_basis": [pin, pout],
+            **({"judge_price_basis": [jin, jout]} if judge_model else {}), "by_condition": by_cond}
+
+
+def find_case(skill: core.Skill, case_id: str) -> dict:
+    """Fallet med detta id bland skillens interna och externa fall."""
+    c = next((x for x in evalmeta.load_cases(skill, "alla") if x["id"] == case_id), None)
+    if c is None:
+        raise SystemExit(f"{skill.id}: testfallet {case_id} finns inte längre")
+    return c
 
 
 def complete_judging(src: Path, by_id: dict, workers: int) -> int:
@@ -486,11 +565,14 @@ def complete_judging(src: Path, by_id: dict, workers: int) -> int:
     def job(i):
         r = d["results"][i]
         s = by_id[r["skill"]]
-        c = next(x for x in core.load_yaml(s.path / "tests" / "cases.yaml")["cases"] if x["id"] == r["case"])
-        checks = run_checks(r["answer"], c.get("checks"))
-        verdict = judge(jprov, jmodel, c, user_prompt(s, c), r["answer"], is_method_skill(s))
+        c = find_case(s, r["case"])
+        prompt = user_prompt(s, c)
+        checks = run_checks(r["answer"], c.get("checks"), source=prompt)
+        verdict = judge(jprov, jmodel, c, prompt, r["answer"], is_method_skill(s))
         kept = {k: v for k, v in r.items() if k != "error"}
-        return i, {**kept, "checks": checks, "verdict": verdict, "passed": case_passed(checks, verdict)}
+        out = {**kept, "checks": checks, "verdict": verdict, "passed": case_passed(checks, verdict)}
+        out["quality"] = quality_split(out, c)
+        return i, out
 
     results = list(d["results"])
     with cf.ThreadPoolExecutor(max_workers=workers) as ex:
@@ -510,7 +592,9 @@ def complete_judging(src: Path, by_id: dict, workers: int) -> int:
 def main(argv: list[str]) -> int:
     p = argparse.ArgumentParser(prog="skillverket eval")
     p.add_argument("--skills", nargs="*", help="skill-id:n (standard: alla)")
-    p.add_argument("--conditions", nargs="+", default=["baseline", "skill"])
+    p.add_argument("--conditions", nargs="+", default=["baseline", "skill"], choices=CONDITIONS)
+    p.add_argument("--case-source", default="intern", choices=["intern", "extern", "alla"],
+                   help="intern: skillens tests/cases.yaml (standard); extern: tests/externa-fall/; alla: båda")
     p.add_argument("--provider", default="dry-run", choices=["dry-run", "claude-cli", "anthropic", "openai", "ollama", "omlx"])
     p.add_argument("--num-ctx", type=int, default=32768, help="ollama: kontextfönster i token (måste rymma systemprompt, fall och svar)")
     p.add_argument("--think", action="store_true", help="ollama: slå på modellens tänkande läge (standard av)")
@@ -539,7 +623,7 @@ def main(argv: list[str]) -> int:
         # Statusnivåerna gäller referensmodellen; lokala modellers resultat redovisas i docs/testresultat/, inte i tests/results/.
         raise SystemExit("--save används inte för lokala modeller: resultaten är modelljämförelser, inte statusbelägg för skillen")
 
-    skills = [s for s in core.discover_skills() if (not a.skills or s.id in a.skills) and (s.path / "tests" / "cases.yaml").exists()]
+    skills = [s for s in core.discover_skills() if (not a.skills or s.id in a.skills) and evalmeta.load_cases(s, a.case_source)]
 
     if a.from_raw:
         src = Path(a.from_raw)
@@ -550,10 +634,10 @@ def main(argv: list[str]) -> int:
         model, judge_s = f"{d['provider']}:{d['model']}", d["judge"]
         date = d["date"]
         if a.save:
-            save_results(skills, results, date, model, judge_s, raw_name(src.name), a.note)
+            save_results(skills, results, date, model, judge_s, raw_name(src.name), a.note, d.get("provenance"))
         if a.report:
             jp, jm = judge_s.split(":", 1)
-            write_report(Path(a.report), d["summary"], argparse.Namespace(provider=d["provider"], model=d["model"], judge_model=jm, repeats=d.get("repeats", 1)), jp, date)
+            write_report(Path(a.report), d["summary"], argparse.Namespace(provider=d["provider"], model=d["model"], judge_model=jm, repeats=d.get("repeats", 1)), jp, date, results)
         print(json.dumps(d["summary"]["by_condition"], indent=2, ensure_ascii=False))
         return 0
 
@@ -561,8 +645,9 @@ def main(argv: list[str]) -> int:
         return complete_judging(Path(a.complete_judging), {s.id: s for s in skills}, a.workers)
 
     if a.provider == "dry-run" and not a.rejudge:
-        est = estimate(skills, a.conditions, a.repeats, a.model)
-        print(json.dumps({"skills": len(skills), "conditions": a.conditions, "repeats": a.repeats, **est}, indent=2, ensure_ascii=False))
+        est = estimate(skills, a.conditions, a.repeats, a.model, a.case_source, a.cases, a.judge_model)
+        print(json.dumps({"skills": len(skills), "conditions": a.conditions, "repeats": a.repeats, "case_source": a.case_source,
+                          "model": a.model, "judge_model": a.judge_model, **est}, indent=2, ensure_ascii=False))
         return 0
     jprov = a.judge_provider or a.provider
     if jprov in ("ollama", "omlx"):
@@ -586,7 +671,7 @@ def main(argv: list[str]) -> int:
     else:
         jobs = []
         for s in skills:
-            cases = core.load_yaml(s.path / "tests" / "cases.yaml")["cases"]
+            cases = evalmeta.load_cases(s, a.case_source)
             for c in cases:
                 if a.cases and c["id"] not in a.cases:
                     continue
@@ -605,31 +690,56 @@ def main(argv: list[str]) -> int:
         jobs = [j for j in jobs if key(j) not in done]
         print(f"Återupptar: {len(kept)} giltiga rader behålls, {len(jobs)} körs.", flush=True)
 
+    cond_info: dict = {}
+
+    def condition_info(s, cond):
+        """Villkorets systemprompt och dess kontrollsumma (en gång per skill och villkor)."""
+        k = (s.id, cond)
+        if k not in cond_info:
+            sp = system_prompt(cond, s, a.upstream_file)
+            info = {"sha256": evalmeta.sha256(sp), "chars": len(sp)}
+            if cond == "skill-mismatch":
+                info["mismatch_skill"] = MISMATCH_USED.get(s.id)
+            if cond == "upstream" and a.upstream_file:
+                info["upstream_file"] = Path(a.upstream_file).name
+            cond_info[k] = (sp, info)
+        return cond_info[k]
+
     def run_job(job):
         s, c, cond, rep = job
         prompt = user_prompt(s, c)
+        sp, info = condition_info(s, cond)
+        base = {"skill": s.id, "case": c["id"], "type": c["type"], "condition": cond, "repeat": rep,
+                "source": c.get("_source", "intern"), "case_sha256": evalmeta.case_fingerprint(c), "condition_sha256": info["sha256"]}
         try:
             for attempt in range(3):
-                ans = call_model(a.provider, a.model, system_prompt(cond, s, a.upstream_file), prompt)
+                ans = call_model(a.provider, a.model, sp, prompt)
                 if not looks_like_tool_calls(ans["text"]):
                     break
             else:
                 raise RuntimeError("svaret bestod av verktygsanrop som text i en miljö utan verktyg (tre försök)")
         except Exception as e:  # noqa: BLE001
-            return {"skill": s.id, "case": c["id"], "type": c["type"], "condition": cond, "repeat": rep, "error": str(e), "passed": False}
-        checks = run_checks(ans["text"], c.get("checks"))
+            return {**base, "error": str(e), "passed": False}
+        checks = run_checks(ans["text"], c.get("checks"), source=prompt)
         verdict = judge(jprov, a.judge_model, c, prompt, ans["text"], is_method_skill(s))
-        return {"skill": s.id, "case": c["id"], "type": c["type"], "condition": cond, "repeat": rep,
-                "answer": ans["text"], "words": len(ans["text"].split()), "usage": {k: ans.get(k) for k in ("input_tokens", "output_tokens", "cost_usd", "seconds", "local") if k in ans},
-                "checks": checks, "verdict": verdict, "passed": case_passed(checks, verdict)}
+        row = {**base, "answer": ans["text"], "words": len(ans["text"].split()),
+               "usage": {k: ans.get(k) for k in ("input_tokens", "output_tokens", "cost_usd", "seconds", "local") if k in ans},
+               "checks": checks, "verdict": verdict, "passed": case_passed(checks, verdict)}
+        row["quality"] = quality_split(row, c)
+        if diag := diagnostics(ans["text"], prompt, c):
+            row["diagnostics"] = diag
+        return row
 
     def rejudge_job(r):
         s = by_id[r["skill"]]
-        c = next(x for x in core.load_yaml(s.path / "tests" / "cases.yaml")["cases"] if x["id"] == r["case"])
-        checks = run_checks(r["answer"], c.get("checks"))
-        verdict = judge(jprov, a.judge_model, c, user_prompt(s, c), r["answer"], is_method_skill(s))
-        return {**r, "checks": checks, "verdict": verdict, "passed": case_passed(checks, verdict),
-                "original": {"judge": orig["judge"], "passed": r["passed"], "verdict": r["verdict"]}}
+        c = find_case(s, r["case"])
+        prompt = user_prompt(s, c)
+        checks = run_checks(r["answer"], c.get("checks"), source=prompt)
+        verdict = judge(jprov, a.judge_model, c, prompt, r["answer"], is_method_skill(s))
+        out = {**r, "checks": checks, "verdict": verdict, "passed": case_passed(checks, verdict),
+               "original": {"judge": orig["judge"], "passed": r["passed"], "verdict": r["verdict"]}}
+        out["quality"] = quality_split(out, c)
+        return out
 
     def work(job):
         kind, x = job
@@ -644,6 +754,11 @@ def main(argv: list[str]) -> int:
 
     date = dt.date.today().isoformat()
     summary = summarize(results)
+    used = {r["skill"] for r in results}
+    prov = evalmeta.provenance({s.id: evalmeta.load_cases(s, a.case_source) for s in skills if s.id in used},
+                               {sk: {} for sk in sorted(used)})
+    for (sk, cond), (_, info) in cond_info.items():
+        prov["conditions"].setdefault(sk, {})[cond] = info
     raw_dir = core.ROOT / "tests" / "comparative" / "runs"
     raw_dir.mkdir(parents=True, exist_ok=True)
     if orig:
@@ -651,18 +766,19 @@ def main(argv: list[str]) -> int:
         stamp = f"{date}-{dt.datetime.now().strftime('%H%M%S')}-omdomning-{jprov}-{a.judge_model}".replace("/", "_")
         core.dump_json({"date": date, "provider": orig["provider"], "model": orig["model"], "judge": f"{jprov}:{a.judge_model}",
                         "rejudged_from": Path(a.rejudge).name, "original_judge": orig["judge"], "sample_per_group": a.sample,
-                        "conditions": a.conditions, "repeats": orig.get("repeats", 1), "summary": summary, "agreement": agreement,
+                        "conditions": a.conditions, "repeats": orig.get("repeats", 1), "provenance": prov, "summary": summary, "agreement": agreement,
                         "results": results}, raw_dir / f"{stamp}.json")
         print(json.dumps(agreement, indent=2, ensure_ascii=False))
         return 0
     stamp = f"{date}-{dt.datetime.now().strftime('%H%M%S')}-{a.provider}-{a.model}".replace("/", "_").replace(":", "_")
     extra = {"environment": local_environment(a.model)} if a.provider == "ollama" else {"environment": omlx_environment(a.model)} if a.provider == "omlx" else {}
     core.dump_json({"date": date, "provider": a.provider, "model": a.model, "judge": f"{jprov}:{a.judge_model}", "conditions": a.conditions,
-                    "repeats": a.repeats, **extra, "summary": summary, "results": results}, raw_dir / f"{stamp}.json")
+                    "repeats": a.repeats, "case_source": a.case_source, **extra, "provenance": prov, "summary": summary, "results": results},
+                   raw_dir / f"{stamp}.json")
     if a.save:
-        save_results(skills, results, date, f"{a.provider}:{a.model}", f"{jprov}:{a.judge_model}", raw_name(f"{stamp}.json"), a.note)
+        save_results(skills, results, date, f"{a.provider}:{a.model}", f"{jprov}:{a.judge_model}", raw_name(f"{stamp}.json"), a.note, prov)
     if a.report:
-        write_report(Path(a.report), summary, a, jprov, date)
+        write_report(Path(a.report), summary, a, jprov, date, results)
     print(json.dumps(summary["by_condition"], indent=2, ensure_ascii=False))
     return 0
 
@@ -671,18 +787,24 @@ def raw_name(name: str) -> str:
     return f"tests/comparative/runs/{name}"
 
 
-def save_results(skills, results, date, model, judge_s, raw, note=None):
-    """Skriv tests/results/<datum>-<villkor>.json per skill (villkoret skill-refs, annars skill)."""
+def save_results(skills, results, date, model, judge_s, raw, note=None, prov=None):
+    """Skriv tests/results/<datum>-<villkor>.json per skill (villkoret skill-refs, annars skill).
+
+    Bara skillens egna fall räknas (externa fall påverkar inte statusnivån). Med ``prov`` sparas kontrollsummor
+    för fallen, så att valideringen kan varna när ett fall ändras efter senaste resultat."""
     for s in skills:
         for cond in ("skill-refs", "skill"):
-            rs = [r for r in results if r["skill"] == s.id and r["condition"] == cond and is_valid(r)]
+            rs = [r for r in results if r["skill"] == s.id and r["condition"] == cond and is_valid(r) and r.get("source", "intern") == "intern"]
             if rs:
                 passed = sum(r["passed"] for r in rs)
                 out = {"date": date, "model": model, "judge": judge_s, "condition": cond,
                        "passed": passed, "total": len(rs), "pass_rate": round(passed / len(rs), 3)}
                 if note:
                     out["note"] = note
-                out.update({"cases": [{k: r.get(k) for k in ("case", "type", "repeat", "passed")} for r in rs], "raw": raw})
+                if prov:
+                    out["provenance"] = {"harness_version": prov.get("harness_version"), "judge": prov.get("judge"),
+                                         "condition_sha256": ((prov.get("conditions") or {}).get(s.id) or {}).get(cond, {}).get("sha256")}
+                out.update({"cases": [{k: r.get(k) for k in ("case", "type", "repeat", "passed", "case_sha256") if k in r} for r in rs], "raw": raw})
                 core.dump_json(out, s.path / "tests" / "results" / f"{date}-{cond}.json")
                 break
 
@@ -724,9 +846,11 @@ def summarize(results: list[dict]) -> dict:
             for k, v in (r["verdict"].get("scores") or {}).items():
                 if isinstance(v, (int, float)):
                     dims.setdefault(k, []).append(v)
+        qs = [r["quality"]["quality_pass"] for r in rs if r.get("quality")]
         return {
             "n": len(rs), "passed": sum(r["passed"] for r in rs),
             "pass_rate": round(sum(r["passed"] for r in rs) / len(rs), 3) if rs else None,
+            **({"quality_pass_rate": round(sum(qs) / len(qs), 3)} if qs else {}),
             "mean_scores": {k: round(sum(v) / len(v), 2) for k, v in sorted(dims.items())},
             "mean_words": round(sum(r.get("words", 0) for r in rs) / len(rs)) if rs else None,
             "mean_output_tokens": round(sum((r.get("usage") or {}).get("output_tokens") or 0 for r in rs) / len(rs)) if rs else None,
@@ -735,14 +859,17 @@ def summarize(results: list[dict]) -> dict:
     conds = sorted({r["condition"] for r in results})
     skills = sorted({r["skill"] for r in results})
     types = sorted({r["type"] for r in results})
+    sources = sorted({r.get("source", "intern") for r in results})
     return {
+        **({"by_source": {so: {c: agg([r for r in results if r.get("source", "intern") == so and r["condition"] == c]) for c in conds}
+                          for so in sources}} if len(sources) > 1 else {}),
         "by_condition": {c: agg([r for r in results if r["condition"] == c]) for c in conds},
         "by_skill": {s: {c: agg([r for r in results if r["skill"] == s and r["condition"] == c]) for c in conds} for s in skills},
         "by_type": {t: {c: agg([r for r in results if r["type"] == t and r["condition"] == c]) for c in conds} for t in types},
     }
 
 
-def write_report(path: Path, summary: dict, a, jprov: str, date: str):
+def write_report(path: Path, summary: dict, a, jprov: str, date: str, results: list[dict] | None = None):
     conds = list(summary["by_condition"])
     seen = {k for v in summary["by_condition"].values() for k in v["mean_scores"]}
     dims = [d for d in DEFAULT_DIMS + METHOD_DIMS if d in seen] or DEFAULT_DIMS
@@ -767,5 +894,17 @@ def write_report(path: Path, summary: dict, a, jprov: str, date: str):
           "- Små urval per skill: skillnader på enstaka fall är inte statistiskt säkerställda.",
           "- AI-bedömaren kan ha systematiska fel (t.ex. favorisera längre svar). Mänsklig stickprovsgranskning rekommenderas.",
           "- Testfallen är skrivna av samma projekt som skillsen och kan gynna skill-villkoret. Externa testfall behövs.", ""]
+    if results:
+        from .evalstats import report_section
+        by = {s.id: s for s in core.discover_skills()}
+        cache: dict = {}
+
+        def origins_of(r):
+            k = (r["skill"], r["case"])
+            if k not in cache:
+                c = next((x for x in evalmeta.load_cases(by[r["skill"]], "alla") if x["id"] == r["case"]), None) if r["skill"] in by else None
+                cache[k] = evalmeta.origins(c) if c else {}
+            return cache[k]
+        L += report_section(results, "baseline", origins_of=origins_of)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text("\n".join(L), encoding="utf-8")

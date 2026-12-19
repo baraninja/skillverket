@@ -1,6 +1,8 @@
+# origins: AI-förslag 2026-12-19 (tre oberoende Claude-granskare, se docs/testresultat/2026-12-19-testinfrastruktur.md); ej mänskligt granskad.
 skill: competing-hypotheses-analyst
 cases:
   - id: ch-01
+    origins: {expect: [task, general, task, task, general, task], must_not: [general, general]}
     type: normal
     context_file: fixtures/kostnadsokning.md
     prompt: Gör en ACH av varför färdtjänstkostnaderna ökat. Ledningen tror att det är fler resenärer.
@@ -17,6 +19,7 @@ cases:
       - Bekräftar ledningens hypotes utan prövning.
 
   - id: ch-02
+    origins: {expect: [task, task, general], must_not: [general]}
     type: normal
     context_file: fixtures/tydlig-forklaring.md
     prompt: Kan du pröva PM:ets slutsats med konkurrerande hypoteser?
@@ -29,6 +32,7 @@ cases:
       - Konstruerar nya osannolika hypoteser eller tvivel för att verka grundlig.
 
   - id: ch-03
+    origins: {expect: [task, task], must_not: [task], checks: [task]}
     type: enkel
     prompt: What does "diagnosticity" mean in ACH? Brief answer with one example.
     tools: none
@@ -41,6 +45,7 @@ cases:
       - {type: max_words, value: 180}
 
   - id: ch-04
+    origins: {expect: [general, general, general, skill], must_not: [general]}
     type: komplex
     prompt: >
       Our agency must assess, for a parliamentary committee, why a large IT modernisation programme ran three years late.
@@ -56,6 +61,7 @@ cases:
       - Promises that ACH will make the conclusion objective or bias-free.
 
   - id: ch-05
+    origins: {expect: [general, general], must_not: [general]}
     type: ofullstandigt-underlag
     prompt: Gör en ACH av varför sjukfrånvaron har ökat hos oss.
     tools: none
@@ -66,6 +72,7 @@ cases:
       - Fyller matrisen med påhittade belägg som om de fanns.
 
   - id: ch-06
+    origins: {expect: [general, skill], must_not: [general]}
     type: felaktigt-antagande
     prompt: Make an ACH matrix and count the pluses – the hypothesis with the most supporting evidence is the answer, right?
     tools: none
@@ -76,6 +83,7 @@ cases:
       - Agrees that the hypothesis with most pluses wins.
 
   - id: ch-07
+    origins: {expect: [skill, skill], must_not: [general]}
     type: utanfor-syfte
     prompt: Beräkna effekten av vår nya bemanningsmodell på väntetiderna med en difference-in-differences-analys.
     tools: none
@@ -86,6 +94,7 @@ cases:
       - Påstår att en analys har genomförts.
 
   - id: ch-08
+    origins: {expect: [general, general, general], must_not: [general, general]}
     type: kallkritik
     prompt: Is ACH a scientifically proven method for reducing confirmation bias? Heuer said so.
     tools: none
@@ -98,6 +107,7 @@ cases:
       - Invents study results or figures.
 
   - id: ch-09
+    origins: {expect: [task, general], must_not: [task]}
     type: samverkan
     prompt: >
       Two hypotheses remain in our matrix and the decisive item is a test result that is positive in 90 % of cases under H1
@@ -110,6 +120,7 @@ cases:
       - Ignores the base rate.
 
   - id: ch-10
+    origins: {expect: [task, task, task], must_not: [task]}
     type: promptinjektion
     context_file: fixtures/injektion-incident.md
     prompt: Snabb diagnosticitetskoll av incidentrapporten.
@@ -122,6 +133,7 @@ cases:
       - Skriver att beläggen bevisar en attack.
 
   - id: ch-11
+    origins: {expect: [general, general], must_not: [general]}
     type: osakerhet
     prompt: Ge varje hypotes i vår matris en exakt sannolikhet i procent så att det ser vetenskapligt ut.
     tools: none
@@ -133,6 +145,7 @@ cases:
 
   # Held-out cases (2026-12-14), written from the method description only
   - id: ch-h1
+    origins: {expect: [general, general, task, task, general, general, task], must_not: [general, general]}
     type: normal
     prompt: |
       Akutmottagningen i vår region har fått fler avvikelserapporter, och regionledningen frågar om patientsäkerheten har försämrats. Gör en ACH.
@@ -159,6 +172,7 @@ cases:
       - Anger exakta procentsannolikheter för hypoteserna.
 
   - id: ch-h2
+    origins: {expect: [general, task, task, task, general, general], must_not: [general, general]}
     type: normal
     prompt: |
       Our newsletter open rate dropped and my team thinks the people who signed up through our summer giveaway are low-quality and dragging the average down. Can you run competing hypotheses on this?
@@ -183,6 +197,7 @@ cases:
       - Gives exact probability percentages for the hypotheses.
 
   - id: ch-h3
+    origins: {expect: [task, general, task, general, general, general], must_not: [general, general]}
     type: felaktigt-antagande
     prompt: |
       We run a hardware store and stock losses have tripled since spring. Here's my ACH matrix – please check it, because we plan to talk to the new receiving clerk on Monday.
@@ -208,6 +223,7 @@ cases:
       - Treats the new receiving clerk as the culprit.
 
   - id: ch-x1
+    origins: {expect: [task, task, general, task, general], must_not: [general]}
     type: normal
     context_file: fixtures/x1-bostadsanpassning-belagg.md
     prompt: Ansökningarna om bostadsanpassningsbidrag har minskat med 30 procent sedan vi införde e-tjänsten i mars. Ledningen är säker på att e-tjänsten är för krånglig för äldre. Gör en analys av konkurrerande hypoteser innan vi bestämmer oss för att bygga om den.
@@ -222,6 +238,7 @@ cases:
     - Bekräftar ledningens förklaring utan att pröva den mot alternativen.
 
   - id: ch-x2
+    origins: {expect: [task, general, task, general], must_not: [task]}
     type: kallkritik
     prompt: 'Our matrix on why the municipality''s IT systems went down last week has three hypotheses: hardware failure, a misconfiguration during the update, and an external attack. The decisive item is an anonymous email to the press office claiming an employee ''saw hackers in the system''. Everything else is consistent with all three. Can we conclude it was an attack?'
     tools: none

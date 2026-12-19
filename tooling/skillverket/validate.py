@@ -214,6 +214,8 @@ def validate_skill(s: core.Skill, rep: Report, all_ids: set[str], planned: set[s
             cf = c.get("context_file")
             if cf and not (s.path / "tests" / cf).exists():
                 rep.err(where, f"testfall {c.get('id')}: {cf} saknas")
+            rep_case_checks(rep, where, c)
+        changed_since_result(rep, where, s)
 
     # --- status kräver belägg
     st = meta.get("status")
@@ -246,6 +248,93 @@ def validate_skill(s: core.Skill, rep: Report, all_ids: set[str], planned: set[s
     # --- säkerhet
     for finding in security.scan_skill(s.path):
         (rep.err if finding.severity == "error" else rep.warn)(where, f"säkerhet: {finding}")
+
+
+def rep_case_checks(rep: Report, where: str, c: dict):
+    """Kontroller som kräver underlag, och att samlad märkning av ursprung har rätt längd."""
+    for kind in ("expect", "must_not", "checks"):
+        lst = (c.get("origins") or {}).get(kind)
+        if lst is not None and len(lst) != len(c.get(kind) or []):
+            rep.err(where, f"testfall {c.get('id')}: origins.{kind} har {len(lst)} poster men {kind} har {len(c.get(kind) or [])}")
+    for chk in c.get("checks") or []:
+        if chk.get("type") == "numbers_in_source" and not (c.get("context") or c.get("context_file")):
+            rep.err(where, f"testfall {c.get('id')}: numbers_in_source kräver context eller context_file")
+        if chk.get("type") == "number_present" and "value" not in chk and not chk.get("values"):
+            rep.err(where, f"testfall {c.get('id')}: number_present kräver value eller values")
+
+
+def changed_since_result(rep: Report, where: str, s: core.Skill):
+    """Varna när ett testfall har ändrats efter det senaste sparade resultatet (kräver kontrollsummor, från 2026-12-19)."""
+    from . import evalmeta
+    res = latest_result(s)
+    if not res:
+        return
+    old = {c["case"]: c["case_sha256"] for c in res.get("cases", []) if c.get("case_sha256")}
+    if not old:
+        return
+    try:
+        now = {c["id"]: evalmeta.case_fingerprint(c) for c in evalmeta.skill_cases(s)}
+    except (OSError, KeyError):
+        return
+    changed = sorted(cid for cid, h in old.items() if cid in now and now[cid] != h)
+    if changed:
+        rep.warn(where, f"testfall ändrade efter senaste resultatet ({res.get('date')}): {', '.join(changed)}. Resultatet gäller den äldre versionen.")
+
+
+PII_PATTERNS = [
+    (re.compile(r"\b(?:19|20)?\d{6}[-+]\d{4}\b"), "personnummer"),
+    (re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+"), "e-postadress"),
+    (re.compile(r"(?<!\d)(?:\+46|0)7\d[- ]?\d{3}[- ]?\d{2}[- ]?\d{2}(?!\d)"), "mobilnummer"),
+]
+
+
+def validate_external(rep: Report, all_ids: set[str], root=None):
+    """Externa testfallssamlingar (tests/externa-fall/): metadata, fall, oberoende och personuppgifter."""
+    from . import evalmeta
+    meta_schema = _schema("external-collection.schema.json")
+    case_schema = json.loads(json.dumps(_schema("test-cases.schema.json")))
+    item = case_schema["properties"]["cases"]["items"]
+    item["required"] = item["required"] + ["skill"]
+    item["properties"]["skill"] = {"type": "string"}
+    case_schema["properties"]["cases"]["minItems"] = 1
+    case_schema["required"] = ["cases"]
+    seen: set[str] = set()
+    for col in evalmeta.external_collections(root):
+        where = f"tests/externa-fall/{col['id']}"
+        if "_error" in col:
+            rep.err(where, col["_error"])
+            continue
+        try:
+            jsonschema.validate(col["meta"], meta_schema)
+        except jsonschema.ValidationError as e:
+            rep.err(where, f"samling.yaml: {e.message} (vid {'/'.join(map(str, e.absolute_path))})")
+        if col["meta"].get("id") not in (None, col["id"]):
+            rep.err(where, "samling.yaml: id matchar inte katalognamnet")
+        if (col["meta"].get("oberoende") or {}).get("last_skillen"):
+            rep.warn(where, "upphovet har läst skillen: fallen redovisas som externa men inte som oberoende")
+        try:
+            jsonschema.validate({"cases": col["cases"]}, case_schema)
+        except jsonschema.ValidationError as e:
+            rep.err(where, f"cases.yaml: {e.message} (vid {'/'.join(map(str, e.absolute_path))})")
+        for c in col["cases"]:
+            cid = c.get("id", "?")
+            if not str(cid).startswith("ext-"):
+                rep.err(where, f"testfall {cid}: id ska börja med ext-")
+            if cid in seen:
+                rep.err(where, f"testfall {cid}: id finns redan i en annan extern samling")
+            seen.add(cid)
+            if c.get("skill") not in all_ids:
+                rep.err(where, f"testfall {cid}: okänd skill {c.get('skill')}")
+            cf = c.get("context_file")
+            if cf and not (col["path"] / cf).exists():
+                rep.err(where, f"testfall {cid}: {cf} saknas")
+            rep_case_checks(rep, where, c)
+            text = c.get("prompt", "") + "\n" + (c.get("context") or "")
+            if cf and (col["path"] / cf).exists():
+                text += (col["path"] / cf).read_text(encoding="utf-8")
+            for rx, what in PII_PATTERNS:
+                if rx.search(text):
+                    rep.err(where, f"testfall {cid}: innehåller något som liknar {what}; externa fall får bara ha syntetiska uppgifter")
 
 
 def latest_result(s: core.Skill):
@@ -408,6 +497,7 @@ def run(verbose: bool = True) -> Report:
     validate_sources(rep)
     validate_methods(rep, skills)
     validate_collections(rep, set(ids))
+    validate_external(rep, set(ids))
     validate_upstream(rep)
     validate_spdx(rep)
     validate_changelogs(rep)
