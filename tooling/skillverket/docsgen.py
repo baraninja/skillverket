@@ -32,7 +32,8 @@ def upstream_md() -> str:
     c = Counter(r["classification"] for r in repos)
     L = [HEADER + "# Upstream-källor", "",
          "Externa repositories som har inventerats för Skillverket. Maskinläsbar version: `registry/upstream.json`. "
-         "Fullständig bedömning, säkerhetsfynd och backlog: `docs/research/upstream-inventering.md`.", "",
+         "Fullständig bedömning, säkerhetsfynd och backlog: `docs/research/upstream-inventering.md` (2026-12-08) och "
+         "`docs/research/upstream-inventering-2026-12-18.md` (fördjupad inventering med prioriterade förslag).", "",
          f"Inventerat: {data.get('generated')}. {len(repos)} repositories, {sum(len(r.get('skills', [])) for r in repos)} granskade skills.", "",
          "| Klassificering | Antal |", "|---|---|"]
     L += [f"| {CLASS_SV.get(k, k)} | {v} |" for k, v in sorted(c.items(), key=lambda x: -x[1])]

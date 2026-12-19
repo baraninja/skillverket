@@ -2,6 +2,7 @@
 
 **Datum:** 2026-12-08
 **Maskinläsbart register:** [`registry/upstream.json`](../../registry/upstream.json)
+**Uppföljning:** [Fördjupad inventering 2026-12-18](upstream-inventering-2026-12-18.md) (36 nya repon, omkontroll av alla poster, forskningsläget och prioriterade förslag).
 **Status:** Första inventeringen. Alla bedömningar är preliminära tills en metodgranskning (skillverket-method-reviewer) och en licensgranskning (skillverket-license-reviewer) har gjorts per skill före import.
 
 ## 1. Metod
