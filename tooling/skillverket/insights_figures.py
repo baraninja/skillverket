@@ -989,6 +989,113 @@ def lp_review_share(lang: str) -> str:
             f'<table><thead>{head}</thead><tbody>{"".join(table)}</tbody></table></details>')
 
 
+def four_forms(lang: str) -> str:
+    """Fyra former av delning i offentlig sektor: infrastruktur, lösningar, arbetsmetoder och kunskap."""
+    sv = lang == "sv"
+    cols = ([("Infrastruktur", ["plattformar, modeller,", "körmiljöer"], ["AI-verkstaden, Svea, Eneo,", "Gennai, Pair"], "var(--surface-2)"),
+             ("Lösningar", ["färdiga tjänster", "och appar"], ["DELA, en chattbot,", "en delad app"], "var(--surface-2)"),
+             ("Arbetsmetoder", ["skills, instruktioner,", "arbetsflöden, testfall"], ["Nav, Amsterdam, DINUM,", "Tønsbergs recept"], "var(--sage-soft)"),
+             ("Kunskap", ["källbelagd, versionerad,", "maskinläsbar"], ["kunskapspaket,", "öppna data via MCP"], "var(--info-soft)")] if sv else
+            [("Infrastructure", ["platforms, models,", "runtimes"], ["AI-verkstaden, Svea, Eneo,", "Gennai, Pair"], "var(--surface-2)"),
+             ("Solutions", ["finished services", "and apps"], ["DELA, a chatbot,", "a shared app"], "var(--surface-2)"),
+             ("Working methods", ["skills, instructions,", "workflows, test cases"], ["Nav, Amsterdam, DINUM,", "Tønsberg's recipes"], "var(--sage-soft)"),
+             ("Knowledge", ["sourced, versioned,", "machine-readable"], ["knowledge packages,", "open data via MCP"], "var(--info-soft)")])
+    q = (["Var körs AI?", "Vad används?", "Hur görs arbetet?", "Vad gäller?"] if sv else
+         ["Where does AI run?", "What is used?", "How is the work done?", "What applies?"])
+    out = [_DEFS]
+    w, gap, x0 = 200, 14, 20
+    for i, ((name, what, ex, fill), qq) in enumerate(zip(cols, q)):
+        x = x0 + i * (w + gap)
+        out.append(_box(x, 20, w, 170, fill, "var(--line-strong)", 12))
+        out.append(_text(x + w / 2, 48, name, 15, 700))
+        out.append(_text(x + w / 2, 72, qq, 12, 650, "var(--ochre-ink)"))
+        for j, t in enumerate(what):
+            out.append(_text(x + w / 2, 98 + j * 16, t, 11, 500, "var(--ink-2)"))
+        out.append(_text(x + w / 2, 142, ("t.ex. " if sv else "e.g. ") + ex[0], 10.5, 500, "var(--ink-3)"))
+        out.append(_text(x + w / 2, 158, ex[1], 10.5, 500, "var(--ink-3)"))
+    xa, xb = x0, x0 + 2 * (w + gap) - gap
+    out.append(f'<path d="M{xa} 204 v8 H{xb} v-8" fill="none" stroke="var(--ink-3)" stroke-width="1.5"/>')
+    out.append(_text((xa + xb) / 2, 232, "bunden till en plattform eller ett system" if sv else "tied to a platform or system", 12, 600, "var(--ink-3)"))
+    xc, xd = x0 + 2 * (w + gap), x0 + 4 * (w + gap) - gap
+    out.append(f'<path d="M{xc} 204 v8 H{xd} v-8" fill="none" stroke="var(--brand)" stroke-width="1.8"/>')
+    out.append(_text((xc + xd) / 2, 232, "kan följa med mellan modeller och plattformar" if sv else "can move between models and platforms", 12, 650, "var(--brand)"))
+    out.append(_text(440, 266, "Formerna kompletterar varandra. Indelningen är en analysmodell, inte initiativens egen beskrivning." if sv else
+                     "The forms complement each other. The split is an analytical model, not the initiatives' own description.", 11.5, 500, "var(--ink-3)"))
+    title = "Fyra former av delning" if sv else "Four forms of sharing"
+    desc = (" ".join(f"{n}: {qq} {' '.join(w_)}. Exempel: {' '.join(e)}." for (n, w_, e, _), qq in zip(cols, q)) +
+            " De två första är bundna till en plattform eller ett system. Arbetsmetoder och kunskap kan följa med mellan modeller och plattformar." if sv else
+            " ".join(f"{n}: {qq} {' '.join(w_)}. Examples: {' '.join(e)}." for (n, w_, e, _), qq in zip(cols, q)) +
+            " The first two are tied to a platform or system. Working methods and knowledge can move between models and platforms.")
+    return _svg(880, 280, title, desc, "".join(out))
+
+
+def three_layers(lang: str) -> str:
+    """Generellt, nationellt och lokalt lager i en delad arbetsmetod, med klarspråk som exempel."""
+    sv = lang == "sv"
+    rows = ([("Generellt", "metoden: så skriver man begripligt", "principer för klarspråk, kontroller, testfall", "delas brett, även mellan länder", "var(--sage-soft)"),
+             ("Nationellt", "regler och språk i landet", "språklagen, Myndigheternas skrivregler", "delas inom landet", "var(--info-soft)"),
+             ("Lokalt", "organisationens egna val", "skrivhandbok, tilltal, ordlista, mallar", "ägs av organisationen", "var(--ochre-soft)")] if sv else
+            [("General", "the method: how to write clearly", "plain-language principles, checks, test cases", "shared widely, even across countries", "var(--sage-soft)"),
+             ("National", "rules and language of the country", "language law, national style guides", "shared within the country", "var(--info-soft)"),
+             ("Local", "the organisation's own choices", "style guide, form of address, glossary, templates", "owned by the organisation", "var(--ochre-soft)")])
+    out = [_DEFS]
+    for i, (name, what, ex, who, fill) in enumerate(rows):
+        y = 20 + i * 78
+        out.append(_box(20, y, 640, 66, fill, "var(--line-strong)", 10))
+        out.append(_text(40, y + 28, name, 15, 700, "var(--ink)", "start"))
+        out.append(_text(170, y + 28, what, 12.5, 600, "var(--ink-2)", "start"))
+        out.append(_text(170, y + 50, ("t.ex. " if sv else "e.g. ") + ex, 11.5, 500, "var(--ink-3)", "start"))
+        out.append(_text(680, y + 38, who, 11.5, 600, "var(--ochre-ink)", "start"))
+    out.append(_arrow(930, 236, 930, 30))
+    out.append(f'<text x="954" y="133" font-size="11" font-weight="600" fill="var(--ink-3)" text-anchor="middle" font-family="var(--font-sans)" transform="rotate(-90 954 133)">{E("mer återanvändbart" if sv else "more reusable")}</text>')
+    out.append(_text(460, 270, "Ett lokalt lager kan läggas ovanpå en delad metod i stället för att metoden skrivs om." if sv else
+                     "A local layer can be added on top of a shared method instead of rewriting the method.", 12, 500, "var(--ink-3)"))
+    title = "Tre lager i en delad arbetsmetod" if sv else "Three layers in a shared working method"
+    desc = (" ".join(f"{n}: {w}, till exempel {e}. {o.capitalize()}." for n, w, e, o, _ in rows) + " Ju mer generellt lagret är, desto mer återanvändbart." if sv else
+            " ".join(f"{n}: {w}, for example {e}. {o.capitalize()}." for n, w, e, o, _ in rows) + " The more general the layer, the more reusable it is.")
+    return _svg(980, 284, title, desc, "".join(out))
+
+
+def federated_package(lang: str) -> str:
+    """Tänkt federerad modell: myndigheter förvaltar var sin del av ett gemensamt kunskapspaket som många tjänster läser."""
+    sv = lang == "sv"
+    orgs = ([("Migrationsverket", "arbetstillstånd, lönekrav"), ("Socialstyrelsen", "legitimation inom vården"),
+             ("UHR", "bedömning av utländsk utbildning"), ("Skolverket", "lärarlegitimation"),
+             ("Arbetsförmedlingen", "yrken och matchning"), ("Lärosäten", "kompletterande utbildning")] if sv else
+            [("Migration Agency", "work permits, salary rules"), ("Nat. Board of Health", "licences in health care"),
+             ("UHR", "recognition of foreign degrees"), ("Nat. Agency for Education", "teacher certification"),
+             ("Public Employment Service", "occupations and matching"), ("Universities", "bridging programmes")])
+    uses = (["vägledning för allmänheten", "AI-assistenter", "stöd för handläggare", "stöd för arbetsgivare", "Agent Skills", "API och MCP"] if sv else
+            ["public guidance", "AI assistants", "caseworker support", "employer support", "Agent Skills", "API and MCP"])
+    out = [_DEFS]
+    for i, (o, part) in enumerate(orgs):
+        y = 20 + i * 48
+        out.append(_box(20, y, 250, 40, "var(--surface)", "var(--line-strong)", 8))
+        out.append(_text(32, y + 17, o, 12, 700, "var(--ink)", "start"))
+        out.append(_text(32, y + 33, part, 10.5, 500, "var(--ink-2)", "start"))
+        out.append(_arrow(272, y + 20, 334, 160))
+    out.append(_box(340, 96, 220, 128, "var(--info-soft)", "var(--brand)", 12, 'stroke-width="2"'))
+    for j, t in enumerate(["Gemensamt", "kunskapspaket", "", "källor, datum, ägare", "versioner, konflikter"] if sv else
+                          ["Shared", "knowledge package", "", "sources, dates, owners", "versions, conflicts"]):
+        if t:
+            out.append(_text(450, 128 + j * 20, t, 15 if j < 2 else 11.5, 700 if j < 2 else 500, "var(--brand)" if j < 2 else "var(--ink-2)"))
+    for i, u in enumerate(uses):
+        y = 30 + i * 46
+        out.append(_arrow(562, 160, 624, y + 16))
+        out.append(_box(630, y, 230, 32, "var(--sage-soft)", "var(--line-strong)", 8))
+        out.append(_text(745, y + 21, u, 12, 600))
+    out.append(_text(440, 322, "Tänkt modell. Någon sådan samverkan mellan myndigheterna finns inte i dag." if sv else
+                     "A possible model. No such collaboration between the agencies exists today.", 12, 650, "var(--ochre-ink)"))
+    title = "En tänkt federerad modell för ett gemensamt kunskapspaket" if sv else "A possible federated model for a shared knowledge package"
+    desc = ("Sex aktörer förvaltar var sin del: " + "; ".join(f"{o}: {p}" for o, p in orgs) +
+            ". Delarna sätts samman till ett gemensamt kunskapspaket med källor, datum, ägare, versioner och konflikter. Samma paket kan användas för "
+            + ", ".join(uses) + ". Modellen är tänkt; någon sådan samverkan finns inte i dag." if sv else
+            "Six organisations each maintain their own part: " + "; ".join(f"{o}: {p}" for o, p in orgs) +
+            ". The parts are combined into a shared knowledge package with sources, dates, owners, versions and conflicts. The same package can serve "
+            + ", ".join(uses) + ". The model is hypothetical; no such collaboration exists today.")
+    return _svg(880, 340, title, desc, "".join(out))
+
+
 FIGURES = {"kunskapspaket": knowledge_package, "plattformar": many_platforms, "kretslopp": improvement_cycle,
            "modeller": models_chart, "falltyper": case_types_chart, "osedda": heldout_chart, "omvandling": conversion_chart,
            "overlapp": overlap_chart, "resurser": resources_chart,
@@ -996,7 +1103,8 @@ FIGURES = {"kunskapspaket": knowledge_package, "plattformar": many_platforms, "k
            "uppgift": fact_anatomy, "spektrum": structure_spectrum, "arkitektur": layered_architecture, "livscykel": fact_lifecycle,
            "byggstenar": building_blocks, "tre-kommuner": three_municipalities,
            "lp-tidslinje": lp_timeline, "lp-ett-underlag": lp_one_base, "lp-granskning": lp_review_share,
-           "lp-mcp": lp_mcp, "lp-sparbarhet": lp_trace}
+           "lp-mcp": lp_mcp, "lp-sparbarhet": lp_trace,
+           "fyra-former": four_forms, "tre-lager": three_layers, "federerat-paket": federated_package}
 
 
 def figure(fid: str, lang: str) -> str:
