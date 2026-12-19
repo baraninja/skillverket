@@ -1015,17 +1015,17 @@ def four_forms(lang: str) -> str:
         out.append(_text(x + w / 2, 158, ex[1], 10.5, 500, "var(--ink-3)"))
     xa, xb = x0, x0 + 2 * (w + gap) - gap
     out.append(f'<path d="M{xa} 204 v8 H{xb} v-8" fill="none" stroke="var(--ink-3)" stroke-width="1.5"/>')
-    out.append(_text((xa + xb) / 2, 232, "bunden till en plattform eller ett system" if sv else "tied to a platform or system", 12, 600, "var(--ink-3)"))
+    out.append(_text((xa + xb) / 2, 232, "ofta beroende av en viss teknisk miljö" if sv else "often depend on a particular technical environment", 12, 600, "var(--ink-3)"))
     xc, xd = x0 + 2 * (w + gap), x0 + 4 * (w + gap) - gap
     out.append(f'<path d="M{xc} 204 v8 H{xd} v-8" fill="none" stroke="var(--brand)" stroke-width="1.8"/>')
-    out.append(_text((xc + xd) / 2, 232, "kan följa med mellan modeller och plattformar" if sv else "can move between models and platforms", 12, 650, "var(--brand)"))
+    out.append(_text((xc + xd) / 2, 232, "kan i större utsträckning användas i flera AI-miljöer" if sv else "can more readily be used across AI environments", 12, 650, "var(--brand)"))
     out.append(_text(440, 266, "Formerna kompletterar varandra. Indelningen är en analysmodell, inte initiativens egen beskrivning." if sv else
                      "The forms complement each other. The split is an analytical model, not the initiatives' own description.", 11.5, 500, "var(--ink-3)"))
     title = "Fyra former av delning" if sv else "Four forms of sharing"
     desc = (" ".join(f"{n}: {qq} {' '.join(w_)}. Exempel: {' '.join(e)}." for (n, w_, e, _), qq in zip(cols, q)) +
-            " De två första är bundna till en plattform eller ett system. Arbetsmetoder och kunskap kan följa med mellan modeller och plattformar." if sv else
+            " De två första är ofta beroende av en viss teknisk miljö. Arbetsmetoder och kunskap kan i större utsträckning användas i flera AI-miljöer." if sv else
             " ".join(f"{n}: {qq} {' '.join(w_)}. Examples: {' '.join(e)}." for (n, w_, e, _), qq in zip(cols, q)) +
-            " The first two are tied to a platform or system. Working methods and knowledge can move between models and platforms.")
+            " The first two often depend on a particular technical environment. Working methods and knowledge can more readily be used across AI environments.")
     return _svg(880, 280, title, desc, "".join(out))
 
 
@@ -1084,15 +1084,15 @@ def federated_package(lang: str) -> str:
         out.append(_arrow(562, 160, 624, y + 16))
         out.append(_box(630, y, 230, 32, "var(--sage-soft)", "var(--line-strong)", 8))
         out.append(_text(745, y + 21, u, 12, 600))
-    out.append(_text(440, 322, "Tänkt modell. Någon sådan samverkan mellan myndigheterna finns inte i dag." if sv else
-                     "A possible model. No such collaboration between the agencies exists today.", 12, 650, "var(--ochre-ink)"))
+    out.append(_text(440, 322, "Möjlig framtida samverkansmodell, inte ett befintligt myndighetssamarbete." if sv else
+                     "A possible future model of collaboration, not an existing partnership between agencies.", 12, 650, "var(--ochre-ink)"))
     title = "En tänkt federerad modell för ett gemensamt kunskapspaket" if sv else "A possible federated model for a shared knowledge package"
     desc = ("Sex aktörer förvaltar var sin del: " + "; ".join(f"{o}: {p}" for o, p in orgs) +
             ". Delarna sätts samman till ett gemensamt kunskapspaket med källor, datum, ägare, versioner och konflikter. Samma paket kan användas för "
-            + ", ".join(uses) + ". Modellen är tänkt; någon sådan samverkan finns inte i dag." if sv else
+            + ", ".join(uses) + ". Modellen är en möjlig framtida samverkansmodell, inte ett befintligt myndighetssamarbete." if sv else
             "Six organisations each maintain their own part: " + "; ".join(f"{o}: {p}" for o, p in orgs) +
             ". The parts are combined into a shared knowledge package with sources, dates, owners, versions and conflicts. The same package can serve "
-            + ", ".join(uses) + ". The model is hypothetical; no such collaboration exists today.")
+            + ", ".join(uses) + ". The model is a possible future model of collaboration, not an existing partnership between agencies.")
     return _svg(880, 340, title, desc, "".join(out))
 
 
