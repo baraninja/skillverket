@@ -9037,6 +9037,59 @@
    "opportunities": [],
    "do_not_use": null,
    "inventoried": "2026-12-19"
+  },
+  {
+   "id": "helsingborg-stad--FormA-I",
+   "url": "https://github.com/helsingborg-stad/FormA-I",
+   "owner": "helsingborg-stad",
+   "repo": "FormA-I",
+   "commit_sha": "f0bcd238e395c190c9a8d4776c14a3e7d2d85899",
+   "default_branch": "main",
+   "last_push": "2026-12-11",
+   "release": "1.0.7",
+   "license_spdx": "EUPL-1.2",
+   "license_verified_from": "file",
+   "category": "government",
+   "skill_count": 0,
+   "maintenance": "active",
+   "security_notes": "Plattform med egen hotmodell (SAKERHET.md) och täta säkerhetsrättningar i 1.0.3–1.0.7. Inte granskad här.",
+   "public_sector_relevance": "high",
+   "classification": "metodreferens",
+   "recommended_use": "Metodreferens för byggrecept och mallar i AI-stödd apputveckling: ett gemensamt recept för alla appar (kravlista först, påhittade testdata, tillgänglighet, svensk text i gränssnittet) och tio recept per apptyp med fallgropar och checklistor. Jämför med Tønsbergs 'vi deler oppskriften, ikke appen'. Recepten är skrivna för plattformens egna gränssnitt och är inte Agent Skills.",
+   "review": {
+    "purpose_origin_audience": "Plattform där medarbetare i kommuner och regioner bygger egna webbappar med AI på organisationens egen server; informationens klassning styr modellvalet. Repobeskrivningen anger Helsingborgs stad som avsändare. Delas utan åtaganden om support.",
+    "agent_skills_compliance": "Ej tillämpligt. Inga SKILL.md; recepten är markdownfiler som plattformen väljer med ordmatchning och lägger efter systemprompten.",
+    "method_quality": "Konkreta, kontrollerbara regler och checklistor per apptyp, motiverade av observerade fel hos den lokala kodmodellen. 37 mallar, varav sju med körbara kodskelett.",
+    "tests_evidence": "Tester för receptvalet. Projektet uppger att recept och kodkontroll gav fler appar som byggdes på första försöket, utan publicerade siffror. Funktionen är av som standard.",
+    "external_dependencies": "Hela plattformen (Docker-tjänster, lokal modell via Ollama, LiteLLM, Presidio, OIDC-inloggning).",
+    "reuse_and_adaptation": "EUPL-1.2: får användas, ändras och vidaredistribueras; distribuerade ändringar under samma licens. Den plattformsoberoende delen av recepten kan refereras som metod; direkt återanvändning kräver anpassning till andra miljöers gränssnitt.",
+    "files_read": [
+     "README.md@f0bcd23",
+     "CHANGELOG.md@f0bcd23",
+     "ARKITEKTUR.md@f0bcd23",
+     "BESLUT.md@f0bcd23",
+     "CONTRIBUTING.md@f0bcd23",
+     "config/mallar/index.yaml@f0bcd23",
+     "config/mallar/SCAFFOLDS.md@f0bcd23",
+     "app-sandbox/app/recept/index.yaml@f0bcd23",
+     "app-sandbox/app/recept/_gemensamt.md@f0bcd23",
+     "app-sandbox/app/recept/ai-omskrivning.md@f0bcd23",
+     "app-sandbox/app/recept/dashboard.md@f0bcd23",
+     "app-sandbox/app/lokal_lyft.py@f0bcd23",
+     "forma-ui/src/lib/paketera.ts@f0bcd23"
+    ]
+   },
+   "skills": [],
+   "opportunities": [
+    {
+     "type": "artikel-jamforelse",
+     "target": "byggrecept",
+     "proposal": "Den plattformsoberoende delen av byggrecepten skulle kunna jämföras med Skillverkets metoder för apputveckling och klarspråk.",
+     "priority": "låg"
+    }
+   ],
+   "do_not_use": null,
+   "inventoried": "2026-12-19"
   }
  ]
 }
