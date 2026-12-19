@@ -6,11 +6,14 @@ import sys
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
-    passthrough = {"eval": "evaluate", "eval-archive": "testdata", "model-compare": "modelcompare", "local-bench": "localbench", "geodata": "geodata", "m365-check": "m365check", "demos": "demos", "deploy-prepare": "deploy", "publish-check": "publish_check"}
+    passthrough = {"eval": "evaluate", "eval-archive": "testdata", "model-compare": "modelcompare", "local-bench": "localbench", "geodata": "geodata", "m365-check": "m365check", "demos": "demos", "deploy-prepare": "deploy", "publish-check": "publish_check",
+                   "eval-provenance": "evalmeta", "eval-stats": "evalstats", "case-audit": "caseaudit",
+                   "judge-selftest": "judgecheck:main_selftest", "judge-calibrate": "judgecheck:main_calibrate"}
     if argv and argv[0] in passthrough:  # kommandon med egna flaggor
         import importlib
-        mod = importlib.import_module(f".{passthrough[argv[0]]}", __package__)
-        return mod.main(argv[1:])
+        modname, _, fn = passthrough[argv[0]].partition(":")
+        mod = importlib.import_module(f".{modname}", __package__)
+        return getattr(mod, fn or "main")(argv[1:])
     p = argparse.ArgumentParser(prog="skillverket", description="Skillverkets bygg- och kvalitetsverktyg")
     sub = p.add_subparsers(dest="cmd", required=True)
     sub.add_parser("validate", help="Strukturell validering av skills, källor och register")
@@ -22,6 +25,11 @@ def main(argv=None):
     e.add_argument("args", nargs=argparse.REMAINDER)
     sub.add_parser("eval-archive", help="Packa råfiler från jämförande tester för GitHub-release (--tag testdata-ÅÅÅÅ-MM-DD)")
     sub.add_parser("model-compare", help="Jämför modeller över råfiler från eval (andelar med konfidensintervall, McNemar, resursåtgång)")
+    sub.add_parser("eval-provenance", help="Är en råfil jämförbar med dagens testfall och bedömarprompter? (kontrollsummor)")
+    sub.add_parser("eval-stats", help="Effektstorlekar, konfidensintervall, MDE och FDR för en eller flera råfiler")
+    sub.add_parser("case-audit", help="Granska testfall: krav som kanske bara framgår av skillen")
+    sub.add_parser("judge-selftest", help="Självtest av AI-bedömaren med konstruerade svar (kör --dry-run först)")
+    sub.add_parser("judge-calibrate", help="Blindat granskningsunderlag och överensstämmelse mellan bedömare och människor")
     sub.add_parser("local-bench", help="Benchmark av lokal OpenAI-kompatibel server (oMLX): hastighet, minne, kontext, stabilitet")
     sub.add_parser("check-reproducible", help="Bygg två gånger och jämför kontrollsummor")
     sub.add_parser("geodata", help="Generera svenska geodata i shared/assets/geodata från SCB:s filer")

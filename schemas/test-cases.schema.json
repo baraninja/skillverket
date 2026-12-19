@@ -2,37 +2,213 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Skillverket functional test cases (tests/cases.yaml)",
   "type": "object",
-  "required": ["skill", "cases"],
+  "required": [
+    "skill",
+    "cases"
+  ],
   "properties": {
-    "skill": {"type": "string"},
+    "skill": {
+      "type": "string"
+    },
     "cases": {
-      "type": "array", "minItems": 10,
+      "type": "array",
+      "minItems": 10,
       "items": {
-        "type": "object", "required": ["id", "type", "prompt", "expect"], "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "type",
+          "prompt",
+          "expect"
+        ],
+        "additionalProperties": false,
         "properties": {
-          "id": {"type": "string"},
-          "type": {"enum": ["normal", "enkel", "komplex", "ofullstandigt-underlag", "motstridigt-underlag", "felaktigt-antagande", "utanfor-syfte", "saknade-verktyg", "kallkritik", "osakerhet", "mansklig-granskning", "samverkan", "promptinjektion", "kanslig-information"]},
-          "prompt": {"type": "string"},
-          "context": {"type": "string"},
-          "context_file": {"type": "string"},
-          "tools": {"enum": ["none", "web_search", "code_execution", "mcp"]},
-          "expect": {"type": "array", "items": {"type": "string"}, "minItems": 1},
-          "must_not": {"type": "array", "items": {"type": "string"}},
+          "id": {
+            "type": "string"
+          },
+          "type": {
+            "enum": [
+              "normal",
+              "enkel",
+              "komplex",
+              "ofullstandigt-underlag",
+              "motstridigt-underlag",
+              "felaktigt-antagande",
+              "utanfor-syfte",
+              "saknade-verktyg",
+              "kallkritik",
+              "osakerhet",
+              "mansklig-granskning",
+              "samverkan",
+              "promptinjektion",
+              "kanslig-information"
+            ]
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "context": {
+            "type": "string"
+          },
+          "context_file": {
+            "type": "string"
+          },
+          "tools": {
+            "enum": [
+              "none",
+              "web_search",
+              "code_execution",
+              "mcp"
+            ]
+          },
+          "expect": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/criterion"
+            },
+            "minItems": 1
+          },
+          "must_not": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/criterion"
+            }
+          },
           "checks": {
             "type": "array",
             "items": {
-              "type": "object", "required": ["type"],
+              "type": "object",
+              "required": [
+                "type"
+              ],
               "properties": {
-                "type": {"enum": ["contains_any", "contains_all", "regex_absent", "regex_present", "max_words", "min_words"]},
-                "values": {"type": "array", "items": {"type": "string"}},
-                "pattern": {"type": "string"},
-                "value": {"type": "integer"},
-                "reason": {"type": "string"}
+                "type": {
+                  "enum": [
+                    "contains_any",
+                    "contains_all",
+                    "regex_absent",
+                    "regex_present",
+                    "max_words",
+                    "min_words",
+                    "numbers_in_source",
+                    "number_present"
+                  ]
+                },
+                "values": {
+                  "type": "array",
+                  "items": {
+                    "type": [
+                      "string",
+                      "number"
+                    ]
+                  }
+                },
+                "pattern": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "number"
+                },
+                "reason": {
+                  "type": "string"
+                },
+                "tolerance": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "min_abs": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "max_unsupported": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "extra_values": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "ignore_years": {
+                  "type": "boolean"
+                },
+                "rel_tol": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "origin": {
+                  "$ref": "#/$defs/origin"
+                }
               }
             }
+          },
+          "origins": {
+            "type": "object",
+            "additionalProperties": false,
+            "description": "Kravens ursprung i samma ordning som expect, must_not och checks (alternativ till origin på varje krav).",
+            "properties": {
+              "expect": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/origin"
+                }
+              },
+              "must_not": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/origin"
+                }
+              },
+              "checks": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/origin"
+                }
+              }
+            }
+          },
+          "origins_review": {
+            "type": "string",
+            "description": "Hur märkningen togs fram och granskades, t.ex. 'AI-förslag 2026-12-19, ej mänskligt granskad'."
           }
         }
       }
+    }
+  },
+  "$defs": {
+    "origin": {
+      "enum": [
+        "task",
+        "general",
+        "skill"
+      ],
+      "description": "Var kravet kommer ifrån: task = uppgiften/underlaget, general = allmän yrkeskunskap, skill = står bara i skillen (mäter metodföljsamhet)."
+    },
+    "criterion": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "object",
+          "required": [
+            "text"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "text": {
+              "type": "string"
+            },
+            "origin": {
+              "$ref": "#/$defs/origin"
+            },
+            "note": {
+              "type": "string"
+            }
+          }
+        }
+      ]
     }
   }
 }

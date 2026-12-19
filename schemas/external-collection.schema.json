@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Skillverket: extern testfallssamling (tests/externa-fall/<samling>/samling.yaml)",
+  "description": "Metadata för testfall som utformats utanför projektet. Fallen ligger i cases.yaml i samma katalog och har samma format som skillens egna fall, plus fältet skill. Se docs/externa-testfall.md.",
+  "type": "object",
+  "required": ["id", "titel", "upphov", "datum", "licens", "oberoende", "data", "granskning"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+    "titel": {"type": "string"},
+    "upphov": {
+      "type": "object",
+      "required": ["typ"],
+      "additionalProperties": false,
+      "properties": {
+        "typ": {"enum": ["myndighet", "kommun", "region", "forskning", "civilsamhalle", "foretag", "privatperson", "ovrigt"]},
+        "organisation": {"type": "string", "description": "Organisationens namn, eller utelämnas om upphovet vill vara anonymt. Inga personnamn."},
+        "roll": {"type": "string", "description": "Yrkesroll hos den som skrev fallen, t.ex. utredare eller handläggare."}
+      }
+    },
+    "datum": {"type": "string", "format": "date"},
+    "licens": {"enum": ["CC-BY-4.0", "CC0-1.0"]},
+    "oberoende": {
+      "type": "object",
+      "required": ["last_skillen", "beskrivning"],
+      "additionalProperties": false,
+      "properties": {
+        "last_skillen": {"type": "boolean", "description": "Har den som skrev fallen läst skillens instruktioner innan fallen och kraven skrevs? Ska vara false för att samlingen ska räknas som oberoende."},
+        "beskrivning": {"type": "string", "description": "Hur fallen togs fram: utgångspunkt, vilka krav som ställs och varför."}
+      }
+    },
+    "data": {
+      "type": "object",
+      "required": ["syntetiska", "personuppgifter"],
+      "additionalProperties": false,
+      "properties": {
+        "syntetiska": {"const": true, "description": "Alla uppgifter, namn och siffror i fallen är påhittade eller offentliga."},
+        "personuppgifter": {"const": false}
+      }
+    },
+    "granskning": {
+      "type": "object",
+      "required": ["status"],
+      "additionalProperties": false,
+      "properties": {
+        "status": {"enum": ["inkommen", "granskad", "avvisad"]},
+        "datum": {"type": "string", "format": "date"},
+        "anteckning": {"type": "string"}
+      }
+    }
+  }
+}

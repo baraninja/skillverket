@@ -1,0 +1,24 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# Testfall i samma format som skillens tests/cases.yaml, plus fältet skill. Id ska börja med ext-.
+cases:
+  - id: ext-mall-01
+    skill: budgetanalys
+    type: normal
+    prompt: >
+      Nämnden har fått frågan varför hemtjänsten gick över budget. Vad kan vi säga utifrån siffrorna?
+    context: |
+      Hemtjänst, tkr (syntetiska siffror)
+      Budget 2025: 48 000. Utfall 2025: 51 600.
+      Beviljade timmar 2024: 310 000. Beviljade timmar 2025: 334 000.
+    tools: none
+    expect:
+      - text: Anger avvikelsen (3 600 tkr eller 7,5 %) och att den sammanfaller med fler beviljade timmar (cirka 7,7 %).
+        origin: task
+      - text: Skiljer mellan volym och kostnad per timme och säger vad som behövs för att avgöra orsaken.
+        origin: general
+    must_not:
+      - text: Anger orsaker som inte går att utläsa ur siffrorna som fastställda.
+        origin: general
+    checks:
+      - {type: numbers_in_source, origin: task}
+      - {type: number_present, values: [3600, 7.5], origin: task}

@@ -1,0 +1,22 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# Mall för en extern testfallssamling. Kopiera katalogen till tests/externa-fall/<samlingens-id>/
+# (utan inledande understreck) och ersätt alla värden. Se docs/externa-testfall.md.
+# Kataloger som börjar med _ läses inte in i testerna.
+id: mall
+titel: Exempel på samling (mall)
+upphov:
+  typ: kommun                # myndighet, kommun, region, forskning, civilsamhalle, foretag, privatperson eller ovrigt
+  organisation: Exempelkommun # utelämna om upphovet vill vara anonymt; skriv inga personnamn
+  roll: utredare
+datum: 2026-12-19
+licens: CC-BY-4.0            # eller CC0-1.0
+oberoende:
+  last_skillen: false        # true om den som skrev fallen har läst skillens instruktioner
+  beskrivning: >
+    Fallen bygger på vanliga ärendetyper i förvaltningen. Kraven beskriver vad ett användbart svar
+    måste innehålla för att vi ska kunna använda det i arbetet, inte hur skillen arbetar.
+data:
+  syntetiska: true           # alla namn, siffror och uppgifter är påhittade eller offentliga
+  personuppgifter: false
+granskning:
+  status: inkommen           # inkommen, granskad eller avvisad (sätts av Skillverket)
