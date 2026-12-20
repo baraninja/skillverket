@@ -635,17 +635,6 @@ def home_feature() -> str:
             '</article></div></section>')
 
 
-def home_section() -> str:
-    """Fler artiklar på den svenska startsidan: de tre närmast efter den framlyfta (tom om inga finns)."""
-    arts = _home_articles()[1:4]
-    if not arts:
-        return ""
-    from .website import section_head
-    return ('<section class="section"><div class="wrap">'
-            + section_head("Fler insikter", "Experiment, forskningsöversikter och analyser om hur AI kan användas bättre – inte bara mer.", (f"{ROOTS['sv']}/index.html", "Alla artiklar"))
-            + '<ul class="grid ins-list">' + "".join(f"<li>{article_card(a, 'sv', '')}</li>" for a in arts) + "</ul></div></section>")
-
-
 # ---------------------------------------------------------------- validering
 
 TYPES_REQUIRED = ("status", "published", "authors", "type", "topics", "ai_assistance")

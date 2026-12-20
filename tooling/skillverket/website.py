@@ -436,7 +436,6 @@ def home(records, tax, cols, roadmap, demos, platform_pages: set[str]) -> str:
     from . import methodsite
     method_html = methodsite.home_section(records)
     from . import insights
-    insights_html = insights.home_section()
     feature_html = insights.home_feature()
     gal = [d for d in demos if d["status"] == "ok" and d.get("previews")][:3]
     gal_html = ('<section class="section"><div class="wrap">' + section_head("Exempel på resultat", "Riktiga filer som skillsens skript har producerat – presentationer, kartor, diagram och dokument.", ("galleri/index.html", "Hela galleriet"))
@@ -470,7 +469,6 @@ def home(records, tax, cols, roadmap, demos, platform_pages: set[str]) -> str:
 <li><span class="tile acc-ochre">{design.icon("doc")}</span><h3>Du får ett bättre underlag</h3><p>Strukturerat, källförankrat och med tydliga reservationer. Du granskar och beslutar.</p></li>
 </ol>
 </div></section>
-{insights_html}
 <section class="section"><div class="wrap">
 {section_head("Verksamhetsområden", f"{len(public)} skills i {len(cats)} kategorier.", ("katalog/index.html", "Alla skills"))}
 <ul class="grid tight">{cat_html}</ul>
