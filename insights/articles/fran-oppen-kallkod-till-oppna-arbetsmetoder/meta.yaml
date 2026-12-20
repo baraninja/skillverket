@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: CC-BY-4.0
-status: draft
-published: 2026-12-19
+status: published
+published: 2026-12-20
 authors: [anders-barane]
 type: analys
 topics: [offentlig-sektor, agent-skills, kunskapshantering, styrning, oppna-standarder]
@@ -53,9 +53,4 @@ sources:
   - {id: "agentskills", citation: {sv: "Agent Skills. Specification (läst 2026-12-19).", en: "Agent Skills. Specification (accessed 2026-12-19)."}, url: "https://agentskills.io/specification", kind: "standard"}
   - {id: "sv-research", citation: {sv: "Skillverket (2026). Researchunderlag: från öppen källkod till öppna arbetsmetoder. 19 december 2026.", en: "Skillverket (2026). Research note: from open source to open working methods. 19 December 2026 (in Swedish)."}, url: "https://github.com/baraninja/skillverket/blob/main/docs/research/oppna-arbetsmetoder-2026-12-19.md", kind: "skillverket"}
 changelog:
-  - {date: 2026-12-19, change: {sv: Utkast., en: Draft.}}
-  - {date: 2026-12-19, change: {sv: Utkastet bearbetat efter författarens granskning; Japan uppdaterat efter Gennai-standardens andra upplaga., en: Draft revised after the author's review; Japan updated to the second edition of the GENAI Standards.}}
-  - {date: 2026-12-19, change: {sv: KS Digitals övningskommun SandboKS och ett citat om gemensamma arbetssätt tillagda., en: Added KS Digital's SandboKS practice municipality and a quotation on common ways of working.}}
-  - {date: 2026-12-19, change: {sv: Helsingborgs FormA(I) tillagt som svenskt exempel och jämfört med Tønsberg., en: Added Helsingborg's FormA(I) as a Swedish example and compared it with Tønsberg.}}
-  - {date: 2026-12-19, change: {sv: "Sista redaktionella bearbetning: inledning, Svea och kunskapsunderlag, Helsingborgsexemplet och kvarvarande kategoriska formuleringar.", en: "Final editorial revision: introduction, Svea and shared knowledge, the Helsingborg example and remaining categorical wording."}}
-  - {date: 2026-12-20, change: {sv: "Språklig finslipning: böjningar av skill och översättning av utländska citat.", en: "Language polish: inflections of skill and translation of foreign-language quotations."}}
+  - {date: 2026-12-20, change: {sv: Publicerad., en: Published.}}
