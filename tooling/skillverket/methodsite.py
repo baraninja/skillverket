@@ -335,15 +335,6 @@ def build(write, records: list[dict]):
           "Skillverket is an open, vendor-independent collection of AI skills.", lang="en", alt={"sv": "om/index.html", "en": "en/index.html"})
 
 
-def hero_note() -> str:
-    """Kort förklaring av Metodbiblioteket i startsidans huvudsektion."""
-    if not core.methods():
-        return ""
-    n = len(core.methods())
-    return (f'<p class="hero-note">Nytt: <a href="metodbibliotek/index.html"><strong>Metodbiblioteket</strong></a> med {n} etablerade metoder, '
-            "som pre&#8209;mortem och förändringsteori.</p>")
-
-
 def home_section(records: list[dict]) -> str:
     """Ingång på den svenska startsidan."""
     tax = core.taxonomy()

@@ -1,6 +1,7 @@
 ---
 title: Från öppen källkod till öppna arbetsmetoder – nästa steg för AI-samverkan i offentlig sektor?
 slug: fran-oppen-kallkod-till-oppna-arbetsmetoder
+teaser: Från Tønsberg till Tokyo växer en ny form av AI-samverkan fram. Offentliga organisationer börjar dela inte bara kod och digitala lösningar, utan också arbetsmetoder och verksamhetskunskap. Vad kan Sverige lära av utvecklingen?
 summary: Offentliga organisationer i flera länder har börjat dela inte bara kod och data utan också arbetsmetoder och verksamhetskunskap i en form som AI-agenter kan använda. Artikeln går igenom vad inventeringen har hittat i Norden, Europa och andra delar av världen, hur det förhåller sig till de svenska satsningarna på gemensam AI-förmåga och vad som skulle krävas för att delade metoder och kunskapspaket ska gå att lita på.
 ---
 

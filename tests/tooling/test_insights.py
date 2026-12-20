@@ -251,3 +251,11 @@ def test_fallstudie_utan_url_har_ingen_lank_ut(ins, tmp_path, monkeypatch):
     assert any("https://" in e for e in map(str, rep.errors))
     with_url = dict(d, url="https://demo.example.org/")
     assert demosite.UI["sv"]["open"] in demosite.card(with_url, a, "sv", "../")
+
+
+def test_startsidan_lyfter_fram_senaste_artikeln(ins):
+    article(ins, "a1")
+    article(ins, "a2", status="draft", part=2)
+    feat = insights.home_feature()
+    assert "Senaste insikten" in feat and 'href="insikter/titel-a1/index.html"' in feat and "Utkast" not in feat
+    assert "<p class=\"ins-feature-lead\">Sammanfattning.</p>" in feat   # utan teaser: sammanfattningen

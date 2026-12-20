@@ -1,6 +1,7 @@
 ---
 title: From open source to open working methods – the next step in public sector AI collaboration?
 slug: from-open-source-to-open-working-methods
+teaser: From Tønsberg to Tokyo, a new form of AI collaboration is emerging. Public organisations are starting to share not only code and digital solutions but also working methods and organisational knowledge. What can Sweden learn from it?
 summary: Public organisations in several countries have begun to share not only code and data but also working methods and organisational knowledge in a form AI agents can use. This article looks at what a scan of the Nordic countries, Europe and elsewhere has turned up, how it relates to Sweden's initiatives for shared AI capability, and what it would take for shared methods and knowledge packages to be trustworthy.
 ---
 
