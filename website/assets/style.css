@@ -536,8 +536,6 @@ html:not(.js) .js-only { display: none !important; }
 .skill-use-meta { display: flex; flex-wrap: wrap; gap: .45rem .7rem; align-items: center; }
 .skill-use .btn-row { margin-top: var(--s-2); }
 @media (max-width: 559px) { .skill-use .btn-row .btn { width: 100%; justify-content: center; } }
-.hero-note { max-width: 40rem; margin: calc(-1 * var(--s-2)) 0 var(--s-4); padding-left: var(--s-3); border-left: 3px solid var(--acc, var(--brand)); color: var(--ink-2); font-size: var(--fs-sm, .95rem); }
-.hero-note a { color: var(--ink); }
 
 /* ---------------------------------------------------------------- Insikter / Insights (ADR-0010) */
 .ins-head { max-width: 46rem; padding-bottom: var(--s-4); }

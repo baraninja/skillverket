@@ -7,7 +7,7 @@ Källan är insights/:
   insights/authors/<id>.(jpg|png|webp) porträtt (valfritt)
   insights/series.yaml                serier med planerade delar
   insights/articles/<id>/meta.yaml    gemensam metadata: status, datum, författare, serie, källor, ändringslogg
-  insights/articles/<id>/sv.md        svensk text (front matter: title, slug, summary) – och en.md för engelska
+  insights/articles/<id>/sv.md        svensk text (front matter: title, slug, summary, valfri teaser för startsidan) – och en.md för engelska
 
 Markdown är Skillverkets lilla dialekt (website.md) med några tillägg:
   [@kall-id]                 källhänvisning, numreras efter första förekomst och länkar till källistan
@@ -628,7 +628,7 @@ def home_feature() -> str:
             '<p class="eyebrow">Senaste insikten</p>'
             f'<p class="ins-kicker">{draft}{E(meta)}</p>'
             f'<h2 id="ins-feature-h"><a href="{href}">{E(t["title"])}</a></h2>'
-            f'<p class="ins-feature-lead">{E(t.get("summary", ""))}</p>'
+            f'<p class="ins-feature-lead">{E(t.get("teaser") or t.get("summary", ""))}</p>'
             + (f'<p class="ins-feature-by">{E(names)}</p>' if names else "")
             + f'<div class="btn-row"><a class="btn" href="{href}">Läs artikeln {design.icon("arrow", 16)}</a>'
             f'<a class="btn secondary" href="{ROOTS["sv"]}/index.html">Alla insikter</a></div>'

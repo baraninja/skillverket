@@ -438,7 +438,6 @@ def home(records, tax, cols, roadmap, demos, platform_pages: set[str]) -> str:
     from . import insights
     insights_html = insights.home_section()
     feature_html = insights.home_feature()
-    method_note = methodsite.hero_note()
     gal = [d for d in demos if d["status"] == "ok" and d.get("previews")][:3]
     gal_html = ('<section class="section"><div class="wrap">' + section_head("Exempel på resultat", "Riktiga filer som skillsens skript har producerat – presentationer, kartor, diagram och dokument.", ("galleri/index.html", "Hela galleriet"))
                 + f'<ul class="gallery">{gallery_cards(gal, "")}</ul></div></section>') if gal else ""
@@ -447,8 +446,7 @@ def home(records, tax, cols, roadmap, demos, platform_pages: set[str]) -> str:
 <div class="hero-copy">
 <p class="pill-note"><span class="dot">Öppen källkod</span> Oberoende projekt</p>
 <h1>Bättre AI.<span>För hela offentlig sektor.</span></h1>
-<p class="lead">Utforska återanvändbara AI-skills och etablerade arbetsmetoder för analys, beslutsfattande, kommunikation och verksamhetsutveckling. Öppet, källförankrat och fritt att använda, granska och förbättra.</p>
-{method_note}
+<p class="lead">Utforska återanvändbara AI-skills, etablerade arbetsmetoder och fördjupande analyser om AI i offentlig sektor. Öppet, källförankrat och fritt att använda, granska och förbättra.</p>
 <form class="searchbar" action="katalog/index.html" method="get" role="search">{design.icon("search", 20)}
 <label class="visually-hidden" for="hq">{E(S("search_label"))}</label>
 <input id="hq" name="q" type="search" placeholder="{E(S('search_placeholder'))}" autocomplete="off">
