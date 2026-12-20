@@ -611,6 +611,14 @@ html:not(.js) .js-only { display: none !important; }
 .ins-kicker { font-size: var(--fs-xs); font-weight: 650; color: var(--ochre-ink); letter-spacing: .04em; margin: 0 0 var(--s-2); }
 .ins-card h3 { font-size: var(--fs-lg); }
 .ins-list { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.ins-feature-sec { padding-bottom: 0; }
+.ins-feature { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--ochre); border-radius: var(--r-lg); padding: clamp(1.25rem, 3.5vw, 2.25rem); }
+.ins-feature h2 { margin: 0 0 var(--s-3); font-size: clamp(1.35rem, 1.1rem + 1vw, 1.9rem); line-height: 1.2; max-width: 46rem; }
+.ins-feature h2 a { color: var(--ink); text-decoration: none; }
+.ins-feature h2 a:hover, .ins-feature h2 a:focus-visible { text-decoration: underline; text-underline-offset: .15em; }
+.ins-feature-lead { max-width: 46rem; color: var(--ink-2); margin: 0 0 var(--s-3); }
+.ins-feature-by { font-size: var(--fs-sm); color: var(--ink-2); margin: 0 0 var(--s-4); }
+.ins-feature .btn-row { margin: 0; }
 .ins-rss a { font-size: var(--fs-sm); font-weight: 600; }
 @media print { .ins-side, .ins-related, header.site, footer.site { display: none; } }
 .ins-head h1, .ins-prose h2 { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: normal; word-break: normal; }

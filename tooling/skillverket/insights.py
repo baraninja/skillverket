@@ -607,14 +607,42 @@ def authors() -> dict:  # noqa: F811 – under bygget används uppgifterna med b
     return _AUTH_CACHE or _authors_file()
 
 
+def _home_articles() -> list[dict]:
+    return [a for a in articles() if "sv" in a["text"]]
+
+
+def home_feature() -> str:
+    """Den senaste artikeln, framlyft direkt efter startsidans introduktion (tom om inga artiklar finns)."""
+    arts = _home_articles()
+    if not arts:
+        return ""
+    a, t = arts[0], arts[0]["text"]["sv"]
+    au = authors()
+    names = ", ".join(au.get(x, {}).get("name", x) for x in a.get("authors") or [])
+    draft = '<span class="badge tier-planerad">Utkast</span> ' if a.get("status") != "published" else ""
+    meta = " · ".join(x for x in (type_label(a, "sv"), fmt_date(a.get("published"), "sv"),
+                                   UI["sv"]["read_min"].format(n=reading_minutes(t["body"]))) if x)
+    href = art_path(a, "sv")
+    return ('<section class="section ins-feature-sec" aria-labelledby="ins-feature-h"><div class="wrap">'
+            '<article class="ins-feature">'
+            '<p class="eyebrow">Senaste insikten</p>'
+            f'<p class="ins-kicker">{draft}{E(meta)}</p>'
+            f'<h2 id="ins-feature-h"><a href="{href}">{E(t["title"])}</a></h2>'
+            f'<p class="ins-feature-lead">{E(t.get("summary", ""))}</p>'
+            + (f'<p class="ins-feature-by">{E(names)}</p>' if names else "")
+            + f'<div class="btn-row"><a class="btn" href="{href}">Läs artikeln {design.icon("arrow", 16)}</a>'
+            f'<a class="btn secondary" href="{ROOTS["sv"]}/index.html">Alla insikter</a></div>'
+            '</article></div></section>')
+
+
 def home_section() -> str:
-    """De senaste publicerade artiklarna på den svenska startsidan (tom om inga finns)."""
-    arts = [a for a in articles() if "sv" in a["text"]][:3]
+    """Fler artiklar på den svenska startsidan: de tre närmast efter den framlyfta (tom om inga finns)."""
+    arts = _home_articles()[1:4]
     if not arts:
         return ""
     from .website import section_head
     return ('<section class="section"><div class="wrap">'
-            + section_head("Insikter", "Experiment, forskningsöversikter och analyser om hur AI kan användas bättre – inte bara mer.", ("insikter/index.html", "Alla artiklar"))
+            + section_head("Fler insikter", "Experiment, forskningsöversikter och analyser om hur AI kan användas bättre – inte bara mer.", (f"{ROOTS['sv']}/index.html", "Alla artiklar"))
             + '<ul class="grid ins-list">' + "".join(f"<li>{article_card(a, 'sv', '')}</li>" for a in arts) + "</ul></div></section>")
 
 

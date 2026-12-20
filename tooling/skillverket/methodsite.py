@@ -340,7 +340,7 @@ def hero_note() -> str:
     if not core.methods():
         return ""
     n = len(core.methods())
-    return (f'<p class="hero-note">Nytt: <a href="metodbibliotek/index.html"><strong>Metodbiblioteket</strong></a> med {n} etablerade metoder, '
+    return (f'<p class="hero-note">I <a href="metodbibliotek/index.html"><strong>Metodbiblioteket</strong></a> finns {n} etablerade metoder, '
             "som pre&#8209;mortem och förändringsteori.</p>")
 
 

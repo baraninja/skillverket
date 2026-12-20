@@ -251,3 +251,13 @@ def test_fallstudie_utan_url_har_ingen_lank_ut(ins, tmp_path, monkeypatch):
     assert any("https://" in e for e in map(str, rep.errors))
     with_url = dict(d, url="https://demo.example.org/")
     assert demosite.UI["sv"]["open"] in demosite.card(with_url, a, "sv", "../")
+
+
+def test_startsidan_lyfter_fram_senaste_artikeln(ins, monkeypatch):
+    article(ins, "a1")
+    article(ins, "a2", status="draft", part=2)
+    feat = insights.home_feature()
+    assert "Senaste insikten" in feat and 'href="insikter/titel-a1/index.html"' in feat and "Utkast" not in feat
+    assert insights.home_section() == ""      # bara en publicerad artikel: ingen lista under den framlyfta
+    monkeypatch.setenv("SKILLVERKET_DRAFTS", "1")
+    assert "titel-a2" in insights.home_section()  # med utkast: den andra artikeln hamnar i listan, inte i rutan
