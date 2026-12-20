@@ -4,16 +4,16 @@
 
 Externa repositories som har inventerats för Skillverket. Maskinläsbar version: `registry/upstream.json`. Fullständig bedömning, säkerhetsfynd och backlog: `docs/research/upstream-inventering.md` (2026-12-08) och `docs/research/upstream-inventering-2026-12-18.md` (fördjupad inventering med prioriterade förslag).
 
-Inventerat: 2026-12-18. 117 repositories, 274 granskade skills.
+Inventerat: 2026-12-19. 132 repositories, 274 granskade skills.
 
 | Klassificering | Antal |
 |---|---|
-| Teknisk referens | 39 |
-| Metodreferens | 33 |
+| Teknisk referens | 44 |
+| Metodreferens | 37 |
 | Återanvändbar efter anpassning | 32 |
-| Ej tillåten enligt licens | 8 |
-| Otillräckligt verifierad | 3 |
-| Olämplig | 2 |
+| Ej tillåten enligt licens | 11 |
+| Otillräckligt verifierad | 5 |
+| Olämplig | 3 |
 
 **Viktigt:** att ett repository är inventerat betyder inte att innehåll har kopierats. Material utan tydlig licens, med NonCommercial-villkor eller med ShareAlike som är oförenligt med projektets licens har inte kopierats. Vilka skills som faktiskt bygger på externt material framgår av fältet `upstream` i varje skills `metadata.yaml` och av `THIRD_PARTY_NOTICES.md`.
 
@@ -22,6 +22,7 @@ Inventerat: 2026-12-18. 117 repositories, 274 granskade skills.
 | [presenton/presenton](https://github.com/presenton/presenton) | `53ffcb7777` | Apache-2.0 | application | active | low | Teknisk referens |
 | [45ck/business-analysis-skills](https://github.com/45ck/business-analysis-skills) | `4eedd98f84` | MIT | community | active | medium | Metodreferens |
 | [AI-Lab-for-Cities-at-Harvard/civic-skill-exchange](https://github.com/AI-Lab-for-Cities-at-Harvard/civic-skill-exchange) | `549b0539e3` | MIT | community | active | high | Återanvändbar efter anpassning |
+| [BrianPillmore/MayorGPT](https://github.com/BrianPillmore/MayorGPT) | `edf1fceb08` | MIT | community | active | low | Otillräckligt verifierad |
 | [Hack23/riksdagsmonitor](https://github.com/Hack23/riksdagsmonitor) | `7013442c52` | Apache-2.0 | community | archived | medium | Metodreferens |
 | [HansF/digitale-inclusie-lokale-overheid](https://github.com/HansF/digitale-inclusie-lokale-overheid) | `b087486a31` | CC-BY-NC-SA-4.0 | community | stale | high | Ej tillåten enligt licens |
 | [JPeetz/agent-skills](https://github.com/JPeetz/agent-skills) | `415711e290` | NOASSERTION | community | active | low | Otillräckligt verifierad |
@@ -66,23 +67,36 @@ Inventerat: 2026-12-18. 117 repositories, 274 granskade skills.
 | [scdenney/open-science-skills](https://github.com/scdenney/open-science-skills) | `71f2c6f653` | CC-BY-NC-4.0 | community | active | high | Ej tillåten enligt licens |
 | [sector-skills/nonprofit-skills](https://github.com/sector-skills/nonprofit-skills) | `bf172cca88` | MIT | community | active | medium | Återanvändbar efter anpassning |
 | [sgarcese/Civic-Analytics-Agent-Workflow-Claude-Skill](https://github.com/sgarcese/Civic-Analytics-Agent-Workflow-Claude-Skill) | `6acf7bb7ca` | MIT | community | slow | high | Återanvändbar efter anpassning |
+| [sundsdal/kiferdighet](https://github.com/sundsdal/kiferdighet) | `9f727b5857` | MIT | community | slow | medium | Olämplig |
 | [wai-kwan/risk-discovery](https://github.com/wai-kwan/risk-discovery) | `6e208dded9` | Apache-2.0 | community | slow | medium | Otillräckligt verifierad |
 | [yoanbernabeu/slidev-skills](https://github.com/yoanbernabeu/slidev-skills) | `db69c86909` | MIT | community | stale | low | Teknisk referens |
 | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | `9906a34d64` | MIT | community | slow | medium | Återanvändbar efter anpassning |
+| [Altinn/altinn-studio](https://github.com/Altinn/altinn-studio) | `1dfb8a17ba` | MIT | government | active | medium | Metodreferens |
 | [Amsterdam/amsterdam-agent-skills](https://github.com/Amsterdam/amsterdam-agent-skills) | `f3fcb38f60` | EUPL-1.2 | government | active | high | Återanvändbar efter anpassning |
 | [DEFRA/ai-agents-policy-writeup](https://github.com/DEFRA/ai-agents-policy-writeup) | `142ffc335b` | – | government | stale | high | Metodreferens |
+| [DEFRA/trade-imports-workspace](https://github.com/DEFRA/trade-imports-workspace) | `d0e47c0352` | NOASSERTION | government | active | low | Ej tillåten enligt licens |
+| [NederlandseDigitaleDienst/NeRDS](https://github.com/NederlandseDigitaleDienst/NeRDS) | `bfc81cf867` | EUPL-1.2 | government | active | medium | Metodreferens |
 | [Sundsvallskommun/claude-plugins](https://github.com/Sundsvallskommun/claude-plugins) | `1ab642a132` | MIT | government | slow | medium | Teknisk referens |
 | [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | `4a0202bd12` | MIT | government | active | high | Teknisk referens |
 | [bcgov/strategic-planning-workbench](https://github.com/bcgov/strategic-planning-workbench) | `247f7e7c44` | Apache-2.0 (API: NOASSERTION) | government | active | high | Återanvändbar efter anpassning |
+| [datagouv/datagouv-mcp](https://github.com/datagouv/datagouv-mcp) | `cc126ea702` | MIT | government | active | medium | Teknisk referens |
 | [developer-overheid-nl/skills-developer-overheid-nl](https://github.com/developer-overheid-nl/skills-developer-overheid-nl) | `f0b9ca0645` | EUPL-1.2 | government | slow | medium | Teknisk referens |
 | [developer-overheid-nl/skills-standaarden](https://github.com/developer-overheid-nl/skills-standaarden) | `8b0a4fe9fa` | EUPL-1.2 | government | active | medium | Metodreferens |
 | [digdir/digdir-agents](https://github.com/digdir/digdir-agents) | `a9f96bdd05` | MIT | government | active | medium | Metodreferens |
 | [digdir/skills](https://github.com/digdir/skills) | `fba40feb90` | MIT | government | removed | low | Olämplig |
+| [digital-go-jp/genai-web](https://github.com/digital-go-jp/genai-web) | `9f699380bb` | MIT | government | active | medium | Teknisk referens |
+| [etalab-ia/skills](https://github.com/etalab-ia/skills) | `bf9bbc7362` | MIT | government | active | high | Metodreferens |
+| [helsingborg-stad/FormA-I](https://github.com/helsingborg-stad/FormA-I) | `f0bcd238e3` | EUPL-1.2 | government | active | high | Metodreferens |
 | [i-dot-ai/consult](https://github.com/i-dot-ai/consult) | `e3e9e00ffc` | MIT | government | removed | high | Metodreferens |
 | [i-dot-ai/themefinder](https://github.com/i-dot-ai/themefinder) | `09918eb213` | MIT | government | active | high | Metodreferens |
 | [ks-no/ks-digital-skills](https://github.com/ks-no/ks-digital-skills) | `1c3e23a9b6` | MIT | government | active | high | Återanvändbar efter anpassning |
+| [nais/pilot](https://github.com/nais/pilot) | `8251339010` | MIT | government | active | low | Teknisk referens |
 | [navikt/copilot](https://github.com/navikt/copilot) | `f7633de780` | MIT | government | active | high | Återanvändbar efter anpassning |
+| [navikt/cplt](https://github.com/navikt/cplt) | `121221e139` | MIT | government | active | medium | Teknisk referens |
 | [navikt/nav-etterlevelse-mcp](https://github.com/navikt/nav-etterlevelse-mcp) | `5f9d01a0f1` | NOASSERTION (ingen licens) | government | active | high | Metodreferens |
+| [oslokommune/claude-marketplace](https://github.com/oslokommune/claude-marketplace) | `271f48a6e0` | NOASSERTION | government | active | medium | Teknisk referens |
+| [oslokommune/punkt-skills](https://github.com/oslokommune/punkt-skills) | `da0eb22fcb` | NOASSERTION | government | active | medium | Ej tillåten enligt licens |
+| [tonsbergloftet/kommune-skills](https://github.com/tonsbergloftet/kommune-skills) | `b16b6cf10c` | NOASSERTION | government | active | high | Ej tillåten enligt licens |
 | [MicrosoftDocs/Agent-Skills](https://github.com/MicrosoftDocs/Agent-Skills) | `9b16b5c7c7` | CC-BY-4.0 | official | active | low | Teknisk referens |
 | [MiniMax-AI/skills](https://github.com/MiniMax-AI/skills) | `02853d885a` | MIT | official | active | medium | Teknisk referens |
 | [agentskills/agentskills](https://github.com/agentskills/agentskills) | `83021e2be4` | Apache-2.0 | official | active | medium | Teknisk referens |
@@ -136,14 +150,18 @@ Inventerat: 2026-12-18. 117 repositories, 274 granskade skills.
 | [Iabot-io/public-sector-skills](https://github.com/Iabot-io/public-sector-skills) | `38557a4046` | MIT | vendor | stale | low | Metodreferens |
 | [SlideSpeak/slide-design-skill](https://github.com/SlideSpeak/slide-design-skill) | `5e87d8ae71` | MIT | vendor | slow | medium | Teknisk referens |
 | [eigenpal/docx-template-skill](https://github.com/eigenpal/docx-template-skill) | `14163fb736` | MIT | vendor | stale | medium | Metodreferens |
+| [whitegloveai/claude-skills-gov](https://github.com/whitegloveai/claude-skills-gov) | `862b0ba5f6` | MIT | vendor | stale | low | Otillräckligt verifierad |
 
 ## Rekommenderad användning per repository
 
 - **0xSero/research-skills**: Inte som forskningsmetod. Möjligen idékälla för omvarldsanalys/mediebevakning (verifiering av LLM-utdrag med en annan modell, karantän av tredjepartsmaterial, recall@k-utvärdering av sökning) – inget innehåll bör återanvändas direkt.
 - **45ck/business-analysis-skills**: Bred BA-metodbank: stakeholder-analysis, power-interest-grid, raci, pestle-analysis, ssm-analysis/catwoe, as-is/to-be-process, interview-design, questionnaire-design, evidence-gap-review, critical-thinking-bias-check. Tunna procedurer; använd som checklistor.
 - **AI-Lab-for-Cities-at-Harvard/civic-skill-exchange**: Närmast jämförbara initiativ till Skillverket (civic skill-katalog). Studera metadata-schemat (civic.*) och localize-skill/generalize-skill för skillverket-public-sector-adapter. plain-language-notice-rewriter (CC0) kan anpassas till klarsprak.
+- **Altinn/altinn-studio**: Exempel på skills inbyggda i en nationell plattform: 16 domänskills i Studio Assistant (src/AI/assistant/agents/skills) och 6 utvecklarskills. Visar att skills kan vara en del av en tjänst snarare än ett fristående bibliotek. Produktionsstatus inte verifierad.
 - **Amsterdam/amsterdam-agent-skills**: Gemeente Amsterdams egna skills. amsterdam-stijl är en förlaga för en kommunal skrivstil-skill (tilltal, B1/A2, juridiskt ordlexikon). developers-amsterdam/references/ai-standards.md är en konkret AI-förordningsanknuten checklista för kommunala AI-projekt.
+- **BrianPillmore/MayorGPT**: Privatpersons samling av skills för amerikanska kommuner. Inte granskad i sak.
 - **DEFRA/ai-agents-policy-writeup**: Läs som myndighetsfallstudie om agentiska arbetsflöden för svar på riksdagsfrågor och brev. Ta mönster (lokal förbehandling före moln, granskningsagent med kriterier, högst tre förbättringsvarv, bara myndighetskällor, revisionsspår) som underlag för artiklar och metoder. Kopiera ingen text eftersom licens saknas.
+- **DEFRA/trade-imports-workspace**: Ett brittiskt departements utvecklingsteam med 23 arbetsflödesskills. Exempel på team-intern delning som publicerats öppet.
 - **GeoDaCenter/geoda**: Teknisk referens för rumslig analys (Moran's I, LISA, utjämning av andelar, regionalisering) bakom koropletkartor. Använd som verktyg, kopiera inget (GPL-3.0).
 - **Hack23/riksdagsmonitor**: Svensk domänkunskap (swedish-political-system, riksdag-regering-mcp, economic-policy-analysis) som faktaunderlag för lagstiftningsprocess och politisk-implementering – faktagranska mot riksdagen.se. Ej underhållet; importera inte.
 - **HansF/digitale-inclusie-lokale-overheid**: Flamländskt paket för lokala förvaltningar om digital inkludering (9 skills, kunskapsbas, mallar inkl. raadsvoorstel). meerjarenplan-analyse visar hur man screenar en flerårsplan på samband mellan mål, ansvarig, budget och indikator. NC-licensen gör det oförenligt med Skillverkets CC BY 4.0; använd bara som inspiration.
@@ -160,6 +178,7 @@ Inventerat: 2026-12-18. 117 repositories, 274 granskade skills.
 - **NTCoding/claude-skillz**: data-visualization/SKILL.md träffades vid sökning på choropleth, colorbrewer, echarts och observable plot. Utan licens får innehållet inte kopieras; används högst som idé.
 - **NVIDIA/SkillEvaluator**: Starkaste kandidaten för Skillverkets CI-grind (Tier 1 utan nyckel: struktur, säkerhet, PII, licens; HarnessCheck för plugin-kompatibilitet mot Claude Code och Codex; report-diff för att bara fälla nya fynd). Utvärdera i isolerad miljö. Licenskontrollen fäller nu CC BY-NC/ND, vilket matchar Skillverkets licenspolicy, men verifiera mot egna fall innan den ersätter skillverket-license-reviewer.
 - **NVIDIA/SkillSpector**: Kandidat som extra skanner i Skillverkets CI eller i importgranskning (körs i offline-läge, --no-llm, eller med lokal Ollama). Medföljande skill-inspector är en bra metodreferens för hur granskning av en skill ska pinnas till exakt artefakt.
+- **NederlandseDigitaleDienst/NeRDS**: Den nederländska statens riktlinjer för digitala system (NeRDS) paketerade som skills. Exempel på att en nationell riktlinje görs agentläsbar.
 - **PlanetMarc/AgentSkills**: Endast idénivå (policymognadspoäng). Ej relevant för svensk arbetsrätt (LAS, MBL, AML, DiskL).
 - **PromptSign/spec**: Metodreferens för signering och proveniens av skillpaket: manifest över alla filer (inte bara SKILL.md), sluten katalog där olistade filer underkänns, kanonisering av Markdown och avvisning av osynliga tecken (Unicode-taggar, bidi-styrtecken, nollbreddstecken).
 - **QinghongLin/data2story-skill**: Metodreferens för datadriven-berattelse: en linjär rollkedja (detektiv → analytiker → redaktör → designer → programmerare → granskare → inspektör) med ID-spårning från varje mening i HTML-sidan till beräkningskod (det_/ana_/edt_/des_). Spårbarhetsidén är mycket relevant för myndighetspublicering. Kravet att alla fem mediekanaler (diagram, bild, video, ljud, interaktiv/karta) ska användas är olämpligt. dataviz-craft (avsikt → diagramtyp enligt FT Visual Vocabulary, Cleveland–McGill, BBC bbplot) kan anpassas för avancerad-datavisualisering.
@@ -189,6 +208,7 @@ Inventerat: 2026-12-18. 117 repositories, 274 granskade skills.
 - **cathrynlavery/diagram-design**: Inventeringens bästa källa för visuella-diagram och visuell-granskning. Användbart: 54 diagramtyper med typval, komplexitetsbudget (högst 9 noder och 12 pilar), sex obligatoriska regler för kopplingar, 4px-rutnät, tillgängligt SVG-kontrakt (role=img, title/desc), geometrikontroll med åtgärdsförslag i px, rendera-och-titta-steg, och import av draw.io, Mermaid, Excalidraw och PlantUML via extrahering och omritning. Organisationsschema, tjänsteblueprint, kundresa, Gantt och procedurschema är direkt relevanta för offentlig sektor. MIT tillåter bearbetning med attribution. Byt Google Fonts mot systemtypsnitt eller organisationens typsnitt, ta bort report_issue, och översätt till svenska.
 - **cisco-ai-defense/skill-scanner**: Kandidat för CI-skanning offline. Särskilt intressant: trigger_analyzer (övertriggande beskrivningar) och eval-korpusen med människogranskade etiketter och proveniens (hash, etikettkälla) som förebild för Skillverkets säkerhetstestfall.
 - **confident-ai/deepeval**: Metodreferens för LLM-as-judge-mått (G-Eval, hallucination, task completion) i ai-agentutvardering.
+- **datagouv/datagouv-mcp**: Publik MCP-server för Frankrikes öppna dataportal, från DINUM. Exempel på kunskapsinfrastruktur för agenter.
 - **dathere/qsv**: Datakvalitetsdimensioner och åtgärdsträd (completeness, uniqueness, validity, consistency, accuracy, conformity, referential integrity, injection safety, documentation) är bra checklista för datakvalitetsgranskning. Verktygsberoende gör den inte plattformsneutral.
 - **daymade/claude-code-skills**: data-visualization-discipline har den mest genomtänkta regelstrukturen i inventeringen. Regler ordnas efter när de behövs (avsikt → validera data → välj form → kodning → leveransgrind med 5–9 punkter, enligt Gawande), och det finns en metaregel om hur nya regler får läggas till. frontend-visual-qa är en teknisk referens för visuell-granskning: renderad evidens före DOM-evidens, kalibrering av skärmbilder och kontroll av 'tyst försämring' (typsnitt som saknas, CSS-klasser som inte matchar något).
 - **dbt-labs/dbt-charts**: Teknisk referens för instrumentpaneler som kod: deklarativ YAML ovanpå SQL, board-layout och report-design. Mönstret där motorn kontrollerar resultatet och ramar in egna SVG-mallar är relevant för dashboarddesign.
@@ -197,10 +217,12 @@ Inventerat: 2026-12-18. 117 repositories, 274 granskade skills.
 - **developer-overheid-nl/skills-standaarden**: Skills för Logius-standarder (API Design Rules, Digikoppeling, Logboek Dataverwerkingen m.fl.). Domänen är teknisk, men mönstren för källunderhåll är direkt relevanta: conflicts.md per skill som dokumenterar källkonflikter och val, versionsmodell DEF/draft, och schemalagd övervakning av källornas ändringar.
 - **digdir/digdir-agents**: Digdir (Digitaliseringsdirektoratet, Norge). challenger och red-team är förebildliga granskningsroller: de får medvetet inte författarens resonemang, 'att inte hitta något är ett giltigt svar', och varje invändning anger om den bygger på läst/kört underlag eller resonemang. Passar Skillverkets method-library (red-team-reviewer, steelman, pre-mortem).
 - **digdir/skills**: Repot är inte längre åtkomligt; behåll posten som historik med pinnad SHA men hänvisa inte till det som aktiv källa.
+- **digital-go-jp/genai-web**: Öppen del av Japans statliga AI-plattform Gennai (Digitala byrån). Innehåller inga skills; Gennai-biblioteket för delade skills är enligt Gennai-standarden (oktober 2026) under utveckling.
 - **dutchy313/indicator-design-skill**: Indikatordesign för MEL (logframe, PIRS, baslinje, disaggregering) med fokus på beslutsanvändning och kostnad. Mycket god grund för indikatorutveckling; byt givarramverk mot svensk styrning (regleringsbrev, Kolada, Agenda 2030-indikatorer).
 - **duyunzhoudyz/dyz-gongwen-skills**: Kinesiskt paket för myndighetsskrivelser (1 069 stjärnor) med 'åtta spärrar' för granskning, sekretess-spärr före granskning, lokal organisationsprofil (.gongwen/单位画像.md) och förbjudna ord per organisation, samt omfattande benchmark. Icke-kommersiell licens och kinesisk förvaltningskontext gör det olämpligt att återanvända; mönstret 'generell skill + lokal organisationsprofil' är dock värt att notera.
 - **edu-ai-builders/visual-cognition-slides**: Metodreferens som förankrar presentationsdesign i kognitionsvetenskap: kognitiv belastning, dubbelkodning, diagnos av kunskapstyp (begrepp, procedur, berättelse, samband, data) kopplad till förklaringsform och animation. Mer pedagogiskt grundad än övriga. Primärkällorna (Sweller, Mayer, Paivio) ska citeras direkt i vår metodbas.
 - **eigenpal/docx-template-skill**: Metodreferens för dokumentdesign: härled en återanvändbar Word-mall genom att jämföra två eller fler ifyllda dokument (det som varierar = fält, det som är lika = standardtext), och mappa källdata till fält.
+- **etalab-ia/skills**: DINUM:s skills med två nivåer: officiella ('portées par le département IAE de la DINUM') och experimentella. usage-ia-agents-etat gör den statliga guiden för AI-användning till en skill: 'signalez-le clairement, sans bloquer, expliquez la règle, et proposez l'alternative conforme.' Förebild för hur en myndighetsriktlinje kan paketeras för agenter.
 - **eurostat/gridviz**: Eurostats officiella bibliotek för rutnätsdata, med en skill för användare. Direkt relevant för SCB:s befolkningsrutor (1 km och 250 m) i kartvisualisering. Används som teknisk referens; bibliotekets kod kan användas som beroende enligt EUPL. Skillens regel 'koordinater i rutnätets egen CRS (EPSG:3035), inte longitud/latitud' är viktig, och SWEREF 99 TM bör läggas till för svenska data.
 - **vibrantlabsai/ragas**: Metodreferens för rag-utvardering (faithfulness, context precision/recall, answer relevancy).
 - **fourleaf13-hue/decision-first-dashboard**: Stark metodreferens för dashboarddesign. Först prövas om en instrumentpanel alls behövs (worthiness gate). Sedan krävs ett beslutsunderlag (Decision Brief) med bekräftat beslut och åtgärd innan något ritas, och varje mätvärde dirigeras till en semantisk nod (MetricCluster, Trend, Distribution, Breakdown, Ranking, Relationship, ExceptionList, Drilldown). Ett mätvärde får plats i första vyn bara om det kan ändra ett beslut. Radar tillåts bara om dimensionerna är jämförbara. Pipelinen med kompilator är för tung att ta in, men principerna bör återskapas självständigt.
@@ -210,6 +232,7 @@ Inventerat: 2026-12-18. 117 repositories, 274 granskade skills.
 - **glebis/humane-agentic-design**: narrative-scrollytelling är den bästa källan för datadriven-berattelse i scrollformat. Berättelsen ska vara ett dokument innan den är koreografi: DOM-ordningen är kanonisk, den vanliga scrollningen får inte kapas, och det ska finnas reservlägen för reducerad rörelse, tangentbord, pekskärm och avstängt JavaScript. Bör kombineras med svenska tillgänglighetskrav (DOS-lagen, EN 301 549).
 - **google-gemini/gemini-cli**: Plattformsdokumentation för Gemini CLI-export (aktivering via activate_skill-verktyget).
 - **fivetran/great_expectations**: Referens för deklarativa datakvalitetsförväntningar i datakvalitetsgranskning.
+- **helsingborg-stad/FormA-I**: Metodreferens för byggrecept och mallar i AI-stödd apputveckling: ett gemensamt recept för alla appar (kravlista först, påhittade testdata, tillgänglighet, svensk text i gränssnittet) och tio recept per apptyp med fallgropar och checklistor. Jämför med Tønsbergs 'vi deler oppskriften, ikke appen'. Recepten är skrivna för plattformens egna gränssnitt och är inte Agent Skills.
 - **hugohe3/ppt-master**: Den mest avancerade öppna pipelinen för presentationsproduktion (SVG → nativ DrawingML, 187 förinställda former, animation, mallar). Den är för stor och för låst för att importeras. Använd som teknisk referens för SVG→PPTX och särskilt för rubriken i references/visual-review.md (hårda och mjuka regler, iterationsbudget, backup, JSON-schema per sida), som bör återskapas självständigt i visuell-granskning.
 - **i-dot-ai/consult**: Repot är inte längre åtkomligt; behåll posten som historik med pinnad SHA men hänvisa inte till det som aktiv källa.
 - **i-dot-ai/themefinder**: Myndighetsbeprövad metod för LLM-stödd tematisk analys av remiss-/konsultationssvar (temagenerering, kondensering, förfining, kartläggning av svar till teman). Underlag för tematisk-analys och remissammanstallning.
@@ -225,7 +248,9 @@ Inventerat: 2026-12-18. 117 repositories, 274 granskade skills.
 - **kyleoliveiro/sg-gov-skills**: Bästa förebilden i gruppen för hur en offentlig kontrollkatalog blir skills: tydlig källa med datum, kontroll-id, granskningstabell, parametrar som ska hämtas från systemets säkerhetsplan och inte hittas på, relaterade skills med gränsdragning, evals med inplanterade brister och triggertester (10 positiva och 10 negativa). Använd mönstret för svenska motsvarigheter (MCF/MSB-föreskrifter, DIGG:s tillgänglighetstillsyn och EN 301 549, IMY). Innehållet är Singapore-specifikt.
 - **microsoft/cat-agent-skills**: Mycket hög kvalitet för AI-agentutvärdering, RAI-konsekvensbedömning, workshop och process. MIT tillåter bearbetning med attribution. Ta bort Copilot Studio-specifika delar för plattformsneutralitet.
 - **mouseco/k-gov-skills**: Använd som mönsterreferens för svenska motsvarigheter: rapportstruktur för beslutsunderlag (official-report-skillset), protokoll med bekräftelse av anonyma talare (gov-meeting-minutes), riksdagsbevakning (national-assembly-tracker), upphandlingsbevakning (g2b-bid-search) och statistikskill med indikatorförval (kosis-stats). Importera ingen kod. Använd inte transport-receipt-collector.
+- **nais/pilot**: Nais-plattformens agentpakke ovanpå navikt/copilot. Visar hur formatet agentpakke återanvänds inom Nav.
 - **navikt/copilot**: Nordisk myndighetsförebild för både innehåll och kvalitetsarbete. Utlösningsevalen (positiva exempel + svåra nästan-träffar + irrelevant kontrollskill + positivkontroll + före/efter på två modellfamiljer + publicerade rådata) är den mest direkt överförbara metoden till Skillverkets jämförande tester. Författarreglerna (beskrivning med 'när', avgränsning mot grannskills, total beskrivningsbudget, lint) kan föras in i skillverket-skill-creator. klarsprak och repo-pii-audit som tidigare.
+- **navikt/cplt**: Navs sandlåda för kodagenter (en del av agentplattformen kring navikt/copilot). Teknisk referens för säker körning av agenter; ingen metod att återanvända.
 - **navikt/nav-etterlevelse-mcp**: Studera som designmönster för mänsklig kontrollpunkt i compliance- och DPIA-arbete: engångs-reviewToken per bedömningskriterium, deterministiska regelkopior av backendens krav-relevans och PVK-regel, samt revisionsbar identitet. Ingen kod eller text får kopieras.
 - **niaodian/auto-empirical-research-skills**: Använd inte som källa. Använd LICENSE_AUDIT.md som upptäcktsindex och gå alltid till ursprungsrepot (t.ex. keemanxp/thematic-analysis-skill, keemanxp/slr-prisma, pymc-labs/CausalPy).
 - **numman-ali/openskills**: Teknisk referens för leverantörsoberoende laddning av skills via AGENTS.md och 'npx openskills read <skill>' för agenter utan inbyggt skillstöd. Rekommenderas inte som installationsväg för Skillverket utan pinning.
@@ -233,6 +258,8 @@ Inventerat: 2026-12-18. 117 repositories, 274 granskade skills.
 - **openai/evals**: Historisk referens för eval-registermönster; föredra Inspect eller promptfoo.
 - **openai/plugins**: Endast idénivå. data-analytics (analyze-data-quality, design-kpis, validate-data) och build-web-data-visualization (statistical-and-uncertainty-visualization) är metodiskt intressanta men får inte kopieras utan licens.
 - **openai/skills**: Referens för Codex-format (.system/.curated, agents/openai.yaml) i plattformsexport. define-goal och security-threat-model kan ge idéer. Få domänskills av relevans.
+- **oslokommune/claude-marketplace**: Exempel på en organisationsintern plugin-marknadsplats: 'Official Claude Code plugins for Digitaliseringsetaten (DIG)'. Nio plugins; de flesta källrepon är inte publika.
+- **oslokommune/punkt-skills**: Testmönstret (minst tre fall per skill, varav ett aktiveringsfall och ett negativt fall) är en referens för Skillverkets testfall. Skillsen gäller Oslo kommunes designsystem Punkt och är inte överförbara.
 - **parkjui92/rnd-eval-skills**: Det bästa exemplet i sökningen på mönstret Skillverket efterfrågar: varje skill förankras i lagparagrafer och riktlinjeavsnitt, har ett avsnitt 'Det här hittar vi inte på', deterministiska Python-skript för beräkningar (Decimal, avrundning), markerar beräknade värden 〔계산〕 och osäkerheter [확인 필요], och ett dokumenterat fälttest på verkliga budgetdokument med kontrollkörning utan skill.
 - **pbakaus/impeccable**: Spritt designvokabulär för kodagenter (audit, critique, polish, distill, quieter, colorize, typeset, harden). Reference/audit.md och critique-rubric.md kan vara metodunderlag för visuell-granskning. Apache-2.0 tillåter bearbetning, men upplägget är produktdesign och inte offentlig information.
 - **plainproof/prismodelltest**: Svensk, ny och direkt relevant för upphandlingsförberedelse: deterministisk Monte Carlo-simulering (seedad RNG, 10 000 scenarier) av tre fällor i utvärderingsmodeller (fel timprisvikter, prisplatå, lockbete i relativ modell) med koppling till HFD 2018 ref. 50, 2020 ref. 24, 2022 ref. 41 och 2023 ref. 7. Ingen agentskill men en bra förlaga till ett deterministiskt beräkningsskript för en skill.
@@ -251,8 +278,11 @@ Inventerat: 2026-12-18. 117 repositories, 274 granskade skills.
 - **skillnest-dev/skill-doctor**: Mönster för ett separat triggningstest i Skillverket: prompter som ska och inte ska aktivera skillen, mätt som recall och falsk-triggningsandel i den faktiska plattformen. Lintreglerna (nycklar med felstavning, 1 536-teckens listgräns, 'Use when' tidigt, överlapp mellan beskrivningar) kan läggas till validate.py. Kör trigger_eval bara i en tom, betrodd testkatalog utan MCP-kopplingar.
 - **snyk/agent-scan**: Teknisk referens för hur skills och MCP upptäcks i flera agenter (sökvägar per plattform). Bör inte användas i Skillverkets CI eftersom innehåll skickas till extern tjänst; om det används, bara på Skillverkets egna publika skills.
 - **statsmodels/statsmodels**: Standardreferens för regression, tidsserier och styrkeberäkning i statistisk-analys och effektutvardering.
+- **sundsdal/kiferdighet**: Riskexempel: inofficiella skills med myndighetsnamn (t.ex. nav-brevhjelp, skattemelding-hjelp) utan friskrivning om att de saknar koppling till myndigheterna.
+- **tonsbergloftet/kommune-skills**: Metodreferens för att göra en fungerande app till ett återanvändbart recept ('vi deler oppskriften, ikke appen'). Uppdelningen Fast/Tilpasses/Tilfeldig och statuskolumnen per skill (I bruk / Første test gjort / Ikke prøvd på ny app) är förebildliga. Texten får inte kopieras utan licens.
 - **unionai-oss/pandera**: Schema-/statistisk datavalidering i Python; lämpligt exempel i datakvalitetsgranskning och databearbetning.
 - **vercel-labs/skills**: Teknisk referens för organisationsövergripande distribution: låsfil med computedHash och commit-SHA, install --frozen-lockfile, check och update. Skillverkets paketering kan exportera till samma format. Telemetrin måste stängas av i myndighetsmiljö.
 - **wai-kwan/risk-discovery**: Idé för riskanalys/workshopdesign: tidsboxad riskupptäcktsintervju eller workshop. Läs och metodgranska innan användning.
+- **whitegloveai/claude-skills-gov**: Leverantörs samling av skills för amerikansk offentlig sektor. Inte granskad i sak.
 - **yoanbernabeu/slidev-skills**: Teknisk referens om html-presentation ska stödja Slidev (Markdown → presentation, export till PDF, PPTX och PNG). Slidev passar utvecklare. Den bärande delen för myndigheter är en fristående HTML-fil.
 - **zarazhangrui/frontend-slides**: Mycket populär (cirka 34 000 stjärnor) skill för HTML-presentationer i en enda fil. Värdefulla invarianter: fast scen 1920×1080 som skalas som helhet, synlighet via klasser i stället för display:none, prefers-reduced-motion, lägen för innehållstäthet (talarstyrd kontra läsning), stilförhandsvisning innan bygget. Bearbeta till html-presentation men stryk Vercel-steget och designmanifestet mot 'AI slop'.
