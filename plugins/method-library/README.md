@@ -91,7 +91,13 @@ codex plugin marketplace add baraninja/skillverket
 codex plugin add method-library@skillverket
 ```
 
-Gemini CLI:
+Antigravity CLI:
+
+```
+agy plugin install https://github.com/baraninja/skillverket/tree/main/plugins/method-library
+```
+
+Gemini CLI (företagslicens eller betald API-nyckel):
 
 ```
 gemini skills install https://github.com/baraninja/skillverket.git --path plugins/method-library/skills

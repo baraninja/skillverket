@@ -4,6 +4,7 @@ Används när en plattform inte kan testas automatiskt. Ett ifyllt protokoll spa
 
 - [Claude Code](claude-code.md)
 - [Codex](codex.md)
+- [Antigravity CLI](antigravity-cli.md) (plattforms-id `gemini-cli`, ange klienten i protokollet)
 - [Gemini CLI](gemini-cli.md)
 - [Microsoft 365 Copilot](m365-copilot.md)
 

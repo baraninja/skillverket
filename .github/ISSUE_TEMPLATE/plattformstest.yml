@@ -11,7 +11,7 @@ body:
     validations: {required: true}
   - type: dropdown
     id: plattform
-    attributes: {label: Plattform, options: [Claude Code, Codex, Gemini CLI, Microsoft 365 Copilot Chat, Copilot Agent Builder, Annan]}
+    attributes: {label: Plattform, options: [Claude Code, Codex, Antigravity CLI, Gemini CLI, Microsoft 365 Copilot Chat, Copilot Agent Builder, Annan]}
     validations: {required: true}
   - type: input
     id: version

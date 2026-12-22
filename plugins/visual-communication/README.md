@@ -41,7 +41,13 @@ codex plugin marketplace add baraninja/skillverket
 codex plugin add visual-communication@skillverket
 ```
 
-Gemini CLI:
+Antigravity CLI:
+
+```
+agy plugin install https://github.com/baraninja/skillverket/tree/main/plugins/visual-communication
+```
+
+Gemini CLI (företagslicens eller betald API-nyckel):
 
 ```
 gemini skills install https://github.com/baraninja/skillverket.git --path plugins/visual-communication/skills

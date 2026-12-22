@@ -42,7 +42,13 @@ codex plugin marketplace add baraninja/skillverket
 codex plugin add utredarens-verktygslada@skillverket
 ```
 
-**Gemini CLI**
+**Antigravity CLI**
+
+```bash
+agy plugin install https://github.com/baraninja/skillverket/tree/main/plugins/utredarens-verktygslada
+```
+
+**Gemini CLI** (enterprise licence or paid API key)
 
 ```bash
 gemini skills install https://github.com/baraninja/skillverket.git --path plugins/utredarens-verktygslada/skills
@@ -56,7 +62,8 @@ gemini skills install https://github.com/baraninja/skillverket.git --path plugin
 |---|---|---|
 | Claude Code | Plugin marketplace (`.claude-plugin/marketplace.json`) | Structurally verified (`claude plugin validate`) |
 | OpenAI Codex | Plugin marketplace (`.agents/plugins/marketplace.json`) | Structurally verified against documented format |
-| Gemini CLI | Extensions (`gemini-extension.json`) and `gemini skills install` | Partly verified (format per documentation) |
+| Antigravity CLI | Plugin straight from GitHub (`agy plugin install`) | Structurally verified (`agy plugin validate`) |
+| Gemini CLI (enterprise licence or paid API key) | Extensions (`gemini-extension.json`) and `gemini skills install` | Partly verified (format per documentation) |
 | Microsoft 365 Copilot | One zip per skill, Agent Builder bundles, app packages | Structurally verified against Microsoft schemas and limits |
 
 ## Maturity levels

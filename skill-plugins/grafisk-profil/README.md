@@ -23,7 +23,13 @@ codex plugin marketplace add baraninja/skillverket
 codex plugin add grafisk-profil@skillverket
 ```
 
-Gemini CLI:
+Antigravity CLI:
+
+```
+agy plugin install https://github.com/baraninja/skillverket/tree/main/skill-plugins/grafisk-profil
+```
+
+Gemini CLI (företagslicens eller betald API-nyckel):
 
 ```
 gemini skills install https://github.com/baraninja/skillverket.git --path skill-plugins/grafisk-profil/skills

@@ -4,7 +4,7 @@
 
 Status per skill och plattform. Definitioner: `paketerad` = exportpaketet följer plattformens dokumenterade format (strukturellt verifierat); `installationstestad` = installerad och upptäckt i plattformen; `funktionellt-verifierad` = testfall körda i plattformen med sparat protokoll. Se `docs/plattformar.md` för vad som är officiellt stött, experimentellt och miljöberoende per plattform.
 
-| Skill | Claude Code | OpenAI Codex | Gemini CLI | Microsoft 365 Copilot |
+| Skill | Claude Code | OpenAI Codex | Antigravity och Gemini CLI | Microsoft 365 Copilot |
 |---|---|---|---|---|
 | `a3-problem-solving` | paketerad | paketerad | paketerad | paketerad |
 | `affisch-och-trycksaksdesign` | paketerad | paketerad | paketerad | paketerad |

@@ -947,9 +947,9 @@ Plugin-app-paketet innehåller hela paketet och kan laddas upp av en administrat
 <li>Prova med en testanvändare: PowerPoint (+ → Välj skills), Excel (@namn), Copilot Chat och Cowork.</li></ol>
 <p>Manifesten valideras mot Microsofts JSON-scheman (Teams-manifest 1.28 och deklarativ agent v1.9) i Skillverkets byggsteg. Utförlig guide: <code>docs/m365-organisationsdistribution.md</code> i repositoryt.</p>
 <div class="table-wrap"><table><thead><tr><th>Paket</th><th class="num">Skills</th><th>Innehåll</th><th>Ladda ner</th></tr></thead><tbody>{pk_rows}</tbody></table></div>
-<h2>Claude Code, Codex och Gemini CLI</h2>
+<h2>Claude Code, Codex, Antigravity och Gemini CLI</h2>
 <p>Marketplace-filerna i repositoryt (<code>.claude-plugin/marketplace.json</code> och <code>.agents/plugins/marketplace.json</code>) kan läggas till centralt.
-Claude Team och Enterprise kan provisionera plugins med skills till hela organisationen eller till grupper. Gemini CLI saknar central administration och installeras per användare.
+Claude Team och Enterprise kan provisionera plugins med skills till hela organisationen eller till grupper. Antigravity CLI och Gemini CLI installeras per användare.
 Skript i skills körs lokalt med användarens behörigheter efter godkännande. Granska <code>scripts/</code> innan central distribution.</p>"""
 
 

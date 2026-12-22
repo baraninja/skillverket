@@ -48,7 +48,22 @@ codex plugin add analytikerns-verktygslada@skillverket
 - **Manuellt:** kopiera skillmappen till `~/.agents/skills/<skill>/` eller `<repo>/.agents/skills/<skill>/` och starta om Codex.
 - **Uppdatera:** `codex plugin marketplace upgrade skillverket`.
 
+## Antigravity CLI
+
+```bash
+agy plugin install https://github.com/baraninja/skillverket/tree/main/plugins/analytikerns-verktygslada
+```
+
+- **Enskild skill:** `agy plugin install https://github.com/baraninja/skillverket/tree/main/skill-plugins/enkatanalys`.
+- **För ett projekt:** kopiera pluginmappen till `.agents/plugins/` i projektets rot.
+- **Uppdatera:** kör installationskommandot igen. Den tidigare versionen ersätts.
+- **Hantera:** `agy plugin list`, `agy plugin disable <plugin>`, `agy plugin uninstall <plugin>`.
+- Installera inte från repositoryts rot (`https://github.com/baraninja/skillverket`). Då installeras alla plugins, och många skills hamnar dubbelt.
+- Det går att ange en gren i adressen, men inte en commit. Skillverkets marketplace-filer läses inte av Antigravity.
+
 ## Gemini CLI
+
+> Sedan den 18 juni 2026 fungerar Gemini CLI bara med företagslicens (Gemini Code Assist Standard eller Enterprise) eller betald API-nyckel. Gratisanvändare och Google AI Pro- och Ultra-användare hänvisas till Antigravity CLI ([Google](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/)).
 
 Skills, alla i en kategori eller verktygslåda:
 

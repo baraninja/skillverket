@@ -23,7 +23,13 @@ codex plugin marketplace add baraninja/skillverket
 codex plugin add research-design-review@skillverket
 ```
 
-Gemini CLI:
+Antigravity CLI:
+
+```
+agy plugin install https://github.com/baraninja/skillverket/tree/main/skill-plugins/research-design-review
+```
+
+Gemini CLI (företagslicens eller betald API-nyckel):
 
 ```
 gemini skills install https://github.com/baraninja/skillverket.git --path skill-plugins/research-design-review/skills

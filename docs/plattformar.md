@@ -27,6 +27,20 @@ Sammanfattning av vad Skillverket stöder per plattform, och hur säkert stödet
 | **Skillverkets paket – strukturellt verifierat** | Ja (`claude plugin validate` godkänt) | Ja (format enligt källkod och dokumentation) | Delvis (format enligt dokumentation; CLI inte installerat i testmiljön) | Ja (format och gränser kontrolleras vid export) |
 | **Funktionellt verifierat** | Se `docs/testresultat/` | Se `docs/testresultat/` | Ej verifierat | Ej verifierat – manuellt testprotokoll finns |
 
+## Antigravity CLI
+
+Antigravity CLI läser samma pluginmappar som Codex (`plugin.json` enligt Agent Plugins 1.0.0 och `skills/<id>/SKILL.md`). Inget eget paketformat behövs. Skillarnas metadata använder därför det gemensamma plattforms-id:t `gemini-cli` för både Antigravity och Gemini CLI.
+
+| Funktion | Stöd |
+|---|---|
+| Installation från undermapp på GitHub | Ja, `agy plugin install https://github.com/<repo>/tree/<gren>/plugins/<plugin>`. Står i `agy plugin validate --help`, inte i webbdokumentationen (2026-12-22). |
+| Installation av enskild skill | Ja, från `skill-plugins/<skill>` |
+| Marketplace från GitHub | Nej, bara Googles egna |
+| Låsning till commit | Nej, bara gren |
+| Projektnivå | Ja, `.agents/plugins/` |
+
+Sedan den 18 juni 2026 fungerar Gemini CLI bara med företagslicens (Gemini Code Assist Standard eller Enterprise) eller betald API-nyckel. Gratisanvändare och Google AI Pro- och Ultra-användare hänvisas till Antigravity CLI ([Google](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/)).
+
 ## Gemensamma begränsningar som exporten tar hänsyn till
 
 - `name` med a–z, 0–9 och bindestreck, högst 64 tecken, samma som mappnamnet.
@@ -42,6 +56,7 @@ Sammanfattning av vad Skillverket stöder per plattform, och hur säkert stödet
 |---|---|---|
 | Claude Code | `claude plugin validate` på marknadsplatsen och alla 24 plugins; alla 24 installerade (Claude Code 2.1.340) | 2026-12-09 |
 | Codex | Alla 24 plugins installerade (codex-cli 0.167.0) | 2026-12-09 |
+| Antigravity CLI | `agy plugin validate` på två plugins, installation av en kategori och en enskild skill från GitHub, samt en session där skillen hittades och lästes (agy 1.6.1) | 2026-12-22 |
 | Gemini CLI | Paketens manifest kontrollerade; CLI:t finns inte i testmiljön, så installation är inte testad | 2026-12-09 |
 | Microsoft 365 Copilot | Ägaren har laddat upp, installerat och använt en skill i Copilot. Inget ifyllt protokoll finns ännu | 2026-12-10 |
 
@@ -51,7 +66,8 @@ Skillarnas plattformsstatus är fortfarande `paketerad`. Den höjs till `install
 
 - **Claude Code:** kräver Claude-prenumeration (Pro, Max, Team eller Enterprise) eller API-krediter.
 - **Codex:** ingår i ChatGPT-planer eller körs med API-nyckel.
-- **Gemini CLI:** gratisnivå med Google-konto. Högre gränser via betalplaner och Vertex AI.
+- **Antigravity CLI:** Google-konto. Gränserna beror på plan.
+- **Gemini CLI:** Gemini Code Assist Standard eller Enterprise, eller betald API-nyckel (Gemini API eller Vertex AI).
 - **Microsoft 365 Copilot:** personliga skills i Copilot Chat kräver licensen Microsoft 365 Copilot ("Premium"/add-on), inte bara den kostnadsfria Copilot Chat. Agent Builder kan användas utan add-on, men kunskapskällor kan kräva licens eller betalning per användning. Copilot Studio debiteras med Copilot Credits.
 
 Priserna förändras ofta och avtalsvillkor för offentlig sektor varierar. Kontrollera med leverantören eller ramavtalet.

@@ -40,12 +40,12 @@ UI = {
         "how_title": "Så är biblioteket uppbyggt",
         "how_1": "<strong>Metoden</strong> beskrivs med teori, användning, exempel, kunskapsgrund, begränsningar och källor – läsbart utan AI.",
         "how_2": "<strong>AI-skillen</strong> operationaliserar metoden i konkreta steg, granskningskriterier och resultatformat. Samma skill kan genomföra flera närliggande metoder.",
-        "how_3": "<strong>Verktygslådan</strong> samlar ett områdes skills för installation i Claude Code, Codex, Gemini CLI och – via zip – Microsoft 365 Copilot.",
+        "how_3": "<strong>Verktygslådan</strong> samlar ett områdes skills för installation i Claude Code, Codex, Antigravity, Gemini CLI och – via zip – Microsoft 365 Copilot.",
         "evidence_title": "Kunskapsgrund – hur säker är metoden?",
         "evidence_lead": "Metoderna har olika status. Vi skiljer empiriskt prövade metoder från formella metoder, teoretiska ramverk, beprövad praxis, praktiska heuristiker och populärmodeller.",
         "principle": "Offentlig sektor som utgångspunkt – universella metoder där det är möjligt.",
         "lang_note": "Skillinstruktionerna är på engelska och svarar på användarens språk. Metodsidorna finns på svenska och engelska.",
-        "install_cc": "Claude Code", "install_other": "Codex och Gemini CLI", "install_zip": "Zip-fil (t.ex. Microsoft 365 Copilot eller Claude.ai)",
+        "install_cc": "Claude Code", "install_other": "Codex, Antigravity och Gemini CLI", "install_zip": "Zip-fil (t.ex. Microsoft 365 Copilot eller Claude.ai)",
         "complements": "Kompletterar", "same_area": "Fler metoder i området", "also_by": "Metoden genomförs också av", "count_in": "{n} metoder · {k} skills",
     },
     "en": {
@@ -67,12 +67,12 @@ UI = {
         "how_title": "How the library works",
         "how_1": "<strong>The method</strong> is described with its theory, use, examples, evidence base, limitations and sources – readable without AI.",
         "how_2": "<strong>The AI skill</strong> operationalises the method as concrete steps, review criteria and output formats. One skill can implement several closely related methods.",
-        "how_3": "<strong>The toolbox</strong> bundles an area's skills for installation in Claude Code, Codex, Gemini CLI and – as zip files – Microsoft 365 Copilot.",
+        "how_3": "<strong>The toolbox</strong> bundles an area's skills for installation in Claude Code, Codex, Antigravity, Gemini CLI and – as zip files – Microsoft 365 Copilot.",
         "evidence_title": "Evidence base – how solid is the method?",
         "evidence_lead": "Methods differ in status. We distinguish empirically tested methods from formal methods, theoretical frameworks, established practice, practical heuristics and popular models.",
         "principle": "The public sector as a starting point – universal methods wherever possible.",
         "lang_note": "Skill instructions are in English and the skills answer in the user's language. Method pages are available in Swedish and English.",
-        "install_cc": "Claude Code", "install_other": "Codex and Gemini CLI", "install_zip": "Zip file (e.g. Microsoft 365 Copilot or Claude.ai)",
+        "install_cc": "Claude Code", "install_other": "Codex, Antigravity and Gemini CLI", "install_zip": "Zip file (e.g. Microsoft 365 Copilot or Claude.ai)",
         "also_by": "The method is also implemented by", "complements": "Complements", "same_area": "More methods in this area", "count_in": "{n} methods · {k} skills",
     },
 }
@@ -189,6 +189,7 @@ def toolbox_install(a: dict, lang: str, up: str, by_id: dict | None = None) -> s
     return (f'<div class="panel acc-{design.accent(a)}"><h3 style="margin-top:0">{E(u["toolbox"])}: <code>{E(tid)}</code></h3>'
             f'<p><strong>{E(u["install_cc"])}</strong></p><pre><code>/plugin marketplace add {E(repo)}\n/plugin install {E(tid)}@{E(proj["name"])}</code></pre>'
             f'<p><strong>{E(u["install_other"])}</strong></p><pre><code>codex plugin marketplace add {E(repo)}\ncodex plugin add {E(tid)}@{E(proj["name"])}\n\n'
+            f'agy plugin install https://github.com/{E(repo)}/tree/{E(proj["default_branch"])}/plugins/{E(tid)}\n\n'
             f'gemini skills install https://github.com/{E(repo)}.git --path plugins/{E(tid)}/skills</code></pre>'
             f'<p><a class="btn secondary" href="{up}packages/collections/{E(tid)}.zip" download>{design.icon("download", 18)} {E(tid)}.zip</a> '
             f'<a class="btn ghost" href="{up}verktygslador/{E(tid)}/index.html">{E(u["toolbox"])}</a></p></div>')

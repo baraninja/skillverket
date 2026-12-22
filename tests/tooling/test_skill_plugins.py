@@ -50,4 +50,12 @@ def test_marketplace_poster_pekar_pa_ratt_plugin(skills, defs):
         sid, dest = d["name"], core.ROOT / platforms.SKILL_PLUGINS_DIR / d["name"]
         assert [p.name for p in (dest / "skills").iterdir()] == [sid]
         assert files(dest / "skills" / sid) == files(core.ROOT / "plugins" / category[sid] / "skills" / sid)
-        assert f"--path skill-plugins/{sid}/skills" in (dest / "README.md").read_text(encoding="utf-8")
+        readme = (dest / "README.md").read_text(encoding="utf-8")
+        assert f"--path skill-plugins/{sid}/skills" in readme
+        assert f"/tree/main/skill-plugins/{sid}\n" in readme   # Antigravity CLI
+
+
+def test_antigravity_kommandot_pekar_pa_befintlig_plugin(defs):
+    for d in defs:
+        readme = (core.ROOT / "plugins" / d["name"] / "README.md").read_text(encoding="utf-8")
+        assert f"agy plugin install https://github.com/{platforms.project()['github_repo']}/tree/main/plugins/{d['name']}\n" in readme

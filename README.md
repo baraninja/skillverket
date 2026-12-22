@@ -10,7 +10,8 @@ En *skill* är en mapp med instruktioner, metodstöd, mallar och exempel som en 
 |---|---|---|
 | Claude Code | Plugin-marketplace i det här repositoryt | Strukturellt verifierade (`claude plugin validate`) |
 | OpenAI Codex | Plugin-marketplace och fristående skills | Strukturellt verifierade mot dokumenterat format |
-| Gemini CLI | `gemini skills install` och extensions | Delvis verifierade (format enligt dokumentation) |
+| Antigravity CLI | Plugin direkt från GitHub (`agy plugin install`) | Strukturellt verifierade (`agy plugin validate`) |
+| Gemini CLI (företagslicens eller betald API-nyckel) | `gemini skills install` och extensions | Delvis verifierade (format enligt dokumentation) |
 | Microsoft 365 Copilot | Zip per skill för Copilot Chat och Agent Builder, app-paket för organisationer | Strukturellt verifierade mot Microsofts scheman och gränser |
 
 Funktionella tester i plattformarna redovisas i [docs/plattformar.md](docs/plattformar.md) och [docs/testresultat/](docs/testresultat/).
@@ -43,7 +44,13 @@ codex plugin marketplace add baraninja/skillverket
 codex plugin add utredarens-verktygslada@skillverket
 ```
 
-**Gemini CLI**
+**Antigravity CLI**
+
+```bash
+agy plugin install https://github.com/baraninja/skillverket/tree/main/plugins/utredarens-verktygslada
+```
+
+**Gemini CLI** (företagslicens eller betald API-nyckel)
 
 ```bash
 gemini skills install https://github.com/baraninja/skillverket.git --path plugins/utredarens-verktygslada/skills
@@ -75,7 +82,7 @@ sources/                        Källregister – en fil per metodkälla
 registry/                       Taxonomi, verktygslådor, roadmap, upstream-register, projektinställningar
 schemas/                        JSON-scheman för metadata, källor, testfall och upstream
 tooling/skillverket/                    Validering, bygge, export, säkerhetsskanning, utvärdering, webbplats
-plugins/                        GENERERAD: plugin-mappar för Claude Code, Codex och Gemini CLI
+plugins/                        GENERERAD: plugin-mappar för Claude Code, Codex, Antigravity och Gemini CLI
 skill-plugins/                  GENERERAD: en plugin per skill, för installation av enskilda skills
 .claude-plugin/, .agents/       GENERERAD: marketplace-manifest
 website/                        Webbplatsens stilmall, skript och textsidor

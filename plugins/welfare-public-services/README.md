@@ -25,7 +25,13 @@ codex plugin marketplace add baraninja/skillverket
 codex plugin add welfare-public-services@skillverket
 ```
 
-Gemini CLI:
+Antigravity CLI:
+
+```
+agy plugin install https://github.com/baraninja/skillverket/tree/main/plugins/welfare-public-services
+```
+
+Gemini CLI (företagslicens eller betald API-nyckel):
 
 ```
 gemini skills install https://github.com/baraninja/skillverket.git --path plugins/welfare-public-services/skills
