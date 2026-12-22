@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "institutional-analysis",
-  "version": "0.1.0",
+  "version": "0.1.0+7a0b7c9e",
   "description": "Analyse how written and actual rules shape interaction around a shared resource or cooperation – with Ostrom's IAD framework, rule types, levels and design principles.",
   "author": {
     "name": "Skillverket"

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "interaktivt-utbildningsmaterial",
-  "version": "0.2.0",
+  "version": "0.2.0+b4b5ef45",
   "description": "Fristående, tillgängliga utbildningsmoduler i en HTML-fil med lärandemål, kunskapsfrågor med återkoppling, förgrenade scenarier, ordlista, källor, framstegsvisning och utskriftsläge med facit – utan nätverkstrafik och utan spårning.",
   "author": {
     "name": "Skillverket"

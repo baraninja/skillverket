@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "kompetensforsorjningsanalys",
-  "version": "0.1.0",
+  "version": "0.1.0+49b3cf41",
   "description": "Analysera nuläge, framtida behov och gap i kompetensförsörjningen och ta fram strategier och scenarier – med aggregerade data och tydliga antaganden.",
   "author": {
     "name": "Skillverket"

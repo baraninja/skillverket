@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "riskanalys",
-  "version": "0.1.2",
+  "version": "0.1.2+915fd772",
   "description": "Identifiera, analysera, värdera och hantera risker i offentlig verksamhet med definierade verbala skalor, orsaks- och konsekvensanalys, kontroller, riskägare och uppföljning – utan falsk numerisk precision.",
   "author": {
     "name": "Skillverket"

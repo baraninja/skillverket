@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "omvarldsanalys",
-  "version": "0.1.0",
+  "version": "0.1.0+96e0b7b3",
   "description": "Planera omvärldsbevakning och analysera trender, drivkrafter, osäkerheter och svaga signaler till konsekvenser för den egna organisationen.",
   "author": {
     "name": "Skillverket"

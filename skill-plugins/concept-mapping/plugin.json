@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "concept-mapping",
-  "version": "0.1.0",
+  "version": "0.1.0+9f0f0dbc",
   "description": "Builds, coaches and reviews concept maps in which every labelled link is a testable proposition – as text or Mermaid.",
   "author": {
     "name": "Skillverket"

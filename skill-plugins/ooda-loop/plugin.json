@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ooda-loop",
-  "version": "0.1.0",
+  "version": "0.1.0+3eb0d10a",
   "description": "Use Boyd's OODA loop with the emphasis on orientation to test the situational picture in fast-changing situations, find where time is lost and review how an event was handled.",
   "author": {
     "name": "Skillverket"

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "a3-problem-solving",
-  "version": "0.1.0",
+  "version": "0.1.0+aad6cd74",
   "description": "Draft, review or coach a one-page A3 that tells the whole story from current condition and causes to countermeasures and follow-up, and use it in dialogue following PDCA.",
   "author": {
     "name": "Skillverket"

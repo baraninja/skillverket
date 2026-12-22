@@ -1,5 +1,5 @@
 {
   "name": "enkatanalys",
-  "version": "0.1.0",
+  "version": "0.1.0+889925c0",
   "description": "Analysera enkätsvar med datatvätt, bortfallsanalys, viktning, korrekt redovisning av Likertfrågor och andelar med osäkerhet samt skydd för små grupper."
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "triz",
-  "version": "0.1.0",
+  "version": "0.1.0+ba79f1ef",
   "description": "Solve problems stuck in a trade-off by stating the contradiction, aiming at an ideal final result and trying separation and inventive principles.",
   "author": {
     "name": "Skillverket"

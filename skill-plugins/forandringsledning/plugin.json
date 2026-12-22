@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "forandringsledning",
-  "version": "0.1.0",
+  "version": "0.1.0+8bd6dfd2",
   "description": "Planera, genomföra och följa upp förändringar i offentlig verksamhet med stöd av implementeringsforskning och svenska krav på samverkan, MBL-förhandling och riskbedömning av arbetsmiljön.",
   "author": {
     "name": "Skillverket"

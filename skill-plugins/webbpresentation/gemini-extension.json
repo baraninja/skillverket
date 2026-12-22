@@ -1,5 +1,5 @@
 {
   "name": "webbpresentation",
-  "version": "0.2.0",
+  "version": "0.2.0+131bd9e9",
   "description": "Presentationer och datadrivna berättelser som en fristående HTML-fil – helskärmsbildspel med tangentbords- och pekstyrning, översikt, talarvy, stegvis visning, räknande nyckeltal, SVG-diagram och PDF-utskrift, eller scrollytelling där ett klistrat diagram byter tillstånd när läsaren rullar. Inga externa beroenden; följer reducerad rörelse och WCAG 2.2."
 }

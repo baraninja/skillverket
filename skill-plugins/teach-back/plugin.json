@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "teach-back",
-  "version": "0.1.0",
+  "version": "0.1.0+7383108f",
   "description": "Helps staff check that citizens, patients and others have understood important information – by asking for a restatement in their own words and re-explaining when needed.",
   "author": {
     "name": "Skillverket"

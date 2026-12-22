@@ -1,6 +1,6 @@
 {
   "name": "epistemic-reviewer",
-  "version": "0.1.0",
+  "version": "0.1.0+6f53df07",
   "description": "Review whether a text's claims are supported by its evidence and whether the certainty of the wording is calibrated – using Toulmin's argument model and calibrated likelihood terms.",
   "author": {
     "name": "Skillverket"

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "visuellt-workshopmaterial",
-  "version": "0.2.0",
+  "version": "0.2.0+45becd07",
   "description": "Arbetsblad och canvas i A3/A4 (intressentkarta, påverkan–intresse, kundresa, prioriteringsmatris, SWOT, retro, egna fyrfält), prickröstningstavlor och facilitatorsbilder som utskriftsfärdig PDF, SVG, redigerbar PowerPoint och draw.io för digitala whiteboards.",
   "author": {
     "name": "Skillverket"

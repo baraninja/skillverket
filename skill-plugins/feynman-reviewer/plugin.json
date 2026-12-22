@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "feynman-reviewer",
-  "version": "0.1.1",
+  "version": "0.1.1+d50e5fc8",
   "description": "Review texts, analyses and charts for clarity, real understanding and intellectual honesty – with concrete rewrites in three modes.",
   "author": {
     "name": "Skillverket"

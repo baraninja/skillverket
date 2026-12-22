@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "feynman-tutor",
-  "version": "0.1.0",
+  "version": "0.1.0+73241d1f",
   "description": "Coaches learners to explain a concept in their own words, finds the gaps, asks questions and sends them back to the source – without explaining it for them.",
   "author": {
     "name": "Skillverket"

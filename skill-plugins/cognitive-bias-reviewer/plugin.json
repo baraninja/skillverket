@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cognitive-bias-reviewer",
-  "version": "0.1.0",
+  "version": "0.1.0+8dd27294",
   "description": "Review how a decision or recommendation was produced and point out signals that raise the risk of known judgement errors – anchoring, confirmation, over-optimism, sunk costs, groupthink and noise – with concrete process measures.",
   "author": {
     "name": "Skillverket"

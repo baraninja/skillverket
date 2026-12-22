@@ -19,6 +19,7 @@ direkt från git. Den får aldrig redigeras för hand (kontrolleras i CI).
 """
 from __future__ import annotations
 
+import hashlib
 import html
 import json
 import shutil
@@ -82,10 +83,23 @@ def plugin_defs(skills: list[core.Skill]) -> list[dict]:
 SKILL_PLUGINS_DIR = "skill-plugins"
 
 
-def skill_plugin_defs(defs: list[dict], skills: list[core.Skill]) -> list[dict]:
+def content_hash(folder: Path) -> str:
+    """Kort kontrollsumma över en mapps filer (sökväg och innehåll), oberoende av filsystemets ordning."""
+    h = hashlib.sha256()
+    for p in sorted(folder.rglob("*"), key=lambda x: x.relative_to(folder).as_posix()):
+        if p.is_file():
+            h.update(p.relative_to(folder).as_posix().encode("utf-8") + b"\0")
+            h.update(p.read_bytes() + b"\0")
+    return h.hexdigest()[:8]
+
+
+def skill_plugin_defs(defs: list[dict], skills: list[core.Skill], pkg_root: Path | None = None) -> list[dict]:
     """En plugin per publik skill, så att en enskild skill kan installeras från marketplace (ADR-0011).
 
-    Versionen är skillens egen: användaren uppdateras när just den skillen ändras.
+    Versionen är skillens version följd av en kontrollsumma över den byggda skillmappen, till exempel
+    `1.2.0+3f2a9c1b`. Skillmappen innehåller kopior av gemensamma filer (principerna, delade skript) som
+    kan ändras utan att skillens version höjs; kontrollsumman gör att Claude Code och Codex ändå ser en
+    ny version. Utan pkg_root blir versionen skillens egen.
     """
     by_id = {s.id: s for s in skills}
     taken = {d["name"] for d in defs}
@@ -100,7 +114,8 @@ def skill_plugin_defs(defs: list[dict], skills: list[core.Skill]) -> list[dict]:
             meta = by_id[sid].meta
             out.append({
                 "name": sid, "display": f"Skillverket: {meta['name'][lang]}", "description": meta["summary"][lang],
-                "skills": [sid], "kind": "skill", "internal": False, "version": meta["version"],
+                "skills": [sid], "kind": "skill", "internal": False,
+                "version": f"{meta['version']}+{content_hash(pkg_root / sid)}" if pkg_root else meta["version"],
                 "keywords": [d["name"], "enskild-skill"],
             })
     return sorted(out, key=lambda x: x["name"])
@@ -123,7 +138,7 @@ def build_plugin_dir(d: dict, pkg_root: Path, dest: Path, version: str, proj: di
         "$schema": AGENT_PLUGINS_SCHEMA, "name": d["name"], "version": version, "description": d["description"],
         "author": author, "homepage": repo_url, "repository": repo_url, "license": "CC-BY-4.0 AND Apache-2.0", "keywords": d["keywords"],
     })
-    # Claude Code. Versionen följer marketplace-releasen (enskilda skills: skillens version); användare uppdateras när den höjs.
+    # Claude Code. Versionen följer marketplace-releasen (enskilda skills: skillens version och innehållets kontrollsumma); användare uppdateras när den ändras.
     write_json(dest / ".claude-plugin" / "plugin.json", {
         "name": d["name"], "version": version, "displayName": d["display"], "description": d["description"], "author": author,
         "homepage": repo_url, "repository": repo_url, "license": "CC-BY-4.0 AND Apache-2.0", "keywords": d["keywords"],
@@ -328,7 +343,7 @@ def export_all(skills: list[core.Skill], records: list[dict], roots: dict, out: 
     for d in defs:
         build_plugin_dir(d, roots["cli"], plugins_root / d["name"], version, proj)
     rel_root = plugins_root.relative_to(core.ROOT).as_posix() if channel == "stable" else None
-    skill_defs = skill_plugin_defs(defs, cli_skills)
+    skill_defs = skill_plugin_defs(defs, cli_skills, roots["cli"])
     skills_root = core.ROOT / SKILL_PLUGINS_DIR if channel == "stable" else out / SKILL_PLUGINS_DIR
     if skills_root.exists():
         shutil.rmtree(skills_root)

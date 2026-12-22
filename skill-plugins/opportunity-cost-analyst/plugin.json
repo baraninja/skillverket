@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "opportunity-cost-analyst",
-  "version": "0.1.0",
+  "version": "0.1.0+b4aeb17b",
   "description": "Make visible what a decision gives up – what money, staff time, premises and attention would otherwise be used for – and separate forward-looking costs from sunk costs.",
   "author": {
     "name": "Skillverket"

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "workshopdesign",
-  "version": "0.1.1",
+  "version": "0.1.1+af666aef",
   "description": "Planera workshoppar för offentlig sektor med tydligt syfte, resultat och beslutsmandat, agenda minut för minut, deltagarfrämjande metoder, prioritering, tillgänglighet och uppföljning – fysiskt, digitalt eller hybrid.",
   "author": {
     "name": "Skillverket"

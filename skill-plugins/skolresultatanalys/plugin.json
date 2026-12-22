@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "skolresultatanalys",
-  "version": "0.1.0",
+  "version": "0.1.0+8b9beaf5",
   "description": "Analysera meritvärde, behörighet, betyg, nationella prov och Salsa på skolenhets- och huvudmannanivå som underlag för systematiskt kvalitetsarbete – med hänsyn till små kohorter, betygsättning och nytt betygssystem.",
   "author": {
     "name": "Skillverket"

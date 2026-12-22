@@ -1,5 +1,5 @@
 {
   "name": "powerbi-rapportdesign",
-  "version": "0.1.1",
+  "version": "0.1.1+154725a2",
   "description": "Utformar Power BI-rapporter för offentlig verksamhet – sidstruktur och informationshierarki, val av visuella element, färgtema, tillgänglighet (alt-text, tabbordning, kontrast, högkontrast), DAX-mått för andel, förändring, rullande 12 månader, jämförelse med riket och mål, stjärnschema, radnivåsäkerhet, publicering och prestanda – med skript för rapporttema kontrollerat mot Microsofts temaschema, måttbibliotek i DAX, rapportskiss och ett experimentellt PBIR-skelett."
 }

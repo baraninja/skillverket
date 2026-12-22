@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "organizational-culture-analyst",
-  "version": "0.1.0",
+  "version": "0.1.0+488930bd",
   "description": "Analyse organisational culture with Schein's three levels – artifacts, espoused values and basic assumptions – and test what culture does and does not explain.",
   "author": {
     "name": "Skillverket"

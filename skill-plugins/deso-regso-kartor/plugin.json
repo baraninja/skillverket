@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "deso-regso-kartor",
-  "version": "0.1.1",
+  "version": "0.1.1+e179b7f9",
   "description": "Kartor och områdesanalyser inom en kommun på SCB:s DeSO och RegSO 2025 – extrakt ur SCB:s öppna GeoPackage med topologibevarande förenkling, kodtolkning med versionskontroll, koroplet med inzoomning, numrerad översiktskarta och röjandeprövning av små tal.",
   "author": {
     "name": "Skillverket"

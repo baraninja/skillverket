@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "difficult-conversation-planning",
-  "version": "0.1.0",
+  "version": "0.1.0+15488537",
   "description": "Prepare a difficult conversation – what happened, feelings and identity – with an opening both can recognise and questions that let the other tell their story, honestly and without scripts for manipulation.",
   "author": {
     "name": "Skillverket"

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "network-governance",
-  "version": "0.1.0",
+  "version": "0.1.0+2075d996",
   "description": "Analyse and design the governance of collaboration between organisations – interdependencies, resources, mandates, which governance form fits the conditions, built-in tensions and how decisions are anchored.",
   "author": {
     "name": "Skillverket"

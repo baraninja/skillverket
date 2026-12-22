@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "red-team-reviewer",
-  "version": "0.1.0",
+  "version": "0.1.0+270ce02f",
   "description": "Subject a plan, strategy or proposal to structured adversarial challenge – assumptions check, devil's advocacy, counter-plan and actor perspectives – and get ranked weaknesses, what holds up and concrete fixes.",
   "author": {
     "name": "Skillverket"
