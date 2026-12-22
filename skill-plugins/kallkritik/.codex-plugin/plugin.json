@@ -1,0 +1,16 @@
+{
+  "name": "kallkritik",
+  "version": "0.1.0",
+  "description": "Bedöm en källas trovärdighet och användbarhet för ett syfte med klassiska kriterier (äkthet, tid, beroende, tendens), lateral läsning och SIFT.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Källkritik",
+    "shortDescription": "Bedöm en källas trovärdighet och användbarhet för ett syfte med klassiska kriterier (äkthet, tid, beroende, tendens), lateral läsning och SIFT.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

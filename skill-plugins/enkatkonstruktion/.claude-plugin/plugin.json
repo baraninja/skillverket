@@ -1,0 +1,16 @@
+{
+  "name": "enkatkonstruktion",
+  "version": "0.1.1",
+  "displayName": "Skillverket: Enkätkonstruktion",
+  "description": "Konstruera och granska enkäter – analysplan, urval, frågeformulering, skalor, test, tillgänglighet, dataskydd och bortfall.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "research-analysis",
+    "enskild-skill"
+  ]
+}

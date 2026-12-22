@@ -1,0 +1,16 @@
+{
+  "name": "rotorsaksanalys",
+  "version": "0.2.0",
+  "displayName": "Skillverket: Rotorsaksanalys",
+  "description": "Analysera varför händelser och återkommande problem uppstår, med systemperspektiv, hypotesprövning och åtgärder rangordnade efter styrka.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "management-operations",
+    "enskild-skill"
+  ]
+}

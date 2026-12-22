@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "riskanalys",
+  "version": "0.1.2",
+  "description": "Identifiera, analysera, värdera och hantera risker i offentlig verksamhet med definierade verbala skalor, orsaks- och konsekvensanalys, kontroller, riskägare och uppföljning – utan falsk numerisk precision.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "management-operations",
+    "enskild-skill"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "three-horizons",
+  "version": "0.1.0",
+  "displayName": "Skillverket: Three Horizons",
+  "description": "Map a transformation as three coexisting patterns – today's system, the emerging one and the innovations in between – and turn the map into what to keep, phase out, protect and scale up.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

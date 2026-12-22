@@ -1,0 +1,16 @@
+{
+  "name": "morphological-analysis",
+  "version": "0.1.0",
+  "displayName": "Skillverket: Morphological Analysis",
+  "description": "Structure a many-dimensional problem in a morphological box, assess the consistency of every pair of values and explore the combinations that fit together.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

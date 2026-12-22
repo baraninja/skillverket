@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "theory-of-constraints",
+  "version": "0.1.0",
+  "description": "Find the constraint that limits the whole flow and improve it first with the five focusing steps – exploit, subordinate, elevate and repeat.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

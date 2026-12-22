@@ -1,0 +1,16 @@
+{
+  "name": "cognitive-bias-reviewer",
+  "version": "0.1.0",
+  "description": "Review how a decision or recommendation was produced and point out signals that raise the risk of known judgement errors – anchoring, confirmation, over-optimism, sunk costs, groupthink and noise – with concrete process measures.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Cognitive Bias Reviewer",
+    "shortDescription": "Review how a decision or recommendation was produced and point out signals that raise the risk of known judgement errors – anchoring, confirmation, over-optimism, sunk costs, groupthink and noise – wi",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

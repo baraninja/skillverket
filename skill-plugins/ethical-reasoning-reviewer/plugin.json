@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ethical-reasoning-reviewer",
+  "version": "0.1.1",
+  "description": "Structure the ethical deliberation on a decision or proposal using several lenses – consequences, rights and duties, justice, care, virtue and public-sector values – and show where they agree and conflict, without issuing moral or legal verdicts.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

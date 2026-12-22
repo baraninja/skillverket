@@ -1,0 +1,16 @@
+{
+  "name": "socratic-challenger",
+  "version": "0.1.0",
+  "description": "Test an idea, plan or conclusion with Socratic questions about concepts, assumptions, evidence, viewpoints and consequences – as a dialogue, question map or quick challenge.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Socratic Challenger",
+    "shortDescription": "Test an idea, plan or conclusion with Socratic questions about concepts, assumptions, evidence, viewpoints and consequences – as a dialogue, question map or quick challenge.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "systems-thinker",
+  "version": "0.1.0",
+  "displayName": "Skillverket: Systems Thinker",
+  "description": "Map the stocks, flows, feedback loops and delays behind a recurring problem and assess where an intervention really changes how the system behaves.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

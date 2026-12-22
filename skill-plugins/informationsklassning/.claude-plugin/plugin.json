@@ -1,0 +1,16 @@
+{
+  "name": "informationsklassning",
+  "version": "0.1.0",
+  "displayName": "Skillverket: Informationsklassning",
+  "description": "Klassa informationsmängder efter konsekvenser vid brister i konfidentialitet, riktighet och tillgänglighet och koppla klassningen till skyddsåtgärder och riskanalys.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "governance-compliance",
+    "enskild-skill"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "faktapromemoria",
+  "version": "0.1.0",
+  "displayName": "Skillverket: Faktapromemorior",
+  "description": "Skriv korta, neutrala fakta-PM till ledning och förtroendevalda med fråga, kort svar, fakta med källor, osäkerheter och kunskapsluckor – även i Regeringskansliets format för EU-förslag.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "research-analysis",
+    "enskild-skill"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "evidensgradering",
+  "version": "0.1.0",
+  "description": "Bedöm och redovisa den samlade evidensens tillförlitlighet med GRADE, GRADE-CERQual och alternativ som Oxford CEBM, Maryland SMS och What Works-standarder, och för in den korrekt i beslutsunderlag.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "research-analysis",
+    "enskild-skill"
+  ]
+}

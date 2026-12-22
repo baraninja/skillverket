@@ -1,0 +1,16 @@
+{
+  "name": "pre-mortem-analyst",
+  "version": "0.1.0",
+  "description": "Stress-test a plan before it starts – imagine it has already failed, or ask what would guarantee failure – and turn the answers into changes, owners and warning signs.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Pre-Mortem Analyst",
+    "shortDescription": "Stress-test a plan before it starts – imagine it has already failed, or ask what would guarantee failure – and turn the answers into changes, owners and warning signs.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

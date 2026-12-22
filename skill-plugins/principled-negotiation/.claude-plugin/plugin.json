@@ -1,0 +1,16 @@
+{
+  "name": "principled-negotiation",
+  "version": "0.1.0",
+  "displayName": "Skillverket: Principled Negotiation",
+  "description": "Prepare and review negotiations with principled negotiation – interests behind positions, BATNA, the zone of possible agreement (ZOPA), options for mutual gain and objective criteria – honestly and within mandate and law.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

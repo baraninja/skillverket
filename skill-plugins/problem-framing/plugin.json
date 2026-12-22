@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "problem-framing",
+  "version": "0.1.0",
+  "description": "Frame and test what the problem actually is before a solution is chosen – with problem statements, alternative frames, problem and objectives trees, analysis of problem representations and diagnosis of wicked problems.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "motessammanfattning",
+  "version": "0.1.0",
+  "description": "Gör anteckningar och transkript till trogna mötessammanfattningar med beslut, åtgärder, öppna frågor och beslutslogg – och skiljer minnesanteckningar från formella protokoll.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Mötessammanfattning och beslutslogg",
+    "shortDescription": "Gör anteckningar och transkript till trogna mötessammanfattningar med beslut, åtgärder, öppna frågor och beslutslogg – och skiljer minnesanteckningar från formella protokoll.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "budgetanalys",
+  "version": "0.1.1",
+  "displayName": "Skillverket: Budgetanalys och ekonomisk uppföljning",
+  "description": "Analysera budget mot utfall, förklara avvikelser med volym, pris och kostnadsdrivare, göra helårsprognoser och koppla till balanskrav, resultatreserv och finansiella mål eller till statens anslags- och avgiftsregler.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "finance-procurement",
+    "enskild-skill"
+  ]
+}

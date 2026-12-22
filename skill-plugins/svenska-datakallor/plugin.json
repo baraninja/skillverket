@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "svenska-datakallor",
+  "version": "0.1.1",
+  "description": "Vägvisare till svenska offentliga datakällor – vad de innehåller, nivå, uppdatering, definitioner, sekretess och hur data hämtas spårbart med eller utan API- och MCP-verktyg.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "data-statistics",
+    "enskild-skill"
+  ]
+}

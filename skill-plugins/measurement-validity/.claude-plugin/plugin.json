@@ -1,0 +1,16 @@
+{
+  "name": "measurement-validity",
+  "version": "0.1.0",
+  "displayName": "Skillverket: Measurement Validity",
+  "description": "Test whether a measure, indicator or index supports its intended interpretation and use – content, response processes, structure, relations, consequences, reliability and comparability.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "risk-och-sarbarhetsanalys",
+  "version": "0.1.0",
+  "description": "Planera, genomföra och granska risk- och sårbarhetsanalyser för kommuner, regioner och statliga myndigheter med aktuellt regelverk, beroende- och förmågeanalys och skydd av känsliga uppgifter.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "welfare-public-services",
+    "enskild-skill"
+  ]
+}

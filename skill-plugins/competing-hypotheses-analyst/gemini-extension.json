@@ -1,0 +1,5 @@
+{
+  "name": "competing-hypotheses-analyst",
+  "version": "0.1.0",
+  "description": "Compare several explanations in a matrix, judge which evidence really distinguishes them and try to reject hypotheses – with base rates, weighting and an honest account of the method's limits."
+}

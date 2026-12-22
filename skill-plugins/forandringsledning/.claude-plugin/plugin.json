@@ -1,0 +1,16 @@
+{
+  "name": "forandringsledning",
+  "version": "0.1.0",
+  "displayName": "Skillverket: Förändringsledning",
+  "description": "Planera, genomföra och följa upp förändringar i offentlig verksamhet med stöd av implementeringsforskning och svenska krav på samverkan, MBL-förhandling och riskbedömning av arbetsmiljön.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "management-operations",
+    "enskild-skill"
+  ]
+}

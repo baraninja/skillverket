@@ -1,0 +1,16 @@
+{
+  "name": "outside-view-analyst",
+  "version": "0.1.0",
+  "description": "Test a budget, timeline or forecast against what actually happened in comparable projects – choose and compare reference classes, use real outcomes and show how much the answer depends on the comparison chosen.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Outside View Analyst",
+    "shortDescription": "Test a budget, timeline or forecast against what actually happened in comparable projects – choose and compare reference classes, use real outcomes and show how much the answer depends on the comparis",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

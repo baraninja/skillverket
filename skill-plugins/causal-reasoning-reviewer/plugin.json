@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "causal-reasoning-reviewer",
+  "version": "0.1.0",
+  "description": "Test whether a claimed causal effect holds up – counterfactual comparison, confounding, reverse causation, selection and regression to the mean – and get wording the evidence supports.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

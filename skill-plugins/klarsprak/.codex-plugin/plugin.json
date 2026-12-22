@@ -1,0 +1,16 @@
+{
+  "name": "klarsprak",
+  "version": "0.2.0",
+  "description": "Granska och skriva om texter från offentlig sektor till klarspråk enligt språklagen och Myndigheternas skrivregler, med spårbar ändringslista och utan att ändra det rättsliga innehållet.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Klarspråk",
+    "shortDescription": "Granska och skriva om texter från offentlig sektor till klarspråk enligt språklagen och Myndigheternas skrivregler, med spårbar ändringslista och utan att ändra det rättsliga innehållet.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

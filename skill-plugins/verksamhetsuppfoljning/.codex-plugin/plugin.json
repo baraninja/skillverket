@@ -1,0 +1,16 @@
+{
+  "name": "verksamhetsuppfoljning",
+  "version": "0.1.1",
+  "description": "Följa upp mål och verksamhet med resultatkedja, få och relevanta mått, ärlig analys av utfall, kvalitativ och dialogbaserad uppföljning och rapportering i delårsrapport, årsredovisning och verksamhetsberättelse.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Verksamhetsuppföljning",
+    "shortDescription": "Följa upp mål och verksamhet med resultatkedja, få och relevanta mått, ärlig analys av utfall, kvalitativ och dialogbaserad uppföljning och rapportering i delårsrapport, årsredovisning och verksamhets",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

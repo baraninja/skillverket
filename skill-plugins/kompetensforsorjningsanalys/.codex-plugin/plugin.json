@@ -1,0 +1,16 @@
+{
+  "name": "kompetensforsorjningsanalys",
+  "version": "0.1.0",
+  "description": "Analysera nuläge, framtida behov och gap i kompetensförsörjningen och ta fram strategier och scenarier – med aggregerade data och tydliga antaganden.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Kompetensförsörjningsanalys",
+    "shortDescription": "Analysera nuläge, framtida behov och gap i kompetensförsörjningen och ta fram strategier och scenarier – med aggregerade data och tydliga antaganden.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

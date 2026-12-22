@@ -1,0 +1,16 @@
+{
+  "name": "remissvar",
+  "version": "0.1.0",
+  "displayName": "Skillverket: Remissvar",
+  "description": "Skriva tydliga remissvar med disposition efter remissunderlaget, ställningstaganden som organisationen själv fastställer, konkreta konsekvenser och en hållbar beslutsprocess.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "public-administration",
+    "enskild-skill"
+  ]
+}

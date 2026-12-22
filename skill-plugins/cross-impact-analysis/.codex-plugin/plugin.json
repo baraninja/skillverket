@@ -1,0 +1,16 @@
+{
+  "name": "cross-impact-analysis",
+  "version": "0.1.0",
+  "description": "Judge how trends, events or factors affect one another in a matrix of reasoned ratings – and see which drive the system, which are driven and which combinations hang together.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Cross-Impact Analysis",
+    "shortDescription": "Judge how trends, events or factors affect one another in a matrix of reasoned ratings – and see which drive the system, which are driven and which combinations hang together.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "a3-problem-solving",
+  "version": "0.1.0",
+  "displayName": "Skillverket: A3 Problem Solving",
+  "description": "Draft, review or coach a one-page A3 that tells the whole story from current condition and causes to countermeasures and follow-up, and use it in dialogue following PDCA.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "infografik",
+  "version": "0.2.0",
+  "description": "Infografik för offentlig sektor – statistik i korthet, whiteboard till ren grafik, förklaringsmodeller, tidslinjer, jämförelser, sammanfattningar på en sida, affischer, piktogram och isometriska översikter – byggd från en JSON-specifikation i ett 12-kolumnsrutnät till SVG och redigerbar PowerPoint, med källa i bilden och varje tal spårbart till underlaget.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Infografik, visuella sammanfattningar och illustration",
+    "shortDescription": "Infografik för offentlig sektor – statistik i korthet, whiteboard till ren grafik, förklaringsmodeller, tidslinjer, jämförelser, sammanfattningar på en sida, affischer, piktogram och isometriska övers",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

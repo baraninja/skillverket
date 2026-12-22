@@ -1,0 +1,16 @@
+{
+  "name": "demografisk-analys",
+  "version": "0.2.0",
+  "displayName": "Skillverket: Demografisk analys",
+  "description": "Befolkningsstruktur och förändring för kommuner och regioner – komponentuppdelning, försörjningskvot, åldersgrupper, behovsberäkning för förskola, skola och äldreomsorg och en enkel, genomskinlig kohortkomponentframskrivning med scenarier och jämförelse med SCB:s framskrivningar.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "data-statistics",
+    "enskild-skill"
+  ]
+}

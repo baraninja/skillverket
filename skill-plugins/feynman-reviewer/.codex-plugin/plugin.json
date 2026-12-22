@@ -1,0 +1,16 @@
+{
+  "name": "feynman-reviewer",
+  "version": "0.1.1",
+  "description": "Review texts, analyses and charts for clarity, real understanding and intellectual honesty – with concrete rewrites in three modes.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Feynman Reviewer",
+    "shortDescription": "Review texts, analyses and charts for clarity, real understanding and intellectual honesty – with concrete rewrites in three modes.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "double-loop-learning",
+  "version": "0.1.0",
+  "description": "Analyse why the same problems return – separate espoused theory from theory-in-use, single loop from double loop, and test the governing variables.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Double-Loop Learning",
+    "shortDescription": "Analyse why the same problems return – separate espoused theory from theory-in-use, single loop from double loop, and test the governing variables.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

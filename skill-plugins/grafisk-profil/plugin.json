@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "grafisk-profil",
+  "version": "0.2.1",
+  "description": "Gör organisationens grafiska manual till designtokens i JSON – färger, diagrampalett, typsnitt, typografisk skala, rutnät, logotypregler och tonalitet – kontrollerar kontrast och färgseende, exporterar PowerPoint-tema, Word-mall, CSS, matplotlib-stil och HTML-stilguide och kontrollerar om presentationer, dokument och SVG följer profilen.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "visual-communication",
+    "enskild-skill"
+  ]
+}

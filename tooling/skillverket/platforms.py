@@ -79,6 +79,33 @@ def plugin_defs(skills: list[core.Skill]) -> list[dict]:
     return defs
 
 
+SKILL_PLUGINS_DIR = "skill-plugins"
+
+
+def skill_plugin_defs(defs: list[dict], skills: list[core.Skill]) -> list[dict]:
+    """En plugin per publik skill, så att en enskild skill kan installeras från marketplace (ADR-0011).
+
+    Versionen är skillens egen: användaren uppdateras när just den skillen ändras.
+    """
+    by_id = {s.id: s for s in skills}
+    taken = {d["name"] for d in defs}
+    out = []
+    for d in defs:
+        if d["kind"] != "category" or d["internal"]:
+            continue
+        lang = "en" if d["name"] == "method-library" else "sv"
+        for sid in d["skills"]:
+            if sid in taken:
+                raise ValueError(f"Skillen {sid} har samma namn som en kategori eller verktygslåda; plugin-namn måste vara unika")
+            meta = by_id[sid].meta
+            out.append({
+                "name": sid, "display": f"Skillverket: {meta['name'][lang]}", "description": meta["summary"][lang],
+                "skills": [sid], "kind": "skill", "internal": False, "version": meta["version"],
+                "keywords": [d["name"], "enskild-skill"],
+            })
+    return sorted(out, key=lambda x: x["name"])
+
+
 def write_json(path: Path, data):
     core.dump_json(data, path)
 
@@ -96,7 +123,7 @@ def build_plugin_dir(d: dict, pkg_root: Path, dest: Path, version: str, proj: di
         "$schema": AGENT_PLUGINS_SCHEMA, "name": d["name"], "version": version, "description": d["description"],
         "author": author, "homepage": repo_url, "repository": repo_url, "license": "CC-BY-4.0 AND Apache-2.0", "keywords": d["keywords"],
     })
-    # Claude Code. Versionen följer marketplace-releasen; användare uppdateras när den höjs.
+    # Claude Code. Versionen följer marketplace-releasen (enskilda skills: skillens version); användare uppdateras när den höjs.
     write_json(dest / ".claude-plugin" / "plugin.json", {
         "name": d["name"], "version": version, "displayName": d["display"], "description": d["description"], "author": author,
         "homepage": repo_url, "repository": repo_url, "license": "CC-BY-4.0 AND Apache-2.0", "keywords": d["keywords"],
@@ -115,7 +142,7 @@ def build_plugin_dir(d: dict, pkg_root: Path, dest: Path, version: str, proj: di
         lines.append(f"- `{sid}` – {fm['description'][:160].rstrip()}…")
     lines += ["", "## Installation", "", "Claude Code:", "", "```", f"/plugin install {d['name']} --marketplace {proj['github_repo']}", "```", "",
               "Codex:", "", "```", f"codex plugin marketplace add {proj['github_repo']}", f"codex plugin add {d['name']}@{proj['name']}", "```", "",
-              "Gemini CLI:", "", "```", f"gemini skills install https://github.com/{proj['github_repo']}.git --path plugins/{d['name']}/skills", "```", "",
+              "Gemini CLI:", "", "```", f"gemini skills install https://github.com/{proj['github_repo']}.git --path {SKILL_PLUGINS_DIR if d['kind'] == 'skill' else 'plugins'}/{d['name']}/skills", "```", "",
               "Övriga plattformar och detaljer: `docs/installation.md`.", ""]
     (dest / "README.md").write_text("\n".join(lines), encoding="utf-8")
 
@@ -301,6 +328,12 @@ def export_all(skills: list[core.Skill], records: list[dict], roots: dict, out: 
     for d in defs:
         build_plugin_dir(d, roots["cli"], plugins_root / d["name"], version, proj)
     rel_root = plugins_root.relative_to(core.ROOT).as_posix() if channel == "stable" else None
+    skill_defs = skill_plugin_defs(defs, cli_skills)
+    skills_root = core.ROOT / SKILL_PLUGINS_DIR if channel == "stable" else out / SKILL_PLUGINS_DIR
+    if skills_root.exists():
+        shutil.rmtree(skills_root)
+    for d in skill_defs:
+        build_plugin_dir(d, roots["cli"], skills_root / d["name"], d["version"], proj)
 
     # 2. Marketplace-manifest (endast stabil kanal i repo-roten).
     if channel == "stable":
@@ -314,7 +347,10 @@ def export_all(skills: list[core.Skill], records: list[dict], roots: dict, out: 
                 "name": d["name"], "source": f"./{rel_root}/{d['name']}", "description": d["description"],
                 "category": "internal" if d["internal"] else ("collection" if d["kind"] == "collection" else "public-sector"),
                 "tags": d["keywords"],
-            } for d in defs],
+            } for d in defs] + [{
+                "name": d["name"], "source": f"./{SKILL_PLUGINS_DIR}/{d['name']}", "description": d["description"],
+                "version": d["version"], "category": "skill", "tags": d["keywords"],
+            } for d in skill_defs],
         }
         write_json(core.ROOT / ".claude-plugin" / "marketplace.json", claude_mkt)
         write_json(core.ROOT / ".agents" / "plugins" / "marketplace.json", {
@@ -323,7 +359,10 @@ def export_all(skills: list[core.Skill], records: list[dict], roots: dict, out: 
             "plugins": [{
                 "name": d["name"], "source": {"source": "local", "path": f"./{rel_root}/{d['name']}"},
                 "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"}, "category": CODEX_CATEGORY,
-            } for d in defs],
+            } for d in defs] + [{
+                "name": d["name"], "source": {"source": "local", "path": f"./{SKILL_PLUGINS_DIR}/{d['name']}"},
+                "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"}, "category": CODEX_CATEGORY,
+            } for d in skill_defs],
         })
 
     # 3. Release-paket: Gemini och samlingar (CLI), personliga M365-zippar och organisationspaket.

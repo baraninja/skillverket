@@ -1,0 +1,16 @@
+{
+  "name": "remissvar",
+  "version": "0.1.0",
+  "description": "Skriva tydliga remissvar med disposition efter remissunderlaget, ställningstaganden som organisationen själv fastställer, konkreta konsekvenser och en hållbar beslutsprocess.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Remissvar",
+    "shortDescription": "Skriva tydliga remissvar med disposition efter remissunderlaget, ställningstaganden som organisationen själv fastställer, konkreta konsekvenser och en hållbar beslutsprocess.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

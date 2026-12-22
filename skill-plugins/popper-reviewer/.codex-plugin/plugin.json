@@ -1,0 +1,16 @@
+{
+  "name": "popper-reviewer",
+  "version": "0.1.0",
+  "description": "Test whether claims, goals and programme theories could be shown wrong, whether the evidence comes from risky predictions, and whether failures are explained away after the fact.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Popper Reviewer",
+    "shortDescription": "Test whether claims, goals and programme theories could be shown wrong, whether the evidence comes from risky predictions, and whether failures are explained away after the fact.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

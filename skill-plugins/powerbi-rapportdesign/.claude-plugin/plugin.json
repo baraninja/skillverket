@@ -1,0 +1,16 @@
+{
+  "name": "powerbi-rapportdesign",
+  "version": "0.1.1",
+  "displayName": "Skillverket: Rapportdesign i Power BI",
+  "description": "Utformar Power BI-rapporter för offentlig verksamhet – sidstruktur och informationshierarki, val av visuella element, färgtema, tillgänglighet (alt-text, tabbordning, kontrast, högkontrast), DAX-mått för andel, förändring, rullande 12 månader, jämförelse med riket och mål, stjärnschema, radnivåsäkerhet, publicering och prestanda – med skript för rapporttema kontrollerat mot Microsofts temaschema, måttbibliotek i DAX, rapportskiss och ett experimentellt PBIR-skelett.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "visual-communication",
+    "enskild-skill"
+  ]
+}

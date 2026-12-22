@@ -1,0 +1,16 @@
+{
+  "name": "prioriteringsmatris",
+  "version": "0.2.0",
+  "displayName": "Skillverket: Prioritering och prioriteringsmatriser",
+  "description": "Transparent prioritering med matriser, MoSCoW, kriteriebaserad poängsättning och multikriterieanalys, med känslighetsanalys och utan falsk precision.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "management-operations",
+    "enskild-skill"
+  ]
+}

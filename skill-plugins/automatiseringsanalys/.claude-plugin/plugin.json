@@ -1,0 +1,16 @@
+{
+  "name": "automatiseringsanalys",
+  "version": "0.2.0",
+  "displayName": "Skillverket: Automatiseringsanalys",
+  "description": "Bedöm vilka processer som lämpar sig för automatisering, välj mellan processdesign, integration, RPA, regelmotor och AI, och pröva ramarna för automatiserat beslutsfattande, nytta, medarbetarpåverkan och uppföljning.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "digital-ai",
+    "enskild-skill"
+  ]
+}

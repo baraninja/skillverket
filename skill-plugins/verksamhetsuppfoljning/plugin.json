@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "verksamhetsuppfoljning",
+  "version": "0.1.1",
+  "description": "Följa upp mål och verksamhet med resultatkedja, få och relevanta mått, ärlig analys av utfall, kvalitativ och dialogbaserad uppföljning och rapportering i delårsrapport, årsredovisning och verksamhetsberättelse.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "public-administration",
+    "enskild-skill"
+  ]
+}

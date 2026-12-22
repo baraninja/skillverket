@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tillganglighetsgranskning",
+  "version": "0.1.2",
+  "description": "Granska dokument, webbinnehåll och presentationer mot WCAG 2.2 A/AA, EN 301 549 och DOS-lagen och leverera en fyndtabell med kriterium, allvarlighet, plats och åtgärd – med tydlig redovisning av vad som kräver verktyg och test med hjälpmedel.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "communication-accessibility",
+    "enskild-skill"
+  ]
+}

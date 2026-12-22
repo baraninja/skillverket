@@ -1,0 +1,16 @@
+{
+  "name": "intern-kontroll",
+  "version": "0.2.0",
+  "description": "Riskanalys, intern kontrollplan, kontrollaktiviteter, uppföljning och bedömning av intern kontroll i kommuner, regioner och statliga myndigheter.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Intern styrning och kontroll",
+    "shortDescription": "Riskanalys, intern kontrollplan, kontrollaktiviteter, uppföljning och bedömning av intern kontroll i kommuner, regioner och statliga myndigheter.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

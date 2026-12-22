@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ai-riskbedomning",
+  "version": "0.1.0",
+  "description": "Preliminär klassning av en AI-användning enligt AI-förordningen och riskbedömning med skadekedjor, riskregister och klassnings-PM som underlag för juridisk prövning.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "digital-ai",
+    "enskild-skill"
+  ]
+}

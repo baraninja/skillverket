@@ -1,0 +1,5 @@
+{
+  "name": "decision-tree-analyst",
+  "version": "0.1.0",
+  "description": "Structure decisions under uncertainty as small decision trees with rough probabilities and values, find what drives the choice and judge whether more investigation is worth its cost and delay."
+}

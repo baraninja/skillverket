@@ -1,0 +1,16 @@
+{
+  "name": "internationell-jamforelse",
+  "version": "0.1.0",
+  "description": "Planera och genomföra internationella jämförelser med motiverat landval, jämförbar statistik, begreppslig likvärdighet, institutionell kontext och prövning av överförbarhet.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Internationella jämförelser",
+    "shortDescription": "Planera och genomföra internationella jämförelser med motiverat landval, jämförbar statistik, begreppslig likvärdighet, institutionell kontext och prövning av överförbarhet.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

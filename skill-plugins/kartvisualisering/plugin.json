@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kartvisualisering",
+  "version": "0.2.0",
+  "description": "Tematiska kartor över Sveriges kommuner och län – koropleter, små multiplar, proportionella symboler, flöden och interaktiva HTML-kartor – med kodmatchning, klassindelning, hantering av skyddade värden och integritetsgranskning, byggda på SCB:s gränser i SWEREF 99 TM.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "visual-communication",
+    "enskild-skill"
+  ]
+}

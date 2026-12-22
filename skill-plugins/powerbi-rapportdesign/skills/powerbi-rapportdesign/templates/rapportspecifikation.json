@@ -1,0 +1,180 @@
+{
+  "titel": "Rapportens namn",
+  "fiktiv": false,
+  "syfte": "Vilka beslut ska rapporten stödja?",
+  "malgrupp": "Vem läser, och hur ofta?",
+  "uppdatering": "Månadsvis",
+  "datakalla": "Källsystem och nationell statistik",
+  "uttryck": "institutionell",
+  "sidor": [
+    {
+      "namn": "Översikt",
+      "fraga": "Frågan sidan besvarar",
+      "visuals": [
+        {
+          "id": "rubrik",
+          "typ": "textruta",
+          "titel": "Rapportens rubrik",
+          "kol": 0,
+          "rad": 0,
+          "bredd": 8,
+          "hojd": 1,
+          "alttext": "Sidrubrik."
+        },
+        {
+          "id": "utsnitt-period",
+          "typ": "utsnitt",
+          "titel": "Period",
+          "kol": 8,
+          "rad": 0,
+          "bredd": 4,
+          "hojd": 1,
+          "alttext": "Utsnitt för period."
+        },
+        {
+          "id": "kpi-1",
+          "typ": "kpi",
+          "titel": "Nyckeltal 1",
+          "matt": [
+            "Mått 1",
+            "Mål mått 1",
+            "Statustext mått 1"
+          ],
+          "jamforelse": "mål",
+          "status_med_farg": true,
+          "status_med_symbol": true,
+          "kol": 0,
+          "rad": 1,
+          "bredd": 4,
+          "hojd": 2,
+          "alttext": "Dynamisk alt-text från ett mått."
+        },
+        {
+          "id": "kpi-2",
+          "typ": "kpi",
+          "titel": "Nyckeltal 2",
+          "matt": [
+            "Mått 2"
+          ],
+          "jamforelse": "föregående år",
+          "kol": 4,
+          "rad": 1,
+          "bredd": 4,
+          "hojd": 2,
+          "alttext": "Beskriv värde och jämförelse."
+        },
+        {
+          "id": "kpi-3",
+          "typ": "kort",
+          "titel": "Nyckeltal 3",
+          "matt": [
+            "Mått 3"
+          ],
+          "kol": 8,
+          "rad": 1,
+          "bredd": 4,
+          "hojd": 2,
+          "alttext": "Beskriv värdet."
+        },
+        {
+          "id": "linje",
+          "typ": "linje",
+          "titel": "Mått 1 över tid, och mål",
+          "matt": [
+            "Mått 1",
+            "Mål mått 1"
+          ],
+          "dimension": "Datum[Månad]",
+          "kol": 0,
+          "rad": 3,
+          "bredd": 6,
+          "hojd": 5,
+          "alttext": "Slutsatsen om utvecklingen och perioden."
+        },
+        {
+          "id": "stapel",
+          "typ": "liggande_stapel",
+          "titel": "Mått 1 per enhet",
+          "matt": [
+            "Mått 1"
+          ],
+          "dimension": "Enhet[Namn]",
+          "kol": 6,
+          "rad": 3,
+          "bredd": 6,
+          "hojd": 5,
+          "alttext": "Vilka enheter som avviker."
+        },
+        {
+          "id": "tabell",
+          "typ": "tabell",
+          "titel": "Status per enhet",
+          "matt": [
+            "Mått 1",
+            "Statustext mått 1"
+          ],
+          "dimension": "Enhet[Namn]",
+          "kol": 0,
+          "rad": 8,
+          "bredd": 12,
+          "hojd": 3,
+          "alttext": "Tabell med värde och status per enhet."
+        },
+        {
+          "id": "kalla",
+          "typ": "textruta",
+          "stil": "liten",
+          "titel": "Källa: … Se sidan Om data.",
+          "kol": 0,
+          "rad": 11,
+          "bredd": 12,
+          "hojd": 1,
+          "alttext": "Källa och hänvisning till sidan Om data."
+        }
+      ]
+    },
+    {
+      "namn": "Om data",
+      "typ": "om_data",
+      "fraga": "Hur är måtten definierade och var kommer data ifrån?",
+      "visuals": [
+        {
+          "id": "rubrik",
+          "typ": "textruta",
+          "titel": "Om data",
+          "kol": 0,
+          "rad": 0,
+          "bredd": 12,
+          "hojd": 1,
+          "alttext": "Sidrubrik: Om data."
+        },
+        {
+          "id": "definitioner",
+          "typ": "tabell",
+          "titel": "Definitioner av mått",
+          "matt": [
+            "Måttnamn",
+            "Definition",
+            "Källa"
+          ],
+          "kol": 0,
+          "rad": 1,
+          "bredd": 12,
+          "hojd": 8,
+          "alttext": "Tabell med alla mått, definition och källa."
+        },
+        {
+          "id": "kontakt",
+          "typ": "textruta",
+          "stil": "liten",
+          "titel": "Uppdateras … Kontakt: …",
+          "kol": 0,
+          "rad": 9,
+          "bredd": 12,
+          "hojd": 1,
+          "alttext": "Uppdatering och kontaktuppgifter."
+        }
+      ]
+    }
+  ]
+}

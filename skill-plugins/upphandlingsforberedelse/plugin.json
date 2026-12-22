@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "upphandlingsforberedelse",
+  "version": "0.1.1",
+  "description": "Förbereda offentlig upphandling – behovsanalys, värdeberäkning, val av förfarande enligt LOU, marknadsdialog, hållbarhet, risker, tidsplan och dokumentstruktur.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "finance-procurement",
+    "enskild-skill"
+  ]
+}

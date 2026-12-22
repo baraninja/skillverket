@@ -1,0 +1,16 @@
+{
+  "name": "concept-mapping",
+  "version": "0.1.0",
+  "description": "Builds, coaches and reviews concept maps in which every labelled link is a testable proposition – as text or Mermaid.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Concept Mapping",
+    "shortDescription": "Builds, coaches and reviews concept maps in which every labelled link is a testable proposition – as text or Mermaid.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "organizational-culture-analyst",
+  "version": "0.1.0",
+  "displayName": "Skillverket: Organizational Culture Analyst",
+  "description": "Analyse organisational culture with Schein's three levels – artifacts, espoused values and basic assumptions – and test what culture does and does not explain.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

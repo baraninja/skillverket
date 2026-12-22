@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "malgruppsanpassning",
+  "version": "0.2.0",
+  "description": "Anpassa innehåll till förtroendevalda, invånare, professionella, media, barn, lättläst och andra språk med målgruppsanalys, kanalval och nivåsammanfattningar – och en trohetskontroll som säkrar att fakta och reservationer finns kvar.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "communication-accessibility",
+    "enskild-skill"
+  ]
+}

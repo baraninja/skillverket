@@ -1,0 +1,16 @@
+{
+  "name": "offentlighet-sekretess",
+  "version": "0.2.2",
+  "description": "Strukturerad, preliminär analys inför prövning av begäran om allmän handling – allmän handling enligt TF, sekretess enligt OSL, skaderekvisit, maskering och sekretessbrytande regler – där behörig tjänsteperson eller myndigheten fattar beslut.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Offentlighet och sekretess – stöd för prövning",
+    "shortDescription": "Strukturerad, preliminär analys inför prövning av begäran om allmän handling – allmän handling enligt TF, sekretess enligt OSL, skaderekvisit, maskering och sekretessbrytande regler – där behörig tjän",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

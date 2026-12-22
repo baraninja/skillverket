@@ -1,0 +1,16 @@
+{
+  "name": "visuella-diagram",
+  "version": "0.2.0",
+  "displayName": "Skillverket: Visuella processkartor, organisationsscheman och systemdiagram",
+  "description": "Strukturdiagram för offentlig sektor – simbanor (BPMN-lite), flöden, organisationsscheman, beslutsträd, makt/intresse-matriser, ekosystemkartor, kundresor, tjänstekartor, orsaksloopar, Gantt-scheman och färdplaner med svenska datum, beroendenätverk och RACI – med automatisk layout, överlappskontroll och export till SVG, draw.io, Mermaid och redigerbar PowerPoint.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "visual-communication",
+    "enskild-skill"
+  ]
+}

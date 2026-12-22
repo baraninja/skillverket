@@ -1,0 +1,16 @@
+{
+  "name": "theory-of-constraints",
+  "version": "0.1.0",
+  "description": "Find the constraint that limits the whole flow and improve it first with the five focusing steps – exploit, subordinate, elevate and repeat.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Theory of Constraints",
+    "shortDescription": "Find the constraint that limits the whole flow and improve it first with the five focusing steps – exploit, subordinate, elevate and repeat.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

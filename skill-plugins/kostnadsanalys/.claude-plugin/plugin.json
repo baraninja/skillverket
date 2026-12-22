@@ -1,0 +1,16 @@
+{
+  "name": "kostnadsanalys",
+  "version": "0.1.1",
+  "displayName": "Skillverket: Kostnadsanalys",
+  "description": "Räkna fram och förklara vad verksamheter, tjänster, processer och beslut kostar – med rätt kostnadsbegrepp, redovisade fördelningsnycklar, självkostnadskalkyl för taxor, aktivitetsbaserad kalkyl och kontrollerad användning av RS och Kolada.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "finance-procurement",
+    "enskild-skill"
+  ]
+}

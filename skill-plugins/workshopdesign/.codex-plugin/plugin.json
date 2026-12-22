@@ -1,0 +1,16 @@
+{
+  "name": "workshopdesign",
+  "version": "0.1.1",
+  "description": "Planera workshoppar för offentlig sektor med tydligt syfte, resultat och beslutsmandat, agenda minut för minut, deltagarfrämjande metoder, prioritering, tillgänglighet och uppföljning – fysiskt, digitalt eller hybrid.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Workshopdesign",
+    "shortDescription": "Planera workshoppar för offentlig sektor med tydligt syfte, resultat och beslutsmandat, agenda minut för minut, deltagarfrämjande metoder, prioritering, tillgänglighet och uppföljning – fysiskt, digit",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

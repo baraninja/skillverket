@@ -1,0 +1,16 @@
+{
+  "name": "research-design-review",
+  "version": "0.1.0",
+  "description": "Review whether a study's design carries its conclusions – design–question fit, the four validity types, qualitative trustworthiness and triangulation.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Research Design Review",
+    "shortDescription": "Review whether a study's design carries its conclusions – design–question fit, the four validity types, qualitative trustworthiness and triangulation.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

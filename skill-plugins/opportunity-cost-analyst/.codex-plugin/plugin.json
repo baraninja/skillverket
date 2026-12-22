@@ -1,0 +1,16 @@
+{
+  "name": "opportunity-cost-analyst",
+  "version": "0.1.0",
+  "description": "Make visible what a decision gives up – what money, staff time, premises and attention would otherwise be used for – and separate forward-looking costs from sunk costs.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Opportunity Cost Analyst",
+    "shortDescription": "Make visible what a decision gives up – what money, staff time, premises and attention would otherwise be used for – and separate forward-looking costs from sunk costs.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "skolresultatanalys",
+  "version": "0.1.0",
+  "displayName": "Skillverket: Analys av skolresultat",
+  "description": "Analysera meritvärde, behörighet, betyg, nationella prov och Salsa på skolenhets- och huvudmannanivå som underlag för systematiskt kvalitetsarbete – med hänsyn till små kohorter, betygsättning och nytt betygssystem.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "welfare-public-services",
+    "enskild-skill"
+  ]
+}

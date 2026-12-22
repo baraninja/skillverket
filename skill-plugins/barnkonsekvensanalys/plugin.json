@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "barnkonsekvensanalys",
+  "version": "0.1.1",
+  "description": "Pröva barnets bästa i beslut som berör barn generellt eller som grupp, med barnkonventionens grundprinciper, Barnombudsmannens stegmodell, åldersanpassad delaktighet, konsekvenser för olika grupper av barn och öppen avvägning.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "public-administration",
+    "enskild-skill"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "tematisk-analys",
+  "version": "0.1.0",
+  "description": "Tematisk analys av intervjuer, fritextsvar, remissvar och dokument med kodbok, granskade teman, avvikande fall och spårbarhet från data till slutsats.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Tematisk analys",
+    "shortDescription": "Tematisk analys av intervjuer, fritextsvar, remissvar och dokument med kodbok, granskade teman, avvikande fall och spårbarhet från data till slutsats.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

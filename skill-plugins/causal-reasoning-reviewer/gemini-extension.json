@@ -1,0 +1,5 @@
+{
+  "name": "causal-reasoning-reviewer",
+  "version": "0.1.0",
+  "description": "Test whether a claimed causal effect holds up – counterfactual comparison, confounding, reverse causation, selection and regression to the mean – and get wording the evidence supports."
+}

@@ -1,0 +1,16 @@
+{
+  "name": "red-team-reviewer",
+  "version": "0.1.0",
+  "displayName": "Skillverket: Red Team Reviewer",
+  "description": "Subject a plan, strategy or proposal to structured adversarial challenge – assumptions check, devil's advocacy, counter-plan and actor perspectives – and get ranked weaknesses, what holds up and concrete fixes.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

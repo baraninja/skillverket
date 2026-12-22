@@ -1,0 +1,16 @@
+{
+  "name": "transfer-of-learning",
+  "version": "0.1.0",
+  "displayName": "Skillverket: Transfer of Learning",
+  "description": "Plans and diagnoses whether training and teaching are actually used in new situations – through design, learner conditions and the work environment.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

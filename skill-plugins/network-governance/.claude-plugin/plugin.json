@@ -1,0 +1,16 @@
+{
+  "name": "network-governance",
+  "version": "0.1.0",
+  "displayName": "Skillverket: Network Governance",
+  "description": "Analyse and design the governance of collaboration between organisations – interdependencies, resources, mandates, which governance form fits the conditions, built-in tensions and how decisions are anchored.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

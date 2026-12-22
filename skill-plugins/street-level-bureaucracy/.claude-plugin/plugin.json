@@ -1,0 +1,16 @@
+{
+  "name": "street-level-bureaucracy",
+  "version": "0.1.0",
+  "displayName": "Skillverket: Street-Level Bureaucracy",
+  "description": "Analyse how policy and rules are made where frontline staff meet citizens – discretion, coping strategies, rationing and equal treatment.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

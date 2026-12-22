@@ -1,0 +1,78 @@
+{
+  "titel": "Måttbibliotek – namn",
+  "fiktiv": false,
+  "beskrivning": "Modell, faktatabeller och dimensioner.",
+  "matttabell": "Mått",
+  "datum": {
+    "tabell": "Datum",
+    "kolumn": "Datum",
+    "ar": "År"
+  },
+  "befintliga_matt": [],
+  "matt": [
+    {
+      "grupp": "Bas",
+      "namn": "Täljare",
+      "monster": "summa",
+      "kolumn": "'Fakta'[Kolumn A]",
+      "format": "#,0",
+      "beskrivning": "Definition."
+    },
+    {
+      "grupp": "Bas",
+      "namn": "Nämnare",
+      "monster": "summa",
+      "kolumn": "'Fakta'[Kolumn B]",
+      "format": "#,0"
+    },
+    {
+      "grupp": "Andel",
+      "namn": "Andel",
+      "monster": "andel",
+      "taljare": "Täljare",
+      "namnare": "Nämnare",
+      "format": "0.0 %",
+      "riktning": "hog_ar_bra"
+    },
+    {
+      "grupp": "Förändring",
+      "namn": "Andel, förändring (procentenheter)",
+      "monster": "forandring",
+      "matt": "Andel",
+      "skala": 100,
+      "format": "+0.0;-0.0;0.0"
+    },
+    {
+      "grupp": "Rullande",
+      "namn": "Andel, rullande 12 månader",
+      "monster": "rullande_12_kvot",
+      "taljare": "Täljare",
+      "namnare": "Nämnare",
+      "format": "0.0 %",
+      "riktning": "hog_ar_bra"
+    },
+    {
+      "grupp": "Mål",
+      "namn": "Mål andel",
+      "monster": "mal",
+      "kolumn": "'Mål'[Målvärde]",
+      "aggregering": "MAX",
+      "format": "0 %",
+      "kalla": "Beslut eller plan där målet står"
+    },
+    {
+      "grupp": "Mål",
+      "namn": "Status andel",
+      "monster": "status",
+      "matt": "Andel",
+      "mal": "Mål andel",
+      "riktning": "hog_ar_bra"
+    },
+    {
+      "grupp": "Mål",
+      "namn": "Statustext andel",
+      "monster": "statustext",
+      "status": "Status andel"
+    }
+  ]
+}

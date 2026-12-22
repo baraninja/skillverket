@@ -1,0 +1,16 @@
+{
+  "name": "kommunanalys",
+  "version": "0.1.1",
+  "description": "Jämföra kommuner och regioner med relevanta jämförelsegrupper, nyckeltal, förutsättningar och tidsserier – med korrekt källangivelse och utan missvisande rankningar, i grundläge eller med Kolada- och SCB-verktyg.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Kommunanalys",
+    "shortDescription": "Jämföra kommuner och regioner med relevanta jämförelsegrupper, nyckeltal, förutsättningar och tidsserier – med korrekt källangivelse och utan missvisande rankningar, i grundläge eller med Kolada- och ",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

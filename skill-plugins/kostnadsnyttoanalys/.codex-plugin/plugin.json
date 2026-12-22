@@ -1,0 +1,16 @@
+{
+  "name": "kostnadsnyttoanalys",
+  "version": "0.1.1",
+  "description": "Planera och genomföra samhällsekonomiska kostnadsnyttoanalyser, kostnadseffektivitets- och multikriterieanalyser med nollalternativ, diskontering, känslighetsanalys och fördelningseffekter – utan falsk precision.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Kostnadsnyttoanalys",
+    "shortDescription": "Planera och genomföra samhällsekonomiska kostnadsnyttoanalyser, kostnadseffektivitets- och multikriterieanalyser med nollalternativ, diskontering, känslighetsanalys och fördelningseffekter – utan fals",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

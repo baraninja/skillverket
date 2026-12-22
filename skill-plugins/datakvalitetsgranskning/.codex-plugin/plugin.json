@@ -1,0 +1,16 @@
+{
+  "name": "datakvalitetsgranskning",
+  "version": "0.1.1",
+  "description": "Granska om data och statistik duger för en analysfråga – fullständighet, korrekthet, jämförbarhet, bortfall, klassificeringsbyten och röjanderisk – med kvalitetslogg och uttrycklig lämplighetsbedömning.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Datakvalitetsgranskning",
+    "shortDescription": "Granska om data och statistik duger för en analysfråga – fullständighet, korrekthet, jämförbarhet, bortfall, klassificeringsbyten och röjanderisk – med kvalitetslogg och uttrycklig lämplighetsbedömnin",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "bloom-learning-designer",
+  "version": "0.1.0",
+  "description": "Writes and reviews learning objectives, activities and assessment using the revised Bloom's taxonomy and constructive alignment.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Bloom Learning Designer",
+    "shortDescription": "Writes and reviews learning objectives, activities and assessment using the revised Bloom's taxonomy and constructive alignment.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

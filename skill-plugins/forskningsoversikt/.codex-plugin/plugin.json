@@ -1,0 +1,16 @@
+{
+  "name": "forskningsoversikt",
+  "version": "0.2.0",
+  "description": "Planera och genomföra narrativa, kartläggande och systematiska forskningsöversikter med spårbara källor, kvalitetsgranskning och evidenssyntes.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Forskningsöversikt",
+    "shortDescription": "Planera och genomföra narrativa, kartläggande och systematiska forskningsöversikter med spårbara källor, kvalitetsgranskning och evidenssyntes.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

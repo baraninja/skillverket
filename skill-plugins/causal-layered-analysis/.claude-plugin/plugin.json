@@ -1,0 +1,16 @@
+{
+  "name": "causal-layered-analysis",
+  "version": "0.1.0",
+  "displayName": "Skillverket: Causal Layered Analysis",
+  "description": "Analyse an issue in four layers – litany, systemic causes, worldview and myth – and map the pull of the future, the push of the present and the weight of history, to open up other futures and layered actions.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

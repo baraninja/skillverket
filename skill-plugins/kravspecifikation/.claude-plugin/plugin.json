@@ -1,0 +1,16 @@
+{
+  "name": "kravspecifikation",
+  "version": "0.1.0",
+  "displayName": "Skillverket: Kravspecifikation",
+  "description": "Skriva och granska krav i offentlig upphandling – funktions- och tekniska krav, ska- och bör-krav, verifiering, tillgänglighet, informationssäkerhet, dataskydd och AI.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "finance-procurement",
+    "enskild-skill"
+  ]
+}

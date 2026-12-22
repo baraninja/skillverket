@@ -1,0 +1,16 @@
+{
+  "name": "malgruppsanpassning",
+  "version": "0.2.0",
+  "description": "Anpassa innehåll till förtroendevalda, invånare, professionella, media, barn, lättläst och andra språk med målgruppsanalys, kanalval och nivåsammanfattningar – och en trohetskontroll som säkrar att fakta och reservationer finns kvar.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Målgruppsanpassning",
+    "shortDescription": "Anpassa innehåll till förtroendevalda, invånare, professionella, media, barn, lättläst och andra språk med målgruppsanalys, kanalval och nivåsammanfattningar – och en trohetskontroll som säkrar att fa",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

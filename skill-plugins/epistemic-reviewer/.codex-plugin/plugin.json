@@ -1,0 +1,16 @@
+{
+  "name": "epistemic-reviewer",
+  "version": "0.1.0",
+  "description": "Review whether a text's claims are supported by its evidence and whether the certainty of the wording is calibrated – using Toulmin's argument model and calibrated likelihood terms.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Epistemic Reviewer",
+    "shortDescription": "Review whether a text's claims are supported by its evidence and whether the certainty of the wording is calibrated – using Toulmin's argument model and calibrated likelihood terms.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

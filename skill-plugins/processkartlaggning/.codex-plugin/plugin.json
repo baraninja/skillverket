@@ -1,0 +1,16 @@
+{
+  "name": "processkartlaggning",
+  "version": "0.1.1",
+  "description": "Kartlägga och analysera verksamhetsprocesser med SIPOC, simbanor, RACI och tidsmått, och ta fram önskat läge och en förbättringslogg med hänsyn till rättssäkerhet.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Processkartläggning",
+    "shortDescription": "Kartlägga och analysera verksamhetsprocesser med SIPOC, simbanor, RACI och tidsmått, och ta fram önskat läge och en förbättringslogg med hänsyn till rättssäkerhet.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

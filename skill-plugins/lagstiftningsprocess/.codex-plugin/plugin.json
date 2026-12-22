@@ -1,0 +1,16 @@
+{
+  "name": "lagstiftningsprocess",
+  "version": "0.1.1",
+  "description": "Förklara var ett lagförslag befinner sig i kedjan från kommittédirektiv till SFS och ikraftträdande, analysera SOU:er och propositioner och bedöma vad förslagen betyder för kommuner, regioner och myndigheter – utan att förväxla förslag med gällande rätt.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Lagstiftningskedjor och SOU-analys",
+    "shortDescription": "Förklara var ett lagförslag befinner sig i kedjan från kommittédirektiv till SFS och ikraftträdande, analysera SOU:er och propositioner och bedöma vad förslagen betyder för kommuner, regioner och mynd",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

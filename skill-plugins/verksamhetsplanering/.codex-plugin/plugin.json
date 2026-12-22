@@ -1,0 +1,16 @@
+{
+  "name": "verksamhetsplanering",
+  "version": "0.2.0",
+  "description": "Bryta ned politiska mål eller regleringsbrev till en verksamhetsplan med få prioriteringar, aktiviteter, ansvar, resurser, indikatorer, risker och delaktighet för medarbetare.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Verksamhetsplanering",
+    "shortDescription": "Bryta ned politiska mål eller regleringsbrev till en verksamhetsplan med få prioriteringar, aktiviteter, ansvar, resurser, indikatorer, risker och delaktighet för medarbetare.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

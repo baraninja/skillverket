@@ -1,0 +1,16 @@
+{
+  "name": "first-principles-analyst",
+  "version": "0.1.0",
+  "description": "Separate real constraints from habits and assumptions in a process, cost or proposal – and rebuild the solution from what holds.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: First-Principles Analyst",
+    "shortDescription": "Separate real constraints from habits and assumptions in a process, cost or proposal – and rebuild the solution from what holds.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

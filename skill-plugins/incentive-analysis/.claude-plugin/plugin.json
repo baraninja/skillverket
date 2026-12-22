@@ -1,0 +1,16 @@
+{
+  "name": "incentive-analysis",
+  "version": "0.1.0",
+  "displayName": "Skillverket: Incentive Analysis",
+  "description": "Analyse what measures, targets, payments and contracts actually reward, the risk of gaming and crowded-out motivation, and principal–agent relationships between purchaser and provider.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}
