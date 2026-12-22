@@ -72,7 +72,7 @@ editions:
     install: {individual: true, team: true, organisation: false}
     admin_approval: nej
     admin_notes_sv: Ingen central administration dokumenterad för skills; distribueras via git eller release-arkiv.
-    licence_sv: Gemini Code Assist Standard/Enterprise eller betald API-nyckel (Gemini API/Vertex AI).
+    licence_sv: Gemini Code Assist Standard eller Enterprise, eller betald API-nyckel från Google AI Studio eller Google Cloud (Gemini Enterprise Agent Platform, tidigare Vertex AI).
     costs_sv: Ingår i företagslicensen eller debiteras per token.
     permissions_sv: Gemini frågar om samtycke när en skill aktiveras.
     package: packages/gemini/<plugin>-<version>.zip

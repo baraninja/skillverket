@@ -63,7 +63,7 @@ agy plugin install https://github.com/baraninja/skillverket/tree/main/plugins/an
 
 ## Gemini CLI
 
-> Sedan den 18 juni 2026 fungerar Gemini CLI bara med företagslicens (Gemini Code Assist Standard eller Enterprise) eller betald API-nyckel. Gratisanvändare och Google AI Pro- och Ultra-användare hänvisas till Antigravity CLI ([Google](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/)).
+> Sedan den 18 juni 2026 fungerar Gemini CLI bara med företagslicens (Gemini Code Assist Standard eller Enterprise) eller en betald API-nyckel, antingen från Google AI Studio eller från ett Google Cloud-projekt (Gemini Enterprise Agent Platform, tidigare Vertex AI). Gratisanvändare och Google AI Pro- och Ultra-användare hänvisas till Antigravity CLI ([Google](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/)).
 
 Skills, alla i en kategori eller verktygslåda:
 
