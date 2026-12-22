@@ -11,7 +11,11 @@ codex plugin add analytikerns-verktygslada@skillverket
 
 ## Installera en enskild skill
 
-I en Codex-session:
+```bash
+codex plugin add enkatanalys@skillverket
+```
+
+Utan plugin, i en Codex-session:
 
 ```text
 $skill-installer install https://github.com/baraninja/skillverket/tree/main/plugins/data-statistics/skills/statistisk-analys

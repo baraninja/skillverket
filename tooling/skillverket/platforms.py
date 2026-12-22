@@ -412,20 +412,29 @@ def install_html(r: dict) -> str:
     sid = r["id"]
     cat_plugin = "skillverket-forvaltning" if r["internal"] else r["category"]
     ver = r["version"]
-    single = "" if r["internal"] else (f" Endast denna skill: <code>agy plugin install https://github.com/{E(repo)}/tree/{E(proj['default_branch'])}/"
-                                       f"{SKILL_PLUGINS_DIR}/{E(sid)}</code>.")
+    # Publika skills har en egen plugin (ADR-0011) och visas först; kategorin är alternativet. Förvaltningsskills har bara kategorin.
+    single = not r["internal"]
+    mkt = E(proj["name"])
+    gh_tree = f"https://github.com/{E(repo)}/tree/{E(proj['default_branch'])}"
+    target = E(sid if single else cat_plugin)
+    agy_path = f"{SKILL_PLUGINS_DIR}/{E(sid)}" if single else f"plugins/{E(cat_plugin)}"
+
+    def whole_category(cmd: str) -> str:
+        return f"<p>Hela kategorin i stället: <code>{cmd}</code>. Välj det ena, annars får du skillen två gånger.</p>" if single else ""
     tabs = [
-        ("claude", "Claude Code", f"""<p>Lägg till marketplace en gång och installera sedan kategorin som innehåller skillen:</p>
+        ("claude", "Claude Code", f"""<p>Lägg till marketplace en gång och installera sedan {"skillen" if single else "kategorin som innehåller skillen"}:</p>
 <pre><code>/plugin marketplace add {E(repo)}
-/plugin install {E(cat_plugin)}@{E(proj['name'])}</code></pre>
-<p>Eller i terminalen: <code>claude plugin install {E(cat_plugin)}@{E(proj['name'])}</code>. Skillen används automatiskt när din fråga passar, eller anropas med <code>/{E(cat_plugin)}:{E(sid)}</code>.</p>"""),
+/plugin install {target}@{mkt}</code></pre>
+<p>Eller i terminalen: <code>claude plugin install {target}@{mkt}</code>. Skillen används automatiskt när din fråga passar, eller anropas med <code>/{target}:{E(sid)}</code>.</p>
+{whole_category(f"/plugin install {E(cat_plugin)}@{mkt}")}"""),
         ("codex", "Codex", f"""<pre><code>codex plugin marketplace add {E(repo)}
-codex plugin add {E(cat_plugin)}@{E(proj['name'])}</code></pre>
-<p>Endast denna skill (i en Codex-session):</p>
-<pre><code>$skill-installer install https://github.com/{E(repo)}/tree/{E(proj['default_branch'])}/plugins/{E(cat_plugin)}/skills/{E(sid)}</code></pre>"""),
+codex plugin add {target}@{mkt}</code></pre>
+{whole_category(f"codex plugin add {E(cat_plugin)}@{mkt}")}
+<p>Utan plugin, i en Codex-session:</p>
+<pre><code>$skill-installer install {gh_tree}/plugins/{E(cat_plugin)}/skills/{E(sid)}</code></pre>"""),
         ("gemini", "Antigravity och Gemini CLI", f"""<p><strong>Antigravity CLI</strong></p>
-<pre><code>agy plugin install https://github.com/{E(repo)}/tree/{E(proj['default_branch'])}/plugins/{E(cat_plugin)}</code></pre>
-<p>Installerar alla skills i kategorin.{single}</p>
+<pre><code>agy plugin install {gh_tree}/{agy_path}</code></pre>
+{whole_category(f"agy plugin install {gh_tree}/plugins/{E(cat_plugin)}")}
 <p><strong>Gemini CLI</strong> (kräver företagslicens eller betald API-nyckel)</p>
 <pre><code>gemini skills install https://github.com/{E(repo)}.git --path plugins/{E(cat_plugin)}/skills</code></pre>
 <p>Installerar alla skills i kategorin. Lägg till <code>--scope workspace</code> för att installera i aktuellt projekt. Gemini frågar om samtycke när skillen aktiveras.</p>"""),
