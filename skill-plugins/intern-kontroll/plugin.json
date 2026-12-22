@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "intern-kontroll",
-  "version": "0.2.0",
+  "version": "0.2.0+f6a9c520",
   "description": "Riskanalys, intern kontrollplan, kontrollaktiviteter, uppföljning och bedömning av intern kontroll i kommuner, regioner och statliga myndigheter.",
   "author": {
     "name": "Skillverket"

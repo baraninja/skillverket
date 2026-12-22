@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "design-thinking",
-  "version": "0.1.0",
+  "version": "0.1.0+4ac3cd6b",
   "description": "Develop services from how the people affected actually experience them – discover, define, develop and test prototypes – and check that conclusions rest on what was actually observed.",
   "author": {
     "name": "Skillverket"

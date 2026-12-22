@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "complexity-leadership",
-  "version": "0.1.0",
+  "version": "0.1.0+7534cf1f",
   "description": "Analyse where leadership actually happens in an organisation – formally, informally and in the connection between them – separate technical from adaptive challenges and design conditions that let new solutions reach decisions.",
   "author": {
     "name": "Skillverket"

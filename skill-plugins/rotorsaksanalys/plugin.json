@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "rotorsaksanalys",
-  "version": "0.2.0",
+  "version": "0.2.0+b83cafe9",
   "description": "Analysera varför händelser och återkommande problem uppstår, med systemperspektiv, hypotesprövning och åtgärder rangordnade efter styrka.",
   "author": {
     "name": "Skillverket"

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "malgruppsanpassning",
-  "version": "0.2.0",
+  "version": "0.2.0+1fc90f74",
   "description": "Anpassa innehåll till förtroendevalda, invånare, professionella, media, barn, lättläst och andra språk med målgruppsanalys, kanalval och nivåsammanfattningar – och en trohetskontroll som säkrar att fakta och reservationer finns kvar.",
   "author": {
     "name": "Skillverket"

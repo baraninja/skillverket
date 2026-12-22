@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "kostnadsnyttoanalys",
-  "version": "0.1.1",
+  "version": "0.1.1+343c7426",
   "description": "Planera och genomföra samhällsekonomiska kostnadsnyttoanalyser, kostnadseffektivitets- och multikriterieanalyser med nollalternativ, diskontering, känslighetsanalys och fördelningseffekter – utan falsk precision.",
   "author": {
     "name": "Skillverket"

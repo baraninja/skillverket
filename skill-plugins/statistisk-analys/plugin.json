@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "statistisk-analys",
-  "version": "0.1.1",
+  "version": "0.1.1+0e6af50c",
   "description": "Välja, genomföra och tolka statistiska analyser – beskrivning, gruppjämförelser, tidsserier, samband och regression – med effektstorlekar, osäkerhet och korrekt hantering av totalundersökningar, små tal och åldersstandardisering.",
   "author": {
     "name": "Skillverket"

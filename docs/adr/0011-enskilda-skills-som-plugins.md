@@ -6,7 +6,7 @@
 Marketplace erbjuder kategorier och verktygslådor. Den som bara behöver en skill, till exempel `enkatanalys`, måste installera en kategori med 14 skills eller kopiera filer för hand. Då går uppdateringar via klienten förlorade.
 
 ## Beslut
-Bygget genererar en plugin per publik skill i `skill-plugins/<id>/`, i samma format som `plugins/` ([ADR-0003](0003-genererade-plugins-i-repot.md)). Pluginerna läggs till i Claude Codes och Codex marketplace-manifest, efter kategorier och verktygslådor. Namnet är skillens id och versionen är skillens version. Förvaltningsskills får ingen egen plugin. CI kontrollerar att mappen är i synk.
+Bygget genererar en plugin per publik skill i `skill-plugins/<id>/`, i samma format som `plugins/` ([ADR-0003](0003-genererade-plugins-i-repot.md)). Pluginerna läggs till i Claude Codes och Codex marketplace-manifest, efter kategorier och verktygslådor. Namnet är skillens id. Versionen är skillens version följd av en kontrollsumma över den byggda skillmappen, till exempel `0.1.0+889925c0`. Förvaltningsskills får ingen egen plugin. CI kontrollerar att mappen är i synk.
 
 ## Alternativ som förkastades
 - Marketplace-post som pekar direkt på skillmappen (`strict: false`, `skills: ["./"]`): ingen extra kopia, men mönstret är odokumenterat, ger valideringsvarningar i Claude Code och ett tomt manifest i Codex.
@@ -19,4 +19,5 @@ Bygget genererar en plugin per publik skill i `skill-plugins/<id>/`, i samma for
 − Marketplace-listan växer med en post per skill (kategorin `skill` i Claude Code).
 − Fler genererade filer i repot. Git lagrar identiska filer en gång, så historiken växer betydligt mindre än utcheckningen.
 − Den som installerar både en skill och en kategori som innehåller den får skillen två gånger.
-− Ändras bara de gemensamma principerna i `shared/` når ändringen installerade enskilda skills först när skillens version höjs.
++ Ändras de gemensamma filerna som kopieras in i varje skill (principerna, delade skript) får de berörda pluginerna en ny version, även om skillens version är oförändrad. Claude Code (2.1.355) och Codex (0.179.0) provades 2026-12-22 och uppdaterar när bara kontrollsumman ändras, men inte när innehållet ändras med samma version.
+− En ändring i principerna ger en ny version för alla 161 enskilda skills samtidigt.

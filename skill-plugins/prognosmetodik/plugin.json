@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "prognosmetodik",
-  "version": "0.1.1",
+  "version": "0.1.1+57496a42",
   "description": "Göra, granska och kommunicera prognoser och framskrivningar för planering i offentlig sektor med referensprognoser, utvärdering av träffsäkerhet, öppna antaganden och redovisad osäkerhet.",
   "author": {
     "name": "Skillverket"

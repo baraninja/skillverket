@@ -1,6 +1,6 @@
 {
   "name": "problem-specification",
-  "version": "0.1.0",
+  "version": "0.1.0+bcb68e7d",
   "displayName": "Skillverket: Problem Specification (is / is not)",
   "description": "Specify a deviation with unknown cause by setting what is against what is not, drawing out distinctions and changes and testing possible causes against all the facts before the most probable one is verified.",
   "author": {

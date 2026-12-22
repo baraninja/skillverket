@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "first-principles-analyst",
-  "version": "0.1.0",
+  "version": "0.1.0+a32ea6a9",
   "description": "Separate real constraints from habits and assumptions in a process, cost or proposal – and rebuild the solution from what holds.",
   "author": {
     "name": "Skillverket"

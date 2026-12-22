@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "automatiseringsanalys",
-  "version": "0.2.0",
+  "version": "0.2.0+b53e6612",
   "description": "Bedöm vilka processer som lämpar sig för automatisering, välj mellan processdesign, integration, RPA, regelmotor och AI, och pröva ramarna för automatiserat beslutsfattande, nytta, medarbetarpåverkan och uppföljning.",
   "author": {
     "name": "Skillverket"

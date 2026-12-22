@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "risk-och-sarbarhetsanalys",
-  "version": "0.1.0",
+  "version": "0.1.0+5096d14a",
   "description": "Planera, genomföra och granska risk- och sårbarhetsanalyser för kommuner, regioner och statliga myndigheter med aktuellt regelverk, beroende- och förmågeanalys och skydd av känsliga uppgifter.",
   "author": {
     "name": "Skillverket"

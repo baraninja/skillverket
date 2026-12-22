@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "promptdesign",
-  "version": "0.1.0",
+  "version": "0.1.0+0f84887e",
   "description": "Skriv, förbättra och testa prompter, mallar och systeminstruktioner till AI-assistenter – leverantörsneutralt och utan personuppgifter.",
   "author": {
     "name": "Skillverket"

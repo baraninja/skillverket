@@ -29,6 +29,21 @@ def test_en_plugin_per_publik_skill(skills, defs):
         assert d["description"]
 
 
+def test_versionen_foljer_innehallet(tmp_path):
+    """Ändrade gemensamma filer i skillmappen ger ny version även när skillens version är oförändrad."""
+    folder = tmp_path / "s"
+    (folder / "references").mkdir(parents=True)
+    (folder / "SKILL.md").write_text("a", encoding="utf-8")
+    (folder / "references" / "skillverket-principer.md").write_text("principer v1", encoding="utf-8")
+    first = platforms.content_hash(folder)
+    assert first == platforms.content_hash(folder) and len(first) == 8
+    (folder / "references" / "skillverket-principer.md").write_text("principer v2", encoding="utf-8")
+    assert platforms.content_hash(folder) != first
+    (folder / "references" / "skillverket-principer.md").write_text("principer v1", encoding="utf-8")
+    (folder / "references" / "ny.md").write_text("", encoding="utf-8")
+    assert platforms.content_hash(folder) != first
+
+
 def test_namnkrock_med_kategori_eller_verktygslada_stoppar_bygget(skills, defs):
     clash = {"name": defs[0]["skills"][0], "kind": "collection", "internal": False, "skills": []}
     with pytest.raises(ValueError, match="unika"):
@@ -46,8 +61,14 @@ def test_marketplace_poster_pekar_pa_ratt_plugin(skills, defs):
     def files(root):
         return {p.relative_to(root).as_posix(): p.read_bytes() for p in root.rglob("*") if p.is_file()}
 
+    versions = {s.id: s.meta["version"] for s in skills}
+    claude_versions = {p["name"]: p.get("version") for p in claude}
     for d in platforms.skill_plugin_defs(defs, skills):
         sid, dest = d["name"], core.ROOT / platforms.SKILL_PLUGINS_DIR / d["name"]
+        expected = f"{versions[sid]}+{platforms.content_hash(dest / 'skills' / sid)}"
+        assert claude_versions[sid] == expected
+        for manifest in (dest / ".claude-plugin" / "plugin.json", dest / "plugin.json"):
+            assert json.loads(manifest.read_text(encoding="utf-8"))["version"] == expected
         assert [p.name for p in (dest / "skills").iterdir()] == [sid]
         assert files(dest / "skills" / sid) == files(core.ROOT / "plugins" / category[sid] / "skills" / sid)
         readme = (dest / "README.md").read_text(encoding="utf-8")

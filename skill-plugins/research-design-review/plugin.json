@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "research-design-review",
-  "version": "0.1.0",
+  "version": "0.1.0+a589b31c",
   "description": "Review whether a study's design carries its conclusions – design–question fit, the four validity types, qualitative trustworthiness and triangulation.",
   "author": {
     "name": "Skillverket"

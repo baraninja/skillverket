@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ledningssammanfattning",
-  "version": "0.1.0",
+  "version": "0.1.0+c7961cd8",
   "description": "Skriv sammanfattningar på en sida för ledning och förtroendevalda med slutsatsen först, beslut, fakta, alternativ, risker och bevarade förbehåll.",
   "author": {
     "name": "Skillverket"

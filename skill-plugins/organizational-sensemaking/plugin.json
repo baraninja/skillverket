@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "organizational-sensemaking",
-  "version": "0.1.0",
+  "version": "0.1.0+9469d968",
   "description": "Lay out the interpretations different groups make of a crisis or change – which cues they rest on, which stories they find plausible and what would make them change their minds.",
   "author": {
     "name": "Skillverket"

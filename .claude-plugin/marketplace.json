@@ -427,7 +427,7 @@
       "name": "a3-problem-solving",
       "source": "./skill-plugins/a3-problem-solving",
       "description": "Draft, review or coach a one-page A3 that tells the whole story from current condition and causes to countermeasures and follow-up, and use it in dialogue following PDCA.",
-      "version": "0.1.0",
+      "version": "0.1.0+aad6cd74",
       "category": "skill",
       "tags": [
         "method-library",
@@ -438,7 +438,7 @@
       "name": "affisch-och-trycksaksdesign",
       "source": "./skill-plugins/affisch-och-trycksaksdesign",
       "description": "Affischer, flygblad, roll-ups och tredelade foldrar som tryck-PDF med utfall, skär- och falsmärken och inbäddade typsnitt, plus redigerbar PowerPoint, tryckrapport med läsavstånd, kontrast och färgrisker, QR-kod med klartextadress och textversion.",
-      "version": "0.2.0",
+      "version": "0.2.0+e883f5ff",
       "category": "skill",
       "tags": [
         "visual-communication",
@@ -449,7 +449,7 @@
       "name": "ai-agentutvardering",
       "source": "./skill-plugins/ai-agentutvardering",
       "description": "Planera och genomföra utvärderingar av AI-assistenter, RAG-lösningar och AI-agenter med representativa testfall, baslinjer, säkerhets- och biastester, mänsklig bedömning och ärlig statistik.",
-      "version": "0.1.1",
+      "version": "0.1.1+14db1033",
       "category": "skill",
       "tags": [
         "digital-ai",
@@ -460,7 +460,7 @@
       "name": "ai-anvandningsfall",
       "source": "./skill-plugins/ai-anvandningsfall",
       "description": "Analysera och prioritera AI-användningsfall med problemet först – nyttohypotes, data, genomförbarhet, risktriage, rättsliga frågor, kostnader, alternativ utan AI och pilotdesign.",
-      "version": "0.1.1",
+      "version": "0.1.1+8f4e57e7",
       "category": "skill",
       "tags": [
         "digital-ai",
@@ -471,7 +471,7 @@
       "name": "ai-riskbedomning",
       "source": "./skill-plugins/ai-riskbedomning",
       "description": "Preliminär klassning av en AI-användning enligt AI-förordningen och riskbedömning med skadekedjor, riskregister och klassnings-PM som underlag för juridisk prövning.",
-      "version": "0.1.0",
+      "version": "0.1.0+08b9a7e6",
       "category": "skill",
       "tags": [
         "digital-ai",
@@ -482,7 +482,7 @@
       "name": "aldreomsorgsanalys",
       "source": "./skill-plugins/aldreomsorgsanalys",
       "description": "Analysera äldreomsorgens kvalitet, kostnader, personal och framtida behov på aggregerad nivå med Kolada, Öppna jämförelser och Socialstyrelsens brukarundersökning – med rätt jämförelsegrupp och tydliga reservationer.",
-      "version": "0.1.0",
+      "version": "0.1.0+3141b521",
       "category": "skill",
       "tags": [
         "welfare-public-services",
@@ -493,7 +493,7 @@
       "name": "analogical-reasoning",
       "source": "./skill-plugins/analogical-reasoning",
       "description": "Find and test analogies from fields that solved a problem with the same structure, transfer the solution principle, and create new concepts through concept blending.",
-      "version": "0.1.0",
+      "version": "0.1.0+0e79a09f",
       "category": "skill",
       "tags": [
         "method-library",
@@ -504,7 +504,7 @@
       "name": "arbetsmiljoanalys",
       "source": "./skill-plugins/arbetsmiljoanalys",
       "description": "Undersöka arbetsmiljön och göra riskbedömning och handlingsplan enligt AFS 2023:1 och AFS 2023:2 – särskilt inför förändringar – i samverkan med skyddsombud.",
-      "version": "0.1.1",
+      "version": "0.1.1+168e20e2",
       "category": "skill",
       "tags": [
         "hr-workforce",
@@ -515,7 +515,7 @@
       "name": "automatiseringsanalys",
       "source": "./skill-plugins/automatiseringsanalys",
       "description": "Bedöm vilka processer som lämpar sig för automatisering, välj mellan processdesign, integration, RPA, regelmotor och AI, och pröva ramarna för automatiserat beslutsfattande, nytta, medarbetarpåverkan och uppföljning.",
-      "version": "0.2.0",
+      "version": "0.2.0+b53e6612",
       "category": "skill",
       "tags": [
         "digital-ai",
@@ -526,7 +526,7 @@
       "name": "avancerade-diagram",
       "source": "./skill-plugins/avancerade-diagram",
       "description": "Avancerade, publiceringsklara diagram från en JSON-specifikation – sankey, treemap, värmekarta, kalender, befolkningspyramid, solfjäder, scenarier, osäkerhetsintervall, lutnings-, svärm- och rangdiagram, småmultiplar, vattenfall och annoterade linjer – som SVG, fristående interaktiv HTML, PNG och PDF, med integritetskontroller, svensk sifferformatering, tillgängliga färger och alt-text.",
-      "version": "0.1.1",
+      "version": "0.1.1+3f08e895",
       "category": "skill",
       "tags": [
         "visual-communication",
@@ -537,7 +537,7 @@
       "name": "barnkonsekvensanalys",
       "source": "./skill-plugins/barnkonsekvensanalys",
       "description": "Pröva barnets bästa i beslut som berör barn generellt eller som grupp, med barnkonventionens grundprinciper, Barnombudsmannens stegmodell, åldersanpassad delaktighet, konsekvenser för olika grupper av barn och öppen avvägning.",
-      "version": "0.1.1",
+      "version": "0.1.1+807e4e72",
       "category": "skill",
       "tags": [
         "public-administration",
@@ -548,7 +548,7 @@
       "name": "bayesian-reviewer",
       "source": "./skill-plugins/bayesian-reviewer",
       "description": "Judge how much evidence should change an assessment – with base rates, likelihood ratios and natural frequencies, and without false precision.",
-      "version": "0.1.0",
+      "version": "0.1.0+a8b74550",
       "category": "skill",
       "tags": [
         "method-library",
@@ -559,7 +559,7 @@
       "name": "beslutsunderlag",
       "source": "./skill-plugins/beslutsunderlag",
       "description": "Ta fram sakliga beslutsunderlag – tjänsteskrivelser, beslutspromemorior och ledningssammanfattningar – med problem, mål, alternativ inklusive nollalternativ, bedömning, konsekvenser, risker och förslag till beslut.",
-      "version": "0.1.0",
+      "version": "0.1.0+9128418d",
       "category": "skill",
       "tags": [
         "public-administration",
@@ -570,7 +570,7 @@
       "name": "bloom-learning-designer",
       "source": "./skill-plugins/bloom-learning-designer",
       "description": "Writes and reviews learning objectives, activities and assessment using the revised Bloom's taxonomy and constructive alignment.",
-      "version": "0.1.0",
+      "version": "0.1.0+8a1eea64",
       "category": "skill",
       "tags": [
         "method-library",
@@ -581,7 +581,7 @@
       "name": "budgetanalys",
       "source": "./skill-plugins/budgetanalys",
       "description": "Analysera budget mot utfall, förklara avvikelser med volym, pris och kostnadsdrivare, göra helårsprognoser och koppla till balanskrav, resultatreserv och finansiella mål eller till statens anslags- och avgiftsregler.",
-      "version": "0.1.1",
+      "version": "0.1.1+bb28d025",
       "category": "skill",
       "tags": [
         "finance-procurement",
@@ -592,7 +592,7 @@
       "name": "causal-layered-analysis",
       "source": "./skill-plugins/causal-layered-analysis",
       "description": "Analyse an issue in four layers – litany, systemic causes, worldview and myth – and map the pull of the future, the push of the present and the weight of history, to open up other futures and layered actions.",
-      "version": "0.1.0",
+      "version": "0.1.0+01b360fd",
       "category": "skill",
       "tags": [
         "method-library",
@@ -603,7 +603,7 @@
       "name": "causal-reasoning-reviewer",
       "source": "./skill-plugins/causal-reasoning-reviewer",
       "description": "Test whether a claimed causal effect holds up – counterfactual comparison, confounding, reverse causation, selection and regression to the mean – and get wording the evidence supports.",
-      "version": "0.1.0",
+      "version": "0.1.0+71bda1e9",
       "category": "skill",
       "tags": [
         "method-library",
@@ -614,7 +614,7 @@
       "name": "cognitive-bias-reviewer",
       "source": "./skill-plugins/cognitive-bias-reviewer",
       "description": "Review how a decision or recommendation was produced and point out signals that raise the risk of known judgement errors – anchoring, confirmation, over-optimism, sunk costs, groupthink and noise – with concrete process measures.",
-      "version": "0.1.0",
+      "version": "0.1.0+8dd27294",
       "category": "skill",
       "tags": [
         "method-library",
@@ -625,7 +625,7 @@
       "name": "cognitive-load-reviewer",
       "source": "./skill-plugins/cognitive-load-reviewer",
       "description": "Reviews learning materials, instructions and presentations for unnecessary cognitive load and proposes concrete redesigns for novices.",
-      "version": "0.1.0",
+      "version": "0.1.0+f0e5e006",
       "category": "skill",
       "tags": [
         "method-library",
@@ -636,7 +636,7 @@
       "name": "competing-hypotheses-analyst",
       "source": "./skill-plugins/competing-hypotheses-analyst",
       "description": "Compare several explanations in a matrix, judge which evidence really distinguishes them and try to reject hypotheses – with base rates, weighting and an honest account of the method's limits.",
-      "version": "0.1.0",
+      "version": "0.1.0+020a828f",
       "category": "skill",
       "tags": [
         "method-library",
@@ -647,7 +647,7 @@
       "name": "complexity-leadership",
       "source": "./skill-plugins/complexity-leadership",
       "description": "Analyse where leadership actually happens in an organisation – formally, informally and in the connection between them – separate technical from adaptive challenges and design conditions that let new solutions reach decisions.",
-      "version": "0.1.0",
+      "version": "0.1.0+7534cf1f",
       "category": "skill",
       "tags": [
         "method-library",
@@ -658,7 +658,7 @@
       "name": "concept-mapping",
       "source": "./skill-plugins/concept-mapping",
       "description": "Builds, coaches and reviews concept maps in which every labelled link is a testable proposition – as text or Mermaid.",
-      "version": "0.1.0",
+      "version": "0.1.0+9f0f0dbc",
       "category": "skill",
       "tags": [
         "method-library",
@@ -669,7 +669,7 @@
       "name": "conflict-dynamics",
       "source": "./skill-plugins/conflict-dynamics",
       "description": "Understand how far a conflict has escalated, which handling styles the parties use and whether it is constructive or destructive – and choose the right next step and support, from one's own conversation to HR, occupational health and mediation.",
-      "version": "0.1.1",
+      "version": "0.1.1+17e59c5a",
       "category": "skill",
       "tags": [
         "method-library",
@@ -680,7 +680,7 @@
       "name": "consensus-building",
       "source": "./skill-plugins/consensus-building",
       "description": "Design and review processes in which many parties work out an agreement they can all live with – honest about the room to influence, with a clear decision rule, joint fact-finding and democratic accountability left with the decision-makers.",
-      "version": "0.1.0",
+      "version": "0.1.0+368316f9",
       "category": "skill",
       "tags": [
         "method-library",
@@ -691,7 +691,7 @@
       "name": "contribution-analysis",
       "source": "./skill-plugins/contribution-analysis",
       "description": "Build and test theories of change and assess whether an intervention plausibly contributed to results when no comparison group exists – link by link, with rival explanations.",
-      "version": "0.1.0",
+      "version": "0.1.0+bad78a9a",
       "category": "skill",
       "tags": [
         "method-library",
@@ -702,7 +702,7 @@
       "name": "cross-impact-analysis",
       "source": "./skill-plugins/cross-impact-analysis",
       "description": "Judge how trends, events or factors affect one another in a matrix of reasoned ratings – and see which drive the system, which are driven and which combinations hang together.",
-      "version": "0.1.0",
+      "version": "0.1.0+76db76ea",
       "category": "skill",
       "tags": [
         "method-library",
@@ -713,7 +713,7 @@
       "name": "cynefin-analyst",
       "source": "./skill-plugins/cynefin-analyst",
       "description": "Judge part by part whether a situation is clear, complicated, complex, chaotic or confused, and choose the way of working accordingly – established practice, expert analysis, small probes or stabilising action.",
-      "version": "0.1.1",
+      "version": "0.1.1+2cb8d76d",
       "category": "skill",
       "tags": [
         "method-library",
@@ -724,7 +724,7 @@
       "name": "dashboarddesign",
       "source": "./skill-plugins/dashboarddesign",
       "description": "Utformar och bygger dashboards för verksamhetsuppföljning – syfte och målgrupp, urval av nyckeltal, översikt före detalj, nyckeltalsrutor med jämförelse mot mål, föregående period och riket, sparklines, status med symbol och text, filter, uppdateringsrytm och datakvalitet – med ett skript som gör en fristående interaktiv HTML-dashboard och anvisningar för Excel med Copilot.",
-      "version": "0.1.2",
+      "version": "0.1.2+2b665ea0",
       "category": "skill",
       "tags": [
         "visual-communication",
@@ -735,7 +735,7 @@
       "name": "datakvalitetsgranskning",
       "source": "./skill-plugins/datakvalitetsgranskning",
       "description": "Granska om data och statistik duger för en analysfråga – fullständighet, korrekthet, jämförbarhet, bortfall, klassificeringsbyten och röjanderisk – med kvalitetslogg och uttrycklig lämplighetsbedömning.",
-      "version": "0.1.1",
+      "version": "0.1.1+0dfd7efd",
       "category": "skill",
       "tags": [
         "data-statistics",
@@ -746,7 +746,7 @@
       "name": "decision-journal",
       "source": "./skill-plugins/decision-journal",
       "description": "Record decisions, expectations and confidence before outcomes are known, and review decisions afterwards by what was known – not by how they turned out.",
-      "version": "0.1.0",
+      "version": "0.1.0+ac2b948e",
       "category": "skill",
       "tags": [
         "method-library",
@@ -757,7 +757,7 @@
       "name": "decision-tree-analyst",
       "source": "./skill-plugins/decision-tree-analyst",
       "description": "Structure decisions under uncertainty as small decision trees with rough probabilities and values, find what drives the choice and judge whether more investigation is worth its cost and delay.",
-      "version": "0.1.0",
+      "version": "0.1.0+27b86839",
       "category": "skill",
       "tags": [
         "method-library",
@@ -768,7 +768,7 @@
       "name": "deliberate-practice",
       "source": "./skill-plugins/deliberate-practice",
       "description": "Turns \"I want to get better at\" into a practice plan with sub-goals, feedback and progression – and is honest about what the evidence shows.",
-      "version": "0.1.0",
+      "version": "0.1.0+9f3cd1a2",
       "category": "skill",
       "tags": [
         "method-library",
@@ -779,7 +779,7 @@
       "name": "demografisk-analys",
       "source": "./skill-plugins/demografisk-analys",
       "description": "Befolkningsstruktur och förändring för kommuner och regioner – komponentuppdelning, försörjningskvot, åldersgrupper, behovsberäkning för förskola, skola och äldreomsorg och en enkel, genomskinlig kohortkomponentframskrivning med scenarier och jämförelse med SCB:s framskrivningar.",
-      "version": "0.2.0",
+      "version": "0.2.0+7ea93c10",
       "category": "skill",
       "tags": [
         "data-statistics",
@@ -790,7 +790,7 @@
       "name": "design-thinking",
       "source": "./skill-plugins/design-thinking",
       "description": "Develop services from how the people affected actually experience them – discover, define, develop and test prototypes – and check that conclusions rest on what was actually observed.",
-      "version": "0.1.0",
+      "version": "0.1.0+4ac3cd6b",
       "category": "skill",
       "tags": [
         "method-library",
@@ -801,7 +801,7 @@
       "name": "deso-regso-kartor",
       "source": "./skill-plugins/deso-regso-kartor",
       "description": "Kartor och områdesanalyser inom en kommun på SCB:s DeSO och RegSO 2025 – extrakt ur SCB:s öppna GeoPackage med topologibevarande förenkling, kodtolkning med versionskontroll, koroplet med inzoomning, numrerad översiktskarta och röjandeprövning av små tal.",
-      "version": "0.1.1",
+      "version": "0.1.1+e179b7f9",
       "category": "skill",
       "tags": [
         "visual-communication",
@@ -812,7 +812,7 @@
       "name": "difficult-conversation-planning",
       "source": "./skill-plugins/difficult-conversation-planning",
       "description": "Prepare a difficult conversation – what happened, feelings and identity – with an opening both can recognise and questions that let the other tell their story, honestly and without scripts for manipulation.",
-      "version": "0.1.0",
+      "version": "0.1.0+15488537",
       "category": "skill",
       "tags": [
         "method-library",
@@ -823,7 +823,7 @@
       "name": "dokumentanalys",
       "source": "./skill-plugins/dokumentanalys",
       "description": "Analysera styrdokument, protokoll, rapporter och andra texter med innehållsanalys, idéanalys eller argumentationsanalys och spårbara citat med platsangivelse.",
-      "version": "0.1.0",
+      "version": "0.1.0+d4052ab5",
       "category": "skill",
       "tags": [
         "research-analysis",
@@ -834,7 +834,7 @@
       "name": "dokumentdesign",
       "source": "./skill-plugins/dokumentdesign",
       "description": "Professionell och tillgänglig layout för rapporter, visuella beslutsunderlag och Word-mallar – formatmallar, omslag, innehållsförteckning, faktarutor, beslutsrutor, nyckeltal, tabeller och diagram med källor och alt-text – byggd från JSON eller Markdown, med organisationens mall eller grafiska profil, och med strukturgranskning av färdiga dokument.",
-      "version": "0.2.0",
+      "version": "0.2.0+10ef5659",
       "category": "skill",
       "tags": [
         "visual-communication",
@@ -845,7 +845,7 @@
       "name": "double-loop-learning",
       "source": "./skill-plugins/double-loop-learning",
       "description": "Analyse why the same problems return – separate espoused theory from theory-in-use, single loop from double loop, and test the governing variables.",
-      "version": "0.1.0",
+      "version": "0.1.0+e95057a6",
       "category": "skill",
       "tags": [
         "method-library",
@@ -856,7 +856,7 @@
       "name": "effektutvardering",
       "source": "./skill-plugins/effektutvardering",
       "description": "Planera, granska och tolka effektutvärderingar av offentliga insatser med förändringsteori, rätt utvärderingsdesign, prövade antaganden och slutsatser som inte är starkare än designen tillåter.",
-      "version": "0.2.0",
+      "version": "0.2.0+0e15eb2c",
       "category": "skill",
       "tags": [
         "data-statistics",
@@ -867,7 +867,7 @@
       "name": "enkatanalys",
       "source": "./skill-plugins/enkatanalys",
       "description": "Analysera enkätsvar med datatvätt, bortfallsanalys, viktning, korrekt redovisning av Likertfrågor och andelar med osäkerhet samt skydd för små grupper.",
-      "version": "0.1.0",
+      "version": "0.1.0+889925c0",
       "category": "skill",
       "tags": [
         "research-analysis",
@@ -878,7 +878,7 @@
       "name": "enkatkonstruktion",
       "source": "./skill-plugins/enkatkonstruktion",
       "description": "Konstruera och granska enkäter – analysplan, urval, frågeformulering, skalor, test, tillgänglighet, dataskydd och bortfall.",
-      "version": "0.1.1",
+      "version": "0.1.1+c752aad7",
       "category": "skill",
       "tags": [
         "research-analysis",
@@ -889,7 +889,7 @@
       "name": "epistemic-reviewer",
       "source": "./skill-plugins/epistemic-reviewer",
       "description": "Review whether a text's claims are supported by its evidence and whether the certainty of the wording is calibrated – using Toulmin's argument model and calibrated likelihood terms.",
-      "version": "0.1.0",
+      "version": "0.1.0+6f53df07",
       "category": "skill",
       "tags": [
         "method-library",
@@ -900,7 +900,7 @@
       "name": "ethical-reasoning-reviewer",
       "source": "./skill-plugins/ethical-reasoning-reviewer",
       "description": "Structure the ethical deliberation on a decision or proposal using several lenses – consequences, rights and duties, justice, care, virtue and public-sector values – and show where they agree and conflict, without issuing moral or legal verdicts.",
-      "version": "0.1.1",
+      "version": "0.1.1+4db449bf",
       "category": "skill",
       "tags": [
         "method-library",
@@ -911,7 +911,7 @@
       "name": "evidensgradering",
       "source": "./skill-plugins/evidensgradering",
       "description": "Bedöm och redovisa den samlade evidensens tillförlitlighet med GRADE, GRADE-CERQual och alternativ som Oxford CEBM, Maryland SMS och What Works-standarder, och för in den korrekt i beslutsunderlag.",
-      "version": "0.1.0",
+      "version": "0.1.0+74ec5636",
       "category": "skill",
       "tags": [
         "research-analysis",
@@ -922,7 +922,7 @@
       "name": "excel-rapport",
       "source": "./skill-plugins/excel-rapport",
       "description": "Bygger spårbara Excel-rapporter och dashboards för uppföljning – data som Excel-tabell, rapportblad med formler, förändringar, summor, villkorsstyrd formatering, namngivna områden, dashboard med listval och diagram samt blad med källa och kvalitetsnoter – och granskar befintliga arbetsböcker. Saknade värden visas som saknade; pivottabeller, utsnitt och kartdiagram vägleds med steg och Copilot-uppmaningar.",
-      "version": "0.1.1",
+      "version": "0.1.1+90cbcc43",
       "category": "skill",
       "tags": [
         "visual-communication",
@@ -933,7 +933,7 @@
       "name": "faktagranskning",
       "source": "./skill-plugins/faktagranskning",
       "description": "Granska påståenden i rapporter, pressmeddelanden, tal och AI-text mot förstahandskällor med en fast utlåtandeskala och dokumentation per påstående.",
-      "version": "0.1.0",
+      "version": "0.1.0+4ccd850e",
       "category": "skill",
       "tags": [
         "research-analysis",
@@ -944,7 +944,7 @@
       "name": "faktapromemoria",
       "source": "./skill-plugins/faktapromemoria",
       "description": "Skriv korta, neutrala fakta-PM till ledning och förtroendevalda med fråga, kort svar, fakta med källor, osäkerheter och kunskapsluckor – även i Regeringskansliets format för EU-förslag.",
-      "version": "0.1.0",
+      "version": "0.1.0+dccba74c",
       "category": "skill",
       "tags": [
         "research-analysis",
@@ -955,7 +955,7 @@
       "name": "feynman-reviewer",
       "source": "./skill-plugins/feynman-reviewer",
       "description": "Review texts, analyses and charts for clarity, real understanding and intellectual honesty – with concrete rewrites in three modes.",
-      "version": "0.1.1",
+      "version": "0.1.1+d50e5fc8",
       "category": "skill",
       "tags": [
         "method-library",
@@ -966,7 +966,7 @@
       "name": "feynman-tutor",
       "source": "./skill-plugins/feynman-tutor",
       "description": "Coaches learners to explain a concept in their own words, finds the gaps, asks questions and sends them back to the source – without explaining it for them.",
-      "version": "0.1.0",
+      "version": "0.1.0+73241d1f",
       "category": "skill",
       "tags": [
         "method-library",
@@ -977,7 +977,7 @@
       "name": "first-principles-analyst",
       "source": "./skill-plugins/first-principles-analyst",
       "description": "Separate real constraints from habits and assumptions in a process, cost or proposal – and rebuild the solution from what holds.",
-      "version": "0.1.0",
+      "version": "0.1.0+a32ea6a9",
       "category": "skill",
       "tags": [
         "method-library",
@@ -988,7 +988,7 @@
       "name": "forandringsledning",
       "source": "./skill-plugins/forandringsledning",
       "description": "Planera, genomföra och följa upp förändringar i offentlig verksamhet med stöd av implementeringsforskning och svenska krav på samverkan, MBL-förhandling och riskbedömning av arbetsmiljön.",
-      "version": "0.1.0",
+      "version": "0.1.0+8bd6dfd2",
       "category": "skill",
       "tags": [
         "management-operations",
@@ -999,7 +999,7 @@
       "name": "forskningsoversikt",
       "source": "./skill-plugins/forskningsoversikt",
       "description": "Planera och genomföra narrativa, kartläggande och systematiska forskningsöversikter med spårbara källor, kvalitetsgranskning och evidenssyntes.",
-      "version": "0.2.0",
+      "version": "0.2.0+4aca61cc",
       "category": "skill",
       "tags": [
         "research-analysis",
@@ -1010,7 +1010,7 @@
       "name": "grafisk-profil",
       "source": "./skill-plugins/grafisk-profil",
       "description": "Gör organisationens grafiska manual till designtokens i JSON – färger, diagrampalett, typsnitt, typografisk skala, rutnät, logotypregler och tonalitet – kontrollerar kontrast och färgseende, exporterar PowerPoint-tema, Word-mall, CSS, matplotlib-stil och HTML-stilguide och kontrollerar om presentationer, dokument och SVG följer profilen.",
-      "version": "0.2.1",
+      "version": "0.2.1+44e14d60",
       "category": "skill",
       "tags": [
         "visual-communication",
@@ -1021,7 +1021,7 @@
       "name": "hypothesis-design",
       "source": "./skill-plugins/hypothesis-design",
       "description": "Turn expectations and goals into testable, falsifiable hypotheses with measures, direction, a counter-outcome and an analysis plan that separates confirmatory from exploratory analyses.",
-      "version": "0.1.0",
+      "version": "0.1.0+7778f035",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1032,7 +1032,7 @@
       "name": "incentive-analysis",
       "source": "./skill-plugins/incentive-analysis",
       "description": "Analyse what measures, targets, payments and contracts actually reward, the risk of gaming and crowded-out motivation, and principal–agent relationships between purchaser and provider.",
-      "version": "0.1.0",
+      "version": "0.1.0+d2209d5a",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1043,7 +1043,7 @@
       "name": "infografik",
       "source": "./skill-plugins/infografik",
       "description": "Infografik för offentlig sektor – statistik i korthet, whiteboard till ren grafik, förklaringsmodeller, tidslinjer, jämförelser, sammanfattningar på en sida, affischer, piktogram och isometriska översikter – byggd från en JSON-specifikation i ett 12-kolumnsrutnät till SVG och redigerbar PowerPoint, med källa i bilden och varje tal spårbart till underlaget.",
-      "version": "0.2.0",
+      "version": "0.2.0+a7dbd3ff",
       "category": "skill",
       "tags": [
         "visual-communication",
@@ -1054,7 +1054,7 @@
       "name": "informationsklassning",
       "source": "./skill-plugins/informationsklassning",
       "description": "Klassa informationsmängder efter konsekvenser vid brister i konfidentialitet, riktighet och tillgänglighet och koppla klassningen till skyddsåtgärder och riskanalys.",
-      "version": "0.1.0",
+      "version": "0.1.0+78e050bf",
       "category": "skill",
       "tags": [
         "governance-compliance",
@@ -1065,7 +1065,7 @@
       "name": "institutional-analysis",
       "source": "./skill-plugins/institutional-analysis",
       "description": "Analyse how written and actual rules shape interaction around a shared resource or cooperation – with Ostrom's IAD framework, rule types, levels and design principles.",
-      "version": "0.1.0",
+      "version": "0.1.0+7a0b7c9e",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1076,7 +1076,7 @@
       "name": "interaktivt-utbildningsmaterial",
       "source": "./skill-plugins/interaktivt-utbildningsmaterial",
       "description": "Fristående, tillgängliga utbildningsmoduler i en HTML-fil med lärandemål, kunskapsfrågor med återkoppling, förgrenade scenarier, ordlista, källor, framstegsvisning och utskriftsläge med facit – utan nätverkstrafik och utan spårning.",
-      "version": "0.2.0",
+      "version": "0.2.0+b4b5ef45",
       "category": "skill",
       "tags": [
         "visual-communication",
@@ -1087,7 +1087,7 @@
       "name": "intern-kontroll",
       "source": "./skill-plugins/intern-kontroll",
       "description": "Riskanalys, intern kontrollplan, kontrollaktiviteter, uppföljning och bedömning av intern kontroll i kommuner, regioner och statliga myndigheter.",
-      "version": "0.2.0",
+      "version": "0.2.0+f6a9c520",
       "category": "skill",
       "tags": [
         "governance-compliance",
@@ -1098,7 +1098,7 @@
       "name": "internationell-jamforelse",
       "source": "./skill-plugins/internationell-jamforelse",
       "description": "Planera och genomföra internationella jämförelser med motiverat landval, jämförbar statistik, begreppslig likvärdighet, institutionell kontext och prövning av överförbarhet.",
-      "version": "0.1.0",
+      "version": "0.1.0+67a91c8b",
       "category": "skill",
       "tags": [
         "research-analysis",
@@ -1109,7 +1109,7 @@
       "name": "intervjumetodik",
       "source": "./skill-plugins/intervjumetodik",
       "description": "Planera och genomföra kvalitativa intervjuer och fokusgrupper med genomtänkt urval, intervjuguide, informationsbrev, dataskydd och etik, även med barn och personer i utsatt läge.",
-      "version": "0.1.1",
+      "version": "0.1.1+75c1888d",
       "category": "skill",
       "tags": [
         "research-analysis",
@@ -1120,7 +1120,7 @@
       "name": "intressentanalys",
       "source": "./skill-plugins/intressentanalys",
       "description": "Identifiera och analysera intressenter, mandat, målkonflikter och lämplig delaktighet i offentlig sektor – med särskild hänsyn till grupper som sällan hörs, likabehandling och demokratiskt ansvar.",
-      "version": "0.1.1",
+      "version": "0.1.1+fee72b30",
       "category": "skill",
       "tags": [
         "management-operations",
@@ -1131,7 +1131,7 @@
       "name": "investeringsbedomning",
       "source": "./skill-plugins/investeringsbedomning",
       "description": "Behovspröva, kalkylera och prioritera investeringar i kommuner, regioner och myndigheter – driftkonsekvenser, kapitalkostnader, nuvärde, annuitet, pay-back, IRR med förbehåll, känslighet och portfölj.",
-      "version": "0.2.1",
+      "version": "0.2.1+da0acd55",
       "category": "skill",
       "tags": [
         "finance-procurement",
@@ -1142,7 +1142,7 @@
       "name": "jamstalldhetsanalys",
       "source": "./skill-plugins/jamstalldhetsanalys",
       "description": "Analysera om verksamhet, förslag och resursfördelning ger kvinnor och män samma möjligheter, med könsuppdelad statistik, 3R-frågor, intersektionellt perspektiv, jämställdhetsbudgetering och förslag till åtgärder och uppföljning.",
-      "version": "0.1.0",
+      "version": "0.1.0+980d53be",
       "category": "skill",
       "tags": [
         "public-administration",
@@ -1153,7 +1153,7 @@
       "name": "jobs-to-be-done",
       "source": "./skill-plugins/jobs-to-be-done",
       "description": "Understand why people choose, switch or abandon a service by stating the progress they are trying to make in their situation and what drives or blocks a switch.",
-      "version": "0.1.0",
+      "version": "0.1.0+60f0a64b",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1164,7 +1164,7 @@
       "name": "kallkritik",
       "source": "./skill-plugins/kallkritik",
       "description": "Bedöm en källas trovärdighet och användbarhet för ett syfte med klassiska kriterier (äkthet, tid, beroende, tendens), lateral läsning och SIFT.",
-      "version": "0.1.0",
+      "version": "0.1.0+de3bae54",
       "category": "skill",
       "tags": [
         "research-analysis",
@@ -1175,7 +1175,7 @@
       "name": "kartvisualisering",
       "source": "./skill-plugins/kartvisualisering",
       "description": "Tematiska kartor över Sveriges kommuner och län – koropleter, små multiplar, proportionella symboler, flöden och interaktiva HTML-kartor – med kodmatchning, klassindelning, hantering av skyddade värden och integritetsgranskning, byggda på SCB:s gränser i SWEREF 99 TM.",
-      "version": "0.2.0",
+      "version": "0.2.0+6f0a02bb",
       "category": "skill",
       "tags": [
         "visual-communication",
@@ -1186,7 +1186,7 @@
       "name": "klarsprak",
       "source": "./skill-plugins/klarsprak",
       "description": "Granska och skriva om texter från offentlig sektor till klarspråk enligt språklagen och Myndigheternas skrivregler, med spårbar ändringslista och utan att ändra det rättsliga innehållet.",
-      "version": "0.2.0",
+      "version": "0.2.0+2f3e985f",
       "category": "skill",
       "tags": [
         "communication-accessibility",
@@ -1197,7 +1197,7 @@
       "name": "kommunanalys",
       "source": "./skill-plugins/kommunanalys",
       "description": "Jämföra kommuner och regioner med relevanta jämförelsegrupper, nyckeltal, förutsättningar och tidsserier – med korrekt källangivelse och utan missvisande rankningar, i grundläge eller med Kolada- och SCB-verktyg.",
-      "version": "0.1.1",
+      "version": "0.1.1+5ad8b46c",
       "category": "skill",
       "tags": [
         "public-administration",
@@ -1208,7 +1208,7 @@
       "name": "kommunikationsplanering",
       "source": "./skill-plugins/kommunikationsplanering",
       "description": "Ta fram kommunikationsplaner med mål, målgrupper, budskap, kanaler, tidsplan, ansvar och uppföljning, med saklighet, tillgänglighet och offentlighet i fokus.",
-      "version": "0.1.1",
+      "version": "0.1.1+fff69ea2",
       "category": "skill",
       "tags": [
         "communication-accessibility",
@@ -1219,7 +1219,7 @@
       "name": "kompetensforsorjningsanalys",
       "source": "./skill-plugins/kompetensforsorjningsanalys",
       "description": "Analysera nuläge, framtida behov och gap i kompetensförsörjningen och ta fram strategier och scenarier – med aggregerade data och tydliga antaganden.",
-      "version": "0.1.0",
+      "version": "0.1.0+49b3cf41",
       "category": "skill",
       "tags": [
         "hr-workforce",
@@ -1230,7 +1230,7 @@
       "name": "konsekvensanalys",
       "source": "./skill-plugins/konsekvensanalys",
       "description": "Analysera ekonomiska, organisatoriska, rättsliga och fördelningsmässiga konsekvenser av förslag mot ett nollalternativ, och avgöra när formella konsekvensutredningar enligt förordningen (2024:183) eller andra lagkrav gäller.",
-      "version": "0.2.0",
+      "version": "0.2.0+4b582c7d",
       "category": "skill",
       "tags": [
         "public-administration",
@@ -1241,7 +1241,7 @@
       "name": "konsekvensbedomning-dataskydd",
       "source": "./skill-plugins/konsekvensbedomning-dataskydd",
       "description": "Stöd för konsekvensbedömning enligt artikel 35 GDPR – tröskelbedömning, systematisk beskrivning, nödvändighet och proportionalitet, risker, åtgärder och förhandssamråd – där den personuppgiftsansvariga gör bedömningen.",
-      "version": "0.1.1",
+      "version": "0.1.1+2487b0cd",
       "category": "skill",
       "tags": [
         "governance-compliance",
@@ -1252,7 +1252,7 @@
       "name": "kostnadsanalys",
       "source": "./skill-plugins/kostnadsanalys",
       "description": "Räkna fram och förklara vad verksamheter, tjänster, processer och beslut kostar – med rätt kostnadsbegrepp, redovisade fördelningsnycklar, självkostnadskalkyl för taxor, aktivitetsbaserad kalkyl och kontrollerad användning av RS och Kolada.",
-      "version": "0.1.1",
+      "version": "0.1.1+3d509f70",
       "category": "skill",
       "tags": [
         "finance-procurement",
@@ -1263,7 +1263,7 @@
       "name": "kostnadsnyttoanalys",
       "source": "./skill-plugins/kostnadsnyttoanalys",
       "description": "Planera och genomföra samhällsekonomiska kostnadsnyttoanalyser, kostnadseffektivitets- och multikriterieanalyser med nollalternativ, diskontering, känslighetsanalys och fördelningseffekter – utan falsk precision.",
-      "version": "0.1.1",
+      "version": "0.1.1+343c7426",
       "category": "skill",
       "tags": [
         "finance-procurement",
@@ -1274,7 +1274,7 @@
       "name": "kravspecifikation",
       "source": "./skill-plugins/kravspecifikation",
       "description": "Skriva och granska krav i offentlig upphandling – funktions- och tekniska krav, ska- och bör-krav, verifiering, tillgänglighet, informationssäkerhet, dataskydd och AI.",
-      "version": "0.1.0",
+      "version": "0.1.0+817d1aaf",
       "category": "skill",
       "tags": [
         "finance-procurement",
@@ -1285,7 +1285,7 @@
       "name": "lagstiftningsprocess",
       "source": "./skill-plugins/lagstiftningsprocess",
       "description": "Förklara var ett lagförslag befinner sig i kedjan från kommittédirektiv till SFS och ikraftträdande, analysera SOU:er och propositioner och bedöma vad förslagen betyder för kommuner, regioner och myndigheter – utan att förväxla förslag med gällande rätt.",
-      "version": "0.1.1",
+      "version": "0.1.1+6fe0cad2",
       "category": "skill",
       "tags": [
         "public-administration",
@@ -1296,7 +1296,7 @@
       "name": "lateral-thinking",
       "source": "./skill-plugins/lateral-thinking",
       "description": "Break habitual lines of thought with provocations, random entry, challenged assumptions and reverse brainstorming – and turn the raw material into ideas to test.",
-      "version": "0.1.0",
+      "version": "0.1.0+26cd689a",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1307,7 +1307,7 @@
       "name": "lattlast",
       "source": "./skill-plugins/lattlast",
       "description": "Skriva och granska lättläst svenska enligt MTM:s råd – innehåll, ord, meningar, struktur, layout och bilder – med trohetskontroll som säkrar rättigheter och skyldigheter och med test hos läsare.",
-      "version": "0.1.1",
+      "version": "0.1.1+6b093dc6",
       "category": "skill",
       "tags": [
         "communication-accessibility",
@@ -1318,7 +1318,7 @@
       "name": "ledningssammanfattning",
       "source": "./skill-plugins/ledningssammanfattning",
       "description": "Skriv sammanfattningar på en sida för ledning och förtroendevalda med slutsatsen först, beslut, fakta, alternativ, risker och bevarade förbehåll.",
-      "version": "0.1.0",
+      "version": "0.1.0+c7961cd8",
       "category": "skill",
       "tags": [
         "communication-accessibility",
@@ -1329,7 +1329,7 @@
       "name": "malgruppsanpassning",
       "source": "./skill-plugins/malgruppsanpassning",
       "description": "Anpassa innehåll till förtroendevalda, invånare, professionella, media, barn, lättläst och andra språk med målgruppsanalys, kanalval och nivåsammanfattningar – och en trohetskontroll som säkrar att fakta och reservationer finns kvar.",
-      "version": "0.2.0",
+      "version": "0.2.0+1fc90f74",
       "category": "skill",
       "tags": [
         "communication-accessibility",
@@ -1340,7 +1340,7 @@
       "name": "measurement-validity",
       "source": "./skill-plugins/measurement-validity",
       "description": "Test whether a measure, indicator or index supports its intended interpretation and use – content, response processes, structure, relations, consequences, reliability and comparability.",
-      "version": "0.1.0",
+      "version": "0.1.0+97784fc6",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1351,7 +1351,7 @@
       "name": "morphological-analysis",
       "source": "./skill-plugins/morphological-analysis",
       "description": "Structure a many-dimensional problem in a morphological box, assess the consistency of every pair of values and explore the combinations that fit together.",
-      "version": "0.1.0",
+      "version": "0.1.0+77c18679",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1362,7 +1362,7 @@
       "name": "motessammanfattning",
       "source": "./skill-plugins/motessammanfattning",
       "description": "Gör anteckningar och transkript till trogna mötessammanfattningar med beslut, åtgärder, öppna frågor och beslutslogg – och skiljer minnesanteckningar från formella protokoll.",
-      "version": "0.1.0",
+      "version": "0.1.0+51107ec3",
       "category": "skill",
       "tags": [
         "collaboration-productivity",
@@ -1373,7 +1373,7 @@
       "name": "network-governance",
       "source": "./skill-plugins/network-governance",
       "description": "Analyse and design the governance of collaboration between organisations – interdependencies, resources, mandates, which governance form fits the conditions, built-in tensions and how decisions are anchored.",
-      "version": "0.1.0",
+      "version": "0.1.0+2075d996",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1384,7 +1384,7 @@
       "name": "nyckeltalsanalys",
       "source": "./skill-plugins/nyckeltalsanalys",
       "description": "Använda nyckeltal och jämförelser för lärande – granska definitioner, välja jämförelsegrupp, normalisera, läsa kostnad, kvalitet och resultat tillsammans och undvika förhastade slutsatser av rankningar.",
-      "version": "0.1.0",
+      "version": "0.1.0+da492f1d",
       "category": "skill",
       "tags": [
         "data-statistics",
@@ -1395,7 +1395,7 @@
       "name": "nyttorealisering",
       "source": "./skill-plugins/nyttorealisering",
       "description": "Identifiera, specificera och följa upp nyttor och negativa effekter med nyttokedjor, nyttoprofiler, nollmätning och nyttoägare i linjen.",
-      "version": "0.1.1",
+      "version": "0.1.1+fbcc2f20",
       "category": "skill",
       "tags": [
         "management-operations",
@@ -1406,7 +1406,7 @@
       "name": "offentlighet-sekretess",
       "source": "./skill-plugins/offentlighet-sekretess",
       "description": "Strukturerad, preliminär analys inför prövning av begäran om allmän handling – allmän handling enligt TF, sekretess enligt OSL, skaderekvisit, maskering och sekretessbrytande regler – där behörig tjänsteperson eller myndigheten fattar beslut.",
-      "version": "0.2.2",
+      "version": "0.2.2+2851366b",
       "category": "skill",
       "tags": [
         "governance-compliance",
@@ -1417,7 +1417,7 @@
       "name": "omvarldsanalys",
       "source": "./skill-plugins/omvarldsanalys",
       "description": "Planera omvärldsbevakning och analysera trender, drivkrafter, osäkerheter och svaga signaler till konsekvenser för den egna organisationen.",
-      "version": "0.1.0",
+      "version": "0.1.0+96e0b7b3",
       "category": "skill",
       "tags": [
         "research-analysis",
@@ -1428,7 +1428,7 @@
       "name": "ooda-loop",
       "source": "./skill-plugins/ooda-loop",
       "description": "Use Boyd's OODA loop with the emphasis on orientation to test the situational picture in fast-changing situations, find where time is lost and review how an event was handled.",
-      "version": "0.1.0",
+      "version": "0.1.0+3eb0d10a",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1439,7 +1439,7 @@
       "name": "opportunity-cost-analyst",
       "source": "./skill-plugins/opportunity-cost-analyst",
       "description": "Make visible what a decision gives up – what money, staff time, premises and attention would otherwise be used for – and separate forward-looking costs from sunk costs.",
-      "version": "0.1.0",
+      "version": "0.1.0+b4aeb17b",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1450,7 +1450,7 @@
       "name": "organizational-culture-analyst",
       "source": "./skill-plugins/organizational-culture-analyst",
       "description": "Analyse organisational culture with Schein's three levels – artifacts, espoused values and basic assumptions – and test what culture does and does not explain.",
-      "version": "0.1.0",
+      "version": "0.1.0+488930bd",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1461,7 +1461,7 @@
       "name": "organizational-sensemaking",
       "source": "./skill-plugins/organizational-sensemaking",
       "description": "Lay out the interpretations different groups make of a crisis or change – which cues they rest on, which stories they find plausible and what would make them change their minds.",
-      "version": "0.1.0",
+      "version": "0.1.0+9469d968",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1472,7 +1472,7 @@
       "name": "outside-view-analyst",
       "source": "./skill-plugins/outside-view-analyst",
       "description": "Test a budget, timeline or forecast against what actually happened in comparable projects – choose and compare reference classes, use real outcomes and show how much the answer depends on the comparison chosen.",
-      "version": "0.1.0",
+      "version": "0.1.0+b01111ae",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1483,7 +1483,7 @@
       "name": "perspective-rounds",
       "source": "./skill-plugins/perspective-rounds",
       "description": "Structure a meeting or an assessment as perspective rounds – facts, value, risks, feelings, ideas and process, one at a time for everyone – based on de Bono's six-thinking-hats method.",
-      "version": "0.1.0",
+      "version": "0.1.0+3a16ba1c",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1494,7 +1494,7 @@
       "name": "perspective-taking",
       "source": "./skill-plugins/perspective-taking",
       "description": "Understand how citizens, service users, colleagues or counterparts see a situation – turn imagined views into explicit assumptions and test them by asking, since research shows that is more reliable than guessing.",
-      "version": "0.1.0",
+      "version": "0.1.0+bc4588e1",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1505,7 +1505,7 @@
       "name": "popper-reviewer",
       "source": "./skill-plugins/popper-reviewer",
       "description": "Test whether claims, goals and programme theories could be shown wrong, whether the evidence comes from risky predictions, and whether failures are explained away after the fact.",
-      "version": "0.1.0",
+      "version": "0.1.0+53294dc5",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1516,7 +1516,7 @@
       "name": "powerbi-rapportdesign",
       "source": "./skill-plugins/powerbi-rapportdesign",
       "description": "Utformar Power BI-rapporter för offentlig verksamhet – sidstruktur och informationshierarki, val av visuella element, färgtema, tillgänglighet (alt-text, tabbordning, kontrast, högkontrast), DAX-mått för andel, förändring, rullande 12 månader, jämförelse med riket och mål, stjärnschema, radnivåsäkerhet, publicering och prestanda – med skript för rapporttema kontrollerat mot Microsofts temaschema, måttbibliotek i DAX, rapportskiss och ett experimentellt PBIR-skelett.",
-      "version": "0.1.1",
+      "version": "0.1.1+154725a2",
       "category": "skill",
       "tags": [
         "visual-communication",
@@ -1527,7 +1527,7 @@
       "name": "pre-mortem-analyst",
       "source": "./skill-plugins/pre-mortem-analyst",
       "description": "Stress-test a plan before it starts – imagine it has already failed, or ask what would guarantee failure – and turn the answers into changes, owners and warning signs.",
-      "version": "0.1.0",
+      "version": "0.1.0+65c6f166",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1538,7 +1538,7 @@
       "name": "presentationsdesign",
       "source": "./skill-plugins/presentationsdesign",
       "description": "Från underlag och syfte till storyline, budskapsrubriker och en färdig, redigerbar PowerPoint i 16:9 – med riktiga former, inbyggda diagram, tabeller, ikoner, talarmanus, källrader, länkad dagordning, övergångar och animationer – i nio designuttryck från stram nämndpresentation till keynote.",
-      "version": "0.1.0",
+      "version": "0.1.0+ad37445a",
       "category": "skill",
       "tags": [
         "visual-communication",
@@ -1549,7 +1549,7 @@
       "name": "presentationsforbattring",
       "source": "./skill-plugins/presentationsforbattring",
       "description": "Analyserar en befintlig PowerPoint bild för bild – textmängd, teckenstorlek, typsnitt, färger, kontrast, alt-text, rubriker, överlapp, läsordning och mallrester – ger en prioriterad åtgärdslista, gör säkra automatiska rättningar i en ny fil och leder omarbetningen till budskapsrubriker och tydligare bilder via ett specifikationsutkast.",
-      "version": "0.2.1",
+      "version": "0.2.1+60e56942",
       "category": "skill",
       "tags": [
         "visual-communication",
@@ -1560,7 +1560,7 @@
       "name": "principled-negotiation",
       "source": "./skill-plugins/principled-negotiation",
       "description": "Prepare and review negotiations with principled negotiation – interests behind positions, BATNA, the zone of possible agreement (ZOPA), options for mutual gain and objective criteria – honestly and within mandate and law.",
-      "version": "0.1.0",
+      "version": "0.1.0+4ed0134d",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1571,7 +1571,7 @@
       "name": "prioriteringsmatris",
       "source": "./skill-plugins/prioriteringsmatris",
       "description": "Transparent prioritering med matriser, MoSCoW, kriteriebaserad poängsättning och multikriterieanalys, med känslighetsanalys och utan falsk precision.",
-      "version": "0.2.0",
+      "version": "0.2.0+5e626dfa",
       "category": "skill",
       "tags": [
         "management-operations",
@@ -1582,7 +1582,7 @@
       "name": "problem-framing",
       "source": "./skill-plugins/problem-framing",
       "description": "Frame and test what the problem actually is before a solution is chosen – with problem statements, alternative frames, problem and objectives trees, analysis of problem representations and diagnosis of wicked problems.",
-      "version": "0.1.0",
+      "version": "0.1.0+ee58d00c",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1593,7 +1593,7 @@
       "name": "problem-specification",
       "source": "./skill-plugins/problem-specification",
       "description": "Specify a deviation with unknown cause by setting what is against what is not, drawing out distinctions and changes and testing possible causes against all the facts before the most probable one is verified.",
-      "version": "0.1.0",
+      "version": "0.1.0+bcb68e7d",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1604,7 +1604,7 @@
       "name": "processkartlaggning",
       "source": "./skill-plugins/processkartlaggning",
       "description": "Kartlägga och analysera verksamhetsprocesser med SIPOC, simbanor, RACI och tidsmått, och ta fram önskat läge och en förbättringslogg med hänsyn till rättssäkerhet.",
-      "version": "0.1.1",
+      "version": "0.1.1+1a502960",
       "category": "skill",
       "tags": [
         "management-operations",
@@ -1615,7 +1615,7 @@
       "name": "prognosmetodik",
       "source": "./skill-plugins/prognosmetodik",
       "description": "Göra, granska och kommunicera prognoser och framskrivningar för planering i offentlig sektor med referensprognoser, utvärdering av träffsäkerhet, öppna antaganden och redovisad osäkerhet.",
-      "version": "0.1.1",
+      "version": "0.1.1+57496a42",
       "category": "skill",
       "tags": [
         "data-statistics",
@@ -1626,7 +1626,7 @@
       "name": "projektplanering",
       "source": "./skill-plugins/projektplanering",
       "description": "Ta fram projektdirektiv och projektplaner med effekt- och projektmål, avgränsning, WBS, tidplan, budget, organisation, risker och överlämning till linjen.",
-      "version": "0.1.1",
+      "version": "0.1.1+292bbd17",
       "category": "skill",
       "tags": [
         "management-operations",
@@ -1637,7 +1637,7 @@
       "name": "promptdesign",
       "source": "./skill-plugins/promptdesign",
       "description": "Skriv, förbättra och testa prompter, mallar och systeminstruktioner till AI-assistenter – leverantörsneutralt och utan personuppgifter.",
-      "version": "0.1.0",
+      "version": "0.1.0+0f84887e",
       "category": "skill",
       "tags": [
         "digital-ai",
@@ -1648,7 +1648,7 @@
       "name": "psychological-safety",
       "source": "./skill-plugins/psychological-safety",
       "description": "Analyse which conditions in a team make it risky or safe to ask, disagree and report errors – and plan concrete leader behaviours and routines with follow-up.",
-      "version": "0.1.0",
+      "version": "0.1.0+bd48b68c",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1659,7 +1659,7 @@
       "name": "rapportskrivning",
       "source": "./skill-plugins/rapportskrivning",
       "description": "Strukturera, skriva och granska rapporter med tydlig åtskillnad mellan resultat, tolkning och rekommendation, enligt Myndigheternas skrivregler och klarspråk.",
-      "version": "0.1.2",
+      "version": "0.1.2+8e54bfc5",
       "category": "skill",
       "tags": [
         "communication-accessibility",
@@ -1670,7 +1670,7 @@
       "name": "realist-evaluation",
       "source": "./skill-plugins/realist-evaluation",
       "description": "Plan, conduct and appraise realist evaluations and syntheses – what works for whom, in what circumstances and how, using context–mechanism–outcome.",
-      "version": "0.1.0",
+      "version": "0.1.0+a414da54",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1681,7 +1681,7 @@
       "name": "red-team-reviewer",
       "source": "./skill-plugins/red-team-reviewer",
       "description": "Subject a plan, strategy or proposal to structured adversarial challenge – assumptions check, devil's advocacy, counter-plan and actor perspectives – and get ranked weaknesses, what holds up and concrete fixes.",
-      "version": "0.1.0",
+      "version": "0.1.0+270ce02f",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1692,7 +1692,7 @@
       "name": "reflective-practice",
       "source": "./skill-plugins/reflective-practice",
       "description": "Guides structured reflection on a work situation – from description and feelings to analysis and a concrete plan – and designs peer supervision sessions.",
-      "version": "0.1.0",
+      "version": "0.1.0+f995955b",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1703,7 +1703,7 @@
       "name": "rekryteringsprofil",
       "source": "./skill-plugins/rekryteringsprofil",
       "description": "Metodstöd för kravprofil, strukturerade intervjuer, bedömningsmall och referenstagning i offentlig sektor – sakligt, icke-diskriminerande och utan att AI bedömer verkliga sökande.",
-      "version": "0.1.0",
+      "version": "0.1.0+19817632",
       "category": "skill",
       "tags": [
         "hr-workforce",
@@ -1714,7 +1714,7 @@
       "name": "remissammanstallning",
       "source": "./skill-plugins/remissammanstallning",
       "description": "Sammanställa många remissvar med remissregister, kodning per förslag, tematisk analys av argument, ordagranna citat och full spårbarhet – utan att förväxla antal med vikt.",
-      "version": "0.1.0",
+      "version": "0.1.0+63c96438",
       "category": "skill",
       "tags": [
         "public-administration",
@@ -1725,7 +1725,7 @@
       "name": "remissvar",
       "source": "./skill-plugins/remissvar",
       "description": "Skriva tydliga remissvar med disposition efter remissunderlaget, ställningstaganden som organisationen själv fastställer, konkreta konsekvenser och en hållbar beslutsprocess.",
-      "version": "0.1.0",
+      "version": "0.1.0+2e86cdf5",
       "category": "skill",
       "tags": [
         "public-administration",
@@ -1736,7 +1736,7 @@
       "name": "replication-reviewer",
       "source": "./skill-plugins/replication-reviewer",
       "description": "Judge how much weight a research finding can bear – separate reproducibility, robustness and replicability, check warning signs and weigh replications.",
-      "version": "0.1.0",
+      "version": "0.1.0+8c041bee",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1747,7 +1747,7 @@
       "name": "research-design-review",
       "source": "./skill-plugins/research-design-review",
       "description": "Review whether a study's design carries its conclusions – design–question fit, the four validity types, qualitative trustworthiness and triangulation.",
-      "version": "0.1.0",
+      "version": "0.1.0+a589b31c",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1758,7 +1758,7 @@
       "name": "retrieval-practice",
       "source": "./skill-plugins/retrieval-practice",
       "description": "Turns learning material into low-stakes questions with feedback and a spaced review schedule – instead of rereading.",
-      "version": "0.1.0",
+      "version": "0.1.0+d010ccd4",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1769,7 +1769,7 @@
       "name": "reversibility-analyst",
       "source": "./skill-plugins/reversibility-analyst",
       "description": "Judge how hard it is to back out of a decision – for the organisation and for those affected – and fit analysis, consultation and design to the answer.",
-      "version": "0.1.0",
+      "version": "0.1.0+530fdeae",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1780,7 +1780,7 @@
       "name": "risk-och-sarbarhetsanalys",
       "source": "./skill-plugins/risk-och-sarbarhetsanalys",
       "description": "Planera, genomföra och granska risk- och sårbarhetsanalyser för kommuner, regioner och statliga myndigheter med aktuellt regelverk, beroende- och förmågeanalys och skydd av känsliga uppgifter.",
-      "version": "0.1.0",
+      "version": "0.1.0+5096d14a",
       "category": "skill",
       "tags": [
         "welfare-public-services",
@@ -1791,7 +1791,7 @@
       "name": "riskanalys",
       "source": "./skill-plugins/riskanalys",
       "description": "Identifiera, analysera, värdera och hantera risker i offentlig verksamhet med definierade verbala skalor, orsaks- och konsekvensanalys, kontroller, riskägare och uppföljning – utan falsk numerisk precision.",
-      "version": "0.1.2",
+      "version": "0.1.2+915fd772",
       "category": "skill",
       "tags": [
         "management-operations",
@@ -1802,7 +1802,7 @@
       "name": "robust-decision-making",
       "source": "./skill-plugins/robust-decision-making",
       "description": "Stress-test strategies across many possible futures, find when they fail, make them adaptive with signposts and triggers, and compare options without probabilities using a regret table.",
-      "version": "0.1.0",
+      "version": "0.1.0+61045764",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1813,7 +1813,7 @@
       "name": "rojanderiskbedomning",
       "source": "./skill-plugins/rojanderiskbedomning",
       "description": "Upptäcka och minska risken att tabeller, diagram, kartor och mikrodata röjer uppgifter om enskilda, och dokumentera kontrollen som underlag för sekretess- och dataskyddsbeslut.",
-      "version": "0.1.1",
+      "version": "0.1.1+eba2f3e3",
       "category": "skill",
       "tags": [
         "data-statistics",
@@ -1824,7 +1824,7 @@
       "name": "rotorsaksanalys",
       "source": "./skill-plugins/rotorsaksanalys",
       "description": "Analysera varför händelser och återkommande problem uppstår, med systemperspektiv, hypotesprövning och åtgärder rangordnade efter styrka.",
-      "version": "0.2.0",
+      "version": "0.2.0+b83cafe9",
       "category": "skill",
       "tags": [
         "management-operations",
@@ -1835,7 +1835,7 @@
       "name": "scamper",
       "source": "./skill-plugins/scamper",
       "description": "Generate improvement ideas for an existing service, process or product with the SCAMPER questions and select the best in a separate step.",
-      "version": "0.1.0",
+      "version": "0.1.0+d4af217d",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1846,7 +1846,7 @@
       "name": "scenarioanalys",
       "source": "./skill-plugins/scenarioanalys",
       "description": "Ta fram explorativa och normativa scenarier med scenariokors, berättelser, backcasting och vindtunneltest – utan att presentera dem som prognoser.",
-      "version": "0.2.0",
+      "version": "0.2.0+cbfe8c14",
       "category": "skill",
       "tags": [
         "research-analysis",
@@ -1857,7 +1857,7 @@
       "name": "second-order-thinker",
       "source": "./skill-plugins/second-order-thinker",
       "description": "Trace the consequences of a decision, target or trend beyond the first effect – with consequence chains or a futures wheel – and build in adjustments and monitoring before the decision is taken.",
-      "version": "0.1.0",
+      "version": "0.1.0+ca581016",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1868,7 +1868,7 @@
       "name": "sensitivity-analysis",
       "source": "./skill-plugins/sensitivity-analysis",
       "description": "Test how robust an appraisal, ranking or forecast is – tornado diagrams, switching values, scenarios and global sensitivity analysis.",
-      "version": "0.1.0",
+      "version": "0.1.0+d4411c46",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1879,7 +1879,7 @@
       "name": "sjukfranvaroanalys",
       "source": "./skill-plugins/sjukfranvaroanalys",
       "description": "Mäta, redovisa och analysera sjukfrånvaro på gruppnivå enligt lagkraven för årsredovisning, med jämförelser, orsaksanalys kopplad till arbetsmiljön och åtgärder – utan individdata.",
-      "version": "0.1.0",
+      "version": "0.1.0+bed4281e",
       "category": "skill",
       "tags": [
         "hr-workforce",
@@ -1890,7 +1890,7 @@
       "name": "skolresultatanalys",
       "source": "./skill-plugins/skolresultatanalys",
       "description": "Analysera meritvärde, behörighet, betyg, nationella prov och Salsa på skolenhets- och huvudmannanivå som underlag för systematiskt kvalitetsarbete – med hänsyn till små kohorter, betygsättning och nytt betygssystem.",
-      "version": "0.1.0",
+      "version": "0.1.0+8b9beaf5",
       "category": "skill",
       "tags": [
         "welfare-public-services",
@@ -1901,7 +1901,7 @@
       "name": "socratic-challenger",
       "source": "./skill-plugins/socratic-challenger",
       "description": "Test an idea, plan or conclusion with Socratic questions about concepts, assumptions, evidence, viewpoints and consequences – as a dialogue, question map or quick challenge.",
-      "version": "0.1.0",
+      "version": "0.1.0+90068c6f",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1912,7 +1912,7 @@
       "name": "statistikvisualisering",
       "source": "./skill-plugins/statistikvisualisering",
       "description": "Välja, utforma och granska diagram och tabeller för statistik så att budskapet är tydligt, siffrorna inte förvrängs och alla kan ta del av dem.",
-      "version": "0.1.2",
+      "version": "0.1.2+ab23f0df",
       "category": "skill",
       "tags": [
         "data-statistics",
@@ -1923,7 +1923,7 @@
       "name": "statistisk-analys",
       "source": "./skill-plugins/statistisk-analys",
       "description": "Välja, genomföra och tolka statistiska analyser – beskrivning, gruppjämförelser, tidsserier, samband och regression – med effektstorlekar, osäkerhet och korrekt hantering av totalundersökningar, små tal och åldersstandardisering.",
-      "version": "0.1.1",
+      "version": "0.1.1+0e6af50c",
       "category": "skill",
       "tags": [
         "data-statistics",
@@ -1934,7 +1934,7 @@
       "name": "steelman-reviewer",
       "source": "./skill-plugins/steelman-reviewer",
       "description": "Restate an opponent's or critic's position in its strongest fair form before answering it – clearly separating what they say from reconstruction – and find the questions the disagreement really turns on.",
-      "version": "0.1.0",
+      "version": "0.1.0+6f748ef4",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1945,7 +1945,7 @@
       "name": "strategic-assumption-testing",
       "source": "./skill-plugins/strategic-assumption-testing",
       "description": "Surface and test the assumptions a strategy or plan rests on, and turn the important, vulnerable ones into signposts, shaping actions and hedges.",
-      "version": "0.1.0",
+      "version": "0.1.0+5ca42db7",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1956,7 +1956,7 @@
       "name": "street-level-bureaucracy",
       "source": "./skill-plugins/street-level-bureaucracy",
       "description": "Analyse how policy and rules are made where frontline staff meet citizens – discretion, coping strategies, rationing and equal treatment.",
-      "version": "0.1.0",
+      "version": "0.1.0+a44477a4",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1967,7 +1967,7 @@
       "name": "svenska-datakallor",
       "source": "./skill-plugins/svenska-datakallor",
       "description": "Vägvisare till svenska offentliga datakällor – vad de innehåller, nivå, uppdatering, definitioner, sekretess och hur data hämtas spårbart med eller utan API- och MCP-verktyg.",
-      "version": "0.1.1",
+      "version": "0.1.1+7729a970",
       "category": "skill",
       "tags": [
         "data-statistics",
@@ -1978,7 +1978,7 @@
       "name": "systems-thinker",
       "source": "./skill-plugins/systems-thinker",
       "description": "Map the stocks, flows, feedback loops and delays behind a recurring problem and assess where an intervention really changes how the system behaves.",
-      "version": "0.1.0",
+      "version": "0.1.0+55239b8d",
       "category": "skill",
       "tags": [
         "method-library",
@@ -1989,7 +1989,7 @@
       "name": "teach-back",
       "source": "./skill-plugins/teach-back",
       "description": "Helps staff check that citizens, patients and others have understood important information – by asking for a restatement in their own words and re-explaining when needed.",
-      "version": "0.1.0",
+      "version": "0.1.0+7383108f",
       "category": "skill",
       "tags": [
         "method-library",
@@ -2000,7 +2000,7 @@
       "name": "tematisk-analys",
       "source": "./skill-plugins/tematisk-analys",
       "description": "Tematisk analys av intervjuer, fritextsvar, remissvar och dokument med kodbok, granskade teman, avvikande fall och spårbarhet från data till slutsats.",
-      "version": "0.1.0",
+      "version": "0.1.0+cf6ce160",
       "category": "skill",
       "tags": [
         "research-analysis",
@@ -2011,7 +2011,7 @@
       "name": "theory-of-constraints",
       "source": "./skill-plugins/theory-of-constraints",
       "description": "Find the constraint that limits the whole flow and improve it first with the five focusing steps – exploit, subordinate, elevate and repeat.",
-      "version": "0.1.0",
+      "version": "0.1.0+4d34e9d2",
       "category": "skill",
       "tags": [
         "method-library",
@@ -2022,7 +2022,7 @@
       "name": "three-horizons",
       "source": "./skill-plugins/three-horizons",
       "description": "Map a transformation as three coexisting patterns – today's system, the emerging one and the innovations in between – and turn the map into what to keep, phase out, protect and scale up.",
-      "version": "0.1.0",
+      "version": "0.1.0+190bb86b",
       "category": "skill",
       "tags": [
         "method-library",
@@ -2033,7 +2033,7 @@
       "name": "tillganglighetsgranskning",
       "source": "./skill-plugins/tillganglighetsgranskning",
       "description": "Granska dokument, webbinnehåll och presentationer mot WCAG 2.2 A/AA, EN 301 549 och DOS-lagen och leverera en fyndtabell med kriterium, allvarlighet, plats och åtgärd – med tydlig redovisning av vad som kräver verktyg och test med hjälpmedel.",
-      "version": "0.1.2",
+      "version": "0.1.2+83423b49",
       "category": "skill",
       "tags": [
         "communication-accessibility",
@@ -2044,7 +2044,7 @@
       "name": "tillganglighetskartor",
       "source": "./skill-plugins/tillganglighetskartor",
       "description": "Avstånd och restid till närmaste service, avståndszoner och befolkningsviktad täckning för kommuner – fågelvägen eller kortaste väg i ett vägnät som användaren tillhandahåller, befolkning per km-ruta eller DeSO, med metodnot, kanteffekter och licenser för SCB, Trafiklab, Lantmäteriet och OpenStreetMap.",
-      "version": "0.1.1",
+      "version": "0.1.1+3b37e1fe",
       "category": "skill",
       "tags": [
         "visual-communication",
@@ -2055,7 +2055,7 @@
       "name": "tjansteskrivelse",
       "source": "./skill-plugins/tjansteskrivelse",
       "description": "Skriva och granska tjänsteskrivelser och nämndunderlag i kommuner och regioner med exakta beslutssatser, saklig bedömning, proportionerliga konsekvensavsnitt och kontroll av beredning, jäv och delegation.",
-      "version": "0.2.2",
+      "version": "0.2.2+ee55fb25",
       "category": "skill",
       "tags": [
         "public-administration",
@@ -2066,7 +2066,7 @@
       "name": "transfer-of-learning",
       "source": "./skill-plugins/transfer-of-learning",
       "description": "Plans and diagnoses whether training and teaching are actually used in new situations – through design, learner conditions and the work environment.",
-      "version": "0.1.0",
+      "version": "0.1.0+53972e16",
       "category": "skill",
       "tags": [
         "method-library",
@@ -2077,7 +2077,7 @@
       "name": "triz",
       "source": "./skill-plugins/triz",
       "description": "Solve problems stuck in a trade-off by stating the contradiction, aiming at an ideal final result and trying separation and inventive principles.",
-      "version": "0.1.0",
+      "version": "0.1.0+ba79f1ef",
       "category": "skill",
       "tags": [
         "method-library",
@@ -2088,7 +2088,7 @@
       "name": "upphandlingsforberedelse",
       "source": "./skill-plugins/upphandlingsforberedelse",
       "description": "Förbereda offentlig upphandling – behovsanalys, värdeberäkning, val av förfarande enligt LOU, marknadsdialog, hållbarhet, risker, tidsplan och dokumentstruktur.",
-      "version": "0.1.1",
+      "version": "0.1.1+9ffbe96e",
       "category": "skill",
       "tags": [
         "finance-procurement",
@@ -2099,7 +2099,7 @@
       "name": "utredningsmetodik",
       "source": "./skill-plugins/utredningsmetodik",
       "description": "Planera och genomföra en utredning i offentlig sektor – uppdragstolkning, problemträd, utredningsfrågor, metodval, förankring, analys, förslag och rapportdisposition.",
-      "version": "0.1.2",
+      "version": "0.1.2+e78f4a3c",
       "category": "skill",
       "tags": [
         "research-analysis",
@@ -2110,7 +2110,7 @@
       "name": "verksamhetsplanering",
       "source": "./skill-plugins/verksamhetsplanering",
       "description": "Bryta ned politiska mål eller regleringsbrev till en verksamhetsplan med få prioriteringar, aktiviteter, ansvar, resurser, indikatorer, risker och delaktighet för medarbetare.",
-      "version": "0.2.0",
+      "version": "0.2.0+58fd67e7",
       "category": "skill",
       "tags": [
         "public-administration",
@@ -2121,7 +2121,7 @@
       "name": "verksamhetsuppfoljning",
       "source": "./skill-plugins/verksamhetsuppfoljning",
       "description": "Följa upp mål och verksamhet med resultatkedja, få och relevanta mått, ärlig analys av utfall, kvalitativ och dialogbaserad uppföljning och rapportering i delårsrapport, årsredovisning och verksamhetsberättelse.",
-      "version": "0.1.1",
+      "version": "0.1.1+7eed6a6a",
       "category": "skill",
       "tags": [
         "public-administration",
@@ -2132,7 +2132,7 @@
       "name": "visuell-granskning",
       "source": "./skill-plugins/visuell-granskning",
       "description": "Granskar presentationer, diagram, kartor, dokument, dashboards och infografik – layout, typografi, kontrast, tillgänglighet, konsekvens, grafisk profil, statistisk korrekthet och siffror mot källan – med skript, rendering och prioriterade åtgärder.",
-      "version": "0.2.0",
+      "version": "0.2.0+937ef402",
       "category": "skill",
       "tags": [
         "visual-communication",
@@ -2143,7 +2143,7 @@
       "name": "visuell-kommunikationsstrategi",
       "source": "./skill-plugins/visuell-kommunikationsstrategi",
       "description": "Planerar den visuella delen av offentlig kommunikation – kedjan budskap, målgrupp, kanal och visuellt uttryck, val bland de nio designuttrycken, enhetlighet mellan kanaler, tillgänglighet och klarspråk i bild, bildetik (AI-genererade bilder och märkning, representation, samtycke, rättigheter) och grafisk profil i praktiken – med mall och skript för en visuell brief i HTML med uttrycksjämförelse, moodboard och granskning.",
-      "version": "0.1.1",
+      "version": "0.1.1+8daf7427",
       "category": "skill",
       "tags": [
         "visual-communication",
@@ -2154,7 +2154,7 @@
       "name": "visuella-diagram",
       "source": "./skill-plugins/visuella-diagram",
       "description": "Strukturdiagram för offentlig sektor – simbanor (BPMN-lite), flöden, organisationsscheman, beslutsträd, makt/intresse-matriser, ekosystemkartor, kundresor, tjänstekartor, orsaksloopar, Gantt-scheman och färdplaner med svenska datum, beroendenätverk och RACI – med automatisk layout, överlappskontroll och export till SVG, draw.io, Mermaid och redigerbar PowerPoint.",
-      "version": "0.2.0",
+      "version": "0.2.0+dcb35187",
       "category": "skill",
       "tags": [
         "visual-communication",
@@ -2165,7 +2165,7 @@
       "name": "visuellt-workshopmaterial",
       "source": "./skill-plugins/visuellt-workshopmaterial",
       "description": "Arbetsblad och canvas i A3/A4 (intressentkarta, påverkan–intresse, kundresa, prioriteringsmatris, SWOT, retro, egna fyrfält), prickröstningstavlor och facilitatorsbilder som utskriftsfärdig PDF, SVG, redigerbar PowerPoint och draw.io för digitala whiteboards.",
-      "version": "0.2.0",
+      "version": "0.2.0+45becd07",
       "category": "skill",
       "tags": [
         "visual-communication",
@@ -2176,7 +2176,7 @@
       "name": "webbpresentation",
       "source": "./skill-plugins/webbpresentation",
       "description": "Presentationer och datadrivna berättelser som en fristående HTML-fil – helskärmsbildspel med tangentbords- och pekstyrning, översikt, talarvy, stegvis visning, räknande nyckeltal, SVG-diagram och PDF-utskrift, eller scrollytelling där ett klistrat diagram byter tillstånd när läsaren rullar. Inga externa beroenden; följer reducerad rörelse och WCAG 2.2.",
-      "version": "0.2.0",
+      "version": "0.2.0+131bd9e9",
       "category": "skill",
       "tags": [
         "visual-communication",
@@ -2187,7 +2187,7 @@
       "name": "workshopdesign",
       "source": "./skill-plugins/workshopdesign",
       "description": "Planera workshoppar för offentlig sektor med tydligt syfte, resultat och beslutsmandat, agenda minut för minut, deltagarfrämjande metoder, prioritering, tillgänglighet och uppföljning – fysiskt, digitalt eller hybrid.",
-      "version": "0.1.1",
+      "version": "0.1.1+af666aef",
       "category": "skill",
       "tags": [
         "collaboration-productivity",

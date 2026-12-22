@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "hypothesis-design",
-  "version": "0.1.0",
+  "version": "0.1.0+7778f035",
   "description": "Turn expectations and goals into testable, falsifiable hypotheses with measures, direction, a counter-outcome and an analysis plan that separates confirmatory from exploratory analyses.",
   "author": {
     "name": "Skillverket"

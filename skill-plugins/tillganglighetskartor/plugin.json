@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tillganglighetskartor",
-  "version": "0.1.1",
+  "version": "0.1.1+3b37e1fe",
   "description": "Avstånd och restid till närmaste service, avståndszoner och befolkningsviktad täckning för kommuner – fågelvägen eller kortaste väg i ett vägnät som användaren tillhandahåller, befolkning per km-ruta eller DeSO, med metodnot, kanteffekter och licenser för SCB, Trafiklab, Lantmäteriet och OpenStreetMap.",
   "author": {
     "name": "Skillverket"

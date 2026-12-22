@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "forskningsoversikt",
-  "version": "0.2.0",
+  "version": "0.2.0+4aca61cc",
   "description": "Planera och genomföra narrativa, kartläggande och systematiska forskningsöversikter med spårbara källor, kvalitetsgranskning och evidenssyntes.",
   "author": {
     "name": "Skillverket"

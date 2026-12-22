@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "verksamhetsplanering",
-  "version": "0.2.0",
+  "version": "0.2.0+58fd67e7",
   "description": "Bryta ned politiska mål eller regleringsbrev till en verksamhetsplan med få prioriteringar, aktiviteter, ansvar, resurser, indikatorer, risker och delaktighet för medarbetare.",
   "author": {
     "name": "Skillverket"

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "effektutvardering",
-  "version": "0.2.0",
+  "version": "0.2.0+0e15eb2c",
   "description": "Planera, granska och tolka effektutvärderingar av offentliga insatser med förändringsteori, rätt utvärderingsdesign, prövade antaganden och slutsatser som inte är starkare än designen tillåter.",
   "author": {
     "name": "Skillverket"

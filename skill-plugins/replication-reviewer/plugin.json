@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "replication-reviewer",
-  "version": "0.1.0",
+  "version": "0.1.0+8c041bee",
   "description": "Judge how much weight a research finding can bear – separate reproducibility, robustness and replicability, check warning signs and weigh replications.",
   "author": {
     "name": "Skillverket"

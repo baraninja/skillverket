@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "strategic-assumption-testing",
-  "version": "0.1.0",
+  "version": "0.1.0+5ca42db7",
   "description": "Surface and test the assumptions a strategy or plan rests on, and turn the important, vulnerable ones into signposts, shaping actions and hedges.",
   "author": {
     "name": "Skillverket"

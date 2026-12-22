@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "visuell-granskning",
-  "version": "0.2.0",
+  "version": "0.2.0+937ef402",
   "description": "Granskar presentationer, diagram, kartor, dokument, dashboards och infografik – layout, typografi, kontrast, tillgänglighet, konsekvens, grafisk profil, statistisk korrekthet och siffror mot källan – med skript, rendering och prioriterade åtgärder.",
   "author": {
     "name": "Skillverket"

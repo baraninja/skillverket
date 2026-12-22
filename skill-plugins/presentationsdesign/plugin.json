@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "presentationsdesign",
-  "version": "0.1.0",
+  "version": "0.1.0+ad37445a",
   "description": "Från underlag och syfte till storyline, budskapsrubriker och en färdig, redigerbar PowerPoint i 16:9 – med riktiga former, inbyggda diagram, tabeller, ikoner, talarmanus, källrader, länkad dagordning, övergångar och animationer – i nio designuttryck från stram nämndpresentation till keynote.",
   "author": {
     "name": "Skillverket"

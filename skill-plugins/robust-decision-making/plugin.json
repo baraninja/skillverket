@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "robust-decision-making",
-  "version": "0.1.0",
+  "version": "0.1.0+61045764",
   "description": "Stress-test strategies across many possible futures, find when they fail, make them adaptive with signposts and triggers, and compare options without probabilities using a regret table.",
   "author": {
     "name": "Skillverket"

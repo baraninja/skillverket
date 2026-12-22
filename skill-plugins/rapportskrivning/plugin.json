@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "rapportskrivning",
-  "version": "0.1.2",
+  "version": "0.1.2+8e54bfc5",
   "description": "Strukturera, skriva och granska rapporter med tydlig åtskillnad mellan resultat, tolkning och rekommendation, enligt Myndigheternas skrivregler och klarspråk.",
   "author": {
     "name": "Skillverket"

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "psychological-safety",
-  "version": "0.1.0",
+  "version": "0.1.0+bd48b68c",
   "description": "Analyse which conditions in a team make it risky or safe to ask, disagree and report errors – and plan concrete leader behaviours and routines with follow-up.",
   "author": {
     "name": "Skillverket"

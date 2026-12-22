@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "bloom-learning-designer",
-  "version": "0.1.0",
+  "version": "0.1.0+8a1eea64",
   "description": "Writes and reviews learning objectives, activities and assessment using the revised Bloom's taxonomy and constructive alignment.",
   "author": {
     "name": "Skillverket"

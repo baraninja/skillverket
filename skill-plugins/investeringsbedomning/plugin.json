@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "investeringsbedomning",
-  "version": "0.2.1",
+  "version": "0.2.1+da0acd55",
   "description": "Behovspröva, kalkylera och prioritera investeringar i kommuner, regioner och myndigheter – driftkonsekvenser, kapitalkostnader, nuvärde, annuitet, pay-back, IRR med förbehåll, känslighet och portfölj.",
   "author": {
     "name": "Skillverket"

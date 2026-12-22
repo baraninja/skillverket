@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "problem-framing",
-  "version": "0.1.0",
+  "version": "0.1.0+ee58d00c",
   "description": "Frame and test what the problem actually is before a solution is chosen – with problem statements, alternative frames, problem and objectives trees, analysis of problem representations and diagnosis of wicked problems.",
   "author": {
     "name": "Skillverket"

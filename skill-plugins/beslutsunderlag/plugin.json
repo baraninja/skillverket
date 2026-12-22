@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "beslutsunderlag",
-  "version": "0.1.0",
+  "version": "0.1.0+9128418d",
   "description": "Ta fram sakliga beslutsunderlag – tjänsteskrivelser, beslutspromemorior och ledningssammanfattningar – med problem, mål, alternativ inklusive nollalternativ, bedömning, konsekvenser, risker och förslag till beslut.",
   "author": {
     "name": "Skillverket"

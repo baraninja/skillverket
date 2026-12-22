@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "sensitivity-analysis",
-  "version": "0.1.0",
+  "version": "0.1.0+d4411c46",
   "description": "Test how robust an appraisal, ranking or forecast is – tornado diagrams, switching values, scenarios and global sensitivity analysis.",
   "author": {
     "name": "Skillverket"

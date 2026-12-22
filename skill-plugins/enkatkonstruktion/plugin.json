@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "enkatkonstruktion",
-  "version": "0.1.1",
+  "version": "0.1.1+c752aad7",
   "description": "Konstruera och granska enkäter – analysplan, urval, frågeformulering, skalor, test, tillgänglighet, dataskydd och bortfall.",
   "author": {
     "name": "Skillverket"
