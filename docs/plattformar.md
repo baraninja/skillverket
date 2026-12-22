@@ -39,7 +39,7 @@ Antigravity CLI läser samma pluginmappar som Codex (`plugin.json` enligt Agent 
 | Låsning till commit | Nej, bara gren |
 | Projektnivå | Ja, `.agents/plugins/` |
 
-Sedan den 18 juni 2026 fungerar Gemini CLI bara med företagslicens (Gemini Code Assist Standard eller Enterprise) eller betald API-nyckel. Gratisanvändare och Google AI Pro- och Ultra-användare hänvisas till Antigravity CLI ([Google](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/)).
+Sedan den 18 juni 2026 fungerar Gemini CLI bara med företagslicens (Gemini Code Assist Standard eller Enterprise) eller en betald API-nyckel, antingen från Google AI Studio eller från ett Google Cloud-projekt (Gemini Enterprise Agent Platform, tidigare Vertex AI, [Google Cloud](https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-agent-platform)). Gratisanvändare och Google AI Pro- och Ultra-användare hänvisas till Antigravity CLI ([Google](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/)).
 
 ## Gemensamma begränsningar som exporten tar hänsyn till
 
@@ -67,7 +67,7 @@ Skillarnas plattformsstatus är fortfarande `paketerad`. Den höjs till `install
 - **Claude Code:** kräver Claude-prenumeration (Pro, Max, Team eller Enterprise) eller API-krediter.
 - **Codex:** ingår i ChatGPT-planer eller körs med API-nyckel.
 - **Antigravity CLI:** Google-konto. Gränserna beror på plan.
-- **Gemini CLI:** Gemini Code Assist Standard eller Enterprise, eller betald API-nyckel (Gemini API eller Vertex AI).
+- **Gemini CLI:** Gemini Code Assist Standard eller Enterprise, eller betald API-nyckel från Google AI Studio eller Google Cloud (Gemini Enterprise Agent Platform, tidigare Vertex AI).
 - **Microsoft 365 Copilot:** personliga skills i Copilot Chat kräver licensen Microsoft 365 Copilot ("Premium"/add-on), inte bara den kostnadsfria Copilot Chat. Agent Builder kan användas utan add-on, men kunskapskällor kan kräva licens eller betalning per användning. Copilot Studio debiteras med Copilot Credits.
 
 Priserna förändras ofta och avtalsvillkor för offentlig sektor varierar. Kontrollera med leverantören eller ramavtalet.
