@@ -1,0 +1,16 @@
+{
+  "name": "outside-view-analyst",
+  "version": "0.1.0+b01111ae",
+  "displayName": "Skillverket: Outside View Analyst",
+  "description": "Test a budget, timeline or forecast against what actually happened in comparable projects – choose and compare reference classes, use real outcomes and show how much the answer depends on the comparison chosen.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

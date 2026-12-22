@@ -1,0 +1,5 @@
+{
+  "name": "bayesian-reviewer",
+  "version": "0.1.0+a8b74550",
+  "description": "Judge how much evidence should change an assessment – with base rates, likelihood ratios and natural frequencies, and without false precision."
+}

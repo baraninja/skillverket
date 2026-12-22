@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "utredningsmetodik",
+  "version": "0.1.2+e78f4a3c",
+  "description": "Planera och genomföra en utredning i offentlig sektor – uppdragstolkning, problemträd, utredningsfrågor, metodval, förankring, analys, förslag och rapportdisposition.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "research-analysis",
+    "enskild-skill"
+  ]
+}

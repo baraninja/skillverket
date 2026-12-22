@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "offentlighet-sekretess",
+  "version": "0.2.2+2851366b",
+  "description": "Strukturerad, preliminär analys inför prövning av begäran om allmän handling – allmän handling enligt TF, sekretess enligt OSL, skaderekvisit, maskering och sekretessbrytande regler – där behörig tjänsteperson eller myndigheten fattar beslut.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "governance-compliance",
+    "enskild-skill"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "retrieval-practice",
+  "version": "0.1.0+d010ccd4",
+  "description": "Turns learning material into low-stakes questions with feedback and a spaced review schedule – instead of rereading.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Retrieval Practice",
+    "shortDescription": "Turns learning material into low-stakes questions with feedback and a spaced review schedule – instead of rereading.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

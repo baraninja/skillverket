@@ -1,0 +1,5 @@
+{
+  "name": "grafisk-profil",
+  "version": "0.2.1+44e14d60",
+  "description": "Gör organisationens grafiska manual till designtokens i JSON – färger, diagrampalett, typsnitt, typografisk skala, rutnät, logotypregler och tonalitet – kontrollerar kontrast och färgseende, exporterar PowerPoint-tema, Word-mall, CSS, matplotlib-stil och HTML-stilguide och kontrollerar om presentationer, dokument och SVG följer profilen."
+}

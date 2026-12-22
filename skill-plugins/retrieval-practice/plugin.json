@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "retrieval-practice",
+  "version": "0.1.0+d010ccd4",
+  "description": "Turns learning material into low-stakes questions with feedback and a spaced review schedule – instead of rereading.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

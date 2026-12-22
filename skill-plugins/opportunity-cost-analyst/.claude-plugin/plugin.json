@@ -1,0 +1,16 @@
+{
+  "name": "opportunity-cost-analyst",
+  "version": "0.1.0+b4aeb17b",
+  "displayName": "Skillverket: Opportunity Cost Analyst",
+  "description": "Make visible what a decision gives up – what money, staff time, premises and attention would otherwise be used for – and separate forward-looking costs from sunk costs.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

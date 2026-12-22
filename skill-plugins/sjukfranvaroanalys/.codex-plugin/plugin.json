@@ -1,0 +1,16 @@
+{
+  "name": "sjukfranvaroanalys",
+  "version": "0.1.0+bed4281e",
+  "description": "Mäta, redovisa och analysera sjukfrånvaro på gruppnivå enligt lagkraven för årsredovisning, med jämförelser, orsaksanalys kopplad till arbetsmiljön och åtgärder – utan individdata.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Sjukfrånvaroanalys",
+    "shortDescription": "Mäta, redovisa och analysera sjukfrånvaro på gruppnivå enligt lagkraven för årsredovisning, med jämförelser, orsaksanalys kopplad till arbetsmiljön och åtgärder – utan individdata.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

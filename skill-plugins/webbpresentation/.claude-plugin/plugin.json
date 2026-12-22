@@ -1,0 +1,16 @@
+{
+  "name": "webbpresentation",
+  "version": "0.2.0+131bd9e9",
+  "displayName": "Skillverket: Webbpresentationer och scrollytelling",
+  "description": "Presentationer och datadrivna berättelser som en fristående HTML-fil – helskärmsbildspel med tangentbords- och pekstyrning, översikt, talarvy, stegvis visning, räknande nyckeltal, SVG-diagram och PDF-utskrift, eller scrollytelling där ett klistrat diagram byter tillstånd när läsaren rullar. Inga externa beroenden; följer reducerad rörelse och WCAG 2.2.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "visual-communication",
+    "enskild-skill"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "presentationsforbattring",
+  "version": "0.2.1+60e56942",
+  "description": "Analyserar en befintlig PowerPoint bild för bild – textmängd, teckenstorlek, typsnitt, färger, kontrast, alt-text, rubriker, överlapp, läsordning och mallrester – ger en prioriterad åtgärdslista, gör säkra automatiska rättningar i en ny fil och leder omarbetningen till budskapsrubriker och tydligare bilder via ett specifikationsutkast.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "visual-communication",
+    "enskild-skill"
+  ]
+}

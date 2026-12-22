@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sjukfranvaroanalys",
+  "version": "0.1.0+bed4281e",
+  "description": "Mäta, redovisa och analysera sjukfrånvaro på gruppnivå enligt lagkraven för årsredovisning, med jämförelser, orsaksanalys kopplad till arbetsmiljön och åtgärder – utan individdata.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "hr-workforce",
+    "enskild-skill"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "konsekvensanalys",
+  "version": "0.2.0+4b582c7d",
+  "description": "Analysera ekonomiska, organisatoriska, rättsliga och fördelningsmässiga konsekvenser av förslag mot ett nollalternativ, och avgöra när formella konsekvensutredningar enligt förordningen (2024:183) eller andra lagkrav gäller.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Konsekvensanalys",
+    "shortDescription": "Analysera ekonomiska, organisatoriska, rättsliga och fördelningsmässiga konsekvenser av förslag mot ett nollalternativ, och avgöra när formella konsekvensutredningar enligt förordningen (2024:183) ell",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

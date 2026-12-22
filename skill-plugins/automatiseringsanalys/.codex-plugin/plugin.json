@@ -1,0 +1,16 @@
+{
+  "name": "automatiseringsanalys",
+  "version": "0.2.0+b53e6612",
+  "description": "Bedöm vilka processer som lämpar sig för automatisering, välj mellan processdesign, integration, RPA, regelmotor och AI, och pröva ramarna för automatiserat beslutsfattande, nytta, medarbetarpåverkan och uppföljning.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Automatiseringsanalys",
+    "shortDescription": "Bedöm vilka processer som lämpar sig för automatisering, välj mellan processdesign, integration, RPA, regelmotor och AI, och pröva ramarna för automatiserat beslutsfattande, nytta, medarbetarpåverkan ",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

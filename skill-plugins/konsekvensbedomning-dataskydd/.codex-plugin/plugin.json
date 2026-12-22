@@ -1,0 +1,16 @@
+{
+  "name": "konsekvensbedomning-dataskydd",
+  "version": "0.1.1+2487b0cd",
+  "description": "Stöd för konsekvensbedömning enligt artikel 35 GDPR – tröskelbedömning, systematisk beskrivning, nödvändighet och proportionalitet, risker, åtgärder och förhandssamråd – där den personuppgiftsansvariga gör bedömningen.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Konsekvensbedömning avseende dataskydd (DPIA)",
+    "shortDescription": "Stöd för konsekvensbedömning enligt artikel 35 GDPR – tröskelbedömning, systematisk beskrivning, nödvändighet och proportionalitet, risker, åtgärder och förhandssamråd – där den personuppgiftsansvarig",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

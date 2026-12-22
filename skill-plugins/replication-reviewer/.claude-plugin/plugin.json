@@ -1,0 +1,16 @@
+{
+  "name": "replication-reviewer",
+  "version": "0.1.0+8c041bee",
+  "displayName": "Skillverket: Replication Reviewer",
+  "description": "Judge how much weight a research finding can bear – separate reproducibility, robustness and replicability, check warning signs and weigh replications.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

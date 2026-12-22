@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "statistisk-analys",
+  "version": "0.1.1+0e6af50c",
+  "description": "Välja, genomföra och tolka statistiska analyser – beskrivning, gruppjämförelser, tidsserier, samband och regression – med effektstorlekar, osäkerhet och korrekt hantering av totalundersökningar, små tal och åldersstandardisering.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "data-statistics",
+    "enskild-skill"
+  ]
+}

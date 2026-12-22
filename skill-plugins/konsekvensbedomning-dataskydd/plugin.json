@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "konsekvensbedomning-dataskydd",
+  "version": "0.1.1+2487b0cd",
+  "description": "Stöd för konsekvensbedömning enligt artikel 35 GDPR – tröskelbedömning, systematisk beskrivning, nödvändighet och proportionalitet, risker, åtgärder och förhandssamråd – där den personuppgiftsansvariga gör bedömningen.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "governance-compliance",
+    "enskild-skill"
+  ]
+}

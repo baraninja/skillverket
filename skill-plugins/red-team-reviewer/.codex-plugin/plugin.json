@@ -1,0 +1,16 @@
+{
+  "name": "red-team-reviewer",
+  "version": "0.1.0+270ce02f",
+  "description": "Subject a plan, strategy or proposal to structured adversarial challenge – assumptions check, devil's advocacy, counter-plan and actor perspectives – and get ranked weaknesses, what holds up and concrete fixes.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Red Team Reviewer",
+    "shortDescription": "Subject a plan, strategy or proposal to structured adversarial challenge – assumptions check, devil's advocacy, counter-plan and actor perspectives – and get ranked weaknesses, what holds up and concr",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

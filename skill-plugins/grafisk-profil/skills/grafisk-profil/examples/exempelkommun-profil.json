@@ -1,0 +1,69 @@
+{
+  "name": "Exempelkommun",
+  "version": "1.0",
+  "fictional": true,
+  "description": "FIKTIV demoprofil för Skillverket. Färger, typsnittsval och regler är påhittade och liknar inte någon verklig organisations grafiska profil.",
+  "source": {
+    "document": "Påhittad demoprofil – ingen verklig grafisk manual",
+    "version_or_date": "2026-12-08",
+    "owner": "Skillverket (exempel)"
+  },
+  "colors": {
+    "primary": "#1D4E5F",
+    "secondary": "#9C3D1E",
+    "accent": "#E3A72F",
+    "text": "#1B242C",
+    "muted": "#55626B",
+    "background": "#FFFFFF",
+    "panel": "#EEF2F3",
+    "link": "#1D4E5F"
+  },
+  "palette": ["#1D4E5F", "#E3A72F", "#5A9BB0", "#9C3D1E", "#7C6FA8", "#6B8F3A"],
+  "sequential_base": "#1D4E5F",
+  "diverging": {"low": "#9C3D1E", "mid": "#F3F1EC", "high": "#1D4E5F"},
+  "fonts": {
+    "heading": "Georgia",
+    "body": "Arial",
+    "web": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+    "web_heading": "Georgia, 'Times New Roman', serif",
+    "fallbacks": {"heading": ["Times New Roman"], "body": ["Helvetica", "Segoe UI"]}
+  },
+  "type_scale": {
+    "document": {"title": 30, "h1": 18, "h2": 14, "h3": 12, "body": 10.5, "small": 8.5},
+    "slides": {"display": 44, "h1": 30, "h2": 22, "body": 18, "small": 12},
+    "web": {"h1": 44, "h2": 28, "h3": 20, "body": 17, "small": 14}
+  },
+  "grid": {"columns": 12, "margin_mm": 22, "gutter_mm": 5, "baseline_pt": 6},
+  "logo": {
+    "file": null,
+    "placement": "Övre vänstra hörnet på omslag och titelbild; liten i sidfoten på övriga sidor",
+    "clear_space": "Frizon minst lika stor som höjden på symbolens bas runt om",
+    "min_width_mm": 22,
+    "variants": ["positiv (petrol på vitt)", "negativ (vit på petrol)"],
+    "rules": ["Förvräng, rotera eller färglägg aldrig om logotypen", "Ingen logotyp på fotografier utan lugn yta"]
+  },
+  "tone": {
+    "voice": "Saklig, nära och lugn. Klarspråk med du-tilltal i extern kommunikation.",
+    "use": ["aktiva verb", "konkreta exempel", "siffror med källa"],
+    "avoid": ["förkortningar utan förklaring", "versaler för betoning", "utropstecken"]
+  },
+  "charts": {
+    "gridlines": "#DCE2E5",
+    "axis": "#55626B",
+    "font_size_pt": 10,
+    "highlight": "primary",
+    "context_series": "#B9C4C9",
+    "direct_labels": true,
+    "source_line": true
+  },
+  "do": [
+    "Petrol för rubriker, nyckeltal och den serie som berättelsen handlar om",
+    "Ockra som markeringsfärg bakom mörk text eller som tunn linje",
+    "Gott om vityta och vänsterställd text"
+  ],
+  "dont": [
+    "Ockra som textfärg på vit bakgrund (kontrast 2,1:1)",
+    "Fler än sex färger i samma diagram",
+    "Rost och petrol som enda skillnad mellan två serier utan direktetiketter"
+  ]
+}

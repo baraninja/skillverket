@@ -1,0 +1,16 @@
+{
+  "name": "popper-reviewer",
+  "version": "0.1.0+53294dc5",
+  "displayName": "Skillverket: Popper Reviewer",
+  "description": "Test whether claims, goals and programme theories could be shown wrong, whether the evidence comes from risky predictions, and whether failures are explained away after the fact.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

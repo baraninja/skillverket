@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "infografik",
+  "version": "0.2.0+a7dbd3ff",
+  "description": "Infografik för offentlig sektor – statistik i korthet, whiteboard till ren grafik, förklaringsmodeller, tidslinjer, jämförelser, sammanfattningar på en sida, affischer, piktogram och isometriska översikter – byggd från en JSON-specifikation i ett 12-kolumnsrutnät till SVG och redigerbar PowerPoint, med källa i bilden och varje tal spårbart till underlaget.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "visual-communication",
+    "enskild-skill"
+  ]
+}

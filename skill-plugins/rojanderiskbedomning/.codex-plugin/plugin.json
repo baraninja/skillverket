@@ -1,0 +1,16 @@
+{
+  "name": "rojanderiskbedomning",
+  "version": "0.1.1+eba2f3e3",
+  "description": "Upptäcka och minska risken att tabeller, diagram, kartor och mikrodata röjer uppgifter om enskilda, och dokumentera kontrollen som underlag för sekretess- och dataskyddsbeslut.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Röjandekontroll av statistik",
+    "shortDescription": "Upptäcka och minska risken att tabeller, diagram, kartor och mikrodata röjer uppgifter om enskilda, och dokumentera kontrollen som underlag för sekretess- och dataskyddsbeslut.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

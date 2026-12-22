@@ -1,0 +1,16 @@
+{
+  "name": "institutional-analysis",
+  "version": "0.1.0+7a0b7c9e",
+  "displayName": "Skillverket: Institutional Analysis",
+  "description": "Analyse how written and actual rules shape interaction around a shared resource or cooperation – with Ostrom's IAD framework, rule types, levels and design principles.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

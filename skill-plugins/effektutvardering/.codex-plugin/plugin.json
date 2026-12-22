@@ -1,0 +1,16 @@
+{
+  "name": "effektutvardering",
+  "version": "0.2.0+0e15eb2c",
+  "description": "Planera, granska och tolka effektutvärderingar av offentliga insatser med förändringsteori, rätt utvärderingsdesign, prövade antaganden och slutsatser som inte är starkare än designen tillåter.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Effektutvärdering",
+    "shortDescription": "Planera, granska och tolka effektutvärderingar av offentliga insatser med förändringsteori, rätt utvärderingsdesign, prövade antaganden och slutsatser som inte är starkare än designen tillåter.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

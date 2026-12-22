@@ -1,0 +1,16 @@
+{
+  "name": "tillganglighetskartor",
+  "version": "0.1.1+3b37e1fe",
+  "description": "Avstånd och restid till närmaste service, avståndszoner och befolkningsviktad täckning för kommuner – fågelvägen eller kortaste väg i ett vägnät som användaren tillhandahåller, befolkning per km-ruta eller DeSO, med metodnot, kanteffekter och licenser för SCB, Trafiklab, Lantmäteriet och OpenStreetMap.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Tillgänglighets- och restidskartor",
+    "shortDescription": "Avstånd och restid till närmaste service, avståndszoner och befolkningsviktad täckning för kommuner – fågelvägen eller kortaste väg i ett vägnät som användaren tillhandahåller, befolkning per km-ruta ",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

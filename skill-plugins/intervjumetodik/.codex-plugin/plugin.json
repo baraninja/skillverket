@@ -1,0 +1,16 @@
+{
+  "name": "intervjumetodik",
+  "version": "0.1.1+75c1888d",
+  "description": "Planera och genomföra kvalitativa intervjuer och fokusgrupper med genomtänkt urval, intervjuguide, informationsbrev, dataskydd och etik, även med barn och personer i utsatt läge.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Intervjumetodik",
+    "shortDescription": "Planera och genomföra kvalitativa intervjuer och fokusgrupper med genomtänkt urval, intervjuguide, informationsbrev, dataskydd och etik, även med barn och personer i utsatt läge.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

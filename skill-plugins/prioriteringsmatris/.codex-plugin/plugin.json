@@ -1,0 +1,16 @@
+{
+  "name": "prioriteringsmatris",
+  "version": "0.2.0+5e626dfa",
+  "description": "Transparent prioritering med matriser, MoSCoW, kriteriebaserad poängsättning och multikriterieanalys, med känslighetsanalys och utan falsk precision.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Prioritering och prioriteringsmatriser",
+    "shortDescription": "Transparent prioritering med matriser, MoSCoW, kriteriebaserad poängsättning och multikriterieanalys, med känslighetsanalys och utan falsk precision.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

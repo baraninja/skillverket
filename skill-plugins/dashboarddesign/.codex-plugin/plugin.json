@@ -1,0 +1,16 @@
+{
+  "name": "dashboarddesign",
+  "version": "0.1.2+2b665ea0",
+  "description": "Utformar och bygger dashboards för verksamhetsuppföljning – syfte och målgrupp, urval av nyckeltal, översikt före detalj, nyckeltalsrutor med jämförelse mot mål, föregående period och riket, sparklines, status med symbol och text, filter, uppdateringsrytm och datakvalitet – med ett skript som gör en fristående interaktiv HTML-dashboard och anvisningar för Excel med Copilot.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Dashboards för verksamhetsuppföljning",
+    "shortDescription": "Utformar och bygger dashboards för verksamhetsuppföljning – syfte och målgrupp, urval av nyckeltal, översikt före detalj, nyckeltalsrutor med jämförelse mot mål, föregående period och riket, sparkline",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

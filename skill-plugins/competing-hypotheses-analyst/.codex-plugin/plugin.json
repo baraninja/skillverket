@@ -1,0 +1,16 @@
+{
+  "name": "competing-hypotheses-analyst",
+  "version": "0.1.0+020a828f",
+  "description": "Compare several explanations in a matrix, judge which evidence really distinguishes them and try to reject hypotheses – with base rates, weighting and an honest account of the method's limits.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Competing Hypotheses Analyst",
+    "shortDescription": "Compare several explanations in a matrix, judge which evidence really distinguishes them and try to reject hypotheses – with base rates, weighting and an honest account of the method's limits.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

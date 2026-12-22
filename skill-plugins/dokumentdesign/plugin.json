@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dokumentdesign",
+  "version": "0.2.0+10ef5659",
+  "description": "Professionell och tillgänglig layout för rapporter, visuella beslutsunderlag och Word-mallar – formatmallar, omslag, innehållsförteckning, faktarutor, beslutsrutor, nyckeltal, tabeller och diagram med källor och alt-text – byggd från JSON eller Markdown, med organisationens mall eller grafiska profil, och med strukturgranskning av färdiga dokument.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "visual-communication",
+    "enskild-skill"
+  ]
+}

@@ -51,6 +51,8 @@ gemini skills install https://github.com/baraninja/skillverket.git --path plugin
 
 **Microsoft 365 Copilot:** ladda ner skillens zip från releasen eller webbplatsen. Välj sedan *Agenter → Fler agenter → Lägg till → Ladda upp skill* i Copilot Chat.
 
+**En enskild skill** installeras på samma sätt, med skillens id: `/plugin install enkatanalys@skillverket` eller `codex plugin add enkatanalys@skillverket`.
+
 Fullständiga instruktioner finns i [docs/installation.md](docs/installation.md).
 
 ## Innehåll
@@ -74,6 +76,7 @@ registry/                       Taxonomi, verktygslådor, roadmap, upstream-regi
 schemas/                        JSON-scheman för metadata, källor, testfall och upstream
 tooling/skillverket/                    Validering, bygge, export, säkerhetsskanning, utvärdering, webbplats
 plugins/                        GENERERAD: plugin-mappar för Claude Code, Codex och Gemini CLI
+skill-plugins/                  GENERERAD: en plugin per skill, för installation av enskilda skills
 .claude-plugin/, .agents/       GENERERAD: marketplace-manifest
 website/                        Webbplatsens stilmall, skript och textsidor
 docs/                           Dokumentation, arkitekturbeslut, research och testresultat

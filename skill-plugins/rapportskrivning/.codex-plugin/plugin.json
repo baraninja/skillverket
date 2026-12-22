@@ -1,0 +1,16 @@
+{
+  "name": "rapportskrivning",
+  "version": "0.1.2+8e54bfc5",
+  "description": "Strukturera, skriva och granska rapporter med tydlig åtskillnad mellan resultat, tolkning och rekommendation, enligt Myndigheternas skrivregler och klarspråk.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Rapportskrivning",
+    "shortDescription": "Strukturera, skriva och granska rapporter med tydlig åtskillnad mellan resultat, tolkning och rekommendation, enligt Myndigheternas skrivregler och klarspråk.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

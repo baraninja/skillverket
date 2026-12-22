@@ -1,0 +1,16 @@
+{
+  "name": "ledningssammanfattning",
+  "version": "0.1.0+c7961cd8",
+  "displayName": "Skillverket: Ledningssammanfattning",
+  "description": "Skriv sammanfattningar på en sida för ledning och förtroendevalda med slutsatsen först, beslut, fakta, alternativ, risker och bevarade förbehåll.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "communication-accessibility",
+    "enskild-skill"
+  ]
+}

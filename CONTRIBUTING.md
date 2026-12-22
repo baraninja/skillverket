@@ -28,7 +28,7 @@ Steg-för-steg-guider finns i [docs/bidra/](docs/bidra/): första bidraget, bidr
    .venv/bin/python -m tooling.skillverket build
    .venv/bin/python -m pytest tests
    ```
-4. Checka in de genererade filerna (`plugins/`, `.claude-plugin/`, `.agents/`, `UPSTREAM_SOURCES.md`, `THIRD_PARTY_NOTICES.md`, `docs/katalog.md`, `docs/kompatibilitet.md`). CI kontrollerar att de är i synk.
+4. Checka in de genererade filerna (`plugins/`, `skill-plugins/`, `.claude-plugin/`, `.agents/`, `UPSTREAM_SOURCES.md`, `THIRD_PARTY_NOTICES.md`, `docs/katalog.md`, `docs/kompatibilitet.md`). CI kontrollerar att de är i synk.
 5. Gör små, avgränsade commits med beskrivande meddelanden.
 6. Fyll i PR-mallen. Ange om ändringen påverkar metodinnehåll, källor, licenser eller säkerhet.
 

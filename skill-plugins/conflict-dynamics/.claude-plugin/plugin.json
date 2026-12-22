@@ -1,0 +1,16 @@
+{
+  "name": "conflict-dynamics",
+  "version": "0.1.1+17e59c5a",
+  "displayName": "Skillverket: Conflict Dynamics",
+  "description": "Understand how far a conflict has escalated, which handling styles the parties use and whether it is constructive or destructive – and choose the right next step and support, from one's own conversation to HR, occupational health and mediation.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "ai-agentutvardering",
+  "version": "0.1.1+14db1033",
+  "displayName": "Skillverket: AI-agentutvärdering",
+  "description": "Planera och genomföra utvärderingar av AI-assistenter, RAG-lösningar och AI-agenter med representativa testfall, baslinjer, säkerhets- och biastester, mänsklig bedömning och ärlig statistik.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "digital-ai",
+    "enskild-skill"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "statistisk-analys",
+  "version": "0.1.1+0e6af50c",
+  "description": "Välja, genomföra och tolka statistiska analyser – beskrivning, gruppjämförelser, tidsserier, samband och regression – med effektstorlekar, osäkerhet och korrekt hantering av totalundersökningar, små tal och åldersstandardisering.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Statistisk analys",
+    "shortDescription": "Välja, genomföra och tolka statistiska analyser – beskrivning, gruppjämförelser, tidsserier, samband och regression – med effektstorlekar, osäkerhet och korrekt hantering av totalundersökningar, små t",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

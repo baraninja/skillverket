@@ -1,0 +1,16 @@
+{
+  "name": "nyckeltalsanalys",
+  "version": "0.1.0+da492f1d",
+  "displayName": "Skillverket: Nyckeltalsanalys och benchmarking",
+  "description": "Använda nyckeltal och jämförelser för lärande – granska definitioner, välja jämförelsegrupp, normalisera, läsa kostnad, kvalitet och resultat tillsammans och undvika förhastade slutsatser av rankningar.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "data-statistics",
+    "enskild-skill"
+  ]
+}

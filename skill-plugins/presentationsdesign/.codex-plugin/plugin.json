@@ -1,0 +1,16 @@
+{
+  "name": "presentationsdesign",
+  "version": "0.1.0+ad37445a",
+  "description": "Från underlag och syfte till storyline, budskapsrubriker och en färdig, redigerbar PowerPoint i 16:9 – med riktiga former, inbyggda diagram, tabeller, ikoner, talarmanus, källrader, länkad dagordning, övergångar och animationer – i nio designuttryck från stram nämndpresentation till keynote.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Presentationsdesign och visuell berättelse",
+    "shortDescription": "Från underlag och syfte till storyline, budskapsrubriker och en färdig, redigerbar PowerPoint i 16:9 – med riktiga former, inbyggda diagram, tabeller, ikoner, talarmanus, källrader, länkad dagordning,",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

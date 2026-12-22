@@ -1,0 +1,16 @@
+{
+  "name": "rapportskrivning",
+  "version": "0.1.2+8e54bfc5",
+  "displayName": "Skillverket: Rapportskrivning",
+  "description": "Strukturera, skriva och granska rapporter med tydlig åtskillnad mellan resultat, tolkning och rekommendation, enligt Myndigheternas skrivregler och klarspråk.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "communication-accessibility",
+    "enskild-skill"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ai-anvandningsfall",
+  "version": "0.1.1+8f4e57e7",
+  "description": "Analysera och prioritera AI-användningsfall med problemet först – nyttohypotes, data, genomförbarhet, risktriage, rättsliga frågor, kostnader, alternativ utan AI och pilotdesign.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "digital-ai",
+    "enskild-skill"
+  ]
+}

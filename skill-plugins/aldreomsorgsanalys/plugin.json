@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aldreomsorgsanalys",
+  "version": "0.1.0+3141b521",
+  "description": "Analysera äldreomsorgens kvalitet, kostnader, personal och framtida behov på aggregerad nivå med Kolada, Öppna jämförelser och Socialstyrelsens brukarundersökning – med rätt jämförelsegrupp och tydliga reservationer.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "welfare-public-services",
+    "enskild-skill"
+  ]
+}

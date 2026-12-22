@@ -1,0 +1,16 @@
+{
+  "name": "kartvisualisering",
+  "version": "0.2.0+6f0a02bb",
+  "description": "Tematiska kartor över Sveriges kommuner och län – koropleter, små multiplar, proportionella symboler, flöden och interaktiva HTML-kartor – med kodmatchning, klassindelning, hantering av skyddade värden och integritetsgranskning, byggda på SCB:s gränser i SWEREF 99 TM.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Kartvisualisering",
+    "shortDescription": "Tematiska kartor över Sveriges kommuner och län – koropleter, små multiplar, proportionella symboler, flöden och interaktiva HTML-kartor – med kodmatchning, klassindelning, hantering av skyddade värde",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

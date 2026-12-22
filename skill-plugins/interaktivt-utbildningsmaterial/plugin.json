@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "interaktivt-utbildningsmaterial",
+  "version": "0.2.0+b4b5ef45",
+  "description": "Fristående, tillgängliga utbildningsmoduler i en HTML-fil med lärandemål, kunskapsfrågor med återkoppling, förgrenade scenarier, ordlista, källor, framstegsvisning och utskriftsläge med facit – utan nätverkstrafik och utan spårning.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "visual-communication",
+    "enskild-skill"
+  ]
+}

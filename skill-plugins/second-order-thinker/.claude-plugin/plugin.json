@@ -1,0 +1,16 @@
+{
+  "name": "second-order-thinker",
+  "version": "0.1.0+ca581016",
+  "displayName": "Skillverket: Second-Order Thinker",
+  "description": "Trace the consequences of a decision, target or trend beyond the first effect – with consequence chains or a futures wheel – and build in adjustments and monitoring before the decision is taken.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

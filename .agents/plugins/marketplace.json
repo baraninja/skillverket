@@ -411,6 +411,1938 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "a3-problem-solving",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/a3-problem-solving"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "affisch-och-trycksaksdesign",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/affisch-och-trycksaksdesign"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ai-agentutvardering",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/ai-agentutvardering"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ai-anvandningsfall",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/ai-anvandningsfall"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ai-riskbedomning",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/ai-riskbedomning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "aldreomsorgsanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/aldreomsorgsanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "analogical-reasoning",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/analogical-reasoning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "arbetsmiljoanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/arbetsmiljoanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "automatiseringsanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/automatiseringsanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "avancerade-diagram",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/avancerade-diagram"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "barnkonsekvensanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/barnkonsekvensanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "bayesian-reviewer",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/bayesian-reviewer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "beslutsunderlag",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/beslutsunderlag"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "bloom-learning-designer",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/bloom-learning-designer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "budgetanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/budgetanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "causal-layered-analysis",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/causal-layered-analysis"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "causal-reasoning-reviewer",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/causal-reasoning-reviewer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "cognitive-bias-reviewer",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/cognitive-bias-reviewer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "cognitive-load-reviewer",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/cognitive-load-reviewer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "competing-hypotheses-analyst",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/competing-hypotheses-analyst"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "complexity-leadership",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/complexity-leadership"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "concept-mapping",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/concept-mapping"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "conflict-dynamics",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/conflict-dynamics"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "consensus-building",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/consensus-building"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "contribution-analysis",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/contribution-analysis"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "cross-impact-analysis",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/cross-impact-analysis"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "cynefin-analyst",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/cynefin-analyst"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "dashboarddesign",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/dashboarddesign"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "datakvalitetsgranskning",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/datakvalitetsgranskning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "decision-journal",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/decision-journal"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "decision-tree-analyst",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/decision-tree-analyst"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "deliberate-practice",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/deliberate-practice"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "demografisk-analys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/demografisk-analys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "design-thinking",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/design-thinking"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "deso-regso-kartor",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/deso-regso-kartor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "difficult-conversation-planning",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/difficult-conversation-planning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "dokumentanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/dokumentanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "dokumentdesign",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/dokumentdesign"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "double-loop-learning",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/double-loop-learning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "effektutvardering",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/effektutvardering"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "enkatanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/enkatanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "enkatkonstruktion",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/enkatkonstruktion"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "epistemic-reviewer",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/epistemic-reviewer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ethical-reasoning-reviewer",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/ethical-reasoning-reviewer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "evidensgradering",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/evidensgradering"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "excel-rapport",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/excel-rapport"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "faktagranskning",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/faktagranskning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "faktapromemoria",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/faktapromemoria"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "feynman-reviewer",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/feynman-reviewer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "feynman-tutor",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/feynman-tutor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "first-principles-analyst",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/first-principles-analyst"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "forandringsledning",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/forandringsledning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "forskningsoversikt",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/forskningsoversikt"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "grafisk-profil",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/grafisk-profil"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "hypothesis-design",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/hypothesis-design"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "incentive-analysis",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/incentive-analysis"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "infografik",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/infografik"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "informationsklassning",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/informationsklassning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "institutional-analysis",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/institutional-analysis"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "interaktivt-utbildningsmaterial",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/interaktivt-utbildningsmaterial"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "intern-kontroll",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/intern-kontroll"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "internationell-jamforelse",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/internationell-jamforelse"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "intervjumetodik",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/intervjumetodik"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "intressentanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/intressentanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "investeringsbedomning",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/investeringsbedomning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "jamstalldhetsanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/jamstalldhetsanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "jobs-to-be-done",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/jobs-to-be-done"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "kallkritik",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/kallkritik"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "kartvisualisering",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/kartvisualisering"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "klarsprak",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/klarsprak"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "kommunanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/kommunanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "kommunikationsplanering",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/kommunikationsplanering"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "kompetensforsorjningsanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/kompetensforsorjningsanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "konsekvensanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/konsekvensanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "konsekvensbedomning-dataskydd",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/konsekvensbedomning-dataskydd"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "kostnadsanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/kostnadsanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "kostnadsnyttoanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/kostnadsnyttoanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "kravspecifikation",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/kravspecifikation"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "lagstiftningsprocess",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/lagstiftningsprocess"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "lateral-thinking",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/lateral-thinking"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "lattlast",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/lattlast"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ledningssammanfattning",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/ledningssammanfattning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "malgruppsanpassning",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/malgruppsanpassning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "measurement-validity",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/measurement-validity"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "morphological-analysis",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/morphological-analysis"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "motessammanfattning",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/motessammanfattning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "network-governance",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/network-governance"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "nyckeltalsanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/nyckeltalsanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "nyttorealisering",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/nyttorealisering"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "offentlighet-sekretess",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/offentlighet-sekretess"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "omvarldsanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/omvarldsanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ooda-loop",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/ooda-loop"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "opportunity-cost-analyst",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/opportunity-cost-analyst"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "organizational-culture-analyst",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/organizational-culture-analyst"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "organizational-sensemaking",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/organizational-sensemaking"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "outside-view-analyst",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/outside-view-analyst"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "perspective-rounds",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/perspective-rounds"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "perspective-taking",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/perspective-taking"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "popper-reviewer",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/popper-reviewer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "powerbi-rapportdesign",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/powerbi-rapportdesign"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "pre-mortem-analyst",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/pre-mortem-analyst"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "presentationsdesign",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/presentationsdesign"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "presentationsforbattring",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/presentationsforbattring"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "principled-negotiation",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/principled-negotiation"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "prioriteringsmatris",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/prioriteringsmatris"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "problem-framing",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/problem-framing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "problem-specification",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/problem-specification"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "processkartlaggning",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/processkartlaggning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "prognosmetodik",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/prognosmetodik"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "projektplanering",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/projektplanering"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "promptdesign",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/promptdesign"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "psychological-safety",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/psychological-safety"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "rapportskrivning",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/rapportskrivning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "realist-evaluation",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/realist-evaluation"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "red-team-reviewer",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/red-team-reviewer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "reflective-practice",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/reflective-practice"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "rekryteringsprofil",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/rekryteringsprofil"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "remissammanstallning",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/remissammanstallning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "remissvar",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/remissvar"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "replication-reviewer",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/replication-reviewer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "research-design-review",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/research-design-review"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "retrieval-practice",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/retrieval-practice"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "reversibility-analyst",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/reversibility-analyst"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "risk-och-sarbarhetsanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/risk-och-sarbarhetsanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "riskanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/riskanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "robust-decision-making",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/robust-decision-making"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "rojanderiskbedomning",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/rojanderiskbedomning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "rotorsaksanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/rotorsaksanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "scamper",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/scamper"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "scenarioanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/scenarioanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "second-order-thinker",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/second-order-thinker"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "sensitivity-analysis",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/sensitivity-analysis"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "sjukfranvaroanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/sjukfranvaroanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "skolresultatanalys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/skolresultatanalys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "socratic-challenger",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/socratic-challenger"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "statistikvisualisering",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/statistikvisualisering"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "statistisk-analys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/statistisk-analys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "steelman-reviewer",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/steelman-reviewer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "strategic-assumption-testing",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/strategic-assumption-testing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "street-level-bureaucracy",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/street-level-bureaucracy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "svenska-datakallor",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/svenska-datakallor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "systems-thinker",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/systems-thinker"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "teach-back",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/teach-back"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "tematisk-analys",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/tematisk-analys"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "theory-of-constraints",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/theory-of-constraints"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "three-horizons",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/three-horizons"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "tillganglighetsgranskning",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/tillganglighetsgranskning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "tillganglighetskartor",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/tillganglighetskartor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "tjansteskrivelse",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/tjansteskrivelse"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "transfer-of-learning",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/transfer-of-learning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "triz",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/triz"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "upphandlingsforberedelse",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/upphandlingsforberedelse"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "utredningsmetodik",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/utredningsmetodik"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "verksamhetsplanering",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/verksamhetsplanering"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "verksamhetsuppfoljning",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/verksamhetsuppfoljning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "visuell-granskning",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/visuell-granskning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "visuell-kommunikationsstrategi",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/visuell-kommunikationsstrategi"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "visuella-diagram",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/visuella-diagram"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "visuellt-workshopmaterial",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/visuellt-workshopmaterial"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "webbpresentation",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/webbpresentation"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "workshopdesign",
+      "source": {
+        "source": "local",
+        "path": "./skill-plugins/workshopdesign"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
     }
   ]
 }

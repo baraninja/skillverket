@@ -68,7 +68,7 @@ skills/<kat>/<id>/SKILL.md ── plattformsblock (::: plattform cli|m365) filtr
 shared/scripts, shared/assets ──── delade filer (shared_files), t.ex. skillverket_design.py, geodata
 registry/platform-profiles.yaml ── filtyper och gränser per grupp + distributionsformer
         │
-        ├─ build/<kanal>/cli/skills/<id>/  → plugins/ (Claude Code, Codex, Gemini CLI)
+        ├─ build/<kanal>/cli/skills/<id>/  → plugins/ och skill-plugins/ (Claude Code, Codex, Gemini CLI)
         └─ build/<kanal>/m365/skills/<id>/ → dist/…/m365/<id>.zip
                                             dist/…/packages/m365-agent-builder|m365-app|m365-plugin/
 ```

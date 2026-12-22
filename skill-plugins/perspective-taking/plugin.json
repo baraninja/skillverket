@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "perspective-taking",
+  "version": "0.1.0+bc4588e1",
+  "description": "Understand how citizens, service users, colleagues or counterparts see a situation – turn imagined views into explicit assumptions and test them by asking, since research shows that is more reliable than guessing.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

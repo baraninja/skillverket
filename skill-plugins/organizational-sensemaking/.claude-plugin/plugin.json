@@ -1,0 +1,16 @@
+{
+  "name": "organizational-sensemaking",
+  "version": "0.1.0+9469d968",
+  "displayName": "Skillverket: Organisational Sensemaking",
+  "description": "Lay out the interpretations different groups make of a crisis or change – which cues they rest on, which stories they find plausible and what would make them change their minds.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

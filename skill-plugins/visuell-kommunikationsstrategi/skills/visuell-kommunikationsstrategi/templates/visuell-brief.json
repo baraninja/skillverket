@@ -1,0 +1,36 @@
+{
+  "titel": "Visuell brief: <insatsens namn>",
+  "fiktiv": false,
+  "avsandare": "<organisation och enhet>",
+  "datum": "<ÅÅÅÅ-MM-DD>",
+  "lage": "normal",
+  "syfte": "<vad ska mottagaren veta, tycka eller göra – gärna mätbart>",
+  "budskap": {
+    "karnbudskap": "<en mening, högst cirka 20 ord>",
+    "stodbudskap": ["<stödbudskap 1>", "<stödbudskap 2>"],
+    "uppmaning": "<vad ska mottagaren göra, och var>"
+  },
+  "ton": ["<ord 1>", "<ord 2>", "<inte …>"],
+  "malgrupper": [
+    {"namn": "<målgrupp>", "behov": "<vad de behöver>", "forkunskap": "<låg/viss/hög>", "sprak": ["svenska"], "tillganglighet": "<särskilda behov>", "nas_via": "<kanaler och situationer>"}
+  ],
+  "kanaler": [
+    {"namn": "<kanal>", "typ": "webb", "format": "<format>", "roll": "<roll i helheten>", "anpassning": "<vad som anpassas>"}
+  ],
+  "uttryck": "institutionell",
+  "uttryck_alternativ": ["pedagogisk"],
+  "motivering": "<varför uttrycket passar ämne, målgrupp och kanaler>",
+  "moodboard": [
+    {"rubrik": "<stämning>", "beskrivning": "<bildspråk, ljus, komposition i ord>"}
+  ],
+  "bilder": [
+    {"beskrivning": "<bild>", "typ": "foto", "personer": false, "samtycke": null, "kalla_licens": "<källa och licens>", "alttext": "<alt-text>"},
+    {"beskrivning": "<dekorativ AI-bild>", "typ": "ai-genererad", "verktyg": "<godkänt verktyg>", "markning": "<hur den märks>", "dekor": true}
+  ],
+  "tillganglighet": ["<särskilda åtgärder>"],
+  "granskning": [
+    {"roll": "<roll>", "vad": "<vad som granskas>"}
+  ],
+  "tidplan": "<tidplan>",
+  "uppfoljning": "<hur effekten följs upp>"
+}

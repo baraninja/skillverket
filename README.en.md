@@ -50,7 +50,7 @@ gemini skills install https://github.com/baraninja/skillverket.git --path plugin
 
 **Microsoft 365 Copilot:** download a skill's zip from the release or the website, then choose *Agents → More agents → Add → Upload skill* in Copilot Chat. Organisation-wide app packages are described in [docs/m365-organisationsdistribution.md](docs/m365-organisationsdistribution.md) (Swedish).
 
-`utredarens-verktygslada` is the investigator's toolbox. Other toolboxes target analysts, managers, HR, communicators, digitalisation strategists, finance and procurement, records managers, service developers and visual communication. Every skill can also be installed on its own. Full instructions: [docs/installation.md](docs/installation.md) (Swedish).
+`utredarens-verktygslada` is the investigator's toolbox. Other toolboxes target analysts, managers, HR, communicators, digitalisation strategists, finance and procurement, records managers, service developers and visual communication. Every skill can also be installed on its own, by its id: `/plugin install enkatanalys@skillverket` or `codex plugin add enkatanalys@skillverket`. Full instructions: [docs/installation.md](docs/installation.md) (Swedish).
 
 | Platform | Distribution | Skillverket packages |
 |---|---|---|
@@ -88,7 +88,7 @@ At build time, shared principles (`shared/policies/`), a generated source list a
 
 ## Architecture in brief
 
-- **Single source of truth** in `skills/` (and `methods/` for the Method Library's method descriptions, see ADR-0009); everything in `plugins/`, `.claude-plugin/`, `.agents/` and `dist/` is generated.
+- **Single source of truth** in `skills/` (and `methods/` for the Method Library's method descriptions, see ADR-0009); everything in `plugins/`, `skill-plugins/`, `.claude-plugin/`, `.agents/` and `dist/` is generated.
 - **Registries** as static JSON (catalogue, per platform, per category, collections, compatibility, sources, licences, roadmap). No server needed.
 - **Quality gates**: structural validation, security scan, evidence-backed statuses, reproducible builds verified in CI.
 - **Evaluation**: comparative tests (baseline vs skill) with deterministic checks and a blinded LLM judge.

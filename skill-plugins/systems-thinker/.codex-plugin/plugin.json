@@ -1,0 +1,16 @@
+{
+  "name": "systems-thinker",
+  "version": "0.1.0+55239b8d",
+  "description": "Map the stocks, flows, feedback loops and delays behind a recurring problem and assess where an intervention really changes how the system behaves.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Systems Thinker",
+    "shortDescription": "Map the stocks, flows, feedback loops and delays behind a recurring problem and assess where an intervention really changes how the system behaves.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

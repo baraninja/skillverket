@@ -1,0 +1,16 @@
+{
+  "name": "prognosmetodik",
+  "version": "0.1.1+57496a42",
+  "description": "Göra, granska och kommunicera prognoser och framskrivningar för planering i offentlig sektor med referensprognoser, utvärdering av träffsäkerhet, öppna antaganden och redovisad osäkerhet.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Prognosmetodik",
+    "shortDescription": "Göra, granska och kommunicera prognoser och framskrivningar för planering i offentlig sektor med referensprognoser, utvärdering av träffsäkerhet, öppna antaganden och redovisad osäkerhet.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

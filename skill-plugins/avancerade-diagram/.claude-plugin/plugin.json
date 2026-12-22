@@ -1,0 +1,16 @@
+{
+  "name": "avancerade-diagram",
+  "version": "0.1.1+3f08e895",
+  "displayName": "Skillverket: Avancerad datavisualisering",
+  "description": "Avancerade, publiceringsklara diagram från en JSON-specifikation – sankey, treemap, värmekarta, kalender, befolkningspyramid, solfjäder, scenarier, osäkerhetsintervall, lutnings-, svärm- och rangdiagram, småmultiplar, vattenfall och annoterade linjer – som SVG, fristående interaktiv HTML, PNG och PDF, med integritetskontroller, svensk sifferformatering, tillgängliga färger och alt-text.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "visual-communication",
+    "enskild-skill"
+  ]
+}

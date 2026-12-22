@@ -1,0 +1,16 @@
+{
+  "name": "jamstalldhetsanalys",
+  "version": "0.1.0+980d53be",
+  "description": "Analysera om verksamhet, förslag och resursfördelning ger kvinnor och män samma möjligheter, med könsuppdelad statistik, 3R-frågor, intersektionellt perspektiv, jämställdhetsbudgetering och förslag till åtgärder och uppföljning.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Jämställdhetsanalys",
+    "shortDescription": "Analysera om verksamhet, förslag och resursfördelning ger kvinnor och män samma möjligheter, med könsuppdelad statistik, 3R-frågor, intersektionellt perspektiv, jämställdhetsbudgetering och förslag ti",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

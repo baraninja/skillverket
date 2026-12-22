@@ -1,0 +1,5 @@
+{
+  "name": "excel-rapport",
+  "version": "0.1.1+90cbcc43",
+  "description": "Bygger spårbara Excel-rapporter och dashboards för uppföljning – data som Excel-tabell, rapportblad med formler, förändringar, summor, villkorsstyrd formatering, namngivna områden, dashboard med listval och diagram samt blad med källa och kvalitetsnoter – och granskar befintliga arbetsböcker. Saknade värden visas som saknade; pivottabeller, utsnitt och kartdiagram vägleds med steg och Copilot-uppmaningar."
+}

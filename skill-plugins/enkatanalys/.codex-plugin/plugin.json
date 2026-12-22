@@ -1,0 +1,16 @@
+{
+  "name": "enkatanalys",
+  "version": "0.1.0+889925c0",
+  "description": "Analysera enkätsvar med datatvätt, bortfallsanalys, viktning, korrekt redovisning av Likertfrågor och andelar med osäkerhet samt skydd för små grupper.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Analys av enkätsvar",
+    "shortDescription": "Analysera enkätsvar med datatvätt, bortfallsanalys, viktning, korrekt redovisning av Likertfrågor och andelar med osäkerhet samt skydd för små grupper.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

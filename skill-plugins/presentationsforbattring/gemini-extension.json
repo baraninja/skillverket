@@ -1,0 +1,5 @@
+{
+  "name": "presentationsforbattring",
+  "version": "0.2.1+60e56942",
+  "description": "Analyserar en befintlig PowerPoint bild för bild – textmängd, teckenstorlek, typsnitt, färger, kontrast, alt-text, rubriker, överlapp, läsordning och mallrester – ger en prioriterad åtgärdslista, gör säkra automatiska rättningar i en ny fil och leder omarbetningen till budskapsrubriker och tydligare bilder via ett specifikationsutkast."
+}

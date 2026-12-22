@@ -1,0 +1,16 @@
+{
+  "name": "bayesian-reviewer",
+  "version": "0.1.0+a8b74550",
+  "description": "Judge how much evidence should change an assessment – with base rates, likelihood ratios and natural frequencies, and without false precision.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Bayesian Reviewer",
+    "shortDescription": "Judge how much evidence should change an assessment – with base rates, likelihood ratios and natural frequencies, and without false precision.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

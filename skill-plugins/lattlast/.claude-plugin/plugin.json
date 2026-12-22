@@ -1,0 +1,16 @@
+{
+  "name": "lattlast",
+  "version": "0.1.1+6b093dc6",
+  "displayName": "Skillverket: Lättläst svenska",
+  "description": "Skriva och granska lättläst svenska enligt MTM:s råd – innehåll, ord, meningar, struktur, layout och bilder – med trohetskontroll som säkrar rättigheter och skyldigheter och med test hos läsare.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "communication-accessibility",
+    "enskild-skill"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "risk-och-sarbarhetsanalys",
+  "version": "0.1.0+5096d14a",
+  "description": "Planera, genomföra och granska risk- och sårbarhetsanalyser för kommuner, regioner och statliga myndigheter med aktuellt regelverk, beroende- och förmågeanalys och skydd av känsliga uppgifter.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Risk- och sårbarhetsanalys",
+    "shortDescription": "Planera, genomföra och granska risk- och sårbarhetsanalyser för kommuner, regioner och statliga myndigheter med aktuellt regelverk, beroende- och förmågeanalys och skydd av känsliga uppgifter.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "affisch-och-trycksaksdesign",
+  "version": "0.2.0+e883f5ff",
+  "description": "Affischer, flygblad, roll-ups och tredelade foldrar som tryck-PDF med utfall, skär- och falsmärken och inbäddade typsnitt, plus redigerbar PowerPoint, tryckrapport med läsavstånd, kontrast och färgrisker, QR-kod med klartextadress och textversion.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "visual-communication",
+    "enskild-skill"
+  ]
+}

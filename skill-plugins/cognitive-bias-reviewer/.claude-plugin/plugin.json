@@ -1,0 +1,16 @@
+{
+  "name": "cognitive-bias-reviewer",
+  "version": "0.1.0+8dd27294",
+  "displayName": "Skillverket: Cognitive Bias Reviewer",
+  "description": "Review how a decision or recommendation was produced and point out signals that raise the risk of known judgement errors – anchoring, confirmation, over-optimism, sunk costs, groupthink and noise – with concrete process measures.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}

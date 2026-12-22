@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "klarsprak",
+  "version": "0.2.0+2f3e985f",
+  "description": "Granska och skriva om texter från offentlig sektor till klarspråk enligt språklagen och Myndigheternas skrivregler, med spårbar ändringslista och utan att ändra det rättsliga innehållet.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "communication-accessibility",
+    "enskild-skill"
+  ]
+}

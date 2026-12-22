@@ -1,0 +1,16 @@
+{
+  "name": "svenska-datakallor",
+  "version": "0.1.1+7729a970",
+  "description": "Vägvisare till svenska offentliga datakällor – vad de innehåller, nivå, uppdatering, definitioner, sekretess och hur data hämtas spårbart med eller utan API- och MCP-verktyg.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Svenska offentliga datakällor",
+    "shortDescription": "Vägvisare till svenska offentliga datakällor – vad de innehåller, nivå, uppdatering, definitioner, sekretess och hur data hämtas spårbart med eller utan API- och MCP-verktyg.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

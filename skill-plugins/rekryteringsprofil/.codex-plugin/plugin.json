@@ -1,0 +1,16 @@
+{
+  "name": "rekryteringsprofil",
+  "version": "0.1.0+19817632",
+  "description": "Metodstöd för kravprofil, strukturerade intervjuer, bedömningsmall och referenstagning i offentlig sektor – sakligt, icke-diskriminerande och utan att AI bedömer verkliga sökande.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Kompetensbaserad rekrytering",
+    "shortDescription": "Metodstöd för kravprofil, strukturerade intervjuer, bedömningsmall och referenstagning i offentlig sektor – sakligt, icke-diskriminerande och utan att AI bedömer verkliga sökande.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

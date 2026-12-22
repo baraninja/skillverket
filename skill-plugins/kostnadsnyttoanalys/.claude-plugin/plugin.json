@@ -1,0 +1,16 @@
+{
+  "name": "kostnadsnyttoanalys",
+  "version": "0.1.1+343c7426",
+  "displayName": "Skillverket: Kostnadsnyttoanalys",
+  "description": "Planera och genomföra samhällsekonomiska kostnadsnyttoanalyser, kostnadseffektivitets- och multikriterieanalyser med nollalternativ, diskontering, känslighetsanalys och fördelningseffekter – utan falsk precision.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "finance-procurement",
+    "enskild-skill"
+  ]
+}

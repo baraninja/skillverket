@@ -53,8 +53,8 @@ jobs:
         run: python -m tooling.skillverket build
       - name: Genererade filer är i synk med källan
         run: |
-          git status --porcelain -- plugins .claude-plugin .agents UPSTREAM_SOURCES.md THIRD_PARTY_NOTICES.md docs/katalog.md docs/kompatibilitet.md
-          test -z "$(git status --porcelain -- plugins .claude-plugin .agents UPSTREAM_SOURCES.md THIRD_PARTY_NOTICES.md docs/katalog.md docs/kompatibilitet.md)" || (echo "Kör 'python -m tooling.skillverket build' och checka in de genererade filerna." && exit 1)
+          git status --porcelain -- plugins skill-plugins .claude-plugin .agents UPSTREAM_SOURCES.md THIRD_PARTY_NOTICES.md docs/katalog.md docs/kompatibilitet.md
+          test -z "$(git status --porcelain -- plugins skill-plugins .claude-plugin .agents UPSTREAM_SOURCES.md THIRD_PARTY_NOTICES.md docs/katalog.md docs/kompatibilitet.md)" || (echo "Kör 'python -m tooling.skillverket build' och checka in de genererade filerna." && exit 1)
       - name: Microsoft 365-app-paket (mot Microsofts scheman)
         run: |
           mkdir -p /tmp/msschema

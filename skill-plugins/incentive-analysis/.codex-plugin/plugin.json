@@ -1,0 +1,16 @@
+{
+  "name": "incentive-analysis",
+  "version": "0.1.0+d2209d5a",
+  "description": "Analyse what measures, targets, payments and contracts actually reward, the risk of gaming and crowded-out motivation, and principal–agent relationships between purchaser and provider.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Incentive Analysis",
+    "shortDescription": "Analyse what measures, targets, payments and contracts actually reward, the risk of gaming and crowded-out motivation, and principal–agent relationships between purchaser and provider.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

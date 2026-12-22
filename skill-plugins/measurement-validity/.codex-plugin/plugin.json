@@ -1,0 +1,16 @@
+{
+  "name": "measurement-validity",
+  "version": "0.1.0+97784fc6",
+  "description": "Test whether a measure, indicator or index supports its intended interpretation and use – content, response processes, structure, relations, consequences, reliability and comparability.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Measurement Validity",
+    "shortDescription": "Test whether a measure, indicator or index supports its intended interpretation and use – content, response processes, structure, relations, consequences, reliability and comparability.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

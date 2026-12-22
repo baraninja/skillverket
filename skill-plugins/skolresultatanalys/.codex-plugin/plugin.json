@@ -1,0 +1,16 @@
+{
+  "name": "skolresultatanalys",
+  "version": "0.1.0+8b9beaf5",
+  "description": "Analysera meritvärde, behörighet, betyg, nationella prov och Salsa på skolenhets- och huvudmannanivå som underlag för systematiskt kvalitetsarbete – med hänsyn till små kohorter, betygsättning och nytt betygssystem.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Analys av skolresultat",
+    "shortDescription": "Analysera meritvärde, behörighet, betyg, nationella prov och Salsa på skolenhets- och huvudmannanivå som underlag för systematiskt kvalitetsarbete – med hänsyn till små kohorter, betygsättning och nyt",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

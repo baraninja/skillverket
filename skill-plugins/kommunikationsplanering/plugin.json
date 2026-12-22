@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kommunikationsplanering",
+  "version": "0.1.1+fff69ea2",
+  "description": "Ta fram kommunikationsplaner med mål, målgrupper, budskap, kanaler, tidsplan, ansvar och uppföljning, med saklighet, tillgänglighet och offentlighet i fokus.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "communication-accessibility",
+    "enskild-skill"
+  ]
+}

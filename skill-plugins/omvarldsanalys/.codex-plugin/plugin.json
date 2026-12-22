@@ -1,0 +1,16 @@
+{
+  "name": "omvarldsanalys",
+  "version": "0.1.0+96e0b7b3",
+  "description": "Planera omvärldsbevakning och analysera trender, drivkrafter, osäkerheter och svaga signaler till konsekvenser för den egna organisationen.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skillverket: Omvärldsbevakning och omvärldsanalys",
+    "shortDescription": "Planera omvärldsbevakning och analysera trender, drivkrafter, osäkerheter och svaga signaler till konsekvenser för den egna organisationen.",
+    "developerName": "Skillverket",
+    "category": "Productivity"
+  }
+}

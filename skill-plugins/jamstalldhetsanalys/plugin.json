@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "jamstalldhetsanalys",
+  "version": "0.1.0+980d53be",
+  "description": "Analysera om verksamhet, förslag och resursfördelning ger kvinnor och män samma möjligheter, med könsuppdelad statistik, 3R-frågor, intersektionellt perspektiv, jämställdhetsbudgetering och förslag till åtgärder och uppföljning.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "public-administration",
+    "enskild-skill"
+  ]
+}

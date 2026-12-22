@@ -1,0 +1,16 @@
+{
+  "name": "tjansteskrivelse",
+  "version": "0.2.2+ee55fb25",
+  "displayName": "Skillverket: Tjänsteskrivelse och nämndunderlag",
+  "description": "Skriva och granska tjänsteskrivelser och nämndunderlag i kommuner och regioner med exakta beslutssatser, saklig bedömning, proportionerliga konsekvensavsnitt och kontroll av beredning, jäv och delegation.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "public-administration",
+    "enskild-skill"
+  ]
+}

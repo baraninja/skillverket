@@ -8,7 +8,7 @@ Ersätt `baraninja/skillverket` med aktuell sökväg om repositoryt har flyttats
 
 - **En verktygslåda** för din yrkesroll, till exempel `utredarens-verktygslada` eller `analytikerns-verktygslada`.
 - **En kategori**, till exempel `research-analysis` eller `public-administration`.
-- **En enskild skill**: Codex, Gemini CLI och Microsoft 365 Copilot.
+- **En enskild skill**, till exempel `enkatanalys`. Välj antingen den enskilda skillen eller en kategori eller verktygslåda som innehåller den. Installerar du båda får du skillen två gånger.
 
 Fullständig lista finns i [katalog.md](katalog.md). Verktygslådorna finns i `registry/collections.yaml`.
 
@@ -30,6 +30,7 @@ claude plugin install analytikerns-verktygslada@skillverket
 - **Dela med teamet:** `claude plugin marketplace add baraninja/skillverket --scope project`. Det skriver `.claude/settings.json` i projektet.
 - **Uppdatera:** `claude plugin marketplace update skillverket` och därefter `claude plugin update <plugin>@skillverket`. Automatisk uppdatering är avstängd som standard för tredjepartsmarknadsplatser.
 - **Använda:** skills aktiveras automatiskt när frågan passar. Du kan också anropa en skill direkt med `/<plugin>:<skill>`.
+- **Enskild skill:** `/plugin install enkatanalys@skillverket`. Den anropas med `/enkatanalys:enkatanalys`.
 - **Enskild skill utan plugin:** kopiera mappen `plugins/<plugin>/skills/<skill>/` till `~/.claude/skills/` (användarnivå) eller `.claude/skills/` (projektnivå).
 
 ## OpenAI Codex
@@ -39,7 +40,8 @@ codex plugin marketplace add baraninja/skillverket
 codex plugin add analytikerns-verktygslada@skillverket
 ```
 
-- **Enskild skill**, i en Codex-session:
+- **Enskild skill:** `codex plugin add enkatanalys@skillverket`.
+- **Enskild skill utan plugin**, i en Codex-session:
   ```text
   $skill-installer install https://github.com/baraninja/skillverket/tree/main/plugins/data-statistics/skills/statistisk-analys
   ```
@@ -56,6 +58,7 @@ gemini skills install https://github.com/baraninja/skillverket.git --path plugin
 gemini skills install https://github.com/baraninja/skillverket.git --path plugins/analytikerns-verktygslada/skills --scope workspace
 ```
 
+- **Enskild skill:** `gemini skills install https://github.com/baraninja/skillverket.git --path skill-plugins/enkatanalys/skills`.
 - **Som extension:** ladda ner `<plugin>-<version>.zip` från releasen och packa upp den. Kör sedan `gemini extensions install ./<katalog>` (eller `gemini extensions link`). Extensions installeras utanför den interaktiva sessionen och kräver omstart.
 - **Hantera:** `/skills list`, `/skills reload`, `gemini skills uninstall <skill>`.
 - Gemini frågar om samtycke varje gång en skill aktiveras.

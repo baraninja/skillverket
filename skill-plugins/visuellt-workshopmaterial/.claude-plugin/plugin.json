@@ -1,0 +1,16 @@
+{
+  "name": "visuellt-workshopmaterial",
+  "version": "0.2.0+45becd07",
+  "displayName": "Skillverket: Visuellt workshop- och mötesmaterial",
+  "description": "Arbetsblad och canvas i A3/A4 (intressentkarta, påverkan–intresse, kundresa, prioriteringsmatris, SWOT, retro, egna fyrfält), prickröstningstavlor och facilitatorsbilder som utskriftsfärdig PDF, SVG, redigerbar PowerPoint och draw.io för digitala whiteboards.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "visual-communication",
+    "enskild-skill"
+  ]
+}

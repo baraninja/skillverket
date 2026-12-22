@@ -1,0 +1,16 @@
+{
+  "name": "arbetsmiljoanalys",
+  "version": "0.1.1+168e20e2",
+  "displayName": "Skillverket: Arbetsmiljöanalys och riskbedömning vid förändring",
+  "description": "Undersöka arbetsmiljön och göra riskbedömning och handlingsplan enligt AFS 2023:1 och AFS 2023:2 – särskilt inför förändringar – i samverkan med skyddsombud.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "hr-workforce",
+    "enskild-skill"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "datakvalitetsgranskning",
+  "version": "0.1.1+0dfd7efd",
+  "description": "Granska om data och statistik duger för en analysfråga – fullständighet, korrekthet, jämförbarhet, bortfall, klassificeringsbyten och röjanderisk – med kvalitetslogg och uttrycklig lämplighetsbedömning."
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "intervjumetodik",
+  "version": "0.1.1+75c1888d",
+  "description": "Planera och genomföra kvalitativa intervjuer och fokusgrupper med genomtänkt urval, intervjuguide, informationsbrev, dataskydd och etik, även med barn och personer i utsatt läge.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "research-analysis",
+    "enskild-skill"
+  ]
+}

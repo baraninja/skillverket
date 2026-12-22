@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "nyttorealisering",
+  "version": "0.1.1+fbcc2f20",
+  "description": "Identifiera, specificera och följa upp nyttor och negativa effekter med nyttokedjor, nyttoprofiler, nollmätning och nyttoägare i linjen.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "management-operations",
+    "enskild-skill"
+  ]
+}

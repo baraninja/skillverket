@@ -1,0 +1,16 @@
+{
+  "name": "reflective-practice",
+  "version": "0.1.0+f995955b",
+  "displayName": "Skillverket: Reflective Practice",
+  "description": "Guides structured reflection on a work situation – from description and feelings to analysis and a concrete plan – and designs peer supervision sessions.",
+  "author": {
+    "name": "Skillverket"
+  },
+  "homepage": "https://github.com/baraninja/skillverket",
+  "repository": "https://github.com/baraninja/skillverket",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "method-library",
+    "enskild-skill"
+  ]
+}
