@@ -30,7 +30,13 @@ codex plugin marketplace add baraninja/skillverket
 codex plugin add management-operations@skillverket
 ```
 
-Gemini CLI:
+Antigravity CLI:
+
+```
+agy plugin install https://github.com/baraninja/skillverket/tree/main/plugins/management-operations
+```
+
+Gemini CLI (företagslicens eller betald API-nyckel):
 
 ```
 gemini skills install https://github.com/baraninja/skillverket.git --path plugins/management-operations/skills

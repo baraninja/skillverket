@@ -27,7 +27,13 @@ codex plugin marketplace add baraninja/skillverket
 codex plugin add informationsforvaltarens-verktygslada@skillverket
 ```
 
-Gemini CLI:
+Antigravity CLI:
+
+```
+agy plugin install https://github.com/baraninja/skillverket/tree/main/plugins/informationsforvaltarens-verktygslada
+```
+
+Gemini CLI (företagslicens eller betald API-nyckel):
 
 ```
 gemini skills install https://github.com/baraninja/skillverket.git --path plugins/informationsforvaltarens-verktygslada/skills

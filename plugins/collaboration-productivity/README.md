@@ -24,7 +24,13 @@ codex plugin marketplace add baraninja/skillverket
 codex plugin add collaboration-productivity@skillverket
 ```
 
-Gemini CLI:
+Antigravity CLI:
+
+```
+agy plugin install https://github.com/baraninja/skillverket/tree/main/plugins/collaboration-productivity
+```
+
+Gemini CLI (företagslicens eller betald API-nyckel):
 
 ```
 gemini skills install https://github.com/baraninja/skillverket.git --path plugins/collaboration-productivity/skills

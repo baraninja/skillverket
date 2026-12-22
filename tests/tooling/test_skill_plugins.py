@@ -71,4 +71,29 @@ def test_marketplace_poster_pekar_pa_ratt_plugin(skills, defs):
             assert json.loads(manifest.read_text(encoding="utf-8"))["version"] == expected
         assert [p.name for p in (dest / "skills").iterdir()] == [sid]
         assert files(dest / "skills" / sid) == files(core.ROOT / "plugins" / category[sid] / "skills" / sid)
-        assert f"--path skill-plugins/{sid}/skills" in (dest / "README.md").read_text(encoding="utf-8")
+        readme = (dest / "README.md").read_text(encoding="utf-8")
+        assert f"--path skill-plugins/{sid}/skills" in readme
+        assert f"/tree/main/skill-plugins/{sid}\n" in readme   # Antigravity CLI
+
+
+def test_antigravity_kommandot_pekar_pa_befintlig_plugin(defs):
+    for d in defs:
+        readme = (core.ROOT / "plugins" / d["name"] / "README.md").read_text(encoding="utf-8")
+        assert f"agy plugin install https://github.com/{platforms.project()['github_repo']}/tree/main/plugins/{d['name']}\n" in readme
+
+
+def test_skillsidan_visar_enskild_installation_men_inte_for_forvaltningsskills(skills, defs):
+    internal = {sid for d in defs if d["internal"] for sid in d["skills"]}
+
+    def page(sid):
+        s = next(s for s in skills if s.id == sid)
+        return platforms.install_html({"id": sid, "internal": sid in internal, "category": s.meta["category"], "version": s.meta["version"],
+                                       "platforms": s.meta["platforms"], "package": {"zip": f"skills/{sid}.zip"}})
+    html = page("enkatanalys")
+    for cmd in ("/plugin install enkatanalys@skillverket", "codex plugin add enkatanalys@skillverket", "/tree/main/skill-plugins/enkatanalys<",
+                "/plugin install research-analysis@skillverket"):
+        assert cmd in html
+    sid = sorted(internal)[0]
+    html = page(sid)
+    assert "/plugin install skillverket-forvaltning@skillverket" in html
+    assert f"{sid}@skillverket" not in html and "skill-plugins/" not in html and "Hela kategorin" not in html

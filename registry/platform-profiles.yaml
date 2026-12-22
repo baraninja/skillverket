@@ -5,7 +5,7 @@
 
 groups:
   cli:
-    sv: CLI-miljöer (Claude Code, Codex, Gemini CLI)
+    sv: CLI-miljöer (Claude Code, Codex, Antigravity, Gemini CLI)
     constraints:
       max_skill_md_lines: 500
       max_file_bytes: 1000000
@@ -55,14 +55,25 @@ editions:
     permissions_sv: Skript körs lokalt i Codex sandlåda enligt vald godkännandenivå.
     package: plugins/<plugin>
     status_basis: officiell
+  - id: antigravity-plugin
+    platform: gemini-cli
+    sv: Antigravity CLI – plugin från GitHub
+    install: {individual: true, team: true, organisation: false}
+    admin_approval: nej
+    admin_notes_sv: Installeras per användare, eller per projekt i mappen .agents/plugins/. Central administration är inte utredd.
+    licence_sv: Google-konto.
+    costs_sv: Beror på Google-kontots plan. Kontrollera med Google.
+    permissions_sv: Skript körs lokalt enligt vald behörighetsnivå i Antigravity.
+    package: plugins/<plugin>
+    status_basis: officiell
   - id: gemini-extension
     platform: gemini-cli
     sv: Gemini CLI – extension eller skills-installation
     install: {individual: true, team: true, organisation: false}
     admin_approval: nej
     admin_notes_sv: Ingen central administration dokumenterad för skills; distribueras via git eller release-arkiv.
-    licence_sv: Google-konto (gratisnivå) eller Gemini API/Vertex AI.
-    costs_sv: Gratisnivå med kvoter, annars per token.
+    licence_sv: Gemini Code Assist Standard/Enterprise eller betald API-nyckel (Gemini API/Vertex AI).
+    costs_sv: Ingår i företagslicensen eller debiteras per token.
     permissions_sv: Gemini frågar om samtycke när en skill aktiveras.
     package: packages/gemini/<plugin>-<version>.zip
     status_basis: officiell

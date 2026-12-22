@@ -7,6 +7,9 @@ Formatbeslut bygger på docs/research/plattformar.md (verifierat 2026-12-08):
   varje plugin har .claude-plugin/plugin.json och skills/<id>/.
 - Codex: .agents/plugins/marketplace.json i repo-roten (policy + category). Plugin-mappen har
   plugin.json enligt Agent Plugins 1.0.0 (Codex läser bara 1.0.0) och .codex-plugin/plugin.json.
+- Antigravity CLI: läser samma plugin.json (Agent Plugins 1.0.0) och skills/<id>/. Installeras med
+  `agy plugin install https://github.com/<repo>/tree/<gren>/plugins/<namn>`. Repots marketplace-filer läses inte.
+  Delar plattforms-id `gemini-cli` i metadata, eftersom innehållet är detsamma (docs/plattformar.md).
 - Gemini CLI: varje plugin-mapp är också en Gemini-extension (gemini-extension.json + skills/).
   `gemini extensions install` saknar --path, därför byggs även release-arkiv per extension.
   Enskilda skills installeras med `gemini skills install <repo> --path plugins/<p>/skills`.
@@ -129,6 +132,7 @@ def build_plugin_dir(d: dict, pkg_root: Path, dest: Path, version: str, proj: di
     if dest.exists():
         shutil.rmtree(dest)
     (dest / "skills").mkdir(parents=True)
+    repo_path = f"{SKILL_PLUGINS_DIR if d['kind'] == 'skill' else 'plugins'}/{d['name']}"
     for sid in d["skills"]:
         shutil.copytree(pkg_root / sid, dest / "skills" / sid)
     author = {"name": proj["display_name"]}
@@ -157,7 +161,8 @@ def build_plugin_dir(d: dict, pkg_root: Path, dest: Path, version: str, proj: di
         lines.append(f"- `{sid}` – {fm['description'][:160].rstrip()}…")
     lines += ["", "## Installation", "", "Claude Code:", "", "```", f"/plugin install {d['name']} --marketplace {proj['github_repo']}", "```", "",
               "Codex:", "", "```", f"codex plugin marketplace add {proj['github_repo']}", f"codex plugin add {d['name']}@{proj['name']}", "```", "",
-              "Gemini CLI:", "", "```", f"gemini skills install https://github.com/{proj['github_repo']}.git --path {SKILL_PLUGINS_DIR if d['kind'] == 'skill' else 'plugins'}/{d['name']}/skills", "```", "",
+              "Antigravity CLI:", "", "```", f"agy plugin install https://github.com/{proj['github_repo']}/tree/{proj['default_branch']}/{repo_path}", "```", "",
+              "Gemini CLI (företagslicens eller betald API-nyckel):", "", "```", f"gemini skills install https://github.com/{proj['github_repo']}.git --path {repo_path}/skills", "```", "",
               "Övriga plattformar och detaljer: `docs/installation.md`.", ""]
     (dest / "README.md").write_text("\n".join(lines), encoding="utf-8")
 
@@ -422,16 +427,31 @@ def install_html(r: dict) -> str:
     sid = r["id"]
     cat_plugin = "skillverket-forvaltning" if r["internal"] else r["category"]
     ver = r["version"]
+    # Publika skills har en egen plugin (ADR-0011) och visas först; kategorin är alternativet. Förvaltningsskills har bara kategorin.
+    single = not r["internal"]
+    mkt = E(proj["name"])
+    gh_tree = f"https://github.com/{E(repo)}/tree/{E(proj['default_branch'])}"
+    target = E(sid if single else cat_plugin)
+    agy_path = f"{SKILL_PLUGINS_DIR}/{E(sid)}" if single else f"plugins/{E(cat_plugin)}"
+
+    def whole_category(cmd: str) -> str:
+        return f"<p>Hela kategorin i stället: <code>{cmd}</code>. Välj det ena, annars får du skillen två gånger.</p>" if single else ""
     tabs = [
-        ("claude", "Claude Code", f"""<p>Lägg till marketplace en gång och installera sedan kategorin som innehåller skillen:</p>
+        ("claude", "Claude Code", f"""<p>Lägg till marketplace en gång och installera sedan {"skillen" if single else "kategorin som innehåller skillen"}:</p>
 <pre><code>/plugin marketplace add {E(repo)}
-/plugin install {E(cat_plugin)}@{E(proj['name'])}</code></pre>
-<p>Eller i terminalen: <code>claude plugin install {E(cat_plugin)}@{E(proj['name'])}</code>. Skillen används automatiskt när din fråga passar, eller anropas med <code>/{E(cat_plugin)}:{E(sid)}</code>.</p>"""),
+/plugin install {target}@{mkt}</code></pre>
+<p>Eller i terminalen: <code>claude plugin install {target}@{mkt}</code>. Skillen används automatiskt när din fråga passar, eller anropas med <code>/{target}:{E(sid)}</code>.</p>
+{whole_category(f"/plugin install {E(cat_plugin)}@{mkt}")}"""),
         ("codex", "Codex", f"""<pre><code>codex plugin marketplace add {E(repo)}
-codex plugin add {E(cat_plugin)}@{E(proj['name'])}</code></pre>
-<p>Endast denna skill (i en Codex-session):</p>
-<pre><code>$skill-installer install https://github.com/{E(repo)}/tree/{E(proj['default_branch'])}/plugins/{E(cat_plugin)}/skills/{E(sid)}</code></pre>"""),
-        ("gemini", "Gemini CLI", f"""<pre><code>gemini skills install https://github.com/{E(repo)}.git --path plugins/{E(cat_plugin)}/skills</code></pre>
+codex plugin add {target}@{mkt}</code></pre>
+{whole_category(f"codex plugin add {E(cat_plugin)}@{mkt}")}
+<p>Utan plugin, i en Codex-session:</p>
+<pre><code>$skill-installer install {gh_tree}/plugins/{E(cat_plugin)}/skills/{E(sid)}</code></pre>"""),
+        ("gemini", "Antigravity och Gemini CLI", f"""<p><strong>Antigravity CLI</strong></p>
+<pre><code>agy plugin install {gh_tree}/{agy_path}</code></pre>
+{whole_category(f"agy plugin install {gh_tree}/plugins/{E(cat_plugin)}")}
+<p><strong>Gemini CLI</strong> (kräver företagslicens eller betald API-nyckel)</p>
+<pre><code>gemini skills install https://github.com/{E(repo)}.git --path plugins/{E(cat_plugin)}/skills</code></pre>
 <p>Installerar alla skills i kategorin. Lägg till <code>--scope workspace</code> för att installera i aktuellt projekt. Gemini frågar om samtycke när skillen aktiveras.</p>"""),
         ("m365", "Microsoft 365 Copilot", f"""<ol><li>Ladda ner <a href="../../packages/m365/{E(sid)}-{E(ver)}.zip">{E(sid)}-{E(ver)}.zip</a> (SKILL.md ligger i roten).</li>
 <li>I Copilot Chat: <strong>Agenter → Fler agenter → Lägg till → Ladda upp skill</strong> och välj zip-filen. Kräver Microsoft 365 Copilot-licens.</li>

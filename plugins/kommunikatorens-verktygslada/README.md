@@ -30,7 +30,13 @@ codex plugin marketplace add baraninja/skillverket
 codex plugin add kommunikatorens-verktygslada@skillverket
 ```
 
-Gemini CLI:
+Antigravity CLI:
+
+```
+agy plugin install https://github.com/baraninja/skillverket/tree/main/plugins/kommunikatorens-verktygslada
+```
+
+Gemini CLI (företagslicens eller betald API-nyckel):
 
 ```
 gemini skills install https://github.com/baraninja/skillverket.git --path plugins/kommunikatorens-verktygslada/skills

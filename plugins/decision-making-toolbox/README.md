@@ -38,7 +38,13 @@ codex plugin marketplace add baraninja/skillverket
 codex plugin add decision-making-toolbox@skillverket
 ```
 
-Gemini CLI:
+Antigravity CLI:
+
+```
+agy plugin install https://github.com/baraninja/skillverket/tree/main/plugins/decision-making-toolbox
+```
+
+Gemini CLI (företagslicens eller betald API-nyckel):
 
 ```
 gemini skills install https://github.com/baraninja/skillverket.git --path plugins/decision-making-toolbox/skills

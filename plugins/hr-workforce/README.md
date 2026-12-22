@@ -26,7 +26,13 @@ codex plugin marketplace add baraninja/skillverket
 codex plugin add hr-workforce@skillverket
 ```
 
-Gemini CLI:
+Antigravity CLI:
+
+```
+agy plugin install https://github.com/baraninja/skillverket/tree/main/plugins/hr-workforce
+```
+
+Gemini CLI (företagslicens eller betald API-nyckel):
 
 ```
 gemini skills install https://github.com/baraninja/skillverket.git --path plugins/hr-workforce/skills

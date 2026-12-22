@@ -31,7 +31,13 @@ codex plugin marketplace add baraninja/skillverket
 codex plugin add problem-diagnosis-toolbox@skillverket
 ```
 
-Gemini CLI:
+Antigravity CLI:
+
+```
+agy plugin install https://github.com/baraninja/skillverket/tree/main/plugins/problem-diagnosis-toolbox
+```
+
+Gemini CLI (företagslicens eller betald API-nyckel):
 
 ```
 gemini skills install https://github.com/baraninja/skillverket.git --path plugins/problem-diagnosis-toolbox/skills

@@ -32,7 +32,13 @@ codex plugin marketplace add baraninja/skillverket
 codex plugin add strategic-foresight-toolbox@skillverket
 ```
 
-Gemini CLI:
+Antigravity CLI:
+
+```
+agy plugin install https://github.com/baraninja/skillverket/tree/main/plugins/strategic-foresight-toolbox
+```
+
+Gemini CLI (företagslicens eller betald API-nyckel):
 
 ```
 gemini skills install https://github.com/baraninja/skillverket.git --path plugins/strategic-foresight-toolbox/skills

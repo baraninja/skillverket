@@ -1,6 +1,6 @@
 # Claude Code
 
-Claude Code har inbyggt stöd för Agent Skills och plugin-marknadsplatser. Skillverket är en marknadsplats med en plugin per kategori och per verktygslåda.
+Claude Code har inbyggt stöd för Agent Skills och plugin-marknadsplatser. Skillverket är en marknadsplats med en plugin per kategori, per verktygslåda och per skill.
 
 ## Installera
 
@@ -35,6 +35,14 @@ claude plugin update utredarens-verktygslada@skillverket
 ## Dela med ett team
 
 `claude plugin marketplace add baraninja/skillverket --scope project` lägger till marknadsplatsen i projektets `.claude/settings.json`, så att alla i projektet får den.
+
+## Enskild skill
+
+```text
+/plugin install enkatanalys@skillverket
+```
+
+Välj antingen den enskilda skillen eller en kategori eller verktygslåda som innehåller den. Installerar du båda får du skillen två gånger.
 
 ## Enskild skill utan plugin
 
