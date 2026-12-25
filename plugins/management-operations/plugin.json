@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "management-operations",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Verksamhetsstyrning, riskhantering, processutveckling, projektledning, förändringsledning och kvalitetsarbete.",
   "author": {
     "name": "Skillverket"

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "visuella-verkstaden",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Presentationer, infografik, diagram, dokumentdesign och grafisk profil – med redigerbara filer och visuell kvalitetsgranskning.",
   "author": {
     "name": "Skillverket"

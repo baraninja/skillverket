@@ -20,6 +20,10 @@ jobs:
         with:
           python-version: "3.13"
       - run: pip install -r requirements.txt
+      - name: Taggen ska stämma med registry/project.yaml
+        run: |
+          v=$(python -c "from tooling.skillverket import core; print(core.load_yaml(core.ROOT / 'registry' / 'project.yaml')['version'])")
+          test "$GITHUB_REF_NAME" = "v$v"
       - run: python -m tooling.skillverket validate
       - run: python -m tooling.skillverket build
       - run: python -m tooling.skillverket check-reproducible
@@ -44,5 +48,23 @@ jobs:
       - name: Skapa GitHub-release (utkast)
         env:
           GH_TOKEN: ${{ github.token }}
+        # Drygt 550 filer. GitHubs sekundära hastighetsgräns stoppar en uppladdning i ett svep (v0.1.0),
+        # så filerna laddas upp i omgångar med paus, och en omgång som nekas görs om.
         run: |
-          gh release create "$GITHUB_REF_NAME" --draft --notes-file release-notes.md dist/release/*
+          gh release create "$GITHUB_REF_NAME" --draft --verify-tag --title "Skillverket $GITHUB_REF_NAME" --notes-file release-notes.md
+          upload() {
+            for attempt in 1 2 3 4 5 6 7 8; do
+              if gh release upload "$GITHUB_REF_NAME" --clobber "$@"; then return 0; fi
+              echo "Omgången nekades (försök $attempt). Väntar tio minuter."
+              sleep 600
+            done
+            return 1
+          }
+          files=(dist/release/*)
+          for ((i = 0; i < ${#files[@]}; i += 20)); do
+            upload "${files[@]:i:20}"
+            sleep 60
+          done
+          n=$(gh release view "$GITHUB_REF_NAME" --json assets --jq '.assets | length')
+          echo "$n av ${#files[@]} filer uppladdade"
+          test "$n" -eq "${#files[@]}"

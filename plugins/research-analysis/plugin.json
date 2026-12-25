@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "research-analysis",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Forskning, utredning, omvärldsanalys, litteraturöversikter, kvalitativ analys och faktagranskning.",
   "author": {
     "name": "Skillverket"
