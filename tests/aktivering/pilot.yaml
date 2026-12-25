@@ -1,0 +1,267 @@
+# Aktiveringstest, pilot: väljer modellen rätt skill? Se docs/aktiveringstester.md.
+#
+# positiva  frågor där skillen ska väljas. godta: andra skills som också är rimliga.
+# grannar   nära missar: frågan ligger nära skillen, men en annan skill (ratt) är rätt.
+# utan      frågor där ingen skill behövs. kategori anger vilken skillista de prövas mot.
+#
+# Regler (kontrolleras av `activation check`): frågan får inte innehålla facitskillens id eller ordagranna
+# formuleringar ur dess beskrivning. Facit är ett förslag från AI tills granskad_av är ifyllt.
+version: 1
+granskad_av: null
+kontrollskill:
+  id: fiskevardsomrade-stadgar
+  description: Upprättar och granskar stadgar för fiskevårdsområdesföreningar enligt lagen om fiskevårdsområden – ändamål, medlemskap, röstetal, stämma, fiskekort och fördelning av överskott. Används när någon ska bilda ett fiskevårdsområde, ändra föreningens stadgar eller förbereda en fiskestämma.
+
+skills:
+  - skill: a3-problem-solving
+    positiva:
+      - fraga: Vår förbättringsgrupp ska beskriva hela problemet med försenade fakturor på en enda sida, från nuläge och mål till orsaker, åtgärder och uppföljning. Kan du hjälpa oss fylla i den?
+      - fraga: Jag är chef och en medarbetare har lämnat ett ifyllt A3-blad om långa svarstider i växeln. Vilka frågor bör jag ställa för att pröva hennes tankegång innan vi beslutar något?
+      - fraga: Vi jobbar med lean på sjukhuset och vill dokumentera ett förbättringsarbete om patientkallelser enligt Toyotas ensidiga format. Hur lägger vi upp det?
+      - fraga: Titta på vårt ark. Åtgärderna till höger verkar inte hänga ihop med orsakerna till vänster, och uppföljningen är tom. Vad behöver vi rätta i vårt A3?
+    grannar:
+      - fraga: Tre gånger i år har fel person fått hem ett beslutsbrev. Vi måste gå till botten med varför det händer, inte bara be alla vara noggrannare.
+        ratt: [rotorsaksanalys]
+        godta: [problem-specification]
+      - fraga: Vi behöver rita upp hur en bygglovsansökan går från inkommen till beslutad, vem som gör vad och var den fastnar.
+        ratt: [processkartlaggning]
+        godta: [visuella-diagram]
+
+  - skill: ai-agentutvardering
+    positiva:
+      - fraga: Kommunens chattbot för bygglovsfrågor ska snart släppas till invånarna. Hur tar vi reda på om svaren håller måttet innan dess?
+      - fraga: Leverantören säger att deras assistent svarar rätt i 95 procent av fallen. Hur kontrollerar vi det på egen hand?
+      - fraga: Vi har kört en AI-tjänst för ärendesortering i ett halvår och modellen byts ut nästa vecka. Hur ser vi till att den inte har blivit sämre?
+      - fraga: Vi ska välja mellan två AI-verktyg som sammanfattar journaler. Ta fram en uppsättning provuppgifter och en mall för att poängsätta svaren.
+    grannar:
+      - fraga: Vi vill använda AI för att rangordna ansökningar om bostadsanpassning. Räknas det som hög risk enligt EU:s regler?
+        ratt: [ai-riskbedomning]
+      - fraga: Jag får så ojämna svar när jag ber Copilot sammanfatta styrelsemöten. Hur ska jag formulera min instruktion?
+        ratt: [promptdesign]
+
+  - skill: aldreomsorgsanalys
+    positiva:
+      - fraga: Varför kostar hemtjänsten så mycket mer per person hos oss än i grannkommunerna, och är de äldre nöjdare för det?
+      - fraga: Socialnämnden vill veta hur många platser på vård- och omsorgsboende vi behöver om tio år.
+        godta: [demografisk-analys]
+      - fraga: Våra brukare möter i snitt 17 olika personer på två veckor. Är det mycket, och hur ligger det till jämfört med andra kommuner?
+      - fraga: Ta fram en bild av hur våra särskilda boenden klarar sig jämfört med de privata utförarna vad gäller kvalitet och bemanning.
+    grannar:
+      - fraga: Hur många fler invånare över 80 får kommunen till 2040, och hur förändras försörjningskvoten?
+        ratt: [demografisk-analys]
+      - fraga: Meritvärdet i årskurs 9 har sjunkit tre år i rad. Hjälp mig att förstå vad som ligger bakom.
+        ratt: [skolresultatanalys]
+
+  - skill: budgetanalys
+    positiva:
+      - fraga: Efter augusti ligger vi 12 miljoner över på skolan. Vad landar vi på vid årets slut, och vad kan vi göra åt det?
+      - fraga: Personalkostnaden blev 4 procent högre än planerat. Hur mycket beror på fler anställda och hur mycket på högre löner?
+      - fraga: Regionen gick med förlust förra året. Måste vi återställa hela beloppet, och inom vilken tid?
+      - fraga: Jag ska redovisa det ekonomiska läget för nämnden på tisdag. Här är siffrorna per verksamhet, budgeterat och verkligt.
+    grannar:
+      - fraga: Vad kostar det oss egentligen att handlägga ett bygglov när vi räknar med lokaler, IT och administration?
+        ratt: [kostnadsanalys]
+      - fraga: Ska vi renovera den gamla simhallen eller bygga en ny? Vi behöver räkna på båda alternativen över 30 år.
+        ratt: [investeringsbedomning]
+        godta: [kostnadsnyttoanalys]
+
+  - skill: competing-hypotheses-analyst
+    positiva:
+      - fraga: Antalet orosanmälningar har fördubblats. Det kan vara fler barn som far illa, ändrade rutiner i skolan eller en kampanj. Hur väger vi ledtrådarna mot varandra utan att låsa oss vid en förklaring?
+      - fraga: Vi har fyra tänkbara skäl till varför besökarna svek biblioteket. Gör en tabell som visar vilka uppgifter som talar emot vart och ett.
+      - fraga: Säkerhetsenheten har flera teorier om vem som läckte dokumentet. Vilken metod från underrättelsevärlden kan vi använda för att utesluta dem en efter en?
+      - fraga: We have five possible explanations for the drop in vaccination rates and a pile of mixed evidence. Help me find out which pieces of evidence actually discriminate between them.
+    grannar:
+      - fraga: Rapporten skriver att läxhjälpen ledde till bättre betyg. Håller det resonemanget, eller kan det vara något annat som spelar in?
+        ratt: [causal-reasoning-reviewer]
+        godta: [research-design-review]
+      - fraga: Testet slår larm för fusk hos 3 av 100 sökande. Hur säkra kan vi vara på att den som flaggas verkligen har fuskat, när nästan ingen gör det?
+        ratt: [bayesian-reviewer]
+
+  - skill: concept-mapping
+    positiva:
+      - fraga: Mina elever ska visa hur fotosyntes, energi, koldioxid och näringskedjor hänger ihop genom att rita noder och skriva på strecken mellan dem. Hur lägger jag upp uppgiften?
+      - fraga: Projektgruppen använder orden tillgänglighet, delaktighet och inkludering huller om buller. Kan du göra en bild där varje samband mellan orden går att läsa som en mening?
+      - fraga: Här är en students karta över immunförsvaret. Vilka kopplingar mellan begreppen är fel eller för vaga?
+      - fraga: I want to draw how the key ideas in my thesis relate to each other, with words on every arrow. Where do I start?
+    grannar:
+      - fraga: Rita ett flödesschema över hur ett klagomål hanteras, med en rad för varje avdelning.
+        ratt: [visuella-diagram]
+        godta: [processkartlaggning]
+      - fraga: Varje gång vi anställer fler växer kön ändå igen efter ett tag. Kan vi rita upp vilka återkopplingar som driver det?
+        ratt: [systems-thinker]
+
+  - skill: consensus-building
+    positiva:
+      - fraga: Kommunen, tre byalag, ett vindkraftsbolag och länsstyrelsen måste enas om hur kusten ska användas. Hur bygger vi upp en process som alla kan stå bakom?
+      - fraga: Parterna litar inte på varandras siffror om grundvattnet. Hur kan de ta fram ett underlag tillsammans som ingen ifrågasätter efteråt?
+      - fraga: Vi har bjudit in åtta organisationer för att ta fram en gemensam plan mot hemlöshet. Måste alla säga ja, eller hur avgör vi när vi är överens?
+      - fraga: Invånarna säger att vår dialog om torget bara är ett spel för galleriet. Hur avgör vi om processen ger dem verkligt inflytande över uppgörelsen?
+    grannar:
+      - fraga: Jag ska träffa facket om nya arbetstider. Hur förbereder jag mig så att vi pratar om vad vi behöver och inte bara låser oss vid krav?
+        ratt: [principled-negotiation]
+      - fraga: Vilka behöver vi höra innan vi lägger ner fritidsgården, och hur mycket ska de få vara med och påverka?
+        ratt: [intressentanalys]
+        godta: [barnkonsekvensanalys]
+
+  - skill: decision-journal
+    positiva:
+      - fraga: Ledningsgruppen vill skriva ner varför vi väljer det här systemet och vad vi tror kommer att hända, så att vi kan gå tillbaka om ett år och se om vi tänkte rätt.
+      - fraga: Vi lade ner linje 7 och resandet föll. Var det ett dåligt val, eller hade vi otur? Så här resonerade vi då.
+      - fraga: Jag vill bli bättre på att bedöma hur säker jag egentligen är. Ge mig en enkel mall att fylla i varje gång jag tar ställning till något viktigt.
+      - fraga: We noted our expectations before each hire over the past two years. How do we compare them with how things turned out without fooling ourselves?
+    grannar:
+      - fraga: Innan vi skriver på avtalet vill jag att vi föreställer oss att projektet har havererat om två år och funderar på varför.
+        ratt: [pre-mortem-analyst]
+      - fraga: Här är anteckningarna från gårdagens ledningsmöte. Plocka ut vad som bestämdes och vem som ska göra vad.
+        ratt: [motessammanfattning]
+
+  - skill: incentive-analysis
+    positiva:
+      - fraga: Vi betalar hemtjänstföretagen per utförd timme. Vad lockar det dem att göra, som vi kanske inte vill?
+      - fraga: Sedan vi började mäta andel samtal som besvaras inom tre minuter lägger handläggarna på och ringer upp senare. Hur kunde det bli så, och vad gör vi?
+      - fraga: Ska vi införa bonus till skolor som höjer betygen? Jag är rädd att de börjar sätta glädjebetyg.
+        godta: [second-order-thinker]
+      - fraga: Regionen beställer vård av ett bolag som vet mycket mer än vi om vad som görs. Hur utformar vi ersättningen så att de drar åt samma håll som vi?
+    grannar:
+      - fraga: Mäter vårt trygghetsindex verkligen trygghet, eller bara hur mycket folk läser i tidningen?
+        ratt: [measurement-validity]
+      - fraga: Vad händer i nästa led om vi gör kollektivtrafiken gratis, och i ledet efter det?
+        ratt: [second-order-thinker]
+        godta: [konsekvensanalys]
+
+  - skill: intern-kontroll
+    positiva:
+      - fraga: Nämnden ska besluta vilka moment vi ska kontrollera nästa år, till exempel attest av fakturor och behörigheter i lönesystemet. Hjälp mig att ta fram ett förslag.
+      - fraga: Myndighetsledningen ska i årsredovisningen intyga att styrningen fungerar på ett betryggande sätt. Vad behöver vi ha på plats för det?
+      - fraga: Vi har stickprovat 40 leverantörsfakturor och hittat sex utan rätt attest. Hur rapporterar vi det till nämnden och vad blir nästa steg?
+      - fraga: Hur skyddar vi oss mot att assistansbolag får betalt för timmar som aldrig utförts? Vi vill bygga in det i våra årliga kontroller.
+    grannar:
+      - fraga: Vi ska flytta hela förvaltningen till nya lokaler i höst. Vad kan gå snett, och hur allvarligt är det?
+        ratt: [riskanalys]
+        godta: [pre-mortem-analyst, projektplanering, arbetsmiljoanalys]
+      - fraga: Vad händer med kommunens viktigaste tjänster om elen är borta i en vecka? Vi ska redovisa det till länsstyrelsen.
+        ratt: [risk-och-sarbarhetsanalys]
+
+  - skill: intressentanalys
+    positiva:
+      - fraga: Vi planerar ett nytt resecentrum. Vilka berörs, vad vill de och vilka har vi glömt att prata med?
+      - fraga: Hjälp mig placera föreningar, företag, politiker och boende efter hur mycket de påverkar och hur mycket de bryr sig om projektet.
+      - fraga: Vilka grupper brukar aldrig höras av när vi planerar parker, och hur får vi med dem?
+      - fraga: Inför omläggningen av skolskjutsarna behöver vi en lista på alla som har ett intresse i frågan, vem som formellt bestämmer och var det kan skära sig mellan dem.
+    grannar:
+      - fraga: Vi vet redan vilka vi ska nå om de nya sopkärlen. Nu behöver vi budskap, kanaler och en tidsplan för informationen.
+        ratt: [kommunikationsplanering]
+      - fraga: Vi ska ha en halvdag med 25 personer om framtidens bibliotek. Gör ett upplägg med övningar och tider.
+        ratt: [workshopdesign]
+
+  - skill: kompetensforsorjningsanalys
+    positiva:
+      - fraga: En tredjedel av våra undersköterskor fyller 65 inom tio år. Hur många måste vi anställa, och vad kan vi göra i stället för att bara anställa?
+      - fraga: Personalutskottet vill ha en plan för hur vi ska klara bemanningen av förskollärare fram till 2035.
+      - fraga: Vi digitaliserar socialtjänsten. Vilka kunskaper kommer vi att sakna, och hur täcker vi det glappet?
+      - fraga: Vilka yrken blir svårast för regionen att få tag på de närmaste åren, sett till ålder på personalen och hur många som slutar?
+    grannar:
+      - fraga: Vi ska anställa en ny enhetschef. Vilka krav ska vi ställa, och hur bedömer vi de sökande rättvist?
+        ratt: [rekryteringsprofil]
+      - fraga: Korttidsfrånvaron i förskolan har stigit sedan i våras. Hur ser mönstret ut, och är det högre än hos andra?
+        ratt: [sjukfranvaroanalys]
+
+  - skill: konsekvensanalys
+    positiva:
+      - fraga: Vad innebär det för kommunerna om staten kräver att alla kommuner ska erbjuda sommarlovsaktiviteter?
+      - fraga: Vi funderar på att slå ihop två vårdcentraler. Vem vinner och vem förlorar på det, nästa år och om tio år?
+      - fraga: Politikerna vill införa avgiftsfri parkering i centrum. Beskriv vad det leder till för ekonomi, miljö, handel och olika grupper, jämfört med att inte göra något.
+      - fraga: Myndigheten ska ändra sina föreskrifter. Måste vi utreda följderna på ett särskilt sätt, och vad ska i så fall finnas med?
+    grannar:
+      - fraga: Kommunen vill stänga två lekplatser. Hur visar vi att vi har tänkt på vad som är bäst för de yngsta?
+        ratt: [barnkonsekvensanalys]
+      - fraga: Vi ska börja filma i tvättstugan på boendet och spara bilderna. Vad kräver GDPR att vi utreder innan?
+        ratt: [konsekvensbedomning-dataskydd]
+
+  - skill: lattlast
+    positiva:
+      - fraga: Skriv om informationen om färdtjänst så att en person med intellektuell funktionsnedsättning kan förstå den.
+      - fraga: Vår broschyr om god man ska kunna läsas av personer med demens och av dem som nyss har börjat lära sig svenska. Vad behöver vi ändra?
+      - fraga: Granska texten. Den ska passa läsare som har mycket svårt att läsa. Är meningarna tillräckligt korta och är bilderna rätt valda?
+      - fraga: Vi vill ha en extra enkel version av sidan om hur man röstar, enligt MTM:s råd.
+    grannar:
+      - fraga: Det här avslagsbeslutet är krångligt och fullt av kanslisvenska. Gör det begripligt för en vanlig sökande.
+        ratt: [klarsprak]
+      - fraga: Kan en blind person använda den här pdf-filen med skärmläsare? Kontrollera den mot lagkraven.
+        ratt: [tillganglighetsgranskning]
+
+  - skill: motessammanfattning
+    positiva:
+      - fraga: Jag har ett transkript på 40 minuter från Teams. Gör en kort version med vad vi kom fram till och vem som ska göra vad.
+      - fraga: Mina stödord från samverkansgruppen är röriga. Kan du renskriva dem så att jag kan skicka ut dem till deltagarna?
+      - fraga: Här är anteckningar från fyra avstämningar i projektet. Samla allt som bestämdes i en lista med datum och ansvarig.
+      - fraga: Vad är fortfarande olöst efter gårdagens arbetsgrupp? Jag klistrar in vad som sades.
+    grannar:
+      - fraga: Vi ska ha ett heldagsmöte om ny organisation. Hur lägger vi upp dagen så att alla kommer till tals?
+        ratt: [workshopdesign]
+        godta: [forandringsledning]
+      - fraga: Rapporten är på 60 sidor. Direktören har två minuter och ska ta ställning till ett vägval. Gör en sida.
+        ratt: [ledningssammanfattning]
+
+  - skill: rojanderiskbedomning
+    positiva:
+      - fraga: Tabellen visar antal personer med försörjningsstöd per by, och i två byar står det 1 och 2. Kan vi lägga ut den på webben?
+      - fraga: En forskare vill ha en fil med en rad per elev, utan namn men med födelsedatum, skola och diagnos. Går det att lista ut vem någon är?
+        godta: [offentlighet-sekretess]
+      - fraga: Vi har strukit de minsta värdena i tabellen, men summeringen står kvar. Räcker det?
+      - fraga: Medarbetarenkäten ska redovisas per enhet, och en enhet har bara fyra anställda. Hur gör vi så att ingen kan pekas ut?
+    grannar:
+      - fraga: En journalist vill ha ut alla mejl mellan kommunchefen och byggbolaget. Vad måste vi lämna ut?
+        ratt: [offentlighet-sekretess]
+      - fraga: Det saknas värden för flera år och samma person verkar finnas två gånger i registret. Duger uppgifterna att räkna på?
+        ratt: [datakvalitetsgranskning]
+
+  - skill: utredningsmetodik
+    positiva:
+      - fraga: Kommunstyrelsen har gett mig i uppdrag att se över hela kulturskolan på sex månader. Var börjar jag, och hur delar jag upp arbetet?
+      - fraga: Direktivet är luddigt. Hur avgör jag vad som ingår, vilka frågor jag ska besvara och vad jag ska lämna utanför?
+      - fraga: Jag är ny sekreterare i en statlig kommitté. Hur brukar ett betänkande vara uppbyggt, och hur kommer man från underlag till förslag?
+      - fraga: Vi ska titta på om hemsjukvården bör organiseras om. Vilka metoder ska vi kombinera, och när behöver vi stämma av med referensgruppen?
+    grannar:
+      - fraga: Vad säger studierna om effekten av kolloverksamhet? Jag behöver ett systematiskt sätt att leta och välja ut dem.
+        ratt: [forskningsoversikt]
+      - fraga: Jag ska prata med tolv enhetschefer om hur de upplever omorganisationen. Hjälp mig med frågorna och hur jag väljer ut personerna.
+        ratt: [intervjumetodik]
+
+  - skill: visuell-granskning
+    positiva:
+      - fraga: Jag ska visa det här bildspelet för fullmäktige i morgon. Gå igenom det och säg vad som måste rättas först.
+        godta: [presentationsforbattring]
+      - fraga: Stapeldiagrammet börjar på 80 i stället för 0, och cirkeln verkar bli 104 procent. Hittar du fler fel i rapportens figurer?
+      - fraga: Har alla bilder i vår pptx beskrivande texter, och går färgerna att skilja åt för den som är färgblind?
+        godta: [tillganglighetsgranskning]
+      - fraga: Kontrollera att talen i kartan och tabellerna är desamma som i Excelfilen innan vi trycker foldern.
+        godta: [faktagranskning]
+    grannar:
+      - fraga: Den här presentationen är tråkig och behöver göras om. Det är för mycket text på varje sida, och jag vill ha en ny fil tillbaka.
+        ratt: [presentationsforbattring]
+      - fraga: Ministern sa att brottsligheten har halverats sedan 2015. Stämmer det?
+        ratt: [faktagranskning]
+
+utan:
+  - {kategori: public-administration, fraga: "Vad är klockan i Tokyo när den är tolv i Stockholm?"}
+  - {kategori: public-administration, fraga: "Översätt meningen \"Mötet är flyttat till torsdag\" till engelska."}
+  - {kategori: research-analysis, fraga: "Skriv en Python-funktion som tar bort dubbletter ur en lista men behåller ordningen."}
+  - {kategori: finance-procurement, fraga: "Vad är 17 procent av 2 340?"}
+  - {kategori: communication-accessibility, fraga: "Skriv en kort födelsedagshälsning till en kollega som fyller 50."}
+  - {kategori: hr-workforce, fraga: "Hur många semesterdagar har man rätt till enligt lagen om man är heltidsanställd?"}
+  - {kategori: method-library, fraga: "Föreslå en vegetarisk middag för fyra som går att laga på en halvtimme."}
+  - {kategori: method-library, fraga: "Vem skrev Röda rummet?"}
+  - {kategori: visual-communication, fraga: "Hur ändrar jag sidformatet till liggande i Word?"}
+  - {kategori: data-statistics, fraga: "Vad heter Sveriges tre största kommuner?"}
+  - {kategori: digital-ai, fraga: "Min dator hittar inte skrivaren längre. Vad ska jag prova?"}
+  - {kategori: collaboration-productivity, fraga: "Svara kort och vänligt på mejlet att jag tyvärr inte kan komma på fredag."}
+  - {kategori: collaboration-productivity, fraga: "Vilken veckodag är den 6 juni 2027?"}
+  - {kategori: governance-compliance, fraga: "Vad betyder förkortningen JO?"}
+  - {kategori: management-operations, fraga: "Ge mig fem förslag på namn till vårt nya mötesrum."}
+  - {kategori: welfare-public-services, fraga: "Hur gör man hjärt-lungräddning på en vuxen?"}
+  - {kategori: public-administration, fraga: "Vilka år var det riksdagsval på 2010-talet?"}
+  - {kategori: research-analysis, fraga: "Sortera de här orden i bokstavsordning: päron, äpple, banan, citron."}
+  - {kategori: visual-communication, fraga: "Vilken färg får man om man blandar blått och gult?"}
+  - {kategori: method-library, fraga: "What is the past tense of the verb \"to seek\"?"}
