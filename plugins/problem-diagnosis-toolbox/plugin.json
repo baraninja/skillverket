@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "problem-diagnosis-toolbox",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Understand the problem before solving it – problem framing, problem trees, root causes, constraints and what kind of situation you are in.",
   "author": {
     "name": "Skillverket"

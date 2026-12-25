@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "organizational-thinking-toolbox",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Understand how organizations work – learning, culture, incentives, institutions, network governance and how policy is made where it meets citizens.",
   "author": {
     "name": "Skillverket"

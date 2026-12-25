@@ -45,9 +45,9 @@ Bristande metodisk mognad i en enskild skill är aldrig en blockerare för hela 
 
 ## 3. Release
 
-1. Höj `version` i `registry/project.yaml`.
-2. Tagga `vX.Y.Z` på `main`. Workflowet `release.yml` bygger, validerar, kontrollerar reproducerbarheten och skapar ett **utkast** till GitHub-release med paket, `SHA256SUMS` (sökvägar på webbplatsen) och `SHA256SUMS-release.txt` (filerna som de heter i releasen; M365-paketen per skill har suffixet `-m365`). Releasen har drygt 300 filer. Avbryts uppladdningen av GitHubs sekundära hastighetsgräns, ladda upp resterande filer med `gh release upload` från ett lokalt bygge, och bara efter att varje fil har kontrollerats mot `SHA256SUMS-release.txt`.
-3. Granska utkastet och publicera det manuellt.
+1. Höj `version` i `registry/project.yaml`, bygg om och skriv en inledning till versionsanteckningarna i `docs/releaser/vX.Y.Z.md`. Skillistan läggs till automatiskt.
+2. Tagga `vX.Y.Z` på `main`. Workflowet `release.yml` bygger, validerar, kontrollerar reproducerbarheten och skapar ett **utkast** till GitHub-release med paket, `SHA256SUMS` (sökvägar på webbplatsen) och `SHA256SUMS-release.txt` (filerna som de heter i releasen; M365-paketen per skill har suffixet `-m365`). Releasen har drygt 550 filer, som laddas upp i omgångar för att klara GitHubs hastighetsgräns. Räkna med minst en halvtimme. Avbryts uppladdningen ändå, ladda upp resterande filer med `gh release upload` från ett lokalt bygge, och bara efter att varje fil har kontrollerats mot `SHA256SUMS-release.txt`.
+3. Granska utkastet och publicera det manuellt som senaste release (*Set as the latest release*). Testdatareleaser skapas med `--latest=false`.
 4. Driftsätt webbplatsen via workflowet *Driftsättning (Cloudflare)* med `environment: production` och `index`, efter godkännande i GitHub-miljön.
 
 Se även [drift-cloudflare.md](drift-cloudflare.md) och [open-source-readiness.md](open-source-readiness.md).

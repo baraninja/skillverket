@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "decision-making-toolbox",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Structure decisions under uncertainty – options, values, probabilities, reversibility, opportunity cost, robustness and learning from past decisions.",
   "author": {
     "name": "Skillverket"

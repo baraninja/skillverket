@@ -2,10 +2,12 @@
 """Ändringslogg för en release: vilka skills har lagts till, ändrats eller tagits bort sedan förra taggen.
 
 Jämför metadata.yaml (id, version, status) mellan senaste taggen och HEAD, och tar med
-changelog-raderna för nya versioner. Används av .github/workflows/release.yml.
+changelog-raderna för nya versioner. Bara versionstaggar (vX.Y.Z) jämförs; testdatareleaser har egna taggar.
+En handskriven inledning läggs först om docs/releaser/<tagg>.md finns. Används av .github/workflows/release.yml.
 """
 from __future__ import annotations
 
+import re
 import subprocess
 import sys
 
@@ -32,15 +34,25 @@ def skills_at(ref: str | None) -> dict[str, dict]:
     return out
 
 
+def version_tags(tags: list[str]) -> list[str]:
+    """Versionstaggar (vX.Y.Z), nyast först. Andra taggar, till exempel testdata-ÅÅÅÅ-MM-DD, hoppas över."""
+    hits = [t for t in tags if re.fullmatch(r"v\d+\.\d+\.\d+", t)]
+    return sorted(hits, key=lambda t: tuple(int(n) for n in t[1:].split(".")), reverse=True)
+
+
 def main() -> int:
-    tags = git("tag", "--sort=-creatordate").split()
-    head_tag = git("describe", "--tags", "--exact-match").strip()
-    prev = next((t for t in tags if t != head_tag), None)
+    current = f"v{core.load_yaml(core.ROOT / 'registry' / 'project.yaml')['version']}"
+    head_tag = next(iter(version_tags(git("tag", "--points-at", "HEAD").split())), None)
+    prev = next((t for t in version_tags(git("tag").split()) if t not in (head_tag, current)), None)
     old, new = skills_at(prev), skills_at(None)
     added = sorted(set(new) - set(old))
     removed = sorted(set(old) - set(new))
     changed = sorted(i for i in set(new) & set(old) if new[i].get("version") != old[i].get("version") or new[i].get("status") != old[i].get("status"))
-    L = [f"# Skillverket {head_tag or '(ej taggad)'}", "", f"Jämfört med {prev or 'första releasen'}.", ""]
+    L = [f"# Skillverket {head_tag or current + ' (ej taggad)'}", ""]
+    intro = core.ROOT / "docs" / "releaser" / f"{head_tag or current}.md"
+    if intro.exists():
+        L += [intro.read_text(encoding="utf-8").strip(), "", "## Skills i detalj", ""]
+    L += [f"Jämfört med {prev or 'första releasen'}.", ""]
     L += [f"**{len(new)} skills** i releasen: {len(added)} nya, {len(changed)} ändrade, {len(removed)} borttagna.", ""]
     if added:
         L += ["## Nya skills", ""] + [f"- `{i}` {new[i]['name']['sv']} {new[i]['version']} ({new[i].get('status')})" for i in added] + [""]
