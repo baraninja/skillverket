@@ -2,7 +2,7 @@
 
 En skill hjälper bara om den används. De jämförande testerna lägger skillen direkt i modellens instruktion och mäter därför en övre gräns. Aktiveringstesterna mäter steget före: väljer modellen rätt skill, fel skill eller ingen alls?
 
-**Läge 2026-12-26:** piloten är körd med Haiku 5.5. Rätt skill valdes i 95–99 procent av fallen i valtestet, men laddades bara i 43–56 procent i Claude Code. Se [resultatet](testresultat/2026-12-26-aktivering-haiku.md). Facit är godkänt av projektägaren.
+**Läge 2026-12-26:** piloten är körd med Haiku 5.5. Rätt skill valdes i 95–99 procent av fallen i valtestet, men laddades bara i 43–56 procent i Claude Code. Se [resultatet](testresultat/2026-12-26-aktivering-haiku.md). Facit är godkänt av projektägaren. [Omskrivna beskrivningar](testresultat/2026-12-26-aktivering-omskrivning.md) för fyra skills gav en liten förbättring.
 
 ## Två delar
 
@@ -64,6 +64,8 @@ python -m tooling.skillverket activation check
 python -m tooling.skillverket activation facit
 python -m tooling.skillverket activation run --part valtest --model claude-haiku-5-5
 ```
+
+`activation compare --file <provfil> --model <id>` prövar omskrivna beskrivningar mot de nuvarande på samma frågor. Även det är en torrkörning om inget annat anges.
 
 `run` är en torrkörning om inget annat anges. En riktig körning kräver `--provider claude-cli`, ett kostnadstak med `--max-usd`, ett exakt modell-id och att `granskad_av` är ifyllt i frågefilen. Taket kontrolleras mellan anropen, så anrop som redan pågår kan gå något över.
 
