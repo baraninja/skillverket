@@ -43,7 +43,7 @@ Regeln angav inte vilken skillista som skulle avgöra. Resultatet redovisas där
 
 ## Begränsningar
 
-- Fyra skills och en modell. Resultatet säger inget om de övriga 168 eller om större modeller.
+- Fyra skills och en modell. Sonnet 5.6 laddade samma fyra skills redan med de nuvarande beskrivningarna, se [jämförelsen](2026-12-26-aktivering-sonnet.md).
 - Skillsen valdes för att de gick sämst i piloten. Andelarna är därför inte representativa för hela Skillverket.
 - Samma AI skrev frågorna, facit och de nya texterna. Ingen människa har granskat dem.
 - Modellen hade en tur och bara verktyget Skill. Testet mäter inte om svaren blev sämre utan skill.

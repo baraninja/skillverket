@@ -2,7 +2,7 @@
 
 En skill hjälper bara om den används. De jämförande testerna lägger skillen direkt i modellens instruktion och mäter därför en övre gräns. Aktiveringstesterna mäter steget före: väljer modellen rätt skill, fel skill eller ingen alls?
 
-**Läge 2026-12-26:** piloten är körd med Haiku 5.5. Rätt skill valdes i 95–99 procent av fallen i valtestet, men laddades bara i 43–56 procent i Claude Code. Se [resultatet](testresultat/2026-12-26-aktivering-haiku.md). Facit är godkänt av projektägaren. [Omskrivna beskrivningar](testresultat/2026-12-26-aktivering-omskrivning.md) för fyra skills gav en liten förbättring.
+**Läge 2026-12-26:** piloten är körd med Haiku 5.5. Rätt skill valdes i 95–99 procent av fallen i valtestet, men laddades bara i 43–56 procent i Claude Code. Sonnet 5.6 laddade rätt skill i 96 procent på samma frågor med berörda kategorier installerade, se [jämförelsen](testresultat/2026-12-26-aktivering-sonnet.md). Se [resultatet](testresultat/2026-12-26-aktivering-haiku.md). Facit är godkänt av projektägaren. [Omskrivna beskrivningar](testresultat/2026-12-26-aktivering-omskrivning.md) för fyra skills gav en liten förbättring.
 
 ## Två delar
 

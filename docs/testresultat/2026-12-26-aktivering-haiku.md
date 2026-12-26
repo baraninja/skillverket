@@ -30,7 +30,7 @@ Vid genomläsning ser frågor som ber om ett konkret resultat ut att aktivera of
 
 ## Begränsningar
 
-- Bara Haiku 5.5 är testad. Större modeller kan bete sig annorlunda.
+- Bara Haiku 5.5 är testad här. Sonnet 5.6 gav ett helt annat resultat, se [jämförelsen](2026-12-26-aktivering-sonnet.md).
 - Modellen hade bara verktyget Skill och en tur. I vanlig användning finns fler verktyg och en längre dialog.
 - Några frågor hänvisar till en fil eller text som inte följde med. Modellen kan då ha bett om underlaget i stället för att ladda en skill.
 - Valtestet uppmanar uttryckligen modellen att välja, vilket Claude Code inte gör. Delarna mäter därför olika saker.
