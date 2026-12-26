@@ -57,6 +57,12 @@ Svara bara med JSON: {"skill": "<id>"} eller {"skill": null}. Utför inte uppgif
 
 SKILLS:
 """
+# Frågan ramas in, annars besvarar modellen ibland enkla frågor direkt i stället för att välja.
+CHOICE_USER = """<meddelande>
+{fraga}
+</meddelande>
+
+Vilken skill skulle du ladda för meddelandet ovan? Besvara inte meddelandet. Svara bara med JSON."""
 
 
 # ---------------------------------------------------------------- frågor
@@ -254,7 +260,7 @@ def call_choice(q, sc, r, model, control, skills) -> dict:
         sp.write_text(CHOICE_PROMPT + listing(ids, control, skills, r), encoding="utf-8")
         cmd = ["claude", "-p", "--model", model, "--tools", "", "--system-prompt-file", str(sp), "--no-session-persistence",
                "--output-format", "json", *CLI_ISOLATION]
-        p = subprocess.run(cmd, input=q["fraga"], capture_output=True, text=True, cwd=tmp, timeout=300)
+        p = subprocess.run(cmd, input=CHOICE_USER.format(fraga=q["fraga"]), capture_output=True, text=True, cwd=tmp, timeout=300)
     try:
         d = json.loads(p.stdout)
     except json.JSONDecodeError:
@@ -440,7 +446,7 @@ def main(argv: list[str]) -> int:
            "cost_usd": sum(x.get("cost_usd") or 0 for x in rows),
            "provenance": {"activation_version": ACTIVATION_VERSION, "git_commit": evalmeta.git_commit(),
                           "questions_sha256": evalmeta.sha256(QUESTIONS.read_text(encoding="utf-8")),
-                          "prompt_sha256": evalmeta.sha256(CHOICE_PROMPT),
+                          "prompt_sha256": evalmeta.sha256(CHOICE_PROMPT + CHOICE_USER),
                           "descriptions_sha256": evalmeta.sha256(evalmeta.canonical({i: description(s) for i, s in sorted(skills.items())}))},
            "results": rows}
     RUNS.mkdir(parents=True, exist_ok=True)
