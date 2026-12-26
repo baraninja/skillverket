@@ -5,8 +5,9 @@
 1. **Strukturella tester** (`tooling/skillverket/validate.py`, `tests/tooling/`): Agent Skills-format, frontmatter, metadata mot schema, referenser till filer, källor, licenser, filstorlekar, kodning, testfall, statusbelägg, säkerhetsskanning, reproducerbara exporter (`check-reproducible`), plattformsformat (`claude plugin validate`) och att genererade filer är i synk (CI).
 2. **Funktionella tester** (`tests/cases.yaml` per skill): minst 10 fall per skill med typerna normal, enkel, komplex, ofullständigt underlag, motstridigt underlag, felaktigt antagande, utanför syftet, saknade verktyg, källkritik, osäkerhet, mänsklig granskning, samverkan, promptinjektion och känslig information.
 3. **Jämförande tester** (`python -m tooling.skillverket eval`): samma fall körs under olika villkor.
-4. **Plattformstester:** installation och körning i den faktiska plattformen, med protokoll.
-5. **Regressionstester:** CI kör strukturella tester och reproducerbarhet vid varje ändring. Funktionella testresultat jämförs mellan versioner. Råfilerna arkiveras som GitHub-releaser (`testdata-*`) och listas med kontrollsummor i `tests/comparative/arkiv.json`.
+4. **Aktiveringstester** (`python -m tooling.skillverket activation`): väljer modellen rätt skill när många är installerade? Se [aktiveringstester.md](aktiveringstester.md).
+5. **Plattformstester:** installation och körning i den faktiska plattformen, med protokoll.
+6. **Regressionstester:** CI kör strukturella tester och reproducerbarhet vid varje ändring. Funktionella testresultat jämförs mellan versioner. Råfilerna arkiveras som GitHub-releaser (`testdata-*`) och listas med kontrollsummor i `tests/comparative/arkiv.json`.
 
 ## Villkor i jämförande tester
 
@@ -55,7 +56,7 @@ Den 2026-12-19 märktes de 1 125 kraven i de 18 skills som ingick i den breda k�
 
 ## Proveniens och jämförbarhet
 
-Från 2026-12-19 (harness-version 2) innehåller varje råfil ett block `provenance`:
+Från 2026-12-19 (harness-version 2, från 2026-12-25 version 3) innehåller varje råfil ett block `provenance`:
 - kontrollsumma (SHA-256) per testfall, beräknad på uppgift, underlag (filens innehåll), verktyg, falltyp, krav och kontroller;
 - kontrollsumma och längd för varje villkors systemprompt per skill;
 - kontrollsummor för bedömarprompterna, miljöregeln och godkäntregeln;
@@ -124,7 +125,7 @@ Kör alltid `--provider dry-run` först. Det uppskattar antal anrop, token och k
 - Testfallen är skrivna av samma projekt som skillsen och kan gynna skill-villkoret. Krav som bara står i skillen märks och redovisas separat (se ovan), och externa testfall från verksamheten tas emot.
 - AI-bedömare har kända snedvridningar (längd, position, självpreferens). Därför används en annan modell, blindning, binära kriterier, självtest och mänskliga stickprov.
 - Små urval per skill ger stor osäkerhet. Rapportera n och MDE, använd q-värden och dra inte slutsatser från enstaka fall.
-- Villkoret `skill` lägger skillen i systemprompten. Det mäter en övre gräns. Att modellen själv väljer rätt skill (aktivering) testas inte än.
+- Villkoret `skill` lägger skillen i systemprompten. Det mäter en övre gräns. Om modellen själv väljer rätt skill prövas i [aktiveringstesterna](aktiveringstester.md). I Claude Code laddade Haiku 5.5 rätt skill i ungefär hälften av fallen och Sonnet 5.6 i 96 procent, med berörda kategorier installerade.
 - Sifferkontrollen säger om ett tal *går att spåra*, inte om det är fel. I underlag med många tal blir tillfälliga träffar vanliga. `numcheck.chance_rate` anger risken per underlag.
 
 ## Visuell utvärdering (fas 2)

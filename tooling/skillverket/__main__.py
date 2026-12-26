@@ -8,7 +8,7 @@ def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
     passthrough = {"eval": "evaluate", "eval-archive": "testdata", "model-compare": "modelcompare", "local-bench": "localbench", "geodata": "geodata", "m365-check": "m365check", "demos": "demos", "deploy-prepare": "deploy", "publish-check": "publish_check",
                    "eval-provenance": "evalmeta", "eval-stats": "evalstats", "case-audit": "caseaudit",
-                   "judge-selftest": "judgecheck:main_selftest", "judge-calibrate": "judgecheck:main_calibrate"}
+                   "activation": "activation", "judge-selftest": "judgecheck:main_selftest", "judge-calibrate": "judgecheck:main_calibrate"}
     if argv and argv[0] in passthrough:  # kommandon med egna flaggor
         import importlib
         modname, _, fn = passthrough[argv[0]].partition(":")
@@ -29,6 +29,7 @@ def main(argv=None):
     sub.add_parser("eval-stats", help="Effektstorlekar, konfidensintervall, MDE och FDR för en eller flera råfiler")
     sub.add_parser("case-audit", help="Granska testfall: krav som kanske bara framgår av skillen")
     sub.add_parser("judge-selftest", help="Självtest av AI-bedömaren med konstruerade svar (kör --dry-run först)")
+    sub.add_parser("activation", help="Aktiveringstester: väljs rätt skill? (check, facit, run, report)")
     sub.add_parser("judge-calibrate", help="Blindat granskningsunderlag och överensstämmelse mellan bedömare och människor")
     sub.add_parser("local-bench", help="Benchmark av lokal OpenAI-kompatibel server (oMLX): hastighet, minne, kontext, stabilitet")
     sub.add_parser("check-reproducible", help="Bygg två gånger och jämför kontrollsummor")

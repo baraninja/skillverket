@@ -1,0 +1,141 @@
+# Prov av omskrivna beskrivningar för fyra skills som aldrig laddades i Haiku-piloten 2026-12-26.
+# Körs med `activation compare`. Nuvarande och ny beskrivning prövas på samma frågor i Claude Code.
+# Frågorna är nya. Frågor, facit och beskrivningar är skrivna av AI och inte granskade av en människa.
+#
+# Beslutsregel, bestämd före körningen. De nya beskrivningarna rekommenderas om allt gäller:
+#   1. rätt skill på frågorna för skillen ökar, och hela 95 %-intervallet ligger över noll,
+#   2. rätt skill på nära missar sjunker med högst 10 procentenheter,
+#   3. skill laddas i onödan i högst 10 % av svaren där ingen skill behövs.
+version: 1
+granskad_av: null
+kontrollskill:
+  id: fiskevardsomrade-stadgar
+  description: Upprättar och granskar stadgar för fiskevårdsområdesföreningar enligt lagen om fiskevårdsområden – ändamål, medlemskap, röstetal, stämma, fiskekort och fördelning av överskott. Används när någon ska bilda ett fiskevårdsområde, ändra föreningens stadgar eller förbereda en fiskestämma.
+
+beskrivningar:
+  budgetanalys: >-
+    Används vid alla frågor om budget, utfall, underskott, helårsprognos och balanskrav i kommun, region och statlig
+    myndighet, även korta frågor och frågor om råd. Ger arbetssätt för avvikelseanalys, volym- och priseffekter,
+    kostnadsdrivare, åtgärder vid underskott, resultatreserv, finansiella mål för god ekonomisk hushållning,
+    skatteunderlag och statsbidrag, samt anslag, anslagssparande och avgifter för statliga myndigheter. Vanliga lägen är
+    månadsuppföljning, delårsrapport, budgetunderlag, anslagsuppföljning och ekonomisk rapport till nämnden. Räknar bara
+    på underlag som finns och märker antaganden. Vad en enskild tjänst kostar hör till kostnadsanalys, och kalkyler för
+    byggen och inköp till investeringsbedomning.
+  konsekvensanalys: >-
+    Används när någon undrar vad ett förslag, ett beslut eller en förändring leder till, vem som påverkas eller om en
+    formell konsekvensutredning krävs, även när frågan är kort. Gäller kommun, region och statlig myndighet. Går igenom
+    berörda grupper, ekonomi, organisation, administration, kompetensförsörjning, juridik, fördelningseffekter, kort och
+    lång sikt, nollalternativ, känslighet, oavsiktliga effekter, kommunal självstyrelse och finansieringsprincipen. Passar
+    också för konsekvensavsnitt i beslutsunderlag och remissvar. Skiljer allmän konsekvensanalys från utredningar med
+    särskilda rättsliga krav (förordningen (2024:183) om konsekvensutredningar, kommittéförordningen, miljöbedömning,
+    GDPR). Enbart barn hör till barnkonsekvensanalys och enbart dataskydd till konsekvensbedomning-dataskydd.
+  consensus-building: >-
+    Use when several parties must agree, or when a dialogue lacks trust or real influence – "samsyn", "konsensus",
+    "samråd", "medborgardialog där vi ska komma överens", "dialog med många aktörer", "gemensam överenskommelse",
+    "multi-stakeholder process", "joint fact-finding" – including short questions and requests for advice. Covers
+    assessment, convening, mandate and decision rules, joint fact-finding, option development, agreement and
+    implementation, and the mutual gains approach for angry or distrustful parties (Susskind, McKearnan and
+    Thomas-Larmer; Innes and Booher). Distinguishes consensus from unanimity, keeps accountability with elected bodies
+    and tests whether a process is genuine or only consultation. Does not replace a facilitator. Two-party negotiation
+    belongs to principled-negotiation, workshop agendas to workshopdesign and stakeholder mapping to intressentanalys.
+  incentive-analysis: >-
+    Use when payments, targets, measures, bonuses, contracts or rules may steer behaviour the wrong way –
+    "incitamentsanalys", "vad belönar vi egentligen", "risk för spel", "målstyrning", "ersättningsmodell", "beställare
+    och utförare", "perverse incentives" – including short questions and requests for advice. Compares what is rewarded
+    with what is hoped for (Kerr), tests gaming risks under targets (Goodhart, Campbell, Bevan and Hood), the risk of
+    crowding out intrinsic motivation (Frey; Deci, Koestner and Ryan) and principal–agent relationships for
+    purchaser–provider, state–municipality and management–staff relations. Gives hypotheses about behaviour, not
+    predictions; does not set individual pay or assess individuals. Whether an indicator measures the right thing belongs
+    to measurement-validity.
+
+skills:
+  - skill: budgetanalys
+    positiva:
+      - fraga: Vår förvaltning har förbrukat 71 procent av pengarna efter åtta månader. Är vi på rätt väg?
+      - fraga: Skatteintäkterna blir lägre än vi trodde i våras. Hur påverkar det nästa års ramar för kommunen?
+      - fraga: Socialnämnden drar över med 8 miljoner på placeringar. Vad kan nämnden göra redan i höst?
+      - fraga: Får kommunen använda sparade överskott från goda år för att täcka årets förlust?
+      - fraga: Myndigheten har 6 miljoner kvar på förvaltningsanslaget i december. Vad händer med pengarna?
+      - fraga: Gör en uppföljning till kommunstyrelsen. Skolan hade 410 miljoner och har använt 422, äldreomsorgen hade 380 och har använt 377.
+      - fraga: Vikarierna kostade 3 miljoner mer än i fjol. Hur tar jag reda på om det beror på fler timmar eller dyrare timmar?
+      - fraga: Vilka ekonomiska mål brukar en kommun sätta för att inte lämna över notan till nästa generation?
+      - fraga: Vi har haft samma ram i tre år medan priserna har stigit. Hur visar jag politikerna vad det betyder?
+      - fraga: Hur räknar jag ut var vi hamnar den 31 december om hösten brukar vara dyrare än våren?
+    grannar:
+      - fraga: Vad är självkostnaden för en simskoleplats, om badhusets hyra och personal ska räknas in?
+        ratt: [kostnadsanalys]
+      - fraga: Är det lönsamt att byta till ledbelysning i alla skolor, om det kostar 14 miljoner i dag och sänker elräkningen i 15 år?
+        ratt: [investeringsbedomning]
+        godta: [kostnadsnyttoanalys]
+      - fraga: Hur skriver vi krav i upphandlingen av ett nytt ekonomisystem så att vi kan jämföra anbuden?
+        ratt: [kravspecifikation]
+        godta: [upphandlingsforberedelse]
+
+  - skill: konsekvensanalys
+    positiva:
+      - fraga: Vad händer om vi stänger receptionen i kommunhuset och bara tar emot ärenden på nätet?
+      - fraga: Regeringen vill flytta ansvaret för hjälpmedel från kommunerna till regionerna. Vad skulle det betyda i praktiken?
+      - fraga: Hur drabbas landsbygden om vi drar in de två sista busslinjerna?
+      - fraga: Vi ska föreslå nya öppettider på biblioteken. Skriv stycket om vilka följder förslaget får.
+      - fraga: Vår myndighet vill höja en ansökningsavgift. Vilket regelverk styr hur vi redovisar effekterna?
+      - fraga: Vilka oväntade bieffekter kan det få att förbjuda mobiler på alla arbetsplatser i förvaltningen?
+      - fraga: Har staten skyldighet att betala när kommunerna får en ny obligatorisk uppgift, och hur visar vi vad den kostar?
+      - fraga: Jämför vad som händer om vi inför läxhjälp på alla skolor, på hälften av dem eller inte alls.
+      - fraga: Förslaget om heltid för alla låter bra, men vilka förlorar på det?
+      - fraga: Ta fram en genomgång av hur en sammanslagning av två nämnder påverkar medborgare, personal och ekonomi.
+    grannar:
+      - fraga: Vi tänker göra om skolgården till parkering. Hur väger vi in elevernas rättigheter enligt barnkonventionen?
+        ratt: [barnkonsekvensanalys]
+      - fraga: Vi ska samköra uppgifter om sjukskrivning och hälsa i ett nytt system. Måste vi göra en DPIA?
+        ratt: [konsekvensbedomning-dataskydd]
+      - fraga: Får kvinnor och män lika mycket av kommunens idrottsstöd? Hur tar vi reda på det?
+        ratt: [jamstalldhetsanalys]
+
+  - skill: consensus-building
+    positiva:
+      - fraga: Jägare, markägare och naturvårdare har bråkat om vargen i tio år. Hur får vi dem att ta fram en plan ihop?
+      - fraga: Sju kommuner ska dela på ett vattenverk. Hur kommer vi fram till något som alla sju kan leva med?
+      - fraga: De boende är rasande på oss efter slamutsläppet. Hur startar vi ett samtal som kan leda till en uppgörelse?
+      - fraga: En av tolv organisationer vägrar skriva på. Är hela arbetet förgäves då?
+      - fraga: Hur gör vi för att parterna ska lita på samma trafikmätning innan de diskuterar vägdragningen?
+      - fraga: Vem får egentligen bestämma när invånare och föreningar har förhandlat fram ett förslag men fullmäktige tycker annorlunda?
+      - fraga: Lägg upp en process i fyra steg där skolor, polis, föräldrar och föreningar enas om hur vi ska minska våldet i stadsdelen.
+      - fraga: Vi har redan bestämt oss i sak. Är det fel att ändå bjuda in till samtal om hamnområdet?
+      - fraga: Hur väljer vi vilka som ska sitta med vid bordet när renskötsel, gruva och turism ska samsas om samma mark?
+      - fraga: How do we get landlords, tenants and the city to settle on a shared renovation plan when nobody trusts anybody?
+    grannar:
+      - fraga: Hyresvärden vill höja vår lokalhyra med 20 procent. Hur lägger jag upp samtalet med honom för att nå ett bra avtal?
+        ratt: [principled-negotiation]
+      - fraga: Gör en översikt över alla som påverkas av det nya badhuset och hur mycket makt var och en har.
+        ratt: [intressentanalys]
+      - fraga: Två kollegor har slutat prata med varandra och drar in resten av gruppen. Hur allvarligt är det, och vilken sorts hjälp behövs?
+        ratt: [conflict-dynamics]
+        godta: [difficult-conversation-planning]
+
+  - skill: incentive-analysis
+    positiva:
+      - fraga: Vårdcentralerna får betalt per besök. Varför blir besöken så korta?
+      - fraga: Handläggarna mäts på antal avslutade ärenden. Vilka ärenden tror du blir liggande?
+      - fraga: Vi funderar på att ge lärare en slant extra för varje elev som blir godkänd. Bra idé?
+      - fraga: Entreprenören får vite för sena bussar och har börjat hoppa över hållplatser. Vad gör vi åt avtalet?
+      - fraga: Kan en belöning göra att personalen tappar lusten att göra det de tidigare gjorde gratis?
+      - fraga: Staten betalar kommunerna för varje ny plats i förskolan. Vad kan det få kommunerna att prioritera bort?
+      - fraga: Gå igenom vår modell där utförarna får bonus när brukarna är nöjda. Var kan den missbrukas?
+      - fraga: Cheferna får beröm för att hålla budget men säger själva att kvaliteten är viktigast. Vad styr mest i verkligheten?
+      - fraga: Hur skriver vi ett avtal med ett städbolag när vi inte kan kontrollera vad de gör på nätterna?
+      - fraga: Our job centres are ranked on placements within 90 days. What will staff be tempted to do?
+    grannar:
+      - fraga: Går det att lita på att vår nöjdhetsfråga fångar kvaliteten i vården, eller mäter den något annat?
+        ratt: [measurement-validity]
+      - fraga: Handläggarna på golvet tolkar reglerna olika och hittar egna genvägar för att hinna med. Hur kan man förstå det?
+        ratt: [street-level-bureaucracy]
+      - fraga: Ledningen säger att vi ska lära av misstag, men ingen vågar berätta om dem. Vad säger det om vår kultur?
+        ratt: [organizational-culture-analyst, psychological-safety, double-loop-learning]
+
+utan:
+  - {kategori: finance-procurement, fraga: "Hur många miljoner går det på en miljard?"}
+  - {kategori: finance-procurement, fraga: "Vad heter Sveriges centralbank?"}
+  - {kategori: public-administration, fraga: "Skriv ett frånvaromeddelande för min semester vecka 29."}
+  - {kategori: public-administration, fraga: "Vad är skillnaden mellan orden \"effekt\" och \"affekt\"?"}
+  - {kategori: method-library, fraga: "Rätta stavningen: \"Vi är öfverens om tiden för mötet på månndag\"."}
+  - {kategori: method-library, fraga: "Tipsa om tre korta lekar för att lära känna varandra i en ny grupp."}

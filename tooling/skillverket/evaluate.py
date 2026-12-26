@@ -99,9 +99,25 @@ def is_method_skill(skill: core.Skill) -> bool:
     return skill.category == "method-library"
 
 
-# Ungefärliga priser i USD per miljon token (in, ut). Används endast för budgetuppskattning.
+# Listpriser i USD per miljon token, hämtade 2026-12-25 från platform.claude.com/docs/en/about-claude/pricing
+# (Haiku 5.5, Sonnet 5.5/5.6, Opus 5.5/5.6). Används endast för budgetuppskattning. write = cache i en timme,
+# som claude-cli använder enligt kostnaderna i råfilerna.
 # Uppdatera från leverantörernas prislistor innan budget beslutas.
-PRICE_TABLE = {"haiku": (1.0, 5.0), "sonnet": (3.0, 15.0), "opus": (5.0, 25.0), "default": (3.0, 15.0)}
+PRICES = {"haiku": {"in": 0.10, "out": 0.50, "write": 0.20, "read": 0.01}, "sonnet": {"in": 2.0, "out": 10.0, "write": 4.0, "read": 0.10},
+          "opus": {"in": 4.0, "out": 20.0, "write": 8.0, "read": 0.20}}
+HAIKU_LONG_PROMPT = 100_000  # längre promptar kostar fem gånger så mycket i Haiku 5.5
+PRICE_TABLE = {**{k: (v["in"], v["out"]) for k, v in PRICES.items()}, "default": (2.0, 10.0)}
+
+
+def price_for(model: str, prompt_tokens: int = 0) -> dict:
+    name = next((k for k in PRICES if k in (model or "")), "sonnet")
+    f = 5 if name == "haiku" and prompt_tokens > HAIKU_LONG_PROMPT else 1
+    return {k: v * f for k, v in PRICES[name].items()}
+
+
+# Håller användarens inställningar, plugins och kopplingar (MCP) utanför testerna. Utan flaggorna laddas t.ex. alla
+# claude.ai-kopplingar, vilket kan läcka privata uppgifter till råfiler och påverka svaren.
+CLI_ISOLATION = ["--strict-mcp-config", "--setting-sources", "", "--settings", '{"disableClaudeAiConnectors": true}']
 
 
 # ---------------------------------------------------------------- prompter
@@ -360,7 +376,7 @@ def call_model(provider: str, model: str, system: str, prompt: str, max_tokens: 
         return _call_omlx(model, system, prompt, max_tokens)
     if provider == "claude-cli":
         with tempfile.TemporaryDirectory(prefix="skillverket-eval-") as tmp:
-            cmd = ["claude", "-p", "--model", model, "--tools", "", "--no-session-persistence", "--output-format", "json"]
+            cmd = ["claude", "-p", "--model", model, "--tools", "", "--no-session-persistence", "--output-format", "json", *CLI_ISOLATION]
             if system:
                 sp = Path(tmp) / "system.md"
                 sp.write_text(system, encoding="utf-8")

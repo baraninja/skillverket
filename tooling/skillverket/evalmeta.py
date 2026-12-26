@@ -27,7 +27,8 @@ from . import core
 
 # Ändras när bedömningsregler, promptbygge eller råfilens struktur ändras på ett sätt som påverkar resultaten.
 # 1 = före 2026-12-19 (ingen proveniens i råfilerna), 2 = proveniens, kravens ursprung, kontrollvillkor, sifferkontroll.
-HARNESS_VERSION = 2
+# 3 = claude-cli körs isolerat från användarens inställningar, plugins och MCP-kopplingar (2026-12-25).
+HARNESS_VERSION = 3
 PASS_RULE = "checks-all + expect>=0.8 + must_not-none"
 ORIGINS = ("task", "general", "skill")
 EXTERNAL_DIR = core.ROOT / "tests" / "externa-fall"

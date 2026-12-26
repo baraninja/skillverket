@@ -10,6 +10,8 @@ Ersätt `baraninja/skillverket` med aktuell sökväg om repositoryt har flyttats
 - **En kategori**, till exempel `research-analysis` eller `public-administration`.
 - **En enskild skill**, till exempel `enkatanalys`. Välj antingen den enskilda skillen eller en kategori eller verktygslåda som innehåller den. Installerar du båda får du skillen två gånger.
 
+Installera bara det du behöver. När många skills är installerade kortar Claude Code beskrivningarna som modellen väljer utifrån. I våra tester laddade Haiku 5.5 då rätt skill mer sällan.
+
 Fullständig lista finns i [katalog.md](katalog.md). Verktygslådorna finns i `registry/collections.yaml`.
 
 ## Claude Code
@@ -30,6 +32,7 @@ claude plugin install analytikerns-verktygslada@skillverket
 - **Dela med teamet:** `claude plugin marketplace add baraninja/skillverket --scope project`. Det skriver `.claude/settings.json` i projektet.
 - **Uppdatera:** `claude plugin marketplace update skillverket` och därefter `claude plugin update <plugin>@skillverket`. Automatisk uppdatering är avstängd som standard för tredjepartsmarknadsplatser.
 - **Använda:** skills aktiveras automatiskt när frågan passar. Du kan också anropa en skill direkt med `/<plugin>:<skill>`.
+- **Med en mindre modell, som Haiku:** nämn skillen vid namn eller anropa den direkt. I våra tester laddade Haiku 5.5 rätt skill på egen hand i ungefär hälften av fallen och Sonnet 5.6 i 96 procent, med berörda kategorier installerade ([aktiveringstester](aktiveringstester.md)).
 - **Enskild skill:** `/plugin install enkatanalys@skillverket`. Den anropas med `/enkatanalys:enkatanalys`.
 - **Enskild skill utan plugin:** kopiera mappen `plugins/<plugin>/skills/<skill>/` till `~/.claude/skills/` (användarnivå) eller `.claude/skills/` (projektnivå).
 

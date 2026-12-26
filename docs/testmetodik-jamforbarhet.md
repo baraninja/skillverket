@@ -26,6 +26,12 @@ Ett nytt resultat för `baseline`, `generic`, `skill` eller `skill-refs` mäter 
 | Bedömarens självtest och kalibrering | Nej | Självtestet kan använda äldre råfiler som källa för originalsvar |
 | Externa testfall | Nya fall | Nej |
 
+## Isolerade körningar från 2026-12-25 (harness-version 3)
+
+Till och med harness-version 2 startades `claude-cli` utan att användarens egna inställningar, plugins och kopplingar (MCP) stängdes av. Modellen kunde därför se verktyg som inte hörde till testet, och vid ett tillfälle försökte den söka i en kopplad tjänst. Från version 3 körs både testmodellen och bedömaren isolerat (`CLI_ISOLATION` i `evaluate.py`). Testfall, systemprompter, bedömarprompter och godkäntregel är oförändrade.
+
+Jämför villkor inom samma körning. Vid jämförelser mellan version 2 och 3 kan en del av skillnaden bero på isoleringen, och hur stor den delen är har inte mätts. Prislistan för kostnadsuppskattningar uppdaterades samtidigt. Äldre uppskattningar var för höga, men redovisade faktiska kostnader påverkas inte.
+
 ## Giltiga jämförelser
 
 1. **Andel godkända för samma modell, villkor och fall, före och efter 2026-12-19.** Giltig, om fallen är oförändrade. Kontrollera det med `eval-provenance` för nya råfiler. För äldre råfiler går det bara via git-historiken för `tests/cases.yaml` och underlagsfilerna. Skillnaden mellan två körningar innehåller också variation mellan körningar, eftersom modellerna inte är deterministiska.
