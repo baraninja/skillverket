@@ -143,3 +143,34 @@ def test_eval_med_claude_cli_kors_isolerat(monkeypatch):
     monkeypatch.setattr(evaluate.subprocess, "run", fake)
     evaluate.call_model("claude-cli", "claude-haiku-5-5", "", "Hej")
     assert "--strict-mcp-config" in seen["cmd"]
+
+
+# ---------------------------------------------------------------- jämförelse av beskrivningar
+
+PROV = core.ROOT / "tests" / "aktivering" / "omskrivning-2026-12-26.yaml"
+
+
+def test_provfilen_ar_giltig_och_torrkors(no_calls, capsys):
+    assert act.main(["compare", "--file", str(PROV), "--model", "claude-haiku-5-5"]) == 0
+    assert '"fragor": 58' in capsys.readouterr().out
+
+
+def test_variant_byter_bara_vald_beskrivning(tmp_path, env):
+    import yaml
+    _, _, skills = env
+    root = act.write_variant(tmp_path / "v", {"budgetanalys": 'Ny text: med "citat"'}, skills)
+    for f in root.glob("*/skills/*/SKILL.md"):
+        orig = core.ROOT / "plugins" / f.relative_to(root)
+        if f.parent.name == "budgetanalys":
+            head, body = f.read_text(encoding="utf-8").split("\n---\n", 1)
+            assert yaml.safe_load(head[4:])["description"] == 'Ny text: med "citat"'
+            assert body == orig.read_text(encoding="utf-8").split("\n---\n", 1)[1]
+        else:
+            assert f.read_bytes() == orig.read_bytes()
+
+
+def test_parad_skillnad():
+    rows = [{"skill": "a", "id": i, "variant": v, "utfall": u} for i, v, u in
+            [("1", "nuvarande", "utebliven"), ("1", "ny", "ratt"), ("2", "nuvarande", "ratt"), ("2", "ny", "ratt"), ("3", "ny", "ratt")]]
+    d = act.paired_diff(rows, "ratt")
+    assert d["diff"] == 0.5 and d["fragor"] == 2

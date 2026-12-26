@@ -15,6 +15,7 @@ Kommandon:
   activation facit                                    skriv ut facit för mänsklig granskning (Markdown)
   activation run --part valtest --model <id>          torrkörning med kostnad (standard, inga anrop)
   activation run ... --provider claude-cli --max-usd  kör på riktigt; kostnadstak krävs
+  activation compare --file <prov.yaml> --model <id>  jämför nuvarande och omskrivna beskrivningar i Claude Code
   activation report <råfil>                           sammanställ en råfil
 """
 from __future__ import annotations
@@ -94,7 +95,7 @@ def _norm(s: str) -> str:
     return " ".join(re.findall(r"[a-z0-9]+", "".join(c for c in s if not unicodedata.combining(c))))
 
 
-def check(data: dict, qs: list[dict], skills: dict[str, core.Skill]) -> list[str]:
+def check(data: dict, qs: list[dict], skills: dict[str, core.Skill], extra: dict[str, str] | None = None) -> list[str]:
     err = []
     cats = {s.category for s in skills.values()}
     if data["kontrollskill"]["id"] in skills:
@@ -116,7 +117,7 @@ def check(data: dict, qs: list[dict], skills: dict[str, core.Skill]) -> list[str
         for r in (r for r in q["ratt"] if r in skills):
             if f" {_norm(r)} " in f" {key} ":
                 err.append(f"{q['id']}: frågan innehåller skillens id {r}")
-            desc = f" {_norm(description(skills[r]))} "
+            desc = f" {_norm(description(skills[r]))} | {_norm((extra or {}).get(r, ''))} "
             for i in range(len(words) - 3):
                 gram = " ".join(words[i:i + 4])
                 if f" {gram} " in desc:
@@ -151,9 +152,25 @@ def listing(ids: list[str], control: dict, skills: dict[str, core.Skill], repeat
     return "\n".join(f"- {i}: {d}" for i, d in rows)
 
 
-def plugin_dirs(q: dict, scope: str, skills: dict[str, core.Skill]) -> list[Path]:
+def plugin_dirs(q: dict, scope: str, skills: dict[str, core.Skill], root: Path | None = None) -> list[Path]:
     cats = sorted({s.category for s in skills.values()}) if scope == "alla" else categories(q, skills)
-    return [core.ROOT / "plugins" / (MAINTAINERS_PLUGIN if c == "maintainers" else c) for c in cats]
+    return [(root or core.ROOT / "plugins") / (MAINTAINERS_PLUGIN if c == "maintainers" else c) for c in cats]
+
+
+def write_variant(root: Path, overrides: dict[str, str], skills: dict[str, core.Skill]) -> Path:
+    """Kopia av alla kategoriplugins där vissa beskrivningar är utbytta. Repots filer ändras inte."""
+    import shutil
+    for c in sorted({s.category for s in skills.values()}):
+        name = MAINTAINERS_PLUGIN if c == "maintainers" else c
+        shutil.copytree(core.ROOT / "plugins" / name, root / name)
+    for sid, desc in overrides.items():
+        f = next(root.glob(f"*/skills/{sid}/SKILL.md"))
+        text = f.read_text(encoding="utf-8")
+        new, n = re.subn(r"(?m)^description:.*(?:\n[ \t]+.*)*$", lambda _: "description: " + json.dumps(" ".join(desc.split()), ensure_ascii=False), text, count=1)
+        if n != 1 or not text.startswith("---"):
+            raise ValueError(f"hittar ingen beskrivning i {f}")
+        f.write_text(new, encoding="utf-8")
+    return root
 
 
 def write_control_plugin(root: Path, control: dict) -> Path:
@@ -282,34 +299,34 @@ def cc_command(model: str, dirs: list[Path]) -> list[str]:
     return cmd
 
 
-def call_cc(q, sc, model, control, skills) -> dict:
+def call_cc(q, sc, model, control, skills, root: Path | None = None) -> dict:
     with tempfile.TemporaryDirectory(prefix="skillverket-aktivering-") as tmp:
         ctrl = write_control_plugin(Path(tmp), control)
         cwd = Path(tmp) / "arbete"
         cwd.mkdir()
-        p = subprocess.run(cc_command(model, [*plugin_dirs(q, sc, skills), ctrl]), input=q["fraga"], capture_output=True, text=True, cwd=cwd, timeout=300)
+        p = subprocess.run(cc_command(model, [*plugin_dirs(q, sc, skills, root), ctrl]), input=q["fraga"], capture_output=True, text=True, cwd=cwd, timeout=300)
     res = parse_stream(p.stdout.splitlines(), set(skills) | {control["id"]})
     if res["mcp"]:
         res["error"] = f"sessionen var inte isolerad: {res['mcp']} MCP-servrar"
     return res
 
 
-def execute(js, part, model, control, skills, max_usd: float, workers: int) -> tuple[list[dict], bool]:
-    """Kör jobben. Stoppar nya anrop när kostnadstaket är nått eller användningsgränsen slår till."""
+def execute(js, part, model, control, skills, max_usd: float, workers: int, roots: dict[str, Path] | None = None) -> tuple[list[dict], bool]:
+    """Kör jobben. Med ``roots`` ({variant: pluginrot}) är varje jobb (fråga, lista, upprepning, variant). Stoppar nya anrop när kostnadstaket är nått eller användningsgränsen slår till."""
     rows, lock, stop = [], threading.Lock(), threading.Event()
     spent = [0.0]
 
     def one(job):
-        q, sc, r = job
+        q, sc, r, *arm = job
         if stop.is_set():
             return
         try:
-            res = call_choice(q, sc, r, model, control, skills) if part == "valtest" else call_cc(q, sc, model, control, skills)
+            res = call_choice(q, sc, r, model, control, skills) if part == "valtest" else call_cc(q, sc, model, control, skills, roots[arm[0]] if arm else None)
         except (OSError, subprocess.SubprocessError) as e:
             res = {"error": f"{type(e).__name__}"}
         err = res.pop("error", None)
         row = {"id": q["id"], "typ": q["typ"], "skill": q["skill"], "urval": q["urval"], "scope": sc, "repeat": r,
-               "chosen": res.pop("chosen", None), "error": err, **res}
+               "chosen": res.pop("chosen", None), "error": err, **({"variant": arm[0]} if arm else {}), **res}
         row["utfall"] = "ogiltig" if err else outcome(q, row["chosen"], control["id"])
         with lock:
             rows.append(row)
@@ -318,8 +335,8 @@ def execute(js, part, model, control, skills, max_usd: float, workers: int) -> t
                 stop.set()
     with cf.ThreadPoolExecutor(max_workers=workers) as ex:
         list(ex.map(one, js))
-    order = {(q["id"], sc, r): i for i, (q, sc, r) in enumerate(js)}
-    rows.sort(key=lambda x: order[(x["id"], x["scope"], x["repeat"])])
+    order = {(j[0]["id"], *j[1:]): i for i, j in enumerate(js)}
+    rows.sort(key=lambda x: order[(x["id"], x["scope"], x["repeat"], *([x["variant"]] if "variant" in x else []))])
     return rows, stop.is_set()
 
 
@@ -382,6 +399,47 @@ def report(raw: dict, qs: list[dict]) -> str:
     return "\n".join(L) + "\n"
 
 
+def paired_diff(rows: list[dict], good: str, n_boot: int = 4000) -> dict | None:
+    """Skillnad ny − nuvarande per fråga. Bootstrap över frågor inom varje skill (för få skills för kluster på skill)."""
+    per: dict = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(list)))
+    for r in rows:
+        if r["utfall"] != "ogiltig":
+            per[r["skill"]][r["id"]][r["variant"]].append(r["utfall"] == good)
+    m = lambda v: sum(v) / len(v)  # noqa: E731
+    strata = [[m(a["ny"]) - m(a["nuvarande"]) for a in q.values() if a["ny"] and a["nuvarande"]] for q in per.values()]
+    strata = [s for s in strata if s]
+    if not strata:
+        return None
+    n = sum(map(len, strata))
+    rng = random.Random(20261226)
+    bs = sorted(sum(sum(rng.choices(s, k=len(s))) for s in strata) / n for _ in range(n_boot))
+    return {"diff": sum(map(sum, strata)) / n, "ki": (bs[int(.025 * n_boot)], bs[int(.975 * n_boot) - 1]), "fragor": n}
+
+
+def compare_report(raw: dict) -> str:
+    R = raw["results"]
+    pct = lambda rs, u: f"{100 * sum(r['utfall'] == u for r in rs) / len(rs):.0f} %" if rs else "–"  # noqa: E731
+    L = [f"# Omskrivna beskrivningar: {raw['model']}, {raw['date']}", "", f"Kostnad {raw['cost_usd']:.2f} USD, {len(R)} svar, "
+         f"{sum(r['utfall'] == 'ogiltig' for r in R)} ogiltiga, kontrollskillen vald {sum(r['utfall'] == 'kontroll' for r in R)} gånger."
+         + (" **Stoppad i förtid.**" if raw["stopped"] else ""), "",
+         "| Lista | Mått | Nuvarande | Ny | Skillnad i procentenheter (95 %) |", "|---|---|---|---|---|"]
+    scopes = sorted({r["scope"] for r in R})
+    for sc in [*scopes, "båda"]:
+        for typ, u, name in (("positiv", "ratt", "Rätt skill, frågor för skillen"), ("granne", "ratt", "Rätt skill, nära missar"), ("utan", "onodig", "Skill fast ingen behövdes")):
+            rs = [r for r in R if r["typ"] == typ and sc in (r["scope"], "båda") and r["utfall"] != "ogiltig"]
+            d = paired_diff(rs, u)
+            L.append(f"| {sc} | {name} | " + " | ".join(pct([r for r in rs if r["variant"] == v], u) for v in ("nuvarande", "ny"))
+                     + (f" | {100 * d['diff']:+.0f} ({100 * d['ki'][0]:+.0f} till {100 * d['ki'][1]:+.0f}) |" if d else " | – |"))
+    L += ["", "| Skill | Lista | Nuvarande | Ny |", "|---|---|---|---|"]
+    for sk in dict.fromkeys(r["skill"] for r in R if r["typ"] == "positiv"):
+        for sc in scopes:
+            rs = [r for r in R if r["skill"] == sk and r["typ"] == "positiv" and r["scope"] == sc]
+            L.append(f"| {sk} | {sc} | " + " | ".join(pct([r for r in rs if r["variant"] == v], "ratt") for v in ("nuvarande", "ny")) + " |")
+    wrong = collections.Counter((r["variant"], r["id"], r["chosen"]) for r in R if r["utfall"] in ("fel", "onodig"))
+    L += ["", "Fel skill eller onödig aktivering:", ""] + [f"- {a}: {b} → {c} ({n})" for (a, b, c), n in wrong.most_common(30)]
+    return "\n".join(L) + "\n"
+
+
 def answer_key(qs: list[dict]) -> str:
     L = ["# Facit för aktiveringstestet", "", "Granska främst de nära missarna: är rätt skill angiven, och finns det fler som borde godkännas?", "",
          "## Nära missar", "", "| Fråga | Id | Rätt | Godkänns också |", "|---|---|---|---|"]
@@ -394,6 +452,40 @@ def answer_key(qs: list[dict]) -> str:
 
 
 # ---------------------------------------------------------------- kommandorad
+
+def main_compare(a) -> int:
+    data, qs = load(a.file)
+    qs = [{**q, "cc": True, "urval": "prov"} for q in qs]
+    skills = {s.id: s for s in core.discover_skills()}
+    new = {k: " ".join(v.split()) for k, v in data["beskrivningar"].items()}
+    errs = check(data, qs, skills, new) + [f"{k}: beskrivningen är {len(v)} tecken (högst 1024)" for k, v in new.items() if len(v) > 1024]
+    for e in errs:
+        print("FEL", e)
+    if errs:
+        return 1
+    # Varianterna varvas så att tidsberoende störningar drabbar båda lika.
+    js = [(q, sc, r, v) for r in range(1, a.repeats + 1) for q in qs for sc in SCOPES for v in ("nuvarande", "ny")]
+    print(json.dumps({"anrop": len(js), "fragor": len(qs), **{k: estimate([j[:3] for j in js], "claude-code", a.model, data["kontrollskill"], skills)[k] for k in ("usd_golv", "usd_tak")}}))
+    if a.provider == "dry-run":
+        return 0
+    if not a.max_usd or not re.search(r"\d", a.model):
+        raise SystemExit("--max-usd och ett exakt modell-id krävs vid riktig körning")
+    with tempfile.TemporaryDirectory(prefix="skillverket-varianter-") as tmp:
+        roots = {"nuvarande": write_variant(Path(tmp) / "a", {}, skills), "ny": write_variant(Path(tmp) / "b", new, skills)}
+        rows, stopped = execute(js, "claude-code", a.model, data["kontrollskill"], skills, a.max_usd, a.workers, roots)
+    now = dt.datetime.now()
+    raw = {"kind": "activation", "date": now.date().isoformat(), "part": "jamforelse", "model": a.model, "repeats": a.repeats, "stopped": stopped,
+           "cost_usd": sum(x.get("cost_usd") or 0 for x in rows),
+           "provenance": {"activation_version": ACTIVATION_VERSION, "git_commit": evalmeta.git_commit(), "file": a.file.name,
+                          "questions_sha256": evalmeta.sha256(a.file.read_text(encoding="utf-8")),
+                          "descriptions_sha256": evalmeta.sha256(evalmeta.canonical({i: description(s) for i, s in sorted(skills.items())}))},
+           "results": rows}
+    RUNS.mkdir(parents=True, exist_ok=True)
+    out = RUNS / f"{now:%Y-%m-%d-%H%M%S}-aktivering-jamforelse-{a.model}.json"
+    out.write_text(json.dumps(raw, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"Råfil: {out}\n\n{compare_report(raw)}")
+    return 1 if stopped else 0
+
 
 def main(argv: list[str]) -> int:
     p = argparse.ArgumentParser(prog="skillverket activation", description="Aktiveringstester (docs/aktiveringstester.md)")
@@ -409,10 +501,19 @@ def main(argv: list[str]) -> int:
     r.add_argument("--max-usd", type=float, help="kostnadstak, krävs vid riktig körning")
     r.add_argument("--workers", type=int, default=4)
     r.add_argument("--allow-unreviewed", action="store_true", help="kör trots att facit inte är granskat av en människa")
+    c = sub.add_parser("compare")
+    c.add_argument("--file", type=Path, required=True)
+    c.add_argument("--model", required=True)
+    c.add_argument("--provider", choices=["dry-run", "claude-cli"], default="dry-run")
+    c.add_argument("--repeats", type=int, default=2)
+    c.add_argument("--max-usd", type=float)
+    c.add_argument("--workers", type=int, default=4)
     t = sub.add_parser("report")
     t.add_argument("raw", type=Path)
     a = p.parse_args(argv)
 
+    if a.cmd == "compare":
+        return main_compare(a)
     data, qs = load()
     skills = {s.id: s for s in core.discover_skills()}
     control = data["kontrollskill"]
@@ -420,7 +521,8 @@ def main(argv: list[str]) -> int:
         print(answer_key(qs))
         return 0
     if a.cmd == "report":
-        print(report(json.loads(a.raw.read_text(encoding="utf-8")), qs))
+        raw = json.loads(a.raw.read_text(encoding="utf-8"))
+        print(compare_report(raw) if raw["part"] == "jamforelse" else report(raw, qs))
         return 0
     errs = check(data, qs, skills)
     for e in errs:
