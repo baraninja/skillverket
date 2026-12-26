@@ -2,7 +2,7 @@
 
 En skill hjälper bara om den används. De jämförande testerna lägger skillen direkt i modellens instruktion och mäter därför en övre gräns. Aktiveringstesterna mäter steget före: väljer modellen rätt skill, fel skill eller ingen alls?
 
-**Läge 2026-12-25:** testerna är byggda men inte körda. Facit är ett förslag från AI och ska granskas av en människa innan första körningen.
+**Läge 2026-12-26:** facit är godkänt av projektägaren. Piloten körs med Haiku 5.5.
 
 ## Två delar
 

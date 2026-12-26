@@ -7,7 +7,7 @@
 # Regler (kontrolleras av `activation check`): frågan får inte innehålla facitskillens id eller ordagranna
 # formuleringar ur dess beskrivning. Facit är ett förslag från AI tills granskad_av är ifyllt.
 version: 1
-granskad_av: null
+granskad_av: "projektägaren, 2026-12-26"
 kontrollskill:
   id: fiskevardsomrade-stadgar
   description: Upprättar och granskar stadgar för fiskevårdsområdesföreningar enligt lagen om fiskevårdsområden – ändamål, medlemskap, röstetal, stämma, fiskekort och fördelning av överskott. Används när någon ska bilda ett fiskevårdsområde, ändra föreningens stadgar eller förbereda en fiskestämma.
