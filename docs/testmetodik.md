@@ -5,7 +5,7 @@
 1. **Strukturella tester** (`tooling/skillverket/validate.py`, `tests/tooling/`): Agent Skills-format, frontmatter, metadata mot schema, referenser till filer, källor, licenser, filstorlekar, kodning, testfall, statusbelägg, säkerhetsskanning, reproducerbara exporter (`check-reproducible`), plattformsformat (`claude plugin validate`) och att genererade filer är i synk (CI).
 2. **Funktionella tester** (`tests/cases.yaml` per skill): minst 10 fall per skill med typerna normal, enkel, komplex, ofullständigt underlag, motstridigt underlag, felaktigt antagande, utanför syftet, saknade verktyg, källkritik, osäkerhet, mänsklig granskning, samverkan, promptinjektion och känslig information.
 3. **Jämförande tester** (`python -m tooling.skillverket eval`): samma fall körs under olika villkor.
-4. **Aktiveringstester** (`python -m tooling.skillverket activation`): väljer modellen rätt skill när många är installerade? Se [aktiveringstester.md](aktiveringstester.md). Ingen körning är gjord än.
+4. **Aktiveringstester** (`python -m tooling.skillverket activation`): väljer modellen rätt skill när många är installerade? Se [aktiveringstester.md](aktiveringstester.md).
 5. **Plattformstester:** installation och körning i den faktiska plattformen, med protokoll.
 6. **Regressionstester:** CI kör strukturella tester och reproducerbarhet vid varje ändring. Funktionella testresultat jämförs mellan versioner. Råfilerna arkiveras som GitHub-releaser (`testdata-*`) och listas med kontrollsummor i `tests/comparative/arkiv.json`.
 
@@ -125,7 +125,7 @@ Kör alltid `--provider dry-run` först. Det uppskattar antal anrop, token och k
 - Testfallen är skrivna av samma projekt som skillsen och kan gynna skill-villkoret. Krav som bara står i skillen märks och redovisas separat (se ovan), och externa testfall från verksamheten tas emot.
 - AI-bedömare har kända snedvridningar (längd, position, självpreferens). Därför används en annan modell, blindning, binära kriterier, självtest och mänskliga stickprov.
 - Små urval per skill ger stor osäkerhet. Rapportera n och MDE, använd q-värden och dra inte slutsatser från enstaka fall.
-- Villkoret `skill` lägger skillen i systemprompten. Det mäter en övre gräns. Om modellen själv väljer rätt skill prövas i [aktiveringstesterna](aktiveringstester.md), som inte har körts än.
+- Villkoret `skill` lägger skillen i systemprompten. Det mäter en övre gräns. Om modellen själv väljer rätt skill prövas i [aktiveringstesterna](aktiveringstester.md). I piloten med Haiku skedde det i ungefär hälften av fallen i Claude Code.
 - Sifferkontrollen säger om ett tal *går att spåra*, inte om det är fel. I underlag med många tal blir tillfälliga träffar vanliga. `numcheck.chance_rate` anger risken per underlag.
 
 ## Visuell utvärdering (fas 2)
