@@ -32,7 +32,7 @@ claude plugin install analytikerns-verktygslada@skillverket
 - **Dela med teamet:** `claude plugin marketplace add baraninja/skillverket --scope project`. Det skriver `.claude/settings.json` i projektet.
 - **Uppdatera:** `claude plugin marketplace update skillverket` och därefter `claude plugin update <plugin>@skillverket`. Automatisk uppdatering är avstängd som standard för tredjepartsmarknadsplatser.
 - **Använda:** skills aktiveras automatiskt när frågan passar. Du kan också anropa en skill direkt med `/<plugin>:<skill>`.
-- **Med en mindre modell, som Haiku:** nämn skillen vid namn eller anropa den direkt. I våra tester laddade Haiku 5.5 rätt skill på egen hand i ungefär hälften av fallen och Sonnet 5.6 i 96 procent ([aktiveringstester](aktiveringstester.md)).
+- **Med en mindre modell, som Haiku:** nämn skillen vid namn eller anropa den direkt. I våra tester laddade Haiku 5.5 rätt skill på egen hand i ungefär hälften av fallen och Sonnet 5.6 i ungefär 95 procent ([aktiveringstester](aktiveringstester.md)).
 - **Enskild skill:** `/plugin install enkatanalys@skillverket`. Den anropas med `/enkatanalys:enkatanalys`.
 - **Enskild skill utan plugin:** kopiera mappen `plugins/<plugin>/skills/<skill>/` till `~/.claude/skills/` (användarnivå) eller `.claude/skills/` (projektnivå).
 

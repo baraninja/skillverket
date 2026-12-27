@@ -1,6 +1,6 @@
 # Aktiveringstest med Sonnet 5.6 och alla 172 skills, 2026-12-27
 
-**Sonnet 5.6 laddade rätt skill i 96 procent av fallen även med alla 172 skills installerade.** Det är samma andel som med bara [berörda kategorier](2026-12-26-aktivering-sonnet.md) installerade, trots att Claude Code då kortar beskrivningarna till ungefär 70–100 tecken.
+**Sonnet 5.6 laddade rätt skill i 94 procent av fallen med alla 172 skills installerade, räknat på två omgångar (96 och 93 procent).** Med bara [berörda kategorier](2026-12-26-aktivering-sonnet.md) installerade blev det 96 procent. Skillnaden ryms inom slumpen, trots att Claude Code kortar beskrivningarna till ungefär 70–100 tecken när allt är installerat.
 
 ## Resultat
 
@@ -8,25 +8,31 @@ De 60 frågorna från pilotens Claude Code-del, med oförändrade frågor, facit
 
 | Mått | Haiku 5.5, alla | Sonnet 5.6, kategorier | Sonnet 5.6, alla |
 |---|---|---|---|
-| Rätt skill | 43 % (31–56) | 96 % (89–100) | 96 % (91–100) |
-| – frågor för skillen | 44 % (31–58) | 94 % (83–100) | 94 % (86–100) |
-| – nära missar | 41 % (20–63) | 100 % | 100 % |
+| Omgångar | 3 | 1 | 2 |
+| Rätt skill | 43 % (31–56) | 96 % (89–100) | 94 % (88–99) |
+| – frågor för skillen | 44 % (31–58) | 94 % (83–100) | 93 % (83–100) |
+| – nära missar | 41 % (20–63) | 100 % | 97 % (92–100) |
 | Fel skill | 2 % (0–5) | 0 % | 0 % |
-| Ingen skill fast en behövdes | 55 % (42–67) | 4 % (0–11) | 4 % (0–9) |
+| Ingen skill fast en behövdes | 55 % (42–67) | 4 % (0–11) | 6 % (1–12) |
 | Skill fast ingen behövdes | 0 % | 0 % | 0 % |
 
-Skillnaden mellan Sonnets två körningar är 0 procentenheter (−6 till +6), räknat per fråga med bootstrap över skills. Mot Haiku med alla skills är skillnaden 53 procentenheter (41–66). Målen, minst 80 procent rätt och högst 10 procent onödig aktivering, nås.
+Skillnaden mellan alla skills och berörda kategorier är −2 procentenheter (−6 till +2) för Sonnet, räknat per fråga med bootstrap över skills. Mot Haiku med alla skills är skillnaden 51 procentenheter (39–64). Målen, minst 80 procent rätt och högst 10 procent onödig aktivering, nås i båda omgångarna.
 
-Sonnet valde rätt i 52 av 54 skillfrågor. De två missarna:
+Den andra omgången kördes för att se hur mycket svaren varierar. Sonnet laddade aldrig fel skill. Alla sex missar av 108 var att ingen skill laddades:
 
-- `motessammanfattning-p4` missades även med berörda kategorier installerade. Frågan hänvisar till ett underlag som inte följde med.
-- `konsekvensanalys-p1` besvarades rätt med berörda kategorier installerade. Med en körning per fråga går det inte att skilja en effekt av de kortade beskrivningarna från slump.
+| Fråga | Kategorier | Alla, omgång 1 | Alla, omgång 2 |
+|---|---|---|---|
+| `motessammanfattning-p4` | miss | miss | miss |
+| `motessammanfattning-p1` | miss | rätt | miss |
+| `konsekvensanalys-p1` | rätt | miss | rätt |
+| `budgetanalys-p4` | rätt | rätt | miss |
+| `competing-hypotheses-analyst-g1` | rätt | rätt | miss |
 
-`motessammanfattning-p1`, som missades förra gången, blev rätt den här gången.
+Bara `motessammanfattning-p4` missades varje gång. Båda frågorna om mötessammanfattning hänvisar till ett underlag som inte följde med. De tre övriga missades en gång av två.
 
 ## Kostnad
 
-Kostnaden blev 3,66 USD, 0,16 över taket på 3,50. Taket nåddes av de sista anropen, som redan pågick. Alla 60 frågor är besvarade. Råfilen är ändå märkt som stoppad, eftersom verktyget då inte skilde på de två fallen. Det är rättat.
+Omgångarna kostade 3,66 och 3,65 USD. Den första gick 0,16 över sitt tak på 3,50, eftersom de sista anropen redan pågick när taket nåddes. Alla 60 frågor är besvarade. Råfilen är ändå märkt som stoppad, eftersom verktyget då inte skilde på de två fallen. Det är rättat.
 
 Skillistan återanvändes inte ur cachen mellan anropen. Räkna därför med den högre siffran i torrkörningens uppskattning för delen `claude-code`.
 
@@ -37,7 +43,7 @@ Skillistan återanvändes inte ur cachen mellan anropen. Räkna därför med den
 
 ## Begränsningar
 
-- Varje fråga ställdes en gång till Sonnet och tre gånger till Haiku. En skillnad på upp till ungefär sex procentenheter mellan Sonnets körningar kan inte uteslutas.
+- Med alla skills ställdes varje fråga två gånger till Sonnet, med berörda kategorier en gång. En försämring på upp till ungefär sex procentenheter med alla skills kan inte uteslutas.
 - Bara sex frågor prövar onödig aktivering, och de är enkla.
 - Användarens egna skills och kopplingar var avstängda. Med fler skills kortas beskrivningarna ytterligare.
 - Resultatet gäller Claude Code 2.1.358 och en version av varje modell.

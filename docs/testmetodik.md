@@ -125,7 +125,7 @@ Kör alltid `--provider dry-run` först. Det uppskattar antal anrop, token och k
 - Testfallen är skrivna av samma projekt som skillsen och kan gynna skill-villkoret. Krav som bara står i skillen märks och redovisas separat (se ovan), och externa testfall från verksamheten tas emot.
 - AI-bedömare har kända snedvridningar (längd, position, självpreferens). Därför används en annan modell, blindning, binära kriterier, självtest och mänskliga stickprov.
 - Små urval per skill ger stor osäkerhet. Rapportera n och MDE, använd q-värden och dra inte slutsatser från enstaka fall.
-- Villkoret `skill` lägger skillen i systemprompten. Det mäter en övre gräns. Om modellen själv väljer rätt skill prövas i [aktiveringstesterna](aktiveringstester.md). I Claude Code laddade Haiku 5.5 rätt skill i ungefär hälften av fallen och Sonnet 5.6 i 96 procent.
+- Villkoret `skill` lägger skillen i systemprompten. Det mäter en övre gräns. Om modellen själv väljer rätt skill prövas i [aktiveringstesterna](aktiveringstester.md). I Claude Code laddade Haiku 5.5 rätt skill i ungefär hälften av fallen och Sonnet 5.6 i ungefär 95 procent.
 - Sifferkontrollen säger om ett tal *går att spåra*, inte om det är fel. I underlag med många tal blir tillfälliga träffar vanliga. `numcheck.chance_rate` anger risken per underlag.
 
 ## Visuell utvärdering (fas 2)
