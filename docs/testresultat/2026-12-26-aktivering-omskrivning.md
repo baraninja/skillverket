@@ -47,3 +47,5 @@ Regeln angav inte vilken skillista som skulle avgöra. Resultatet redovisas där
 - Skillsen valdes för att de gick sämst i piloten. Andelarna är därför inte representativa för hela Skillverket.
 - Samma AI skrev frågorna, facit och de nya texterna. Ingen människa har granskat dem.
 - Modellen hade en tur och bara verktyget Skill. Testet mäter inte om svaren blev sämre utan skill.
+
+Rådata: `2026-12-26-204102-aktivering-jamforelse-claude-haiku-5-5.json` i releasen [`testdata-2026-12-27`](https://github.com/baraninja/skillverket/releases/tag/testdata-2026-12-27). Kontrollsummor finns i `tests/comparative/arkiv.json`.

@@ -48,3 +48,5 @@ Skillistan återanvändes inte ur cachen mellan anropen. Räkna därför med den
 - Användarens egna skills och kopplingar var avstängda. Med fler skills kortas beskrivningarna ytterligare.
 - Resultatet gäller Claude Code 2.1.358 och en version av varje modell.
 - Modellen hade en tur och bara verktyget Skill.
+
+Rådata: `2026-12-27-025635-aktivering-claude-code-claude-sonnet-5-6.json`, `2026-12-27-030156-aktivering-claude-code-claude-sonnet-5-6.json` i releasen [`testdata-2026-12-27`](https://github.com/baraninja/skillverket/releases/tag/testdata-2026-12-27). Kontrollsummor finns i `tests/comparative/arkiv.json`.
