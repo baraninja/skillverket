@@ -774,6 +774,60 @@
       "byte_gz": 1978495,
       "sha256": "577c81622d286386805d1f4154d8dd11c9023342e5be13f317f111846424e641",
       "sha256_gz": "aa373e6f87192f26da8ab33291e1364fdf75bec18a4785bc256cb25df14901fc"
+    },
+    {
+      "namn": "2026-12-26-194818-aktivering-valtest-claude-haiku-5-5.json",
+      "release": "testdata-2026-12-27",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-27/2026-12-26-194818-aktivering-valtest-claude-haiku-5-5.json.gz",
+      "byte": 878491,
+      "byte_gz": 32746,
+      "sha256": "7634906127c38ffe35b77d8b03ab784d7766a85d9fd6a787e5b921f852797eb0",
+      "sha256_gz": "e39ba8bfcea2160f54461a3b50bac578c8fd5ac4267d7097e997e2c8ec7993b9"
+    },
+    {
+      "namn": "2026-12-26-195933-aktivering-claude-code-claude-haiku-5-5.json",
+      "release": "testdata-2026-12-27",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-27/2026-12-26-195933-aktivering-claude-code-claude-haiku-5-5.json.gz",
+      "byte": 431149,
+      "byte_gz": 18082,
+      "sha256": "eabe21f72c64508109b639b23be0bd4ff6c5ebc39ee486bf372ca3090307207e",
+      "sha256_gz": "1fe180df87e2d6552569b8d9b4cbbe6ece9c615f69c5b5a3ab5690bd1a6e5030"
+    },
+    {
+      "namn": "2026-12-26-204102-aktivering-jamforelse-claude-haiku-5-5.json",
+      "release": "testdata-2026-12-27",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-27/2026-12-26-204102-aktivering-jamforelse-claude-haiku-5-5.json.gz",
+      "byte": 557362,
+      "byte_gz": 17749,
+      "sha256": "be165550d471d280b1891a97ba0a36d4eacbefb747005a6eb6b03bab7d2397d1",
+      "sha256_gz": "8c4677ab343beafff3ea533583ccb4b6b82e002e2459c67eedcf0269577582d5"
+    },
+    {
+      "namn": "2026-12-26-212500-aktivering-claude-code-claude-sonnet-5-6.json",
+      "release": "testdata-2026-12-27",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-27/2026-12-26-212500-aktivering-claude-code-claude-sonnet-5-6.json.gz",
+      "byte": 73048,
+      "byte_gz": 3809,
+      "sha256": "a882dc7a5258fa62c549a3ad1abb188d11979c5bcfedcbc77d2a732b0f3c1ee7",
+      "sha256_gz": "dd7e81196316fb9060381fc2462797ef9ac3c11ca7d7202a315e09f852758382"
+    },
+    {
+      "namn": "2026-12-27-025635-aktivering-claude-code-claude-sonnet-5-6.json",
+      "release": "testdata-2026-12-27",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-27/2026-12-27-025635-aktivering-claude-code-claude-sonnet-5-6.json.gz",
+      "byte": 72946,
+      "byte_gz": 3538,
+      "sha256": "fe51e33d27850374fbae39b7310e51fb3c64da0f8e151e5bcc0a01c93956fd71",
+      "sha256_gz": "596a20c41e303b40da7eaf409e7c4e1529924130c56e683a34ac6a922a25fb4b"
+    },
+    {
+      "namn": "2026-12-27-030156-aktivering-claude-code-claude-sonnet-5-6.json",
+      "release": "testdata-2026-12-27",
+      "url": "https://github.com/baraninja/skillverket/releases/download/testdata-2026-12-27/2026-12-27-030156-aktivering-claude-code-claude-sonnet-5-6.json.gz",
+      "byte": 72842,
+      "byte_gz": 3502,
+      "sha256": "1d66d1ddc3a2548dcdb28f540324df960430d611c7ed66e7676d3b6ec51a11d9",
+      "sha256_gz": "096d4340d2a3339266a34429ceb65b4d3bf2c75c77034e113d49bbf1fa9c9aba"
     }
   ]
 }

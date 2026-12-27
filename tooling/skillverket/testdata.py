@@ -8,10 +8,12 @@ i förteckningen tests/comparative/arkiv.json, som ligger i repot. Själva
 uppladdningen görs med det gh-kommando som skrivs ut, efter godkännande.
 
   python -m tooling.skillverket eval-archive --tag testdata-2026-12-11
+  python -m tooling.skillverket eval-archive --tag testdata-2026-12-27 --match '*aktivering*'
 """
 from __future__ import annotations
 
 import argparse
+import fnmatch
 import gzip
 import hashlib
 import json
@@ -34,13 +36,18 @@ def load_manifest() -> dict:
 def main(argv: list[str]) -> int:
     p = argparse.ArgumentParser(prog="skillverket eval-archive")
     p.add_argument("--tag", required=True, help="releasens tagg, t.ex. testdata-2026-12-11")
+    p.add_argument("--match", default="*.json", help="ta bara med råfiler vars namn passar mönstret, t.ex. '*aktivering*'")
     a = p.parse_args(argv)
     if not a.tag.startswith("testdata-"):
         raise SystemExit("taggen ska börja med testdata-")
 
     man = load_manifest()
     done = {f["namn"] for f in man["filer"]}
-    new = sorted(f for f in RUNS.glob("*.json") if f.name not in done) if RUNS.exists() else []
+    waiting = sorted(f for f in RUNS.glob("*.json") if f.name not in done) if RUNS.exists() else []
+    new = [f for f in waiting if fnmatch.fnmatch(f.name, a.match)]
+    for f in waiting:
+        if f not in new:
+            print(f"Utelämnad, passar inte --match: {f.name}")
     if not new:
         print("Inga nya råfiler att arkivera.")
         return 0

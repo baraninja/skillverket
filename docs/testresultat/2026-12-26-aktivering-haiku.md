@@ -39,4 +39,4 @@ Vid genomläsning ser frågor som ber om ett konkret resultat ut att aktivera of
 
 ## Underlag
 
-Körningarna gjordes på commit `0a7a8a36` med Claude Code 2.1.358. Före piloten kördes elva provanrop, som inte ingår i resultatet. De ledde till att frågan ramades in tydligare i valtestet, eftersom modellen annars kunde besvara enkla frågor i stället för att välja. Råfilerna finns lokalt och är inte publicerade.
+Körningarna gjordes på commit `0a7a8a36` med Claude Code 2.1.358. Före piloten kördes elva provanrop, som inte ingår i resultatet. De ledde till att frågan ramades in tydligare i valtestet, eftersom modellen annars kunde besvara enkla frågor i stället för att välja. Råfilerna `2026-12-26-194818-aktivering-valtest-claude-haiku-5-5.json`, `2026-12-26-195933-aktivering-claude-code-claude-haiku-5-5.json` finns i releasen [`testdata-2026-12-27`](https://github.com/baraninja/skillverket/releases/tag/testdata-2026-12-27). Kontrollsummor finns i `tests/comparative/arkiv.json`.

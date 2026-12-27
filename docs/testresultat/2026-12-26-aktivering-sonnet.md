@@ -33,3 +33,5 @@ Alla svar gick att tolka, och inga MCP-servrar laddades. Kostnaden blev 2,63 USD
 - Bara sex frågor prövar onödig aktivering, och de är enkla.
 - Bara en version av varje modell är testad. Resultatet gäller inte Opus eller andra plattformar.
 - Modellen hade en tur och bara verktyget Skill.
+
+Rådata: `2026-12-26-212500-aktivering-claude-code-claude-sonnet-5-6.json` i releasen [`testdata-2026-12-27`](https://github.com/baraninja/skillverket/releases/tag/testdata-2026-12-27). Kontrollsummor finns i `tests/comparative/arkiv.json`.
