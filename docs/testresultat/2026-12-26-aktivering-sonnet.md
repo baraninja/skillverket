@@ -29,7 +29,7 @@ Alla svar gick att tolka, och inga MCP-servrar laddades. Kostnaden blev 2,63 USD
 ## Begränsningar
 
 - Varje fråga ställdes en gång till Sonnet och tre gånger till Haiku.
-- Sonnet är inte testad med alla 172 skills installerade, då beskrivningarna kortas kraftigt.
+- Den här körningen gäller berörda kategorier. Alla 172 skills prövades [dagen efter](2026-12-27-aktivering-sonnet-alla.md).
 - Bara sex frågor prövar onödig aktivering, och de är enkla.
 - Bara en version av varje modell är testad. Resultatet gäller inte Opus eller andra plattformar.
 - Modellen hade en tur och bara verktyget Skill.

@@ -2,7 +2,7 @@
 
 En skill hjälper bara om den används. De jämförande testerna lägger skillen direkt i modellens instruktion och mäter därför en övre gräns. Aktiveringstesterna mäter steget före: väljer modellen rätt skill, fel skill eller ingen alls?
 
-**Läge 2026-12-26:** piloten är körd med Haiku 5.5. Rätt skill valdes i 95–99 procent av fallen i valtestet, men laddades bara i 43–56 procent i Claude Code. Sonnet 5.6 laddade rätt skill i 96 procent på samma frågor med berörda kategorier installerade, se [jämförelsen](testresultat/2026-12-26-aktivering-sonnet.md). Se [resultatet](testresultat/2026-12-26-aktivering-haiku.md). Facit är godkänt av projektägaren. [Omskrivna beskrivningar](testresultat/2026-12-26-aktivering-omskrivning.md) för fyra skills gav en liten förbättring.
+**Läge 2026-12-27:** piloten är körd med Haiku 5.5. Rätt skill valdes i 95–99 procent av fallen i valtestet, men laddades bara i 43–56 procent i Claude Code. Sonnet 5.6 laddade rätt skill i 96 procent på samma frågor, både med [berörda kategorier](testresultat/2026-12-26-aktivering-sonnet.md) och med [alla 172 skills](testresultat/2026-12-27-aktivering-sonnet-alla.md) installerade. Se [resultatet](testresultat/2026-12-26-aktivering-haiku.md). Facit är godkänt av projektägaren. [Omskrivna beskrivningar](testresultat/2026-12-26-aktivering-omskrivning.md) för fyra skills gav en liten förbättring.
 
 ## Två delar
 
@@ -69,7 +69,7 @@ python -m tooling.skillverket activation run --part valtest --model claude-haiku
 
 `run` är en torrkörning om inget annat anges. En riktig körning kräver `--provider claude-cli`, ett kostnadstak med `--max-usd`, ett exakt modell-id och att `granskad_av` är ifyllt i frågefilen. Taket kontrolleras mellan anropen, så anrop som redan pågår kan gå något över.
 
-Uppskattad kostnad för hela piloten med tre upprepningar, i USD. Den lägre siffran förutsätter att skillistan återanvänds från cachen, den högre att den aldrig gör det. Svarens längd är ett antagande.
+Uppskattad kostnad för hela piloten med tre upprepningar, i USD. Den lägre siffran förutsätter att skillistan återanvänds från cachen, den högre att den aldrig gör det. I körningen med Sonnet och alla skills återanvändes listan inte, så räkna med den högre siffran. Svarens längd är ett antagande.
 
 | Del | Anrop | Haiku 5.5 | Sonnet 5.5 |
 |---|---|---|---|
