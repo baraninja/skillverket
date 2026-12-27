@@ -337,7 +337,8 @@ def execute(js, part, model, control, skills, max_usd: float, workers: int, root
         list(ex.map(one, js))
     order = {(j[0]["id"], *j[1:]): i for i, j in enumerate(js)}
     rows.sort(key=lambda x: order[(x["id"], x["scope"], x["repeat"], *([x["variant"]] if "variant" in x else []))])
-    return rows, stop.is_set()
+    # Taket kan nås av de sista anropen. Då är körningen dyrare än taket men fullständig.
+    return rows, stop.is_set() and (len(rows) < len(js) or any(r["error"] for r in rows))
 
 
 # ---------------------------------------------------------------- rapport

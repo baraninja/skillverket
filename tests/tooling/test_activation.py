@@ -126,6 +126,16 @@ def test_kostnadstaket_stoppar(monkeypatch, env):
     assert stopped and len(rows) == 3
 
 
+def test_tak_som_nas_av_sista_anropet_ar_fullstandig_korning(monkeypatch, env):
+    data, qs, skills = env
+    js = act.jobs(qs, "valtest", ["alla"], 1)[:3]
+    monkeypatch.setattr(act, "call_choice", lambda *a: {"chosen": None, "cost_usd": 1.0})
+    rows, stopped = act.execute(js, "valtest", "m-1", data["kontrollskill"], skills, 3, 1)
+    assert len(rows) == 3 and not stopped
+    monkeypatch.setattr(act, "call_choice", lambda *a: {"error": "inte isolerad", "cost_usd": 1.0})
+    assert act.execute(js[:1], "valtest", "m-1", data["kontrollskill"], skills, 3, 1)[1]
+
+
 def test_priser_och_isolering():
     assert evaluate.price_for("claude-haiku-5-5", 100_001)["in"] == pytest.approx(0.5)
     assert evaluate.price_for("claude-haiku-5-5", 100_000)["in"] == pytest.approx(0.1)
