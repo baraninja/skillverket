@@ -4,7 +4,7 @@ description: Reviews whether a study's design can carry its conclusions – clas
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: en
 ---
 

@@ -25,11 +25,11 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
 
 ## Officiella rekommendationer och vägledningar
 
-- **The Magenta Book: Central Government guidance on evaluation**, 2020 års utgåva med bilagor. HM Treasury (2020-03) – https://www.gov.uk/government/publications/the-magenta-book
+- **The Magenta Book: Central Government guidance on evaluation**, 2026 års utgåva med bilaga A och bilagorna Test and Learn och TIGER (HTML-version 2026-05-15). HM Treasury (2026-05-14) – https://www.gov.uk/government/publications/the-magenta-book
   - Stöder: Utvärdering bör planeras redan när insatsen utformas, med en förändringsteori (theory of change)
-  - Stöder: Utvärderingar delas in i process-, effekt- och ekonomisk utvärdering
-  - Stöder: Valet av effektutvärderingsdesign beror på möjligheten att skapa en trovärdig kontrafaktisk jämförelse
-  - Begränsning: Brittisk statsförvaltning; kompletteras av Green Book (ex ante).
+  - Stöder: Det finns tre huvudtyper av utvärdering: process-, effekt- och value for money-utvärdering (ekonomisk utvärdering)
+  - Stöder: Valet av effektutvärderingsdesign beror bland annat på om det finns en jämförbar grupp som kan visa det kontrafaktiska utfallet
+  - Begränsning: Brittisk statsförvaltning; kompletteras av Green Book (ex ante). 2020-utgåvan är ersatt. De äldre kompletterande vägledningarna, bland annat om realistisk utvärdering och komplexitet, finns kvar.
 - **Better Criteria for Better Evaluation: Revised Evaluation Criteria Definitions and Principles for Use**, 2019 (kompletterad av 'Applying Evaluation Criteria Thoughtfully', 2021). OECD DAC Network on Development Evaluation (EvalNet) (2019-12) – https://www.oecd.org/en/publications/better-criteria-for-better-evaluation_15a9c26b-en.html
   - Stöder: OECD/DAC:s sex utvärderingskriterier är relevans, samstämmighet (coherence), ändamålsenlighet (effectiveness), effektivitet (efficiency), effekt (impact) och hållbarhet
   - Stöder: Kriterierna ska tillämpas eftertänksamt och inte som checklista
@@ -95,4 +95,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Begränsning: Book not read in full in this session; structure confirmed via publisher description and table of contents.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Gäller version 0.2.0 (2026-12-13).
+Gäller version 0.2.1 (2027-01-02).

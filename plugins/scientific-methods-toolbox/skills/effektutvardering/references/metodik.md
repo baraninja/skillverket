@@ -1,6 +1,6 @@
 # Metodik för effektutvärdering
 
-Fördjupning till SKILL.md. Huvudsaklig metodkälla är HM Treasurys *Magenta Book* (2020), den brittiska statsförvaltningens vägledning för utvärdering, kompletterad med nyare ekonometrisk metodlitteratur. Läs det avsnitt som behövs.
+Fördjupning till SKILL.md. Huvudsaklig metodkälla är HM Treasurys *Magenta Book* (2026), den brittiska statsförvaltningens vägledning för utvärdering, kompletterad med nyare ekonometrisk metodlitteratur. Läs det avsnitt som behövs.
 
 ## Innehåll
 
@@ -30,7 +30,7 @@ För varje pil: vilka **antaganden** måste hålla (deltagarna kommer, coachning
 
 **Programlogik är inte förändringsteori.** Kedjan visar *vad* som ska hända i vilken ordning; förändringsteorin säger *varför* varje led ska leda till nästa, för vem och under vilka villkor. Funnell och Rogers (2011) skiljer mellan teorin om förändring (hur förändringen uppstår, till exempel att deltagarna får tilltro till sin förmåga) och teorin om handling (hur insatsens aktiviteter ska sätta igång den). En linjär kedja kan dölja att flera faktorer måste samverka, att effekten bara uppstår i vissa sammanhang eller att det finns återkopplingar. Välj en framställning som passar insatsen – en enkel kedja räcker för enkla insatser, men vid komplicerade eller komplexa insatser behöver mekanismer, villkor och samverkande orsaker beskrivas uttryckligen. Förändringsteorin är en hypotes som ska prövas, inte ett belägg för att insatsen fungerar.
 
-Ta fram förändringsteorin tillsammans med verksamheten. Den Magenta Book rekommenderar att den görs tidigt och används genom hela utvärderingen.
+Ta fram förändringsteorin tillsammans med verksamheten. Magenta Book rekommenderar att den görs tidigt och används genom hela utvärderingen.
 
 ### Teoribaserade ansatser
 När ingen jämförelsegrupp går att få fram kan teoribaserade ansatser (t.ex. contribution analysis, process tracing, realistisk utvärdering) pröva om det är rimligt att insatsen bidrog, genom att systematiskt samla belägg för varje länk i kedjan och pröva alternativa förklaringar. De ger inte en effektstorlek och ska redovisas som bidragsbedömningar, inte som skattade effekter. Metodskillen `contribution-analysis` stöder bidragsanalys, och `realist-evaluation` passar när frågan är vad som fungerar för vem, under vilka omständigheter och genom vilka mekanismer. Båda bygger vidare på förändringsteorin och kan komplettera en effektutvärdering.

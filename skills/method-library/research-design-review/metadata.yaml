@@ -1,5 +1,5 @@
 id: research-design-review
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Granskning av forskningsdesign
   en: Research Design Review
@@ -34,7 +34,7 @@ platforms:
   codex: paketerad
   gemini-cli: paketerad
   m365-copilot: paketerad
-sources: [shadish-cook-campbell-2002-experimental-designs, lincoln-guba-1985-naturalistic-inquiry, denzin-1970-research-act, tracy-2010-big-tent-criteria, hm-treasury-magenta-book-2020]
+sources: [shadish-cook-campbell-2002-experimental-designs, lincoln-guba-1985-naturalistic-inquiry, denzin-1970-research-act, tracy-2010-big-tent-criteria, hm-treasury-magenta-book-2026]
 upstream: []
 related: [hypothesis-design, causal-reasoning-reviewer, measurement-validity, replication-reviewer, effektutvardering, evidensgradering, utredningsmetodik, forskningsoversikt, tematisk-analys]
 license: CC-BY-4.0
@@ -43,4 +43,5 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: '2027-01-02', change: "Source updated from the 2020 to the 2026 edition of the Magenta Book. The method is unchanged."}
   - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Implements the methods research-design-review and triangulation."}

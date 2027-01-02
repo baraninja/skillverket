@@ -16,7 +16,7 @@ Uppgifterna kontrollerades 2026-12-08. Organisationsnamn och uppdrag ändras –
 | Forte, Vinnova | Forskningsfinansiärer | Finansierar och sammanställer utvärderingsforskning |
 | Regionala FoU-miljöer, SKR | Kommuner och regioner | Lokala utvärderingar, stödmaterial |
 
-Internationellt: HM Treasury *Magenta Book* (2020) är skillens huvudsakliga metodkälla; What Works Clearinghouse (USA) har standarder för att bedöma utvärderingsdesigner; OECD/DAC:s kriterier (2019).
+Internationellt: HM Treasury *Magenta Book* (2026) är skillens huvudsakliga metodkälla; What Works Clearinghouse (USA) har standarder för att bedöma utvärderingsdesigner; OECD/DAC:s kriterier (2019).
 
 ## 2. Datakällor
 

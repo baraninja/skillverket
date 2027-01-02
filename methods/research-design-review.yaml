@@ -143,7 +143,7 @@ complementary:
       en: When the question is whether the result holds in new data or can be reproduced from the same data.
 skills: [research-design-review]
 sources: [shadish-cook-campbell-2002-experimental-designs, lincoln-guba-1985-naturalistic-inquiry, denzin-1970-research-act]
-reading: [hm-treasury-magenta-book-2020]
+reading: [hm-treasury-magenta-book-2026]
 example_prompts:
   sv:
     - Granska designen i den här utvärderingen – håller slutsatsen om effekt?
@@ -157,4 +157,5 @@ review:
   human_review: null
 last_checked: '2026-12-13'
 changelog:
+  - {date: '2027-01-02', change: Source updated from the 2020 to the 2026 edition of the Magenta Book. The method is unchanged.}
   - {date: '2026-12-13', change: First version.}

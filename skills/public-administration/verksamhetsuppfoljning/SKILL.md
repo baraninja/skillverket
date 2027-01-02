@@ -4,7 +4,7 @@ description: Stödjer uppföljning av mål och verksamhet i kommuner, regioner o
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.1
+  version: 0.1.2
   language: sv
 ---
 

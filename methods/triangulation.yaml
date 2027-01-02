@@ -124,7 +124,7 @@ complementary:
       en: To assess how well the combined evidence supports the conclusions.
 skills: [research-design-review, utredningsmetodik]
 sources: [denzin-1970-research-act, flick-1992-triangulation-revisited, lincoln-guba-1985-naturalistic-inquiry]
-reading: [hm-treasury-magenta-book-2020]
+reading: [hm-treasury-magenta-book-2026]
 example_prompts:
   sv:
     - Hur kan vi triangulera slutsatserna i vår utredning om ekonomiskt bistånd?
@@ -138,4 +138,5 @@ review:
   human_review: null
 last_checked: '2026-12-13'
 changelog:
+  - {date: '2027-01-02', change: Source updated from the 2020 to the 2026 edition of the Magenta Book. The method is unchanged.}
   - {date: '2026-12-13', change: First version.}

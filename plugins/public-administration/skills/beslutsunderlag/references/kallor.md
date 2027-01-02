@@ -43,11 +43,11 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Beslutsunderlag bör jämföra alternativ inklusive ett nollalternativ (business as usual)
   - Stöder: Diskonteringsmetoden uppdaterades i oktober 2026 efter Green Book Discount Rate Review 2026
   - Begränsning: Brittiska parametrar (diskonteringsränta, värderingar) gäller inte svenska förhållanden – använd metodlogiken, inte talen. 2022-utgåvan är ersatt.
-- **The Magenta Book: Central Government guidance on evaluation**, 2020 års utgåva med bilagor. HM Treasury (2020-03) – https://www.gov.uk/government/publications/the-magenta-book
+- **The Magenta Book: Central Government guidance on evaluation**, 2026 års utgåva med bilaga A och bilagorna Test and Learn och TIGER (HTML-version 2026-05-15). HM Treasury (2026-05-14) – https://www.gov.uk/government/publications/the-magenta-book
   - Stöder: Utvärdering bör planeras redan när insatsen utformas, med en förändringsteori (theory of change)
-  - Stöder: Utvärderingar delas in i process-, effekt- och ekonomisk utvärdering
-  - Stöder: Valet av effektutvärderingsdesign beror på möjligheten att skapa en trovärdig kontrafaktisk jämförelse
-  - Begränsning: Brittisk statsförvaltning; kompletteras av Green Book (ex ante).
+  - Stöder: Det finns tre huvudtyper av utvärdering: process-, effekt- och value for money-utvärdering (ekonomisk utvärdering)
+  - Stöder: Valet av effektutvärderingsdesign beror bland annat på om det finns en jämförbar grupp som kan visa det kontrafaktiska utfallet
+  - Begränsning: Brittisk statsförvaltning; kompletteras av Green Book (ex ante). 2020-utgåvan är ersatt. De äldre kompletterande vägledningarna, bland annat om realistisk utvärdering och komplexitet, finns kvar.
 - **Den kommunala finansieringsprincipen**, Riksdagsbeslut 1993 (ej lagfäst). Riksdagen (godkänd 1993, prop. 1993/94:150); tillämpas av regeringen och SKR (1993) – https://skr.se/
   - Stöder: Enligt finansieringsprincipen ska staten inte ålägga kommuner och regioner nya uppgifter utan att samtidigt ge dem möjlighet att finansiera dem
   - Stöder: Finansieringsprincipen är inte lagfäst utan bygger på riksdagsbeslut och praxis
@@ -58,4 +58,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Senaste upplagan är den åttonde från 2014
   - Begränsning: Ingen nionde upplaga har hittats; kontrollera Isof inför varje revision.
 
-Gäller version 0.1.0 (2026-12-11).
+Gäller version 0.1.1 (2027-01-02).

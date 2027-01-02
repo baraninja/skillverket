@@ -5,11 +5,11 @@ Cite a source only for what it is listed as supporting, and check the original b
 
 ## Official recommendations and guidance
 
-- **The Magenta Book: Central Government guidance on evaluation**, 2020 års utgåva med bilagor. HM Treasury (2020-03) – https://www.gov.uk/government/publications/the-magenta-book
+- **The Magenta Book: Central Government guidance on evaluation**, 2026 års utgåva med bilaga A och bilagorna Test and Learn och TIGER (HTML-version 2026-05-15). HM Treasury (2026-05-14) – https://www.gov.uk/government/publications/the-magenta-book
   - Supports: Utvärdering bör planeras redan när insatsen utformas, med en förändringsteori (theory of change)
-  - Supports: Utvärderingar delas in i process-, effekt- och ekonomisk utvärdering
-  - Supports: Valet av effektutvärderingsdesign beror på möjligheten att skapa en trovärdig kontrafaktisk jämförelse
-  - Limitation: Brittisk statsförvaltning; kompletteras av Green Book (ex ante).
+  - Supports: Det finns tre huvudtyper av utvärdering: process-, effekt- och value for money-utvärdering (ekonomisk utvärdering)
+  - Supports: Valet av effektutvärderingsdesign beror bland annat på om det finns en jämförbar grupp som kan visa det kontrafaktiska utfallet
+  - Limitation: Brittisk statsförvaltning; kompletteras av Green Book (ex ante). 2020-utgåvan är ersatt. De äldre kompletterande vägledningarna, bland annat om realistisk utvärdering och komplexitet, finns kvar.
 
 ## Research-based methodology
 
@@ -56,4 +56,4 @@ Cite a source only for what it is listed as supporting, and check the original b
   - Limitation: Book not read in full in this session; structure confirmed via publisher description and table of contents.
   - Verification status: partially-verified – check the claim.
 
-Applies to version 0.1.0 (2026-12-13).
+Applies to version 0.1.1 (2027-01-02).
