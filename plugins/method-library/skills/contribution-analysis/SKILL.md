@@ -4,7 +4,7 @@ description: Builds and tests theories of change and assesses whether an interve
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: en
 ---
 

@@ -34,11 +34,11 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Statskontoret ansvarar för stöd inom ekonomisk styrning, intern styrning och kontroll, konsekvensutredningar och förvaltningsutveckling
   - Stöder: ESV:s tidigare webbplats esv.se är nedlagd (404 vid kontroll 2026-12-08); stödmaterialet finns på statskontoret.se och forum.statskontoret.se
   - Begränsning: Gamla ESV-länkar och -publikationer kan vara inaktuella; kontrollera att vägledningar flyttats och fortfarande gäller.
-- **The Magenta Book: Central Government guidance on evaluation**, 2020 års utgåva med bilagor. HM Treasury (2020-03) – https://www.gov.uk/government/publications/the-magenta-book
+- **The Magenta Book: Central Government guidance on evaluation**, 2026 års utgåva med bilaga A och bilagorna Test and Learn och TIGER (HTML-version 2026-05-15). HM Treasury (2026-05-14) – https://www.gov.uk/government/publications/the-magenta-book
   - Stöder: Utvärdering bör planeras redan när insatsen utformas, med en förändringsteori (theory of change)
-  - Stöder: Utvärderingar delas in i process-, effekt- och ekonomisk utvärdering
-  - Stöder: Valet av effektutvärderingsdesign beror på möjligheten att skapa en trovärdig kontrafaktisk jämförelse
-  - Begränsning: Brittisk statsförvaltning; kompletteras av Green Book (ex ante).
+  - Stöder: Det finns tre huvudtyper av utvärdering: process-, effekt- och value for money-utvärdering (ekonomisk utvärdering)
+  - Stöder: Valet av effektutvärderingsdesign beror bland annat på om det finns en jämförbar grupp som kan visa det kontrafaktiska utfallet
+  - Begränsning: Brittisk statsförvaltning; kompletteras av Green Book (ex ante). 2020-utgåvan är ersatt. De äldre kompletterande vägledningarna, bland annat om realistisk utvärdering och komplexitet, finns kvar.
 - **Jämställdhetsintegrering – stöd och metoder**, Löpande. Jämställdhetsmyndigheten (2026) – https://jamstalldhetsmyndigheten.se/jamstalldhetsintegrering/
   - Stöder: Jämställdhetsintegrering är regeringens huvudstrategi för att nå de jämställdhetspolitiska målen
   - Stöder: Könsuppdelad statistik är en förutsättning för jämställdhetsanalys; individbaserad officiell statistik ska vara uppdelad efter kön (14 § förordningen (2001:100))
@@ -55,4 +55,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: Jämförelser mellan liknande kommuner bör göras inom samma kommungrupp eller med andra strukturjusterade jämförelser
   - Begränsning: SKR:s egen djuplänk gav 404 vid kontroll; SCB:s sida och PDF (skl-kommungrupper-2023.pdf) fungerar.
 
-Gäller version 0.1.1 (2026-12-11).
+Gäller version 0.1.2 (2027-01-02).

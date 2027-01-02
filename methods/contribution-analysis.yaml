@@ -128,7 +128,7 @@ complementary:
       en: To test each link with several independent data sources.
 skills: [contribution-analysis]
 sources: [mayne-2001-contribution-analysis, mayne-2008-contribution-analysis-brief, mayne-2012-contribution-analysis-coming-of-age, mayne-2019-revisiting-contribution-analysis, nielsen-lemire-2025-taking-stock-contribution-analysis, delahais-toulemonde-2012-applying-contribution-analysis, befani-mayne-2014-process-tracing-contribution]
-reading: [hm-treasury-magenta-book-2020, weiss-1995-theory-based-evaluation, funnell-rogers-2011-purposeful-program-theory]
+reading: [hm-treasury-magenta-book-2026, weiss-1995-theory-based-evaluation, funnell-rogers-2011-purposeful-program-theory]
 example_prompts:
   sv:
     - Vi har ingen jämförelsegrupp – hur kan vi ändå säga något om vad satsningen bidragit till?
@@ -142,4 +142,5 @@ review:
   human_review: null
 last_checked: '2026-12-13'
 changelog:
+  - {date: '2027-01-02', change: Source updated from the 2020 to the 2026 edition of the Magenta Book. The method is unchanged.}
   - {date: '2026-12-13', change: First version.}

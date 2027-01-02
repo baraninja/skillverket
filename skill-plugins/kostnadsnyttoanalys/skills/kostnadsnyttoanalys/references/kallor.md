@@ -37,11 +37,11 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Stöder: MCA-processen omfattar mål, alternativ, kriterier, poängsättning, viktning, sammanvägning, känslighetsanalys och återkoppling
   - Stöder: Vikter i en linjär additiv modell ska spegla avvägningen mellan skalornas spännvidd (swing weighting), inte kriteriernas allmänna betydelse
   - Begränsning: Delvis äldre (programvaruavsnitt). Ingen återkallelse noterad på sidan 2026-12-08.
-- **The Magenta Book: Central Government guidance on evaluation**, 2020 års utgåva med bilagor. HM Treasury (2020-03) – https://www.gov.uk/government/publications/the-magenta-book
+- **The Magenta Book: Central Government guidance on evaluation**, 2026 års utgåva med bilaga A och bilagorna Test and Learn och TIGER (HTML-version 2026-05-15). HM Treasury (2026-05-14) – https://www.gov.uk/government/publications/the-magenta-book
   - Stöder: Utvärdering bör planeras redan när insatsen utformas, med en förändringsteori (theory of change)
-  - Stöder: Utvärderingar delas in i process-, effekt- och ekonomisk utvärdering
-  - Stöder: Valet av effektutvärderingsdesign beror på möjligheten att skapa en trovärdig kontrafaktisk jämförelse
-  - Begränsning: Brittisk statsförvaltning; kompletteras av Green Book (ex ante).
+  - Stöder: Det finns tre huvudtyper av utvärdering: process-, effekt- och value for money-utvärdering (ekonomisk utvärdering)
+  - Stöder: Valet av effektutvärderingsdesign beror bland annat på om det finns en jämförbar grupp som kan visa det kontrafaktiska utfallet
+  - Begränsning: Brittisk statsförvaltning; kompletteras av Green Book (ex ante). 2020-utgåvan är ersatt. De äldre kompletterande vägledningarna, bland annat om realistisk utvärdering och komplexitet, finns kvar.
 - **Konsekvensutredning – stöd, vägledning och webbutbildning**, Löpande. Statskontoret (2026) – https://forum.statskontoret.se/konsekvensutredning/
   - Stöder: Statskontoret ansvarar sedan förordningen (2024:183) för metodstöd och utbildning om konsekvensutredningar – tidigare låg ansvaret hos Tillväxtverket och ESV
   - Stöder: Statskontoret samverkar med Regelrådet om regler som påverkar företag
@@ -51,4 +51,4 @@ Kontrollera alltid aktuell version hos utgivaren innan du hänvisar till en käl
   - Begränsning: Tidigare djuplänk till utvärderingssidan ger 404; använd rotadressen och sök. Metodansvaret för konsekvensutredningar har flyttats till Statskontoret.
   - Verifieringsstatus: partially-verified – kontrollera uppgiften.
 
-Gäller version 0.1.1 (2026-12-13).
+Gäller version 0.1.2 (2027-01-02).

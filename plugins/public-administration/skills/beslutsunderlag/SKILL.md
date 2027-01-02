@@ -4,7 +4,7 @@ description: Tar fram beslutsunderlag för kommun, region och statlig myndighet 
 license: CC-BY-4.0
 metadata:
   publisher: Skillverket
-  version: 0.1.0
+  version: 0.1.1
   language: sv
 ---
 

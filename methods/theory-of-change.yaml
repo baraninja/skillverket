@@ -121,7 +121,7 @@ complementary:
       sv: För att först reda ut vilket problem insatsen ska lösa och vilka orsaker det har.
       en: To first sort out which problem the intervention is meant to solve and what causes it.
 skills: [effektutvardering, contribution-analysis]
-sources: [weiss-1995-theory-based-evaluation, funnell-rogers-2011-purposeful-program-theory, hm-treasury-magenta-book-2020]
+sources: [weiss-1995-theory-based-evaluation, funnell-rogers-2011-purposeful-program-theory, hm-treasury-magenta-book-2026]
 reading: [oecd-dac-criteria-2019, vedung-utvardering]
 example_prompts:
   sv:
@@ -136,4 +136,5 @@ review:
   human_review: null
 last_checked: '2026-12-13'
 changelog:
+  - {date: '2027-01-02', change: Source updated from the 2020 to the 2026 edition of the Magenta Book. The method is unchanged.}
   - {date: '2026-12-13', change: First version.}

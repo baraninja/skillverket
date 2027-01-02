@@ -1,5 +1,5 @@
 id: contribution-analysis
-version: 0.1.0
+version: 0.1.1
 name:
   sv: Bidragsanalys och förändringsteori
   en: Contribution Analysis
@@ -34,7 +34,7 @@ platforms:
   codex: paketerad
   gemini-cli: paketerad
   m365-copilot: paketerad
-sources: [mayne-2001-contribution-analysis, mayne-2008-contribution-analysis-brief, mayne-2012-contribution-analysis-coming-of-age, mayne-2019-revisiting-contribution-analysis, nielsen-lemire-2025-taking-stock-contribution-analysis, delahais-toulemonde-2012-applying-contribution-analysis, befani-mayne-2014-process-tracing-contribution, weiss-1995-theory-based-evaluation, funnell-rogers-2011-purposeful-program-theory, hm-treasury-magenta-book-2020]
+sources: [mayne-2001-contribution-analysis, mayne-2008-contribution-analysis-brief, mayne-2012-contribution-analysis-coming-of-age, mayne-2019-revisiting-contribution-analysis, nielsen-lemire-2025-taking-stock-contribution-analysis, delahais-toulemonde-2012-applying-contribution-analysis, befani-mayne-2014-process-tracing-contribution, weiss-1995-theory-based-evaluation, funnell-rogers-2011-purposeful-program-theory, hm-treasury-magenta-book-2026]
 upstream: []
 related: [realist-evaluation, effektutvardering, causal-reasoning-reviewer, competing-hypotheses-analyst, bayesian-reviewer, research-design-review, verksamhetsuppfoljning, nyttorealisering, problem-framing]
 license: CC-BY-4.0
@@ -43,4 +43,5 @@ review:
   ai_method_review: null
   human_review: null
 changelog:
+  - {version: 0.1.1, date: '2027-01-02', change: "Source updated from the 2020 to the 2026 edition of the Magenta Book. The method is unchanged."}
   - {version: 0.1.0, date: '2026-12-13', change: "First version in Skillverket's Method Library. Implements the methods contribution-analysis and theory-of-change."}

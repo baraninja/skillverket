@@ -29,7 +29,7 @@
 |---|---|---|---|---|---|---|
 | Datakvalitetsgranskning | `datakvalitetsgranskning` | 0.1.1 | Funktionellt testad | 2–3 | medel | 14 |
 | Demografisk analys | `demografisk-analys` | 0.2.0 | Funktionellt testad | 2–3 | medel | 15 |
-| Effektutvärdering | `effektutvardering` | 0.2.0 | Funktionellt testad | 1–3 | medel | 14 |
+| Effektutvärdering | `effektutvardering` | 0.2.1 | Funktionellt testad | 1–3 | medel | 14 |
 | Nyckeltalsanalys och benchmarking | `nyckeltalsanalys` | 0.1.0 | Funktionellt testad | 1–3 | medel | 12 |
 | Prognosmetodik | `prognosmetodik` | 0.1.1 | Funktionellt testad | 1–3 | medel | 12 |
 | Röjandekontroll av statistik | `rojanderiskbedomning` | 0.1.1 | Funktionellt testad | 1–3 | hog | 16 |
@@ -42,7 +42,7 @@
 | Skill | Id | Version | Status | Nivå | Risk | Testfall |
 |---|---|---|---|---|---|---|
 | Barnkonsekvensanalys – prövning av barnets bästa | `barnkonsekvensanalys` | 0.1.1 | Funktionellt testad | 1–3 | hog | 14 |
-| Beslutsunderlag | `beslutsunderlag` | 0.1.0 | Funktionellt testad | 1–2 | medel | 13 |
+| Beslutsunderlag | `beslutsunderlag` | 0.1.1 | Funktionellt testad | 1–2 | medel | 13 |
 | Jämställdhetsanalys | `jamstalldhetsanalys` | 0.1.0 | Funktionellt testad | 1–3 | medel | 11 |
 | Kommunanalys | `kommunanalys` | 0.1.1 | Funktionellt testad | 1–3 | medel | 14 |
 | Konsekvensanalys | `konsekvensanalys` | 0.2.0 | Funktionellt testad | 1–3 | medel | 16 |
@@ -51,7 +51,7 @@
 | Remissvar | `remissvar` | 0.1.0 | Funktionellt testad | 2–3 | medel | 12 |
 | Tjänsteskrivelse och nämndunderlag | `tjansteskrivelse` | 0.2.2 | Funktionellt testad | 1–2 | medel | 12 |
 | Verksamhetsplanering | `verksamhetsplanering` | 0.2.0 | Funktionellt testad | 1–2 | lag | 10 |
-| Verksamhetsuppföljning | `verksamhetsuppfoljning` | 0.1.1 | Funktionellt testad | 1–3 | medel | 12 |
+| Verksamhetsuppföljning | `verksamhetsuppfoljning` | 0.1.2 | Funktionellt testad | 1–3 | medel | 12 |
 
 ## Ledning och verksamhetsutveckling
 
@@ -94,7 +94,7 @@
 | Budgetanalys och ekonomisk uppföljning | `budgetanalys` | 0.1.1 | Funktionellt testad | 2–3 | medel | 13 |
 | Investeringsbedömning | `investeringsbedomning` | 0.2.1 | Funktionellt testad | 1–3 | medel | 13 |
 | Kostnadsanalys | `kostnadsanalys` | 0.1.1 | Funktionellt testad | 2–3 | medel | 11 |
-| Kostnadsnyttoanalys | `kostnadsnyttoanalys` | 0.1.1 | Funktionellt testad | 1–3 | medel | 12 |
+| Kostnadsnyttoanalys | `kostnadsnyttoanalys` | 0.1.2 | Funktionellt testad | 1–3 | medel | 12 |
 | Kravspecifikation | `kravspecifikation` | 0.1.0 | Funktionellt testad | 1–2 | medel | 12 |
 | Upphandlingsförberedelse | `upphandlingsforberedelse` | 0.1.1 | Funktionellt testad | 1–3 | medel | 12 |
 
@@ -172,7 +172,7 @@
 | Begränsningsteorin (TOC) | `theory-of-constraints` | 0.1.0 | Funktionellt testad | 1–2 | medel | 12 |
 | Beslutsdagbok | `decision-journal` | 0.1.0 | Funktionellt testad | 1–1 | lag | 13 |
 | Beslutsträd och informationsvärde | `decision-tree-analyst` | 0.1.0 | Funktionellt testad | 1–2 | medel | 11 |
-| Bidragsanalys och förändringsteori | `contribution-analysis` | 0.1.0 | Funktionellt testad | 1–2 | medel | 11 |
+| Bidragsanalys och förändringsteori | `contribution-analysis` | 0.1.1 | Funktionellt testad | 1–2 | medel | 11 |
 | Cynefinanalys | `cynefin-analyst` | 0.1.1 | Funktionellt testad | 1–1 | lag | 21 |
 | Designtänkande och tjänstedesign | `design-thinking` | 0.1.0 | Funktionellt testad | 1–2 | lag | 11 |
 | Dubbelloopslärande | `double-loop-learning` | 0.1.0 | Funktionellt testad | 1–2 | lag | 12 |
@@ -182,7 +182,7 @@
 | Feynmangranskning | `feynman-reviewer` | 0.1.1 | Funktionellt testad | 1–2 | lag | 12 |
 | Feynmantekniken – lär genom att förklara | `feynman-tutor` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
 | Förbereda svåra samtal | `difficult-conversation-planning` | 0.1.0 | Funktionellt testad | 1–2 | medel | 12 |
-| Granskning av forskningsdesign | `research-design-review` | 0.1.0 | Funktionellt testad | 1–2 | lag | 15 |
+| Granskning av forskningsdesign | `research-design-review` | 0.1.1 | Funktionellt testad | 1–2 | lag | 15 |
 | Granskning av kognitiv belastning | `cognitive-load-reviewer` | 0.1.0 | Funktionellt testad | 1–1 | lag | 11 |
 | Granskning av kognitiva fällor i beslut | `cognitive-bias-reviewer` | 0.1.0 | Funktionellt testad | 1–2 | medel | 11 |
 | Granskning av orsakssamband | `causal-reasoning-reviewer` | 0.1.0 | Funktionellt testad | 1–2 | medel | 12 |

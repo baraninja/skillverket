@@ -126,7 +126,7 @@ complementary:
       en: When a causal claim about the intervention's effect also needs to be tested with comparisons.
 skills: [realist-evaluation]
 sources: [pawson-tilley-1997-realistic-evaluation, wong-2016-rameses-ii-realist-evaluations, wong-2013-rameses-realist-syntheses, pawson-2005-realist-review, dalkin-2015-whats-in-a-mechanism, shaw-2018-mechanisms-contexts-contention]
-reading: [weiss-1995-theory-based-evaluation, hm-treasury-magenta-book-2020]
+reading: [weiss-1995-theory-based-evaluation, hm-treasury-magenta-book-2026]
 example_prompts:
   sv:
     - Varför fungerade insatsen i två stadsdelar men inte i den tredje? Hjälp mig ta fram kontext–mekanism–utfall-konfigurationer.
@@ -140,4 +140,5 @@ review:
   human_review: null
 last_checked: '2026-12-13'
 changelog:
+  - {date: '2027-01-02', change: Source updated from the 2020 to the 2026 edition of the Magenta Book. The method is unchanged.}
   - {date: '2026-12-13', change: First version.}
